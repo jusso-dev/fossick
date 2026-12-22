@@ -4,15 +4,19 @@ import type { Report } from "./types";
 
 export type Decision = "allow" | "block";
 
+/** True when some code was skipped or only partly understood, so a low score means less than usual. */
+export const isIncomplete = (r: Report) => r.coverage.skipped.length > 0 || r.coverage.textOnly.length > 0;
+
 /** Spreadsheets run cells that start with these characters as formulas, and extension names are attacker controlled. */
 const cell = (v: string | number) => {
-  let s = String(v).replace(/[\r\n]+/g, " ");
+  // Some regions split CSV on semicolons, which would let one cell start another.
+  let s = String(v).replace(/[\r\n\t]+/g, " ").replace(/;/g, ",");
   if (/^[=+\-@\t]/.test(s)) s = `'${s}`;
   return /[",]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s;
 };
 
 export function toCsv(reports: Report[], decisions: Record<string, Decision> = {}, keyOf: (r: Report) => string = (r) => r.identity.id ?? ""): string {
-  const head = ["Name", "ID", "Version", "Level", "Access score", "Code score", "Signature", "Manifest", "High and critical findings", "Permissions", "Decision", "SHA-256"];
+  const head = ["Name", "ID", "Version", "Level", "Access score", "Code score", "Signature", "Check complete", "Manifest", "High and critical findings", "Permissions", "Decision", "SHA-256"];
   const rows = reports.map((r) => [
     r.identity.name,
     r.identity.id ?? "",
@@ -21,8 +25,9 @@ export function toCsv(reports: Report[], decisions: Record<string, Decision> = {
     r.access.score,
     r.code.score,
     r.signature.status,
+    isIncomplete(r) ? "no" : "yes",
     r.identity.manifestVersion,
-    r.findings.filter((f) => f.severity === "critical" || f.severity === "high").map((f) => f.title).join("; "),
+    r.findings.filter((f) => f.severity === "critical" || f.severity === "high").map((f) => f.title).join(" | "),
     r.permissions.map((p) => p.name).join(" "),
     decisions[keyOf(r)] ?? "",
     r.source.sha256 ?? "",
@@ -79,7 +84,35 @@ export function toPolicy(decisions: { id: string | null; decision: Decision }[])
   return JSON.stringify({ ExtensionInstallBlocklist: block, ExtensionInstallAllowlist: ids("allow").filter((id) => !block.includes(id)) }, null, 2) + "\n";
 }
 
-const ARRAYS = ["capabilities", "findings", "permissions", "hosts", "contentScripts", "csp", "endpoints", "libraries", "files"] as const;
+/** Describes the parts of a report the page displays, so a damaged or crafted file is refused instead of crashing it. */
+type Shape = "string" | "number" | "boolean" | "string?" | "number?" | readonly [Shape] | { readonly [key: string]: Shape };
+const severity: Shape = "string";
+const axis: Shape = { score: "number", raw: "number", level: "string", parts: [{ category: "string", points: "number", share: "number", severity }] };
+const REPORT: Shape = {
+  tool: "string",
+  analysedAt: "string",
+  source: { name: "string", kind: "string", size: "number", sha256: "string?" },
+  identity: { id: "string?", name: "string", version: "string", description: "string", author: "string", homepage: "string?", manifestVersion: "number", browser: "string", icon: "string?" },
+  signature: { status: "string", summary: "string", signedBy: "string?" },
+  access: axis,
+  code: axis,
+  level: "string",
+  capabilities: ["string"],
+  findings: [{ id: "string", axis: "string", category: "string", severity, points: "number", title: "string", api: "string?", detail: "string", count: "number", evidence: [{ path: "string", line: "number?", column: "number?", offset: "number?", length: "number?", excerpt: "string" }] }],
+  permissions: [{ name: "string", severity, summary: "string", optional: "boolean", known: "boolean" }],
+  hosts: [{ pattern: "string", scope: "string", host: "string", sensitive: "string?", from: "string" }],
+  csp: [{ scope: "string", raw: "string", declared: "boolean", directives: [{ name: "string", values: ["string"] }] }],
+  endpoints: [{ host: "string", urls: ["string"], files: ["string"], called: "boolean", listed: "boolean", flags: ["string"] }],
+  libraries: [{ name: "string", version: "string", path: "string", detectedBy: "string", vulnerabilities: [{ severity, summary: "string", ids: ["string"], links: ["string"], below: "string?" }] }],
+  files: [{ path: "string", size: "number", sha256: "string" }],
+  manifest: "string",
+  coverage: { scripts: "number", parsed: "number", textOnly: ["string"], addressLists: ["string"], skipped: [{ path: "string", reason: "string" }], libraryDataFrom: "string" },
+};
+function fits(value: unknown, shape: Shape): boolean {
+  if (typeof shape === "string") return shape.endsWith("?") ? value === null || value === undefined || typeof value === shape.slice(0, -1) : typeof value === shape;
+  if (Array.isArray(shape)) return Array.isArray(value) && value.every((v) => fits(v, shape[0] as Shape));
+  return isObject(value) && Object.entries(shape).every(([key, inner]) => fits(value[key], inner));
+}
 
 /** Accepts only something shaped like a report. Text is rendered as text, and links are checked when shown. */
 export function readSavedReport(text: string): Report {
@@ -90,15 +123,9 @@ export function readSavedReport(text: string): Report {
     throw new Error("This JSON file can't be read.");
   }
   if (!isObject(v) || v.schema !== "fossick.report/1") throw new Error("This JSON file is not a saved Fossick report.");
-  const parts = ["source", "identity", "signature", "access", "code", "coverage"].every((k) => isObject(v[k]));
-  const lists = ARRAYS.every((k) => Array.isArray(v[k]) && (k === "capabilities" || (v[k] as unknown[]).every(isObject)));
-  const nested =
-    parts && lists &&
-    (v.findings as { evidence?: unknown }[]).every((f) => Array.isArray(f.evidence)) &&
-    (v.endpoints as { urls?: unknown; files?: unknown; flags?: unknown }[]).every((e) => Array.isArray(e.urls) && Array.isArray(e.files) && Array.isArray(e.flags)) &&
-    (v.libraries as { vulnerabilities?: unknown }[]).every((l) => Array.isArray(l.vulnerabilities)) &&
-    [v.access, v.code].every((a) => isObject(a) && Array.isArray(a.parts) && typeof a.score === "number");
-  if (!nested) throw new Error("This saved report is damaged or incomplete.");
+  const listing = { store: "string", url: "string", name: "string?", publisher: "string?", users: "string?", rating: "string?", updated: "string?" } as const;
+  const links = (v.findings as { links?: unknown }[] | undefined) ?? [];
+  if (!fits(v, REPORT) || (v.listing && !fits(v.listing, listing)) || !links.every((f) => f.links === undefined || fits(f.links, ["string"]))) throw new Error("This saved report is damaged or incomplete.");
   const report = v as unknown as Report;
   if (report.identity.icon && !/^data:image\/(png|jpeg|webp|gif|svg\+xml);base64,/.test(report.identity.icon)) report.identity.icon = null;
   return report;

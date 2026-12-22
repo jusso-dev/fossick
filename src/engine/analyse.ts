@@ -1,7 +1,7 @@
 /** Runs every check over one package and builds the report. Pure input to output: no network, no page access. */
 import { openFolder, openZip, normalisePath, type PackageFiles } from "./archive";
 import { mergeScan, accessFindings, capabilities, codeFindings, type CodeFacts, type ManifestFacts } from "./rules";
-import { isCrx, PackageError, parseCrx, sha256, toHex, verifyCrx } from "./crx";
+import { idFromBytes, isCrx, PackageError, parseCrx, sha256, toHex, verifyCrx } from "./crx";
 import { readCsp } from "./csp";
 import { assessUrl } from "./endpoints";
 import { classifyHost, looksLikeHost, widest } from "./hosts";
@@ -9,7 +9,7 @@ import { findLibraries, LIBRARY_DATA_DATE } from "./libraries";
 import { isObject, obj, parseLooseJson, readIcon, readManifest, str, strings, type JsonObject } from "./manifest";
 import { apiNamesFor, lookupPermission } from "./permissions";
 import { overallLevel, rank, scoreAxis } from "./score";
-import { scanCode, scanHtml, type UrlHit } from "./code";
+import { DIRECTION, scanCode, scanHtml, scanIfCode, type FileScan, type UrlHit } from "./code";
 import type { Browser, ContentScriptRow, EndpointRow, Evidence, FileRow, HostRow, LibraryRow, PermissionRow, Report, Signature, StoreListing } from "./types";
 
 export const TOOL = "Fossick 0.1.0";
@@ -34,7 +34,7 @@ export async function openPackage(source: Source): Promise<Opened> {
       kind: "folder",
       size: source.files.reduce((n, f) => n + f.file.size, 0),
       sha256: null,
-      signature: { status: "unsigned", summary: "Read from an unpacked folder, so there is no signature to check." },
+      signature: { status: "unsigned", summary: "Read from an unpacked folder, so there is no signature to check and nothing proves the ID." },
       id: source.id,
     };
   }
@@ -53,19 +53,36 @@ export async function openPackage(source: Source): Promise<Opened> {
     size: bytes.length,
     sha256: hash,
     signature: signedXpi
-      ? { status: "not-checked", summary: "Carries a Mozilla signature. Fossick does not verify Firefox signatures." }
+      ? { status: "not-checked", summary: "Contains Mozilla signature files, but Fossick does not check them, so they prove nothing here." }
       : { status: "unsigned", summary: "Plain archive with no signature, so nothing proves who built it." },
     id: null,
   };
 }
 
 const SCRIPT = /\.(m?js|cjs|jsx)$/i;
-const PAGE = /\.html?$/i;
+const PAGE = /\.(s?html?|xhtml?|xht|svg|xml|xslt?|xbl)$/i;
+const XML = /\.(xhtml?|xht|svg|xml|xslt?|xbl)$/i;
+/** Source files that are code and say so. */
+const SOURCE = /\.(tsx?|es6?|es|coffee|flow|jsm)$/i;
+/** Known not to be code, so a mention by name means nothing. */
+const DATA = /\.(json|css|map|md|png|jpe?g|gif|webp|ico|woff2?|ttf|otf|eot|wasm|mp[34]|ogg|wav|webm|pdf)$/i;
 const EXECUTABLE = /\.(exe|dll|msi|scr|bat|cmd|ps1|vbs|dmg|pkg|app|dylib|so|deb|rpm|apk|jar)$/i;
 /** If a file mentions none of these it can't make a request itself. */
 const NETWORK_NAMES = ["fetch", "XMLHttpRequest", "WebSocket", "EventSource", "sendBeacon", "importScripts", "axios", "Request"];
 const LIST_SIZE = 10;
 const MAX_SCRIPT = 24 * 1024 * 1024;
+
+/** Names come from the package, so characters that reorder, hide or break up text are removed before display. */
+export const plain = (s: string, max = 200) => s.replace(/[\p{Cc}\u200B-\u200F\u2028\u2029\u202A-\u202E\u2060-\u2069\uFEFF]/gu, " ").replace(/\s+/g, " ").trim().slice(0, max);
+
+/** Installed and unpacked extensions can carry the public key their ID is made from. */
+async function idFromKey(key: string): Promise<string | null> {
+  try {
+    return idFromBytes(await sha256(Uint8Array.from(atob(key.replace(/\s+/g, "")), (c) => c.charCodeAt(0))));
+  } catch {
+    return null;
+  }
+}
 
 /** Offsets to line numbers, built once per file. */
 function lineFinder(text: string) {
@@ -94,7 +111,7 @@ function evidenceFrom(path: string, text: string) {
     const from = Math.max(start, offset - 40);
     const to = Math.min(lineEnd < 0 ? text.length : lineEnd, offset + 140);
     const excerpt = note ?? `${from > start ? "…" : ""}${text.slice(from, to).trim()}${to < (lineEnd < 0 ? text.length : lineEnd) ? "…" : ""}`;
-    return { path, line, column, offset, ...(length ? { length: Math.min(length, 600) } : {}), excerpt };
+    return { path, line, column, offset, ...(length ? { length: Math.min(length, 600) } : {}), excerpt: excerpt.replace(new RegExp(DIRECTION, "g"), (c) => `[U+${c.charCodeAt(0).toString(16).toUpperCase()}]`) };
   };
 }
 
@@ -153,13 +170,18 @@ export async function analyse(source: Source, options: { opened?: Opened; onProg
   const fileRows: FileRow[] = [];
   const names = new Set<string>();
   const urls = new Map<string, UrlHit[]>();
+  const listedFlags: CodeFacts["listedFlags"] = new Map();
   const flaggedUrls: CodeFacts["flaggedUrls"] = new Map();
   const noteUrls = (path: string, found: UrlHit[], evidence: (offset: number, note?: string, length?: number) => Evidence, listed: boolean) => {
     if (found.length) urls.set(path, found);
     for (const u of found) {
       for (const flag of assessUrl(u.url, u.host)) {
         // Webhooks count wherever they appear. Nobody puts one in a filter list by accident.
-        if (flag === "reference" || ((listed || u.selector) && flag !== "webhook")) continue;
+        if (flag === "reference") continue;
+        if ((listed || u.selector) && flag !== "webhook") {
+          if (["raw-ip", "tunnel", "paste"].includes(flag) && !listedFlags.has(u.host)) listedFlags.set(u.host, evidence(u.offset, u.url, u.length));
+          continue;
+        }
         const rows = flaggedUrls.get(flag) ?? new Map<string, Evidence>();
         if (!rows.has(u.host)) rows.set(u.host, evidence(u.offset, u.url, u.length));
         flaggedUrls.set(flag, rows);
@@ -174,8 +196,67 @@ export async function analyse(source: Source, options: { opened?: Opened; onProg
     (Array.isArray(obj(manifest.declarative_net_request).rule_resources) ? (obj(manifest.declarative_net_request).rule_resources as unknown[]) : []).map((r) => normalisePath(str(obj(r).path))),
   );
 
+  // Pages go first: they name the scripts they load, and those are code whatever their file names say.
+  const scriptPaths = new Set<string>();
+  const missing: Evidence[] = [];
+  const unread: Evidence[] = [];
+  const xmlScripts: Evidence[] = [];
+  const asked = new Set([...strings(manifest.permissions), ...strings(manifest.optional_permissions)]);
+  const asksFor = (permission: string) => asked.has(permission) || (permission === "runtime" && asked.has("nativeMessaging")) || ["tabs", "runtime"].includes(permission);
+  const lowerCase = new Map(files.entries.map((e) => [e.path.toLowerCase(), e.path]));
+  const addScript = (path: string, from = "manifest.json") => {
+    const plainPath = path.replace(/^(?:\.?\/)+/, "");
+    // Some disks ignore case, so a name that differs only in case still loads there.
+    const found = [plainPath, normalisePath(path)].map((p) => (files.has(p) ? p : lowerCase.get(p.toLowerCase()))).find(Boolean);
+    if (found) scriptPaths.add(found);
+    else if (missing.length < 50 && !/^_generated_/.test(plainPath)) missing.push({ path: from, excerpt: `Asks for ${plainPath.slice(0, 200)}` });
+  };
+  for (const c of readContentScripts(manifest)) for (const path of c.js) addScript(path);
+  const background = obj(manifest.background);
+  for (const path of [str(background.service_worker), ...strings(background.scripts), str(obj(manifest.user_scripts).api_script)]) if (path) addScript(path);
+  const disguised: string[] = [];
+
+  const scanScript = async (path: string, bytes: Uint8Array<ArrayBuffer>, scan?: FileScan) => {
+    coverage.scripts++;
+    if (bytes.length > MAX_SCRIPT) {
+      coverage.skipped.push({ path, reason: "Script is over 24 MB" });
+      unread.push({ path, excerpt: "Over 24 MB" });
+      return;
+    }
+    const code = decoder.decode(bytes);
+    scan ??= scanCode(code);
+    if (!SCRIPT.test(path) && !SOURCE.test(path)) disguised.push(path);
+    if (scan.parsed) coverage.parsed++;
+    else coverage.textOnly.push(path);
+    const evidence = evidenceFrom(path, code);
+    mergeScan(hits, path, scan, asksFor, evidence);
+    for (const n of scan.names) names.add(n);
+    const listed = new Set(scan.urls.map((u) => u.host)).size >= LIST_SIZE && !NETWORK_NAMES.some((n) => scan.names.has(n));
+    if (listed) coverage.addressLists.push(path);
+    noteUrls(path, scan.urls, evidence, listed);
+    libraries.push(...(await findLibraries(path, bytes, code)));
+  };
+  const scanPage = (path: string, bytes: Uint8Array<ArrayBuffer>) => {
+    const html = decoder.decode(bytes);
+    const page = scanHtml(html, path);
+    const evidence = evidenceFrom(path, html);
+    facts.remoteHtmlScripts.push(...page.remoteScripts.map((s) => evidence(s.offset)));
+    if (XML.test(path) && /<(?:[\w-]+:)?script\b|<!ENTITY\b/i.test(html)) xmlScripts.push(evidence(html.search(/<(?:[\w-]+:)?script\b|<!ENTITY\b/i)));
+    for (const src of page.localScripts) addScript(src, path);
+    const found = [...page.urls];
+    for (const { code, offset } of page.inline) {
+      const scan = scanCode(code);
+      for (const h of scan.hits) h.offset += offset;
+      mergeScan(hits, path, scan, asksFor, evidence);
+      for (const n of scan.names) names.add(n);
+      found.push(...scan.urls.map((u) => ({ ...u, offset: u.offset + offset })));
+    }
+    noteUrls(path, found, evidence, false);
+  };
+
   let done = 0;
-  for (const { path, size } of files.entries) {
+  const maybeCode: string[] = [];
+  for (const { path, size } of [...files.entries].sort((a, b) => Number(PAGE.test(b.path)) - Number(PAGE.test(a.path)))) {
     let bytes: Uint8Array<ArrayBuffer>;
     try {
       bytes = await files.read(path);
@@ -184,30 +265,23 @@ export async function analyse(source: Source, options: { opened?: Opened; onProg
       continue;
     }
     fileRows.push({ path, size, sha256: toHex(await sha256(bytes)) });
-    if (SCRIPT.test(path)) {
-      coverage.scripts++;
-      if (size > MAX_SCRIPT) coverage.skipped.push({ path, reason: "Script is over 24 MB" });
-      else {
-        const code = decoder.decode(bytes);
-        const scan = scanCode(code);
-        if (scan.parsed) coverage.parsed++;
-        else coverage.textOnly.push(path);
-        const evidence = evidenceFrom(path, code);
-        mergeScan(hits, path, scan, evidence);
-        for (const n of scan.names) names.add(n);
-        const listed = new Set(scan.urls.map((u) => u.host)).size >= LIST_SIZE && !NETWORK_NAMES.some((n) => scan.names.has(n));
-        if (listed) coverage.addressLists.push(path);
-        noteUrls(path, scan.urls, evidence, listed);
-        libraries.push(...(await findLibraries(path, bytes, code)));
-      }
-    } else if (PAGE.test(path) && size < 4 * 1024 * 1024) {
-      const html = decoder.decode(bytes);
-      const scan = scanHtml(html);
-      const evidence = evidenceFrom(path, html);
-      facts.remoteHtmlScripts.push(...scan.remoteScripts.map((s) => evidence(s.offset)));
-      noteUrls(path, scan.urls, evidence, false);
+    if (SCRIPT.test(path) || scriptPaths.has(path)) await scanScript(path, bytes);
+    else if (PAGE.test(path)) {
+      if (size < 4 * 1024 * 1024) scanPage(path, bytes);
+      else coverage.skipped.push({ path, reason: "Page is over 4 MB" });
     } else if (ruleFiles.has(path) && size < 64 * 1024 * 1024) readNetworkRules(decoder.decode(bytes), path, facts);
+    else if (!DATA.test(path) && size < MAX_SCRIPT && !bytes.subarray(0, 4096).includes(0)) maybeCode.push(path);
     options.onProgress?.(++done, files.entries.length);
+  }
+  // Text files that turn out to be JavaScript. Being mentioned by name, as in executeScript({ files: ["x.dat"] }), marks
+  // them as disguised. The rest are still checked.
+  for (const path of maybeCode) {
+    const mentioned = names.has(path) || names.has(`/${path}`) || names.has(path.split("/").pop()!);
+    const bytes = await files.read(path);
+    const scan = scanIfCode(decoder.decode(bytes));
+    if (!scan) continue;
+    await scanScript(path, bytes, scan);
+    if (!mentioned && disguised.at(-1) === path) disguised.pop();
   }
 
   // Manifest facts
@@ -277,6 +351,12 @@ export async function analyse(source: Source, options: { opened?: Opened; onProg
       {
         hits,
         ...facts,
+        missing,
+        unread,
+        unparsed: coverage.textOnly,
+        xmlScripts,
+        listedFlags,
+        disguised,
         executables: fileRows.map((f) => f.path).filter((p) => EXECUTABLE.test(p)),
         oddities: files.oddities,
         flaggedUrls,
@@ -299,11 +379,11 @@ export async function analyse(source: Source, options: { opened?: Opened; onProg
     analysedAt: now.toISOString(),
     source: { name: source.name, kind: opened.kind, size: opened.size, sha256: opened.sha256 },
     identity: {
-      id: opened.id ?? (str(gecko.id) || null),
-      name: translate(str(manifest.name)) || source.name,
-      version: str(manifest.version) || "unknown",
-      description: translate(str(manifest.description)),
-      author: translate(author),
+      id: (opened.kind === "folder" || opened.kind === "zip" ? str(manifest.key) && (await idFromKey(str(manifest.key))) : null) || opened.id || (opened.kind === "crx" ? null : plain(str(gecko.id))) || null,
+      name: plain(translate(str(manifest.name))) || source.name,
+      version: plain(str(manifest.version), 60) || "unknown",
+      description: plain(translate(str(manifest.description)), 500),
+      author: plain(translate(author)),
       homepage: /^https?:\/\//i.test(homepage) ? homepage : null,
       manifestVersion,
       browser,

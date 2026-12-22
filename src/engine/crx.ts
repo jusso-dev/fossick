@@ -29,6 +29,8 @@ export interface CrxContainer {
   signedHeader: Bytes | null;
   /** ID the header claims, before any signature is checked. */
   claimedId: string | null;
+  /** CRX2 only. */
+  oldKey?: Bytes;
 }
 
 export class PackageError extends Error {}
@@ -74,7 +76,7 @@ export function parseCrx(b: Bytes): CrxContainer {
   if (version === 2) {
     const start = 16 + view.getUint32(8, true) + view.getUint32(12, true);
     if (start >= b.length) throw new PackageError("The CRX file is cut short.");
-    return { version, archive: b.subarray(start), proofs: [], signedHeader: null, claimedId: null };
+    return { version, archive: b.subarray(start), proofs: [], signedHeader: null, claimedId: null, oldKey: b.subarray(16, 16 + view.getUint32(8, true)) };
   }
   if (version !== 3) throw new PackageError(`CRX version ${version} is not supported.`);
 
@@ -133,7 +135,7 @@ async function verifyProof(proof: Proof, payload: Bytes): Promise<boolean> {
 export async function verifyCrx(crx: CrxContainer): Promise<{ signature: Signature; id: string | null }> {
   if (crx.version === 2) {
     return {
-      id: null,
+      id: crx.oldKey ? idFromBytes(await sha256(crx.oldKey)) : null,
       signature: { status: "not-checked", summary: "Old CRX2 package. Current browsers refuse this format and Fossick does not check its signature." },
     };
   }

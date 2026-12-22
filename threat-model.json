@@ -1,0 +1,412 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedAt": "2026-12-22T00:00:00Z",
+  "scope": {
+    "repository": "jusso-dev/fossick",
+    "commit": "0.1.0",
+    "overlays": [
+      "overlays/languages/typescript.md",
+      "overlays/domains/cicd-supply-chain.md",
+      "overlays/frameworks/cloudflare-workers.md"
+    ]
+  },
+  "trustBoundaries": [
+    {
+      "id": "TB-1",
+      "name": "Package to analysis worker",
+      "description": "Untrusted extension files enter the engine. Nothing in them may run, stall the browser or misrepresent itself."
+    },
+    {
+      "id": "TB-2",
+      "name": "Analysis result to page",
+      "description": "Text from a package or a saved report is shown to the user and exported."
+    },
+    {
+      "id": "TB-3",
+      "name": "Internet to Worker API",
+      "description": "Anyone can call /api on the public hostname."
+    },
+    {
+      "id": "TB-4",
+      "name": "Worker to extension stores",
+      "description": "The Worker fetches from Google and Microsoft and relays the bytes."
+    },
+    {
+      "id": "TB-5",
+      "name": "Source and CI to production",
+      "description": "Dependencies, workflows and deploys decide what users run."
+    }
+  ],
+  "threats": [
+    {
+      "id": "TM-001",
+      "title": "Package shows reviewers different contents from what the browser installs",
+      "stride": "Tampering",
+      "stridePlus": [],
+      "trustBoundary": "TB-1",
+      "likelihood": "medium",
+      "impact": "critical",
+      "status": "mitigated",
+      "attackerControl": "The attacker builds the package. No access needed beyond getting someone to audit it.",
+      "prerequisites": "The attacker builds the package. No access needed beyond getting someone to audit it.",
+      "evidence": [
+        "src/engine/archive.ts",
+        "src/engine/code.ts",
+        "tests/hostile.test.ts"
+      ],
+      "chainedWith": [],
+      "mitigation": "Files with two ASCII names are refused. Mismatched names, sizes and checksums, duplicates and extra records are findings. JavaScript is checked as both script and module when they could differ, and HTML is read with a browser-grade parser. New differences between parsers remain possible, so report them as security issues."
+    },
+    {
+      "id": "TM-002",
+      "title": "Code kept out of sight of the scanner",
+      "stride": "Tampering",
+      "stridePlus": [],
+      "trustBoundary": "TB-1",
+      "likelihood": "high",
+      "impact": "high",
+      "status": "mitigated",
+      "attackerControl": "The attacker names a script like data, pads it, or uses syntax the parser rejects.",
+      "prerequisites": "The attacker names a script like data, pads it, or uses syntax the parser rejects.",
+      "evidence": [
+        "src/engine/analyse.ts",
+        "src/engine/rules.ts"
+      ],
+      "chainedWith": [],
+      "mitigation": "A file is code if the manifest, a page or a script loads it as code, whatever its name. Unread, unparsed, missing and misnamed scripts are findings with points, so a gap can't look like a clean result."
+    },
+    {
+      "id": "TM-003",
+      "title": "Looked-up package swapped on the way",
+      "stride": "Tampering",
+      "stridePlus": [
+        "Cloud/IAM & Edge"
+      ],
+      "trustBoundary": "TB-4",
+      "likelihood": "low",
+      "impact": "critical",
+      "status": "mitigated",
+      "attackerControl": "Someone who controls the Worker, or the plain HTTP hop to Microsoft's download servers.",
+      "prerequisites": "Someone who controls the Worker, or the plain HTTP hop to Microsoft's download servers.",
+      "evidence": [
+        "src/engine/crx.ts",
+        "src/app/App.tsx",
+        "worker/index.ts"
+      ],
+      "chainedWith": [],
+      "mitigation": "The browser verifies the CRX3 signatures itself and only accepts a lookup signed by the store that was asked, for the ID that was asked."
+    },
+    {
+      "id": "TM-004",
+      "title": "Forged or edited saved report",
+      "stride": "Spoofing",
+      "stridePlus": [],
+      "trustBoundary": "TB-2",
+      "likelihood": "medium",
+      "impact": "high",
+      "status": "mitigated",
+      "attackerControl": "Anyone who can send a JSON file to a reviewer.",
+      "prerequisites": "Anyone who can send a JSON file to a reviewer.",
+      "evidence": [
+        "src/engine/export.ts",
+        "src/app/ReportView.tsx"
+      ],
+      "chainedWith": [],
+      "mitigation": "Reports opened from a file carry a notice that scores and the signature result can be edited, and to analyse the package again. Reports are not signed, because a key inside a public page would prove nothing."
+    },
+    {
+      "id": "TM-005",
+      "title": "Extension passes itself off as another",
+      "stride": "Spoofing",
+      "stridePlus": [],
+      "trustBoundary": "TB-1",
+      "likelihood": "medium",
+      "impact": "medium",
+      "status": "mitigated",
+      "attackerControl": "The attacker chooses the name, folder and manifest.",
+      "prerequisites": "The attacker chooses the name, folder and manifest.",
+      "evidence": [
+        "src/engine/analyse.ts",
+        "src/engine/crx.ts",
+        "src/engine/export.ts"
+      ],
+      "chainedWith": [],
+      "mitigation": "Text-direction and invisible characters are stripped from names. CRX IDs come from the signing key. Unsigned packages say that nothing proves the ID. Similar-looking names are still possible, so check the ID."
+    },
+    {
+      "id": "TM-006",
+      "title": "Script from a package or saved report runs in the page",
+      "stride": "Elevation of Privilege",
+      "stridePlus": [],
+      "trustBoundary": "TB-2",
+      "likelihood": "low",
+      "impact": "high",
+      "status": "mitigated",
+      "attackerControl": "The attacker controls every string in a package or saved report.",
+      "prerequisites": "The attacker controls every string in a package or saved report.",
+      "evidence": [
+        "src/app/ui.tsx",
+        "src/engine/export.ts",
+        "public/_headers"
+      ],
+      "chainedWith": [],
+      "mitigation": "React renders all values as text, there is no raw HTML, links must be http or https, and the content security policy blocks inline script."
+    },
+    {
+      "id": "TM-007",
+      "title": "Files under review leave the browser",
+      "stride": "Information Disclosure",
+      "stridePlus": [],
+      "trustBoundary": "TB-1",
+      "likelihood": "low",
+      "impact": "high",
+      "status": "mitigated",
+      "attackerControl": "Needs a flaw in the engine or one of its parsers.",
+      "prerequisites": "Needs a flaw in the engine or one of its parsers.",
+      "evidence": [
+        "public/_headers",
+        "src/app/analysis.worker.ts",
+        "e2e/app.spec.ts"
+      ],
+      "chainedWith": [],
+      "mitigation": "The worker that reads files is served with a policy of default-src 'none', so it can't make any request. A browser test checks this from inside the worker."
+    },
+    {
+      "id": "TM-008",
+      "title": "Turnstile's script runs in the page after a lookup",
+      "stride": "Information Disclosure",
+      "stridePlus": [
+        "Supply Chain & CI/CD"
+      ],
+      "trustBoundary": "TB-2",
+      "likelihood": "low",
+      "impact": "medium",
+      "status": "accepted",
+      "attackerControl": "Needs Cloudflare's Turnstile script to be compromised.",
+      "prerequisites": "Needs Cloudflare's Turnstile script to be compromised.",
+      "evidence": [
+        "src/app/gate.ts",
+        "public/_headers"
+      ],
+      "chainedWith": [],
+      "mitigation": "Accepted. Cloudflare already serves the whole site, so this adds no new party. The script only loads on the first Chrome or Edge lookup, never for files. For the most sensitive packages, use a fresh tab and drop the file in."
+    },
+    {
+      "id": "TM-009",
+      "title": "Package freezes or crashes the browser",
+      "stride": "Denial of Service",
+      "stridePlus": [],
+      "trustBoundary": "TB-1",
+      "likelihood": "medium",
+      "impact": "medium",
+      "status": "mitigated",
+      "attackerControl": "The attacker builds a package that expands, nests or repeats.",
+      "prerequisites": "The attacker builds a package that expands, nests or repeats.",
+      "evidence": [
+        "src/engine/archive.ts",
+        "src/app/client.ts",
+        "src/app/analysis.worker.ts",
+        "src/app/Tabs.tsx"
+      ],
+      "chainedWith": [],
+      "mitigation": "Limits on files, sizes, manifest length and table rows. The worker is replaced after a minute without progress or five minutes in total. The source viewer receives a window of a large file, never all of it."
+    },
+    {
+      "id": "TM-010",
+      "title": "Worker used as an open proxy or to reach internal hosts",
+      "stride": "Information Disclosure",
+      "stridePlus": [
+        "Cloud/IAM & Edge"
+      ],
+      "trustBoundary": "TB-4",
+      "likelihood": "low",
+      "impact": "high",
+      "status": "mitigated",
+      "attackerControl": "Any caller controls the store name and ID. A store controls its redirects.",
+      "prerequisites": "Any caller controls the store name and ID. A store controls its redirects.",
+      "evidence": [
+        "worker/index.ts",
+        "tests/tools.test.ts"
+      ],
+      "chainedWith": [],
+      "mitigation": "The route only matches a known store and 32 letters from a to p. Every redirect hop is checked against that store's hosts, protocol and port. There are no CORS headers, and cross-site requests are refused."
+    },
+    {
+      "id": "TM-011",
+      "title": "Bot check skipped, or a pass stolen or replayed",
+      "stride": "Spoofing",
+      "stridePlus": [
+        "Cloud/IAM & Edge"
+      ],
+      "trustBoundary": "TB-3",
+      "likelihood": "medium",
+      "impact": "medium",
+      "status": "mitigated",
+      "attackerControl": "Any caller controls the token and the pass header.",
+      "prerequisites": "Any caller controls the token and the pass header.",
+      "evidence": [
+        "worker/gate.ts",
+        "tests/gate.test.ts"
+      ],
+      "chainedWith": [],
+      "mitigation": "The token must succeed with the right action and hostname, and any error is a refusal. Passes are HMAC-signed, last 15 minutes, and only work from the same network and hostname. They are held in memory, never in a cookie."
+    },
+    {
+      "id": "TM-012",
+      "title": "Flood uses up the account's Worker allowance or locks others out",
+      "stride": "Denial of Service",
+      "stridePlus": [
+        "Cloud/IAM & Edge"
+      ],
+      "trustBoundary": "TB-3",
+      "likelihood": "medium",
+      "impact": "medium",
+      "status": "open",
+      "attackerControl": "Any caller. No bot check is needed to make the Worker run and answer 401 or 429.",
+      "prerequisites": "Any caller. No bot check is needed to make the Worker run and answer 401 or 429.",
+      "evidence": [
+        "cloudflare.config.ts",
+        "worker/index.ts"
+      ],
+      "chainedWith": [],
+      "mitigation": "Limits per network, per neighbouring block and per Cloudflare location protect the stores and cap downloads. They run inside the Worker, so refused requests still count. Add a Cloudflare WAF rate limiting rule for /api/* on the custom domain, which stops them earlier. UNCLEAR: which Workers plan the production account uses."
+    },
+    {
+      "id": "TM-013",
+      "title": "Public Turnstile test keys used on a real site",
+      "stride": "Spoofing",
+      "stridePlus": [
+        "Cloud/IAM & Edge"
+      ],
+      "trustBoundary": "TB-3",
+      "likelihood": "low",
+      "impact": "medium",
+      "status": "mitigated",
+      "attackerControl": "A mistake when deploying, such as an unknown build mode.",
+      "prerequisites": "A mistake when deploying, such as an unknown build mode.",
+      "evidence": [
+        "cloudflare.config.ts",
+        "worker/gate.ts",
+        "tests/gate.test.ts"
+      ],
+      "chainedWith": [],
+      "mitigation": "The Worker refuses the test secret on any hostname other than localhost, so a wrong deploy fails closed."
+    },
+    {
+      "id": "TM-014",
+      "title": "Secrets leak through the repository, logs or errors",
+      "stride": "Information Disclosure",
+      "stridePlus": [
+        "Cloud/IAM & Edge"
+      ],
+      "trustBoundary": "TB-5",
+      "likelihood": "low",
+      "impact": "medium",
+      "status": "mitigated",
+      "attackerControl": "Read access to the public repository or to responses.",
+      "prerequisites": "Read access to the public repository or to responses.",
+      "evidence": [
+        "cloudflare.config.ts",
+        ".gitignore",
+        "worker/index.ts"
+      ],
+      "chainedWith": [],
+      "mitigation": "The only secret is stored as a Worker secret. Sitekeys are public by design. Errors are fixed sentences. GitHub secret scanning and push protection are on. Rotating the secret also ends every pass."
+    },
+    {
+      "id": "TM-015",
+      "title": "Malicious dependency or change reaches production",
+      "stride": "Tampering",
+      "stridePlus": [
+        "Supply Chain & CI/CD"
+      ],
+      "trustBoundary": "TB-5",
+      "likelihood": "low",
+      "impact": "critical",
+      "status": "open",
+      "attackerControl": "A compromised npm package, GitHub account or merged pull request.",
+      "prerequisites": "A compromised npm package, GitHub account or merged pull request.",
+      "evidence": [
+        ".github/workflows/ci.yml",
+        "pnpm-lock.yaml",
+        ".github/dependabot.yml"
+      ],
+      "chainedWith": [],
+      "mitigation": "Actions are pinned to commits, workflow tokens are read-only, CI has no secrets, installs use the lockfile, and updates wait seven days. Still open: the main branch has no protection rules, and deploys are run by hand without a check that CI passed."
+    },
+    {
+      "id": "TM-016",
+      "title": "Vulnerable library data is stale or poisoned",
+      "stride": "Tampering",
+      "stridePlus": [
+        "Supply Chain & CI/CD"
+      ],
+      "trustBoundary": "TB-5",
+      "likelihood": "medium",
+      "impact": "low",
+      "status": "accepted",
+      "attackerControl": "Whoever can change the RetireJS repository, or simply the passage of time.",
+      "prerequisites": "Whoever can change the RetireJS repository, or simply the passage of time.",
+      "evidence": [
+        "scripts/update-retire.ts",
+        "src/engine/libraries.ts"
+      ],
+      "chainedWith": [],
+      "mitigation": "Accepted. The data is a reviewed copy in the repository, refreshed by hand, and each report shows its date. A slow pattern would be stopped by the time limit."
+    },
+    {
+      "id": "TM-017",
+      "title": "No record of who looked up what",
+      "stride": "Repudiation",
+      "stridePlus": [],
+      "trustBoundary": "TB-3",
+      "likelihood": "medium",
+      "impact": "low",
+      "status": "accepted",
+      "attackerControl": "Any caller.",
+      "prerequisites": "Any caller.",
+      "evidence": [
+        "cloudflare.config.ts"
+      ],
+      "chainedWith": [],
+      "mitigation": "Accepted as the price of the privacy promise. Request logging is off. Cloudflare's totals by status code are still available. There are no accounts or stored data to dispute."
+    },
+    {
+      "id": "TM-018",
+      "title": "Exports attack the program that opens them",
+      "stride": "Tampering",
+      "stridePlus": [],
+      "trustBoundary": "TB-2",
+      "likelihood": "medium",
+      "impact": "medium",
+      "status": "mitigated",
+      "attackerControl": "The attacker controls names and other text in a package.",
+      "prerequisites": "The attacker controls names and other text in a package.",
+      "evidence": [
+        "src/engine/export.ts",
+        "tests/tools.test.ts"
+      ],
+      "chainedWith": [],
+      "mitigation": "CSV cells can't start a formula or a new column. Markdown is escaped. Policy files only accept real 32-letter IDs, so an ID of * can't block everything."
+    },
+    {
+      "id": "TM-019",
+      "title": "Behaviour that only appears at run time",
+      "stride": "Tampering",
+      "stridePlus": [],
+      "trustBoundary": "TB-1",
+      "likelihood": "high",
+      "impact": "high",
+      "status": "accepted",
+      "attackerControl": "The attacker decides behaviour on a server, builds strings while running, or uses WebAssembly.",
+      "prerequisites": "The attacker decides behaviour on a server, builds strings while running, or uses WebAssembly.",
+      "evidence": [
+        "src/app/Home.tsx",
+        "README.md",
+        "src/engine/rules.ts"
+      ],
+      "chainedWith": [],
+      "mitigation": "Accepted as a limit of reading code without running it. The page and README say so, no result is ever called safe, and the access score shows what a hidden payload could reach."
+    }
+  ]
+}

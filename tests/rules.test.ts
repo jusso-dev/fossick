@@ -164,7 +164,7 @@ describe("network", () => {
   test("filter lists and CSS selectors are shown but not scored", async () => {
     const hosts = Array.from({ length: 12 }, (_, i) => `"http://203.0.113.${i + 1}/x"`).join(",");
     const r = await run({}, { "list.js": `const list = [${hosts}]`, "sel.js": `const css = '[href^="http://198.51.100.4/"]'` });
-    expect(r.code.score).toBe(0);
+    expect(ids(r).filter((id) => id.startsWith("network"))).toEqual(["network-listed"]);
     expect(r.endpoints.every((e) => e.listed)).toBe(true);
     expect(r.coverage.addressLists).toEqual(["list.js"]);
   });

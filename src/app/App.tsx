@@ -14,6 +14,7 @@ import { formatBytes, LevelMark, plural } from "./ui";
 let counter = 0;
 const newKey = () => `item-${++counter}`;
 const STORE_NAME = { chrome: "Chrome Web Store", edge: "Edge Add-ons", firefox: "Firefox Add-ons" } as const;
+const SIGNER = { chrome: "Chrome Web Store", edge: "Microsoft Edge Add-ons" } as const;
 const MAX_LOOKUPS = 50;
 
 class Boundary extends Component<{ children: ReactNode; resetKey: string }, { failed: string | null }> {
@@ -38,6 +39,14 @@ function useTheme() {
 }
 
 export function App() {
+  return (
+    <Boundary resetKey="app">
+      <Main />
+    </Boundary>
+  );
+}
+
+function Main() {
   const [state, dispatch] = useReducer(reduce, { items: [], view: "home" });
   const [message, setMessage] = useState("");
   const [dragging, setDragging] = useState(false);
@@ -49,7 +58,12 @@ export function App() {
     update({ status: "analysing", progress: "Unpacking", source });
     try {
       const report = await analyseInWorker(item.key, source, (done, total) => update({ progress: `Checked ${done.toLocaleString("en-AU")} of ${plural(total, "file")}` }));
-      if (item.target && item.target.store !== "firefox" && report.identity.id !== item.target.id) throw new Error("The store sent back a different extension from the one requested.");
+      if (item.target && item.target.store !== "firefox") {
+        // Whoever carried the file here can't be trusted, so a lookup only counts if that store signed this extension.
+        const { status, signedBy } = report.signature;
+        if (report.identity.id !== item.target.id) throw new Error("The file that came back is for a different extension from the one requested.");
+        if (status !== "store" || signedBy !== SIGNER[item.target.store]) throw new Error(`The file that came back is not signed by the ${STORE_NAME[item.target.store]}, so it was not used. It may have been changed on the way.`);
+      }
       update({ status: "done", progress: "", report, label: report.identity.name });
     } catch (e) {
       update({ status: "failed", progress: (e as Error).message });
@@ -100,10 +114,14 @@ export function App() {
           dispatch({ type: "update", key, change: { status: "downloading", progress: `Asking ${STORE_NAME[target!.store]}` } });
           try {
             let last = 0;
-            const source = await fetchTarget(target!, (n) => {
-              if (Date.now() - last < 120) return;
-              last = Date.now();
-              dispatch({ type: "update", key, change: { progress: `Downloaded ${formatBytes(n)}` } });
+            const note = (progress: string) => dispatch({ type: "update", key, change: { progress } });
+            const source = await fetchTarget(target!, {
+              onNote: note,
+              onBytes: (n) => {
+                if (Date.now() - last < 120) return;
+                last = Date.now();
+                note(`Downloaded ${formatBytes(n)}`);
+              },
             });
             await run(item, source);
           } catch (e) {
@@ -278,6 +296,11 @@ export function App() {
           Fossick is open source under the MIT licence. Library data comes from <a href="https://github.com/RetireJS/retire.js">RetireJS</a>. It is an independent project, not connected with CRXcavator, Cisco or Duo.
         </p>
       </footer>
+      {/* Filled in by gate.ts, and only visible when Turnstile wants the visitor to do something. */}
+      <section id="bot-check" className="bot-check" aria-label="Bot check" inert>
+        <p>One quick check before Fossick contacts the store</p>
+        <div />
+      </section>
       {dragging && (
         <div className="drop-cover" aria-hidden="true">
           <p>Drop to analyse</p>

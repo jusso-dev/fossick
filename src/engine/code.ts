@@ -1,8 +1,11 @@
 /**
  * JavaScript scanning. Files are parsed with acorn and walked with an explicit stack, so deeply nested hostile code
- * can't overflow it. If a file won't parse, a smaller set of text checks runs instead and the report says so.
+ * can't overflow it. If a file won't parse, an error-tolerant parser and a set of text checks run instead, and the
+ * report says so.
  */
 import { parse, type Node } from "acorn";
+import { parse as parseLoose } from "acorn-loose";
+import { parse as parseHtml, type DefaultTreeAdapterMap } from "parse5";
 import { ANALYTICS_HOSTS, assessHost, isRealHost } from "./endpoints";
 
 export type RuleId =
@@ -14,6 +17,7 @@ export type RuleId =
   | "packer"
   | "hidden-url"
   | "escaped-strings"
+  | "text-direction"
   | "cookies-bulk"
   | "debugger-attach"
   | "proxy-set"
@@ -40,6 +44,11 @@ export interface CodeHit {
   length?: number;
   /** Replaces the source excerpt when the source itself should not be repeated. */
   note?: string;
+  /**
+   * Set when the call looks like chrome.<api>.<method> but the object it is called on is unknown, as in bundled code.
+   * It only counts if the extension asks for this permission.
+   */
+  onlyWith?: string;
 }
 
 export interface UrlHit {
@@ -58,6 +67,8 @@ export interface FileScan {
   urls: UrlHit[];
   /** Every property name and identifier used, for the "permission never referenced" check. */
   names: Set<string>;
+  /** Function calls seen, which tells code apart from text that happens to parse. */
+  calls: number;
 }
 
 type AnyNode = Node & Record<string, unknown>;
@@ -65,7 +76,20 @@ const isNode = (v: unknown): v is AnyNode => typeof v === "object" && v !== null
 
 const GLOBALS = new Set(["window", "self", "globalThis", "top", "parent"]);
 const NETWORK_CALLS = new Set(["fetch", "sendBeacon", "importScripts", "WebSocket", "EventSource", "axios", "Request"]);
-const URL_PATTERN = /\b(?:https?|wss?):\/\/[^\s"'`<>\\)\]}|,;]+/gi;
+const URL_PATTERN = /\b(?:https?|wss?):[\\/]+[^\s"'`<>\\)\]}|,;]+/gi;
+/** What a browser would contact for this text. Handles userinfo, backslashes, number-only IPs, other scripts and so on. */
+function parseAddress(text: string): { url: string; host: string } | null {
+  try {
+    const parsed = new URL(text.startsWith("//") ? `https:${text}` : text);
+    if (!/^(https?|wss?):$/.test(parsed.protocol)) return null;
+    const host = parsed.hostname.replace(/\.$/, "");
+    if (!isRealHost(host)) return null;
+    // Rebuilt from its parts so that later checks can't be fooled by how it was spelled.
+    return { host, url: `${parsed.protocol}//${host}${parsed.port ? `:${parsed.port}` : ""}${parsed.pathname}${parsed.search}`.slice(0, 300) };
+  } catch {
+    return null;
+  }
+}
 
 export const SECRET_PATTERNS: [RegExp, string][] = [
   [/-----BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY-----/, "Private key"],
@@ -142,6 +166,8 @@ const API_RULES: [RegExp, RuleId][] = [
   [/^WebAssembly\.(instantiate|instantiateStreaming|compile|compileStreaming)$/, "wasm"],
 ];
 
+const API_ENDINGS = new Set(["getAll", "attach", "sendCommand", "set", "addListener", "setEnabled", "uninstall", "search", "getVisits", "connectNative", "sendNativeMessage", "captureVisibleTab", "captureTab", "chooseDesktopMedia", "capture", "getMediaStreamId", "saveAsMHTML", "getDisplayMedia", "readText", "read", "updateDynamicRules", "updateSessionRules", "instantiate", "instantiateStreaming", "compile", "compileStreaming"]);
+
 function hiddenUrl(value: string): string | null {
   if (value.length < 16 || value.length > 4096 || !/^[A-Za-z0-9+/_-]+={0,2}$/.test(value)) return null;
   // Base64 of "http" and "ws" always starts one of these ways, which keeps ordinary identifiers out.
@@ -156,16 +182,15 @@ function hiddenUrl(value: string): string | null {
 
 function collectUrls(text: string, offset: number, called: boolean, urls: UrlHit[], length?: number) {
   for (const m of text.matchAll(URL_PATTERN)) {
-    const url = m[0].replace(/[.:]+$/, "");
-    const host = /^[a-z]+:\/\/(?:[^/?#@]*@)?([^/?#:]+|\[[^\]]+\])/i.exec(url)?.[1]?.toLowerCase();
-    if (host && isRealHost(host)) urls.push({ url: url.slice(0, 300), host, offset, ...(length ? { length } : {}), called, selector: /\[[\w-]+[\^*$~|]?=\\?["']?$/.test(text.slice(Math.max(0, m.index - 24), m.index)) });
+    const address = parseAddress(m[0].replace(/[.:]+$/, ""));
+    if (address) urls.push({ ...address, offset, ...(length ? { length } : {}), called, selector: /\[[\w-]+[\^*$~|]?=\\?["']?$/.test(text.slice(Math.max(0, m.index - 24), m.index)) });
   }
 }
 
 function checkString(value: string, node: AnyNode, scan: FileScan) {
   const at = { offset: node.start, length: node.end - node.start };
   if (value.length < 6) return;
-  if (value.includes("://")) collectUrls(value, at.offset, false, scan.urls, at.length);
+  if (/(?:https?|wss?):[\\/]/i.test(value)) collectUrls(value, at.offset, false, scan.urls, at.length);
   const hidden = hiddenUrl(value);
   if (hidden) {
     scan.hits.push({ rule: "hidden-url", ...at, note: `Decodes to ${hidden.slice(0, 200)}` });
@@ -176,7 +201,12 @@ function checkString(value: string, node: AnyNode, scan: FileScan) {
   for (const [pattern, label] of SECRET_PATTERNS) if (pattern.test(value)) scan.hits.push({ rule: "secret", ...at, note: `${label} (value hidden)` });
 }
 
+/** Characters that reorder text on screen without changing what it means to a computer. */
+export const DIRECTION = /[\u202A-\u202E\u2066-\u2069]/;
+
 function textChecks(code: string, scan: FileScan) {
+  const turned = DIRECTION.exec(code);
+  if (turned) scan.hits.push({ rule: "text-direction", offset: turned.index, length: 1 });
   const names = new Map<string, number>();
   for (const m of code.matchAll(/\b_0x[0-9a-f]{4,}\b/g)) if (!names.has(m[0])) names.set(m[0], m.index);
   if (names.size >= 12) scan.hits.push({ rule: "obfuscator", offset: [...names.values()][0]! });
@@ -206,30 +236,72 @@ function fallback(code: string, scan: FileScan) {
   for (const m of code.matchAll(/[A-Za-z_$][\w$]*/g)) scan.names.add(m[0]);
 }
 
-function parseAny(code: string): AnyNode | null {
-  for (const sourceType of ["module", "script"] as const) {
+const ACORN = { ecmaVersion: "latest", allowHashBang: true, allowReturnOutsideFunction: true } as const;
+
+/**
+ * The same text can mean different things as a module and as a classic script, because of <!-- comments and the word
+ * "await". Which one a browser uses isn't always knowable here, so when both readings are possible, both are checked.
+ */
+function readings(code: string): AnyNode[] {
+  const trees: AnyNode[] = [];
+  for (const sourceType of ["script", "module"] as const) {
+    if (trees.length && !/<!--|-->|\bawait\b/.test(code)) break;
     try {
-      return parse(code, { ecmaVersion: "latest", sourceType, allowHashBang: true, allowReturnOutsideFunction: true }) as unknown as AnyNode;
+      trees.push(parse(code, { ...ACORN, sourceType }) as unknown as AnyNode);
     } catch {
       continue;
     }
   }
-  return null;
+  return trees;
 }
 
-export function scanCode(code: string): FileScan {
-  const scan: FileScan = { parsed: false, hits: [], urls: [], names: new Set() };
-  textChecks(code, scan);
-  const tree = parseAny(code);
-  if (!tree) {
-    fallback(code, scan);
-    return scan;
-  }
-  scan.parsed = true;
+/** The error-tolerant parser is slow, so it is kept for files a person could plausibly have written. */
+const MAX_LOOSE = 1_000_000;
 
+/** For files that may not be code at all: null unless they parse cleanly and do something. */
+export function scanIfCode(text: string): FileScan | null {
+  const trees = readings(text);
+  if (!trees.length) return null;
+  const scan = scanCode(text, trees);
+  return scan.calls ? scan : null;
+}
+
+export function scanCode(code: string, trees = readings(code)): FileScan {
+  const scan: FileScan = { parsed: false, hits: [], urls: [], names: new Set(), calls: 0 };
+  textChecks(code, scan);
+  scan.parsed = trees.length > 0;
+  if (!scan.parsed) {
+    fallback(code, scan);
+    if (code.length <= MAX_LOOSE) {
+      try {
+        trees.push(parseLoose(code, ACORN) as unknown as AnyNode);
+      } catch {
+        // The text checks above are all there is.
+      }
+    }
+  }
+  for (const tree of trees) scanTree(tree, code, scan);
+  if (trees.length > 1 || !scan.parsed) {
+    const seen = new Set<string>();
+    scan.hits = scan.hits.filter((h) => {
+      const key = `${h.rule} ${h.offset}`;
+      return !seen.has(key) && seen.add(key);
+    });
+  }
+  return scan;
+}
+
+function scanTree(tree: AnyNode, code: string, scan: FileScan) {
   const hit = (rule: RuleId, node: AnyNode, note?: string) => scan.hits.push({ rule, offset: node.start, length: node.end - node.start, ...(note ? { note } : {}) });
   const scriptElements = new Set<string>();
-  const sources: { target: string; value: string | null; node: AnyNode }[] = [];
+  const sources: { target: string; value: unknown; node: AnyNode }[] = [];
+  /** Short names given to browser APIs and to fixed strings. A name given two meanings is not trusted for either. */
+  const aliases = new Map<string, string[] | null>();
+  const constants = new Map<string, string | null>();
+  const apiCalls: { path: string[]; node: AnyNode }[] = [];
+  const alias = (name: unknown, path: string[]) => {
+    if (typeof name === "string") aliases.set(name, aliases.has(name) && aliases.get(name)?.join(".") !== path.join(".") ? null : path);
+  };
   const seenStrings = new Set<unknown>();
   const stack: AnyNode[] = [tree];
 
@@ -241,7 +313,7 @@ export function scanCode(code: string): FileScan {
         break;
       case "Literal":
         if (typeof node.value === "string") {
-          if (node.value.length < 64) scan.names.add(node.value);
+          if (node.value.length < 160) scan.names.add(node.value);
           if (!seenStrings.has(node)) checkString(node.value, node, scan);
         }
         break;
@@ -259,7 +331,7 @@ export function scanCode(code: string): FileScan {
         break;
       case "ImportExpression": {
         const source = fold(node.source);
-        if (source && /^https?:/i.test(source)) hit("remote-script", node);
+        if (source && parseAddress(source)) hit("remote-script", node);
         break;
       }
       case "VariableDeclarator":
@@ -267,12 +339,22 @@ export function scanCode(code: string): FileScan {
         const target = node.type === "VariableDeclarator" ? node.id : node.left;
         const value = node.type === "VariableDeclarator" ? node.init : node.right;
         if (!isNode(target) || !isNode(value)) break;
-        if (target.type === "Identifier" && value.type === "CallExpression" && memberPath(value.callee).at(-1) === "createElement") {
-          if (fold((value.arguments as unknown[])[0])?.toLowerCase() === "script") scriptElements.add(target.name as string);
-        }
-        if (target.type === "MemberExpression" && !target.computed) {
-          const name = (target.property as AnyNode).name;
-          if (name === "src" && isNode(target.object) && target.object.type === "Identifier") sources.push({ target: target.object.name as string, value: fold(value), node });
+        const from = value.type === "Identifier" || value.type === "MemberExpression" ? memberPath(value) : [];
+        const fromApi = from[0] === "chrome";
+        if (target.type === "Identifier") {
+          const name = target.name as string;
+          if (fromApi || aliases.has(name)) alias(name, from);
+          const text = fold(value);
+          constants.set(name, constants.has(name) && constants.get(name) !== text ? null : text);
+          if (value.type === "CallExpression" && /^createElement(NS)?$/.test(memberPath(value.callee).at(-1) ?? "")) {
+            if ((value.arguments as unknown[]).some((x) => /^(?:\w+:)?script$/i.test(fold(x) ?? ""))) scriptElements.add(name);
+          }
+        } else if (target.type === "ObjectPattern" && fromApi) {
+          for (const p of target.properties as AnyNode[]) if (isNode(p.key) && isNode(p.value)) alias((p.value.type === "AssignmentPattern" ? (p.value.left as AnyNode) : p.value).name, [...from, String(p.key.name ?? p.key.value)]);
+        } else if (target.type === "MemberExpression") {
+          const path = memberPath(target);
+          const name = path.at(-1);
+          if (name === "src") sources.push({ target: path.length === 2 ? path[0]! : "", value, node });
           if ((name === "innerHTML" || name === "outerHTML") && !isConstant(value)) hit("html-sink", node);
         }
         break;
@@ -284,6 +366,7 @@ export function scanCode(code: string): FileScan {
         const last = path.at(-1)!;
         const args = node.arguments as AnyNode[];
         const first = fold(args[0]);
+        scan.calls++;
 
         if (name === "eval" && node.type === "CallExpression" && args.length) {
           if (first !== "this") hit("eval", node);
@@ -291,7 +374,7 @@ export function scanCode(code: string): FileScan {
           // Function("return this") is how older bundles find the global object. It runs nothing of interest.
           if (!/^\s*(return this;?)?\s*$/.test(fold(args.at(-1)) ?? "?")) hit("eval", node);
         } else if ((name === "setTimeout" || name === "setInterval") && first) hit("string-timer", node);
-        else if (name === "importScripts" && args.some((a) => /^https?:/i.test(fold(a) ?? ""))) hit("remote-script", node);
+        else if (last === "importScripts" && args.some((a) => parseAddress(fold(a) ?? ""))) hit("remote-script", node);
         else if (name === "chrome.tabs.executeScript") {
           const details = args.find((a) => a.type === "ObjectExpression");
           const code = (details?.properties as AnyNode[] | undefined)?.find((p) => isNode(p.key) && (p.key.name === "code" || p.key.value === "code"));
@@ -305,21 +388,15 @@ export function scanCode(code: string): FileScan {
           if (!isConstant(args.at(-1))) hit("html-sink", node);
         }
 
-        if (path[0] === "chrome" || path[0] === "navigator" || path[0] === "WebAssembly") {
-          for (const [pattern, rule] of API_RULES) if (pattern.test(name)) hit(rule, node);
-          if (name === "chrome.webRequest.onBeforeRequest.addListener" && isNode(args[2]) && args[2].type === "ArrayExpression") {
-            if ((args[2].elements as unknown[]).some((e) => fold(e) === "requestBody")) hit("request-body", node);
-          }
-        }
+        if (path.length <= 1 || API_ENDINGS.has(last)) apiCalls.push({ path, node });
+        if (last === "setAttribute" && first?.toLowerCase() === "src" && args[1]) sources.push({ target: path.length === 2 ? path[0]! : "", value: args[1], node });
 
         const networked = NETWORK_CALLS.has(last) || (last === "open" && args.length >= 2 && /^(get|post|put|patch|delete|head)$/i.test(first ?? ""));
-        if (networked) {
-          const target = args[last === "open" ? 1 : 0];
-          const url = fold(target);
-          if (url?.includes("://")) {
-            collectUrls(url, node.start, true, scan.urls, node.end - node.start);
-            if (target?.type === "Literal") seenStrings.add(target);
-          }
+        const target = networked ? args[last === "open" ? 1 : 0] : undefined;
+        const address = target && parseAddress(fold(target) ?? "");
+        if (address) {
+          scan.urls.push({ ...address, offset: node.start, length: node.end - node.start, called: true, selector: false });
+          if (target.type === "Literal") seenStrings.add(target);
         }
         break;
       }
@@ -333,20 +410,78 @@ export function scanCode(code: string): FileScan {
     }
   }
 
-  for (const { target, value, node } of sources) {
-    if (!value || !/^https?:\/\//i.test(value)) continue;
-    const host = /^https?:\/\/([^/?#:]+)/i.exec(value)?.[1]?.toLowerCase() ?? "";
-    if (scriptElements.has(target) || /\.m?js([?#]|$)/i.test(value)) hit("remote-script", node, assessHost(host).includes("analytics") || ANALYTICS_HOSTS.has(host) ? `Analytics script from ${host}` : undefined);
+  for (const { path: written, node } of apiCalls) {
+    const known = aliases.get(written[0]!);
+    const path = known ? [...known, ...written.slice(1)] : written;
+    const args = node.arguments as AnyNode[];
+    const check = (name: string, onlyWith?: string) => {
+      const add = (rule: RuleId) => scan.hits.push({ rule, offset: node.start, length: node.end - node.start, ...(onlyWith ? { onlyWith } : {}) });
+      for (const [pattern, rule] of API_RULES) if (pattern.test(name)) add(rule);
+      if (name === "chrome.webRequest.onBeforeRequest.addListener" && isNode(args[2]) && args[2].type === "ArrayExpression") {
+        if ((args[2].elements as unknown[]).some((e) => fold(e) === "requestBody")) add("request-body");
+      }
+    };
+    if (["chrome", "navigator", "WebAssembly"].includes(path[0]!)) check(path.join("."));
+    // Bundlers turn chrome.cookies.getAll into things like n.default.cookies.getAll.
+    else for (const size of [2, 3]) if (path.length > size) check(`chrome.${path.slice(-size).join(".")}`, path.at(-size));
   }
-  return scan;
+  for (const { target, value, node } of sources) {
+    const text = fold(value) ?? (isNode(value) && value.type === "Identifier" ? constants.get(value.name as string) : null);
+    const address = parseAddress(text ?? "");
+    if (!address || !/^http/.test(address.url)) continue;
+    const { host } = address;
+    if (scriptElements.has(target) || /\.m?js([?#]|$)/i.test(address.url)) hit("remote-script", node, assessHost(host).includes("analytics") || ANALYTICS_HOSTS.has(host) ? `Analytics script from ${host}` : undefined);
+  }
 }
 
-/** Remote scripts and frames in HTML pages. Extension pages are small, so a pattern match is enough. */
-export function scanHtml(html: string): { remoteScripts: { url: string; offset: number }[]; urls: UrlHit[] } {
-  const remoteScripts: { url: string; offset: number }[] = [];
-  const urls: UrlHit[] = [];
-  const text = html.replace(/<!--[\s\S]*?-->/g, (c) => " ".repeat(c.length));
-  for (const m of text.matchAll(/<script\b[^>]*?\bsrc\s*=\s*["']?((?:https?:)?\/\/[^"'\s>]+)/gi)) remoteScripts.push({ url: m[1]!, offset: m.index });
-  collectUrls(text, 0, false, urls);
-  return { remoteScripts, urls };
+export interface HtmlScan {
+  remoteScripts: { url: string; offset: number }[];
+  /** Script files inside the package that the page loads, whatever they are called. */
+  localScripts: string[];
+  inline: { code: string; offset: number }[];
+  urls: UrlHit[];
+}
+
+/** Reads a page with the same parsing rules browsers use, so nothing can hide in odd comments, quotes or entities. */
+export function scanHtml(html: string, path: string): HtmlScan {
+  const out: HtmlScan = { remoteScripts: [], localScripts: [], inline: [], urls: [] };
+  let base = new URL(encodeURI(path), "http://package/").href;
+  let based = false;
+  const scripts: { src: string; offset: number }[] = [];
+  type AnyHtml = DefaultTreeAdapterMap["node"];
+  const stack: AnyHtml[] = [parseHtml(html, { sourceCodeLocationInfo: true })];
+  while (stack.length) {
+    const node = stack.pop()!;
+    if ("content" in node) stack.push(node.content);
+    if ("childNodes" in node) for (let i = node.childNodes.length - 1; i >= 0; i--) stack.push(node.childNodes[i]!);
+    if (!("tagName" in node)) continue;
+    const offset = node.sourceCodeLocation?.startOffset ?? 0;
+    const get = (name: string) => node.attrs.find((a) => a.name === name)?.value;
+    for (const a of node.attrs) if (/(?:https?|wss?):[\\/]/i.test(a.value)) collectUrls(a.value, offset, false, out.urls);
+    if (node.tagName === "base" && !based && get("href")) {
+      based = true;
+      try {
+        base = new URL(get("href")!, base).href;
+      } catch {
+        // An unusable base is ignored, as browsers do.
+      }
+    }
+    if (node.tagName !== "script") continue;
+    const src = get("src") ?? get("href");
+    const type = get("type")?.trim().toLowerCase();
+    if (src !== undefined) scripts.push({ src, offset });
+    else if (!type || type === "module" || /(java|ecma)script/.test(type)) {
+      for (const child of node.childNodes) if (child.nodeName === "#text" && "value" in child && child.value.trim()) out.inline.push({ code: child.value, offset: child.sourceCodeLocation?.startOffset ?? offset });
+    }
+  }
+  for (const { src, offset } of scripts) {
+    try {
+      const url = new URL(src, base);
+      if (url.hostname === "package") out.localScripts.push(decodeURIComponent(url.pathname.slice(1)));
+      else if (/^https?:$/.test(url.protocol)) out.remoteScripts.push({ url: url.href, offset });
+    } catch {
+      out.localScripts.push(src);
+    }
+  }
+  return out;
 }

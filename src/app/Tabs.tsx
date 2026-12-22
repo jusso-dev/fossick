@@ -3,6 +3,10 @@ import type { Open } from "./Findings";
 import type { EndpointFlag, EndpointRow, HostScope, Report } from "../engine/types";
 import { CopyButton, formatBytes, OutLink, plural, SeverityTag } from "./ui";
 
+/** Enough for any real extension. Stops a crafted one from freezing the page. */
+const ROWS = 500;
+const Rest = ({ total }: { total: number }) => (total > ROWS ? <p className="help">Showing the first {ROWS} of {total.toLocaleString("en-AU")}. The saved report has them all.</p> : null);
+
 const SCOPE: Record<HostScope, string> = { all: "Every site", wide: "Whole domain ending", site: "Named site", local: "Local address", file: "Local files", invalid: "Not a valid pattern" };
 const FLAG: Record<EndpointFlag, string> = {
   "raw-ip": "Bare IP address",
@@ -32,7 +36,7 @@ export function PermissionsTab({ report: r }: { report: Report }) {
               </tr>
             </thead>
             <tbody>
-              {r.permissions.map((p) => (
+              {r.permissions.slice(0, ROWS).map((p) => (
                 <tr key={p.name}>
                   <th scope="row">
                     <code>{p.name}</code>
@@ -51,6 +55,7 @@ export function PermissionsTab({ report: r }: { report: Report }) {
       ) : (
         <p className="notice">This extension asks for no permissions.</p>
       )}
+      <Rest total={r.permissions.length} />
       <h3>Site access</h3>
       {r.hosts.length ? (
         <div className="scroll" tabIndex={0} role="region" aria-label="Site access table">
@@ -63,7 +68,7 @@ export function PermissionsTab({ report: r }: { report: Report }) {
               </tr>
             </thead>
             <tbody>
-              {r.hosts.map((h) => (
+              {r.hosts.slice(0, ROWS).map((h) => (
                 <tr key={h.from + h.pattern}>
                   <th scope="row">
                     <code>{h.pattern}</code>
@@ -81,6 +86,7 @@ export function PermissionsTab({ report: r }: { report: Report }) {
       ) : (
         <p className="notice">This extension asks for no standing access to sites.</p>
       )}
+      <Rest total={r.hosts.length} />
       <h3>Content security policy</h3>
       {r.csp.map((c) => (
         <div key={c.scope} className="csp">
@@ -149,18 +155,19 @@ export function NetworkTab({ report: r, onOpen }: { report: Report; onOpen: Open
   return (
     <>
       <p className="lede">Addresses written in the package's code. An address built while the extension runs, or sent by a server, won't appear here. Addresses are shown as text so you don't open one by accident.</p>
-      {main.length ? <Hosts rows={main} onOpen={onOpen} /> : <p className="notice">No outside addresses found in the code.</p>}
+      {main.length ? <Hosts rows={main.slice(0, ROWS)} onOpen={onOpen} /> : <p className="notice">No outside addresses found in the code.</p>}
+      <Rest total={main.length} />
       {reference.length > 0 && (
         <details className="more">
           <summary>{plural(reference.length, "reference link")}, such as documentation and XML namespaces</summary>
-          <Hosts rows={reference} onOpen={onOpen} />
+          <Hosts rows={reference.slice(0, ROWS)} onOpen={onOpen} />
         </details>
       )}
       {listed.length > 0 && (
         <details className="more">
           <summary>{plural(listed.length, "address", "addresses")} from filter lists and page selectors, not scored</summary>
-          <Hosts rows={listed.slice(0, 500)} onOpen={onOpen} />
-          {listed.length > 500 && <p className="help">Showing the first 500. The saved report has them all.</p>}
+          <Hosts rows={listed.slice(0, ROWS)} onOpen={onOpen} />
+          <Rest total={listed.length} />
         </details>
       )}
     </>
@@ -171,7 +178,7 @@ export function LibrariesTab({ report: r, onOpen }: { report: Report; onOpen: Op
   if (!r.libraries.length) return <p className="notice">No libraries were recognised. Bundled and minified code often hides them, so this doesn't mean there are none.</p>;
   return (
     <>
-      {r.libraries.map((l) => (
+      {r.libraries.slice(0, ROWS).map((l) => (
         <section key={`${l.path}${l.name}`} className="library">
           <h3>
             {l.name} {l.version}

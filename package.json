@@ -4,7 +4,7 @@
   "description": "Audit browser extensions in your browser. Permissions, code signals, vulnerable libraries and signature checks for Chrome, Edge and Firefox packages, with nothing uploaded.",
   "license": "MIT",
   "author": "Justin Middler",
-  "homepage": "https://github.com/jusso-dev/fossick",
+  "homepage": "https://fossick.middler.io",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/jusso-dev/fossick.git"
@@ -22,18 +22,21 @@
     "typecheck": "tsc",
     "lint": "eslint .",
     "test": "vitest run",
-    "test:e2e": "pnpm build && playwright test",
+    "test:e2e": "pnpm build:local && playwright test",
     "scan": "tsx scripts/scan.ts",
     "update:retire": "tsx scripts/update-retire.ts",
     "build:sample": "tsx scripts/build-sample.ts",
-    "deploy": "cf deploy"
+    "deploy": "cf deploy",
+    "build:local": "tsc && vite build --mode sandbox"
   },
   "dependencies": {
     "@fontsource-variable/archivo": "^5.3.1",
     "@fontsource-variable/atkinson-hyperlegible-mono": "^5.3.1",
     "@fontsource-variable/atkinson-hyperlegible-next": "^5.3.1",
     "acorn": "^8.19.2",
+    "acorn-loose": "^8.5.2",
     "fflate": "^0.8.4",
+    "parse5": "^8.1.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },

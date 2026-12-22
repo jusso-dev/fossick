@@ -16,11 +16,44 @@ export interface PackageFiles {
 
 interface ZipEntry {
   path: string;
+  storedName: string;
+  crc: number;
   size: number;
   compressed: number;
   method: number;
   encrypted: boolean;
   offset: number;
+}
+
+const CRC_TABLE = Uint32Array.from({ length: 256 }, (_, n) => {
+  let c = n;
+  for (let k = 0; k < 8; k++) c = c & 1 ? 0xedb88320 ^ (c >>> 1) : c >>> 1;
+  return c;
+});
+export function crc32(b: Uint8Array): number {
+  let c = 0xffffffff;
+  for (let i = 0; i < b.length; i++) c = CRC_TABLE[(c ^ b[i]!) & 0xff]! ^ (c >>> 8);
+  return (c ^ 0xffffffff) >>> 0;
+}
+
+/**
+ * ZIP field 0x7075 gives an entry a second name, and Chrome installs the file under that one. It exists for names that
+ * aren't plain ASCII. Two different ASCII names can only be there to show reviewers one file and run another.
+ */
+function installedName(name: string, raw: Uint8Array, extra: Uint8Array): string {
+  const view = new DataView(extra.buffer, extra.byteOffset, extra.byteLength);
+  for (let i = 0; i + 4 <= extra.length; ) {
+    const size = view.getUint16(i + 2, true);
+    if (view.getUint16(i, true) === 0x7075 && size > 5 && i + 4 + size <= extra.length) {
+      const other = new TextDecoder().decode(extra.subarray(i + 9, i + 4 + size));
+      if (other !== name && raw.every((b) => b < 0x80)) {
+        throw new PackageError(`This package gives one file two names, "${name}" and "${other}", so a browser would install something different from what reviewers see. Treat it as hostile.`);
+      }
+      return other;
+    }
+    i += 4 + size;
+  }
+  return name;
 }
 
 export const normalisePath = (p: string) => p.replace(/^\.?\/+/, "").replace(/[?#].*$/, "");
@@ -55,9 +88,13 @@ export function openZip(b: Bytes): PackageFiles {
   for (let n = 0; n < count; n++) {
     if (p + 46 > end || view.getUint32(p, true) !== 0x02014b50) throw new PackageError("The ZIP directory is damaged.");
     const nameLength = view.getUint16(p + 28, true);
-    const path = decoder.decode(b.subarray(p + 46, p + 46 + nameLength));
+    const rawName = b.subarray(p + 46, p + 46 + nameLength);
+    const storedName = decoder.decode(rawName);
+    const path = installedName(storedName, rawName, b.subarray(p + 46 + nameLength, p + 46 + nameLength + view.getUint16(p + 30, true)));
     const entry: ZipEntry = {
       path,
+      storedName,
+      crc: view.getUint32(p + 16, true),
       size: view.getUint32(p + 24, true),
       compressed: view.getUint32(p + 20, true),
       method: view.getUint16(p + 10, true),
@@ -73,6 +110,16 @@ export function openZip(b: Bytes): PackageFiles {
     index.set(path, entry);
   }
 
+  if (p !== end) oddities.push({ path: "(archive)", problem: "The file list holds more records than it says it does." });
+
+  // Contents that don't match the archive's own description may be shown differently here and in a browser.
+  const mismatched = new Set<string>();
+  const mismatch = (path: string, problem: string) => {
+    if (mismatched.has(path)) return;
+    mismatched.add(path);
+    oddities.push({ path, problem });
+  };
+
   return {
     entries: [...index.values()].map(({ path, size }) => ({ path, size })),
     oddities,
@@ -86,11 +133,13 @@ export function openZip(b: Bytes): PackageFiles {
       const o = entry.offset;
       if (o + 30 > b.length || view.getUint32(o, true) !== 0x04034b50) throw new PackageError("Damaged ZIP entry.");
       const from = o + 30 + view.getUint16(o + 26, true) + view.getUint16(o + 28, true);
+      if (decoder.decode(b.subarray(o + 30, o + 30 + view.getUint16(o + 26, true))) !== entry.storedName) mismatch(path, "The file is listed under one name and stored under another.");
       const data = b.subarray(from, from + entry.compressed);
-      if (entry.method === 0) return data;
-      if (entry.method !== 8) throw new PackageError(`Unsupported ZIP compression method ${entry.method}.`);
+      if (entry.method !== 0 && entry.method !== 8) throw new PackageError(`Unsupported ZIP compression method ${entry.method}.`);
       // The output buffer is fixed at the declared size, so a lying entry can't expand past the limit.
-      return inflateSync(data, { out: new Uint8Array(entry.size) }) as Bytes;
+      const contents = entry.method === 0 ? data : (inflateSync(data, { out: new Uint8Array(entry.size) }) as Bytes);
+      if (contents.length !== entry.size || crc32(contents) !== entry.crc) mismatch(path, "The contents don't match the archive's own size or checksum, so part of this file may be missing from this report.");
+      return contents;
     },
   };
 }

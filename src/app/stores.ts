@@ -1,11 +1,13 @@
 /** Fetches packages from the stores. Mozilla allows this straight from the page. Google and Microsoft go through /api. */
 import type { Source } from "../engine/analyse";
 import type { Target } from "../engine/lookup";
+import { storeFetch } from "./gate";
 import { obj, str } from "../engine/manifest";
 import type { StoreListing } from "../engine/types";
 
-async function download(url: string, onBytes: (n: number) => void): Promise<Blob> {
-  const response = await fetch(url, { credentials: "omit" });
+type Progress = { onBytes: (n: number) => void; onNote: (text: string) => void };
+
+async function download(response: Response, onBytes: (n: number) => void): Promise<Blob> {
   if (!response.ok) {
     const body = response.headers.get("Content-Type")?.includes("json") ? obj(await response.json()) : {};
     throw new Error(str(body.error) || `The download failed with HTTP ${response.status}.`);
@@ -31,7 +33,7 @@ async function fromFirefox(id: string, onBytes: (n: number) => void): Promise<So
   const file = obj(obj(addon.current_version).file);
   const url = str(file.url);
   if (!url.startsWith("https://addons.mozilla.org/")) throw new Error("Firefox Add-ons did not provide a download for this add-on.");
-  const blob = await download(url, onBytes);
+  const blob = await download(await fetch(url, { credentials: "omit" }), onBytes);
   const digest = new Uint8Array(await crypto.subtle.digest("SHA-256", await blob.arrayBuffer()));
   const hash = `sha256:${Array.from(digest, (b) => b.toString(16).padStart(2, "0")).join("")}`;
   if (str(file.hash) && str(file.hash) !== hash) throw new Error("The download does not match the checksum Mozilla published for it.");
@@ -48,11 +50,11 @@ async function fromFirefox(id: string, onBytes: (n: number) => void): Promise<So
   return { kind: "file", name: `${slug}.xpi`, blob, listing };
 }
 
-export async function fetchTarget({ store, id }: Target, onBytes: (n: number) => void): Promise<Source> {
+export async function fetchTarget({ store, id }: Target, { onBytes, onNote }: Progress): Promise<Source> {
   if (store === "firefox") return fromFirefox(id, onBytes);
-  const listing = fetch(`/api/listing/${store}/${id}`)
+  const listing = storeFetch(`/api/listing/${store}/${id}`, () => {})
     .then(async (r) => (r.ok ? ((await r.json()) as StoreListing) : null))
     .catch(() => null);
-  const blob = await download(`/api/package/${store}/${id}`, onBytes);
+  const blob = await download(await storeFetch(`/api/package/${store}/${id}`, onNote), onBytes);
   return { kind: "file", name: `${id}.crx`, blob, listing: await listing };
 }

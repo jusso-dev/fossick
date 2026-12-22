@@ -100,12 +100,20 @@ test("the page and its worker can only contact this site and Firefox Add-ons", a
   // The worker follows the policy sent with its own script, so it needs checking separately from the page.
   const worker = page.workers()[0]!;
   expect(await worker.evaluate(reach, "https://example.com/")).toBe("blocked");
-  expect(await worker.evaluate(reach, new URL("/favicon.svg", page.url()).href)).toBe("reached");
+  // It gets no network at all, not even this site.
+  expect(await worker.evaluate(reach, new URL("/favicon.svg", page.url()).href)).toBe("blocked");
+  expect(await page.evaluate(reach, new URL("/favicon.svg", page.url()).href)).toBe("reached");
+  // Auditing files must never load the bot check.
+  expect(await page.evaluate(() => performance.getEntriesByType("resource").filter((r) => r.name.includes("challenges.cloudflare.com")).length)).toBe(0);
 });
 
 test("the API refuses anything but a store and an ID", async ({ request }) => {
   expect((await request.get("/api/package/chrome/nope")).status()).toBe(404);
   expect((await request.get(`/api/package/chrome/${ID}`, { headers: { "Sec-Fetch-Site": "cross-site" } })).status()).toBe(403);
+  const ungated = await request.get(`/api/package/chrome/${ID}`);
+  expect(ungated.status()).toBe(401);
+  expect(await ungated.text()).toContain("sitekey");
+  expect((await request.post("/api/pass", { data: { token: "invented" }, headers: { "CF-Connecting-IP": "203.0.113.77" } })).status()).toBe(process.env.BASE_URL ? 403 : 200);
 });
 
 for (const scheme of ["light", "dark"] as const) {
@@ -134,9 +142,10 @@ for (const width of [320, 375, 768, 1280]) {
   });
 }
 
-// Needs the real stores, so it only runs when asked: LIVE=1 pnpm test:e2e
+// Needs the real stores, so it only runs when asked: LIVE=1 pnpm test:e2e. Local builds use Turnstile's test keys. A
+// deployed copy uses real ones, which are there to stop automated browsers like this one.
 test.describe("live stores", () => {
-  test.skip(!process.env.LIVE, "Set LIVE=1 to contact the real stores");
+  test.skip(!process.env.LIVE || !!process.env.BASE_URL, "Set LIVE=1 on a local build to contact the real stores");
   for (const [store, link, name] of [
     ["chrome", `https://chromewebstore.google.com/detail/ublock-origin-lite/${ID}`, "uBlock Origin Lite"],
     ["edge", "https://microsoftedge.microsoft.com/addons/detail/ublock-origin/odfafepnkmbhccpbejgmiehpchacaeak", "uBlock Origin"],

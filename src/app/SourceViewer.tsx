@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import type { Source } from "../engine/analyse";
 import type { Evidence } from "../engine/types";
-import { readFile } from "./client";
+import { readFile, type FileText } from "./client";
 import { CopyButton } from "./ui";
 
 const LINES = 300;
@@ -11,24 +11,29 @@ const WIDTH = 1600;
 export function SourceViewer({ itemKey, source, at, why, onClose }: { itemKey: string; source: Source; at: Evidence; why: string | undefined; onClose: () => void }) {
   const dialog = useRef<HTMLDialogElement>(null);
   const target = useRef<HTMLDivElement>(null);
-  const [file, setFile] = useState<{ text: string | null; message: string } | null>(null);
-  const [range, setRange] = useState<[number, number]>(() => [Math.max(0, (at.line ?? 1) - 1 - LINES / 2), (at.line ?? 1) - 1 + LINES / 2]);
+  const [file, setFile] = useState<FileText | null>(null);
+  const [range, setRange] = useState<[number, number]>([0, LINES]);
 
   useEffect(() => {
     let live = true;
     dialog.current?.showModal();
-    void readFile(itemKey, source, at.path).then((f) => {
-      if (live) setFile(f);
+    void readFile(itemKey, source, at.path, at.offset ?? 0).then((f) => {
+      if (!live) return;
+      const index = Math.max(0, (at.line ?? 1) - f.firstLine);
+      setRange([Math.max(0, index - LINES / 2), index + LINES / 2]);
+      setFile(f);
     });
     return () => {
       live = false;
     };
-  }, [itemKey, source, at.path]);
+  }, [itemKey, source, at.path, at.offset, at.line]);
   useEffect(() => {
     if (file?.text) target.current?.scrollIntoView({ block: "center" });
   }, [file]);
 
   const lines = useMemo(() => file?.text?.split("\n") ?? [], [file]);
+  // Shown one for one, so highlight positions still line up.
+  const show = (s: string) => s.replace(/[\0\u202A-\u202E\u2066-\u2069]/g, "\u25A1");
   const [from, to] = [range[0], Math.min(range[1], lines.length)];
   return (
     <dialog ref={dialog} className="viewer" onClose={onClose} onClick={(e) => e.target === dialog.current && dialog.current.close()} aria-label={`Source of ${at.path}`}>
@@ -45,7 +50,7 @@ export function SourceViewer({ itemKey, source, at, why, onClose }: { itemKey: s
             </p>
           )}
         </div>
-        {file?.text && <CopyButton text={file.text} label="Copy file" />}
+        {file?.text && <CopyButton text={file.text} label={file.clipped ? "Copy this part" : "Copy file"} />}
         <button type="button" className="button" onClick={() => dialog.current?.close()} autoFocus>
           Close
         </button>
@@ -54,6 +59,7 @@ export function SourceViewer({ itemKey, source, at, why, onClose }: { itemKey: s
         {!file && <p className="notice">Reading the file…</p>}
         {file && file.text === null && <p className="notice">{file.message}</p>}
         {file?.text === "" && <p className="notice">This file is empty.</p>}
+        {file?.clipped && <p className="notice">This file is very large, so only the part around this point is shown.</p>}
         {from > 0 && (
           <button type="button" className="button button-quiet" onClick={() => setRange([Math.max(0, from - LINES), to])}>
             Show earlier lines
@@ -62,11 +68,13 @@ export function SourceViewer({ itemKey, source, at, why, onClose }: { itemKey: s
         {file?.text && (
           <div className="lines">
             {lines.slice(from, to).map((line, i) => {
-              const n = from + i + 1;
+              const n = (file.firstLine ?? 1) + from + i;
               const hit = n === at.line;
-              const start = line.length > WIDTH ? Math.max(0, (hit ? (at.column ?? 1) - 1 : 0) - 300) : 0;
-              const text = line.slice(start, start + WIDTH);
-              const column = hit ? (at.column ?? 1) - 1 - start : 0;
+              // The first line shown may itself start part-way along.
+              const column0 = (at.column ?? 1) - 1 - (from + i === 0 ? file.firstColumn : 0);
+              const start = line.length > WIDTH ? Math.max(0, (hit ? column0 : 0) - 300) : 0;
+              const text = show(line.slice(start, start + WIDTH));
+              const column = hit ? Math.max(0, column0 - start) : 0;
               return (
                 <div key={n} ref={hit ? target : undefined} className={hit ? "line line-hit" : "line"}>
                   <span className="line-number">{n}</span>

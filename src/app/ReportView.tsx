@@ -98,6 +98,12 @@ export function ReportView({ item, others, dispatch }: { item: DoneItem; others:
         </div>
       </header>
 
+      {!item.source && (
+        <p className="notice" role="note">
+          Opened from a saved file. Anyone can edit a saved report, including its scores and signature result, so analyse the package again before you rely on it.
+        </p>
+      )}
+
       <div className="summary">
         <section className="verdict">
           <h2>

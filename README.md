@@ -4,7 +4,7 @@ Dig into a browser extension before you trust it.
 
 Fossick audits Chrome, Edge and Firefox extensions. Give it a store link, an ID, a package file or your whole Extensions folder, and it shows what each extension can reach, what its code does, and where to look closer. It fills the gap left when CRXcavator shut down.
 
-**Use it at [fossick.yuma-it.workers.dev](https://fossick.yuma-it.workers.dev)**, or run it yourself.
+**Use it at [fossick.middler.io](https://fossick.middler.io)**, or run it yourself.
 
 ![A Fossick report for a sample extension, showing access and code scores](docs/report.png)
 
@@ -26,9 +26,10 @@ Reports can be saved as JSON and opened again later, or saved as Markdown. A lis
 
 - The analysis runs in your browser. Files and folders you add are never uploaded.
 - Google and Microsoft don't let web pages read their store downloads. When you look up a Chrome or Edge ID, a small [Cloudflare Worker](worker/index.ts) fetches the package and store listing and passes them on. It sees the ID, keeps nothing and does no analysis.
-- The page checks the store's signature on whatever the Worker returns, and that the ID matches, so the Worker can't quietly swap the package.
+- The page only accepts a looked-up package if that store signed it and the ID matches, so nobody along the way, including the Worker, can swap it.
+- The first Chrome or Edge lookup runs a [Cloudflare Turnstile](https://www.cloudflare.com/products/turnstile/) bot check. That loads a script from `challenges.cloudflare.com`, and Cloudflare sees your IP address and browser signals. If you only audit files, or only look up Firefox add-ons, it never loads.
 - Firefox add-ons come straight from Mozilla.
-- There are no accounts, cookies or analytics. A content security policy limits the page to its own site and `addons.mozilla.org`.
+- There are no accounts, cookies or analytics. A content security policy limits the page to its own site, `addons.mozilla.org` and the Turnstile check. The code that reads your files runs in a separate worker with no network access at all.
 
 ## How scoring works
 
@@ -65,14 +66,20 @@ pnpm test:e2e                     # browser tests against the production build
 LIVE=1 pnpm test:e2e              # also contact the real stores
 
 pnpm update:retire                # refresh the vulnerable library data
-pnpm run deploy                   # deploy to your own Cloudflare account
 ```
+
+To deploy your own copy to Cloudflare Workers:
+
+1. Create a [Turnstile widget](https://dash.cloudflare.com/?to=/:account/turnstile) for your hostname.
+2. Put its sitekey and your domain under `production` in [cloudflare.config.ts](cloudflare.config.ts).
+3. Run `pnpm run deploy`.
+4. Store the widget's secret on the Worker as `TURNSTILE_SECRET`. Lookups stay closed until it is set.
 
 The engine in `src/engine` has no dependency on the page or on Cloudflare. It takes a package and returns a JSON report.
 
 ## Security
 
-Extensions are treated as hostile input. See [SECURITY.md](SECURITY.md) for how, and for how to report a problem.
+Extensions are treated as hostile input. See [SECURITY.md](SECURITY.md) for how, and for how to report a problem. [THREAT_MODEL.md](THREAT_MODEL.md) lists what could go wrong, what stops it, and what is still open.
 
 ## Licence
 

@@ -64,7 +64,7 @@ export function Home({ onText, onFiles, onSample }: { onText: (text: string, sto
               <option value="edge">Edge Add-ons store</option>
             </select>
           </p>
-          <p className="help">Chrome and Edge packages are fetched through Fossick's server, which receives the extension ID. Firefox packages come straight from Mozilla.</p>
+          <p className="help">Chrome and Edge packages are fetched through Fossick's server, which receives the extension ID, after a Cloudflare Turnstile bot check. Firefox packages come straight from Mozilla.</p>
           <button type="submit" className="button button-main">
             Analyse
           </button>

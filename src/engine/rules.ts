@@ -99,10 +99,13 @@ export function accessFindings(f: ManifestFacts): Finding[] {
   }
 
   // Permissions
+  // Grouped, so a manifest stuffed with invented names can't bury the real findings or stall the page.
+  const unknown = f.permissions.filter((p) => !p.known);
+  if (unknown.length) add("permission-unknown", "access", "permissions", "low", `Asks for ${plural(unknown.length, "permission")} Fossick does not know`, `Check the browser's documentation for ${list(unknown.map((p) => p.name))}.`, { evidence: unknown.slice(0, 8).flatMap((p) => at(`"${p.name}"`)), count: unknown.length });
   for (const p of f.permissions) {
-    if (p.severity === "info") continue;
+    if (p.severity === "info" || !p.known) continue;
     const unused = p.referenced === false ? " Nothing in the package's scripts mentions this API, so it may not be needed." : "";
-    add(`permission:${p.name}`, "access", "permissions", p.severity, p.known ? `${effect(p.summary)}${p.optional ? ", if you agree later" : ""}` : "Asks for a permission Fossick does not know",
+    add(`permission:${p.name}`, "access", "permissions", p.severity, `${effect(p.summary)}${p.optional ? ", if you agree later" : ""}`,
       `${p.summary}${p.optional ? " The browser asks before granting it." : ""}${unused}`,
       { evidence: at(`"${p.name}"`), points: p.optional ? POINTS[p.severity] / 2 : POINTS[p.severity], api: p.name });
   }
@@ -143,6 +146,10 @@ export function accessFindings(f: ManifestFacts): Finding[] {
     const open = pages.remote.some((r) => ["*", "http:", "https:", "data:", "blob:"].includes(r) || r.startsWith("http://"));
     add("csp-remote", "access", "policy", open ? "critical" : "high", "Allows scripts from outside the package", `The content security policy lets extension pages load scripts from ${list(pages.remote)}. That code can change at any time without a store update.`, { evidence: cspAt });
   }
+
+  const hasSandbox = strings(obj(manifest.sandbox).pages).length > 0;
+  const sandbox = hasSandbox && f.csp[1] ? scriptPolicy(f.csp[1]) : null;
+  if (sandbox?.remote.length) add("csp-sandbox", "access", "policy", "high", "Sandboxed pages can load scripts from outside the package", `Pages listed under "sandbox" may load scripts from ${list(sandbox.remote)}. They can't call browser APIs themselves, but they can pass messages to the rest of the extension.`, { evidence: at('"sandbox"') });
 
   // Surface
   const update = str(manifest.update_url) || str(obj(obj(manifest.browser_specific_settings ?? manifest.applications).gecko).update_url);
@@ -207,6 +214,7 @@ export const CODE_RULES: Record<RuleId, CodeRule> = {
   packer: { category: "obfuscation", severity: "high", title: "Code is packed and unpacked with eval", detail: "The real code is stored as compressed text and only appears when it runs." },
   "hidden-url": { category: "obfuscation", severity: "high", title: "Web address hidden in encoded text", detail: "An address is stored as base64, which keeps it out of a simple search. There is rarely a good reason to do this." },
   "escaped-strings": { category: "obfuscation", severity: "medium", title: "Readable text stored as escape codes", detail: "Plain text has been written as \\x escapes, which hides it from a simple search." },
+  "text-direction": { category: "obfuscation", severity: "low", title: "Hidden characters change how the code reads", detail: "Invisible text-direction characters can make code look different on screen from what runs. Text editors and language libraries include them for real reasons, so check where they appear." },
   "cookies-bulk": { category: "behaviour", severity: "medium", title: "Reads cookies in bulk", detail: "cookies.getAll can return every cookie the extension can reach, including session cookies. Check the filter it passes and where the result goes." },
   "debugger-attach": { category: "behaviour", severity: "high", title: "Attaches the debugger to tabs", detail: "The debugger protocol can read and change anything in a tab, including password fields and network responses." },
   "proxy-set": { category: "behaviour", severity: "medium", title: "Changes the browser's proxy", detail: "Traffic can be sent through a server chosen by the extension. Check which server and when." },
@@ -233,6 +241,17 @@ export interface CodeFacts {
   remoteHtmlScripts: Evidence[];
   headerRules: Evidence[];
   redirectRules: Evidence[];
+  /** Scripts the manifest or a page asks for that aren't in the package. */
+  missing: Evidence[];
+  /** Scripts that were too big to read, and ones that would not parse. */
+  unread: Evidence[];
+  unparsed: string[];
+  /** Pages in XML formats that contain script, which are only partly understood here. */
+  xmlScripts: Evidence[];
+  /** Flagged addresses that sit in what looks like a filter list. */
+  listedFlags: Map<string, Evidence>;
+  /** Scripts whose names say they are something else. */
+  disguised: string[];
   executables: string[];
   oddities: { path: string; problem: string }[];
   /** Flag, then host, then the first place it was seen. */
@@ -250,9 +269,17 @@ export function codeFindings(c: CodeFacts, m: ManifestFacts): Finding[] {
 
   if (c.signature.status === "invalid") add("signature", "code", "integrity", "critical", "Signature check failed", c.signature.summary);
   if (c.oddities.length) add("zip-odd", "code", "integrity", "high", "Package structure is unusual", "Normal build tools don't produce this. It can be used to show reviewers different files from the ones that run.", { evidence: c.oddities.map((o) => file(o.path, o.problem)) });
+  if (c.signature.status === "not-checked" && m.browser === "chromium") add("crx2", "code", "integrity", "medium", "Uses the old CRX2 format", "Browsers stopped accepting CRX2 packages years ago, and its signature is not checked here, so nothing proves who built it.");
+  if (c.unread.length) add("unread", "code", "integrity", "high", "Some code was too large to check", "Nothing in these files is covered by this report. Padding a script is a simple way to get past scanners.", { evidence: c.unread });
+  if (c.unparsed.length) add("unparsed", "code", "integrity", "medium", "Some code could not be fully understood", "These scripts have syntax the parser rejects, so they were only checked in part. Read them yourself.", { evidence: c.unparsed.map((p) => file(p, "Checked in part")) });
+  // Old page sources left in a package are common and harmless. A manifest pointing at nothing is not.
+  if (c.missing.length) add("missing", "code", "integrity", c.missing.some((e) => e.path === "manifest.json") ? "medium" : "info", "Refers to scripts that aren't in the package", "Either the package is incomplete, or something about it is being read differently here than in a browser.", { evidence: c.missing });
+  if (c.xmlScripts.length) add("xml-script", "code", "obfuscation", "medium", "An SVG or XML page contains script", "Opened as a page, these run code like any HTML page. Fossick only partly reads script in these formats, so check them yourself.", { evidence: c.xmlScripts });
+  if (c.disguised.length) add("disguised", "code", "obfuscation", "high", "Script stored under a misleading file name", `${list(c.disguised)} ${c.disguised.length === 1 ? "is" : "are"} loaded as code but not named like it, which keeps code out of sight of reviewers and scanners.`, { evidence: c.disguised.map((p) => file(p, "Loaded as a script")) });
   if (c.executables.length) add("executables", "code", "integrity", "high", "Contains programs that run outside the browser", `Found ${list(c.executables)}. An extension can't run these itself, so ask why they are included.`, { evidence: c.executables.map((p) => file(p, "Executable file")) });
 
   const evalAllowed = scriptPolicy(m.csp[0]!).unsafeEval;
+  const sandboxed = strings(obj(m.manifest.sandbox).pages).length > 0 && m.csp[1] ? scriptPolicy(m.csp[1]) : null;
   const wideScripts = new Set(m.contentScripts.filter((s) => isBroad(s.scope)).flatMap((s) => s.js));
   for (const [id, hit] of c.hits) {
     const rule = CODE_RULES[id];
@@ -260,6 +287,7 @@ export function codeFindings(c: CodeFacts, m: ManifestFacts): Finding[] {
     const inWideScript = [...hit.files].some((p) => wideScripts.has(p));
     if (id === "eval") {
       if (evalAllowed) severity = "high";
+      else if (sandboxed?.unsafeEval) detail += " This extension has sandboxed pages, where it is allowed.";
       else if (m.manifestVersion >= 3) {
         severity = "low";
         detail += " This extension's policy blocks it on its own pages, so these are probably unused library fallbacks.";
@@ -270,7 +298,7 @@ export function codeFindings(c: CodeFacts, m: ManifestFacts): Finding[] {
     add(id, "code", rule.category, severity, rule.title, detail, { evidence: hit.evidence, count: hit.count });
   }
   if (c.remoteHtmlScripts.length) {
-    const blocked = m.manifestVersion >= 3;
+    const blocked = m.manifestVersion >= 3 && !sandboxed?.remote.length;
     add("remote-html-script", "code", "remote-code", blocked ? "medium" : "critical", "A page in the package loads a script from another server", blocked ? "Manifest V3 blocks this on extension pages, so it should not run, but it does not belong in a reviewed package." : "The script can change at any time without a store update.", { evidence: c.remoteHtmlScripts });
   }
   if (c.headerRules.length) add("rules-headers", "code", "behaviour", "high", "Network rules remove website security headers", "Built-in rules strip headers such as Content-Security-Policy or X-Frame-Options, which weakens every matching site's own protection.", { evidence: c.headerRules });
@@ -291,6 +319,8 @@ export function codeFindings(c: CodeFacts, m: ManifestFacts): Finding[] {
     if (rows) add(`network-${flag}`, "code", "network", severity, title, `${detail} Found: ${list([...rows.keys()], 6)}.`, { evidence: [...rows.values()] });
   }
 
+  if (c.listedFlags.size) add("network-listed", "code", "network", "low", "Filter lists include bare IP, tunnel or paste addresses", `Normal in an ad blocker's lists of sites to block. In anything else, check that the code doesn't contact them. Found: ${list([...c.listedFlags.keys()], 6)}.`, { evidence: [...c.listedFlags.values()] });
+
   const vulnerable = new Map<string, LibraryRow>();
   for (const l of c.libraries) if (l.vulnerabilities.length && !vulnerable.has(`${l.name}@${l.version}`)) vulnerable.set(`${l.name}@${l.version}`, l);
   for (const [key, l] of vulnerable) {
@@ -307,8 +337,9 @@ export function codeFindings(c: CodeFacts, m: ManifestFacts): Finding[] {
   return out;
 }
 
-export function mergeScan(into: CodeFacts["hits"], path: string, scan: FileScan, evidence: (offset: number, note?: string, length?: number) => Evidence) {
+export function mergeScan(into: CodeFacts["hits"], path: string, scan: FileScan, asksFor: (permission: string) => boolean, evidence: (offset: number, note?: string, length?: number) => Evidence) {
   for (const h of scan.hits) {
+    if (h.onlyWith && !asksFor(h.onlyWith)) continue;
     let entry = into.get(h.rule);
     if (!entry) into.set(h.rule, (entry = { evidence: [], count: 0, files: new Set() }));
     entry.count++;

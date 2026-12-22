@@ -1,5 +1,5 @@
 import { useState, type Dispatch } from "react";
-import { isStoreId, toCsv, toPolicy, type Decision } from "../engine/export";
+import { isIncomplete, isStoreId, toCsv, toPolicy, type Decision } from "../engine/export";
 import { levelRank } from "../engine/score";
 import type { Report } from "../engine/types";
 import type { Action, Item } from "./state";
@@ -66,6 +66,7 @@ export function Fleet({ items, onOpen, dispatch }: { items: Item[]; onOpen: (key
                   </th>
                   <td>
                     <LevelTag level={i.report.level} />
+                    {isIncomplete(i.report) && <small>Incomplete check</small>}
                   </td>
                   <td className="number">{i.report.access.score}</td>
                   <td className="number">{i.report.code.score}</td>

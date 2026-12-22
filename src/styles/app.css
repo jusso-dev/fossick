@@ -283,6 +283,26 @@ input[type="search"] {
   font: 700 var(--text-2xl) var(--font-display);
 }
 
+.bot-check {
+  position: fixed;
+  right: var(--space-4);
+  bottom: var(--space-4);
+  z-index: 8;
+  display: grid;
+  gap: var(--space-3);
+  max-width: calc(100vw - 2 * var(--space-4));
+  padding: var(--space-4);
+  border: 1px solid var(--line-strong);
+  border-radius: 10px;
+  background: var(--surface);
+  font-weight: 600;
+}
+/* Turnstile has to be laid out to run, so this hides the box without display: none. */
+.bot-check[inert] {
+  opacity: 0;
+  pointer-events: none;
+}
+
 /* List of extensions */
 .rail {
   position: sticky;

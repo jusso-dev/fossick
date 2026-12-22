@@ -45,6 +45,7 @@ const decode = (b: Uint8Array) => new TextDecoder().decode(b);
 
 export async function readManifest(files: PackageFiles): Promise<{ manifest: JsonObject; text: string; translate: (s: string) => string }> {
   if (!files.has("manifest.json")) throw new PackageError("There is no manifest.json at the top of this package, so it is not a browser extension.");
+  if ((files.entries.find((e) => e.path === "manifest.json")?.size ?? 0) > 2 * 1024 * 1024) throw new PackageError("manifest.json is over 2 MB, which no real extension needs.");
   const text = decode(await files.read("manifest.json"));
   let manifest: Json;
   try {

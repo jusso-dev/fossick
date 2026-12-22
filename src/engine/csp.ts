@@ -1,6 +1,6 @@
 /** Content Security Policy reading for extension pages. */
 import type { CspRow } from "./types";
-import { isObject, str, type JsonObject } from "./manifest";
+import { isObject, obj, str, strings, type JsonObject } from "./manifest";
 
 export function parseCsp(raw: string): CspRow["directives"] {
   const seen = new Set<string>();
@@ -17,13 +17,15 @@ export function parseCsp(raw: string): CspRow["directives"] {
 }
 
 const DEFAULT = "script-src 'self'; object-src 'self'";
+/** What sandboxed pages get when the manifest says nothing. Much looser than ordinary pages. */
+const SANDBOX_DEFAULT = "sandbox allow-scripts allow-forms allow-popups allow-modals; script-src 'self' 'unsafe-inline' 'unsafe-eval'; child-src 'self'";
 
 export function readCsp(manifest: JsonObject): CspRow[] {
   const value = manifest.content_security_policy;
   const pages = typeof value === "string" ? value : isObject(value) ? str(value.extension_pages) : "";
   const sandbox = isObject(value) ? str(value.sandbox) : "";
   const rows: CspRow[] = [{ scope: "extension pages", raw: pages || DEFAULT, declared: pages !== "", directives: parseCsp(pages || DEFAULT) }];
-  if (sandbox) rows.push({ scope: "sandboxed pages", raw: sandbox, declared: true, directives: parseCsp(sandbox) });
+  if (sandbox || strings(obj(manifest.sandbox).pages).length) rows.push({ scope: "sandboxed pages", raw: sandbox || SANDBOX_DEFAULT, declared: sandbox !== "", directives: parseCsp(sandbox || SANDBOX_DEFAULT) });
   return rows;
 }
 

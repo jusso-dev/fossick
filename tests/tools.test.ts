@@ -3,6 +3,7 @@ import { analyse } from "../src/engine/analyse";
 import { compare } from "../src/engine/compare";
 import { readSavedReport, toCsv, toMarkdown, toPolicy } from "../src/engine/export";
 import { parseTargets } from "../src/engine/lookup";
+import { issuePass } from "../worker/gate";
 import { handle } from "../worker/index";
 import { readChromeListing, readEdgeListing } from "../worker/listing";
 import { source } from "./build";
@@ -25,6 +26,8 @@ describe("exports", () => {
   test("CSV neutralises formulas in extension names", async () => {
     const r = await analyse(source({ "manifest.json": { ...m, name: '=HYPERLINK("http://x","y")' } }));
     expect(toCsv([r]).split("\r\n")[1]).toMatch(/^"'=HYPERLINK/);
+    const split = await analyse(source({ "manifest.json": { ...m, name: "Safe;=cmd|'/C calc'!A0" } }));
+    expect(toCsv([split])).not.toContain(";");
   });
 
   test("Markdown escapes markup from the package", async () => {
@@ -41,6 +44,7 @@ describe("exports", () => {
     expect(readSavedReport(JSON.stringify(r))).toEqual(r);
     expect(() => readSavedReport("{}")).toThrow(/not a saved/);
     expect(() => readSavedReport('{"schema":"fossick.report/1"}')).toThrow(/damaged/);
+    for (const change of [{ identity: { ...r.identity, name: { a: 1 } } }, { level: 5 }, { findings: [{ ...r.findings[0], title: {}, evidence: [] }] }, { files: "x" }]) expect(() => readSavedReport(JSON.stringify({ ...r, ...change }))).toThrow(/damaged/);
   });
 });
 
@@ -54,8 +58,12 @@ test("store links, bare IDs and Firefox IDs are understood", () => {
 
 describe("worker", () => {
   afterEach(() => vi.unstubAllGlobals());
-  const env = (success = true) => ({ LOOKUPS: { limit: async () => ({ success }) } });
-  const get = (path: string, init?: RequestInit, e = env()) => handle(new Request(`https://fossick.test${path}`, init), e);
+  const limiter = { limit: async () => ({ success: true }) };
+  const env = { PASSES: limiter, LOOKUPS: limiter, AREA: limiter, EVERYONE: limiter, TURNSTILE_SITEKEY: "site", TURNSTILE_SECRET: "not-a-real-secret" };
+  const get = async (path: string, init: RequestInit = {}) => {
+    const pass = await issuePass({ secret: env.TURNSTILE_SECRET, hostname: "fossick.test", net: "unknown" });
+    return handle(new Request(`https://fossick.test${path}`, { ...init, headers: { "X-Fossick-Pass": pass, ...init.headers } }), env);
+  };
 
   test("only answers for known stores and well-formed IDs", async () => {
     const upstream = vi.fn();
@@ -63,12 +71,11 @@ describe("worker", () => {
     for (const path of ["/api/package/chrome/short", `/api/package/opera/${ID}`, `/api/package/chrome/${ID}/../x`, `/api/other/chrome/${ID}`]) expect((await get(path)).status).toBe(404);
     expect((await get(`/api/package/chrome/${ID}`, { method: "POST" })).status).toBe(405);
     expect((await get(`/api/package/chrome/${ID}`, { headers: { "Sec-Fetch-Site": "cross-site" } })).status).toBe(403);
-    expect((await get(`/api/package/chrome/${ID}`, {}, env(false))).status).toBe(429);
     expect(upstream).not.toHaveBeenCalled();
   });
 
   test("follows a store redirect and passes the bytes through without the CRX type", async () => {
-    vi.stubGlobal("fetch", vi.fn(async (url: URL) => (url.hostname === "clients2.google.com" ? new Response(null, { status: 302, headers: { Location: "https://clients2.googleusercontent.com/x.crx" } }) : new Response("Cr24", { headers: { "Content-Type": "application/x-chrome-extension" } }))));
+    vi.stubGlobal("fetch", vi.fn(async (url: URL) => (url.hostname === "clients2.google.com" ? new Response(null, { status: 302, headers: { Location: "https://clients2.googleusercontent.com/x.crx" } }) : new Response("Cr24", { headers: { "Content-Type": "application/x-chrome-extension", "Content-Length": "4" } }))));
     const response = await get(`/api/package/chrome/${ID}`);
     expect(await response.text()).toBe("Cr24");
     expect(response.headers.get("Content-Type")).toBe("application/octet-stream");

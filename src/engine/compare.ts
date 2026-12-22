@@ -25,7 +25,7 @@ export function compare(before: Report, after: Report): Comparison {
   const files = diff(before.files.map((f) => f.path), after.files.map((f) => f.path));
   const oldIds = new Set(before.findings.map((f) => f.id));
   const newIds = new Set(after.findings.map((f) => f.id));
-  const scored = (r: Report) => r.endpoints.filter((e) => !e.listed && !e.flags.includes("reference")).map((e) => e.host);
+  const scored = (r: Report) => r.endpoints.filter((e) => !e.flags.includes("reference") && (!e.listed || e.flags.some((f) => ["raw-ip", "tunnel", "paste", "webhook"].includes(f)))).map((e) => e.host);
   const bySeverity = (a: Finding, b: Finding) => rank(a.severity) - rank(b.severity);
   return {
     before: { name: before.identity.name, version: before.identity.version, analysedAt: before.analysedAt },
