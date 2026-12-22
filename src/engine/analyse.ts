@@ -5,11 +5,12 @@ import { idFromBytes, isCrx, PackageError, parseCrx, sha256, toHex, verifyCrx } 
 import { readCsp } from "./csp";
 import { assessUrl } from "./endpoints";
 import { classifyHost, looksLikeHost, widest } from "./hosts";
+import { knownFindings, lookAlikes } from "./known";
 import { findLibraries, LIBRARY_DATA_DATE } from "./libraries";
 import { isObject, obj, parseLooseJson, readIcon, readManifest, str, strings, type JsonObject } from "./manifest";
 import { apiNamesFor, lookupPermission } from "./permissions";
 import { overallLevel, rank, scoreAxis } from "./score";
-import { DIRECTION, scanCode, scanHtml, scanIfCode, type FileScan, type UrlHit } from "./code";
+import { DIRECTION, hiddenInImage, scanCode, scanHtml, scanIfCode, type FileScan, type UrlHit } from "./code";
 import type { Browser, ContentScriptRow, EndpointRow, Evidence, FileRow, HostRow, LibraryRow, PermissionRow, Report, Signature, StoreListing } from "./types";
 
 export const TOOL = "Fossick 0.1.0";
@@ -62,8 +63,11 @@ export async function openPackage(source: Source): Promise<Opened> {
 const SCRIPT = /\.(m?js|cjs|jsx)$/i;
 const PAGE = /\.(s?html?|xhtml?|xht|svg|xml|xslt?|xbl)$/i;
 const XML = /\.(xhtml?|xht|svg|xml|xslt?|xbl)$/i;
+/** A script element, or an entity that could expand into one. Drawing tools write harmless entities for namespaces. */
+const XML_SCRIPT = /<(?:[\w-]+:)?script\b|<!ENTITY\s+(?:%\s+)?[\w:.-]+\s+(?:"[^"]*(?:<|&lt;|&#)|'[^']*(?:<|&lt;|&#)|SYSTEM\b|PUBLIC\b)/i;
+const IMAGE = /\.(png|jpe?g)$/i;
 /** Source files that are code and say so. */
-const SOURCE = /\.(tsx?|es6?|es|coffee|flow|jsm)$/i;
+const SOURCE = /\.(tsx?|es6?|es|coffee|flow|jsm)$|\.m?js\.\w+$/i;
 /** Known not to be code, so a mention by name means nothing. */
 const DATA = /\.(json|css|map|md|png|jpe?g|gif|webp|ico|woff2?|ttf|otf|eot|wasm|mp[34]|ogg|wav|webm|pdf)$/i;
 const EXECUTABLE = /\.(exe|dll|msi|scr|bat|cmd|ps1|vbs|dmg|pkg|app|dylib|so|deb|rpm|apk|jar)$/i;
@@ -77,6 +81,7 @@ export const plain = (s: string, max = 200) => s.replace(/[\p{Cc}\u200B-\u200F\u
 
 /** Installed and unpacked extensions can carry the public key their ID is made from. */
 async function idFromKey(key: string): Promise<string | null> {
+  if (!key) return null;
   try {
     return idFromBytes(await sha256(Uint8Array.from(atob(key.replace(/\s+/g, "")), (c) => c.charCodeAt(0))));
   } catch {
@@ -133,7 +138,7 @@ function readContentScripts(manifest: JsonObject): ContentScriptRow[] {
 }
 
 /** Static declarativeNetRequest rules that weaken or redirect sites. */
-function readNetworkRules(text: string, path: string, facts: Pick<CodeFacts, "headerRules" | "redirectRules">) {
+function readNetworkRules(text: string, path: string, facts: Pick<CodeFacts, "headerRules" | "redirectRules" | "forgedRules">) {
   let rules: unknown;
   try {
     rules = parseLooseJson(text);
@@ -149,6 +154,10 @@ function readNetworkRules(text: string, path: string, facts: Pick<CodeFacts, "he
       if (/^(content-security-policy|x-frame-options|cross-origin-(opener|embedder|resource)-policy)$/.test(name) && obj(header).operation !== "append") {
         facts.headerRules.push({ path, excerpt: `${id}: ${str(obj(header).operation)} ${name}` });
       }
+    }
+    for (const header of Array.isArray(action.requestHeaders) ? action.requestHeaders : []) {
+      const name = str(obj(header).header).toLowerCase();
+      if (/^(origin|referer)$/.test(name) && obj(header).operation !== "append") facts.forgedRules.push({ path, excerpt: `${id}: ${str(obj(header).operation)} ${name}` });
     }
     const url = str(obj(action.redirect).url);
     if (/^https?:/i.test(url)) facts.redirectRules.push({ path, excerpt: `${id}: redirect to ${url.slice(0, 200)}` });
@@ -190,7 +199,8 @@ export async function analyse(source: Source, options: { opened?: Opened; onProg
   };
   const libraries: LibraryRow[] = [];
   const hits: CodeFacts["hits"] = new Map();
-  const facts = { headerRules: [] as Evidence[], redirectRules: [] as Evidence[], remoteHtmlScripts: [] as Evidence[] };
+  const images: CodeFacts["images"] = [];
+  const facts = { headerRules: [] as Evidence[], forgedRules: [] as Evidence[], redirectRules: [] as Evidence[], remoteHtmlScripts: [] as Evidence[] };
   const coverage: Report["coverage"] = { scripts: 0, parsed: 0, textOnly: [], addressLists: [], skipped: [], libraryDataFrom: LIBRARY_DATA_DATE };
   const ruleFiles = new Set(
     (Array.isArray(obj(manifest.declarative_net_request).rule_resources) ? (obj(manifest.declarative_net_request).rule_resources as unknown[]) : []).map((r) => normalisePath(str(obj(r).path))),
@@ -241,7 +251,7 @@ export async function analyse(source: Source, options: { opened?: Opened; onProg
     const page = scanHtml(html, path);
     const evidence = evidenceFrom(path, html);
     facts.remoteHtmlScripts.push(...page.remoteScripts.map((s) => evidence(s.offset)));
-    if (XML.test(path) && /<(?:[\w-]+:)?script\b|<!ENTITY\b/i.test(html)) xmlScripts.push(evidence(html.search(/<(?:[\w-]+:)?script\b|<!ENTITY\b/i)));
+    if (XML.test(path) && XML_SCRIPT.test(html)) xmlScripts.push(evidence(html.search(XML_SCRIPT)));
     for (const src of page.localScripts) addScript(src, path);
     const found = [...page.urls];
     for (const { code, offset } of page.inline) {
@@ -270,7 +280,10 @@ export async function analyse(source: Source, options: { opened?: Opened; onProg
       if (size < 4 * 1024 * 1024) scanPage(path, bytes);
       else coverage.skipped.push({ path, reason: "Page is over 4 MB" });
     } else if (ruleFiles.has(path) && size < 64 * 1024 * 1024) readNetworkRules(decoder.decode(bytes), path, facts);
-    else if (!DATA.test(path) && size < MAX_SCRIPT && !bytes.subarray(0, 4096).includes(0)) maybeCode.push(path);
+    else if (IMAGE.test(path)) {
+      const found = hiddenInImage(bytes);
+      if (found) images.push({ path, excerpt: found.text, likelyCode: found.likelyCode });
+    } else if (!DATA.test(path) && size < MAX_SCRIPT && !bytes.subarray(0, 4096).includes(0)) maybeCode.push(path);
     options.onProgress?.(++done, files.entries.length);
   }
   // Text files that turn out to be JavaScript. Being mentioned by name, as in executeScript({ files: ["x.dat"] }), marks
@@ -345,13 +358,17 @@ export async function analyse(source: Source, options: { opened?: Opened; onProg
   }
   const endpointRows = [...endpoints.values()].sort((a, b) => Number(a.listed) - Number(b.listed) || Number(a.flags.includes("reference")) - Number(b.flags.includes("reference")) || Number(b.called) - Number(a.called) || a.host.localeCompare(b.host));
 
+  const provenId = opened.id ?? (str(gecko.id) || null);
   const findings = [
+    ...knownFindings(opened.kind === "folder" || opened.kind === "zip" ? ((await idFromKey(str(manifest.key))) ?? provenId) : provenId, str(manifest.version), endpointRows),
     ...accessFindings(manifestFacts),
     ...codeFindings(
       {
         hits,
         ...facts,
         missing,
+        images,
+        lookAlikes: lookAlikes(manifest, translate(str(manifest.name)), endpointRows),
         unread,
         unparsed: coverage.textOnly,
         xmlScripts,

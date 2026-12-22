@@ -4,6 +4,7 @@
  * happens in the visitor's browser, which also checks the store's signature on what it received.
  *
  * Routes: POST /api/pass swaps a Turnstile token for a short-lived pass. GET /api/package and /api/listing need one.
+ * GET /api/popular serves the results of the daily check, which are public files made by a GitHub workflow.
  */
 import { area, checkPass, issuePass, network, PASS_SECONDS, solvedChallenge } from "./gate";
 import { readChromeListing, readEdgeListing } from "./listing";
@@ -20,6 +21,8 @@ export interface Env {
   AREA: Limiter;
   /** Lookups by everyone at one Cloudflare location, so a spread-out flood still has a ceiling. */
   EVERYONE: Limiter;
+  /** Folder the daily check publishes to. */
+  POPULAR_SOURCE: string;
   TURNSTILE_SITEKEY: string;
   TURNSTILE_SECRET: string;
 }
@@ -80,12 +83,29 @@ async function fetchFrom(url: string, hosts: RegExp): Promise<Response> {
   throw new Error("Too many redirects");
 }
 
+async function popular(id: string | undefined, env: Env): Promise<Response> {
+  try {
+    const response = await fetch(`${env.POPULAR_SOURCE}/${id ? `reports/${id}` : "index"}.json`, { cf: { cacheTtl: 900, cacheEverything: true }, signal: AbortSignal.timeout(15_000) } as RequestInit);
+    if (!response.ok || !response.body) return problem(404, "There are no results for this yet.");
+    return new Response(response.body, { headers: { ...HEADERS, "Content-Type": "application/json", "Cache-Control": "public, max-age=900" } });
+  } catch {
+    return problem(502, "The daily results could not be loaded. Try again shortly.");
+  }
+}
+
 export async function handle(request: Request, env: Env): Promise<Response> {
   const { pathname, hostname } = new URL(request.url);
   // Other websites have no business using this as their download proxy.
   const site = request.headers.get("Sec-Fetch-Site");
   if (site && site !== "same-origin") return problem(403, "This address only serves the Fossick app.");
   if (pathname === "/api/pass") return newPass(request, env, hostname);
+
+  const daily = /^\/api\/popular(?:\/([a-p]{32}))?$/.exec(pathname);
+  if (daily) {
+    if (request.method !== "GET") return problem(405, "Only GET is supported.", { Allow: "GET" });
+    if (!(await env.LOOKUPS.limit({ key: `popular ${network(request.headers.get("CF-Connecting-IP"))}` })).success) return slowDown();
+    return popular(daily[1], env);
+  }
 
   const route = /^\/api\/(package|listing)\/(chrome|edge)\/([a-p]{32})$/.exec(pathname);
   if (!route) return problem(404, "Not found.");

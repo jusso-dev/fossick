@@ -407,6 +407,47 @@
       ],
       "chainedWith": [],
       "mitigation": "Accepted as a limit of reading code without running it. The page and README say so, no result is ever called safe, and the access score shows what a hidden payload could reach."
+    },
+    {
+      "id": "TM-020",
+      "title": "Daily results are tampered with or wrong",
+      "stride": "Tampering",
+      "stridePlus": [
+        "Supply Chain & CI/CD"
+      ],
+      "trustBoundary": "TB-5",
+      "likelihood": "low",
+      "impact": "high",
+      "status": "mitigated",
+      "attackerControl": "Someone who can write to the popular-data branch, or a package that attacks the scanner while it runs.",
+      "prerequisites": "Someone who can write to the popular-data branch, or a package that attacks the scanner while it runs.",
+      "evidence": [
+        ".github/workflows/daily-check.yml",
+        "scripts/popular/check.ts",
+        "scripts/popular/scan-one.ts",
+        "src/engine/popular.ts"
+      ],
+      "chainedWith": [],
+      "mitigation": "Packages are read in a job with read-only access, each in its own process with a time limit and no inherited secrets. A second job that runs no project code publishes the files. Only packages signed by the store for the right ID are used, a run with many failures publishes nothing, and the page checks the shape of what it receives and offers a fresh analysis."
+    },
+    {
+      "id": "TM-021",
+      "title": "Innocent extension is labelled as an attack",
+      "stride": "Tampering",
+      "stridePlus": [],
+      "trustBoundary": "TB-5",
+      "likelihood": "low",
+      "impact": "high",
+      "status": "mitigated",
+      "attackerControl": "A mistake in the attack library, or a report that names bystanders.",
+      "prerequisites": "A mistake in the attack library, or a report that names bystanders.",
+      "evidence": [
+        "src/data/attacks.ts",
+        "src/engine/known.ts",
+        "tests/attacks.test.ts"
+      ],
+      "chainedWith": [],
+      "mitigation": "Every identifier was checked against its linked report, and innocent extensions named in those reports are tested to be absent. Hijacked products match only on the bad versions. Later versions get a note, not a warning. The home page says that a high level means more to review, not wrongdoing."
     }
   ]
 }

@@ -394,6 +394,12 @@ input[type="search"] {
 .mark-info {
   color: var(--info);
 }
+.mark-level {
+  color: var(--ink);
+}
+.mark-level .off {
+  opacity: 0.22;
+}
 .severity {
   display: inline-flex;
   align-items: center;
@@ -1168,6 +1174,14 @@ mark {
   .paths .button {
     padding-inline: 0;
   }
+  /* The order already says which has more users. */
+  .popular th:nth-child(3),
+  .popular td:nth-child(3) {
+    display: none;
+  }
+  .popular .scroll th[scope="row"] {
+    min-width: 150px;
+  }
   .finding summary {
     grid-template-columns: 16px minmax(0, 1fr) 1.2em;
     row-gap: 0;
@@ -1222,5 +1236,98 @@ mark {
   .tabs,
   .report-head .row {
     display: none;
+  }
+}
+
+/* Most used extensions */
+.popular {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  justify-items: start;
+  gap: var(--space-4);
+}
+.popular > p {
+  max-width: 76ch;
+}
+.popular > .scroll,
+.popular > .notice {
+  width: 100%;
+  max-width: none;
+}
+.popular-tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3) var(--space-6);
+}
+.popular-tools .search {
+  align-items: end;
+}
+.popular th[scope="row"] button {
+  font-weight: 650;
+}
+.popular .number:first-child {
+  width: 56px;
+}
+.daily {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+}
+
+/* Past attacks */
+.attacks {
+  display: grid;
+  gap: var(--space-6);
+}
+.attack {
+  display: grid;
+  grid-template-columns: 240px minmax(0, 1fr);
+  gap: var(--space-4) var(--space-6);
+  padding-top: var(--space-5);
+  border-top: 1px solid var(--line-strong);
+  scroll-margin-top: var(--space-4);
+}
+.attack header p {
+  margin-top: var(--space-1);
+  color: var(--ink-soft);
+}
+.attack > div {
+  display: grid;
+  gap: var(--space-3);
+  min-width: 0;
+}
+.attack > div > p {
+  max-width: 72ch;
+}
+.attack h3 {
+  font-size: var(--text-m);
+}
+.attack summary {
+  cursor: pointer;
+}
+.signs li {
+  position: relative;
+  padding-left: var(--space-4);
+}
+.signs li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.72em;
+  width: 7px;
+  height: 2px;
+  background: var(--ink-soft);
+}
+.hosts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1) var(--space-4);
+  margin-top: var(--space-3);
+}
+@media (max-width: 860px) {
+  .attack {
+    grid-template-columns: minmax(0, 1fr);
   }
 }

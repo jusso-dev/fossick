@@ -18,9 +18,20 @@ Fossick audits Chrome, Edge and Firefox extensions. Give it a store link, an ID,
 | Code | Every script is parsed, not just searched: remote code, `eval`, obfuscation, hidden addresses, bulk cookie reads, key listeners, disabling other extensions and more, each with a file and line |
 | Network | Outside addresses in the code, with webhooks, tunnels, bare IP addresses and session recorders flagged |
 | Libraries | Known vulnerabilities in bundled libraries, from [RetireJS](https://github.com/RetireJS/retire.js) |
+| Known attacks | A match against [ten documented attacks](src/data/attacks.ts), by ID, version and address |
 | Changes | A comparison of two versions, which is how most extension takeovers show up |
 
 Reports can be saved as JSON and opened again later, or saved as Markdown. A list of extensions can be saved as CSV, or as `ExtensionInstallAllowlist` and `ExtensionInstallBlocklist` policy for Chrome and Edge.
+
+## The most used extensions
+
+The home page lists the 100 most used Chrome extensions, checked every day by [a GitHub workflow](.github/workflows/daily-check.yml). It analyses each new version, and shows what an update added. The results are plain files on the [`popular-data`](https://github.com/jusso-dev/fossick/tree/popular-data) branch.
+
+The Chrome Web Store publishes user counts but no ranking. The list starts from [a set of candidates](scripts/popular/candidates.json) found by crawling the store's category pages and related links, plus widely deployed work and school extensions that the store rarely links to. It then ranks them by the store's own counts, which are rounded. An extension that nobody has added and the store never links to could be missing, so open an issue if you spot one.
+
+## Past attacks
+
+[Ten real cases](https://fossick.middler.io/#/attacks) show how extensions go bad: stolen accounts, quiet sales, and ones that were built to steal. Each has a harmless replica you can open to see what the technique looks like in a report. The [tests](tests/attacks.test.ts) use the same replicas to prove each technique is caught without knowing the attacker's name or address. The Trust Wallet case is the honest exception: it scores low, and only comparing versions reveals it.
 
 ## Privacy
 
@@ -38,7 +49,7 @@ There are two scores out of 100, because "could do harm" and "looks harmful" are
 - **Access** is what the extension could do, now or after a bad update.
 - **Code** is what the package contains that needs a closer look.
 
-Each finding adds points: critical 45, high 20, medium 8, low 2. Optional permissions count for half. The total becomes a score with `100 × (1 − e^(−points / 60))`, so each extra point moves it less. From 75 is very high, from 50 high, from 25 moderate. The overall level is the higher of the two, except that a critical finding in the code, such as a failed signature check, always makes it very high.
+Each finding adds points: critical 45, high 20, medium 8, low 2. Optional permissions count for half. The total becomes a score with `100 × (1 − e^(−points / 100))`, so each extra point moves it less. The 100 was chosen by scoring the 100 most used Chrome extensions, so that the bands tell them apart. From 75 is very high, from 50 high, from 25 moderate. The overall level is the higher of the two, with one exception. What the code was seen doing is never averaged away: a critical finding there, such as a failed signature check, always makes it very high, and a high one makes it at least moderate.
 
 The severities are this project's own judgement, not CRXcavator's formula, and scores are not comparable with old CRXcavator numbers. They live in [permissions.ts](src/engine/permissions.ts), [rules.ts](src/engine/rules.ts) and [score.ts](src/engine/score.ts). Pull requests that argue for a change are welcome.
 
@@ -66,6 +77,8 @@ pnpm test:e2e                     # browser tests against the production build
 LIVE=1 pnpm test:e2e              # also contact the real stores
 
 pnpm update:retire                # refresh the vulnerable library data
+pnpm popular:discover             # look for popular extensions to track
+pnpm popular:check data           # run the daily check into ./data
 ```
 
 To deploy your own copy to Cloudflare Workers:

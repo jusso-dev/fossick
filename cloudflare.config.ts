@@ -28,6 +28,7 @@ export default defineConfig(({ mode }) => {
         LOOKUPS: bindings.rateLimit({ namespace: "4107", simple: { limit: 40, period: 60 } }),
         AREA: bindings.rateLimit({ namespace: "4110", simple: { limit: 160, period: 60 } }),
         EVERYONE: bindings.rateLimit({ namespace: "4109", simple: { limit: 600, period: 60 } }),
+        POPULAR_SOURCE: bindings.text("https://raw.githubusercontent.com/jusso-dev/fossick/popular-data"),
         // Any other mode is local work and uses Cloudflare's public test keys, which the Worker refuses to honour on a
         // real hostname.
         TURNSTILE_SITEKEY: bindings.text(target?.sitekey ?? "1x00000000000000000000AA"),

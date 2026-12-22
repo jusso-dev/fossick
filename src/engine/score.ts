@@ -1,11 +1,12 @@
 /**
  * Scoring. Every finding carries raw points set by its severity. Points on each axis are added up, then put through
- * 100 * (1 - e^(-raw/60)), so each extra point moves the score less than the one before.
+ * 100 * (1 - e^(-raw/100)), so each extra point moves the score less than the one before. The 100 was set by scoring
+ * the 100 most used Chrome extensions, so that the bands separate real extensions instead of putting most in the top one.
  */
 import type { Axis, AxisScore, Category, Finding, Level, Severity } from "./types";
 
 export const POINTS: Record<Severity, number> = { critical: 45, high: 20, medium: 8, low: 2, info: 0 };
-export const CURVE = 60;
+export const CURVE = 100;
 export const LEVELS: { from: number; level: Level }[] = [
   { from: 75, level: "very high" },
   { from: 50, level: "high" },
@@ -47,7 +48,9 @@ function shares<T extends { points: number }>(parts: T[], score: number): (T & {
 }
 
 export function overallLevel(access: AxisScore, code: AxisScore, findings: Finding[]): Level {
-  // A failed signature or remote code is evidence, not just reach, so it is never averaged away.
-  if (findings.some((f) => f.axis === "code" && f.severity === "critical")) return "very high";
-  return levelRank(access.level) <= levelRank(code.level) ? access.level : code.level;
+  // What the code was seen doing is evidence, not just reach, so one serious finding is never averaged away.
+  const evidence = (severity: Severity) => findings.some((f) => f.axis === "code" && f.severity === severity);
+  if (evidence("critical")) return "very high";
+  const level = levelRank(access.level) <= levelRank(code.level) ? access.level : code.level;
+  return level === "low" && evidence("high") ? "moderate" : level;
 }

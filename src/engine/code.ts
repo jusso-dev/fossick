@@ -10,6 +10,7 @@ import { ANALYTICS_HOSTS, assessHost, isRealHost } from "./endpoints";
 
 export type RuleId =
   | "eval"
+  | "remote-eval"
   | "string-timer"
   | "remote-script"
   | "inject-code-string"
@@ -24,6 +25,8 @@ export type RuleId =
   | "manage-extensions"
   | "request-body"
   | "request-headers"
+  | "page-tracking"
+  | "forged-origin"
   | "history-read"
   | "native-message"
   | "screen-capture"
@@ -49,6 +52,8 @@ export interface CodeHit {
    * It only counts if the extension asks for this permission.
    */
   onlyWith?: string;
+  /** importScripts and import() of an outside address, which Manifest V3 refuses to run. */
+  blockedInV3?: boolean;
 }
 
 export interface UrlHit {
@@ -92,7 +97,8 @@ function parseAddress(text: string): { url: string; host: string } | null {
 }
 
 export const SECRET_PATTERNS: [RegExp, string][] = [
-  [/-----BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY-----/, "Private key"],
+  // Crypto libraries contain the header line by itself. A key has a body.
+  [/-----BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY-----(?:\\[nr]|\s)*[A-Za-z0-9+/]{40}/, "Private key"],
   [/\bAKIA[0-9A-Z]{16}\b/, "AWS access key ID"],
   [/\bgh[pousr]_[A-Za-z0-9]{36,}\b/, "GitHub token"],
   [/\bxox[abprs]-[A-Za-z0-9-]{20,}\b/, "Slack token"],
@@ -166,6 +172,10 @@ const API_RULES: [RegExp, RuleId][] = [
   [/^WebAssembly\.(instantiate|instantiateStreaming|compile|compileStreaming)$/, "wasm"],
 ];
 
+const DOWNLOADS = /\bfetch\s*\(|XMLHttpRequest|\baxios\b|\bresponseText\b/;
+const SENDS = /\bfetch\s*\(|sendBeacon|XMLHttpRequest|\baxios\b|WebSocket/;
+const VISITS = /(?:^|\.)(?:tabs\.(?:onUpdated|onActivated)|webNavigation\.on(?:Completed|Committed|BeforeNavigate|HistoryStateUpdated|DOMContentLoaded)|history\.onVisited)\.addListener$/;
+
 const API_ENDINGS = new Set(["getAll", "attach", "sendCommand", "set", "addListener", "setEnabled", "uninstall", "search", "getVisits", "connectNative", "sendNativeMessage", "captureVisibleTab", "captureTab", "chooseDesktopMedia", "capture", "getMediaStreamId", "saveAsMHTML", "getDisplayMedia", "readText", "read", "updateDynamicRules", "updateSessionRules", "instantiate", "instantiateStreaming", "compile", "compileStreaming"]);
 
 function hiddenUrl(value: string): string | null {
@@ -210,8 +220,6 @@ function textChecks(code: string, scan: FileScan) {
   const names = new Map<string, number>();
   for (const m of code.matchAll(/\b_0x[0-9a-f]{4,}\b/g)) if (!names.has(m[0])) names.set(m[0], m.index);
   if (names.size >= 12) scan.hits.push({ rule: "obfuscator", offset: [...names.values()][0]! });
-  const packed = /eval\(function\(p,a,c,k,e,[dr]\)/.exec(code);
-  if (packed) scan.hits.push({ rule: "packer", offset: packed.index });
   // Long runs of \x68\x74 style escapes. Character tables in parsers use \u ranges, so those are left alone.
   const escaped = /(?:\\x[0-9a-fA-F]{2}){24,}/.exec(code);
   if (escaped) {
@@ -224,6 +232,7 @@ function fallback(code: string, scan: FileScan) {
   const simple: [RegExp, RuleId][] = [
     [/\beval\s*\((?!\s*["']this["']\s*\))/g, "eval"],
     [/\bnew\s+Function\s*\(/g, "eval"],
+    [/\beval\(function\(p,a,c,k,e,[dr]\)/g, "packer"],
     [/\bimportScripts\s*\(\s*["'`]https?:/g, "remote-script"],
     [/\b(?:chrome|browser)\.cookies\.getAll\b/g, "cookies-bulk"],
     [/\b(?:chrome|browser)\.debugger\.attach\b/g, "debugger-attach"],
@@ -293,12 +302,21 @@ export function scanCode(code: string, trees = readings(code)): FileScan {
 
 function scanTree(tree: AnyNode, code: string, scan: FileScan) {
   const hit = (rule: RuleId, node: AnyNode, note?: string) => scan.hits.push({ rule, offset: node.start, length: node.end - node.start, ...(note ? { note } : {}) });
-  const scriptElements = new Set<string>();
+  /** Where each name was given a script element. Bundles reuse short names, so only nearby uses count. */
+  const scriptElements = new Map<string, number[]>();
   const sources: { target: string; value: unknown; node: AnyNode }[] = [];
   /** Short names given to browser APIs and to fixed strings. A name given two meanings is not trusted for either. */
   const aliases = new Map<string, string[] | null>();
   const constants = new Map<string, string | null>();
   const apiCalls: { path: string[]; node: AnyNode }[] = [];
+  const functions = new Map<string, AnyNode[]>();
+  const define = (name: string, node: AnyNode) => functions.set(name, [...(functions.get(name) ?? []), node]);
+  /** The closest function with this name. Bundles reuse short names, so a distant match means nothing. */
+  const nearest = (name: string, at: number) =>
+    (functions.get(name) ?? []).filter((f) => name.length > 3 || Math.abs(f.start - at) < 3000).sort((a, b) => Math.abs(a.start - at) - Math.abs(b.start - at))[0];
+  /** Functions and statements, to see whether a download and an eval sit together. */
+  const blocks: AnyNode[] = [];
+  const runsText: AnyNode[] = [];
   const alias = (name: unknown, path: string[]) => {
     if (typeof name === "string") aliases.set(name, aliases.has(name) && aliases.get(name)?.join(".") !== path.join(".") ? null : path);
   };
@@ -329,9 +347,23 @@ function scanTree(tree: AnyNode, code: string, scan: FileScan) {
           if (whole && whole.length < 500 && /^(https?|wss?):\/\//.test(whole)) collectUrls(whole, node.start, false, scan.urls, node.end - node.start);
         }
         break;
+      case "ExpressionStatement":
+      case "ArrowFunctionExpression":
+      case "FunctionExpression":
+        blocks.push(node);
+        break;
+      case "FunctionDeclaration":
+        blocks.push(node);
+        if (isNode(node.id)) define(node.id.name as string, node);
+        break;
+      case "ObjectExpression": {
+        const get = (key: string) => (node.properties as AnyNode[]).find((p) => isNode(p.key) && (p.key.name ?? p.key.value) === key)?.value;
+        if (/^(origin|referer)$/i.test(fold(get("header")) ?? "") && /^(set|remove)$/.test(fold(get("operation")) ?? "")) hit("forged-origin", node);
+        break;
+      }
       case "ImportExpression": {
         const source = fold(node.source);
-        if (source && parseAddress(source)) hit("remote-script", node);
+        if (source && parseAddress(source)) scan.hits.push({ rule: "remote-script", offset: node.start, length: node.end - node.start, blockedInV3: true });
         break;
       }
       case "VariableDeclarator":
@@ -343,11 +375,12 @@ function scanTree(tree: AnyNode, code: string, scan: FileScan) {
         const fromApi = from[0] === "chrome";
         if (target.type === "Identifier") {
           const name = target.name as string;
+          if (/Function/.test(value.type)) define(name, value);
           if (fromApi || aliases.has(name)) alias(name, from);
           const text = fold(value);
           constants.set(name, constants.has(name) && constants.get(name) !== text ? null : text);
           if (value.type === "CallExpression" && /^createElement(NS)?$/.test(memberPath(value.callee).at(-1) ?? "")) {
-            if ((value.arguments as unknown[]).some((x) => /^(?:\w+:)?script$/i.test(fold(x) ?? ""))) scriptElements.add(name);
+            if ((value.arguments as unknown[]).some((x) => /^(?:\w+:)?script$/i.test(fold(x) ?? ""))) scriptElements.set(name, [...(scriptElements.get(name) ?? []), node.start]);
           }
         } else if (target.type === "ObjectPattern" && fromApi) {
           for (const p of target.properties as AnyNode[]) if (isNode(p.key) && isNode(p.value)) alias((p.value.type === "AssignmentPattern" ? (p.value.left as AnyNode) : p.value).name, [...from, String(p.key.name ?? p.key.value)]);
@@ -369,12 +402,20 @@ function scanTree(tree: AnyNode, code: string, scan: FileScan) {
         scan.calls++;
 
         if (name === "eval" && node.type === "CallExpression" && args.length) {
-          if (first !== "this") hit("eval", node);
+          if (first !== "this") {
+            const inner = args[0]!;
+            if (inner.type === "CallExpression" && isNode(inner.callee) && inner.callee.type === "FunctionExpression" && (inner.callee.params as unknown[]).length >= 4) hit("packer", node);
+            hit("eval", node);
+            runsText.push(node);
+          }
         } else if (name === "Function" && args.length) {
           // Function("return this") is how older bundles find the global object. It runs nothing of interest.
-          if (!/^\s*(return this;?)?\s*$/.test(fold(args.at(-1)) ?? "?")) hit("eval", node);
+          if (!/^\s*(return this;?)?\s*$/.test(fold(args.at(-1)) ?? "?")) {
+            hit("eval", node);
+            runsText.push(node);
+          }
         } else if ((name === "setTimeout" || name === "setInterval") && first) hit("string-timer", node);
-        else if (last === "importScripts" && args.some((a) => parseAddress(fold(a) ?? ""))) hit("remote-script", node);
+        else if (last === "importScripts" && args.some((a) => parseAddress(fold(a) ?? ""))) scan.hits.push({ rule: "remote-script", offset: node.start, length: node.end - node.start, blockedInV3: true });
         else if (name === "chrome.tabs.executeScript") {
           const details = args.find((a) => a.type === "ObjectExpression");
           const code = (details?.properties as AnyNode[] | undefined)?.find((p) => isNode(p.key) && (p.key.name === "code" || p.key.value === "code"));
@@ -388,6 +429,8 @@ function scanTree(tree: AnyNode, code: string, scan: FileScan) {
           if (!isConstant(args.at(-1))) hit("html-sink", node);
         }
 
+        // fetch(...).then(eval), and chrome.userScripts, which runs text that was never in the package.
+        if (args.some((x) => x.type === "Identifier" && x.name === "eval") || /(^|\.)userScripts\.(register|execute|update)$/.test(name)) runsText.push(node);
         if (path.length <= 1 || API_ENDINGS.has(last)) apiCalls.push({ path, node });
         if (last === "setAttribute" && first?.toLowerCase() === "src" && args[1]) sources.push({ target: path.length === 2 ? path[0]! : "", value: args[1], node });
 
@@ -425,13 +468,64 @@ function scanTree(tree: AnyNode, code: string, scan: FileScan) {
     // Bundlers turn chrome.cookies.getAll into things like n.default.cookies.getAll.
     else for (const size of [2, 3]) if (path.length > size) check(`chrome.${path.slice(-size).join(".")}`, path.at(-size));
   }
+  // Text that is downloaded and run in the same few lines. Longer stretches would link unrelated code in a bundle.
+  for (const node of runsText) {
+    if (blocks.some((b) => b.start <= node.start && b.end >= node.end && b.end - b.start < 3000 && DOWNLOADS.test(code.slice(b.start, b.end)))) hit("remote-eval", node);
+  }
+  // Listeners that hear about every page and pass the address on, directly or through one named function.
+  for (const { path: written, node } of apiCalls) {
+    const known = aliases.get(written[0]!);
+    if (!VISITS.test((known ? [...known, ...written.slice(1)] : written).join("."))) continue;
+    let handler = (node.arguments as AnyNode[])[0];
+    if (handler?.type === "Identifier") handler = nearest(handler.name as string, node.start);
+    if (!handler || handler.end - handler.start > 6000) continue;
+    const body = code.slice(handler.start, handler.end);
+    // A helper only matters if it is handed the address.
+    const helpers = [...body.matchAll(/([\w$]+)\s*\(([^()]*(?:\([^()]*\)[^()]*)*)\)/g)].flatMap((m) => (/url\b/i.test(m[2]!) ? (nearest(m[1]!, node.start) ?? []) : [])).filter((f) => f.end - f.start < 3000);
+    if (/\burl\b/i.test(body) && (SENDS.test(body) || helpers.some((f) => SENDS.test(code.slice(f.start, f.end))))) hit("page-tracking", node);
+  }
   for (const { target, value, node } of sources) {
     const text = fold(value) ?? (isNode(value) && value.type === "Identifier" ? constants.get(value.name as string) : null);
     const address = parseAddress(text ?? "");
     if (!address || !/^http/.test(address.url)) continue;
     const { host } = address;
-    if (scriptElements.has(target) || /\.m?js([?#]|$)/i.test(address.url)) hit("remote-script", node, assessHost(host).includes("analytics") || ANALYTICS_HOSTS.has(host) ? `Analytics script from ${host}` : undefined);
+    const isElement = scriptElements.get(target)?.some((at) => Math.abs(at - node.start) < 2500) && !/\.(jpe?g|png|gif|webp|svg|ico|mp[34]|webm|css|woff2?|html?)([?#]|$)/i.test(address.url);
+    if (isElement || /\.m?js([?#]|$)/i.test(address.url)) hit("remote-script", node, assessHost(host).includes("analytics") || ANALYTICS_HOSTS.has(host) ? `Analytics script from ${host}` : undefined);
   }
+}
+
+/** Code or encoded text tucked inside an image, after the picture ends or in a PNG text chunk. */
+export function hiddenInImage(b: Uint8Array): { offset: number; text: string; likelyCode: boolean } | null {
+  const view = new DataView(b.buffer, b.byteOffset, b.byteLength);
+  const parts: [number, number][] = [];
+  if (b.length > 24 && view.getUint32(0) === 0x89504e47) {
+    let p = 8;
+    while (p + 12 <= b.length) {
+      const size = view.getUint32(p);
+      const type = view.getUint32(p + 4);
+      if (p + 12 + size > b.length) break;
+      // tEXt, iTXt and zTXt hold comments. A long one that reads as code is not a comment.
+      if (type === 0x74455874 || type === 0x69545874 || type === 0x7a545874) parts.push([p + 8, p + 8 + size]);
+      p += 12 + size;
+      if (type === 0x49454e44) break;
+    }
+    if (p < b.length) parts.push([p, b.length]);
+  } else if (b.length > 4 && b[0] === 0xff && b[1] === 0xd8) {
+    for (let i = b.length - 2; i > 2; i--) {
+      if (b[i] === 0xff && b[i + 1] === 0xd9) {
+        if (i + 2 < b.length) parts.push([i + 2, b.length]);
+        break;
+      }
+    }
+  } else return null;
+  for (const [from, to] of parts) {
+    if (to - from < 64) continue;
+    const text = String.fromCharCode(...b.subarray(from, Math.min(to, from + 4000)));
+    const readable = text.replace(/[^\x20-\x7e\s]/g, "").length / text.length;
+    const likelyCode = readable > 0.9 && (/\bfunction\b|=>|\beval\b|\batob\b|\bfetch\s*\(|\bchrome\.|\bbrowser\.|\bdocument\./.test(text) || /[A-Za-z0-9+/=]{200,}/.test(text));
+    if (likelyCode || (to === b.length && readable > 0.9)) return { offset: from, text: text.slice(0, 160).replace(/\s+/g, " "), likelyCode };
+  }
+  return null;
 }
 
 export interface HtmlScan {

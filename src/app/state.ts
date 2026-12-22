@@ -12,12 +12,14 @@ export interface Item {
   /** Missing for saved reports, which hold findings but not the package itself. */
   source?: Source;
   target?: Target;
+  /** Set when the report came from the daily check instead of being made in this tab. */
+  daily?: boolean;
   decision?: Decision;
 }
 
 export interface State {
   items: Item[];
-  /** An item key, "all" for the table of everything, or "home". */
+  /** An item key, "all" for the table of everything, "attacks" or "home". */
   view: string;
 }
 

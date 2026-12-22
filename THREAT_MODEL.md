@@ -2,7 +2,7 @@
 
 - **Version / Commit:** `0.1.0`
 - **Last Updated:** `2026-12-22`
-- **Mode:** `init`
+- **Mode:** `update`
 - **Loaded Overlays:** TypeScript, CI/CD supply chain, Cloudflare Workers
 - **Companion Machine Spec:** `threat-model.json`
 
@@ -12,7 +12,7 @@ Made with the [STRIDE threat model skill](https://github.com/jusso-dev/stride-th
 
 Everything in this repository: the page, the analysis engine, the Cloudflare Worker and CI.
 
-- **In Scope:** `src/app`, `src/engine`, `worker`, `public/_headers`, `cloudflare.config.ts`, `.github/workflows`
+- **In Scope:** `src/app`, `src/engine`, `worker`, `public/_headers`, `cloudflare.config.ts`, `scripts/popular`, `.github/workflows`
 - **Primary Deployment Target:** Cloudflare Workers with static assets
 - **Audit Integration:** Entry points, boundaries and open threats below can be read by automated reviewers through `threat-model.json`.
 
@@ -36,6 +36,7 @@ What matters most is that the verdict can be trusted. A hostile extension that g
 | Person sending a saved report | None, controls the JSON | `src/engine/export.ts` | None, marked as unproven |
 | Anonymous internet user | None | `worker/index.ts` | Turnstile, then a signed pass |
 | Contributor | Pull requests | `.github/workflows/ci.yml` | GitHub |
+| Daily workflow | Writes the results branch | `.github/workflows/daily-check.yml` | GitHub token for one job |
 | Maintainer | Deploys | `cloudflare.config.ts` | Cloudflare token outside this repository |
 
 ### Data Stores & External Dependencies
@@ -46,8 +47,9 @@ What matters most is that the verdict can be trusted. A hostile extension that g
 | Firefox Add-ons | API and downloads, straight from the page | Trusted over TLS, checksum compared | `src/app/stores.ts` |
 | Cloudflare Turnstile | Bot check | Trusted third party | `worker/gate.ts` |
 | RetireJS data | Library signatures | Reviewed copy | `src/data/retire.json` |
+| Daily results | JSON files on the `popular-data` branch | Made by this repository's workflow, shape checked by the page | `scripts/popular/check.ts` |
 
-There is no database, cookie or stored user data.
+There is no database, cookie or stored user data. The daily results describe public extensions only.
 
 ## Trust Boundaries
 
@@ -85,6 +87,7 @@ flowchart LR
   API -->|"bytes, unchanged"| Page
   Page -->|"bot check"| TS
   API -->|"verify token"| TS
+  Daily["Daily workflow"] -->|"results branch"| API
   Page --> AMO
 ```
 
@@ -93,7 +96,7 @@ flowchart LR
 | STRIDE Category | Applicable Threat IDs | STRIDE+ Overlays Triggered | Summary / N/A Rationale |
 | --- | --- | --- | --- |
 | Spoofing | `TM-004`, `TM-005`, `TM-011`, `TM-013` | Cloud/IAM & Edge | Forged reports, borrowed identities and false passes. |
-| Tampering | `TM-001`, `TM-002`, `TM-003`, `TM-015`, `TM-016`, `TM-018`, `TM-019` | Cloud/IAM & Edge, Supply Chain & CI/CD | The largest group: a package, lookup, export or build that isn't what it seems. |
+| Tampering | `TM-001`, `TM-002`, `TM-003`, `TM-015`, `TM-016`, `TM-018`, `TM-019`, `TM-020`, `TM-021` | Cloud/IAM & Edge, Supply Chain & CI/CD | The largest group: a package, lookup, export or build that isn't what it seems. |
 | Repudiation | `TM-017` | None | No accounts and no request logs, by choice. |
 | Information Disclosure | `TM-007`, `TM-008`, `TM-010`, `TM-014` | Cloud/IAM & Edge, Supply Chain & CI/CD | Files under review, secrets, and the Worker's own network position. |
 | Denial of Service | `TM-009`, `TM-012` | Cloud/IAM & Edge | Hostile packages in the browser and floods against the Worker. |
@@ -347,6 +350,32 @@ flowchart LR
 - **Attack Chain:** Standalone
 - **Evidence:** `src/app/Home.tsx` (Home), `README.md`, `src/engine/rules.ts` (CODE_RULES)
 - **Mitigation:** Accepted as a limit of reading code without running it. The page and README say so, no result is ever called safe, and the access score shows what a hidden payload could reach.
+
+### TM-020: Daily results are tampered with or wrong
+
+- **STRIDE:** Tampering
+- **STRIDE+:** Supply Chain & CI/CD
+- **Trust Boundary:** TB-5: Source and CI to production
+- **Likelihood:** low
+- **Impact:** high
+- **Status:** mitigated
+- **Attacker Control & Prerequisites:** Someone who can write to the popular-data branch, or a package that attacks the scanner while it runs.
+- **Attack Chain:** A false clean result, shown on the home page to everyone.
+- **Evidence:** `.github/workflows/daily-check.yml`, `scripts/popular/check.ts` (scan), `scripts/popular/scan-one.ts`, `src/engine/popular.ts` (readIndex)
+- **Mitigation:** Packages are read in a job with read-only access, each in its own process with a time limit and no inherited secrets. A second job that runs no project code publishes the files. Only packages signed by the store for the right ID are used, a run with many failures publishes nothing, and the page checks the shape of what it receives and offers a fresh analysis.
+
+### TM-021: Innocent extension is labelled as an attack
+
+- **STRIDE:** Tampering
+- **STRIDE+:** None
+- **Trust Boundary:** TB-5: Source and CI to production
+- **Likelihood:** low
+- **Impact:** high
+- **Status:** mitigated
+- **Attacker Control & Prerequisites:** A mistake in the attack library, or a report that names bystanders.
+- **Attack Chain:** Harm to an honest developer, and lost trust in real warnings.
+- **Evidence:** `src/data/attacks.ts` (ATTACKS), `src/engine/known.ts` (knownFindings), `tests/attacks.test.ts`
+- **Mitigation:** Every identifier was checked against its linked report, and innocent extensions named in those reports are tested to be absent. Hijacked products match only on the bad versions. Later versions get a note, not a warning. The home page says that a high level means more to review, not wrongdoing.
 
 ## Assumptions & Out of Scope
 

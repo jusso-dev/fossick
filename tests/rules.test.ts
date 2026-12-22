@@ -110,8 +110,14 @@ describe("code", () => {
   ])("%s stays quiet on: %s", async (rule, code) => expect(ids(await run({}, { "a.js": code }))).not.toContain(rule));
 
   test("a critical code finding sets the overall level even when the score is lower", async () => {
-    const r = await run({}, { "a.js": "importScripts('https://cdn.example.net/x.js')" });
-    expect([r.code.level, r.level]).toEqual(["high", "very high"]);
+    const r = await run({}, { "a.js": "const s = document.createElement('script'); s.src = 'https://cdn.example.net/x.js'" });
+    expect([r.code.level, r.level]).toEqual(["moderate", "very high"]);
+  });
+
+  test("Manifest V3 refuses remote imports, so they count for less there", async () => {
+    const js = { "a.js": "importScripts('https://cdn.example.net/x.js')" };
+    expect(find(await run({}, js), "remote-script")?.severity).toBe("medium");
+    expect(find(await run({ manifest_version: 2 }, js), "remote-script")?.severity).toBe("critical");
   });
 
   test("eval is low when Manifest V3 blocks it and high when the policy allows it", async () => {

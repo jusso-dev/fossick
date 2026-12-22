@@ -234,7 +234,7 @@ export function FilesTab({ report: r, onOpen }: { report: Report; onOpen: Open }
         Filter by path
         <input type="search" value={query} onChange={(e) => setQuery(e.target.value)} spellCheck={false} />
       </label>
-      {!onOpen && <p className="notice">This is a saved report, so file contents aren't available. Add the package again to read them.</p>}
+      {!onOpen && <p className="notice">File contents aren't part of this report. Analyse the package here to read them.</p>}
       <div className="scroll" tabIndex={0} role="region" aria-label="Files table">
         <table>
           <thead>

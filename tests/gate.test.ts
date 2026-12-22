@@ -7,7 +7,7 @@ const HOST = "fossick.test";
 const secret = "not-a-real-secret";
 const allow = { limit: async () => ({ success: true }) };
 const deny = { limit: async () => ({ success: false }) };
-const env = (over: Partial<Env> = {}): Env => ({ PASSES: allow, LOOKUPS: allow, AREA: allow, EVERYONE: allow, TURNSTILE_SITEKEY: "site", TURNSTILE_SECRET: secret, ...over });
+const env = (over: Partial<Env> = {}): Env => ({ PASSES: allow, LOOKUPS: allow, AREA: allow, EVERYONE: allow, POPULAR_SOURCE: "https://data.test/x", TURNSTILE_SITEKEY: "site", TURNSTILE_SECRET: secret, ...over });
 const call = (path: string, init: RequestInit = {}, e = env()) => handle(new Request(`https://${HOST}${path}`, init), e);
 const post = (body: unknown, e = env()) => {
   const text = JSON.stringify(body);
@@ -132,6 +132,16 @@ describe("routes", () => {
     const everyone = await call(`/api/package/chrome/${ID}`, { headers }, env({ EVERYONE: deny }));
     expect(everyone.status).toBe(429);
     expect(everyone.headers.get("Retry-After")).toBe("30");
+  });
+
+  test("daily results need no bot check, only take real IDs, and are rate limited", async () => {
+    const upstream = vi.fn<(url: string) => Promise<Response>>(async () => new Response("{}"));
+    vi.stubGlobal("fetch", upstream);
+    expect((await call("/api/popular")).status).toBe(200);
+    expect((await call(`/api/popular/${ID}`)).headers.get("Content-Type")).toBe("application/json");
+    expect(upstream.mock.calls.map((c) => c[0])).toEqual(["https://data.test/x/index.json", `https://data.test/x/reports/${ID}.json`]);
+    for (const path of ["/api/popular/../state", "/api/popular/short", `/api/popular/${ID}/x`]) expect((await call(path)).status).toBe(404);
+    expect((await call("/api/popular", {}, env({ LOOKUPS: deny }))).status).toBe(429);
   });
 
   test("a store download with no stated size is refused", async () => {

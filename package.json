@@ -27,7 +27,9 @@
     "update:retire": "tsx scripts/update-retire.ts",
     "build:sample": "tsx scripts/build-sample.ts",
     "deploy": "cf deploy",
-    "build:local": "tsc && vite build --mode sandbox"
+    "build:local": "tsc && vite build --mode sandbox",
+    "popular:discover": "tsx scripts/popular/discover.ts",
+    "popular:check": "tsx scripts/popular/check.ts"
   },
   "dependencies": {
     "@fontsource-variable/archivo": "^5.3.1",

@@ -85,7 +85,7 @@ export function toPolicy(decisions: { id: string | null; decision: Decision }[])
 }
 
 /** Describes the parts of a report the page displays, so a damaged or crafted file is refused instead of crashing it. */
-type Shape = "string" | "number" | "boolean" | "string?" | "number?" | readonly [Shape] | { readonly [key: string]: Shape };
+export type Shape = "string" | "number" | "boolean" | "string?" | "number?" | readonly [Shape] | { readonly [key: string]: Shape };
 const severity: Shape = "string";
 const axis: Shape = { score: "number", raw: "number", level: "string", parts: [{ category: "string", points: "number", share: "number", severity }] };
 const REPORT: Shape = {
@@ -98,7 +98,7 @@ const REPORT: Shape = {
   code: axis,
   level: "string",
   capabilities: ["string"],
-  findings: [{ id: "string", axis: "string", category: "string", severity, points: "number", title: "string", api: "string?", detail: "string", count: "number", evidence: [{ path: "string", line: "number?", column: "number?", offset: "number?", length: "number?", excerpt: "string" }] }],
+  findings: [{ id: "string", axis: "string", category: "string", severity, points: "number", title: "string", api: "string?", attack: "string?", detail: "string", count: "number", evidence: [{ path: "string", line: "number?", column: "number?", offset: "number?", length: "number?", excerpt: "string" }] }],
   permissions: [{ name: "string", severity, summary: "string", optional: "boolean", known: "boolean" }],
   hosts: [{ pattern: "string", scope: "string", host: "string", sensitive: "string?", from: "string" }],
   csp: [{ scope: "string", raw: "string", declared: "boolean", directives: [{ name: "string", values: ["string"] }] }],
@@ -108,7 +108,7 @@ const REPORT: Shape = {
   manifest: "string",
   coverage: { scripts: "number", parsed: "number", textOnly: ["string"], addressLists: ["string"], skipped: [{ path: "string", reason: "string" }], libraryDataFrom: "string" },
 };
-function fits(value: unknown, shape: Shape): boolean {
+export function fits(value: unknown, shape: Shape): boolean {
   if (typeof shape === "string") return shape.endsWith("?") ? value === null || value === undefined || typeof value === shape.slice(0, -1) : typeof value === shape;
   if (Array.isArray(shape)) return Array.isArray(value) && value.every((v) => fits(v, shape[0] as Shape));
   return isObject(value) && Object.entries(shape).every(([key, inner]) => fits(value[key], inner));

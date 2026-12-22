@@ -8,6 +8,7 @@ export const CATEGORY_LABEL: Record<Category, string> = {
   "content-scripts": "Page scripts",
   policy: "Policy",
   surface: "Entry points",
+  known: "Known attack",
   integrity: "Package",
   "remote-code": "Code loading",
   obfuscation: "Hidden code",
@@ -19,8 +20,18 @@ export const CATEGORY_LABEL: Record<Category, string> = {
 export const SEVERITY_LABEL: Record<Severity, string> = { critical: "Critical", high: "High", medium: "Medium", low: "Low", info: "Info" };
 
 export const LEVEL_LABEL: Record<Level, string> = { "very high": "Very high", high: "High", moderate: "Moderate", low: "Low" };
-const LEVEL_MARK: Record<Level, Severity> = { "very high": "critical", high: "high", moderate: "medium", low: "low" };
-export const LevelMark = ({ level }: { level: Level }) => <SeverityMark severity={LEVEL_MARK[level]} />;
+const LEVEL_STEPS: Level[] = ["low", "moderate", "high", "very high"];
+/** A plain four-step meter. Red and orange are kept for findings, because a high level is a reason to read, not a fault. */
+export function LevelMark({ level }: { level: Level }) {
+  const filled = LEVEL_STEPS.indexOf(level);
+  return (
+    <svg className="mark mark-level" viewBox="0 0 16 16" aria-hidden="true">
+      {LEVEL_STEPS.map((step, i) => (
+        <rect key={step} className={i <= filled ? undefined : "off"} x={i * 4.25} y={11 - i * 3} width="3" height={5 + i * 3} rx="0.75" />
+      ))}
+    </svg>
+  );
+}
 export const LevelTag = ({ level }: { level: Level }) => (
   <span className="severity">
     <LevelMark level={level} />

@@ -39,7 +39,39 @@ test("a report can be saved and opened again without the package", async ({ page
   await upload(page, "saved.json", saved);
   await expect(page.getByRole("heading", { level: 1, name: "Margin Notes (sample)" })).toBeVisible();
   await page.getByRole("tab", { name: /Files/ }).click();
-  await expect(page.getByText("This is a saved report")).toBeVisible();
+  await expect(page.getByText("File contents aren't part of this report")).toBeVisible();
+});
+
+test("the daily list can be searched and opens a full report", async ({ page }) => {
+  await openSample(page);
+  const [download] = await Promise.all([page.waitForEvent("download"), page.getByRole("button", { name: "Save as JSON" }).click()]);
+  const report = readFileSync(await download.path(), "utf8");
+  const item = (rank: number, name: string, more = {}) => ({ rank, id: "abcdefghijklmnop".repeat(2).slice(0, 31) + "abcdefghijklmnop"[rank % 16], name, users: 5e6 - rank, version: "1.5.0", level: "high", access: 60, code: 10, known: false, scanned: "2026-12-22T00:00:00.000Z", ...more });
+  const change = { date: "2026-12-21T00:00:00.000Z", from: "1.4.0", permissions: ["cookies"], hosts: [], addresses: 2, access: 9, code: 0 };
+  const items = [...Array.from({ length: 12 }, (_, i) => item(i + 1, `Tool ${i + 1}`)), item(13, "Margin Notes", { change })];
+  await page.route("**/api/popular", (r) => r.fulfill({ json: { schema: "fossick.popular/1", checked: "2026-12-22T00:00:00.000Z", items, failed: [] } }));
+  await page.route("**/api/popular/*", (r) => r.fulfill({ body: report, contentType: "application/json" }));
+  await page.goto("/");
+  const list = page.getByRole("region", { name: "Most used extensions" });
+  await expect(list.locator("tbody tr")).toHaveCount(10);
+  await page.getByLabel("Search").fill("margin");
+  await expect(list.locator("tbody tr")).toHaveCount(1);
+  await expect(list).toContainText("1 new permission, 2 new addresses");
+  expect((await new AxeBuilder({ page }).analyze()).violations).toEqual([]);
+  await page.getByRole("button", { name: "Margin Notes" }).click();
+  await expect(page.getByText("From Fossick's daily check")).toBeVisible();
+  await expect(page.getByRole("button", { name: "Analyse it now" })).toBeVisible();
+  await page.goto("/");
+  await page.getByLabel("Search").fill("nothing like this");
+  await expect(page.getByText("Not in this list")).toBeVisible();
+});
+
+test("past attacks are listed and each opens an example report", async ({ page }) => {
+  await page.goto("/#/attacks");
+  await expect(page.locator("article.attack")).toHaveCount(10);
+  expect((await new AxeBuilder({ page }).analyze()).violations).toEqual([]);
+  await page.locator("#attack-shadypanda-2025").getByRole("button", { name: "Open an example report" }).click();
+  await expect(page.getByRole("button", { name: "Downloads text and runs it as code" }).first()).toBeVisible();
 });
 
 test("several extensions get a table, decisions and a policy file", async ({ page }) => {

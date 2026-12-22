@@ -2,11 +2,14 @@ import { Component, useCallback, useEffect, useReducer, useRef, useState, type R
 import type { Source } from "../engine/analyse";
 import { readSavedReport } from "../engine/export";
 import { decode, parseTargets, type Target } from "../engine/lookup";
+import { AttacksPage } from "./AttacksPage";
 import { analyseInWorker } from "./client";
 import { Fleet } from "./Fleet";
 import { Home } from "./Home";
 import { filesFromDrop, sortPicked, type Picked } from "./intake";
+import { fetchDailyReport } from "./Popular";
 import { ReportView } from "./ReportView";
+import type { PopularItem } from "../engine/popular";
 import { reduce, type Item } from "./state";
 import { fetchTarget } from "./stores";
 import { formatBytes, LevelMark, plural } from "./ui";
@@ -163,6 +166,10 @@ function Main() {
   useEffect(() => {
     if (started.current) return;
     started.current = true;
+    if (/^#\/attacks(\/|$)/.test(location.hash)) {
+      dispatch({ type: "view", view: "attacks" });
+      return;
+    }
     const m = /^#\/(chrome|edge|firefox)\/([^/]+)$/.exec(location.hash);
     if (!m) return;
     const store = m[1] as Target["store"];
@@ -171,13 +178,13 @@ function Main() {
   }, [lookUp]);
 
   const current = state.items.find((i) => i.key === state.view);
-  const hash = current?.target ? `#/${current.target.store}/${encodeURIComponent(current.target.id)}` : "";
+  const hash = state.view === "attacks" ? (location.hash.startsWith("#/attacks") ? location.hash : "#/attacks") : current?.target ? `#/${current.target.store}/${encodeURIComponent(current.target.id)}` : "";
   useEffect(() => {
     if (started.current && location.hash !== hash) history.replaceState(null, "", hash || location.pathname);
   }, [hash]);
   useEffect(() => {
-    document.title = current ? `${current.label} | Fossick` : "Fossick: audit browser extensions in your browser";
-  }, [current]);
+    document.title = state.view === "attacks" ? "Past attacks | Fossick" : current ? `${current.label} | Fossick` : "Fossick: audit browser extensions in your browser";
+  }, [current, state.view]);
 
   const show = (view: string) => {
     dispatch({ type: "view", view });
@@ -211,7 +218,30 @@ function Main() {
     };
   }, [addPicked]);
 
-  const home = state.view === "home";
+  const openPopular = useCallback(async ({ id, name }: PopularItem) => {
+    const item: Item = { key: newKey(), label: name, status: "downloading", progress: "Loading the latest daily report", target: { store: "chrome", id }, daily: true };
+    dispatch({ type: "add", items: [item] });
+    scrollTo(0, 0);
+    try {
+      dispatch({ type: "update", key: item.key, change: { status: "done", progress: "", report: await fetchDailyReport(id) } });
+    } catch (e) {
+      dispatch({ type: "update", key: item.key, change: { status: "failed", progress: (e as Error).message } });
+    }
+  }, []);
+
+  const openExample = useCallback(
+    async (slug: string) => {
+      const { buildExample } = await import("../data/attack-examples");
+      const blob = buildExample(slug);
+      if (!blob) return;
+      const [item] = addSources([{ kind: "file", name: `${slug}-example.zip`, blob }]);
+      dispatch({ type: "view", view: item!.key });
+      scrollTo(0, 0);
+    },
+    [addSources],
+  );
+
+  const home = state.view === "home" || state.view === "attacks";
   return (
     <div className="app">
       <a className="skip" href="#main">
@@ -227,7 +257,7 @@ function Main() {
           Fossick
         </button>
         <nav aria-label="Main">
-          {!home && (
+          {state.view !== "home" && (
             <button type="button" className="button" onClick={() => show("home")}>
               Add extensions
             </button>
@@ -235,6 +265,11 @@ function Main() {
           {home && state.items.length > 0 && (
             <button type="button" className="button" onClick={() => show(state.items.length === 1 ? state.items[0]!.key : "all")}>
               Back to results
+            </button>
+          )}
+          {state.view !== "attacks" && (
+            <button type="button" className="button button-quiet" onClick={() => show("attacks")}>
+              Past attacks
             </button>
           )}
           <button type="button" className="button button-quiet" onClick={toggleTheme}>
@@ -269,12 +304,13 @@ function Main() {
           <p className="message" role="status">
             {message}
           </p>
-          {home && <Home onText={submitText} onFiles={addPicked} onSample={trySample} />}
+          {state.view === "attacks" && <AttacksPage onExample={openExample} />}
+          {state.view === "home" && <Home onText={submitText} onFiles={addPicked} onSample={trySample} onPopular={openPopular} />}
           {state.view === "all" && <Fleet items={state.items} onOpen={show} dispatch={dispatch} />}
           {current && (
             <Boundary resetKey={current.key}>
               {current.report ? (
-                <ReportView key={current.key} item={{ ...current, report: current.report }} others={state.items.filter((i) => i.key !== current.key && i.report)} dispatch={dispatch} />
+                <ReportView key={current.key} item={{ ...current, report: current.report }} others={state.items.filter((i) => i.key !== current.key && i.report)} dispatch={dispatch} onAnalyse={current.target ? () => void lookUp([current.target!]) : undefined} />
               ) : (
                 <section className="pending" aria-busy={current.status !== "failed"}>
                   <h1>{current.label}</h1>

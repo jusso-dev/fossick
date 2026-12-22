@@ -207,6 +207,7 @@ interface CodeRule {
 
 export const CODE_RULES: Record<RuleId, CodeRule> = {
   eval: { category: "remote-code", severity: "medium", title: "Runs text as code", detail: "eval or the Function constructor turns a string into running code. If that string can come from a server or a page, so can the behaviour." },
+  "remote-eval": { category: "remote-code", severity: "critical", title: "Downloads text and runs it as code", detail: "The code fetches something and executes the result. Whoever controls that server decides what the extension does, at any time, without an update." },
   "string-timer": { category: "remote-code", severity: "low", title: "Passes text to a timer as code", detail: "setTimeout and setInterval run a string the same way eval does." },
   "remote-script": { category: "remote-code", severity: "critical", title: "Loads code from another server", detail: "Remotely hosted code can change after review, for some users only, without a new version. Chrome Web Store policy bans it in Manifest V3." },
   "inject-code-string": { category: "remote-code", severity: "medium", title: "Builds code as text and injects it into pages", detail: "tabs.executeScript is called with code assembled at run time instead of a file from the package. Check where the text comes from." },
@@ -221,6 +222,8 @@ export const CODE_RULES: Record<RuleId, CodeRule> = {
   "manage-extensions": { category: "behaviour", severity: "high", title: "Can switch off or remove other extensions", detail: "Malicious extensions use this to disable security tools." },
   "request-body": { category: "behaviour", severity: "medium", title: "Reads data submitted to websites", detail: "The requestBody option exposes form contents, which can include passwords and card numbers." },
   "request-headers": { category: "behaviour", severity: "low", title: "Reads or changes request headers", detail: "Headers can carry sign-in tokens." },
+  "page-tracking": { category: "behaviour", severity: "high", title: "Reports the pages you visit to a server", detail: "A listener that hears about every page load passes the address on. Safe browsing tools do this openly. For most other extensions there is no good reason." },
+  "forged-origin": { category: "behaviour", severity: "medium", title: "Disguises where its requests come from", detail: "It changes the Origin or Referer header, which sites use to refuse requests that don't come from their own pages. With a signed-in session, that lets it act as the person." },
   "history-read": { category: "behaviour", severity: "medium", title: "Reads browsing history", detail: "Check whether the results stay on the device." },
   "native-message": { category: "behaviour", severity: "medium", title: "Talks to a program on the computer", detail: "Find out which program this is and review it as well. Fossick can only see the extension's side." },
   "screen-capture": { category: "behaviour", severity: "medium", title: "Captures what is on screen", detail: "Screenshots or recordings of tabs can include anything visible. Check when it happens and where the image goes." },
@@ -236,13 +239,31 @@ export const CODE_RULES: Record<RuleId, CodeRule> = {
   secret: { category: "secrets", severity: "medium", title: "Contains what looks like a secret key", detail: "Anyone can unpack an extension, so any key inside it is public. This is usually a risk to the developer's own service. The value is hidden here." },
 };
 
+/** Browser APIs that don't exist for an extension unless it asks for one of these. */
+const NEEDS: Partial<Record<RuleId, string[]>> = {
+  "cookies-bulk": ["cookies"],
+  "debugger-attach": ["debugger"],
+  "proxy-set": ["proxy"],
+  "manage-extensions": ["management"],
+  "history-read": ["history"],
+  "native-message": ["nativeMessaging"],
+  "request-body": ["webRequest"],
+  "request-headers": ["webRequest"],
+  "dynamic-rules": ["declarativeNetRequest", "declarativeNetRequestWithHostAccess"],
+};
+
 export interface CodeFacts {
-  hits: Map<RuleId, { evidence: Evidence[]; count: number; files: Set<string> }>;
+  /** live is false when every match is something Manifest V3 refuses to run. */
+  hits: Map<RuleId, { evidence: Evidence[]; count: number; files: Set<string>; live: boolean }>;
   remoteHtmlScripts: Evidence[];
   headerRules: Evidence[];
   redirectRules: Evidence[];
+  forgedRules: Evidence[];
   /** Scripts the manifest or a page asks for that aren't in the package. */
   missing: Evidence[];
+  images: (Evidence & { likelyCode: boolean })[];
+  /** Outside hosts that borrow the extension's own name. */
+  lookAlikes: Evidence[];
   /** Scripts that were too big to read, and ones that would not parse. */
   unread: Evidence[];
   unparsed: string[];
@@ -276,15 +297,28 @@ export function codeFindings(c: CodeFacts, m: ManifestFacts): Finding[] {
   if (c.missing.length) add("missing", "code", "integrity", c.missing.some((e) => e.path === "manifest.json") ? "medium" : "info", "Refers to scripts that aren't in the package", "Either the package is incomplete, or something about it is being read differently here than in a browser.", { evidence: c.missing });
   if (c.xmlScripts.length) add("xml-script", "code", "obfuscation", "medium", "An SVG or XML page contains script", "Opened as a page, these run code like any HTML page. Fossick only partly reads script in these formats, so check them yourself.", { evidence: c.xmlScripts });
   if (c.disguised.length) add("disguised", "code", "obfuscation", "high", "Script stored under a misleading file name", `${list(c.disguised)} ${c.disguised.length === 1 ? "is" : "are"} loaded as code but not named like it, which keeps code out of sight of reviewers and scanners.`, { evidence: c.disguised.map((p) => file(p, "Loaded as a script")) });
+  const imageCode = c.images.filter((i) => i.likelyCode);
+  if (c.images.length) add("image-payload", "code", "obfuscation", imageCode.length ? "high" : "low", imageCode.length ? "Code hidden inside an image" : "Extra text after the end of an image", imageCode.length ? "The file displays as a normal picture but also carries what looks like code or encoded data. Pictures have no use for it." : "The image has readable text after the picture ends. It is often left by an editing tool, but it is also a place to hide things.", { evidence: (imageCode.length ? imageCode : c.images).map(({ path, excerpt }) => ({ path, excerpt })) });
+  if (c.lookAlikes.length) add("look-alike", "code", "network", "low", "Outside address that resembles the extension's own name", `Attackers register names like the developer's to blend in. Check that these belong to the developer: ${list(c.lookAlikes.map((e) => e.excerpt.replace(/^https?:\/\//, "").split("/")[0]!), 6)}.`, { evidence: c.lookAlikes });
   if (c.executables.length) add("executables", "code", "integrity", "high", "Contains programs that run outside the browser", `Found ${list(c.executables)}. An extension can't run these itself, so ask why they are included.`, { evidence: c.executables.map((p) => file(p, "Executable file")) });
 
-  const evalAllowed = scriptPolicy(m.csp[0]!).unsafeEval;
+  const pages = scriptPolicy(m.csp[0]!);
+  const evalAllowed = pages.unsafeEval;
   const sandboxed = strings(obj(m.manifest.sandbox).pages).length > 0 && m.csp[1] ? scriptPolicy(m.csp[1]) : null;
   const wideScripts = new Set(m.contentScripts.filter((s) => isBroad(s.scope)).flatMap((s) => s.js));
   for (const [id, hit] of c.hits) {
     const rule = CODE_RULES[id];
     let { severity, detail } = rule;
     const inWideScript = [...hit.files].some((p) => wideScripts.has(p));
+    const needs = NEEDS[id];
+    if (needs && !m.permissions.some((p) => needs.includes(p.name))) {
+      severity = "info";
+      detail += " This extension doesn't ask for the permission this needs, so the code can't work here. It is probably part of a shared library.";
+    }
+    if (id === "remote-script" && !hit.live && m.manifestVersion >= 3 && !pages.remote.length && !sandboxed?.remote.length) {
+      severity = "medium";
+      detail = "It asks for a script from another server with importScripts or import(). Manifest V3 refuses to run that, so this is probably left over from a website version, but it doesn't belong in a reviewed package.";
+    }
     if (id === "eval") {
       if (evalAllowed) severity = "high";
       else if (sandboxed?.unsafeEval) detail += " This extension has sandboxed pages, where it is allowed.";
@@ -292,6 +326,10 @@ export function codeFindings(c: CodeFacts, m: ManifestFacts): Finding[] {
         severity = "low";
         detail += " This extension's policy blocks it on its own pages, so these are probably unused library fallbacks.";
       }
+    }
+    if (id === "remote-eval" && m.manifestVersion >= 3 && !evalAllowed && !sandboxed?.unsafeEval && !m.permissions.some((p) => p.name === "userScripts")) {
+      severity = "high";
+      detail += " Manifest V3 should block this on the extension's own pages, but the intent is clear.";
     }
     if (id === "password-field" && inWideScript) severity = "medium";
     if (id === "strip-headers" && !m.permissions.some((p) => /^(webRequest|declarativeNetRequest)/.test(p.name))) severity = "info";
@@ -302,11 +340,12 @@ export function codeFindings(c: CodeFacts, m: ManifestFacts): Finding[] {
     add("remote-html-script", "code", "remote-code", blocked ? "medium" : "critical", "A page in the package loads a script from another server", blocked ? "Manifest V3 blocks this on extension pages, so it should not run, but it does not belong in a reviewed package." : "The script can change at any time without a store update.", { evidence: c.remoteHtmlScripts });
   }
   if (c.headerRules.length) add("rules-headers", "code", "behaviour", "high", "Network rules remove website security headers", "Built-in rules strip headers such as Content-Security-Policy or X-Frame-Options, which weakens every matching site's own protection.", { evidence: c.headerRules });
+  if (c.forgedRules.length) add("rules-origin", "code", "behaviour", "medium", "Network rules disguise where requests come from", "Built-in rules change the Origin or Referer header, which sites use to refuse requests that don't come from their own pages.", { evidence: c.forgedRules });
   if (c.redirectRules.length) add("rules-redirect", "code", "network", "medium", "Network rules redirect requests to other sites", "Built-in rules send matching requests to an outside address.", { evidence: c.redirectRules });
 
   const network: [EndpointFlag, Severity, string, string][] = [
     ["webhook", "high", "Sends data to a chat webhook", "Webhook and bot addresses on Discord, Telegram or Slack accept data from anyone and are a common way to collect stolen information."],
-    ["tunnel", "high", "Uses a temporary tunnel or dynamic DNS address", "These addresses point at whatever machine the owner chooses. They are rarely seen in finished products."],
+    ["tunnel", "medium", "Uses a temporary tunnel or dynamic DNS address", "These addresses point at whatever machine the owner chooses. They are rarely seen in finished products."],
     ["raw-ip", "medium", "Contacts a bare IP address", "Real services use names with certificates. A bare address is harder to trace to an owner."],
     ["paste", "medium", "Refers to a paste or raw file host", "Content on these hosts can change at any time and is sometimes used to deliver settings or code."],
     ["session-recording", "medium", "Includes a session recording service", "These services record clicks, typing and page content. Check what is recorded, and whether it covers only the extension's own pages."],
@@ -341,8 +380,9 @@ export function mergeScan(into: CodeFacts["hits"], path: string, scan: FileScan,
   for (const h of scan.hits) {
     if (h.onlyWith && !asksFor(h.onlyWith)) continue;
     let entry = into.get(h.rule);
-    if (!entry) into.set(h.rule, (entry = { evidence: [], count: 0, files: new Set() }));
+    if (!entry) into.set(h.rule, (entry = { evidence: [], count: 0, files: new Set(), live: false }));
     entry.count++;
+    entry.live ||= !h.blockedInV3;
     entry.files.add(path);
     if (entry.evidence.length < MAX_EVIDENCE) entry.evidence.push(evidence(h.offset, h.note, h.length));
   }

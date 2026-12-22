@@ -1,0 +1,66 @@
+name: Daily check of popular extensions
+
+on:
+  schedule:
+    # 4:23 am in Sydney in summer, 3:23 am in winter. Off the hour, when GitHub is less busy.
+    - cron: "23 17 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["src/engine/**", "src/data/**", "scripts/popular/**", ".github/workflows/daily-check.yml"]
+
+permissions: {}
+
+concurrency:
+  group: daily-check
+
+jobs:
+  # Handles packages that may be hostile, so it can read the repository and nothing else.
+  check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 22
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - name: Fetch the last results
+        run: |
+          mkdir -p data
+          git fetch --depth 1 https://github.com/${GITHUB_REPOSITORY}.git popular-data && git archive FETCH_HEAD | tar -x -C data || echo "No earlier results"
+      - run: pnpm exec tsx scripts/popular/check.ts data
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: popular
+          path: data
+          retention-days: 7
+
+  # Publishes the finished files. Runs no code from the repository or from any package.
+  publish:
+    needs: check
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: popular
+          path: data
+      - name: Replace the popular-data branch
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          cd data
+          git init -q -b popular-data
+          git add index.json state.json candidates.json reports
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -q -m "Results for $(date -u +%F)"
+          git -c http.extraheader="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$TOKEN" | base64 -w0)" push -q --force "https://github.com/${GITHUB_REPOSITORY}.git" popular-data

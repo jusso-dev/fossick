@@ -15,6 +15,7 @@ export type Category =
   | "content-scripts"
   | "policy"
   | "surface"
+  | "known"
   | "integrity"
   | "remote-code"
   | "obfuscation"
@@ -43,6 +44,8 @@ export interface Finding {
   title: string;
   /** The permission name, when the finding is about one. */
   api?: string;
+  /** Slug in src/data/attacks.ts, when the finding matches a known attack. */
+  attack?: string;
   detail: string;
   evidence: Evidence[];
   /** Total matches. May be larger than evidence.length, which is capped. */
@@ -168,7 +171,7 @@ export interface Report {
   listing: StoreListing | null;
   access: AxisScore;
   code: AxisScore;
-  /** The higher of the two axis levels, or "very high" when the code itself has a critical finding. */
+  /** The higher of the two axis levels, raised to "very high" by a critical finding in the code, and to at least "moderate" by a high one. */
   level: Level;
   capabilities: string[];
   findings: Finding[];

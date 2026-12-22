@@ -20,7 +20,7 @@ const STORE = { chrome: "Chrome Web Store", edge: "Edge Add-ons", firefox: "Fire
 type TabId = "findings" | "permissions" | "network" | "libraries" | "files" | "manifest" | "compare";
 export type DoneItem = Item & { report: Report };
 
-export function ReportView({ item, others, dispatch }: { item: DoneItem; others: Item[]; dispatch: Dispatch<Action> }) {
+export function ReportView({ item, others, dispatch, onAnalyse }: { item: DoneItem; others: Item[]; dispatch: Dispatch<Action>; onAnalyse: (() => void) | undefined }) {
   const r = item.report;
   const base = useId();
   // An older copy of the same extension is the comparison people want, so it is offered first.
@@ -98,7 +98,17 @@ export function ReportView({ item, others, dispatch }: { item: DoneItem; others:
         </div>
       </header>
 
-      {!item.source && (
+      {item.daily && (
+        <div className="notice daily" role="note">
+          <p>From Fossick's daily check, made on {new Date(r.analysedAt).toLocaleDateString("en-AU", { day: "numeric", month: "long", year: "numeric" })}. Analyse it here to use the newest version and read its source.</p>
+          {onAnalyse && (
+            <button type="button" className="button" onClick={onAnalyse}>
+              Analyse it now
+            </button>
+          )}
+        </div>
+      )}
+      {!item.source && !item.daily && (
         <p className="notice" role="note">
           Opened from a saved file. Anyone can edit a saved report, including its scores and signature result, so analyse the package again before you rely on it.
         </p>

@@ -33,13 +33,17 @@ const isIp = (h: string) => /^\d{1,3}(\.\d{1,3}){3}$/.test(h) || h.startsWith("[
 export const isRealHost = (h: string) =>
   isIp(h) ? !/^(127\.|0\.0\.0\.0|\[::1\])/.test(h) : h.length <= 253 && /^(?:[a-z0-9_](?:[a-z0-9_-]*[a-z0-9_])?\.)+[a-z][a-z0-9-]*[a-z0-9]$/.test(h) && !/\.(local|localhost|test|invalid|example|js|json|html|css|png|svg)$/.test(h);
 
+/** Well-known public DNS services, often used to test whether the network is up. */
+const PUBLIC_DNS = new Set(["1.1.1.1", "1.0.0.1", "8.8.8.8", "8.8.4.4", "9.9.9.9"]);
+
 export function assessHost(host: string): EndpointFlag[] {
   const flags: EndpointFlag[] = [];
-  if (isIp(host) && !/^(10\.|192\.168\.|172\.(1[6-9]|2\d|3[01])\.|169\.254\.)/.test(host)) flags.push("raw-ip");
+  if (isIp(host) && !PUBLIC_DNS.has(host) && !/^(10\.|192\.168\.|172\.(1[6-9]|2\d|3[01])\.|169\.254\.)/.test(host)) flags.push("raw-ip");
   if (host.startsWith("xn--") || host.includes(".xn--")) flags.push("punycode");
   if (within(host, ANALYTICS_HOSTS)) flags.push("analytics");
   if (within(host, RECORDING_HOSTS)) flags.push("session-recording");
-  if (within(host, TUNNEL_HOSTS)) flags.push("tunnel");
+  // The service's own site is not a tunnel. Someone's name under it is.
+  if (within(host, TUNNEL_HOSTS) && !TUNNEL_HOSTS.has(host.replace(/^www\./, ""))) flags.push("tunnel");
   if (within(host, PASTE_HOSTS)) flags.push("paste");
   if (REFERENCE_HOSTS.has(host)) flags.push("reference");
   return flags;

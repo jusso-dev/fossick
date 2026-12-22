@@ -59,7 +59,7 @@ test("store links, bare IDs and Firefox IDs are understood", () => {
 describe("worker", () => {
   afterEach(() => vi.unstubAllGlobals());
   const limiter = { limit: async () => ({ success: true }) };
-  const env = { PASSES: limiter, LOOKUPS: limiter, AREA: limiter, EVERYONE: limiter, TURNSTILE_SITEKEY: "site", TURNSTILE_SECRET: "not-a-real-secret" };
+  const env = { PASSES: limiter, LOOKUPS: limiter, AREA: limiter, EVERYONE: limiter, POPULAR_SOURCE: "https://data.test/x", TURNSTILE_SITEKEY: "site", TURNSTILE_SECRET: "not-a-real-secret" };
   const get = async (path: string, init: RequestInit = {}) => {
     const pass = await issuePass({ secret: env.TURNSTILE_SECRET, hostname: "fossick.test", net: "unknown" });
     return handle(new Request(`https://fossick.test${path}`, { ...init, headers: { "X-Fossick-Pass": pass, ...init.headers } }), env);

@@ -1,5 +1,7 @@
 import { useRef, useState } from "react";
 import { CURVE, LEVELS, POINTS, SEVERITY_ORDER } from "../engine/score";
+import type { PopularItem } from "../engine/popular";
+import { Popular } from "./Popular";
 import { filesFromInput, type Picked } from "./intake";
 import { CopyButton, LEVEL_LABEL, SeverityTag } from "./ui";
 
@@ -20,7 +22,7 @@ const CHECKS: [string, string][] = [
   ["Libraries", "Matches bundled libraries against known vulnerabilities from RetireJS."],
 ];
 
-export function Home({ onText, onFiles, onSample }: { onText: (text: string, store: "chrome" | "edge") => void; onFiles: (picked: Picked[]) => void; onSample: () => void }) {
+export function Home({ onText, onFiles, onSample, onPopular }: { onText: (text: string, store: "chrome" | "edge") => void; onFiles: (picked: Picked[]) => void; onSample: () => void; onPopular: (item: PopularItem) => void }) {
   const [text, setText] = useState("");
   const [store, setStore] = useState<"chrome" | "edge">("chrome");
   const files = useRef<HTMLInputElement>(null);
@@ -94,6 +96,8 @@ export function Home({ onText, onFiles, onSample }: { onText: (text: string, sto
         </div>
       </section>
 
+      <Popular onOpen={onPopular} />
+
       <section className="explain">
         <h2>Check everything you have installed</h2>
         <p>Drop your browser's Extensions folder onto this page to audit every extension in the profile at once. Other profiles sit beside Default, in folders such as Profile 1.</p>
@@ -131,7 +135,7 @@ export function Home({ onText, onFiles, onSample }: { onText: (text: string, sto
         <p>
           There are two scores out of 100. <strong>Access</strong> is what the extension could do, now or after a bad update. <strong>Code</strong> is what the package itself contains that needs a closer look. Each finding adds points, and optional permissions add half. The more points there are, the less each extra one moves the score. One critical finding alone scores {Math.round(100 * (1 - Math.exp(-POINTS.critical / CURVE)))}.
         </p>
-        <p>The overall level is the higher of the two. A critical finding in the code, such as a failed signature check, always makes it very high.</p>
+        <p>The overall level is the higher of the two. What the code was seen doing is never averaged away: a critical finding there, such as a failed signature check, always makes it very high, and a high one makes it at least moderate.</p>
         <details>
           <summary>Show the formula</summary>
           <p>
