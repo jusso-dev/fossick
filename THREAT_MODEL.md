@@ -45,11 +45,13 @@ What matters most is that the verdict can be trusted. A hostile extension that g
 | --- | --- | --- | --- |
 | Chrome Web Store and Edge Add-ons | Package downloads and listings | Untrusted until the signature verifies | `worker/index.ts` |
 | Firefox Add-ons | API and downloads, straight from the page | Trusted over TLS, checksum compared | `src/app/stores.ts` |
+| Anthropic API | AI reviews | Trusted provider, untrusted answers | `worker/review.ts` |
+| Threat intelligence services | Address reputation | Third party opinions | `worker/intel.ts` |
 | Cloudflare Turnstile | Bot check | Trusted third party | `worker/gate.ts` |
 | RetireJS data | Library signatures | Reviewed copy | `src/data/retire.json` |
 | Daily results | JSON files on the `popular-data` branch | Made by this repository's workflow, shape checked by the page | `scripts/popular/check.ts` |
 
-There is no database or cookie. Recent scans are kept in the visitor's own browser storage. The daily results describe public extensions only.
+The Worker keeps AI reviews of public packages, a day of address results and today's usage counts without IP addresses. There are no cookies. Recent scans are kept in the visitor's own browser storage. The daily results describe public extensions only.
 
 ## Trust Boundaries
 
@@ -59,6 +61,7 @@ There is no database or cookie. Recent scans are kept in the visitor's own brows
 | TB-2 | Analysis result to page | Text from a package or a saved report is shown to the user and exported. | Text-only rendering, CSP, shape checks, safe exports |
 | TB-3 | Internet to Worker API | Anyone can call /api on the public hostname. | Turnstile, signed pass, rate limits, strict routes |
 | TB-4 | Worker to extension stores | The Worker fetches from Google and Microsoft and relays the bytes. | Host allowlist, manual redirects, signature check in the browser |
+| TB-6 | Worker to AI and intelligence services | Untrusted package text goes to a language model, and addresses go to lookup services. | Server-fetched code only, fixed answer form, quote checks, spending limits |
 | TB-5 | Source and CI to production | Dependencies, workflows and deploys decide what users run. | Pinned actions, read-only tokens, lockfile, no secrets in CI |
 
 ## Data Flow Diagram
@@ -87,6 +90,8 @@ flowchart LR
   API -->|"bytes, unchanged"| Page
   Page -->|"bot check"| TS
   API -->|"verify token"| TS
+  API -->|"code it fetched itself"| Claude["TB-6: Claude"]
+  API -->|"addresses"| Intel["TB-6: threat intelligence"]
   Daily["Daily workflow"] -->|"results branch"| API
   Page --> AMO
 ```
@@ -95,11 +100,11 @@ flowchart LR
 
 | STRIDE Category | Applicable Threat IDs | STRIDE+ Overlays Triggered | Summary / N/A Rationale |
 | --- | --- | --- | --- |
-| Spoofing | `TM-004`, `TM-005`, `TM-011`, `TM-013` | Cloud/IAM & Edge | Forged reports, borrowed identities and false passes. |
-| Tampering | `TM-001`, `TM-002`, `TM-003`, `TM-015`, `TM-016`, `TM-018`, `TM-019`, `TM-020`, `TM-021` | Cloud/IAM & Edge, Supply Chain & CI/CD | The largest group: a package, lookup, export or build that isn't what it seems. |
+| Spoofing | `TM-004`, `TM-005`, `TM-011`, `TM-013`, `TM-024` | AI/LLM & Agentic, Cloud/IAM & Edge | Forged reports, borrowed identities and false passes. |
+| Tampering | `TM-001`, `TM-002`, `TM-003`, `TM-015`, `TM-016`, `TM-018`, `TM-019`, `TM-020`, `TM-021`, `TM-023`, `TM-025` | AI/LLM & Agentic, Cloud/IAM & Edge, Supply Chain & CI/CD | The largest group: a package, lookup, export or build that isn't what it seems. |
 | Repudiation | `TM-017` | None | No accounts and no request logs, by choice. |
-| Information Disclosure | `TM-007`, `TM-008`, `TM-010`, `TM-014`, `TM-022` | Cloud/IAM & Edge, Supply Chain & CI/CD | Files under review, secrets, and the Worker's own network position. |
-| Denial of Service | `TM-009`, `TM-012` | Cloud/IAM & Edge | Hostile packages in the browser and floods against the Worker. |
+| Information Disclosure | `TM-007`, `TM-008`, `TM-010`, `TM-014`, `TM-022`, `TM-027` | Cloud/IAM & Edge, Supply Chain & CI/CD | Files under review, secrets, and the Worker's own network position. |
+| Denial of Service | `TM-009`, `TM-012`, `TM-026` | AI/LLM & Agentic, Cloud/IAM & Edge | Hostile packages in the browser and floods against the Worker. |
 | Elevation of Privilege | `TM-006` | None | There are no user roles. The page itself is the privilege worth stealing. |
 
 ## Threat Register
@@ -284,7 +289,7 @@ flowchart LR
 - **Attacker Control & Prerequisites:** Read access to the public repository or to responses.
 - **Attack Chain:** The Turnstile secret also signs passes.
 - **Evidence:** `cloudflare.config.ts`, `.gitignore`, `worker/index.ts` (problem)
-- **Mitigation:** The only secret is stored as a Worker secret. Sitekeys are public by design. Errors are fixed sentences. GitHub secret scanning and push protection are on. Rotating the secret also ends every pass.
+- **Mitigation:** Keys are stored as Worker secrets, and copied there from a vault without being shown. Sitekeys are public by design. Errors are fixed sentences. GitHub secret scanning and push protection are on. Rotating the secret also ends every pass.
 
 ### TM-015: Malicious dependency or change reaches production
 
@@ -389,6 +394,71 @@ flowchart LR
 - **Attack Chain:** Standalone
 - **Evidence:** `src/app/history.ts` (rememberScan, forgetScans), `src/app/Recent.tsx` (Recent)
 - **Mitigation:** The home page says that recent scans are kept in this browser, and one button clears them. At most 30 reports are kept, never the packages. Use a private window for packages you don't want remembered.
+
+### TM-023: Extension talks the AI reviewer into a clean verdict
+
+- **STRIDE:** Tampering
+- **STRIDE+:** AI/LLM & Agentic
+- **Trust Boundary:** TB-6: Worker to AI and intelligence services
+- **Likelihood:** high
+- **Impact:** high
+- **Status:** mitigated
+- **Attacker Control & Prerequisites:** The extension's author controls every character the model reads.
+- **Attack Chain:** A planted clean verdict lends trust to a hostile extension.
+- **Evidence:** `worker/review.ts` (INSTRUCTIONS, buildPrompt, checkAnswer), `scripts/judge.ts`, `tests/opinion.test.ts`
+- **Mitigation:** Package text sits between random markers and is declared untrusted. The model has no tools and can only fill in a fixed form. Attempts to steer it are reported to the reader. The review never changes the scores, which come from fixed rules, and a test case with a planted instruction is part of pnpm judge. A new kind of persuasion could still work.
+
+### TM-024: False verdict planted for someone else's extension
+
+- **STRIDE:** Spoofing
+- **STRIDE+:** AI/LLM & Agentic
+- **Trust Boundary:** TB-3: Internet to Worker API
+- **Likelihood:** medium
+- **Impact:** high
+- **Status:** mitigated
+- **Attacker Control & Prerequisites:** Any visitor, if the server took code or results from them.
+- **Attack Chain:** A saved verdict is shown to everyone.
+- **Evidence:** `worker/remote.ts` (openRemote), `worker/handle.ts` (aiReview), `worker/objects.ts` (Review)
+- **Mitigation:** The server fetches the package from the store over HTTPS and accepts nothing from the visitor except a store and an ID. Edge is left out because its downloads are not encrypted.
+
+### TM-025: AI wrongly accuses an honest extension
+
+- **STRIDE:** Tampering
+- **STRIDE+:** AI/LLM & Agentic
+- **Trust Boundary:** TB-6: Worker to AI and intelligence services
+- **Likelihood:** medium
+- **Impact:** high
+- **Status:** mitigated
+- **Attacker Control & Prerequisites:** No attacker needed. Models make mistakes.
+- **Attack Chain:** Harm to a developer, repeated to every visitor.
+- **Evidence:** `worker/review.ts` (checkAnswer), `src/app/Opinions.tsx` (AiOpinion)
+- **Mitigation:** Each concern must quote code that is really in the package, and an accusation with no surviving evidence is withdrawn. The page names the model, the date and how much was read, and says it can be wrong. There is no appeal process yet beyond opening an issue.
+
+### TM-026: Visitors run up the AI bill or use up lookup quotas
+
+- **STRIDE:** Denial of Service
+- **STRIDE+:** AI/LLM & Agentic
+- **Trust Boundary:** TB-3: Internet to Worker API
+- **Likelihood:** high
+- **Impact:** medium
+- **Status:** mitigated
+- **Attacker Control & Prerequisites:** Anyone who passes the bot check.
+- **Attack Chain:** The day's budget is gone, so reviews pause for everyone.
+- **Evidence:** `worker/objects.ts` (Ledger), `worker/budget.ts`, `tests/opinion.test.ts`
+- **Mitigation:** One ledger sets aside the worst-case cost before each call, so the daily limit holds under any load. Reviews are reused per version and limited per visitor. Using up the budget remains possible, and only pauses this one feature.
+
+### TM-027: Address checks reveal what someone is looking into
+
+- **STRIDE:** Information Disclosure
+- **STRIDE+:** None
+- **Trust Boundary:** TB-6: Worker to AI and intelligence services
+- **Likelihood:** medium
+- **Impact:** low
+- **Status:** accepted
+- **Attacker Control & Prerequisites:** The lookup services see the addresses, though not who asked.
+- **Attack Chain:** Standalone
+- **Evidence:** `worker/intel.ts` (checkAddresses), `src/app/Opinions.tsx` (AddressOpinion)
+- **Mitigation:** Accepted. Nothing is sent until the button is pressed, the text beside it says what is sent, private addresses are refused, and requests come from the server, not the visitor.
 
 ## Assumptions & Out of Scope
 

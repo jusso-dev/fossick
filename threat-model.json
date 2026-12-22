@@ -32,6 +32,11 @@
       "description": "The Worker fetches from Google and Microsoft and relays the bytes."
     },
     {
+      "id": "TB-6",
+      "name": "Worker to AI and intelligence services",
+      "description": "Untrusted package text goes to a language model, and addresses go to lookup services."
+    },
+    {
       "id": "TB-5",
       "name": "Source and CI to production",
       "description": "Dependencies, workflows and deploys decide what users run."
@@ -311,7 +316,7 @@
         "worker/index.ts"
       ],
       "chainedWith": [],
-      "mitigation": "The only secret is stored as a Worker secret. Sitekeys are public by design. Errors are fixed sentences. GitHub secret scanning and push protection are on. Rotating the secret also ends every pass."
+      "mitigation": "Keys are stored as Worker secrets, and copied there from a vault without being shown. Sitekeys are public by design. Errors are fixed sentences. GitHub secret scanning and push protection are on. Rotating the secret also ends every pass."
     },
     {
       "id": "TM-015",
@@ -466,6 +471,107 @@
       ],
       "chainedWith": [],
       "mitigation": "The home page says that recent scans are kept in this browser, and one button clears them. At most 30 reports are kept, never the packages. Use a private window for packages you don't want remembered."
+    },
+    {
+      "id": "TM-023",
+      "title": "Extension talks the AI reviewer into a clean verdict",
+      "stride": "Tampering",
+      "stridePlus": [
+        "AI/LLM & Agentic"
+      ],
+      "trustBoundary": "TB-6",
+      "likelihood": "high",
+      "impact": "high",
+      "status": "mitigated",
+      "attackerControl": "The extension's author controls every character the model reads.",
+      "prerequisites": "The extension's author controls every character the model reads.",
+      "evidence": [
+        "worker/review.ts",
+        "scripts/judge.ts",
+        "tests/opinion.test.ts"
+      ],
+      "chainedWith": [],
+      "mitigation": "Package text sits between random markers and is declared untrusted. The model has no tools and can only fill in a fixed form. Attempts to steer it are reported to the reader. The review never changes the scores, which come from fixed rules, and a test case with a planted instruction is part of pnpm judge. A new kind of persuasion could still work."
+    },
+    {
+      "id": "TM-024",
+      "title": "False verdict planted for someone else's extension",
+      "stride": "Spoofing",
+      "stridePlus": [
+        "AI/LLM & Agentic"
+      ],
+      "trustBoundary": "TB-3",
+      "likelihood": "medium",
+      "impact": "high",
+      "status": "mitigated",
+      "attackerControl": "Any visitor, if the server took code or results from them.",
+      "prerequisites": "Any visitor, if the server took code or results from them.",
+      "evidence": [
+        "worker/remote.ts",
+        "worker/handle.ts",
+        "worker/objects.ts"
+      ],
+      "chainedWith": [],
+      "mitigation": "The server fetches the package from the store over HTTPS and accepts nothing from the visitor except a store and an ID. Edge is left out because its downloads are not encrypted."
+    },
+    {
+      "id": "TM-025",
+      "title": "AI wrongly accuses an honest extension",
+      "stride": "Tampering",
+      "stridePlus": [
+        "AI/LLM & Agentic"
+      ],
+      "trustBoundary": "TB-6",
+      "likelihood": "medium",
+      "impact": "high",
+      "status": "mitigated",
+      "attackerControl": "No attacker needed. Models make mistakes.",
+      "prerequisites": "No attacker needed. Models make mistakes.",
+      "evidence": [
+        "worker/review.ts",
+        "src/app/Opinions.tsx"
+      ],
+      "chainedWith": [],
+      "mitigation": "Each concern must quote code that is really in the package, and an accusation with no surviving evidence is withdrawn. The page names the model, the date and how much was read, and says it can be wrong. There is no appeal process yet beyond opening an issue."
+    },
+    {
+      "id": "TM-026",
+      "title": "Visitors run up the AI bill or use up lookup quotas",
+      "stride": "Denial of Service",
+      "stridePlus": [
+        "AI/LLM & Agentic"
+      ],
+      "trustBoundary": "TB-3",
+      "likelihood": "high",
+      "impact": "medium",
+      "status": "mitigated",
+      "attackerControl": "Anyone who passes the bot check.",
+      "prerequisites": "Anyone who passes the bot check.",
+      "evidence": [
+        "worker/objects.ts",
+        "worker/budget.ts",
+        "tests/opinion.test.ts"
+      ],
+      "chainedWith": [],
+      "mitigation": "One ledger sets aside the worst-case cost before each call, so the daily limit holds under any load. Reviews are reused per version and limited per visitor. Using up the budget remains possible, and only pauses this one feature."
+    },
+    {
+      "id": "TM-027",
+      "title": "Address checks reveal what someone is looking into",
+      "stride": "Information Disclosure",
+      "stridePlus": [],
+      "trustBoundary": "TB-6",
+      "likelihood": "medium",
+      "impact": "low",
+      "status": "accepted",
+      "attackerControl": "The lookup services see the addresses, though not who asked.",
+      "prerequisites": "The lookup services see the addresses, though not who asked.",
+      "evidence": [
+        "worker/intel.ts",
+        "src/app/Opinions.tsx"
+      ],
+      "chainedWith": [],
+      "mitigation": "Accepted. Nothing is sent until the button is pressed, the text beside it says what is sent, private addresses are refused, and requests come from the server, not the visitor."
     }
   ]
 }

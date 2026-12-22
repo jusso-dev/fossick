@@ -30,9 +30,11 @@
     "build:local": "tsc && vite build --mode sandbox",
     "popular:discover": "tsx scripts/popular/discover.ts",
     "popular:check": "tsx scripts/popular/check.ts",
-    "build:schema": "tsx scripts/build-schema.ts"
+    "build:schema": "tsx scripts/build-schema.ts",
+    "judge": "tsx scripts/judge.ts"
   },
   "dependencies": {
+    "@anthropic-ai/sdk": "^1.24.0",
     "@fontsource-variable/archivo": "^5.3.1",
     "@fontsource-variable/atkinson-hyperlegible-mono": "^5.3.1",
     "acorn": "^8.19.2",

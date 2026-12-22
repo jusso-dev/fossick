@@ -60,6 +60,12 @@ export async function solvedChallenge(token: unknown, options: { secret: string;
   }
 }
 
+/** Stands in for a visitor when counting a daily allowance. It can't be turned back into an address, and changes daily. */
+export async function visitorCode(net: string, secret: string, day = new Date().toISOString().slice(0, 10)): Promise<string> {
+  const code = new Uint8Array(await crypto.subtle.sign("HMAC", await keyFrom(`visitor:${secret}`), encoder.encode(`${day}|${net}`)));
+  return Array.from(code.subarray(0, 12), (b) => b.toString(16).padStart(2, "0")).join("");
+}
+
 const keyFrom = (secret: string) => crypto.subtle.importKey("raw", encoder.encode(`fossick-pass-v1:${secret}`), { name: "HMAC", hash: "SHA-256" }, false, ["sign", "verify"]);
 const message = (expires: number, hostname: string, net: string) => encoder.encode(`${expires}|${hostname}|${net}`);
 

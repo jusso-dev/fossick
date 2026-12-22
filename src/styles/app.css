@@ -813,6 +813,63 @@ thead [aria-sort] button {
   font-weight: var(--weight-strong);
 }
 
+/* Second opinions */
+.opinions {
+  display: grid;
+  gap: var(--space-6);
+}
+.opinions:empty {
+  display: none;
+}
+.opinion {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-3);
+  padding-top: var(--space-5);
+  border-top: 1px solid var(--line-strong);
+}
+.opinion > p {
+  max-width: 70ch;
+}
+.opinion-verdict {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-1) var(--space-2);
+}
+.opinion-verdict strong {
+  font-size: var(--text-l);
+}
+.opinion-verdict span {
+  color: var(--ink-soft);
+}
+.opinion .date {
+  white-space: normal;
+}
+.opinion summary {
+  cursor: pointer;
+}
+.concerns li {
+  display: grid;
+  grid-template-columns: 16px minmax(0, 1fr);
+  gap: var(--space-3);
+  padding-block: var(--space-3);
+  border-top: 1px solid var(--line);
+}
+.concerns .mark {
+  margin-top: var(--space-1);
+}
+.concerns p {
+  max-width: 70ch;
+}
+.concerns code {
+  display: block;
+  margin-top: var(--space-1);
+  padding: var(--space-2) var(--space-3);
+  background: var(--sunk);
+  border-radius: var(--radius);
+}
+
 /* Tabs */
 .tabs {
   display: flex;

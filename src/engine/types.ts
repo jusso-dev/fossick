@@ -1,4 +1,5 @@
 /** Shared shapes. A Report is plain JSON so it can be saved, re-opened and compared later. */
+import type { AddressCheck, AiReview } from "./opinion";
 
 export type Severity = "critical" | "high" | "medium" | "low" | "info";
 
@@ -174,6 +175,9 @@ export interface Report {
   /** The higher of the two axis levels, raised to "very high" by a critical finding in the code, and to at least "moderate" by a high one. */
   level: Level;
   capabilities: string[];
+  /** Second opinions from the server, when someone has asked for them. */
+  review?: AiReview | null;
+  addresses?: AddressCheck[];
   findings: Finding[];
   permissions: PermissionRow[];
   hosts: HostRow[];

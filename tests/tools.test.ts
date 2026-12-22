@@ -4,7 +4,7 @@ import { compare } from "../src/engine/compare";
 import { toCsv, toMarkdown, toPolicy } from "../src/engine/export";
 import { parseTargets } from "../src/engine/lookup";
 import { issuePass } from "../worker/gate";
-import { handle } from "../worker/index";
+import { handle } from "../worker/handle";
 import { readChromeListing, readEdgeListing } from "../worker/listing";
 import { source } from "./build";
 

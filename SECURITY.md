@@ -23,5 +23,8 @@ An extension under review may be built to attack or fool the tool reviewing it. 
 - It accepts a store name and a 32-letter ID, nothing else. It follows redirects by hand and only to known store hosts.
 - Lookups need a Turnstile check first, which gives a pass for 15 minutes. The pass is signed, and tied to one network and one hostname. If the check can't be verified, the answer is no.
 - Lookups are limited per network, per block of neighbouring networks, and overall. Cloudflare counts these per location, so treat them as approximate.
-- It refuses requests from other websites, stores nothing and has request logging turned off.
+- It refuses requests from other websites, and request logging is turned off. It keeps AI reviews of public packages, a day of address results, and today's usage counts, which hold no IP addresses.
+- AI reviews only read packages the server fetched itself. Package text is treated as hostile, sits between markers it can't guess, and can only produce an answer in a fixed form. Quotes are checked against the code.
+- A single ledger sets aside the most a review could cost before it starts, so spending can't pass the daily limit however many requests arrive at once.
+- Address checks refuse private and internal addresses.
 - A looked-up package is only used if the store's signature checks out in the browser.

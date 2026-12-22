@@ -53,6 +53,8 @@
           "libraries",
           "files",
           "manifest",
+          "review",
+          "addresses",
           "coverage"
         ],
         "properties": {
@@ -896,6 +898,192 @@
           },
           "manifest": {
             "type": "string"
+          },
+          "review": {
+            "anyOf": [
+              {
+                "type": "object",
+                "description": "A second opinion written by an AI model. Null when nobody has asked for one. It never changes the scores.",
+                "required": [
+                  "verdict",
+                  "confidence",
+                  "summary",
+                  "purpose",
+                  "concerns",
+                  "manipulation",
+                  "version",
+                  "model",
+                  "reviewed",
+                  "coverage"
+                ],
+                "properties": {
+                  "verdict": {
+                    "enum": [
+                      "no concerns",
+                      "needs review",
+                      "suspicious",
+                      "malicious"
+                    ]
+                  },
+                  "confidence": {
+                    "enum": [
+                      "low",
+                      "medium",
+                      "high"
+                    ]
+                  },
+                  "summary": {
+                    "type": "string"
+                  },
+                  "purpose": {
+                    "type": "string"
+                  },
+                  "concerns": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "required": [
+                        "title",
+                        "severity",
+                        "path",
+                        "quote",
+                        "why"
+                      ],
+                      "properties": {
+                        "title": {
+                          "type": "string"
+                        },
+                        "severity": {
+                          "enum": [
+                            "high",
+                            "medium",
+                            "low"
+                          ]
+                        },
+                        "path": {
+                          "type": "string"
+                        },
+                        "quote": {
+                          "type": "string"
+                        },
+                        "why": {
+                          "type": "string"
+                        }
+                      }
+                    }
+                  },
+                  "manipulation": {
+                    "type": "boolean"
+                  },
+                  "version": {
+                    "type": "string",
+                    "description": "The version the AI read, which may be older than identity.version."
+                  },
+                  "model": {
+                    "type": "string"
+                  },
+                  "reviewed": {
+                    "type": "string"
+                  },
+                  "coverage": {
+                    "type": "object",
+                    "required": [
+                      "scripts",
+                      "filesRead",
+                      "charsRead",
+                      "charsTotal"
+                    ],
+                    "properties": {
+                      "scripts": {
+                        "type": "number"
+                      },
+                      "filesRead": {
+                        "type": "number"
+                      },
+                      "charsRead": {
+                        "type": "number"
+                      },
+                      "charsTotal": {
+                        "type": "number"
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "A second opinion written by an AI model. Null when nobody has asked for one. It never changes the scores."
+          },
+          "addresses": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "description": "Threat intelligence results for outside addresses. Empty when they have not been checked.",
+              "required": [
+                "host",
+                "verdict",
+                "ip",
+                "hits",
+                "notes",
+                "checked"
+              ],
+              "properties": {
+                "host": {
+                  "type": "string"
+                },
+                "verdict": {
+                  "enum": [
+                    "malicious",
+                    "suspicious",
+                    "clean",
+                    "unknown"
+                  ]
+                },
+                "ip": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "hits": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "required": [
+                      "source",
+                      "detail",
+                      "link"
+                    ],
+                    "properties": {
+                      "source": {
+                        "type": "string"
+                      },
+                      "detail": {
+                        "type": "string"
+                      },
+                      "link": {
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      }
+                    }
+                  }
+                },
+                "notes": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "checked": {
+                  "type": "string"
+                }
+              }
+            },
+            "description": "Threat intelligence results for outside addresses. Empty when they have not been checked."
           },
           "coverage": {
             "type": "object",

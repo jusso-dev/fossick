@@ -1,11 +1,13 @@
-import { useId, useState, type Dispatch, type KeyboardEvent } from "react";
+import { useCallback, useId, useState, type Dispatch, type KeyboardEvent } from "react";
 import { toMarkdown } from "../engine/export";
 import { toJson } from "../engine/format";
 import { TOOL } from "../engine/tool";
+import type { AddressCheck, AiReview } from "../engine/opinion";
 import type { Evidence, Report } from "../engine/types";
 import { CompareTab } from "./CompareTab";
 import { Core } from "./Core";
 import { Findings } from "./Findings";
+import { AddressOpinion, AiOpinion } from "./Opinions";
 import { SourceViewer } from "./SourceViewer";
 import type { Action, Item } from "./state";
 import { FilesTab, LibrariesTab, ManifestTab, NetworkTab, PermissionsTab } from "./Tabs";
@@ -67,6 +69,11 @@ export function ReportView({ item, others, dispatch, onAnalyse }: { item: DoneIt
   };
   const name = `fossick-${fileName(r.identity.name)}-${fileName(r.identity.version)}`;
   const { coverage: c } = r;
+  // Second opinions are kept on the report, so they are saved and exported with it.
+  const onReview = useCallback((review: AiReview) => dispatch({ type: "opinion", key: item.key, opinion: { review } }), [dispatch, item.key]);
+  const onAddresses = useCallback((addresses: AddressCheck[]) => dispatch({ type: "opinion", key: item.key, opinion: { addresses } }), [dispatch, item.key]);
+  const reported = r.addresses?.filter((a) => a.verdict === "malicious") ?? [];
+  const accused = r.review && (r.review.verdict === "malicious" || r.review.verdict === "suspicious") ? r.review : null;
   const gaps = [
     c.textOnly.length ? `${plural(c.textOnly.length, "script")} could only be read as text` : "",
     c.skipped.length ? `${plural(c.skipped.length, "file")} could not be read` : "",
@@ -125,6 +132,16 @@ export function ReportView({ item, others, dispatch, onAnalyse }: { item: DoneIt
             <LevelMark level={r.level} />
             {headline}
           </h2>
+          {accused && (
+            <p className="notice">
+              <strong>The AI review says the code looks {accused.verdict}.</strong> Read its reasons below.
+            </p>
+          )}
+          {reported.length > 0 && (
+            <p className="notice">
+              <strong>{reported.length === 1 ? "An address" : `${reported.length} addresses`} in this code {reported.length === 1 ? "is" : "are"} reported as malicious.</strong> See the address check below.
+            </p>
+          )}
           <div className="verdict-columns">
           {evidence.length > 0 && (
             <div>
@@ -169,6 +186,11 @@ export function ReportView({ item, others, dispatch, onAnalyse }: { item: DoneIt
         </section>
         <Core title="Access" question="What it could do, now or after a bad update" score={r.access} />
         <Core title="Code" question="What the package contains that needs a closer look" score={r.code} />
+      </div>
+
+      <div className="opinions">
+        {(item.target?.store === "chrome" || item.target?.store === "firefox") && <AiOpinion target={item.target} version={r.identity.version} saved={r.review ?? undefined} onReview={onReview} onOpen={open} />}
+        <AddressOpinion report={r} onAddresses={onAddresses} />
       </div>
 
       <dl className="facts">

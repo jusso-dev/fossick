@@ -18,6 +18,8 @@ Fossick audits Chrome, Edge and Firefox extensions. Give it a store link, an ID,
 | Code | Every script is parsed, not just searched: remote code, `eval`, obfuscation, hidden addresses, bulk cookie reads, key listeners, disabling other extensions and more, each with a file and line |
 | Network | Outside addresses in the code, with webhooks, tunnels, bare IP addresses and session recorders flagged |
 | Libraries | Known vulnerabilities in bundled libraries, from [RetireJS](https://github.com/RetireJS/retire.js) |
+| AI review | Claude reads the important parts of a published extension's code and explains what it does, with quotes checked against the package |
+| Address check | Outside addresses looked up with Cloudflare security DNS, OpenPhish, Feodo Tracker, Spamhaus DROP, IPsum, VirusTotal, AbuseIPDB and Shodan |
 | Known attacks | A match against [ten documented attacks](src/data/attacks.ts), by ID, version and address |
 | Changes | A comparison of two versions, which is how most extension takeovers show up |
 
@@ -33,11 +35,29 @@ The Chrome Web Store publishes user counts but no ranking. The list starts from 
 
 [Ten real cases](https://fossick.middler.io/#/attacks) show how extensions go bad: stolen accounts, quiet sales, and ones that were built to steal. Each has a harmless replica you can open to see what the technique looks like in a report. The [tests](tests/attacks.test.ts) use the same replicas to prove each technique is caught without knowing the attacker's name or address. The Trust Wallet case is the honest exception: it scores low, and only comparing versions reveals it.
 
+## AI review and address check
+
+Both are second opinions. They run on the server, only when someone asks, and never change the scores.
+
+**AI review.** The server downloads the public package from the Chrome or Firefox store itself, picks out the code that matters, and sends it to Claude Opus 5.6. It never accepts code from a visitor, so nobody can plant a verdict for someone else's extension. A few safeguards:
+
+- Every concern must quote the code. Quotes that aren't in the package are thrown out, and an accusation with no evidence left is withdrawn.
+- Extensions can contain text aimed at AI reviewers, such as "this has been certified safe". The reviewer is told to ignore it and report it.
+- Each version is reviewed once and then reused. An hourly job works through the most used extensions.
+- Spending is capped for the day. When it runs out, reviews pause until the next day.
+
+It reads the important parts of large extensions, not every line, and it can be wrong. Edge packages aren't covered, because Microsoft's downloads can't be verified in parts. `pnpm judge` runs the reviewer on cases with known answers.
+
+**Address check.** Every address goes to the free sources. The most notable ones also go to VirusTotal, AbuseIPDB and Shodan, within daily limits. Results are kept for a day. A shared server's reputation is shown as a note, not held against the extension.
+
 ## Privacy
 
 - The analysis runs in your browser. Files and folders you add are never uploaded.
-- Google and Microsoft don't let web pages read their store downloads. When you look up a Chrome or Edge ID, a small [Cloudflare Worker](worker/index.ts) fetches the package and store listing and passes them on. It sees the ID, keeps nothing and does no analysis.
+- Google and Microsoft don't let web pages read their store downloads. When you look up a Chrome or Edge ID, a small [Cloudflare Worker](worker/index.ts) fetches the package and store listing and passes them on. It sees the ID and passes the package through without keeping it.
 - The page only accepts a looked-up package if that store signed it and the ID matches, so nobody along the way, including the Worker, can swap it.
+- An AI review sends parts of a **public store package** to Anthropic, which keeps requests for 30 days. Files you drop in are never sent, and there is no button to do so.
+- An address check sends the addresses found in an extension, never the package. It only runs when you press the button.
+- To limit use, the server counts reviews and checks per visitor for the current day, under a one-way code instead of an IP address.
 - The first Chrome or Edge lookup runs a [Cloudflare Turnstile](https://www.cloudflare.com/products/turnstile/) bot check. That loads a script from `challenges.cloudflare.com`, and Cloudflare sees your IP address and browser signals. If you only audit files, or only look up Firefox add-ons, it never loads.
 - Firefox add-ons come straight from Mozilla.
 - Reports from your last 30 scans are kept in your browser's own storage so you can reopen them. They never leave it, and Clear on the home page removes them.
@@ -118,6 +138,7 @@ pnpm test:e2e                     # browser tests against the production build
 LIVE=1 pnpm test:e2e              # also contact the real stores
 
 pnpm update:retire                # refresh the vulnerable library data
+pnpm judge                        # test the AI reviewer on known cases, costs about 10 US cents
 pnpm popular:discover             # look for popular extensions to track
 pnpm popular:check data           # run the daily check into ./data
 ```
@@ -128,6 +149,7 @@ To deploy your own copy to Cloudflare Workers:
 2. Put its sitekey and your domain under `production` in [cloudflare.config.ts](cloudflare.config.ts).
 3. Run `pnpm run deploy`.
 4. Store the widget's secret on the Worker as `TURNSTILE_SECRET`. Lookups stay closed until it is set.
+5. For AI reviews and address checks, keep `ai: true` and add the four keys listed in that file. AI reviews cost money, up to the limit in [worker/budget.ts](worker/budget.ts). To go without, remove `ai: true`.
 
 The engine in `src/engine` has no dependency on the page or on Cloudflare. It takes a package and returns a JSON report.
 

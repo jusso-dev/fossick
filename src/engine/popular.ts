@@ -1,6 +1,6 @@
 /** The daily check of widely used extensions: the shape of its results, shared by the script, the Worker and the page. */
 import { compare } from "./compare";
-import { fits, list, maybe, object } from "./format";
+import { fits, list, maybe, object } from "./shape";
 import type { Level, Report } from "./types";
 
 export interface PopularChange {

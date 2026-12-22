@@ -80,13 +80,13 @@ async function getPass(sitekey: string): Promise<string> {
 
 const wait = (seconds: number) => new Promise((resolve) => setTimeout(resolve, seconds * 1000));
 
-/** Fetches from /api, doing the bot check when asked and waiting out rate limits, so long lists finish by themselves. */
-export async function storeFetch(path: string, onNote: (text: string) => void): Promise<Response> {
+/** Calls /api, doing the bot check when asked and waiting out rate limits, so long lists finish by themselves. */
+export async function storeFetch(path: string, onNote: (text: string) => void, init: RequestInit = {}): Promise<Response> {
   let checks = 0;
   let waits = 0;
   for (;;) {
     const used = pass;
-    const response = await fetch(path, { credentials: "omit", headers: used ? { "X-Fossick-Pass": used } : {} });
+    const response = await fetch(path, { ...init, credentials: "omit", headers: { ...(init.headers as Record<string, string> | undefined), ...(used ? { "X-Fossick-Pass": used } : {}) } });
     if (response.status === 401 && checks < 2) {
       // Another lookup may have finished the check while this one was in flight.
       if (used === pass) {
@@ -98,7 +98,8 @@ export async function storeFetch(path: string, onNote: (text: string) => void): 
       }
       continue;
     }
-    if (response.status === 429 && waits < 6) {
+    // A daily limit has no Retry-After, because waiting here wouldn't help.
+    if (response.status === 429 && response.headers.has("Retry-After") && waits < 6) {
       waits++;
       const seconds = Math.min(60, Number(response.headers.get("Retry-After")) || 30);
       onNote(`Lookup limit reached. Trying again in ${seconds} seconds`);

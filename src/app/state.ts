@@ -1,6 +1,7 @@
 import type { Source } from "../engine/analyse";
 import type { Decision } from "../engine/export";
 import type { Target } from "../engine/lookup";
+import type { AddressCheck, AiReview } from "../engine/opinion";
 import type { Report } from "../engine/types";
 
 export interface Item {
@@ -31,6 +32,7 @@ export type Action =
   | { type: "add"; items: Item[] }
   | { type: "update"; key: string; change: Partial<Item> }
   | { type: "decide"; key: string; decision: Decision | undefined }
+  | { type: "opinion"; key: string; opinion: { review: AiReview } | { addresses: AddressCheck[] } }
   | { type: "remove"; key: string }
   | { type: "view"; view: string };
 
@@ -48,6 +50,8 @@ export function reduce(state: State, action: Action): State {
       const id = state.items.find((i) => i.key === action.key)?.report?.identity.id;
       return { ...state, items: state.items.map((i) => (i.key === action.key || (id && i.report?.identity.id === id) ? { ...i, decision: action.decision } : i)) };
     }
+    case "opinion":
+      return { ...state, items: state.items.map((i) => (i.key === action.key && i.report ? { ...i, report: { ...i.report, ...action.opinion } } : i)) };
     case "remove": {
       const items = state.items.filter((i) => i.key !== action.key);
       return { items, view: state.view !== action.key ? (items.length ? state.view : "home") : items.length ? "all" : "home" };

@@ -40,7 +40,7 @@ export function crc32(b: Uint8Array): number {
  * ZIP field 0x7075 gives an entry a second name, and Chrome installs the file under that one. It exists for names that
  * aren't plain ASCII. Two different ASCII names can only be there to show reviewers one file and run another.
  */
-function installedName(name: string, raw: Uint8Array, extra: Uint8Array): string {
+export function installedName(name: string, raw: Uint8Array, extra: Uint8Array): string {
   const view = new DataView(extra.buffer, extra.byteOffset, extra.byteLength);
   for (let i = 0; i + 4 <= extra.length; ) {
     const size = view.getUint16(i + 2, true);

@@ -6,6 +6,8 @@
  */
 import { isObject } from "./manifest";
 import type { Decision } from "./export";
+import { ADDRESS_CHECK, AI_REVIEW } from "./opinion";
+import { complete, fits, list, maybe, object, one, type Shape } from "./shape";
 import type { Report } from "./types";
 
 export const FORMAT = "fossick.results/1";
@@ -20,13 +22,6 @@ export interface Results {
   count: number;
   results: Result[];
 }
-
-type Primitive = "string" | "number" | "boolean";
-export type Shape = Primitive | { one: readonly string[] } | { maybe: Shape } | { list: Shape; mayBeMissing?: true } | { fields: { [key: string]: Shape } };
-export const object = (fields: { [key: string]: Shape }): Shape => ({ fields });
-export const list = (of: Shape): Shape => ({ list: of });
-export const maybe = (of: Shape): Shape => ({ maybe: of });
-const one = (...values: string[]): Shape => ({ one: values });
 
 const severity = one("critical", "high", "medium", "low", "info");
 const level = one("very high", "high", "moderate", "low");
@@ -62,25 +57,10 @@ const RESULT = object({
   libraries: list(object({ name: "string", version: "string", path: "string", detectedBy: one("file name", "file content", "file hash"), vulnerabilities: list(object({ severity, summary: "string", ids: list("string"), links: list("string"), below: maybe("string") })) })),
   files: list(object({ path: "string", size: "number", sha256: "string" })),
   manifest: "string",
+  review: maybe(AI_REVIEW),
+  addresses: { list: ADDRESS_CHECK, mayBeMissing: true },
   coverage: object({ scripts: "number", parsed: "number", textOnly: list("string"), addressLists: list("string"), skipped: list(object({ path: "string", reason: "string" })), libraryDataFrom: "string" }),
 });
-
-/** True when a value has this shape. Fields that may be null may also be missing, as in reports held in memory. */
-export function fits(value: unknown, shape: Shape): boolean {
-  if (typeof shape === "string") return typeof value === shape;
-  if ("one" in shape) return typeof value === "string" && shape.one.includes(value);
-  if ("maybe" in shape) return value === null || value === undefined || fits(value, shape.maybe);
-  if ("list" in shape) return (shape.mayBeMissing && value === undefined) || (Array.isArray(value) && value.every((v) => fits(v, shape.list)));
-  return isObject(value) && Object.entries(shape.fields).every(([key, inner]) => fits((value as Record<string, unknown>)[key], inner));
-}
-
-/** The same value with every field present and in a fixed order, so two exports can be compared line by line. */
-function complete(value: unknown, shape: Shape): unknown {
-  if (typeof shape === "string" || "one" in shape) return value;
-  if ("maybe" in shape) return value === null || value === undefined ? null : complete(value, shape.maybe);
-  if ("list" in shape) return ((value as unknown[] | undefined) ?? []).map((v) => complete(v, shape.list));
-  return Object.fromEntries(Object.entries(shape.fields).map(([key, inner]) => [key, complete((value as Record<string, unknown>)[key], inner)]));
-}
 
 export function toResults(reports: { report: Report; decision?: Decision | null | undefined }[], tool: string, now = new Date()): Results {
   return {
@@ -132,6 +112,9 @@ const ABOUT: Record<string, string> = {
   "results.permissions.referenced": "Whether any script mentions the matching browser API. Null when that can't be judged.",
   "results.endpoints.called": "The address is passed straight to a network call.",
   "results.endpoints.listed": "Only seen in filter lists or page selectors, so not scored.",
+  "results.review": "A second opinion written by an AI model. Null when nobody has asked for one. It never changes the scores.",
+  "results.review.version": "The version the AI read, which may be older than identity.version.",
+  "results.addresses": "Threat intelligence results for outside addresses. Empty when they have not been checked.",
   "results.coverage": "What was read, so gaps are visible.",
 };
 

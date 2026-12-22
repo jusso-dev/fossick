@@ -67,6 +67,43 @@ test("the daily list can be searched and opens a full report", async ({ page }) 
   await expect(page.getByText("Not in this list")).toBeVisible();
 });
 
+test("second opinions are shown, explained, and saved with the report", async ({ page }) => {
+  await openSample(page);
+  const [download] = await Promise.all([page.waitForEvent("download"), page.getByRole("button", { name: "Save as JSON" }).click()]);
+  const report = readFileSync(await download.path(), "utf8");
+  const item = { rank: 1, id: ID, name: "Margin Notes", users: 5e6, version: "1.5.0", level: "high", access: 60, code: 10, known: false, scanned: "2026-12-22T00:00:00.000Z" };
+  const review = {
+    verdict: "suspicious", confidence: "medium", summary: "It sends cookies to an outside server.", purpose: "It says it saves notes, and the code does more than that.", manipulation: true, version: "1.4.0", model: "claude-opus-5-6", reviewed: "2026-12-21T00:00:00.000Z",
+    concerns: [{ title: "Takes every cookie", severity: "high", path: "background.js", quote: "chrome.cookies.getAll({})", why: "Cookies can keep someone signed in." }],
+    coverage: { scripts: 4, filesRead: 3, charsRead: 900, charsTotal: 1000 },
+  };
+  const checked = "2026-12-22T00:00:00.000Z";
+  const results = [
+    { host: "sync.margin-notes.example.net", verdict: "clean", ip: "198.51.100.7", hits: [], notes: [], checked },
+    { host: "203.0.113.24", verdict: "malicious", ip: "203.0.113.24", hits: [{ source: "AbuseIPDB", detail: "Abuse confidence 100%, from 90 reports in 90 days", link: "https://www.abuseipdb.com/check/203.0.113.24" }], notes: ["Network run by Example"], checked },
+  ];
+  let polls = 0;
+  await page.route("**/api/popular", (r) => r.fulfill({ json: { schema: "fossick.popular/1", checked, items: [item], failed: [] } }));
+  await page.route("**/api/popular/*", (r) => r.fulfill({ body: report, contentType: "application/json" }));
+  await page.route("**/api/review/**", (r) => r.fulfill({ json: r.request().method() === "POST" ? { status: "running", since: 1 } : polls++ ? { status: "done", review } : { status: "none" } }));
+  await page.route("**/api/addresses", (r) => r.fulfill({ json: { results } }));
+  await page.goto("/");
+  await page.getByRole("button", { name: "Margin Notes" }).click();
+  await page.getByRole("button", { name: "Review the code with AI" }).click();
+  await expect(page.getByText("Claude is reading the code")).toBeVisible();
+  await expect(page.locator(".opinion-verdict")).toContainText("The code looks suspicious", { timeout: 9000 });
+  await expect(page.getByText("text written to influence an AI reviewer")).toBeVisible();
+  await expect(page.getByText("This covers version 1.4.0, not 1.5.0")).toBeVisible();
+  await page.getByRole("button", { name: /^Check 2 addresses/ }).click();
+  await expect(page.getByText("1 address has been reported")).toBeVisible();
+  await expect(page.getByText("An address in this code is reported as malicious")).toBeVisible();
+  expect((await new AxeBuilder({ page }).analyze()).violations).toEqual([]);
+  const [saved] = await Promise.all([page.waitForEvent("download"), page.getByRole("button", { name: "Save as JSON" }).click()]);
+  const out = JSON.parse(readFileSync(await saved.path(), "utf8"));
+  expect(out.results[0].review.verdict).toBe("suspicious");
+  expect(out.results[0].addresses).toHaveLength(2);
+});
+
 test("past attacks are listed and each opens an example report", async ({ page }) => {
   await page.goto("/#/attacks");
   await expect(page.locator("article.attack")).toHaveCount(10);

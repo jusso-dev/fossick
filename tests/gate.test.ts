@@ -1,6 +1,6 @@
 import { afterEach, describe, expect, test, vi } from "vitest";
-import { area, checkPass, issuePass, network, PASS_SECONDS, solvedChallenge, TEST_SECRET } from "../worker/gate";
-import { handle, type Env } from "../worker/index";
+import { area, checkPass, issuePass, visitorCode, network, PASS_SECONDS, solvedChallenge, TEST_SECRET } from "../worker/gate";
+import { handle, type Env } from "../worker/handle";
 
 const ID = "ddkjiahejlhfcafbddmgiahcphecmpfh";
 const HOST = "fossick.test";
@@ -30,6 +30,14 @@ test("neighbouring networks share an area", () => {
   expect(area("2001:db8:1:2::1")).toBe("2001:db8:1::/48");
   expect(area("2001:db8:1:ff::1")).toBe(area("2001:db8:1:2::1"));
   expect(area("203.0.113.5")).toBe("203.0.113.0/24");
+});
+
+test("a visitor's code hides the address, and changes every day", async () => {
+  const code = await visitorCode("203.0.113.5", secret, "2026-12-22");
+  expect(code).toMatch(/^[0-9a-f]{24}$/);
+  expect(await visitorCode("203.0.113.5", secret, "2026-12-22")).toBe(code);
+  expect(await visitorCode("203.0.113.5", secret, "2026-12-23")).not.toBe(code);
+  expect(await visitorCode("203.0.113.6", secret, "2026-12-22")).not.toBe(code);
 });
 
 describe("passes", () => {
