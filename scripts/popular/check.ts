@@ -75,8 +75,11 @@ async function scan(l: Listed): Promise<Report> {
     const { stdout } = await run(process.execPath, ["--max-old-space-size=3072", "--import", "tsx", join(root, "scripts/popular/scan-one.ts"), path, l.id, JSON.stringify(listing)], { cwd: root, timeout: 150_000, killSignal: "SIGKILL", maxBuffer: 128 * 1024 * 1024, env: { PATH: process.env.PATH ?? "", HOME: temp } });
     return JSON.parse(stdout) as Report;
   } catch (e) {
-    const error = e as { killed?: boolean; stderr?: string; message: string };
-    throw new Error(error.killed ? "The analysis took too long" : (/Error: ([^\n]+)/.exec(error.stderr ?? "")?.[1] ?? "The analysis failed"), { cause: e });
+    const error = e as { killed?: boolean; stderr?: string; code?: unknown; signal?: string; message: string };
+    // The full output goes to the log. Only a short reason is published.
+    if (error.stderr) console.warn(error.stderr.slice(-1500));
+    const reason = /Error: ([^\n]+)/.exec(error.stderr ?? "")?.[1] ?? `The analysis stopped (${error.signal ?? error.code ?? error.message.slice(0, 80)})`;
+    throw new Error(error.killed ? "The analysis took too long" : reason, { cause: e });
   } finally {
     rmSync(path, { force: true });
   }

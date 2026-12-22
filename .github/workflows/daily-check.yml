@@ -5,6 +5,10 @@ on:
     # 4:23 am in Sydney in summer, 3:23 am in winter. Off the hour, when GitHub is less busy.
     - cron: "23 17 * * *"
   workflow_dispatch:
+    inputs:
+      top:
+        description: How many extensions to check. Fewer is handy for a trial run on a branch.
+        default: "100"
   push:
     branches: [main]
     paths: ["src/engine/**", "src/data/**", "scripts/popular/**", ".github/workflows/daily-check.yml"]
@@ -36,6 +40,8 @@ jobs:
           mkdir -p data
           git fetch --depth 1 https://github.com/${GITHUB_REPOSITORY}.git popular-data && git archive FETCH_HEAD | tar -x -C data || echo "No earlier results"
       - run: pnpm exec tsx scripts/popular/check.ts data
+        env:
+          TOP: ${{ inputs.top || '100' }}
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: popular
