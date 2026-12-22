@@ -418,8 +418,8 @@ flowchart LR
 - **Status:** mitigated
 - **Attacker Control & Prerequisites:** Any visitor, if the server took code or results from them.
 - **Attack Chain:** A saved verdict is shown to everyone.
-- **Evidence:** `worker/remote.ts` (openRemote), `worker/handle.ts` (aiReview), `worker/objects.ts` (Review)
-- **Mitigation:** The server fetches the package from the store over HTTPS and accepts nothing from the visitor except a store and an ID. Edge is left out because its downloads are not encrypted.
+- **Evidence:** `worker/remote.ts` (openRemote), `worker/handle.ts` (reviewScanned), `worker/objects.ts` (Review)
+- **Mitigation:** The server fetches the package from the store over HTTPS and accepts nothing from the visitor except an ID. Edge is left out because its downloads are not encrypted.
 
 ### TM-025: AI wrongly accuses an honest extension
 
@@ -445,7 +445,7 @@ flowchart LR
 - **Attacker Control & Prerequisites:** Anyone who passes the bot check.
 - **Attack Chain:** The day's budget is gone, so reviews pause for everyone.
 - **Evidence:** `worker/objects.ts` (Ledger), `worker/budget.ts`, `tests/opinion.test.ts`
-- **Mitigation:** One ledger sets aside the worst-case cost before each call, so the daily limit holds under any load. Reviews are reused per version and limited per visitor. Using up the budget remains possible, and only pauses this one feature.
+- **Mitigation:** One ledger sets aside the worst-case cost before each call, so the daily limit holds under any load. Nobody can ask for a review directly. One starts only when the server fetches a Chrome package for a scan, is reused per version, and is limited per visitor. Using up the budget remains possible, and only pauses this one feature.
 
 ### TM-027: Address checks reveal what someone is looking into
 

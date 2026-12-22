@@ -4,7 +4,7 @@
 export const DAILY_BUDGET = 5;
 /** The hourly job stops here, which leaves the rest for visitors. */
 export const JOB_BUDGET = 3;
-/** AI reviews one network may start. */
+/** AI reviews one network's scans may start in a day. Scans past that still work, without a new review. */
 export const REVIEWS_EACH = 6;
 /** Address checks one network may start. */
 export const CHECKS_EACH = 60;

@@ -512,7 +512,7 @@
         "worker/objects.ts"
       ],
       "chainedWith": [],
-      "mitigation": "The server fetches the package from the store over HTTPS and accepts nothing from the visitor except a store and an ID. Edge is left out because its downloads are not encrypted."
+      "mitigation": "The server fetches the package from the store over HTTPS and accepts nothing from the visitor except an ID. Edge is left out because its downloads are not encrypted."
     },
     {
       "id": "TM-025",
@@ -553,7 +553,7 @@
         "tests/opinion.test.ts"
       ],
       "chainedWith": [],
-      "mitigation": "One ledger sets aside the worst-case cost before each call, so the daily limit holds under any load. Reviews are reused per version and limited per visitor. Using up the budget remains possible, and only pauses this one feature."
+      "mitigation": "One ledger sets aside the worst-case cost before each call, so the daily limit holds under any load. Nobody can ask for a review directly. One starts only when the server fetches a Chrome package for a scan, is reused per version, and is limited per visitor. Using up the budget remains possible, and only pauses this one feature."
     },
     {
       "id": "TM-027",

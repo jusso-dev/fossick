@@ -85,15 +85,15 @@ test("second opinions are shown, explained, and saved with the report", async ({
   let polls = 0;
   await page.route("**/api/popular", (r) => r.fulfill({ json: { schema: "fossick.popular/1", checked, items: [item], failed: [] } }));
   await page.route("**/api/popular/*", (r) => r.fulfill({ body: report, contentType: "application/json" }));
-  await page.route("**/api/review/**", (r) => r.fulfill({ json: r.request().method() === "POST" ? { status: "running", since: 1 } : polls++ ? { status: "done", review } : { status: "none" } }));
+  await page.route("**/api/review/**", (r) => r.fulfill({ json: polls++ ? { status: "done", review } : { status: "running", since: 1 } }));
   await page.route("**/api/addresses", (r) => r.fulfill({ json: { results } }));
   await page.goto("/");
   await page.getByRole("button", { name: "Margin Notes" }).click();
-  await page.getByRole("button", { name: "Review the code with AI" }).click();
   await expect(page.getByText("Claude is reading the code")).toBeVisible();
   await expect(page.locator(".opinion-verdict")).toContainText("The code looks suspicious", { timeout: 9000 });
   await expect(page.getByText("text written to influence an AI reviewer")).toBeVisible();
   await expect(page.getByText("This covers version 1.4.0, not 1.5.0")).toBeVisible();
+  await expect(page.locator(".opinion").filter({ hasText: "AI review" }).getByRole("button", { name: /review|try again/i })).toHaveCount(0);
   await page.getByRole("button", { name: /^Check 2 addresses/ }).click();
   await expect(page.getByText("1 address has been reported")).toBeVisible();
   await expect(page.getByText("An address in this code is reported as malicious")).toBeVisible();

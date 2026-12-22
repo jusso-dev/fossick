@@ -6,7 +6,7 @@ import type { Target } from "../engine/lookup";
 import { storeFetch } from "./gate";
 import { OutLink, plural, ScanDate, SeverityMark } from "./ui";
 
-type State = { status: "loading" | "none" | "unavailable" } | { status: "running" } | { status: "failed"; message: string } | { status: "done"; review: AiReview };
+type State = { status: "loading" | "none" | "unavailable" } | { status: "running" | "failed" } | { status: "done"; review: AiReview };
 
 const VERDICT: Record<Verdict, { title: string; mark: "critical" | "high" | "medium" | "info" }> = {
   malicious: { title: "The code looks malicious", mark: "critical" },
@@ -16,16 +16,15 @@ const VERDICT: Record<Verdict, { title: string; mark: "critical" | "high" | "med
 };
 
 function readState(value: unknown): State {
-  const v = value as { status?: unknown; message?: unknown; review?: unknown } | null;
+  const v = value as { status?: unknown; review?: unknown } | null;
   if (v?.status === "done" && fits(v.review, AI_REVIEW)) return { status: "done", review: v.review as AiReview };
-  if (v?.status === "failed") return { status: "failed", message: String(v.message ?? "").slice(0, 300) };
-  if (v?.status === "running" || v?.status === "none") return { status: v.status };
+  if (v?.status === "running" || v?.status === "failed" || v?.status === "none") return { status: v.status };
   return { status: "unavailable" };
 }
 
+/** Shows the review the server made as part of the scan. There is nothing here to start one. */
 export function AiOpinion({ target, version, saved, onReview, onOpen }: { target: Target; version: string; saved: AiReview | undefined; onReview: (review: AiReview) => void; onOpen: ((at: Evidence, why?: string) => void) | undefined }) {
   const [state, setState] = useState<State>(saved ? { status: "done", review: saved } : { status: "loading" });
-  const [note, setNote] = useState("");
   const path = `/api/review/${target.store}/${encodeURIComponent(target.id)}`;
   const show = useCallback(
     (next: State) => {
@@ -53,19 +52,7 @@ export function AiOpinion({ target, version, saved, onReview, onOpen }: { target
     };
   }, [waiting, state.status, path, show]);
 
-  const start = async () => {
-    setNote("Starting");
-    try {
-      const response = await storeFetch(`${path}?version=${encodeURIComponent(version)}`, setNote, { method: "POST" });
-      const body = (await response.json()) as { error?: unknown };
-      if (response.ok) show(readState(body));
-      setNote(response.ok ? "" : String(body.error ?? "The review could not be started."));
-    } catch (e) {
-      setNote((e as Error).message);
-    }
-  };
-
-  if (state.status === "unavailable" || state.status === "loading") return null;
+  if (state.status === "unavailable" || state.status === "loading" || state.status === "none") return null;
   const review = state.status === "done" ? state.review : null;
   const outdated = review && review.version !== version;
   return (
@@ -115,20 +102,7 @@ export function AiOpinion({ target, version, saved, onReview, onOpen }: { target
         </>
       )}
       {state.status === "running" && <p role="status">Claude is reading the code. This usually takes less than a minute, and it carries on if you leave the page.</p>}
-      {state.status === "failed" && <p role="status">{state.message}</p>}
-      {(state.status === "none" || state.status === "failed" || outdated) && (
-        <>
-          {!review && state.status === "none" && <p>Ask Claude to read this extension's code and explain what it does in plain English. Fossick's server fetches the public package from the store and sends parts of it to Anthropic.</p>}
-          <div className="row">
-            <button type="button" className="button" onClick={start} disabled={note !== "" && !/\.$/.test(note)}>
-              {state.status === "failed" ? "Try again" : outdated ? `Review version ${version}` : "Review the code with AI"}
-            </button>
-            <span className="help" role="status">
-              {note}
-            </span>
-          </div>
-        </>
-      )}
+      {state.status === "failed" && <p role="status">There is no AI review of this version yet. The scores above don't use one.</p>}
     </section>
   );
 }

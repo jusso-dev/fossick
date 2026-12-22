@@ -3,7 +3,7 @@ import Anthropic from "@anthropic-ai/sdk";
 import { DurableObject } from "cloudflare:workers";
 import type { AddressCheck, AiReview } from "../src/engine/opinion";
 import type { Env } from "./handle";
-import { openRemote, type ReviewStore } from "./remote";
+import { openRemote } from "./remote";
 import { review, ReviewError, worstCost } from "./review";
 import { MAX_CHARS, selectCode } from "./select";
 
@@ -56,7 +56,6 @@ export type ReviewState = { status: "none" } | { status: "running"; since: numbe
 const EDITION = 1;
 const STUCK_MS = 8 * 60_000;
 interface Job {
-  store: ReviewStore;
   id: string;
   limit: number;
 }
@@ -95,7 +94,7 @@ export class Review extends DurableObject<Env> {
     let reserved = 0;
     let cost = 0;
     try {
-      const selection = await selectCode(await openRemote(job.store, job.id));
+      const selection = await selectCode(await openRemote(job.id));
       const previous = await this.ctx.storage.get<{ review: AiReview; edition: number }>("last");
       if (previous && previous.edition === EDITION && previous.review.version === selection.version) {
         await this.ctx.storage.put("state", { status: "done", review: previous.review, edition: EDITION });
@@ -112,7 +111,7 @@ export class Review extends DurableObject<Env> {
       cost = (e as { cost?: number }).cost ?? cost;
       // When a call fails part-way its cost isn't known, so what was set aside stays spent.
       if (e instanceof Anthropic.APIError && !cost) cost = e.status && e.status < 500 ? 0 : reserved;
-      console.error("review failed", job.store, job.id, e instanceof Error ? e.name : "error", e instanceof Anthropic.APIError ? e.status : "");
+      console.error("review failed", job.id, e instanceof Error ? e.name : "error", e instanceof Anthropic.APIError ? e.status : "");
       await fail(e instanceof ReviewError || (e instanceof Error && !(e instanceof Anthropic.APIError)) ? (e as Error).message.slice(0, 200) : "The AI service could not finish the review. Try again later.");
     } finally {
       if (reserved) await this.ledger().settle(day, reserved, cost);

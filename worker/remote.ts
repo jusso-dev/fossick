@@ -1,5 +1,5 @@
 /**
- * Reads single files out of a package in a store, without downloading the whole thing. A ZIP keeps its file list at the
+ * Reads single files out of a package in the Chrome Web Store, without downloading the whole thing. A ZIP keeps its file list at the
  * end, so a few partial downloads are enough even for an 80 MB package.
  *
  * The code an AI review sees must come from here. If visitors could supply it, the review would be a free chat service,
@@ -8,36 +8,26 @@
 import { installedName } from "../src/engine/archive";
 import { fetchFrom, STORES } from "./handle";
 
-export type ReviewStore = "chrome" | "firefox";
 export interface RemotePackage {
   bytes: number;
   files: { path: string; size: number }[];
   read(path: string): Promise<Uint8Array<ArrayBuffer>>;
 }
-const MOZILLA = /^addons\.mozilla\.org$/;
 const MAX_FILE = 12 * 1024 * 1024;
 const MAX_FILES = 60_000;
 
-async function locate(store: ReviewStore, id: string): Promise<string> {
-  if (store === "chrome") {
-    const first = await fetch(STORES.chrome.package(id), { redirect: "manual" });
-    const location = first.headers.get("Location");
-    const url = location ? new URL(location) : null;
-    if (!url || url.protocol !== "https:" || !STORES.chrome.hosts.test(url.hostname)) throw new Error("The store has no public package for this extension.");
-    return url.href;
-  }
-  const response = await fetch(`https://addons.mozilla.org/api/v5/addons/addon/${encodeURIComponent(id)}/`, { signal: AbortSignal.timeout(15_000) });
-  const addon = response.ok ? ((await response.json()) as { current_version?: { file?: { url?: unknown } } }) : null;
-  const url = addon?.current_version?.file?.url;
-  if (typeof url !== "string" || !url.startsWith("https://addons.mozilla.org/")) throw new Error("Firefox Add-ons has no public package for this add-on.");
-  return url;
+async function locate(id: string): Promise<string> {
+  const first = await fetch(STORES.chrome.package(id), { redirect: "manual" });
+  const location = first.headers.get("Location");
+  const url = location ? new URL(location) : null;
+  if (!url || url.protocol !== "https:" || !STORES.chrome.hosts.test(url.hostname)) throw new Error("The store has no public package for this extension.");
+  return url.href;
 }
 
-export async function openRemote(store: ReviewStore, id: string): Promise<RemotePackage> {
-  const url = await locate(store, id);
-  const hosts = store === "chrome" ? STORES.chrome.hosts : MOZILLA;
+export async function openRemote(id: string): Promise<RemotePackage> {
+  const url = await locate(id);
   const part = async (range: string) => {
-    const response = await fetchFrom(url, hosts, { Range: `bytes=${range}` });
+    const response = await fetchFrom(url, STORES.chrome.hosts, { Range: `bytes=${range}` });
     if (response.status !== 206) {
       await response.body?.cancel();
       throw new Error("The store would not send part of the package.");

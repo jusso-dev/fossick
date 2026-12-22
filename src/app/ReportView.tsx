@@ -189,7 +189,7 @@ export function ReportView({ item, others, dispatch, onAnalyse }: { item: DoneIt
       </div>
 
       <div className="opinions">
-        {(item.target?.store === "chrome" || item.target?.store === "firefox") && <AiOpinion target={item.target} version={r.identity.version} saved={r.review ?? undefined} onReview={onReview} onOpen={open} />}
+        {item.target?.store === "chrome" && <AiOpinion target={item.target} version={r.identity.version} saved={r.review ?? undefined} onReview={onReview} onOpen={open} />}
         <AddressOpinion report={r} onAddresses={onAddresses} />
       </div>
 

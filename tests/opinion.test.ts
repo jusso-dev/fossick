@@ -97,7 +97,7 @@ describe("reading a package in the store", () => {
     const noise = Array.from({ length: 40_000 }, (_, i) => ((i * 2654435761) >>> 0).toString(36)).join("");
     const { bytes } = await crx(zip({ "manifest.json": manifest(), "bg.js": "fetch('https://a.example.net')", "huge.txt": noise }));
     const ranges = serve(bytes);
-    const pack = await openRemote("chrome", ID);
+    const pack = await openRemote(ID);
     expect(new TextDecoder().decode(await pack.read("bg.js"))).toBe("fetch('https://a.example.net')");
     expect(pack.files.map((f) => f.path)).toEqual(["manifest.json", "bg.js", "huge.txt"]);
     const asked = ranges.map((r) => /(\d*)-(\d+)/.exec(r)!).reduce((n, [, a, b]) => n + (a ? Number(b) - Number(a) : Number(b)), 0);
@@ -106,14 +106,14 @@ describe("reading a package in the store", () => {
 
   test("refuses a redirect away from the store", async () => {
     vi.stubGlobal("fetch", async () => new Response(null, { status: 302, headers: { Location: "https://evil.example.net/x.crx" } }));
-    await expect(openRemote("chrome", ID)).rejects.toThrow(/no public package/);
+    await expect(openRemote(ID)).rejects.toThrow(/no public package/);
   });
 });
 
 describe("choosing code", () => {
   const select = async (files: Record<string, string | object>) => {
     serve(zip(files) as Uint8Array<ArrayBuffer>);
-    return selectCode(await openRemote("chrome", ID));
+    return selectCode(await openRemote(ID));
   };
   test("reads code that runs by itself first, and leaves well-known libraries until last", async () => {
     const s = await select({ "manifest.json": manifest({ content_scripts: [{ matches: ["<all_urls>"], js: ["page.js"] }] }), "vendor/jquery.min.js": "jq()", "other.js": "o()", "page.js": "p()", "bg.js": "b()" });
@@ -216,30 +216,58 @@ describe("routes", () => {
   const call = async (path: string, init: RequestInit = {}, pass = true, h: Helpers | null = helpers()) =>
     handle(new Request(`https://f.test${path}`, { ...init, headers: { ...(pass ? { "X-Fossick-Pass": await issuePass({ secret: "s", hostname: "f.test", net: "unknown" }) } : {}), ...init.headers } }), env, h);
 
-  test("reading a review is open, starting one needs a pass and an allowance", async () => {
-    const path = `/api/review/chrome/${ID}`;
-    expect((await call(path, {}, false)).status).toBe(200);
-    expect((await call(path, { method: "POST" }, false)).status).toBe(401);
-    allowance = false;
-    expect((await call(path, { method: "POST" })).status).toBe(429);
+  /** What the store answers when a scan asks for a package. */
+  const store = (version = "1_1_0_0") =>
+    vi.stubGlobal("fetch", async () => {
+      const r = new Response("package", { headers: { "Content-Length": "7" } });
+      Object.defineProperty(r, "url", { value: `https://clients2.googleusercontent.com/crx/blobs/A_1/${ID.toUpperCase()}_${version}.crx` });
+      return r;
+    });
+  const scan = (from = "chrome", pass = true, h?: Helpers | null) => call(`/api/package/${from}/${ID}`, {}, pass, h);
+
+  test("a saved review can be read, and nobody can ask for one directly", async () => {
+    state = done;
+    expect(await (await call(`/api/review/chrome/${ID}`, {}, false)).json()).toMatchObject({ status: "done" });
+    state = { status: "none" };
+    for (const method of ["POST", "PUT", "DELETE"]) expect((await call(`/api/review/chrome/${ID}`, { method })).status).toBe(405);
+    for (const p of [`/api/review/edge/${ID}`, "/api/review/chrome/abc", "/api/review/firefox/a"]) expect((await call(p)).status).toBe(404);
+    expect(await (await call(`/api/review/chrome/${ID}`, {}, false, null)).json()).toEqual({ status: "unavailable" });
+    expect((await call("/api/addresses", { method: "POST" }, true, null)).status).toBe(404);
     expect(begun).toEqual([]);
-    allowance = true;
-    expect(await (await call(path, { method: "POST" })).json()).toMatchObject({ status: "running" });
+  });
+
+  test("scanning a Chrome extension starts its review, and other scans don't", async () => {
+    store();
+    expect((await scan("chrome", false)).status).toBe(401);
+    expect((await scan("edge")).status).toBe(200);
+    expect((await scan("chrome", true, null)).status).toBe(200);
+    expect(begun).toEqual([]);
+    expect((await scan()).status).toBe(200);
     expect(begun).toEqual([`chrome:${ID}`]);
   });
 
-  test("an existing review of the same version is reused, and a new version is reviewed again", async () => {
+  test("a version is reviewed once, and a new version is reviewed again", async () => {
     state = done;
-    expect(await (await call(`/api/review/chrome/${ID}?version=1.0`, { method: "POST" })).json()).toMatchObject({ status: "done" });
+    store("1_0_0_0");
+    await scan();
+    state = { status: "running", since: Date.now() };
+    store("1_1_0_0");
+    await scan();
+    state = { status: "failed", message: "", at: Date.now() - 60_000 };
+    await scan();
     expect(begun).toEqual([]);
-    await call(`/api/review/chrome/${ID}?version=1.1`, { method: "POST" });
+    state = done;
+    await scan();
     expect(begun).toHaveLength(1);
   });
 
-  test("Edge, odd IDs and copies without a key are turned away", async () => {
-    for (const p of [`/api/review/edge/${ID}`, "/api/review/chrome/abc", "/api/review/firefox/a%2Fb"]) expect((await call(p, { method: "POST" })).status).toBe(404);
-    expect(await (await call(`/api/review/chrome/${ID}`, {}, false, null)).json()).toEqual({ status: "unavailable" });
-    expect((await call("/api/addresses", { method: "POST" }, true, null)).status).toBe(404);
+  test("a scan still works when the allowance is used up or the review can't start", async () => {
+    store();
+    allowance = false;
+    expect(await (await scan()).text()).toBe("package");
+    expect(begun).toEqual([]);
+    const broken = { ...helpers(), review: () => ({ state: () => Promise.reject(new Error("down")), begin: () => Promise.reject(new Error("down")) }) } as unknown as Helpers;
+    expect(await (await scan("chrome", true, broken)).text()).toBe("package");
   });
 
   test("private and made-up addresses are never sent on", async () => {

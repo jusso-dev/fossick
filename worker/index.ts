@@ -29,7 +29,7 @@ export default {
       const review = h.review(`chrome:${id}`);
       const state = await review.state();
       if (state.status === "running" || (state.status === "done" && state.review.version === version) || (state.status === "failed" && Date.now() - state.at < 3 * 864e5)) continue;
-      await review.begin({ store: "chrome", id, limit: JOB_BUDGET }, version);
+      await review.begin({ id, limit: JOB_BUDGET }, version);
       started++;
     }
   },

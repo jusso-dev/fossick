@@ -22,7 +22,7 @@ const CHECKS: [string, string][] = [
   ["Code", "Parses every script to find remote code, eval, obfuscation, cookie access, key logging and more."],
   ["Network", "Lists the outside addresses in the code, and flags webhooks, tunnels and bare IP addresses."],
   ["Libraries", "Matches bundled libraries against known vulnerabilities from RetireJS."],
-  ["AI review", "Asks Claude to read a store extension's code and explain what it does, with quotes you can check."],
+  ["AI review", "When you look up a Chrome extension, Claude reads its public code and explains what it does, with quotes you can check."],
   ["Addresses", "Looks up outside addresses in threat intelligence sources for malware, phishing and abuse."],
 ];
 

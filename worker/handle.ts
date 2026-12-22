@@ -5,7 +5,8 @@
  *
  * Routes: POST /api/pass swaps a Turnstile token for a short-lived pass. GET /api/package and /api/listing need one.
  * GET /api/popular serves the results of the daily check, which are public files made by a GitHub workflow.
- * GET /api/review shows a saved AI review and POST asks for one. POST /api/addresses checks hosts. Both posts need a pass.
+ * GET /api/review shows a saved AI review. Fetching a Chrome package starts one if that version has none.
+ * POST /api/addresses checks hosts and needs a pass.
  */
 import { area, checkPass, issuePass, network, PASS_SECONDS, solvedChallenge, visitorCode } from "./gate";
 import { CHECKS_EACH, DAILY_BUDGET, QUOTAS, REVIEWS_EACH } from "./budget";
@@ -104,19 +105,20 @@ async function popular(what: string | undefined, env: Env): Promise<Response> {
   }
 }
 
-async function aiReview(request: Request, env: Env, helpers: Helpers | null, store: "chrome" | "firefox", id: string, who: { hostname: string; net: string }): Promise<Response> {
-  const reply = (body: object, status = 200) => Response.json(body, { status, headers: { ...HEADERS, "Cache-Control": "no-store" } });
-  if (!helpers) return reply({ status: "unavailable" });
-  const review = helpers.review(`${store}:${id}`);
-  if (request.method === "GET") return reply(await review.state());
+/** Chrome's download address ends in the version, padded with zeros: ID_1_2_3_0.crx. */
+const plain = (version: string) => version.replace(/(\.0+)+$/, "");
+export const packageVersion = (url: string) => /_(\d+(?:_\d+){0,3})\.crx(?:\?|$)/.exec(url)?.[1]?.replaceAll("_", ".");
+
+/**
+ * The AI review is part of looking up a Chrome extension, and this is the only way a visitor's request leads to one.
+ * There is no address for starting a review, so there is nothing to call directly.
+ */
+async function reviewScanned(id: string, version: string | undefined, env: Env, helpers: Helpers, net: string) {
+  const review = helpers.review(`chrome:${id}`);
   const state = await review.state();
-  if (state.status === "running") return reply(state);
-  if (!(await checkPass(request.headers.get("X-Fossick-Pass"), { secret: env.TURNSTILE_SECRET, ...who }))) return problem(401, "A quick bot check is needed first.", {}, { sitekey: env.TURNSTILE_SITEKEY });
-  const version = new URL(request.url).searchParams.get("version")?.slice(0, 60);
-  if (state.status === "done" && (!version || state.review.version === version)) return reply(state);
-  if (state.status === "failed" && Date.now() - state.at < 60_000) return reply(state);
-  if (!(await helpers.ledger.take(`review ${await visitorCode(who.net, env.TURNSTILE_SECRET)}`, REVIEWS_EACH))) return problem(429, `You have started ${REVIEWS_EACH} AI reviews today, which is the limit for one person. Reviews that already exist can still be read.`);
-  return reply(await review.begin({ store, id, limit: DAILY_BUDGET }, version));
+  if (state.status === "running" || (state.status === "failed" && Date.now() - state.at < 3600_000)) return;
+  if (state.status === "done" && (!version || plain(state.review.version) === plain(version))) return;
+  if (await helpers.ledger.take(`review ${await visitorCode(net, env.TURNSTILE_SECRET)}`, REVIEWS_EACH)) await review.begin({ id, limit: DAILY_BUDGET }, version);
 }
 
 async function addresses(request: Request, env: Env, helpers: Helpers | null, who: { hostname: string; net: string }): Promise<Response> {
@@ -152,15 +154,15 @@ export async function handle(request: Request, env: Env, helpers: Helpers | null
     return popular(daily[1], env);
   }
 
-  const opinion = /^\/api\/(?:review\/(?:(chrome)\/([a-p]{32})|(firefox)\/([\w@{}.+%-]{1,120}))|(addresses))$/.exec(pathname);
+  const opinion = /^\/api\/(?:review\/chrome\/([a-p]{32})|addresses)$/.exec(pathname);
   if (opinion) {
     const net = network(request.headers.get("CF-Connecting-IP"));
-    if (!["GET", "POST"].includes(request.method) || (opinion[5] && request.method !== "POST")) return problem(405, "That method is not supported.", { Allow: opinion[5] ? "POST" : "GET, POST" });
-    if (!(await env.LOOKUPS.limit({ key: `${opinion[5] ?? `review ${request.method}`} ${net}` })).success) return slowDown();
-    if (opinion[5]) return addresses(request, env, helpers, { hostname, net });
-    const id = opinion[2] ?? decodeURIComponent(opinion[4]!);
-    if (opinion[3] && !/^[\w@{}.+-]{1,100}$/.test(id)) return problem(404, "Not found.");
-    return aiReview(request, env, helpers, (opinion[1] ?? opinion[3]) as "chrome" | "firefox", id, { hostname, net });
+    const id = opinion[1];
+    const method = id ? "GET" : "POST";
+    if (request.method !== method) return problem(405, `Only ${method} is supported.`, { Allow: method });
+    if (!(await env.LOOKUPS.limit({ key: `${id ? "review" : "addresses"} ${net}` })).success) return slowDown();
+    if (!id) return addresses(request, env, helpers, { hostname, net });
+    return Response.json(helpers ? await helpers.review(`chrome:${id}`).state() : { status: "unavailable" }, { headers: { ...HEADERS, "Cache-Control": "no-store" } });
   }
 
   const route = /^\/api\/(package|listing)\/(chrome|edge)\/([a-p]{32})$/.exec(pathname);
@@ -200,6 +202,8 @@ export async function handle(request: Request, env: Env, helpers: Helpers | null
       await response.body.cancel();
       return problem(413, "This package is over 200 MB. Download it yourself and drop the file in.");
     }
+    // Waited for, so the page finds the review under way when it looks. A problem here must never stop the download.
+    if (helpers && storeName === "chrome") await reviewScanned(id, packageVersion(response.url), env, helpers, net).catch(() => undefined);
     return new Response(response.body, {
       headers: {
         ...HEADERS,
