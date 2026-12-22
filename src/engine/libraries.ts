@@ -65,6 +65,8 @@ export async function findLibraries(path: string, bytes: Uint8Array<ArrayBuffer>
   const add = (name: string, version: string | undefined, detectedBy: LibraryRow["detectedBy"], entry: RetireEntry) => {
     if (!version) return;
     const clean = version.replace(/([.-])min$/, "");
+    // Some patterns are loose enough to match random text in minified code.
+    if (!/^\d+\.\d+/.test(clean)) return;
     if (found.has(name)) return;
     const vulnerabilities = entry.vulnerabilities
       .filter((v) => !(v.below && atOrAbove(clean, v.below)) && !(v.atOrAbove && !atOrAbove(clean, v.atOrAbove)) && !v.excludes?.includes(clean))

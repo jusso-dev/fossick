@@ -30,3 +30,8 @@ test("browser calls without the permission they need don't count", async () => {
 test("compiled scripts that keep .js in their name are not disguised", async () => {
   expect(await ids({ "p.html": '<script src="rpc.js.compiled"></script>', "rpc.js.compiled": "go()" })).not.toContain("disguised");
 });
+
+test("text that only resembles a version number is not reported as a library", async () => {
+  const r = await analyse(source({ "manifest.json": { manifest_version: 3, name: "Test", version: "1" }, "handlebars-212r9r_5.js": "go()", "handlebars-4.0.5.js": "go()" }));
+  expect(r.libraries.map((l) => l.version)).toEqual(["4.0.5"]);
+});
