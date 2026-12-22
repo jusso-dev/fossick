@@ -1,5 +1,4 @@
-/** Report exports, plus reading a saved report back in. */
-import { isObject } from "./manifest";
+/** Exports for spreadsheets, tickets and browser policy. JSON has its own file, format.ts. */
 import type { Report } from "./types";
 
 export type Decision = "allow" | "block";
@@ -16,7 +15,7 @@ const cell = (v: string | number) => {
 };
 
 export function toCsv(reports: Report[], decisions: Record<string, Decision> = {}, keyOf: (r: Report) => string = (r) => r.identity.id ?? ""): string {
-  const head = ["Name", "ID", "Version", "Level", "Access score", "Code score", "Signature", "Check complete", "Manifest", "High and critical findings", "Permissions", "Decision", "SHA-256"];
+  const head = ["Name", "ID", "Version", "Level", "Access score", "Code score", "Signature", "Check complete", "Manifest", "High and critical findings", "Permissions", "Decision", "Scanned", "SHA-256"];
   const rows = reports.map((r) => [
     r.identity.name,
     r.identity.id ?? "",
@@ -30,6 +29,7 @@ export function toCsv(reports: Report[], decisions: Record<string, Decision> = {
     r.findings.filter((f) => f.severity === "critical" || f.severity === "high").map((f) => f.title).join(" | "),
     r.permissions.map((p) => p.name).join(" "),
     decisions[keyOf(r)] ?? "",
+    r.analysedAt,
     r.source.sha256 ?? "",
   ]);
   return [head, ...rows].map((r) => r.map(cell).join(",")).join("\r\n") + "\r\n";
@@ -82,51 +82,4 @@ export function toPolicy(decisions: { id: string | null; decision: Decision }[])
   const ids = (d: Decision) => [...new Set(decisions.filter((x) => x.decision === d && isStoreId(x.id)).map((x) => x.id!))].sort();
   const block = ids("block");
   return JSON.stringify({ ExtensionInstallBlocklist: block, ExtensionInstallAllowlist: ids("allow").filter((id) => !block.includes(id)) }, null, 2) + "\n";
-}
-
-/** Describes the parts of a report the page displays, so a damaged or crafted file is refused instead of crashing it. */
-export type Shape = "string" | "number" | "boolean" | "string?" | "number?" | readonly [Shape] | { readonly [key: string]: Shape };
-const severity: Shape = "string";
-const axis: Shape = { score: "number", raw: "number", level: "string", parts: [{ category: "string", points: "number", share: "number", severity }] };
-const REPORT: Shape = {
-  tool: "string",
-  analysedAt: "string",
-  source: { name: "string", kind: "string", size: "number", sha256: "string?" },
-  identity: { id: "string?", name: "string", version: "string", description: "string", author: "string", homepage: "string?", manifestVersion: "number", browser: "string", icon: "string?" },
-  signature: { status: "string", summary: "string", signedBy: "string?" },
-  access: axis,
-  code: axis,
-  level: "string",
-  capabilities: ["string"],
-  findings: [{ id: "string", axis: "string", category: "string", severity, points: "number", title: "string", api: "string?", attack: "string?", detail: "string", count: "number", evidence: [{ path: "string", line: "number?", column: "number?", offset: "number?", length: "number?", excerpt: "string" }] }],
-  permissions: [{ name: "string", severity, summary: "string", optional: "boolean", known: "boolean" }],
-  hosts: [{ pattern: "string", scope: "string", host: "string", sensitive: "string?", from: "string" }],
-  csp: [{ scope: "string", raw: "string", declared: "boolean", directives: [{ name: "string", values: ["string"] }] }],
-  endpoints: [{ host: "string", urls: ["string"], files: ["string"], called: "boolean", listed: "boolean", flags: ["string"] }],
-  libraries: [{ name: "string", version: "string", path: "string", detectedBy: "string", vulnerabilities: [{ severity, summary: "string", ids: ["string"], links: ["string"], below: "string?" }] }],
-  files: [{ path: "string", size: "number", sha256: "string" }],
-  manifest: "string",
-  coverage: { scripts: "number", parsed: "number", textOnly: ["string"], addressLists: ["string"], skipped: [{ path: "string", reason: "string" }], libraryDataFrom: "string" },
-};
-export function fits(value: unknown, shape: Shape): boolean {
-  if (typeof shape === "string") return shape.endsWith("?") ? value === null || value === undefined || typeof value === shape.slice(0, -1) : typeof value === shape;
-  if (Array.isArray(shape)) return Array.isArray(value) && value.every((v) => fits(v, shape[0] as Shape));
-  return isObject(value) && Object.entries(shape).every(([key, inner]) => fits(value[key], inner));
-}
-
-/** Accepts only something shaped like a report. Text is rendered as text, and links are checked when shown. */
-export function readSavedReport(text: string): Report {
-  let v: unknown;
-  try {
-    v = JSON.parse(text);
-  } catch {
-    throw new Error("This JSON file can't be read.");
-  }
-  if (!isObject(v) || v.schema !== "fossick.report/1") throw new Error("This JSON file is not a saved Fossick report.");
-  const listing = { store: "string", url: "string", name: "string?", publisher: "string?", users: "string?", rating: "string?", updated: "string?" } as const;
-  const links = (v.findings as { links?: unknown }[] | undefined) ?? [];
-  if (!fits(v, REPORT) || (v.listing && !fits(v.listing, listing)) || !links.every((f) => f.links === undefined || fits(f.links, ["string"]))) throw new Error("This saved report is damaged or incomplete.");
-  const report = v as unknown as Report;
-  if (report.identity.icon && !/^data:image\/(png|jpeg|webp|gif|svg\+xml);base64,/.test(report.identity.icon)) report.identity.icon = null;
-  return report;
 }

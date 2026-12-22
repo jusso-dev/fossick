@@ -1,7 +1,7 @@
 import { describe, expect, test, vi, afterEach } from "vitest";
 import { analyse } from "../src/engine/analyse";
 import { compare } from "../src/engine/compare";
-import { readSavedReport, toCsv, toMarkdown, toPolicy } from "../src/engine/export";
+import { toCsv, toMarkdown, toPolicy } from "../src/engine/export";
 import { parseTargets } from "../src/engine/lookup";
 import { issuePass } from "../worker/gate";
 import { handle } from "../worker/index";
@@ -37,14 +37,6 @@ describe("exports", () => {
 
   test("policy only accepts real extension IDs", () => {
     expect(JSON.parse(toPolicy([{ id: "*", decision: "block" }, { id: ID, decision: "block" }, { id: null, decision: "allow" }, { id: ID, decision: "allow" }]))).toEqual({ ExtensionInstallBlocklist: [ID], ExtensionInstallAllowlist: [] });
-  });
-
-  test("a saved report round-trips, and other JSON is refused", async () => {
-    const r = await analyse(source({ "manifest.json": m }));
-    expect(readSavedReport(JSON.stringify(r))).toEqual(r);
-    expect(() => readSavedReport("{}")).toThrow(/not a saved/);
-    expect(() => readSavedReport('{"schema":"fossick.report/1"}')).toThrow(/damaged/);
-    for (const change of [{ identity: { ...r.identity, name: { a: 1 } } }, { level: 5 }, { findings: [{ ...r.findings[0], title: {}, evidence: [] }] }, { files: "x" }]) expect(() => readSavedReport(JSON.stringify({ ...r, ...change }))).toThrow(/damaged/);
   });
 });
 

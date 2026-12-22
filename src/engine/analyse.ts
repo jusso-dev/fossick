@@ -10,10 +10,11 @@ import { findLibraries, LIBRARY_DATA_DATE } from "./libraries";
 import { isObject, obj, parseLooseJson, readIcon, readManifest, str, strings, type JsonObject } from "./manifest";
 import { apiNamesFor, lookupPermission } from "./permissions";
 import { overallLevel, rank, scoreAxis } from "./score";
+import { TOOL } from "./tool";
 import { DIRECTION, hiddenInImage, scanCode, scanHtml, scanIfCode, type FileScan, type UrlHit } from "./code";
 import type { Browser, ContentScriptRow, EndpointRow, Evidence, FileRow, HostRow, LibraryRow, PermissionRow, Report, Signature, StoreListing } from "./types";
 
-export const TOOL = "Fossick 0.1.0";
+export { TOOL };
 
 export type Source =
   | { kind: "file"; name: string; blob: Blob; listing?: StoreListing | null }

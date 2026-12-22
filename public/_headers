@@ -10,6 +10,10 @@
 /
   Cache-Control: public, max-age=0, must-revalidate, no-transform
 
+# Anyone may read the schema, including online validators.
+/schema/*
+  Access-Control-Allow-Origin: *
+
 # The analysis worker follows the policy sent with its own script. It reads people's files, so it gets no network at all.
 /assets/*
   Content-Security-Policy: default-src 'none'

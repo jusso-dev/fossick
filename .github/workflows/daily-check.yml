@@ -67,6 +67,6 @@ jobs:
         run: |
           cd data
           git init -q -b popular-data
-          git add index.json state.json candidates.json reports
+          git add index.json results.json state.json candidates.json reports
           git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -q -m "Results for $(date -u +%F)"
           git -c http.extraheader="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$TOKEN" | base64 -w0)" push -q --force "https://github.com/${GITHUB_REPOSITORY}.git" popular-data

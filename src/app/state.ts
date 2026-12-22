@@ -14,6 +14,10 @@ export interface Item {
   target?: Target;
   /** Set when the report came from the daily check instead of being made in this tab. */
   daily?: boolean;
+  /** Reopened from this browser's own list of past scans. */
+  past?: boolean;
+  /** A sample or example, which is not worth remembering. */
+  demo?: boolean;
   decision?: Decision;
 }
 

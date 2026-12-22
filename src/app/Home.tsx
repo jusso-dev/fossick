@@ -1,7 +1,9 @@
 import { useRef, useState } from "react";
 import { CURVE, LEVELS, POINTS, SEVERITY_ORDER } from "../engine/score";
 import type { PopularItem } from "../engine/popular";
+import type { PastScan } from "./history";
 import { Popular } from "./Popular";
+import { Recent } from "./Recent";
 import { filesFromInput, type Picked } from "./intake";
 import { CopyButton, LEVEL_LABEL, SeverityTag } from "./ui";
 
@@ -22,7 +24,17 @@ const CHECKS: [string, string][] = [
   ["Libraries", "Matches bundled libraries against known vulnerabilities from RetireJS."],
 ];
 
-export function Home({ onText, onFiles, onSample, onPopular }: { onText: (text: string, store: "chrome" | "edge") => void; onFiles: (picked: Picked[]) => void; onSample: () => void; onPopular: (item: PopularItem) => void }) {
+interface Props {
+  onText: (text: string, store: "chrome" | "edge") => void;
+  onFiles: (picked: Picked[]) => void;
+  onSample: () => void;
+  onPopular: (item: PopularItem) => void;
+  scans: PastScan[];
+  onPast: (scan: PastScan) => void;
+  onClearPast: () => void;
+}
+
+export function Home({ onText, onFiles, onSample, onPopular, scans, onPast, onClearPast }: Props) {
   const [text, setText] = useState("");
   const [store, setStore] = useState<"chrome" | "edge">("chrome");
   const files = useRef<HTMLInputElement>(null);
@@ -59,17 +71,21 @@ export function Home({ onText, onFiles, onSample, onPopular }: { onText: (text: 
             }}
             aria-describedby="lookup-help"
           />
+          <div className="tools">
+            <button type="submit" className="button button-main">
+              Analyse
+            </button>
+            <label className="field-inline">
+              Look up IDs in
+              <select value={store} onChange={(e) => setStore(e.target.value as "chrome" | "edge")}>
+                <option value="chrome">Chrome Web Store</option>
+                <option value="edge">Edge Add-ons</option>
+              </select>
+            </label>
+          </div>
           <p id="lookup-help" className="help">
-            Paste one or a whole list. Bare IDs are looked up in the{" "}
-            <select aria-label="Store for bare IDs" value={store} onChange={(e) => setStore(e.target.value as "chrome" | "edge")}>
-              <option value="chrome">Chrome Web Store</option>
-              <option value="edge">Edge Add-ons store</option>
-            </select>
+            Paste one or a whole list. Chrome and Edge packages are fetched through Fossick's server, which receives the extension ID, after a Cloudflare Turnstile bot check. Firefox packages come straight from Mozilla.
           </p>
-          <p className="help">Chrome and Edge packages are fetched through Fossick's server, which receives the extension ID, after a Cloudflare Turnstile bot check. Firefox packages come straight from Mozilla.</p>
-          <button type="submit" className="button button-main">
-            Analyse
-          </button>
         </form>
         <div className="dropzone">
           <p>
@@ -96,6 +112,7 @@ export function Home({ onText, onFiles, onSample, onPopular }: { onText: (text: 
         </div>
       </section>
 
+      <Recent scans={scans} onOpen={onPast} onClear={onClearPast} />
       <Popular onOpen={onPopular} />
 
       <section className="explain">

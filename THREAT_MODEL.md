@@ -1,6 +1,6 @@
 # Threat Model: Fossick
 
-- **Version / Commit:** `0.1.0`
+- **Version / Commit:** `0.2.0`
 - **Last Updated:** `2026-12-22`
 - **Mode:** `update`
 - **Loaded Overlays:** TypeScript, CI/CD supply chain, Cloudflare Workers
@@ -49,7 +49,7 @@ What matters most is that the verdict can be trusted. A hostile extension that g
 | RetireJS data | Library signatures | Reviewed copy | `src/data/retire.json` |
 | Daily results | JSON files on the `popular-data` branch | Made by this repository's workflow, shape checked by the page | `scripts/popular/check.ts` |
 
-There is no database, cookie or stored user data. The daily results describe public extensions only.
+There is no database or cookie. Recent scans are kept in the visitor's own browser storage. The daily results describe public extensions only.
 
 ## Trust Boundaries
 
@@ -98,7 +98,7 @@ flowchart LR
 | Spoofing | `TM-004`, `TM-005`, `TM-011`, `TM-013` | Cloud/IAM & Edge | Forged reports, borrowed identities and false passes. |
 | Tampering | `TM-001`, `TM-002`, `TM-003`, `TM-015`, `TM-016`, `TM-018`, `TM-019`, `TM-020`, `TM-021` | Cloud/IAM & Edge, Supply Chain & CI/CD | The largest group: a package, lookup, export or build that isn't what it seems. |
 | Repudiation | `TM-017` | None | No accounts and no request logs, by choice. |
-| Information Disclosure | `TM-007`, `TM-008`, `TM-010`, `TM-014` | Cloud/IAM & Edge, Supply Chain & CI/CD | Files under review, secrets, and the Worker's own network position. |
+| Information Disclosure | `TM-007`, `TM-008`, `TM-010`, `TM-014`, `TM-022` | Cloud/IAM & Edge, Supply Chain & CI/CD | Files under review, secrets, and the Worker's own network position. |
 | Denial of Service | `TM-009`, `TM-012` | Cloud/IAM & Edge | Hostile packages in the browser and floods against the Worker. |
 | Elevation of Privilege | `TM-006` | None | There are no user roles. The page itself is the privilege worth stealing. |
 
@@ -376,6 +376,19 @@ flowchart LR
 - **Attack Chain:** Harm to an honest developer, and lost trust in real warnings.
 - **Evidence:** `src/data/attacks.ts` (ATTACKS), `src/engine/known.ts` (knownFindings), `tests/attacks.test.ts`
 - **Mitigation:** Every identifier was checked against its linked report, and innocent extensions named in those reports are tested to be absent. Hijacked products match only on the bad versions. Later versions get a note, not a warning. The home page says that a high level means more to review, not wrongdoing.
+
+### TM-022: Past scans are read by someone else on the same computer
+
+- **STRIDE:** Information Disclosure
+- **STRIDE+:** None
+- **Trust Boundary:** TB-2: Analysis result to page
+- **Likelihood:** low
+- **Impact:** low
+- **Status:** mitigated
+- **Attacker Control & Prerequisites:** Someone using the same browser profile.
+- **Attack Chain:** Standalone
+- **Evidence:** `src/app/history.ts` (rememberScan, forgetScans), `src/app/Recent.tsx` (Recent)
+- **Mitigation:** The home page says that recent scans are kept in this browser, and one button clears them. At most 30 reports are kept, never the packages. Use a private window for packages you don't want remembered.
 
 ## Assumptions & Out of Scope
 

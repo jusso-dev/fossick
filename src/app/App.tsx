@@ -1,10 +1,11 @@
 import { Component, useCallback, useEffect, useReducer, useRef, useState, type ReactNode } from "react";
 import type { Source } from "../engine/analyse";
-import { readSavedReport } from "../engine/export";
+import { readResults } from "../engine/format";
 import { decode, parseTargets, type Target } from "../engine/lookup";
 import { AttacksPage } from "./AttacksPage";
 import { analyseInWorker } from "./client";
 import { Fleet } from "./Fleet";
+import { forgetScans, pastScans, rememberScan, type PastScan } from "./history";
 import { Home } from "./Home";
 import { filesFromDrop, sortPicked, type Picked } from "./intake";
 import { fetchDailyReport } from "./Popular";
@@ -52,6 +53,8 @@ export function App() {
 function Main() {
   const [state, dispatch] = useReducer(reduce, { items: [], view: "home" });
   const [message, setMessage] = useState("");
+  const [scans, setScans] = useState<PastScan[]>([]);
+  useEffect(() => void pastScans().then(setScans), []);
   const [dragging, setDragging] = useState(false);
   const [theme, toggleTheme] = useTheme();
   const main = useRef<HTMLElement>(null);
@@ -68,14 +71,18 @@ function Main() {
         if (status !== "store" || signedBy !== SIGNER[item.target.store]) throw new Error(`The file that came back is not signed by the ${STORE_NAME[item.target.store]}, so it was not used. It may have been changed on the way.`);
       }
       update({ status: "done", progress: "", report, label: report.identity.name });
+      if (!item.demo) {
+        await rememberScan(report, item.target);
+        setScans(await pastScans());
+      }
     } catch (e) {
       update({ status: "failed", progress: (e as Error).message });
     }
   }, []);
 
   const addSources = useCallback(
-    (sources: Source[]) => {
-      const items = sources.map((s): Item => ({ key: newKey(), label: s.name, status: "waiting", progress: "Waiting", source: s }));
+    (sources: Source[], demo = false) => {
+      const items = sources.map((s): Item => ({ key: newKey(), label: s.name, status: "waiting", progress: "Waiting", source: s, demo }));
       dispatch({ type: "add", items });
       items.forEach((item, i) => void run(item, sources[i]!));
       return items;
@@ -91,8 +98,7 @@ function Main() {
       const opened: Item[] = [];
       for (const file of saved) {
         try {
-          const report = readSavedReport(await file.text());
-          opened.push({ key: newKey(), label: report.identity.name, status: "done", progress: "", report });
+          for (const { decision, ...report } of readResults(await file.text())) opened.push({ key: newKey(), label: report.identity.name, status: "done", progress: "", report, ...(decision ? { decision } : {}) });
         } catch (e) {
           problems.push(`${file.name}: ${(e as Error).message}`);
         }
@@ -154,7 +160,7 @@ function Main() {
     try {
       const names = ["sample-1.4.0.zip", "sample-1.5.0.zip"];
       const blobs = await Promise.all(names.map((n) => fetch(`/${n}`).then((r) => (r.ok ? r.blob() : Promise.reject(new Error())))));
-      const items = addSources(names.map((name, i) => ({ kind: "file", name, blob: blobs[i]! })));
+      const items = addSources(names.map((name, i) => ({ kind: "file", name, blob: blobs[i]! })), true);
       dispatch({ type: "view", view: items[1]!.key });
     } catch {
       setMessage("The sample could not be loaded. Check your connection and try again.");
@@ -218,6 +224,12 @@ function Main() {
     };
   }, [addPicked]);
 
+  const openPast = useCallback(({ report, target }: PastScan) => {
+    dispatch({ type: "add", items: [{ key: newKey(), label: report.identity.name, status: "done", progress: "", report, past: true, ...(target ? { target } : {}) }] });
+    scrollTo(0, 0);
+  }, []);
+  const clearPast = useCallback(() => void forgetScans().then(() => setScans([])), []);
+
   const openPopular = useCallback(async ({ id, name }: PopularItem) => {
     const item: Item = { key: newKey(), label: name, status: "downloading", progress: "Loading the latest daily report", target: { store: "chrome", id }, daily: true };
     dispatch({ type: "add", items: [item] });
@@ -234,7 +246,7 @@ function Main() {
       const { buildExample } = await import("../data/attack-examples");
       const blob = buildExample(slug);
       if (!blob) return;
-      const [item] = addSources([{ kind: "file", name: `${slug}-example.zip`, blob }]);
+      const [item] = addSources([{ kind: "file", name: `${slug}-example.zip`, blob }], true);
       dispatch({ type: "view", view: item!.key });
       scrollTo(0, 0);
     },
@@ -305,7 +317,7 @@ function Main() {
             {message}
           </p>
           {state.view === "attacks" && <AttacksPage onExample={openExample} />}
-          {state.view === "home" && <Home onText={submitText} onFiles={addPicked} onSample={trySample} onPopular={openPopular} />}
+          {state.view === "home" && <Home onText={submitText} onFiles={addPicked} onSample={trySample} onPopular={openPopular} scans={scans} onPast={openPast} onClearPast={clearPast} />}
           {state.view === "all" && <Fleet items={state.items} onOpen={show} dispatch={dispatch} />}
           {current && (
             <Boundary resetKey={current.key}>

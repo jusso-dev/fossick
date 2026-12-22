@@ -83,9 +83,9 @@ async function fetchFrom(url: string, hosts: RegExp): Promise<Response> {
   throw new Error("Too many redirects");
 }
 
-async function popular(id: string | undefined, env: Env): Promise<Response> {
+async function popular(what: string | undefined, env: Env): Promise<Response> {
   try {
-    const response = await fetch(`${env.POPULAR_SOURCE}/${id ? `reports/${id}` : "index"}.json`, { cf: { cacheTtl: 900, cacheEverything: true }, signal: AbortSignal.timeout(15_000) } as RequestInit);
+    const response = await fetch(`${env.POPULAR_SOURCE}/${!what ? "index" : what === "results" ? what : `reports/${what}`}.json`, { cf: { cacheTtl: 900, cacheEverything: true }, signal: AbortSignal.timeout(15_000) } as RequestInit);
     if (!response.ok || !response.body) return problem(404, "There are no results for this yet.");
     return new Response(response.body, { headers: { ...HEADERS, "Content-Type": "application/json", "Cache-Control": "public, max-age=900" } });
   } catch {
@@ -100,7 +100,7 @@ export async function handle(request: Request, env: Env): Promise<Response> {
   if (site && site !== "same-origin") return problem(403, "This address only serves the Fossick app.");
   if (pathname === "/api/pass") return newPass(request, env, hostname);
 
-  const daily = /^\/api\/popular(?:\/([a-p]{32}))?$/.exec(pathname);
+  const daily = /^\/api\/popular(?:\/([a-p]{32}|results))?$/.exec(pathname);
   if (daily) {
     if (request.method !== "GET") return problem(405, "Only GET is supported.", { Allow: "GET" });
     if (!(await env.LOOKUPS.limit({ key: `popular ${network(request.headers.get("CF-Connecting-IP"))}` })).success) return slowDown();

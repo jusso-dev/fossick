@@ -1,0 +1,958 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://fossick.middler.io/schema/results-1.json",
+  "title": "Fossick results, version 1",
+  "type": "object",
+  "required": [
+    "schema",
+    "tool",
+    "exported",
+    "count",
+    "results"
+  ],
+  "properties": {
+    "schema": {
+      "enum": [
+        "fossick.results/1"
+      ]
+    },
+    "tool": {
+      "type": "string"
+    },
+    "exported": {
+      "type": "string"
+    },
+    "count": {
+      "type": "number",
+      "description": "How many results follow."
+    },
+    "results": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "description": "One entry per extension and version. Always a list, even for a single extension.",
+        "required": [
+          "schema",
+          "tool",
+          "analysedAt",
+          "identity",
+          "level",
+          "access",
+          "code",
+          "decision",
+          "signature",
+          "source",
+          "listing",
+          "capabilities",
+          "findings",
+          "permissions",
+          "hosts",
+          "contentScripts",
+          "csp",
+          "endpoints",
+          "libraries",
+          "files",
+          "manifest",
+          "coverage"
+        ],
+        "properties": {
+          "schema": {
+            "enum": [
+              "fossick.report/1"
+            ]
+          },
+          "tool": {
+            "type": "string"
+          },
+          "analysedAt": {
+            "type": "string",
+            "description": "When the package was scanned, in UTC."
+          },
+          "identity": {
+            "type": "object",
+            "required": [
+              "id",
+              "name",
+              "version",
+              "description",
+              "author",
+              "homepage",
+              "manifestVersion",
+              "browser",
+              "icon"
+            ],
+            "properties": {
+              "id": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "description": "Null when nothing in the package says what its ID is. Only proven when signature.status is store or valid."
+              },
+              "name": {
+                "type": "string"
+              },
+              "version": {
+                "type": "string"
+              },
+              "description": {
+                "type": "string"
+              },
+              "author": {
+                "type": "string"
+              },
+              "homepage": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "manifestVersion": {
+                "type": "number"
+              },
+              "browser": {
+                "enum": [
+                  "chromium",
+                  "firefox"
+                ]
+              },
+              "icon": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            }
+          },
+          "level": {
+            "enum": [
+              "very high",
+              "high",
+              "moderate",
+              "low"
+            ],
+            "description": "The overall answer: how much there is to review. Not a statement that something is wrong."
+          },
+          "access": {
+            "type": "object",
+            "description": "What the extension could do, now or after a bad update.",
+            "required": [
+              "score",
+              "level",
+              "raw",
+              "parts"
+            ],
+            "properties": {
+              "score": {
+                "type": "number",
+                "description": "0 to 100."
+              },
+              "level": {
+                "enum": [
+                  "very high",
+                  "high",
+                  "moderate",
+                  "low"
+                ]
+              },
+              "raw": {
+                "type": "number",
+                "description": "Points before the score curve."
+              },
+              "parts": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "category",
+                    "severity",
+                    "points",
+                    "share"
+                  ],
+                  "properties": {
+                    "category": {
+                      "enum": [
+                        "sites",
+                        "permissions",
+                        "combinations",
+                        "content-scripts",
+                        "policy",
+                        "surface",
+                        "known",
+                        "integrity",
+                        "remote-code",
+                        "obfuscation",
+                        "behaviour",
+                        "network",
+                        "libraries",
+                        "secrets"
+                      ]
+                    },
+                    "severity": {
+                      "enum": [
+                        "critical",
+                        "high",
+                        "medium",
+                        "low",
+                        "info"
+                      ]
+                    },
+                    "points": {
+                      "type": "number"
+                    },
+                    "share": {
+                      "type": "number",
+                      "description": "How much of the score this group accounts for."
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "code": {
+            "type": "object",
+            "description": "What the package contains that needs a closer look.",
+            "required": [
+              "score",
+              "level",
+              "raw",
+              "parts"
+            ],
+            "properties": {
+              "score": {
+                "type": "number"
+              },
+              "level": {
+                "enum": [
+                  "very high",
+                  "high",
+                  "moderate",
+                  "low"
+                ]
+              },
+              "raw": {
+                "type": "number"
+              },
+              "parts": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "category",
+                    "severity",
+                    "points",
+                    "share"
+                  ],
+                  "properties": {
+                    "category": {
+                      "enum": [
+                        "sites",
+                        "permissions",
+                        "combinations",
+                        "content-scripts",
+                        "policy",
+                        "surface",
+                        "known",
+                        "integrity",
+                        "remote-code",
+                        "obfuscation",
+                        "behaviour",
+                        "network",
+                        "libraries",
+                        "secrets"
+                      ]
+                    },
+                    "severity": {
+                      "enum": [
+                        "critical",
+                        "high",
+                        "medium",
+                        "low",
+                        "info"
+                      ]
+                    },
+                    "points": {
+                      "type": "number"
+                    },
+                    "share": {
+                      "type": "number"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "decision": {
+            "enum": [
+              "allow",
+              "block",
+              null
+            ],
+            "description": "Allow or block, if the reviewer chose one."
+          },
+          "signature": {
+            "type": "object",
+            "required": [
+              "status",
+              "signedBy",
+              "summary"
+            ],
+            "properties": {
+              "status": {
+                "enum": [
+                  "store",
+                  "valid",
+                  "invalid",
+                  "unsigned",
+                  "not-checked"
+                ],
+                "description": "store: signed by the Chrome or Edge store. valid: signed, but by no known store. invalid: changed or damaged. unsigned: nothing to check. not-checked: a signature Fossick does not verify."
+              },
+              "signedBy": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "summary": {
+                "type": "string"
+              }
+            }
+          },
+          "source": {
+            "type": "object",
+            "required": [
+              "name",
+              "kind",
+              "size",
+              "sha256"
+            ],
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "kind": {
+                "enum": [
+                  "crx",
+                  "zip",
+                  "xpi",
+                  "folder"
+                ]
+              },
+              "size": {
+                "type": "number"
+              },
+              "sha256": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            }
+          },
+          "listing": {
+            "anyOf": [
+              {
+                "type": "object",
+                "required": [
+                  "store",
+                  "url",
+                  "name",
+                  "publisher",
+                  "users",
+                  "rating",
+                  "updated"
+                ],
+                "properties": {
+                  "store": {
+                    "enum": [
+                      "chrome",
+                      "edge",
+                      "firefox"
+                    ]
+                  },
+                  "url": {
+                    "type": "string"
+                  },
+                  "name": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "publisher": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "users": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "rating": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "updated": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  }
+                }
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "capabilities": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "findings": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "id",
+                "axis",
+                "category",
+                "severity",
+                "points",
+                "title",
+                "detail",
+                "api",
+                "attack",
+                "count",
+                "evidence",
+                "links"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "description": "Stable name of the rule. Some end in a colon and a detail, such as permission:cookies."
+                },
+                "axis": {
+                  "enum": [
+                    "access",
+                    "code"
+                  ]
+                },
+                "category": {
+                  "enum": [
+                    "sites",
+                    "permissions",
+                    "combinations",
+                    "content-scripts",
+                    "policy",
+                    "surface",
+                    "known",
+                    "integrity",
+                    "remote-code",
+                    "obfuscation",
+                    "behaviour",
+                    "network",
+                    "libraries",
+                    "secrets"
+                  ]
+                },
+                "severity": {
+                  "enum": [
+                    "critical",
+                    "high",
+                    "medium",
+                    "low",
+                    "info"
+                  ]
+                },
+                "points": {
+                  "type": "number"
+                },
+                "title": {
+                  "type": "string"
+                },
+                "detail": {
+                  "type": "string"
+                },
+                "api": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": "The permission this is about."
+                },
+                "attack": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": "Name of the documented attack this matches."
+                },
+                "count": {
+                  "type": "number",
+                  "description": "All matches. Evidence holds only the first few."
+                },
+                "evidence": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "required": [
+                      "path",
+                      "line",
+                      "column",
+                      "offset",
+                      "length",
+                      "excerpt"
+                    ],
+                    "properties": {
+                      "path": {
+                        "type": "string"
+                      },
+                      "line": {
+                        "type": [
+                          "number",
+                          "null"
+                        ]
+                      },
+                      "column": {
+                        "type": [
+                          "number",
+                          "null"
+                        ]
+                      },
+                      "offset": {
+                        "type": [
+                          "number",
+                          "null"
+                        ]
+                      },
+                      "length": {
+                        "type": [
+                          "number",
+                          "null"
+                        ]
+                      },
+                      "excerpt": {
+                        "type": "string"
+                      }
+                    }
+                  }
+                },
+                "links": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          },
+          "permissions": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "name",
+                "severity",
+                "summary",
+                "optional",
+                "known",
+                "referenced"
+              ],
+              "properties": {
+                "name": {
+                  "type": "string"
+                },
+                "severity": {
+                  "enum": [
+                    "critical",
+                    "high",
+                    "medium",
+                    "low",
+                    "info"
+                  ]
+                },
+                "summary": {
+                  "type": "string"
+                },
+                "optional": {
+                  "type": "boolean"
+                },
+                "known": {
+                  "type": "boolean"
+                },
+                "referenced": {
+                  "type": [
+                    "boolean",
+                    "null"
+                  ],
+                  "description": "Whether any script mentions the matching browser API. Null when that can't be judged."
+                }
+              }
+            }
+          },
+          "hosts": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "pattern",
+                "scope",
+                "host",
+                "sensitive",
+                "from"
+              ],
+              "properties": {
+                "pattern": {
+                  "type": "string"
+                },
+                "scope": {
+                  "enum": [
+                    "all",
+                    "wide",
+                    "site",
+                    "local",
+                    "file",
+                    "invalid"
+                  ]
+                },
+                "host": {
+                  "type": "string"
+                },
+                "sensitive": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "from": {
+                  "enum": [
+                    "host permission",
+                    "optional host permission",
+                    "content script"
+                  ]
+                }
+              }
+            }
+          },
+          "contentScripts": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "matches",
+                "excludeMatches",
+                "js",
+                "css",
+                "runAt",
+                "allFrames",
+                "world",
+                "scope"
+              ],
+              "properties": {
+                "matches": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "excludeMatches": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "js": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "css": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "runAt": {
+                  "type": "string"
+                },
+                "allFrames": {
+                  "type": "boolean"
+                },
+                "world": {
+                  "type": "string"
+                },
+                "scope": {
+                  "enum": [
+                    "all",
+                    "wide",
+                    "site",
+                    "local",
+                    "file",
+                    "invalid"
+                  ]
+                }
+              }
+            }
+          },
+          "csp": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "scope",
+                "declared",
+                "raw",
+                "directives"
+              ],
+              "properties": {
+                "scope": {
+                  "enum": [
+                    "extension pages",
+                    "sandboxed pages"
+                  ]
+                },
+                "declared": {
+                  "type": "boolean"
+                },
+                "raw": {
+                  "type": "string"
+                },
+                "directives": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "required": [
+                      "name",
+                      "values"
+                    ],
+                    "properties": {
+                      "name": {
+                        "type": "string"
+                      },
+                      "values": {
+                        "type": "array",
+                        "items": {
+                          "type": "string"
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "endpoints": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "host",
+                "called",
+                "listed",
+                "flags",
+                "urls",
+                "files"
+              ],
+              "properties": {
+                "host": {
+                  "type": "string"
+                },
+                "called": {
+                  "type": "boolean",
+                  "description": "The address is passed straight to a network call."
+                },
+                "listed": {
+                  "type": "boolean",
+                  "description": "Only seen in filter lists or page selectors, so not scored."
+                },
+                "flags": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "urls": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "files": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          },
+          "libraries": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "name",
+                "version",
+                "path",
+                "detectedBy",
+                "vulnerabilities"
+              ],
+              "properties": {
+                "name": {
+                  "type": "string"
+                },
+                "version": {
+                  "type": "string"
+                },
+                "path": {
+                  "type": "string"
+                },
+                "detectedBy": {
+                  "enum": [
+                    "file name",
+                    "file content",
+                    "file hash"
+                  ]
+                },
+                "vulnerabilities": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "required": [
+                      "severity",
+                      "summary",
+                      "ids",
+                      "links",
+                      "below"
+                    ],
+                    "properties": {
+                      "severity": {
+                        "enum": [
+                          "critical",
+                          "high",
+                          "medium",
+                          "low",
+                          "info"
+                        ]
+                      },
+                      "summary": {
+                        "type": "string"
+                      },
+                      "ids": {
+                        "type": "array",
+                        "items": {
+                          "type": "string"
+                        }
+                      },
+                      "links": {
+                        "type": "array",
+                        "items": {
+                          "type": "string"
+                        }
+                      },
+                      "below": {
+                        "type": [
+                          "string",
+                          "null"
+                        ]
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "files": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "path",
+                "size",
+                "sha256"
+              ],
+              "properties": {
+                "path": {
+                  "type": "string"
+                },
+                "size": {
+                  "type": "number"
+                },
+                "sha256": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "manifest": {
+            "type": "string"
+          },
+          "coverage": {
+            "type": "object",
+            "description": "What was read, so gaps are visible.",
+            "required": [
+              "scripts",
+              "parsed",
+              "textOnly",
+              "addressLists",
+              "skipped",
+              "libraryDataFrom"
+            ],
+            "properties": {
+              "scripts": {
+                "type": "number"
+              },
+              "parsed": {
+                "type": "number"
+              },
+              "textOnly": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "addressLists": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "skipped": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "path",
+                    "reason"
+                  ],
+                  "properties": {
+                    "path": {
+                      "type": "string"
+                    },
+                    "reason": {
+                      "type": "string"
+                    }
+                  }
+                }
+              },
+              "libraryDataFrom": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      },
+      "description": "One entry per extension and version. Always a list, even for a single extension."
+    }
+  }
+}

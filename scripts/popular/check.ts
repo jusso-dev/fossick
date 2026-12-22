@@ -8,6 +8,8 @@ import { copyFileSync, existsSync, mkdirSync, mkdtempSync, readdirSync, readFile
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { promisify } from "node:util";
+import { TOOL } from "../../src/engine/analyse";
+import { readResults, toJson, toResults } from "../../src/engine/format";
 import { describeChange, readIndex, type PopularIndex, type PopularItem } from "../../src/engine/popular";
 import type { Report, StoreListing } from "../../src/engine/types";
 import { CATEGORIES, detailUrl, get, pool, readListings, type Listed } from "./store";
@@ -19,6 +21,14 @@ const SIZE = Number(process.env.TOP ?? 100);
 const MAX_BYTES = 200 * 1024 * 1024;
 const today = new Date().toISOString();
 mkdirSync(join(out, "reports"), { recursive: true });
+/** The last saved report, or null when there isn't a usable one. */
+const readReport = (path: string): Report | null => {
+  try {
+    return existsSync(path) ? (readResults(readFileSync(path, "utf8"))[0] ?? null) : null;
+  } catch {
+    return null;
+  }
+};
 const json = (path: string): unknown => (existsSync(path) ? JSON.parse(readFileSync(path, "utf8")) : null);
 
 /** Changes whenever the rules, the attack library or the vulnerability data change, which means scanning everything again. */
@@ -89,7 +99,7 @@ let scanned = 0;
 await pool(top.map((l, i) => ({ l, rank: i + 1 })), 3, async ({ l, rank }) => {
   const old = before.get(l.id);
   const file = join(out, "reports", `${l.id}.json`);
-  const oldReport = json(file) as Report | null;
+  const oldReport = readReport(file);
   const common = { rank, id: l.id, name: l.name, users: l.users };
   if (old && oldReport && sameRules && l.version && old.version === l.version && !old.problem) {
     items.push({ ...old, ...common });
@@ -100,7 +110,7 @@ await pool(top.map((l, i) => ({ l, rank: i + 1 })), 3, async ({ l, rank }) => {
     scanned++;
     const updated = oldReport !== null && oldReport.identity.version !== report.identity.version;
     const change = updated ? describeChange(oldReport, report, today) : old?.change;
-    writeFileSync(file, JSON.stringify(report));
+    writeFileSync(file, toJson([{ report }], TOOL));
     items.push({ ...common, version: report.identity.version, level: report.level, access: report.access.score, code: report.code.score, known: report.findings.some((f) => f.category === "known" && f.points > 0), scanned: today, ...(change ? { change } : {}) });
   } catch (e) {
     const problem = (e as Error).message.slice(0, 200);
@@ -118,5 +128,7 @@ for (const f of readdirSync(join(out, "reports"))) if (!keep.has(f)) rmSync(join
 const index: PopularIndex = { schema: "fossick.popular/1", checked: today, items: items.sort((a, b) => a.rank - b.rank), failed: failed.sort((a, b) => a.rank - b.rank) };
 if (!readIndex(index)) throw new Error("The results don't have the expected shape.");
 writeFileSync(join(out, "index.json"), JSON.stringify(index));
+// Everything in one file, in the same format the page exports, for anyone who wants to work with the data.
+writeFileSync(join(out, "results.json"), JSON.stringify(toResults(index.items.flatMap((i) => { const report = readReport(join(out, "reports", `${i.id}.json`)); return report ? [{ report }] : []; }), TOOL)));
 writeFileSync(join(out, "state.json"), JSON.stringify({ rules }));
 console.log(`${items.length} in the list, ${scanned} analysed, ${items.length - scanned} unchanged, ${failed.length} failed.`);

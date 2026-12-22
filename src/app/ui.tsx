@@ -101,6 +101,18 @@ export function OutLink({ href, children }: { href: string; children?: ReactNode
   );
 }
 
+/** "22 Dec 2026", with the time on its own line when it helps. Unreadable dates show as nothing. */
+export function ScanDate({ iso, time = false }: { iso: string; time?: boolean }) {
+  const date = new Date(iso);
+  if (Number.isNaN(date.getTime())) return null;
+  return (
+    <time dateTime={iso} className="date">
+      {date.toLocaleDateString("en-AU", { day: "numeric", month: "short", year: "numeric" })}
+      {time && <small>{date.toLocaleTimeString("en-AU", { hour: "numeric", minute: "2-digit" })}</small>}
+    </time>
+  );
+}
+
 export const formatBytes = (n: number) => (n < 1024 ? `${n} B` : n < 1048576 ? `${(n / 1024).toFixed(1)} KB` : `${(n / 1048576).toFixed(1)} MB`);
 export const plural = (n: number, one: string, many = `${one}s`) => `${n.toLocaleString("en-AU")} ${n === 1 ? one : many}`;
 export const fileName = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 60) || "extension";

@@ -3,7 +3,7 @@
   "generatedAt": "2026-12-22T00:00:00Z",
   "scope": {
     "repository": "jusso-dev/fossick",
-    "commit": "0.1.0",
+    "commit": "0.2.0",
     "overlays": [
       "overlays/languages/typescript.md",
       "overlays/domains/cicd-supply-chain.md",
@@ -448,6 +448,24 @@
       ],
       "chainedWith": [],
       "mitigation": "Every identifier was checked against its linked report, and innocent extensions named in those reports are tested to be absent. Hijacked products match only on the bad versions. Later versions get a note, not a warning. The home page says that a high level means more to review, not wrongdoing."
+    },
+    {
+      "id": "TM-022",
+      "title": "Past scans are read by someone else on the same computer",
+      "stride": "Information Disclosure",
+      "stridePlus": [],
+      "trustBoundary": "TB-2",
+      "likelihood": "low",
+      "impact": "low",
+      "status": "mitigated",
+      "attackerControl": "Someone using the same browser profile.",
+      "prerequisites": "Someone using the same browser profile.",
+      "evidence": [
+        "src/app/history.ts",
+        "src/app/Recent.tsx"
+      ],
+      "chainedWith": [],
+      "mitigation": "The home page says that recent scans are kept in this browser, and one button clears them. At most 30 reports are kept, never the packages. Use a private window for packages you don't want remembered."
     }
   ]
 }

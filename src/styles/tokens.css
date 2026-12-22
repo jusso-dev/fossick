@@ -1,8 +1,26 @@
-/* Hallmark · macrostructure: Workbench · genre: modern-minimal · theme: custom (drill core, survey office) · tone: technical */
+/* Hallmark · macrostructure: Workbench · genre: modern-minimal · theme: custom (drill core, survey office) · tone: technical
+ * type: Archivo + mono for code · 5 sizes · 3 weights · critique: P4 H4 E4 S5 R4 V4 */
 :root {
-  --font-display: "Archivo Variable", "Helvetica Neue", Arial, sans-serif;
-  --font-body: "Atkinson Hyperlegible Next Variable", system-ui, sans-serif;
-  --font-mono: "Atkinson Hyperlegible Mono Variable", ui-monospace, Menlo, monospace;
+/* One typeface for everything people read, and one for code, IDs and file names. Nothing else. */
+  --font-text: "Archivo Variable", "Helvetica Neue", Arial, sans-serif;
+  --font-code: "Atkinson Hyperlegible Mono Variable", ui-monospace, Menlo, monospace;
+
+  /* Five sizes. Every piece of text uses one of these, and a browser test checks it. */
+  --text-s: 0.875rem; /* 14: notes, table headings, code */
+  --text-m: 1rem; /* 16: body, buttons, fields */
+  --text-l: 1.25rem; /* 20: section headings, lead text */
+  --text-xl: 1.625rem; /* 26: page and panel titles */
+  --text-2xl: clamp(2.25rem, 1.7rem + 2.2vw, 3rem); /* up to 48: opening line and scores */
+
+  --weight-text: 400;
+  --weight-strong: 600;
+  --weight-title: 700;
+
+  --line-text: 1.5;
+  --line-title: 1.2;
+
+  /* Buttons, fields and tabs share one height, so they line up in any row. */
+  --control: 44px;
 
   --space-1: 4px;
   --space-2: 8px;
@@ -13,14 +31,8 @@
   --space-7: 48px;
   --space-8: 72px;
 
-  --text-s: 0.875rem;
-  --text-m: 1rem;
-  --text-l: 1.1875rem;
-  --text-xl: 1.5rem;
-  --text-2xl: 2rem;
-  --text-hero: clamp(2.125rem, 1.3rem + 3.2vw, 3.5rem);
-
   --radius: 6px;
+  --radius-l: 10px;
   --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
 
   color-scheme: light;

@@ -1,5 +1,7 @@
 import { useId, useState, type Dispatch, type KeyboardEvent } from "react";
 import { toMarkdown } from "../engine/export";
+import { toJson } from "../engine/format";
+import { TOOL } from "../engine/tool";
 import type { Evidence, Report } from "../engine/types";
 import { CompareTab } from "./CompareTab";
 import { Core } from "./Core";
@@ -89,7 +91,7 @@ export function ReportView({ item, others, dispatch, onAnalyse }: { item: DoneIt
           <button type="button" className="button" onClick={() => save(`${name}.md`, toMarkdown(r), "text/markdown")}>
             Save as Markdown
           </button>
-          <button type="button" className="button" title="Can be opened again in Fossick" onClick={() => save(`${name}.json`, JSON.stringify(r), "application/json")}>
+          <button type="button" className="button" title="Can be opened again in Fossick" onClick={() => save(`${name}.json`, toJson([{ report: r, decision: item.decision }], TOOL), "application/json")}>
             Save as JSON
           </button>
           <button type="button" className="button button-quiet" onClick={() => dispatch({ type: "remove", key: item.key })}>
@@ -98,9 +100,12 @@ export function ReportView({ item, others, dispatch, onAnalyse }: { item: DoneIt
         </div>
       </header>
 
-      {item.daily && (
+      {(item.daily || item.past) && (
         <div className="notice daily" role="note">
-          <p>From Fossick's daily check, made on {new Date(r.analysedAt).toLocaleDateString("en-AU", { day: "numeric", month: "long", year: "numeric" })}. Analyse it here to use the newest version and read its source.</p>
+          <p>
+            {item.daily ? "From Fossick's daily check, scanned on " : "You scanned this on "}
+            {new Date(r.analysedAt).toLocaleDateString("en-AU", { day: "numeric", month: "long", year: "numeric" })}. {onAnalyse ? "Analyse it here to use the newest version and read its source." : "Add the file again to read its source."}
+          </p>
           {onAnalyse && (
             <button type="button" className="button" onClick={onAnalyse}>
               Analyse it now
@@ -108,7 +113,7 @@ export function ReportView({ item, others, dispatch, onAnalyse }: { item: DoneIt
           )}
         </div>
       )}
-      {!item.source && !item.daily && (
+      {!item.source && !item.daily && !item.past && (
         <p className="notice" role="note">
           Opened from a saved file. Anyone can edit a saved report, including its scores and signature result, so analyse the package again before you rely on it.
         </p>
@@ -120,8 +125,9 @@ export function ReportView({ item, others, dispatch, onAnalyse }: { item: DoneIt
             <LevelMark level={r.level} />
             {headline}
           </h2>
+          <div className="verdict-columns">
           {evidence.length > 0 && (
-            <>
+            <div>
               <h3>Found in the code</h3>
               <ul className="found">
                 {evidence.map((f) => (
@@ -133,10 +139,10 @@ export function ReportView({ item, others, dispatch, onAnalyse }: { item: DoneIt
                   </li>
                 ))}
               </ul>
-            </>
+            </div>
           )}
           {r.capabilities.length > 0 ? (
-            <>
+            <div>
               <h3>What it can do</h3>
               <ul>
                 {r.capabilities.slice(0, 4).map((t) => (
@@ -148,10 +154,11 @@ export function ReportView({ item, others, dispatch, onAnalyse }: { item: DoneIt
                   See {r.capabilities.length - 4} more in permissions
                 </button>
               )}
-            </>
+            </div>
           ) : (
             <p>It asks for no access that stands out.</p>
           )}
+          </div>
           {related.length > 0 && (
             <p>
               <button type="button" className="button" onClick={() => goTo("compare")}>
@@ -172,7 +179,7 @@ export function ReportView({ item, others, dispatch, onAnalyse }: { item: DoneIt
         <div>
           <dt>ID</dt>
           <dd>
-            <code>{r.identity.id ?? "Not in this package"}</code>
+            {r.identity.id ? <code>{r.identity.id}</code> : "Not in this package"}
           </dd>
         </div>
         <div>

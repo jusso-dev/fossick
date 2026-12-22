@@ -11,7 +11,7 @@ body {
 body {
   background: var(--paper);
   color: var(--ink);
-  font: 400 var(--text-m) / 1.55 var(--font-body);
+  font: var(--weight-text) var(--text-m) / var(--line-text) var(--font-text);
 }
 h1,
 h2,
@@ -28,39 +28,41 @@ fieldset {
 h1,
 h2,
 h3 {
-  font-family: var(--font-display);
-  line-height: 1.2;
+  font-weight: var(--weight-title);
+  line-height: var(--line-title);
+  letter-spacing: -0.01em;
   overflow-wrap: anywhere;
   text-wrap: balance;
 }
-h1 {
-  font-size: var(--text-2xl);
-  font-weight: 700;
-  font-stretch: 108%;
-}
+h1,
 h2 {
   font-size: var(--text-xl);
-  font-weight: 650;
-  font-stretch: 106%;
 }
 h3 {
   font-size: var(--text-l);
-  font-weight: 650;
+}
+p {
+  text-wrap: pretty;
 }
 ul {
   list-style: none;
 }
+sup {
+  font-size: var(--text-s);
+  line-height: 1;
+}
 code,
 pre,
 .where {
-  font-family: var(--font-mono);
-  font-size: 0.92em;
+  font-family: var(--font-code);
+  font-size: var(--text-s);
+  font-weight: var(--weight-text);
   overflow-wrap: anywhere;
 }
 small {
   display: block;
   font-size: var(--text-s);
-  font-weight: 400;
+  font-weight: var(--weight-text);
   color: var(--ink-soft);
 }
 a {
@@ -110,7 +112,7 @@ main:focus {
   border-radius: var(--radius);
 }
 .lede {
-  max-width: 72ch;
+  max-width: 70ch;
 }
 .message:empty {
   display: none;
@@ -136,14 +138,13 @@ main:focus {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  min-height: 40px;
+  min-height: var(--control);
   padding: var(--space-2) var(--space-4);
   border: 1px solid var(--line-strong);
   border-radius: var(--radius);
   background: var(--surface);
   color: var(--ink);
-  font-weight: 600;
-  font-size: var(--text-s);
+  font-weight: var(--weight-strong);
   text-decoration: none;
   white-space: nowrap;
   cursor: pointer;
@@ -164,12 +165,10 @@ main:focus {
   background: transparent;
 }
 .button-main {
-  min-height: 46px;
   padding-inline: var(--space-6);
   border-color: var(--action);
   background: var(--action);
   color: var(--on-action);
-  font-size: var(--text-m);
 }
 .button-main:hover:not(:disabled) {
   background: var(--action-hover);
@@ -192,12 +191,12 @@ input[type="search"] {
   background: var(--surface);
 }
 select {
-  min-height: 34px;
-  padding: 2px var(--space-2);
+  min-height: var(--control);
+  padding: 0 var(--space-3);
   max-width: 100%;
 }
 input[type="search"] {
-  min-height: 40px;
+  min-height: var(--control);
   padding: var(--space-2) var(--space-3);
 }
 
@@ -232,12 +231,11 @@ input[type="search"] {
   display: inline-flex;
   align-items: center;
   gap: var(--space-2);
-  min-height: 40px;
+  min-height: var(--control);
   padding: 0;
   border: 0;
   background: none;
-  font: 750 1.375rem / 1 var(--font-display);
-  font-stretch: 112%;
+  font: var(--weight-title) var(--text-l) / 1 var(--font-text);
   cursor: pointer;
 }
 .wordmark svg {
@@ -268,7 +266,7 @@ input[type="search"] {
   color: var(--ink-soft);
 }
 .foot p {
-  max-width: 80ch;
+  max-width: 70ch;
   padding-top: var(--space-4);
   border-top: 1px solid var(--line);
 }
@@ -280,7 +278,7 @@ input[type="search"] {
   place-items: center;
   background: color-mix(in oklch, var(--paper) 88%, transparent);
   border: 4px solid var(--action);
-  font: 700 var(--text-2xl) var(--font-display);
+  font: var(--weight-title) var(--text-xl) / var(--line-title) var(--font-text);
 }
 
 .bot-check {
@@ -293,9 +291,9 @@ input[type="search"] {
   max-width: calc(100vw - 2 * var(--space-4));
   padding: var(--space-4);
   border: 1px solid var(--line-strong);
-  border-radius: 10px;
+  border-radius: var(--radius-l);
   background: var(--surface);
-  font-weight: 600;
+  font-weight: var(--weight-strong);
 }
 /* Turnstile has to be laid out to run, so this hides the box without display: none. */
 .bot-check[inert] {
@@ -327,7 +325,7 @@ input[type="search"] {
 .rail .rail-all {
   display: block;
   margin-bottom: var(--space-2);
-  font-weight: 650;
+  font-weight: var(--weight-strong);
 }
 .rail button:hover {
   background: var(--sunk);
@@ -408,7 +406,8 @@ input[type="search"] {
 }
 .count {
   margin-left: 0.4em;
-  font: 500 0.875em var(--font-body);
+  font: var(--weight-text) var(--text-s) / 1 var(--font-text);
+  letter-spacing: 0;
   color: var(--ink-soft);
 }
 
@@ -423,10 +422,7 @@ input[type="search"] {
 }
 .intro h1 {
   margin-bottom: var(--space-4);
-  font-size: var(--text-hero);
-  font-weight: 750;
-  font-stretch: 112%;
-  line-height: 1.05;
+  font-size: var(--text-2xl);
   letter-spacing: -0.02em;
 }
 .intro p {
@@ -439,7 +435,7 @@ input[type="search"] {
   grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
   margin-top: calc(-1 * var(--space-6));
   border: 1px solid var(--line-strong);
-  border-radius: 10px;
+  border-radius: var(--radius-l);
   background: var(--surface);
 }
 .intake form,
@@ -450,15 +446,13 @@ input[type="search"] {
   gap: var(--space-3);
   padding: var(--space-5);
 }
-.intake label {
-  font-weight: 650;
+.intake form > label {
+  font-weight: var(--weight-strong);
 }
 .intake textarea {
   width: 100%;
   min-height: 92px;
   padding: var(--space-3);
-  font-family: var(--font-mono);
-  font-size: var(--text-m);
   resize: vertical;
 }
 .intake textarea::placeholder {
@@ -476,15 +470,12 @@ input[type="search"] {
   font-size: var(--text-s);
   color: var(--ink-soft);
 }
-.sample {
-  margin-top: auto;
-}
 .explain {
   display: grid;
   gap: var(--space-4);
 }
 .explain > p {
-  max-width: 72ch;
+  max-width: 70ch;
 }
 .explain .paths {
   max-width: 900px;
@@ -512,7 +503,7 @@ input[type="search"] {
   border-top: 1px solid var(--line);
 }
 .checks dt {
-  font-weight: 650;
+  font-weight: var(--weight-strong);
 }
 .score-tables {
   display: flex;
@@ -535,11 +526,11 @@ td {
   border-bottom: 1px solid var(--line);
   text-align: left;
   vertical-align: top;
-  font-weight: 400;
+  font-weight: var(--weight-text);
 }
 thead th {
   font-size: var(--text-s);
-  font-weight: 650;
+  font-weight: var(--weight-strong);
   color: var(--ink-soft);
   white-space: nowrap;
 }
@@ -574,10 +565,10 @@ thead [aria-sort] button {
   gap: var(--space-4);
 }
 .fleet header .help {
-  max-width: 76ch;
+  max-width: 70ch;
 }
 .fleet-table th[scope="row"] button {
-  font-weight: 650;
+  font-weight: var(--weight-strong);
 }
 .queue li {
   display: flex;
@@ -591,7 +582,7 @@ thead [aria-sort] button {
   margin: 0;
 }
 .queue-name {
-  font-weight: 650;
+  font-weight: var(--weight-strong);
   overflow-wrap: anywhere;
 }
 .pending {
@@ -634,9 +625,9 @@ thead [aria-sort] button {
 }
 .summary {
   display: grid;
-  grid-template-columns: minmax(0, 1.1fr) repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   border: 1px solid var(--line-strong);
-  border-radius: 10px;
+  border-radius: var(--radius-l);
   background: var(--surface);
 }
 .summary > section {
@@ -645,25 +636,41 @@ thead [aria-sort] button {
 .summary > section + section {
   border-left: 1px solid var(--line);
 }
+.summary > .verdict {
+  grid-column: 1 / -1;
+  border-bottom: 1px solid var(--line);
+}
+.summary > .verdict + section {
+  border-left: 0;
+}
+.verdict-columns {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+  gap: var(--space-4) var(--space-6);
+  width: 100%;
+}
 .verdict {
   display: grid;
   align-content: start;
   justify-items: start;
-  gap: var(--space-3);
+  gap: var(--space-4);
 }
 .verdict h2 .mark {
-  width: 22px;
-  height: 22px;
+  width: 24px;
+  height: 24px;
   margin-right: var(--space-2);
   vertical-align: -3px;
 }
 .verdict h3 {
-  margin-top: var(--space-2);
-  font-size: var(--text-m);
+  margin-bottom: var(--space-2);
 }
 .verdict ul {
   display: grid;
   gap: var(--space-2);
+}
+.verdict-columns .link + .link,
+.verdict-columns ul + .link {
+  margin-top: var(--space-3);
 }
 .verdict .found li {
   display: flex;
@@ -675,14 +682,11 @@ thead [aria-sort] button {
   content: none;
 }
 .found .mark {
-  width: 13px;
-  height: 13px;
-  transform: translateY(1px);
+  transform: translateY(2px);
 }
 .verdict li {
   padding-left: var(--space-4);
   position: relative;
-  line-height: 1.4;
 }
 .verdict li::before {
   content: "";
@@ -695,18 +699,18 @@ thead [aria-sort] button {
 }
 .core {
   display: grid;
-  grid-template-columns: 74px minmax(0, 1fr);
+  grid-template-columns: 84px minmax(0, 1fr);
   gap: var(--space-4);
 }
 .core-column {
   display: grid;
-  grid-template-columns: 24px 36px;
+  grid-template-columns: 28px 48px;
   gap: var(--space-2);
-  height: 300px;
+  height: 256px;
 }
 .core-scale {
   position: relative;
-  font-size: 0.75rem;
+  font-size: var(--text-s);
   color: var(--ink-soft);
   font-variant-numeric: tabular-nums;
 }
@@ -763,17 +767,16 @@ thead [aria-sort] button {
   gap: var(--space-2);
 }
 .core-score strong {
-  font: 700 3.25rem / 1.1 var(--font-body);
+  font: var(--weight-title) var(--text-2xl) / var(--line-title) var(--font-text);
   letter-spacing: -0.02em;
 }
 .core-score span {
-  font-weight: 650;
+  font-weight: var(--weight-strong);
 }
 .core-question {
   margin-bottom: var(--space-3);
   font-size: var(--text-s);
   color: var(--ink-soft);
-  line-height: 1.4;
 }
 .core th .mark {
   margin-right: var(--space-2);
@@ -781,15 +784,11 @@ thead [aria-sort] button {
 }
 .core th,
 .core td {
-  padding-block: 5px;
+  padding-block: var(--space-1);
   font-size: var(--text-s);
 }
 .core td {
   padding-right: 0;
-}
-.core .mark {
-  width: 13px;
-  height: 13px;
 }
 .facts {
   display: grid;
@@ -811,7 +810,7 @@ thead [aria-sort] button {
 }
 .signature-invalid dd {
   color: var(--critical);
-  font-weight: 650;
+  font-weight: var(--weight-strong);
 }
 
 /* Tabs */
@@ -823,12 +822,12 @@ thead [aria-sort] button {
 }
 .tabs button {
   flex: none;
-  min-height: 44px;
+  min-height: var(--control);
   padding: var(--space-2) var(--space-3);
   border: 0;
   border-bottom: 3px solid transparent;
   background: none;
-  font-weight: 600;
+  font-weight: var(--weight-strong);
   cursor: pointer;
 }
 .tabs button:focus-visible {
@@ -855,10 +854,11 @@ thead [aria-sort] button {
   border-radius: var(--radius);
 }
 .filter span {
-  display: block;
-  padding: var(--space-2) var(--space-4);
-  font-size: var(--text-s);
-  font-weight: 600;
+  display: flex;
+  align-items: center;
+  min-height: calc(var(--control) - 2px);
+  padding-inline: var(--space-4);
+  font-weight: var(--weight-strong);
   cursor: pointer;
 }
 .filter input {
@@ -906,13 +906,13 @@ thead [aria-sort] button {
   background: var(--sunk);
 }
 .finding-title {
-  font-weight: 600;
+  font-weight: var(--weight-strong);
   overflow-wrap: anywhere;
 }
 .finding-title code {
   margin-left: var(--space-1);
   font-size: var(--text-s);
-  font-weight: 400;
+  font-weight: var(--weight-text);
   color: var(--ink-soft);
 }
 .finding-group {
@@ -922,7 +922,7 @@ thead [aria-sort] button {
 .finding summary::after {
   content: "+";
   text-align: center;
-  font: 500 1.125rem / 1 var(--font-mono);
+  font: var(--weight-text) var(--text-l) / 1 var(--font-text);
 }
 .finding[open] summary::after {
   content: "−";
@@ -933,7 +933,7 @@ thead [aria-sort] button {
   padding: var(--space-1) var(--space-2) var(--space-5) 36px;
 }
 .finding-body > p {
-  max-width: 76ch;
+  max-width: 70ch;
 }
 .evidence {
   display: grid;
@@ -995,18 +995,15 @@ thead [aria-sort] button {
   margin-bottom: var(--space-2);
 }
 .search {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: var(--space-3);
-  font-weight: 600;
+  display: grid;
+  gap: var(--space-1);
+  width: min(320px, 100%);
+  font-weight: var(--weight-strong);
 }
 .search input,
 .search select {
-  flex: 0 1 360px;
-  min-width: 0;
-  min-height: 40px;
-  font-weight: 400;
+  width: 100%;
+  font-weight: var(--weight-text);
 }
 .change-grid {
   display: grid;
@@ -1017,12 +1014,12 @@ thead [aria-sort] button {
   display: grid;
   grid-template-columns: 76px minmax(0, 1fr);
   gap: var(--space-2);
-  padding-block: 6px;
+  padding-block: var(--space-2);
   border-bottom: 1px solid var(--line);
   font-size: var(--text-s);
 }
 .change-added span {
-  font-weight: 700;
+  font-weight: var(--weight-title);
 }
 .change-removed code {
   color: var(--ink-soft);
@@ -1034,7 +1031,7 @@ thead [aria-sort] button {
   height: min(900px, 92dvh);
   padding: 0;
   border: 1px solid var(--line-strong);
-  border-radius: 10px;
+  border-radius: var(--radius-l);
   background: var(--surface);
   color: var(--ink);
 }
@@ -1062,7 +1059,7 @@ thead [aria-sort] button {
   overflow-wrap: anywhere;
 }
 .viewer h2 {
-  font: 600 var(--text-m) var(--font-mono);
+  font: var(--weight-strong) var(--text-s) / var(--line-text) var(--font-code);
 }
 .viewer-body {
   flex: 1;
@@ -1089,7 +1086,7 @@ thead [aria-sort] button {
 }
 .line-number {
   text-align: right;
-  font-family: var(--font-mono);
+  font-family: var(--font-code);
   color: var(--ink-soft);
   user-select: none;
 }
@@ -1101,16 +1098,12 @@ mark {
   color: inherit;
 }
 
-@media (max-width: 1080px) {
-  .summary {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-  .summary .verdict {
-    grid-column: 1 / -1;
-    border-bottom: 1px solid var(--line);
-  }
-  .summary > .verdict + section {
-    border-left: 0;
+/* Borderless buttons at the end of a row line up their words, not their padding, with the page edge. */
+@media (min-width: 621px) {
+  .top nav > .button-quiet:last-child,
+  .report-head .row > .button-quiet:last-child,
+  .listing > header .button-quiet:last-child {
+    margin-right: calc(-1 * var(--space-4));
   }
 }
 @media (max-width: 860px) {
@@ -1143,6 +1136,16 @@ mark {
   .home {
     gap: var(--space-7);
   }
+  .top nav > .button-quiet:first-child {
+    margin-left: calc(-1 * var(--space-4));
+  }
+  .scans .level,
+  .scans .when {
+    width: auto;
+  }
+  .scans .when {
+    padding-inline: 0;
+  }
   .intake {
     margin-top: calc(-1 * var(--space-4));
   }
@@ -1154,6 +1157,8 @@ mark {
   }
   .summary > section + section {
     border-left: 0;
+  }
+  .summary > .core + .core {
     border-top: 1px solid var(--line);
   }
   .checks div,
@@ -1174,13 +1179,17 @@ mark {
   .paths .button {
     padding-inline: 0;
   }
-  /* The order already says which has more users. */
-  .popular th:nth-child(3),
-  .popular td:nth-child(3) {
+  /* Name, level and date are what fit. The scores are one tap away. */
+  .scans .wide,
+  .scans .rank {
     display: none;
   }
-  .popular .scroll th[scope="row"] {
-    min-width: 150px;
+  .scans th[scope="row"] {
+    min-width: 0;
+  }
+  .scans th,
+  .scans td {
+    padding-right: var(--space-3);
   }
   .finding summary {
     grid-template-columns: 16px minmax(0, 1fr) 1.2em;
@@ -1204,7 +1213,7 @@ mark {
     mask-image: linear-gradient(to right, black calc(100% - 48px), transparent);
   }
   .tabs button {
-    padding-inline: 10px;
+    padding-inline: var(--space-3);
   }
   .finding-body {
     padding-left: var(--space-2);
@@ -1239,34 +1248,61 @@ mark {
   }
 }
 
-/* Most used extensions */
-.popular {
+/* Lists of scans */
+.listing {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
   justify-items: start;
   gap: var(--space-4);
 }
-.popular > p {
-  max-width: 76ch;
+.listing > header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+  width: 100%;
 }
-.popular > .scroll,
-.popular > .notice {
+.listing > p {
+  max-width: 70ch;
+}
+.listing > .scroll,
+.listing > .notice {
   width: 100%;
   max-width: none;
 }
-.popular-tools {
+.scans th[scope="row"] button {
+  font-weight: var(--weight-strong);
+}
+/* Fixed columns, so every list of scans lines up with the next. */
+.scans .rank {
+  width: 56px;
+}
+.scans .wide {
+  width: 88px;
+}
+.scans .level {
+  width: 148px;
+}
+.scans .when {
+  width: 136px;
+  padding-inline: var(--space-4) 0;
+}
+.date {
+  white-space: nowrap;
+}
+.tools {
+  display: flex;
+  width: 100%;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: var(--space-3) var(--space-5);
+}
+.field-inline {
   display: flex;
   flex-wrap: wrap;
-  gap: var(--space-3) var(--space-6);
-}
-.popular-tools .search {
-  align-items: end;
-}
-.popular th[scope="row"] button {
-  font-weight: 650;
-}
-.popular .number:first-child {
-  width: 56px;
+  align-items: center;
+  gap: var(--space-2);
 }
 .daily {
   display: flex;
@@ -1299,10 +1335,7 @@ mark {
   min-width: 0;
 }
 .attack > div > p {
-  max-width: 72ch;
-}
-.attack h3 {
-  font-size: var(--text-m);
+  max-width: 70ch;
 }
 .attack summary {
   cursor: pointer;

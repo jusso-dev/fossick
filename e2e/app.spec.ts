@@ -57,6 +57,7 @@ test("the daily list can be searched and opens a full report", async ({ page }) 
   await page.getByLabel("Search").fill("margin");
   await expect(list.locator("tbody tr")).toHaveCount(1);
   await expect(list).toContainText("1 new permission, 2 new addresses");
+  await expect(list.locator("time")).toHaveText("22 Dec 2026");
   expect((await new AxeBuilder({ page }).analyze()).violations).toEqual([]);
   await page.getByRole("button", { name: "Margin Notes" }).click();
   await expect(page.getByText("From Fossick's daily check")).toBeVisible();
@@ -82,7 +83,7 @@ test("several extensions get a table, decisions and a policy file", async ({ pag
   await expect(rows).toHaveCount(2);
   await expect(rows.first()).toContainText("Loud");
   await page.getByLabel("Decision for Loud").selectOption("block");
-  const [download] = await Promise.all([page.waitForEvent("download"), page.getByRole("button", { name: "Save CSV" }).click()]);
+  const [download] = await Promise.all([page.waitForEvent("download"), page.getByRole("button", { name: "Save as CSV" }).click()]);
   expect(readFileSync(await download.path(), "utf8")).toMatch(/Loud.*block/);
   const [policy] = await Promise.all([page.waitForEvent("download"), page.getByRole("button", { name: "Save browser policy (1)" }).click()]);
   expect(JSON.parse(readFileSync(await policy.path(), "utf8")).ExtensionInstallBlocklist).toHaveLength(1);
@@ -162,6 +163,59 @@ for (const scheme of ["light", "dark"] as const) {
     }
   });
 }
+
+test("text uses two typefaces and one type scale everywhere", async ({ page }) => {
+  const styles = () =>
+    page.evaluate(() => {
+      const fonts = new Set<string>();
+      const sizes = new Set<number>();
+      const weights = new Set<string>();
+      const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+      while (walker.nextNode()) {
+        const e = walker.currentNode.parentElement!;
+        if (!walker.currentNode.textContent!.trim() || !e.getClientRects().length || e.closest(".hidden, noscript")) continue;
+        const s = getComputedStyle(e);
+        fonts.add(s.fontFamily.split(",")[0]!.replace(/"/g, ""));
+        sizes.add(Number.parseFloat(s.fontSize));
+        weights.add(s.fontWeight);
+      }
+      return { fonts: [...fonts], sizes: [...sizes], weights: [...weights] };
+    });
+  const check = async () => {
+    const { fonts, sizes, weights } = await styles();
+    for (const f of fonts) expect(["Archivo Variable", "Atkinson Hyperlegible Mono Variable"]).toContain(f);
+    for (const s of sizes) expect([14, 16, 20, 26, 48]).toContain(s);
+    for (const w of weights) expect(["400", "600", "700"]).toContain(w);
+  };
+  await page.goto("/");
+  await check();
+  await page.goto("/#/attacks");
+  await check();
+  await openSample(page);
+  for (const tab of ["Findings", "Permissions", "Network", "Libraries", "Files", "Manifest", "Compare"]) {
+    await page.getByRole("tab", { name: tab }).click();
+    await check();
+  }
+  await page.getByRole("button", { name: /^All 2/ }).click();
+  await check();
+});
+
+test("your own scans are listed with their date, reopen after a reload, and can be cleared", async ({ page }) => {
+  await page.goto("/");
+  await upload(page, "mine.zip", zip({ "manifest.json": { manifest_version: 3, name: "My tool", version: "2.1", permissions: ["history"] } }));
+  await expect(page.getByRole("heading", { level: 1, name: "My tool" })).toBeVisible();
+  await page.goto("/");
+  const recent = page.getByRole("region", { name: "Your recent scans" });
+  await expect(recent.locator("tbody tr")).toHaveCount(1);
+  await expect(recent.locator("time")).toContainText(String(new Date().getFullYear()));
+  await recent.getByRole("button", { name: "My tool" }).click();
+  await expect(page.getByText("You scanned this on")).toBeVisible();
+  await page.goto("/");
+  await page.getByRole("button", { name: "Clear" }).click();
+  await expect(recent).toHaveCount(0);
+  await page.reload();
+  await expect(recent).toHaveCount(0);
+});
 
 for (const width of [320, 375, 768, 1280]) {
   test(`nothing overflows sideways at ${width}px`, async ({ page }) => {

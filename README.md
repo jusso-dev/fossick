@@ -21,7 +21,7 @@ Fossick audits Chrome, Edge and Firefox extensions. Give it a store link, an ID,
 | Known attacks | A match against [ten documented attacks](src/data/attacks.ts), by ID, version and address |
 | Changes | A comparison of two versions, which is how most extension takeovers show up |
 
-Reports can be saved as JSON and opened again later, or saved as Markdown. A list of extensions can be saved as CSV, or as `ExtensionInstallAllowlist` and `ExtensionInstallBlocklist` policy for Chrome and Edge.
+Results can be saved as [JSON](#json-format), Markdown or CSV, or as `ExtensionInstallAllowlist` and `ExtensionInstallBlocklist` policy for Chrome and Edge. Your recent scans are listed on the home page with their dates, and can be reopened.
 
 ## The most used extensions
 
@@ -40,6 +40,7 @@ The Chrome Web Store publishes user counts but no ranking. The list starts from 
 - The page only accepts a looked-up package if that store signed it and the ID matches, so nobody along the way, including the Worker, can swap it.
 - The first Chrome or Edge lookup runs a [Cloudflare Turnstile](https://www.cloudflare.com/products/turnstile/) bot check. That loads a script from `challenges.cloudflare.com`, and Cloudflare sees your IP address and browser signals. If you only audit files, or only look up Firefox add-ons, it never loads.
 - Firefox add-ons come straight from Mozilla.
+- Reports from your last 30 scans are kept in your browser's own storage so you can reopen them. They never leave it, and Clear on the home page removes them.
 - There are no accounts, cookies or analytics. A content security policy limits the page to its own site, `addons.mozilla.org` and the Turnstile check. The code that reads your files runs in a separate worker with no network access at all.
 
 ## How scoring works
@@ -52,6 +53,46 @@ There are two scores out of 100, because "could do harm" and "looks harmful" are
 Each finding adds points: critical 45, high 20, medium 8, low 2. Optional permissions count for half. The total becomes a score with `100 × (1 − e^(−points / 100))`, so each extra point moves it less. The 100 was chosen by scoring the 100 most used Chrome extensions, so that the bands tell them apart. From 75 is very high, from 50 high, from 25 moderate. The overall level is the higher of the two, with one exception. What the code was seen doing is never averaged away: a critical finding there, such as a failed signature check, always makes it very high, and a high one makes it at least moderate.
 
 The severities are this project's own judgement, not CRXcavator's formula, and scores are not comparable with old CRXcavator numbers. They live in [permissions.ts](src/engine/permissions.ts), [rules.ts](src/engine/rules.ts) and [score.ts](src/engine/score.ts). Pull requests that argue for a change are welcome.
+
+## JSON format
+
+Every JSON file Fossick writes has the same layout, whether it comes from a report, a list, the daily check or the command line, and whether it holds one extension or a hundred.
+
+```json
+{
+  "$schema": "https://fossick.middler.io/schema/results-1.json",
+  "schema": "fossick.results/1",
+  "tool": "Fossick 0.2.0",
+  "exported": "2026-12-22T11:30:00.000Z",
+  "count": 1,
+  "results": [
+    {
+      "analysedAt": "2026-12-22T11:29:58.120Z",
+      "identity": { "id": "…", "name": "…", "version": "1.5.0" },
+      "level": "very high",
+      "access": { "score": 80, "level": "very high" },
+      "code": { "score": 59, "level": "high" },
+      "decision": null,
+      "findings": [{ "id": "cookies-bulk", "severity": "medium", "title": "…", "evidence": [] }]
+    }
+  ]
+}
+```
+
+This is shortened. The [JSON Schema](https://fossick.middler.io/schema/results-1.json) describes every field.
+
+- `results` is always a list, and every field is always present. Something unknown is `null`, and an empty list is `[]`.
+- Finding IDs are stable, so you can filter on them. Times are UTC in ISO 8601.
+- New fields may be added within version 1. Anything that would break a reader becomes version 2.
+- Files can be opened in Fossick again.
+
+```sh
+# Everything rated high or above, from any Fossick file
+jq -r '.results[] | select(.level | test("high")) | [.identity.id, .identity.name, .access.score] | @tsv' results.json
+
+# The daily results for the 100 most used extensions
+curl -s https://raw.githubusercontent.com/jusso-dev/fossick/popular-data/results.json | jq '.count'
+```
 
 ## Limits
 
@@ -69,7 +110,7 @@ You need Node 22.12 or later and pnpm.
 pnpm install
 pnpm dev                          # local app, with store lookups
 pnpm scan extension.crx           # the same engine on the command line
-pnpm scan extension.crx --json
+pnpm -s scan extension.crx --json > results.json
 
 pnpm test                         # unit tests
 pnpm exec playwright install chromium

@@ -1,6 +1,6 @@
 {
   "name": "fossick",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Audit browser extensions in your browser. Permissions, code signals, vulnerable libraries and signature checks for Chrome, Edge and Firefox packages, with nothing uploaded.",
   "license": "MIT",
   "author": "Justin Middler",
@@ -29,12 +29,12 @@
     "deploy": "cf deploy",
     "build:local": "tsc && vite build --mode sandbox",
     "popular:discover": "tsx scripts/popular/discover.ts",
-    "popular:check": "tsx scripts/popular/check.ts"
+    "popular:check": "tsx scripts/popular/check.ts",
+    "build:schema": "tsx scripts/build-schema.ts"
   },
   "dependencies": {
     "@fontsource-variable/archivo": "^5.3.1",
     "@fontsource-variable/atkinson-hyperlegible-mono": "^5.3.1",
-    "@fontsource-variable/atkinson-hyperlegible-next": "^5.3.1",
     "acorn": "^8.19.2",
     "acorn-loose": "^8.5.2",
     "fflate": "^0.8.4",

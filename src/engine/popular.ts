@@ -1,6 +1,6 @@
 /** The daily check of widely used extensions: the shape of its results, shared by the script, the Worker and the page. */
 import { compare } from "./compare";
-import { fits, type Shape } from "./export";
+import { fits, list, maybe, object } from "./format";
 import type { Level, Report } from "./types";
 
 export interface PopularChange {
@@ -36,15 +36,15 @@ export interface PopularIndex {
   failed: { rank: number; id: string; name: string; users: number; problem: string }[];
 }
 
-const ITEM: Shape = {
-  rank: "number", id: "string", name: "string", users: "number", version: "string", level: "string", access: "number", code: "number", known: "boolean", scanned: "string", problem: "string?",
-};
-const CHANGE: Shape = { date: "string", from: "string", permissions: ["string"], hosts: ["string"], addresses: "number", access: "number", code: "number" };
+const CHANGE = object({ date: "string", from: "string", permissions: list("string"), hosts: list("string"), addresses: "number", access: "number", code: "number" });
+const ITEM = object({
+  rank: "number", id: "string", name: "string", users: "number", version: "string", level: "string", access: "number", code: "number", known: "boolean", scanned: "string", problem: maybe("string"), change: maybe(CHANGE),
+});
 
 export function readIndex(value: unknown): PopularIndex | null {
-  if (!fits(value, { schema: "string", checked: "string", items: [ITEM], failed: [{ rank: "number", id: "string", name: "string", users: "number", problem: "string" }] })) return null;
+  if (!fits(value, object({ schema: "string", checked: "string", items: list(ITEM), failed: list(object({ rank: "number", id: "string", name: "string", users: "number", problem: "string" })) }))) return null;
   const index = value as PopularIndex;
-  return index.schema === "fossick.popular/1" && index.items.every((i) => /^[a-p]{32}$/.test(i.id) && (i.change === undefined || fits(i.change, CHANGE))) ? index : null;
+  return index.schema === "fossick.popular/1" && index.items.every((i) => /^[a-p]{32}$/.test(i.id)) ? index : null;
 }
 
 export function describeChange(before: Report, after: Report, date: string): PopularChange {

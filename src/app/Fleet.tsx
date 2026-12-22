@@ -1,5 +1,7 @@
 import { useState, type Dispatch } from "react";
 import { isIncomplete, isStoreId, toCsv, toPolicy, type Decision } from "../engine/export";
+import { toJson } from "../engine/format";
+import { TOOL } from "../engine/tool";
 import { levelRank } from "../engine/score";
 import type { Report } from "../engine/types";
 import type { Action, Item } from "./state";
@@ -33,8 +35,11 @@ export function Fleet({ items, onOpen, dispatch }: { items: Item[]; onOpen: (key
         <h1>All extensions</h1>
         <p role="status">{working ? `${done.length} of ${items.length} analysed` : `${plural(done.length, "extension")} analysed`}</p>
         <div className="row">
+          <button type="button" className="button" disabled={!done.length} onClick={() => save("fossick-extensions.json", toJson(done, TOOL), "application/json")}>
+            Save as JSON
+          </button>
           <button type="button" className="button" disabled={!done.length} onClick={() => save("fossick-extensions.csv", toCsv(done.map((i) => i.report), Object.fromEntries(done.flatMap((i) => (i.decision ? [[i.report.analysedAt + i.report.source.name, i.decision]] : []))), (r) => r.analysedAt + r.source.name), "text/csv")}>
-            Save CSV
+            Save as CSV
           </button>
           <button type="button" className="button" disabled={!decided.length} onClick={() => save("fossick-policy.json", toPolicy(decided.map((i) => ({ id: i.report.identity.id, decision: i.decision! }))), "application/json")}>
             Save browser policy{policySize ? ` (${policySize})` : ""}
