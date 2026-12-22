@@ -1,0 +1,288 @@
+import { Component, useCallback, useEffect, useReducer, useRef, useState, type ReactNode } from "react";
+import type { Source } from "../engine/analyse";
+import { readSavedReport } from "../engine/export";
+import { decode, parseTargets, type Target } from "../engine/lookup";
+import { analyseInWorker } from "./client";
+import { Fleet } from "./Fleet";
+import { Home } from "./Home";
+import { filesFromDrop, sortPicked, type Picked } from "./intake";
+import { ReportView } from "./ReportView";
+import { reduce, type Item } from "./state";
+import { fetchTarget } from "./stores";
+import { formatBytes, LevelMark, plural } from "./ui";
+
+let counter = 0;
+const newKey = () => `item-${++counter}`;
+const STORE_NAME = { chrome: "Chrome Web Store", edge: "Edge Add-ons", firefox: "Firefox Add-ons" } as const;
+const MAX_LOOKUPS = 50;
+
+class Boundary extends Component<{ children: ReactNode; resetKey: string }, { failed: string | null }> {
+  override state = { failed: null };
+  static getDerivedStateFromError() {
+    return { failed: "x" };
+  }
+  override componentDidUpdate(previous: { resetKey: string }) {
+    if (previous.resetKey !== this.props.resetKey && this.state.failed) this.setState({ failed: null });
+  }
+  override render() {
+    return this.state.failed ? <p className="notice">This report could not be shown. If it came from a saved file, the file may be damaged.</p> : this.props.children;
+  }
+}
+
+function useTheme() {
+  const [theme, setTheme] = useState<"light" | "dark">(() => (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"));
+  useEffect(() => {
+    document.documentElement.dataset.theme = theme;
+  }, [theme]);
+  return [theme, () => setTheme((t) => (t === "light" ? "dark" : "light"))] as const;
+}
+
+export function App() {
+  const [state, dispatch] = useReducer(reduce, { items: [], view: "home" });
+  const [message, setMessage] = useState("");
+  const [dragging, setDragging] = useState(false);
+  const [theme, toggleTheme] = useTheme();
+  const main = useRef<HTMLElement>(null);
+
+  const run = useCallback(async (item: Item, source: Source) => {
+    const update = (change: Partial<Item>) => dispatch({ type: "update", key: item.key, change });
+    update({ status: "analysing", progress: "Unpacking", source });
+    try {
+      const report = await analyseInWorker(item.key, source, (done, total) => update({ progress: `Checked ${done.toLocaleString("en-AU")} of ${plural(total, "file")}` }));
+      if (item.target && item.target.store !== "firefox" && report.identity.id !== item.target.id) throw new Error("The store sent back a different extension from the one requested.");
+      update({ status: "done", progress: "", report, label: report.identity.name });
+    } catch (e) {
+      update({ status: "failed", progress: (e as Error).message });
+    }
+  }, []);
+
+  const addSources = useCallback(
+    (sources: Source[]) => {
+      const items = sources.map((s): Item => ({ key: newKey(), label: s.name, status: "waiting", progress: "Waiting", source: s }));
+      dispatch({ type: "add", items });
+      items.forEach((item, i) => void run(item, sources[i]!));
+      return items;
+    },
+    [run],
+  );
+
+  const addPicked = useCallback(
+    async (picked: Picked[]) => {
+      setMessage("");
+      const { sources, saved } = await sortPicked(picked);
+      const problems: string[] = [];
+      const opened: Item[] = [];
+      for (const file of saved) {
+        try {
+          const report = readSavedReport(await file.text());
+          opened.push({ key: newKey(), label: report.identity.name, status: "done", progress: "", report });
+        } catch (e) {
+          problems.push(`${file.name}: ${(e as Error).message}`);
+        }
+      }
+      if (opened.length) dispatch({ type: "add", items: opened });
+      if (sources.length) addSources(sources);
+      if (!sources.length && !opened.length) problems.push("No extensions found there. Add a .crx, .xpi or .zip file, or a folder that contains a manifest.json.");
+      setMessage(problems.join(" "));
+    },
+    [addSources],
+  );
+
+  const lookUp = useCallback(
+    async (targets: Target[]) => {
+      const items = targets.map((t): Item => ({ key: newKey(), label: t.id, status: "waiting", progress: "Waiting", target: t }));
+      dispatch({ type: "add", items });
+      // Two at a time is polite to the stores and still quick.
+      const pending = [...items];
+      const worker = async () => {
+        for (let item = pending.shift(); item; item = pending.shift()) {
+          const { key, target } = item;
+          dispatch({ type: "update", key, change: { status: "downloading", progress: `Asking ${STORE_NAME[target!.store]}` } });
+          try {
+            let last = 0;
+            const source = await fetchTarget(target!, (n) => {
+              if (Date.now() - last < 120) return;
+              last = Date.now();
+              dispatch({ type: "update", key, change: { progress: `Downloaded ${formatBytes(n)}` } });
+            });
+            await run(item, source);
+          } catch (e) {
+            dispatch({ type: "update", key, change: { status: "failed", progress: (e as Error).message } });
+          }
+        }
+      };
+      await Promise.all([worker(), worker()]);
+    },
+    [run],
+  );
+
+  const submitText = useCallback(
+    (text: string, store: "chrome" | "edge") => {
+      const { targets, unknown } = parseTargets(text, store);
+      if (!targets.length) return setMessage("That doesn't look like a store link or an extension ID. Chrome and Edge IDs are 32 letters from a to p.");
+      setMessage(
+        [targets.length > MAX_LOOKUPS ? `Only the first ${MAX_LOOKUPS} were added.` : "", unknown.length ? `Skipped ${plural(unknown.length, "entry", "entries")} that didn't look like an ID.` : ""].filter(Boolean).join(" "),
+      );
+      void lookUp(targets.slice(0, MAX_LOOKUPS));
+    },
+    [lookUp],
+  );
+
+  const trySample = useCallback(async () => {
+    setMessage("");
+    try {
+      const names = ["sample-1.4.0.zip", "sample-1.5.0.zip"];
+      const blobs = await Promise.all(names.map((n) => fetch(`/${n}`).then((r) => (r.ok ? r.blob() : Promise.reject(new Error())))));
+      const items = addSources(names.map((name, i) => ({ kind: "file", name, blob: blobs[i]! })));
+      dispatch({ type: "view", view: items[1]!.key });
+    } catch {
+      setMessage("The sample could not be loaded. Check your connection and try again.");
+    }
+  }, [addSources]);
+
+  // Links such as /#/chrome/<id> open straight to a report. The part after # is never sent to the server.
+  const started = useRef(false);
+  useEffect(() => {
+    if (started.current) return;
+    started.current = true;
+    const m = /^#\/(chrome|edge|firefox)\/([^/]+)$/.exec(location.hash);
+    if (!m) return;
+    const store = m[1] as Target["store"];
+    const id = decode(m[2]!);
+    if (store === "firefox" || /^[a-p]{32}$/.test(id)) void lookUp([{ store, id }]);
+  }, [lookUp]);
+
+  const current = state.items.find((i) => i.key === state.view);
+  const hash = current?.target ? `#/${current.target.store}/${encodeURIComponent(current.target.id)}` : "";
+  useEffect(() => {
+    if (started.current && location.hash !== hash) history.replaceState(null, "", hash || location.pathname);
+  }, [hash]);
+  useEffect(() => {
+    document.title = current ? `${current.label} | Fossick` : "Fossick: audit browser extensions in your browser";
+  }, [current]);
+
+  const show = (view: string) => {
+    dispatch({ type: "view", view });
+    scrollTo(0, 0);
+    main.current?.focus({ preventScroll: true });
+  };
+
+  // The whole window accepts drops, so a near miss doesn't navigate away to the file.
+  useEffect(() => {
+    const over = (e: DragEvent) => {
+      if (!e.dataTransfer?.types.includes("Files")) return;
+      e.preventDefault();
+      setDragging(true);
+    };
+    const leave = (e: DragEvent) => {
+      if (!e.relatedTarget) setDragging(false);
+    };
+    const drop = (e: DragEvent) => {
+      if (!e.dataTransfer?.types.includes("Files")) return;
+      e.preventDefault();
+      setDragging(false);
+      filesFromDrop(e.dataTransfer.items).then(addPicked, () => setMessage("The browser could not read those files."));
+    };
+    addEventListener("dragover", over);
+    addEventListener("dragleave", leave);
+    addEventListener("drop", drop);
+    return () => {
+      removeEventListener("dragover", over);
+      removeEventListener("dragleave", leave);
+      removeEventListener("drop", drop);
+    };
+  }, [addPicked]);
+
+  const home = state.view === "home";
+  return (
+    <div className="app">
+      <a className="skip" href="#main">
+        Skip to content
+      </a>
+      <header className="top">
+        <button type="button" className="wordmark" onClick={() => show("home")}>
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path className="logo-1" d="M3 4h18v4.5L3 6.8z" />
+            <path className="logo-2" d="M3 8.8l18 1.7V15L3 13z" />
+            <path className="logo-3" d="M3 15l18 2v3H3z" />
+          </svg>
+          Fossick
+        </button>
+        <nav aria-label="Main">
+          {!home && (
+            <button type="button" className="button" onClick={() => show("home")}>
+              Add extensions
+            </button>
+          )}
+          {home && state.items.length > 0 && (
+            <button type="button" className="button" onClick={() => show(state.items.length === 1 ? state.items[0]!.key : "all")}>
+              Back to results
+            </button>
+          )}
+          <button type="button" className="button button-quiet" onClick={toggleTheme}>
+            {theme === "light" ? "Dark" : "Light"} mode
+          </button>
+          <a className="button button-quiet" href="https://github.com/jusso-dev/fossick" target="_blank" rel="noopener">
+            Source
+          </a>
+        </nav>
+      </header>
+
+      <div className={home || state.items.length < 2 ? "body" : "body body-rail"}>
+        {!home && state.items.length >= 2 && (
+          <nav className="rail" aria-label="Extensions">
+            <button type="button" className="rail-all" aria-current={state.view === "all" ? "page" : undefined} onClick={() => show("all")}>
+              All {plural(state.items.length, "extension")}
+            </button>
+            <ul>
+              {state.items.map((i) => (
+                <li key={i.key}>
+                  <button type="button" aria-current={state.view === i.key ? "page" : undefined} onClick={() => show(i.key)}>
+                    {i.report ? <LevelMark level={i.report.level} /> : <span className={`dot dot-${i.status}`} aria-hidden="true" />}
+                    <span className="rail-name">{i.label}</span>
+                    <span className="rail-meta">{i.report ? i.report.identity.version : i.status === "failed" ? "Failed" : "Working"}</span>
+                  </button>
+                </li>
+              ))}
+            </ul>
+          </nav>
+        )}
+        <main id="main" ref={main} tabIndex={-1}>
+          <p className="message" role="status">
+            {message}
+          </p>
+          {home && <Home onText={submitText} onFiles={addPicked} onSample={trySample} />}
+          {state.view === "all" && <Fleet items={state.items} onOpen={show} dispatch={dispatch} />}
+          {current && (
+            <Boundary resetKey={current.key}>
+              {current.report ? (
+                <ReportView key={current.key} item={{ ...current, report: current.report }} others={state.items.filter((i) => i.key !== current.key && i.report)} dispatch={dispatch} />
+              ) : (
+                <section className="pending" aria-busy={current.status !== "failed"}>
+                  <h1>{current.label}</h1>
+                  <p>{current.status === "failed" ? current.progress : `${current.progress}…`}</p>
+                  {current.status === "failed" && (
+                    <button type="button" className="button" onClick={() => dispatch({ type: "remove", key: current.key })}>
+                      Remove
+                    </button>
+                  )}
+                </section>
+              )}
+            </Boundary>
+          )}
+        </main>
+      </div>
+
+      <footer className="foot">
+        <p>
+          Fossick is open source under the MIT licence. Library data comes from <a href="https://github.com/RetireJS/retire.js">RetireJS</a>. It is an independent project, not connected with CRXcavator, Cisco or Duo.
+        </p>
+      </footer>
+      {dragging && (
+        <div className="drop-cover" aria-hidden="true">
+          <p>Drop to analyse</p>
+        </div>
+      )}
+    </div>
+  );
+}

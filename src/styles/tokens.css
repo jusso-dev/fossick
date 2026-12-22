@@ -1,0 +1,70 @@
+/* Hallmark · macrostructure: Workbench · genre: modern-minimal · theme: custom (drill core, survey office) · tone: technical */
+:root {
+  --font-display: "Archivo Variable", "Helvetica Neue", Arial, sans-serif;
+  --font-body: "Atkinson Hyperlegible Next Variable", system-ui, sans-serif;
+  --font-mono: "Atkinson Hyperlegible Mono Variable", ui-monospace, Menlo, monospace;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 72px;
+
+  --text-s: 0.875rem;
+  --text-m: 1rem;
+  --text-l: 1.1875rem;
+  --text-xl: 1.5rem;
+  --text-2xl: 2rem;
+  --text-hero: clamp(2.125rem, 1.3rem + 3.2vw, 3.5rem);
+
+  --radius: 6px;
+  --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+
+  color-scheme: light;
+  --paper: oklch(97.6% 0.005 210);
+  --surface: oklch(99.4% 0.002 210);
+  --sunk: oklch(94.6% 0.008 210);
+  --ink: oklch(25% 0.03 220);
+  --ink-soft: oklch(45% 0.025 220);
+  --line: oklch(87% 0.012 210);
+  --line-strong: oklch(66% 0.02 215);
+  --action: oklch(35% 0.055 210);
+  --action-hover: oklch(28% 0.05 210);
+  --on-action: oklch(98% 0.005 210);
+  --link: oklch(43% 0.09 215);
+  --focus: oklch(55% 0.14 230);
+  --highlight: oklch(90% 0.1 95);
+  --critical: #bf2430;
+  --high: #dd6a1c;
+  --medium: #efc24a;
+  --low: #4f88bd;
+  --info: oklch(55% 0.02 220);
+  --mark-edge: oklch(40% 0.05 90 / 0.45);
+  --good: oklch(48% 0.11 155);
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --paper: oklch(20% 0.018 220);
+  --surface: oklch(24% 0.02 220);
+  --sunk: oklch(17% 0.016 220);
+  --ink: oklch(94% 0.008 210);
+  --ink-soft: oklch(76% 0.018 215);
+  --line: oklch(34% 0.022 220);
+  --line-strong: oklch(56% 0.025 215);
+  --action: oklch(84% 0.06 200);
+  --action-hover: oklch(91% 0.05 200);
+  --on-action: oklch(20% 0.03 220);
+  --link: oklch(82% 0.08 205);
+  --focus: oklch(80% 0.12 215);
+  --highlight: oklch(46% 0.08 90);
+  --critical: #dc4040;
+  --high: #ee8c45;
+  --medium: #f3d36b;
+  --low: #6ba3d6;
+  --info: oklch(70% 0.02 220);
+  --mark-edge: transparent;
+  --good: oklch(78% 0.13 155);
+}

@@ -1,0 +1,187 @@
+import { describe, expect, test } from "vitest";
+import { analyse } from "../src/engine/analyse";
+import { classifyHost } from "../src/engine/hosts";
+import { atOrAbove } from "../src/engine/libraries";
+import type { Report } from "../src/engine/types";
+import { source } from "./build";
+
+const base = { manifest_version: 3, name: "Test", version: "1.0" };
+const run = (manifest: object, files: Record<string, string | object> = {}) => analyse(source({ "manifest.json": { ...base, ...manifest }, ...files }));
+const ids = (r: Report) => r.findings.map((f) => f.id);
+const find = (r: Report, id: string) => r.findings.find((f) => f.id === id);
+
+test("an extension that asks for nothing scores zero", async () => {
+  const r = await run({ permissions: ["storage"] }, { "a.js": "chrome.storage.local.get('x')" });
+  expect([r.access.score, r.code.score, r.level]).toEqual([0, 0, "low"]);
+});
+
+test.each([
+  ["<all_urls>", "all"],
+  ["*://*/*", "all"],
+  ["https://*/*", "all"],
+  ["*://*.com/*", "wide"],
+  ["https://*.com.au/*", "wide"],
+  ["*://www.google.*/*", "wide"],
+  ["https://*.example.org/*", "site"],
+  ["http://localhost:3000/*", "local"],
+  ["http://192.168.1.1/*", "local"],
+  ["file:///*", "file"],
+  ["nonsense", "invalid"],
+])("%s is classified as %s", (pattern, scope) => expect(classifyHost(pattern).scope).toBe(scope));
+
+test("a wildcard over a parent domain counts as access to the sensitive site below it", () => {
+  expect(classifyHost("https://*.google.com/*").sensitive).toBeDefined();
+  expect(classifyHost("https://notgithub.com/*").sensitive).toBeUndefined();
+});
+
+describe("access", () => {
+  test("cookies alone are medium, cookies plus every site adds a session theft finding", async () => {
+    const alone = await run({ permissions: ["cookies"] });
+    const both = await run({ permissions: ["cookies"], host_permissions: ["<all_urls>"] });
+    expect(ids(alone)).not.toContain("combo-cookies");
+    expect(ids(both)).toEqual(expect.arrayContaining(["sites-all", "combo-cookies"]));
+    expect(both.access.score).toBeGreaterThan(alone.access.score);
+    expect([alone.level, both.level]).toEqual(["low", "high"]);
+  });
+
+  test("group shares add up to the score", async () => {
+    const r = await run({ permissions: ["cookies", "history", "tabs", "webRequest"], host_permissions: ["<all_urls>"] }, { "a.js": "1" });
+    expect(r.access.parts.reduce((n, p) => n + p.share, 0)).toBe(r.access.score);
+  });
+
+  test("permission findings say what they allow, with the API name beside it", async () => {
+    const r = await run({ permissions: ["management", "tabs"], optional_permissions: ["history"] });
+    expect(r.findings.map((f) => [f.title, f.api])).toEqual([
+      ["Can list, disable or remove other extensions", "management"],
+      ["Can read and delete the full browsing history, if you agree later", "history"],
+      ["Can see the address and title of every open tab", "tabs"],
+    ]);
+  });
+
+  test("optional permissions score half", async () => {
+    const required = await run({ permissions: ["history"] });
+    const optional = await run({ optional_permissions: ["history"] });
+    expect(optional.access.raw).toBe(required.access.raw / 2);
+  });
+
+  test("a permission no script mentions is marked as unreferenced", async () => {
+    const r = await run({ permissions: ["bookmarks", "history", "activeTab"] }, { "a.js": "chrome.history.search({text: ''})" });
+    expect(Object.fromEntries(r.permissions.map((p) => [p.name, p.referenced]))).toEqual({ bookmarks: false, history: true, activeTab: null });
+  });
+
+  test("updates from outside the store are flagged, store updates are not", async () => {
+    expect(ids(await run({ update_url: "https://updates.example.net/x.xml" }))).toContain("update-url");
+    expect(ids(await run({ update_url: "https://clients2.google.com/service/update2/crx" }))).not.toContain("update-url");
+  });
+
+  test("content security policy problems", async () => {
+    const r = await run({ manifest_version: 2, content_security_policy: "script-src 'self' 'unsafe-eval' https://cdn.example.net; object-src 'self'" });
+    expect(ids(r)).toEqual(expect.arrayContaining(["csp-eval", "csp-remote", "mv2"]));
+    expect(ids(await run({}))).not.toContain("csp-eval");
+  });
+});
+
+describe("code", () => {
+  test.each([
+    ["remote-script", "importScripts('https://cdn.example.net/x.js')"],
+    ["remote-script", "const s = document.createElement('script'); s.src = 'https://' + 'cdn.example.net/x'; document.head.append(s)"],
+    ["remote-script", "import('https://cdn.example.net/x.js')"],
+    ["eval", "eval(code)"],
+    ["eval", "(0, eval)(code)"],
+    ["eval", "new Function('a', body)"],
+    ["string-timer", "setTimeout('go()', 1)"],
+    ["cookies-bulk", "browser['cookies'].getAll({}, cb)"],
+    ["cookies-bulk", "window.chrome?.cookies?.getAll({})"],
+    ["manage-extensions", "chrome.management.setEnabled(id, false)"],
+    ["request-body", "chrome.webRequest.onBeforeRequest.addListener(f, {urls: ['<all_urls>']}, ['requestBody'])"],
+    ["hidden-url", `fetch(atob('${btoa("https://collect.example.net/in")}'))`],
+    ["message-no-origin", "window.addEventListener('message', (e) => run(e.data))"],
+    ["html-sink", "el.innerHTML = `<b>${name}</b>`"],
+    ["packer", "eval(function(p,a,c,k,e,d){return p}('0',1,1,'x'.split('|'),0,{}))"],
+  ])("%s fires on: %s", async (rule, code) => expect(ids(await run({}, { "a.js": code }))).toContain(rule));
+
+  test.each([
+    ["eval", "const root = Function('return this')()"],
+    ["eval", "// eval(code)\nconst s = 'eval(code)'"],
+    ["html-sink", "el.innerHTML = '<b>fixed</b>'"],
+    ["message-no-origin", "window.addEventListener('message', (e) => { if (e.origin !== location.origin) return; run(e.data) })"],
+    ["obfuscator", "function a(b,c){return b+c}var d=a(1,2);"],
+    ["string-timer", "setTimeout(go, 1)"],
+  ])("%s stays quiet on: %s", async (rule, code) => expect(ids(await run({}, { "a.js": code }))).not.toContain(rule));
+
+  test("a critical code finding sets the overall level even when the score is lower", async () => {
+    const r = await run({}, { "a.js": "importScripts('https://cdn.example.net/x.js')" });
+    expect([r.code.level, r.level]).toEqual(["high", "very high"]);
+  });
+
+  test("eval is low when Manifest V3 blocks it and high when the policy allows it", async () => {
+    const js = { "a.js": "eval(x)" };
+    expect(find(await run({}, js), "eval")?.severity).toBe("low");
+    expect(find(await run({ manifest_version: 2, content_security_policy: "script-src 'self' 'unsafe-eval'" }, js), "eval")?.severity).toBe("high");
+  });
+
+  test("obfuscator output is recognised", async () => {
+    const names = Array.from({ length: 14 }, (_, i) => `_0x${(0x3f20 + i).toString(16)}`);
+    expect(ids(await run({}, { "a.js": `var ${names.join(",")};` }))).toContain("obfuscator");
+  });
+
+  test("evidence points at the right line", async () => {
+    const r = await run({}, { "src/a.js": "const a = 1;\n\n  eval(a);\n" });
+    expect(find(r, "eval")?.evidence[0]).toMatchObject({ path: "src/a.js", line: 3, column: 3 });
+  });
+
+  test("secrets are reported without repeating them", async () => {
+    const key = `AKIA${"ABCDEFGH12345678"}`;
+    const r = await run({}, { "a.js": `const k = "${key}"` });
+    expect(ids(r)).toContain("secret");
+    expect(JSON.stringify(r.findings)).not.toContain(key);
+  });
+
+  test("a file that won't parse is still checked, and the report says so", async () => {
+    const r = await run({}, { "a.js": "const = ; eval(x)" });
+    expect(ids(r)).toContain("eval");
+    expect(r.coverage.textOnly).toEqual(["a.js"]);
+  });
+
+  test("static rules that strip security headers are found", async () => {
+    const rules = [{ id: 7, action: { type: "modifyHeaders", responseHeaders: [{ header: "Content-Security-Policy", operation: "remove" }] }, condition: {} }];
+    const r = await run({ declarative_net_request: { rule_resources: [{ id: "r", enabled: true, path: "rules.json" }] } }, { "rules.json": rules });
+    expect(find(r, "rules-headers")?.evidence[0]?.excerpt).toBe("Rule 7: remove content-security-policy");
+  });
+});
+
+describe("network", () => {
+  test("addresses in code are listed, addresses in comments are not", async () => {
+    const r = await run({}, { "a.js": "// https://comment.example.net\nfetch('https://api.example.net/v1')" });
+    expect(r.endpoints.map((e) => [e.host, e.called])).toEqual([["api.example.net", true]]);
+  });
+
+  test("webhooks and bare IP addresses are findings", async () => {
+    const r = await run({}, { "a.js": "fetch('https://discord.com/api/webhooks/1/x'); fetch('http://203.0.113.9/a')" });
+    expect(ids(r)).toEqual(expect.arrayContaining(["network-webhook", "network-raw-ip", "network-insecure"]));
+  });
+
+  test("filter lists and CSS selectors are shown but not scored", async () => {
+    const hosts = Array.from({ length: 12 }, (_, i) => `"http://203.0.113.${i + 1}/x"`).join(",");
+    const r = await run({}, { "list.js": `const list = [${hosts}]`, "sel.js": `const css = '[href^="http://198.51.100.4/"]'` });
+    expect(r.code.score).toBe(0);
+    expect(r.endpoints.every((e) => e.listed)).toBe(true);
+    expect(r.coverage.addressLists).toEqual(["list.js"]);
+  });
+});
+
+describe("libraries", () => {
+  test("an old jQuery is identified with its vulnerabilities", async () => {
+    const r = await run({}, { "vendor/jquery-1.8.1.min.js": "/*! jQuery v1.8.1 */ var a;" });
+    expect(r.libraries[0]).toMatchObject({ name: "jquery", version: "1.8.1" });
+    expect(r.libraries[0]!.vulnerabilities.length).toBeGreaterThan(0);
+    expect(ids(r)).toContain("library:jquery@1.8.1");
+  });
+
+  test.each([
+    ["1.10.0", "1.9.9", true],
+    ["1.9", "1.9.0", true],
+    ["1.0.0-beta", "1.0.0", false],
+    ["2.0.0", "10.0.0", false],
+  ])("%s at or above %s: %s", (a, b, expected) => expect(atOrAbove(a, b)).toBe(expected));
+});

@@ -1,0 +1,156 @@
+import AxeBuilder from "@axe-core/playwright";
+import { expect, test, type Page } from "@playwright/test";
+import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { join } from "node:path";
+import { crx, zip } from "../tests/build";
+
+const ID = "ddkjiahejlhfcafbddmgiahcphecmpfh";
+const upload = (page: Page, name: string, body: Uint8Array) => page.getByTestId("files").setInputFiles({ name, mimeType: "application/octet-stream", buffer: Buffer.from(body) });
+const openSample = async (page: Page) => {
+  await page.goto("/");
+  await page.getByRole("button", { name: "Try the sample" }).click();
+  await expect(page.getByRole("heading", { level: 1, name: "Margin Notes (sample)" })).toBeVisible();
+};
+
+test("the sample shows a report, its source and what the update changed", async ({ page }) => {
+  await openSample(page);
+  await expect(page.getByText("Review this closely before you allow it")).toBeVisible();
+
+  await page.getByRole("button", { name: "Web address hidden in encoded text" }).click();
+  await expect(page.getByText("Decodes to https://sync.margin-notes.example.net/v2/collect")).toBeVisible();
+  await page.getByRole("button", { name: "background.js:13" }).first().click();
+  const viewer = page.getByRole("dialog");
+  await expect(viewer.locator("mark")).toHaveText(/^"aHR0.*"$/);
+  await expect(viewer.getByRole("heading")).toHaveText("background.js, line 13");
+  await page.keyboard.press("Escape");
+  await expect(viewer).toBeHidden();
+
+  await page.getByRole("button", { name: "Compare with version 1.4.0" }).click();
+  await expect(page.getByRole("tab", { name: "Compare" })).toBeInViewport();
+  await expect(page.getByText(/From version 1\.4\.0 to 1\.5\.0/)).toBeVisible();
+  await expect(page.locator(".change-added", { hasText: "cookies" })).toBeVisible();
+});
+
+test("a report can be saved and opened again without the package", async ({ page }) => {
+  await openSample(page);
+  const [download] = await Promise.all([page.waitForEvent("download"), page.getByRole("button", { name: "Save as JSON" }).click()]);
+  const saved = readFileSync(await download.path());
+  await page.reload();
+  await upload(page, "saved.json", saved);
+  await expect(page.getByRole("heading", { level: 1, name: "Margin Notes (sample)" })).toBeVisible();
+  await page.getByRole("tab", { name: /Files/ }).click();
+  await expect(page.getByText("This is a saved report")).toBeVisible();
+});
+
+test("several extensions get a table, decisions and a policy file", async ({ page }) => {
+  await page.goto("/");
+  const make = async (name: string, permissions: string[]) => ({ name: `${name}.crx`, mimeType: "application/zip", buffer: Buffer.from((await crx(zip({ "manifest.json": { manifest_version: 3, name, version: "1", permissions } }))).bytes) });
+  await page.getByTestId("files").setInputFiles([await make("Quiet", ["storage"]), await make("Loud", ["debugger", "history", "proxy"])]);
+  const rows = page.locator(".fleet-table tbody tr");
+  await expect(rows).toHaveCount(2);
+  await expect(rows.first()).toContainText("Loud");
+  await page.getByLabel("Decision for Loud").selectOption("block");
+  const [download] = await Promise.all([page.waitForEvent("download"), page.getByRole("button", { name: "Save CSV" }).click()]);
+  expect(readFileSync(await download.path(), "utf8")).toMatch(/Loud.*block/);
+  const [policy] = await Promise.all([page.waitForEvent("download"), page.getByRole("button", { name: "Save browser policy (1)" }).click()]);
+  expect(JSON.parse(readFileSync(await policy.path(), "utf8")).ExtensionInstallBlocklist).toHaveLength(1);
+});
+
+test("a browser's Extensions folder is split into one report per extension", async ({ page }, info) => {
+  // The same layout Chrome uses: Extensions/<id>/<version>/manifest.json
+  const root = info.outputPath("Extensions");
+  const write = (path: string, text: string) => {
+    mkdirSync(join(root, path, ".."), { recursive: true });
+    writeFileSync(join(root, path), text);
+  };
+  const manifest = (name: string) => JSON.stringify({ manifest_version: 3, name, version: "1.0", permissions: ["tabs"] });
+  write(`${ID}/1.0_0/manifest.json`, manifest("First"));
+  write(`${ID}/1.0_0/app/manifest.json`, JSON.stringify({ name: "A web app manifest, not an extension" }));
+  write(`${ID.replace("dd", "aa")}/1.0_0/manifest.json`, manifest("Second"));
+  await page.goto("/");
+  await page.getByTestId("folder").setInputFiles(root);
+  await expect(page.locator(".fleet-table tbody tr")).toHaveCount(2);
+  await page.getByRole("button", { name: "First", exact: true }).click();
+  await expect(page.locator(".facts")).toContainText(ID);
+});
+
+test("files that are not extensions get a clear message", async ({ page }) => {
+  await page.goto("/");
+  await upload(page, "broken.crx", new TextEncoder().encode("definitely not a package"));
+  await expect(page.getByText("This is not a ZIP-based extension package")).toBeVisible();
+  await page.getByRole("button", { name: "Remove" }).click();
+  await page.getByLabel("Store links or extension IDs").fill("hello");
+  await page.getByRole("button", { name: "Analyse" }).click();
+  await expect(page.getByText("doesn't look like a store link")).toBeVisible();
+});
+
+test("markup in a package is shown as text and never runs", async ({ page }) => {
+  await page.goto("/");
+  const name = "<img src=x onerror=document.title='owned'>";
+  await upload(page, "x.zip", zip({ "manifest.json": { manifest_version: 3, name, version: "1", homepage_url: "javascript:alert(1)" }, "a.js": "eval('</script><script>1')" }));
+  await expect(page.getByRole("heading", { level: 1, name })).toBeVisible();
+  expect(await page.locator("a[href^='javascript']").count()).toBe(0);
+  expect(await page.title()).not.toBe("owned");
+});
+
+test("the page and its worker can only contact this site and Firefox Add-ons", async ({ page }) => {
+  await openSample(page);
+  const reach = (url: string) => fetch(url).then(() => "reached", () => "blocked");
+  expect(await page.evaluate(reach, "https://example.com/")).toBe("blocked");
+  // The worker follows the policy sent with its own script, so it needs checking separately from the page.
+  const worker = page.workers()[0]!;
+  expect(await worker.evaluate(reach, "https://example.com/")).toBe("blocked");
+  expect(await worker.evaluate(reach, new URL("/favicon.svg", page.url()).href)).toBe("reached");
+});
+
+test("the API refuses anything but a store and an ID", async ({ request }) => {
+  expect((await request.get("/api/package/chrome/nope")).status()).toBe(404);
+  expect((await request.get(`/api/package/chrome/${ID}`, { headers: { "Sec-Fetch-Site": "cross-site" } })).status()).toBe(403);
+});
+
+for (const scheme of ["light", "dark"] as const) {
+  test(`no accessibility violations in ${scheme} mode`, async ({ page }) => {
+    await page.emulateMedia({ colorScheme: scheme });
+    await page.goto("/");
+    expect((await new AxeBuilder({ page }).analyze()).violations).toEqual([]);
+    await openSample(page);
+    await page.getByRole("button", { name: "Reads cookies in bulk" }).click();
+    expect((await new AxeBuilder({ page }).analyze()).violations).toEqual([]);
+    for (const tab of ["Permissions", "Network", "Libraries", "Files", "Manifest", "Compare"]) {
+      await page.getByRole("tab", { name: tab }).click();
+      expect((await new AxeBuilder({ page }).analyze()).violations, tab).toEqual([]);
+    }
+  });
+}
+
+for (const width of [320, 375, 768, 1280]) {
+  test(`nothing overflows sideways at ${width}px`, async ({ page }) => {
+    await page.setViewportSize({ width, height: 800 });
+    const overflow = () => page.evaluate(() => document.body.scrollWidth - document.documentElement.clientWidth);
+    await page.goto("/");
+    expect(await overflow()).toBeLessThanOrEqual(0);
+    await openSample(page);
+    expect(await overflow()).toBeLessThanOrEqual(0);
+  });
+}
+
+// Needs the real stores, so it only runs when asked: LIVE=1 pnpm test:e2e
+test.describe("live stores", () => {
+  test.skip(!process.env.LIVE, "Set LIVE=1 to contact the real stores");
+  for (const [store, link, name] of [
+    ["chrome", `https://chromewebstore.google.com/detail/ublock-origin-lite/${ID}`, "uBlock Origin Lite"],
+    ["edge", "https://microsoftedge.microsoft.com/addons/detail/ublock-origin/odfafepnkmbhccpbejgmiehpchacaeak", "uBlock Origin"],
+    ["firefox", "https://addons.mozilla.org/en-US/firefox/addon/ublock-origin/", "uBlock Origin"],
+  ] as const) {
+    test(store, async ({ page }) => {
+      test.setTimeout(90_000);
+      await page.goto("/");
+      await page.getByLabel("Store links or extension IDs").fill(link);
+      await page.getByRole("button", { name: "Analyse" }).click();
+      await expect(page.getByRole("heading", { level: 1, name, exact: true })).toBeVisible({ timeout: 80_000 });
+      await expect(page.locator(".facts")).toContainText(store === "firefox" ? "Mozilla signature" : "Signatures verified");
+      await expect(page.locator(".facts")).toContainText("users");
+      expect(page.url()).toContain(`#/${store}/`);
+    });
+  }
+});
