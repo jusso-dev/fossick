@@ -4,6 +4,8 @@
  * untouched and are not kept. The main analysis still happens in the visitor's browser.
  *
  * Routes: POST /api/pass swaps a Turnstile token for a short-lived pass. GET /api/package and /api/listing need one.
+ * GET /api/search/chrome and /api/search/edge find extensions by name, and need one too.
+ * GET /api/search says how many Chrome names there are to search.
  * GET /api/popular serves the results of the daily check, which are public files made by a GitHub workflow.
  * GET /api/review shows a saved AI review. Fetching a Chrome package starts one if that version has none.
  * POST /api/addresses checks hosts and needs a pass.
@@ -12,7 +14,10 @@ import { area, checkPass, issuePass, network, PASS_SECONDS, solvedChallenge, vis
 import { CHECKS_EACH, DAILY_BUDGET, QUOTAS, REVIEWS_EACH } from "./budget";
 import { checkAddresses, isPublicHost, MAX_HOSTS, type IntelKeys, type Wanted } from "./intel";
 import type { Ledger, Review } from "./objects";
+import { MAX_QUERY } from "../src/engine/search";
 import { readChromeListing, readEdgeListing } from "./listing";
+import { words } from "./names";
+import { searchChrome, searchEdge, type Book } from "./search";
 
 interface Limiter {
   limit(options: { key: string }): Promise<{ success: boolean }>;
@@ -35,6 +40,8 @@ export interface Env extends IntelKeys {
   EVERYONE: Limiter;
   /** Folder the daily check publishes to. */
   POPULAR_SOURCE: string;
+  /** "on" where this copy keeps its own list of Chrome extension names. */
+  NAMES?: string;
   TURNSTILE_SITEKEY: string;
   TURNSTILE_SECRET: string;
 }
@@ -77,7 +84,7 @@ async function newPass(request: Request, env: Env, hostname: string): Promise<Re
 }
 
 /** Follows redirects by hand so a store can never send this Worker to a host that isn't on the list. */
-export async function fetchFrom(url: string, hosts: RegExp, headers: Record<string, string> = {}): Promise<Response> {
+export async function fetchFrom(url: string, hosts: RegExp, headers: Record<string, string> = {}, patience = 20_000): Promise<Response> {
   let next = new URL(url);
   for (let hop = 0; hop < 6; hop++) {
     // Microsoft's download servers only offer plain HTTP. That is safe here because the page only accepts a file signed by the store.
@@ -85,7 +92,7 @@ export async function fetchFrom(url: string, hosts: RegExp, headers: Record<stri
     if (!secure || next.port || !hosts.test(next.hostname)) throw new Error("Unexpected redirect");
     // The timeout covers waiting for the store to answer, not the download itself, which can be large.
     const waiting = new AbortController();
-    const timer = setTimeout(() => waiting.abort(), 20_000);
+    const timer = setTimeout(() => waiting.abort(), patience);
     const response = await fetch(next, { redirect: "manual", headers: { "Accept-Language": "en", ...headers }, signal: waiting.signal }).finally(() => clearTimeout(timer));
     const location = response.headers.get("Location");
     if (response.status < 300 || response.status > 399 || !location) return response;
@@ -140,8 +147,35 @@ async function addresses(request: Request, env: Env, helpers: Helpers | null, wh
   return Response.json({ results: [...known, ...fresh] }, { headers: { ...HEADERS, "Cache-Control": "no-store" } });
 }
 
-export async function handle(request: Request, env: Env, helpers: Helpers | null = null): Promise<Response> {
-  const { pathname, hostname } = new URL(request.url);
+async function search(store: string, query: string, book: Book | null, visitor: string): Promise<Response> {
+  const asked = query.replace(/\s+/g, " ").trim();
+  if (asked.length < 2 || asked.length > MAX_QUERY || !words(asked).length) return problem(400, "Type at least two letters of the extension's name.");
+  if (store === "chrome" && !book) return problem(404, "This copy of Fossick can't search the Chrome Web Store by name. Paste a store link or ID instead.");
+  if (store === "chrome" && !(await book!.allow(visitor))) return problem(429, "That is a lot of searches for one day. Try again tomorrow, or paste a store link or ID.");
+  try {
+    return Response.json(store === "chrome" ? await searchChrome(asked, book!) : await searchEdge(asked), { headers: { ...HEADERS, "Cache-Control": "no-store" } });
+  } catch (e) {
+    console.error("search failed", store, e instanceof Error ? e.message : "error");
+    return problem(502, "The search didn't work. Try again shortly.");
+  }
+}
+
+/** The checks before anything that makes this server contact a store. Returns the refusal, if there is one. */
+async function refuse(request: Request, env: Env, kind: string, hostname: string): Promise<Response | null> {
+  if (request.method !== "GET") return problem(405, "Only GET is supported.", { Allow: "GET" });
+  const ip = request.headers.get("CF-Connecting-IP");
+  const net = network(ip);
+  if (!(await env.LOOKUPS.limit({ key: `${kind} ${net}` })).success) return slowDown();
+  if (!(await checkPass(request.headers.get("X-Fossick-Pass"), { secret: env.TURNSTILE_SECRET, hostname, net }))) {
+    return problem(401, "A quick bot check is needed first.", {}, { sitekey: env.TURNSTILE_SITEKEY });
+  }
+  if (!(await env.AREA.limit({ key: area(ip) })).success) return slowDown();
+  // Checked last, so only visitors who passed the bot check can use up the shared allowance.
+  return (await env.EVERYONE.limit({ key: "all" })).success ? null : slowDown();
+}
+
+export async function handle(request: Request, env: Env, helpers: Helpers | null = null, book: Book | null = null): Promise<Response> {
+  const { pathname, hostname, searchParams } = new URL(request.url);
   // Other websites have no business using this as their download proxy.
   const site = request.headers.get("Sec-Fetch-Site");
   if (site && site !== "same-origin") return problem(403, "This address only serves the Fossick app.");
@@ -165,19 +199,18 @@ export async function handle(request: Request, env: Env, helpers: Helpers | null
     return Response.json(helpers ? await helpers.review(`chrome:${id}`).state() : { status: "unavailable" }, { headers: { ...HEADERS, "Cache-Control": "no-store" } });
   }
 
+  if (pathname === "/api/search") {
+    if (request.method !== "GET") return problem(405, "Only GET is supported.", { Allow: "GET" });
+    if (!(await env.LOOKUPS.limit({ key: `popular ${network(request.headers.get("CF-Connecting-IP"))}` })).success) return slowDown();
+    return Response.json({ chrome: book ? await book.status() : null }, { headers: { ...HEADERS, "Cache-Control": "no-store" } });
+  }
+  const finding = /^\/api\/search\/(chrome|edge)$/.exec(pathname);
+  if (finding) return (await refuse(request, env, "search", hostname)) ?? search(finding[1]!, searchParams.get("q") ?? "", book, await visitorCode(network(request.headers.get("CF-Connecting-IP")), env.TURNSTILE_SECRET));
+
   const route = /^\/api\/(package|listing)\/(chrome|edge)\/([a-p]{32})$/.exec(pathname);
   if (!route) return problem(404, "Not found.");
-  if (request.method !== "GET") return problem(405, "Only GET is supported.", { Allow: "GET" });
-
-  const ip = request.headers.get("CF-Connecting-IP");
-  const net = network(ip);
-  if (!(await env.LOOKUPS.limit({ key: `${route[1]} ${net}` })).success) return slowDown();
-  if (!(await checkPass(request.headers.get("X-Fossick-Pass"), { secret: env.TURNSTILE_SECRET, hostname, net }))) {
-    return problem(401, "A quick bot check is needed first.", {}, { sitekey: env.TURNSTILE_SITEKEY });
-  }
-  if (!(await env.AREA.limit({ key: area(ip) })).success) return slowDown();
-  // Checked last, so only visitors who passed the bot check can use up the shared allowance.
-  if (!(await env.EVERYONE.limit({ key: "all" })).success) return slowDown();
+  const refused = await refuse(request, env, route[1]!, hostname);
+  if (refused) return refused;
 
   const [, kind, storeName, id] = route as unknown as [string, "package" | "listing", keyof typeof STORES, string];
   const store = STORES[storeName];
@@ -203,7 +236,7 @@ export async function handle(request: Request, env: Env, helpers: Helpers | null
       return problem(413, "This package is over 200 MB. Download it yourself and drop the file in.");
     }
     // Waited for, so the page finds the review under way when it looks. A problem here must never stop the download.
-    if (helpers && storeName === "chrome") await reviewScanned(id, packageVersion(response.url), env, helpers, net).catch(() => undefined);
+    if (helpers && storeName === "chrome") await reviewScanned(id, packageVersion(response.url), env, helpers, network(request.headers.get("CF-Connecting-IP"))).catch(() => undefined);
     return new Response(response.body, {
       headers: {
         ...HEADERS,

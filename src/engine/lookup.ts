@@ -16,6 +16,14 @@ export function decode(text: string): string {
 
 const ID = /(?<![a-z])[a-p]{32}(?![a-z])/;
 
+/** What to search for, when the text is a name and not a link or a list. Null when it can't be one. */
+export function nameIn(text: string): string | null {
+  const name = text.trim();
+  // A link to some other site would only give odd matches, and so would several lines run together.
+  if (/[\r\n]|:\/\/|^www\.|\w\.\w+\//i.test(name) || !/[\p{L}\p{N}].*[\p{L}\p{N}]/u.test(name)) return null;
+  return name.replace(/\s+/g, " ").slice(0, 80).trim();
+}
+
 export function parseTargets(text: string, fallback: "chrome" | "edge" = "chrome"): { targets: Target[]; unknown: string[] } {
   const targets = new Map<string, Target>();
   const unknown: string[] = [];

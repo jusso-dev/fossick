@@ -4,6 +4,7 @@ declare module "cloudflare:workers" {
     storage: {
       get<T>(key: string): Promise<T | undefined>;
       put(key: string, value: unknown): Promise<void>;
+      getAlarm(): Promise<number | null>;
       setAlarm(at: number): Promise<void>;
       sql: { exec(query: string, ...values: (string | number | null)[]): { toArray(): Record<string, string | number | null>[] } };
     };

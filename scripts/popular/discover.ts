@@ -15,7 +15,7 @@ const deadline = Date.now() + Number(process.env.SECONDS ?? 600) * 1000;
 
 const known = new Map<string, Listed>();
 const visited = new Set<string>();
-if (existsSync(FILE)) for (const id of JSON.parse(readFileSync(FILE, "utf8")) as string[]) known.set(id, { id, name: "", users: FOLLOW, rating: null, ratings: 0, version: "", category: "" });
+if (existsSync(FILE)) for (const id of JSON.parse(readFileSync(FILE, "utf8")) as string[]) known.set(id, { id, name: "", users: FOLLOW, rating: null, ratings: 0, version: "", category: "", theme: false, site: null });
 
 const read = async (url: string) => {
   try {

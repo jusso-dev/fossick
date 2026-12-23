@@ -2,7 +2,7 @@
 
 Dig into a browser extension before you trust it.
 
-Fossick audits Chrome, Edge and Firefox extensions. Give it a store link, an ID, a package file or your whole Extensions folder, and it shows what each extension can reach, what its code does, and where to look closer. It fills the gap left when CRXcavator shut down.
+Fossick audits Chrome, Edge and Firefox extensions. Search for one by name, or give it a store link, an ID, a package file or your whole Extensions folder, and it shows what each extension can reach, what its code does, and where to look closer. It fills the gap left when CRXcavator shut down.
 
 **Use it at [fossick.middler.io](https://fossick.middler.io)**, or run it yourself.
 
@@ -24,6 +24,14 @@ Fossick audits Chrome, Edge and Firefox extensions. Give it a store link, an ID,
 | Changes | A comparison of two versions, which is how most extension takeovers show up |
 
 Results can be saved as [JSON](#json-format), Markdown or CSV, or as `ExtensionInstallAllowlist` and `ExtensionInstallBlocklist` policy for Chrome and Edge. Your recent scans are listed on the home page with their dates, and can be reopened.
+
+## Finding an extension by name
+
+Type a name, choose a store, and pick from the matches. Each one shows its publisher, user count and rating, because popular names are widely copied. The Chrome Web Store has two extensions called Dark Reader and more than 40 called JSON Formatter.
+
+- **Chrome.** Google has no search for other sites to use, and its `robots.txt` asks automated visitors to stay off the store's search page. So the server keeps [its own list](worker/names.ts) of about 420,000 names, taken from the store's published sitemap. Publishers and user counts come from ordinary listing pages, which are read as they are needed. New extensions can take a couple of days to appear.
+- **Edge.** The server asks the store's own search.
+- **Firefox.** Your browser asks Mozilla directly.
 
 ## The most used extensions
 
@@ -54,10 +62,11 @@ It reads the important parts of large extensions, not every line, and it can be 
 
 - The analysis runs in your browser. Files and folders you add are never uploaded.
 - Google and Microsoft don't let web pages read their store downloads. When you look up a Chrome or Edge ID, a small [Cloudflare Worker](worker/index.ts) fetches the package and store listing and passes them on. It sees the ID and passes the package through without keeping it.
+- A name you search for goes to the same Worker, which doesn't record it. For Edge, the Worker passes the name to Microsoft, without saying who asked. For Firefox, your browser sends it straight to Mozilla.
 - The page only accepts a looked-up package if that store signed it and the ID matches, so nobody along the way, including the Worker, can swap it.
 - Looking up a Chrome extension also gets it an AI review, if that version has none. The server sends parts of the **public store package** to Anthropic, which keeps requests for 30 days. Files you drop in are never sent.
 - An address check sends the addresses found in an extension, never the package. It only runs when you press the button.
-- To limit use, the server counts reviews and checks per visitor for the current day, under a one-way code instead of an IP address.
+- To limit use, the server counts reviews, address checks and Chrome searches per visitor for the current day, under a one-way code instead of an IP address.
 - The first Chrome or Edge lookup runs a [Cloudflare Turnstile](https://www.cloudflare.com/products/turnstile/) bot check. That loads a script from `challenges.cloudflare.com`, and Cloudflare sees your IP address and browser signals. If you only audit files, or only look up Firefox add-ons, it never loads.
 - Firefox add-ons come straight from Mozilla.
 - Reports from your last 30 scans are kept in your browser's own storage so you can reopen them. They never leave it, and Clear on the home page removes them.
@@ -121,6 +130,7 @@ curl -s https://raw.githubusercontent.com/jusso-dev/fossick/popular-data/results
 - Firefox signatures are noted but not verified. Firefox downloads are checked against Mozilla's published checksum instead.
 - Library detection depends on version markers that some build tools remove.
 - Store listing details for Chrome are read from the public page, and will go missing if Google changes its layout.
+- A publisher name in search results is what the store shows. It helps tell copies apart, but it is not proof of who made an extension.
 
 ## Run it yourself
 
@@ -150,6 +160,7 @@ To deploy your own copy to Cloudflare Workers:
 3. Run `pnpm run deploy`.
 4. Store the widget's secret on the Worker as `TURNSTILE_SECRET`. Lookups stay closed until it is set.
 5. For AI reviews and address checks, keep `ai: true` and add the four keys listed in that file. AI reviews cost money, up to the limit in [worker/budget.ts](worker/budget.ts). To go without, remove `ai: true`.
+6. Searching Chrome by name needs a paid Workers plan, because of how many rows it writes. The list fills itself in about fifteen minutes, starting with the first search. To go without, remove `names: true`.
 
 The engine in `src/engine` has no dependency on the page or on Cloudflare. It takes a package and returns a JSON report.
 

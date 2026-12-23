@@ -65,6 +65,8 @@ export function SeverityTag({ severity }: { severity: Severity }) {
   );
 }
 
+export const STORE_NAME = { chrome: "Chrome Web Store", edge: "Edge Add-ons", firefox: "Firefox Add-ons" } as const;
+
 /** Until a lookup finishes, the store ID is the only name there is. */
 export const isId = (item: Item) => item.label === item.target?.id;
 export const ItemLabel = ({ item }: { item: Item }) => (isId(item) ? <code>{item.label}</code> : <>{item.label}</>);

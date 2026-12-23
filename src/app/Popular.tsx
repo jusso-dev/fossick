@@ -146,7 +146,7 @@ export function Popular({ onOpen }: { onOpen: (item: PopularItem) => void }) {
           </table>
         </div>
       ) : (
-        <p className="notice">Not in this list. Paste its store link or ID at the top of the page to analyse it now.</p>
+        <p className="notice">Not in this list. Search for it at the top of the page to analyse it now.</p>
       )}
       <div className="row">
         {!query && found.length > FIRST && (

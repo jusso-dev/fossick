@@ -301,7 +301,8 @@ input[type="search"] {
   /* It scrolls into view before Turnstile has drawn anything, so this leaves room for what is coming. */
   scroll-margin-block: var(--space-4) 180px;
 }
-.pending .bot-check {
+.pending .bot-check,
+.intake .bot-check {
   padding: var(--space-4) 0 0;
   border-width: 1px 0 0;
   border-color: var(--line);
@@ -473,7 +474,7 @@ main > .bot-check {
 }
 .intake textarea {
   width: 100%;
-  min-height: 92px;
+  min-height: 72px;
   padding: var(--space-3);
   resize: vertical;
 }
@@ -1414,6 +1415,52 @@ mark {
 .listing > .notice {
   width: 100%;
   max-width: none;
+}
+.matches h2 {
+  /* Leaves the first few matches in view as well. */
+  scroll-margin-block: var(--space-4) 320px;
+}
+.matches ul {
+  width: 100%;
+  border-top: 1px solid var(--line);
+}
+.matches li {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 0 var(--space-4);
+  align-items: center;
+  padding-block: var(--space-3);
+  border-bottom: 1px solid var(--line);
+}
+.matches li .button {
+  grid-area: 1 / 2 / span 2;
+}
+.matches li strong {
+  font-weight: var(--weight-strong);
+  overflow-wrap: anywhere;
+}
+.matches li code {
+  grid-column: 1;
+  color: var(--ink-soft);
+}
+@media (max-width: 620px) {
+  .matches h2 {
+    scroll-margin-bottom: 75vh;
+  }
+  /* The ID runs under the button, so all 32 letters stay on one line. */
+  .matches li .button {
+    grid-row: 1;
+  }
+  .matches li code {
+    grid-column: 1 / -1;
+    margin-top: var(--space-1);
+  }
+  .intake .field-inline {
+    width: 100%;
+  }
+  .intake .field-inline select {
+    flex: 1;
+  }
 }
 .scans th[scope="row"] button {
   font-weight: var(--weight-strong);

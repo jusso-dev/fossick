@@ -6,7 +6,7 @@ import { botCheckPlace } from "./gate";
  */
 export const BotCheck = () => (
   <section ref={botCheckPlace} className="bot-check" aria-label="Bot check" inert>
-    <p>Tick the box to start the lookup</p>
+    <p>Tick the box to continue</p>
     <div />
   </section>
 );

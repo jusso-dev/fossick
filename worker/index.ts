@@ -2,8 +2,10 @@
 import type { PopularIndex } from "../src/engine/popular";
 import { JOB_BUDGET } from "./budget";
 import { handle, type Env, type Helpers } from "./handle";
+import type { Catalogue } from "./catalogue";
 import type { Ledger, Review } from "./objects";
 
+export { Catalogue } from "./catalogue";
 export { Ledger, Review } from "./objects";
 
 interface Context {
@@ -11,12 +13,14 @@ interface Context {
 }
 const helpers = (env: Env, ctx: Context): Helpers | null =>
   env.ANTHROPIC_API_KEY ? { ledger: ctx.exports.Ledger!.getByName("main") as Ledger, review: (key) => ctx.exports.Review!.getByName(key) as Review } : null;
+const catalogue = (env: Env, ctx: Context) => (env.NAMES === "on" ? (ctx.exports.Catalogue!.getByName("chrome") as Catalogue) : null);
 
 export default {
-  fetch: (request: Request, env: Env, ctx: Context) => handle(request, env, helpers(env, ctx)),
+  fetch: (request: Request, env: Env, ctx: Context) => handle(request, env, helpers(env, ctx), catalogue(env, ctx)),
 
   /** Works through the most used extensions, one or two an hour, reviewing versions that haven't been seen. */
   async scheduled(_event: unknown, env: Env, ctx: Context) {
+    await catalogue(env, ctx)?.wake();
     const h = helpers(env, ctx);
     if (!h) return;
     const response = await fetch(`${env.POPULAR_SOURCE}/index.json`);

@@ -1,7 +1,7 @@
 # Threat Model: Fossick
 
 - **Version / Commit:** `0.2.0`
-- **Last Updated:** `2026-12-22`
+- **Last Updated:** `2026-12-23`
 - **Mode:** `update`
 - **Loaded Overlays:** TypeScript, CI/CD supply chain, Cloudflare Workers
 - **Companion Machine Spec:** `threat-model.json`
@@ -75,7 +75,7 @@ flowchart LR
     Page --> Export["JSON, Markdown, CSV, policy"]
   end
   subgraph TB3["TB-3: Cloudflare Worker"]
-    API["/api/pass, /api/package, /api/listing"]
+    API["/api/pass, /api/search, /api/package, /api/listing"]
     Limits["Rate limits"]
   end
   subgraph TB4["TB-4: outside services"]
@@ -85,7 +85,9 @@ flowchart LR
   end
   Page -->|"token, then signed pass"| API
   API --> Limits
-  API -->|"ID only"| Stores
+  API -->|"ID, or a name for Edge"| Stores
+  Stores -->|"sitemap and listing pages"| Names["List of Chrome names"]
+  Names --> API
   Stores -->|"signed package"| API
   API -->|"bytes, unchanged"| Page
   Page -->|"bot check"| TS
@@ -100,11 +102,11 @@ flowchart LR
 
 | STRIDE Category | Applicable Threat IDs | STRIDE+ Overlays Triggered | Summary / N/A Rationale |
 | --- | --- | --- | --- |
-| Spoofing | `TM-004`, `TM-005`, `TM-011`, `TM-013`, `TM-024` | AI/LLM & Agentic, Cloud/IAM & Edge | Forged reports, borrowed identities and false passes. |
+| Spoofing | `TM-004`, `TM-005`, `TM-011`, `TM-013`, `TM-024`, `TM-028` | AI/LLM & Agentic, Cloud/IAM & Edge | Forged reports, borrowed identities and false passes. |
 | Tampering | `TM-001`, `TM-002`, `TM-003`, `TM-015`, `TM-016`, `TM-018`, `TM-019`, `TM-020`, `TM-021`, `TM-023`, `TM-025` | AI/LLM & Agentic, Cloud/IAM & Edge, Supply Chain & CI/CD | The largest group: a package, lookup, export or build that isn't what it seems. |
 | Repudiation | `TM-017` | None | No accounts and no request logs, by choice. |
-| Information Disclosure | `TM-007`, `TM-008`, `TM-010`, `TM-014`, `TM-022`, `TM-027` | Cloud/IAM & Edge, Supply Chain & CI/CD | Files under review, secrets, and the Worker's own network position. |
-| Denial of Service | `TM-009`, `TM-012`, `TM-026` | AI/LLM & Agentic, Cloud/IAM & Edge | Hostile packages in the browser and floods against the Worker. |
+| Information Disclosure | `TM-007`, `TM-008`, `TM-010`, `TM-014`, `TM-022`, `TM-027`, `TM-030` | Cloud/IAM & Edge, Supply Chain & CI/CD | Files under review, secrets, and the Worker's own network position. |
+| Denial of Service | `TM-009`, `TM-012`, `TM-026`, `TM-029` | AI/LLM & Agentic, Cloud/IAM & Edge | Hostile packages in the browser and floods against the Worker. |
 | Elevation of Privilege | `TM-006` | None | There are no user roles. The page itself is the privilege worth stealing. |
 
 ## Threat Register
@@ -236,8 +238,8 @@ flowchart LR
 - **Status:** mitigated
 - **Attacker Control & Prerequisites:** Any caller controls the store name and ID. A store controls its redirects.
 - **Attack Chain:** Standalone
-- **Evidence:** `worker/index.ts` (handle, fetchFrom, STORES), `tests/tools.test.ts`
-- **Mitigation:** The route only matches a known store and 32 letters from a to p. Every redirect hop is checked against that store's hosts, protocol and port. There are no CORS headers, and cross-site requests are refused.
+- **Evidence:** `worker/handle.ts` (handle, fetchFrom, STORES), `worker/search.ts` (searchEdge), `tests/tools.test.ts`
+- **Mitigation:** The package and listing routes only match a known store and 32 letters from a to p. A search sends its text to one fixed Edge address, as an encoded value. Every redirect hop is checked against that store's hosts, protocol and port. There are no CORS headers, and cross-site requests are refused.
 
 ### TM-011: Bot check skipped, or a pass stolen or replayed
 
@@ -459,6 +461,45 @@ flowchart LR
 - **Attack Chain:** Standalone
 - **Evidence:** `worker/intel.ts` (checkAddresses), `src/app/Opinions.tsx` (AddressOpinion)
 - **Mitigation:** Accepted. Nothing is sent until the button is pressed, the text beside it says what is sent, private addresses are refused, and requests come from the server, not the visitor.
+
+### TM-028: Copy of a well-known extension is picked from the search results
+
+- **STRIDE:** Spoofing
+- **STRIDE+:** None
+- **Trust Boundary:** TB-4: Worker to extension stores
+- **Likelihood:** high
+- **Impact:** medium
+- **Status:** mitigated
+- **Attacker Control & Prerequisites:** Anyone can publish an extension under a popular name, with any icon and text.
+- **Attack Chain:** The wrong extension is audited, and its result is trusted for the real one, or the other way round.
+- **Evidence:** `worker/names.ts` (Names), `src/app/Matches.tsx` (Matches), `tests/search.test.ts`
+- **Mitigation:** Matches are ordered by how closely they fit and by the store's user count, which is far harder to fake than a name. The publisher, users, rating and ID sit beside each one, and the page says that names are copied. Icons are left out because they are copied too. A copy with bought users could still rank well.
+
+### TM-029: Searches flood a store, or fill the list of names with junk
+
+- **STRIDE:** Denial of Service
+- **STRIDE+:** Cloud/IAM & Edge
+- **Trust Boundary:** TB-4: Worker to extension stores
+- **Likelihood:** medium
+- **Impact:** medium
+- **Status:** mitigated
+- **Attacker Control & Prerequisites:** Anyone who passes the bot check. One search can read up to 12 listing pages.
+- **Attack Chain:** The store blocks the Worker, which would stop lookups for everyone.
+- **Evidence:** `worker/catalogue.ts` (PAGES_A_MINUTE, find), `worker/budget.ts` (SEARCHES_EACH), `worker/handle.ts` (refuse), `tests/search.test.ts`
+- **Mitigation:** Searches need a pass and count towards the same limits as other lookups. One visitor can make 300 Chrome searches a day. All searches together read at most 120 pages a minute, and a page is not read again for 30 days. Only Google's sitemap and listing pages can add names, never a visitor. Search text is split into plain words and bound as a value, so it can't change the query.
+
+### TM-030: Search text shows what someone is looking into
+
+- **STRIDE:** Information Disclosure
+- **STRIDE+:** None
+- **Trust Boundary:** TB-3: Internet to Worker API
+- **Likelihood:** medium
+- **Impact:** low
+- **Status:** accepted
+- **Attacker Control & Prerequisites:** Cloudflare and Microsoft handle the text, though Microsoft is not told who asked.
+- **Attack Chain:** Standalone
+- **Evidence:** `worker/search.ts` (searchEdge), `src/app/search.ts` (searchFirefox), `cloudflare.config.ts` (observability)
+- **Mitigation:** Accepted. Nothing is sent until the visitor presses Search, the text beside the box says where it goes, and the Worker neither stores nor logs it. Firefox searches go straight to Mozilla.
 
 ## Assumptions & Out of Scope
 

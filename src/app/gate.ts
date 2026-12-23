@@ -121,7 +121,7 @@ export async function storeFetch(path: string, onNote: (text: string) => void, i
       if (used === pass) {
         checks++;
         const sitekey = str(obj(await response.json().catch(() => null)).sitekey);
-        onNote("Checking you're not a bot");
+        onNote("Waiting for the bot check");
         pending ??= getPass(sitekey).finally(() => (pending = null));
         pass = await pending;
       }

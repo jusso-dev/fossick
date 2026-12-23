@@ -149,9 +149,9 @@ test("files that are not extensions get a clear message", async ({ page }) => {
   await upload(page, "broken.crx", new TextEncoder().encode("definitely not a package"));
   await expect(page.getByText("This is not a ZIP-based extension package")).toBeVisible();
   await page.getByRole("button", { name: "Remove" }).click();
-  await page.getByLabel("Store links or extension IDs").fill("hello");
+  await page.getByLabel("Extension name, store link or ID").fill("https://example.com/not-a-store");
   await page.getByRole("button", { name: "Analyse" }).click();
-  await expect(page.getByText("doesn't look like a store link")).toBeVisible();
+  await expect(page.getByText("doesn't look like a name, a store link or an extension ID")).toBeVisible();
 });
 
 test("markup in a package is shown as text and never runs", async ({ page }) => {
@@ -287,7 +287,7 @@ async function askForClick(page: Page) {
   await page.route(/\/api\/(package|listing)\//, (r) => (r.request().headers()["x-fossick-pass"] ? r.fulfill({ status: 404, json: { error: "No public extension has that ID." } }) : r.fulfill({ status: 401, json: { sitekey: "site" } })));
 }
 const lookUp = async (page: Page, text: string) => {
-  await page.getByLabel("Store links or extension IDs").fill(text);
+  await page.getByLabel("Extension name, store link or ID").fill(text);
   await page.getByRole("button", { name: "Analyse" }).click();
 };
 const left = async (page: Page, selector: string) => Math.round((await page.locator(selector).boundingBox())!.x);
@@ -327,6 +327,63 @@ for (const width of [320, 1440]) {
   });
 }
 
+test("an extension can be found by name in each store, then analysed", async ({ page }) => {
+  await askForClick(page);
+  const other = ID.replace("dd", "aa");
+  const asked: string[] = [];
+  await page.route(/\/api\/search\//, (r) => {
+    if (!r.request().headers()["x-fossick-pass"]) return r.fulfill({ status: 401, json: { sitekey: "site" } });
+    const url = new URL(r.request().url());
+    asked.push(`${url.pathname} ${url.searchParams.get("q")}`);
+    const store = url.pathname.split("/").pop()!;
+    if (url.searchParams.get("q") === "nothing like it") return r.fulfill({ json: { results: [], building: false } });
+    return r.fulfill({ json: { results: [{ store, id: ID, name: "Dark Reader", publisher: "Dark Reader Ltd", users: 7_000_000, rating: 4.7 }, { store, id: other, name: "Dark <b>Reader</b>", publisher: null, users: null, rating: null }], building: store === "chrome" } });
+  });
+  await page.route("https://addons.mozilla.org/api/v5/addons/search/**", (r) => r.fulfill({ json: { results: [{ slug: "darkreader", name: { "en-US": "Dark Reader" }, authors: [{ name: "Alexander" }], average_daily_users: 1_300_000, ratings: { average: 4.5 } }] } }));
+  await page.goto("/");
+  const box = page.getByLabel("Extension name, store link or ID");
+  const matches = page.getByRole("region", { name: /(Search|matches) for/i });
+
+  await box.fill("  dark   reader ");
+  await expect(page.getByRole("button", { name: "Search", exact: true })).toBeVisible();
+  await box.press("Enter");
+  // The check opens under the box that asked for it.
+  await page.locator(".intake .bot-check:not([inert])").getByRole("button", { name: "I am human" }).click();
+  await expect(matches.getByRole("listitem")).toHaveCount(2);
+  await expect(matches.getByRole("heading")).toHaveText("Matches for “dark reader”");
+  await expect(matches.getByRole("listitem").first()).toContainText("Dark Reader Ltd, 7,000,000 users, rated 4.7 out of 5");
+  await expect(matches.getByRole("listitem").last()).toContainText("Dark <b>Reader</b>");
+  await expect(matches).toContainText("some may be missing");
+  expect((await new AxeBuilder({ page }).analyze()).violations).toEqual([]);
+
+  // Opening one starts a lookup, and coming back shows the same matches.
+  await matches.getByRole("button", { name: "Analyse Dark Reader", exact: true }).click();
+  await expect(page.locator(".pending")).toContainText(ID);
+  await expect(page.getByText("No public extension has that ID.")).toBeVisible();
+  await page.getByRole("button", { name: "Add extensions" }).click();
+  await expect(matches.getByRole("listitem")).toHaveCount(2);
+  await expect(box).toHaveValue("dark reader");
+
+  await page.getByLabel("Look in").selectOption("edge");
+  await box.fill("nothing like it");
+  await box.press("Enter");
+  await expect(matches).toContainText("Nothing in Edge Add-ons matches that name");
+  await page.getByLabel("Look in").selectOption("firefox");
+  await box.fill("dark reader");
+  await box.press("Enter");
+  await expect(matches.getByRole("listitem")).toContainText(["Alexander, 1,300,000 users"]);
+  expect(asked).toEqual(["/api/search/chrome dark reader", "/api/search/edge nothing like it"]);
+
+  // A list still works: Shift and Enter starts a line, and IDs go straight to a scan.
+  await box.fill("");
+  await box.pressSequentially(ID);
+  await box.press("Shift+Enter");
+  await box.pressSequentially(other);
+  await expect(page.getByRole("button", { name: "Analyse", exact: true })).toBeVisible();
+  await box.press("Enter");
+  await expect(page.locator(".rail")).toContainText("All 3 extensions");
+});
+
 // Needs the real stores, so it only runs when asked: LIVE=1 pnpm test:e2e. Local builds use Turnstile's test keys. A
 // deployed copy uses real ones, which are there to stop automated browsers like this one.
 test.describe("live stores", () => {
@@ -339,7 +396,7 @@ test.describe("live stores", () => {
     test(store, async ({ page }) => {
       test.setTimeout(90_000);
       await page.goto("/");
-      await page.getByLabel("Store links or extension IDs").fill(link);
+      await page.getByLabel("Extension name, store link or ID").fill(link);
       await page.getByRole("button", { name: "Analyse" }).click();
       await expect(page.getByRole("heading", { level: 1, name, exact: true })).toBeVisible({ timeout: 80_000 });
       await expect(page.locator(".facts")).toContainText(store === "firefox" ? "Mozilla signature" : "Signatures verified");

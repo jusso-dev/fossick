@@ -1,10 +1,14 @@
 import { useRef, useState } from "react";
+import { nameIn, parseTargets, type Store, type Target } from "../engine/lookup";
 import { CURVE, LEVELS, POINTS, SEVERITY_ORDER } from "../engine/score";
 import type { PopularItem } from "../engine/popular";
+import { BotCheck } from "./BotCheck";
+import { Matches } from "./Matches";
 import type { PastScan } from "./history";
 import { Popular } from "./Popular";
 import { Recent } from "./Recent";
 import { filesFromInput, type Picked } from "./intake";
+import type { Search } from "./search";
 import { CopyButton, LEVEL_LABEL, SeverityTag } from "./ui";
 
 const FOLDERS: [string, string][] = [
@@ -27,7 +31,9 @@ const CHECKS: [string, string][] = [
 ];
 
 interface Props {
-  onText: (text: string, store: "chrome" | "edge") => void;
+  onText: (text: string, store: Store) => void;
+  search: Search | null;
+  onFound: (target: Target) => void;
   onFiles: (picked: Picked[]) => void;
   onSample: () => void;
   onPopular: (item: PopularItem) => void;
@@ -36,9 +42,11 @@ interface Props {
   onClearPast: () => void;
 }
 
-export function Home({ onText, onFiles, onSample, onPopular, scans, onPast, onClearPast }: Props) {
-  const [text, setText] = useState("");
-  const [store, setStore] = useState<"chrome" | "edge">("chrome");
+export function Home({ onText, search, onFound, onFiles, onSample, onPopular, scans, onPast, onClearPast }: Props) {
+  // Coming back from a report shows the same search again, so another match can be opened.
+  const [text, setText] = useState(search?.name ?? "");
+  const [store, setStore] = useState<Store>(search?.store ?? "chrome");
+  const byName = !parseTargets(text).targets.length && nameIn(text) !== null;
   const files = useRef<HTMLInputElement>(null);
   const folder = useRef<HTMLInputElement>(null);
   const pick = (input: HTMLInputElement) => {
@@ -59,34 +67,40 @@ export function Home({ onText, onFiles, onSample, onPopular, scans, onPast, onCl
             onText(text, store);
           }}
         >
-          <label htmlFor="lookup">Store links or extension IDs</label>
+          <label htmlFor="lookup">Extension name, store link or ID</label>
           <textarea
             id="lookup"
-            rows={3}
+            rows={2}
             spellCheck={false}
             autoCapitalize="none"
             value={text}
-            placeholder="https://chromewebstore.google.com/detail/…"
+            placeholder="For example, Dark Reader"
             onChange={(e) => setText(e.target.value)}
             onKeyDown={(e) => {
-              if (e.key === "Enter" && (e.metaKey || e.ctrlKey)) e.currentTarget.form?.requestSubmit();
+              // Shift and Enter still starts a new line, for typing a list.
+              if (e.key === "Enter" && !e.shiftKey && !e.nativeEvent.isComposing) {
+                e.preventDefault();
+                e.currentTarget.form?.requestSubmit();
+              }
             }}
             aria-describedby="lookup-help"
           />
           <div className="tools">
-            <button type="submit" className="button button-main">
-              Analyse
-            </button>
             <label className="field-inline">
-              Look up IDs in
-              <select value={store} onChange={(e) => setStore(e.target.value as "chrome" | "edge")}>
+              Look in
+              <select value={store} onChange={(e) => setStore(e.target.value as Store)}>
                 <option value="chrome">Chrome Web Store</option>
                 <option value="edge">Edge Add-ons</option>
+                <option value="firefox">Firefox Add-ons</option>
               </select>
             </label>
+            <button type="submit" className="button button-main">
+              {byName || !text.trim() ? "Search" : "Analyse"}
+            </button>
           </div>
+          <BotCheck />
           <p id="lookup-help" className="help">
-            Paste one or a whole list. Chrome and Edge packages are fetched through Fossick's server, which receives the extension ID, after a Cloudflare Turnstile bot check. Firefox packages come straight from Mozilla.
+            Search for one name, or paste links and IDs as a list. Chrome and Edge lookups go through Fossick's server, which receives the name or ID, after a Cloudflare Turnstile bot check. Firefox lookups go straight to Mozilla.
           </p>
         </form>
         <div className="dropzone">
@@ -114,6 +128,7 @@ export function Home({ onText, onFiles, onSample, onPopular, scans, onPast, onCl
         </div>
       </section>
 
+      {search && <Matches search={search} onOpen={onFound} />}
       <Recent scans={scans} onOpen={onPast} onClear={onClearPast} />
       <Popular onOpen={onPopular} />
 

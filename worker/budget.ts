@@ -10,3 +10,5 @@ export const REVIEWS_EACH = 6;
 export const CHECKS_EACH = 60;
 /** Lookups at each service with a quota, kept below what the plans allow. */
 export const QUOTAS = { virustotal: 250, abuseipdb: 800, shodan: 80 };
+/** Chrome name searches one visitor can make in a day. A broad one reads tens of thousands of database rows. */
+export const SEARCHES_EACH = 300;

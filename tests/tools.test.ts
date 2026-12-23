@@ -92,6 +92,11 @@ test("listing facts are read from store responses", () => {
   const html = `<h1 class="x">Tidy &amp; Co</h1><span role="img" aria-label="Average rating 4.5 out of 5 stars."></span><div><span class="MH16jb">23M</span><span class="OPaHCf">users</span></div>
     <li><div class="a">Updated</div><div>December 19, 2026</div></li><li><div class="a">Offered by</div><div>Someone</div></li>`;
   expect(readChromeListing(html, ID)).toMatchObject({ name: "Tidy & Co", rating: "4.5", users: "23M", updated: "December 19, 2026", publisher: "Someone" });
+  // Without "Offered by", a trader's company name is used, but never the street address under it.
+  const trader = (inside: string) => readChromeListing(`<div class="x">Developer</div><div class="y">${inside}</div>`, ID).publisher;
+  expect(trader('<div class="z">Dark Reader Ltd<br>Office 40\n399 Oxford Street</div>')).toBe("Dark Reader Ltd");
+  expect(trader('<div class="z">5813 Some Street\nSan Francisco</div>')).toBeUndefined();
+  expect(trader('<div class="z"><a href="https://a.test"><svg></svg></a></div>')).toBeUndefined();
   expect(readChromeListing("<html></html>", ID)).toEqual({ store: "chrome", url: `https://chromewebstore.google.com/detail/${ID}` });
   expect(readEdgeListing({ name: "A", developer: "B", activeInstallCount: 1234, averageRating: 4.5, lastUpdateDate: 1797810543.29 }, ID)).toMatchObject({ users: "1,234", updated: "2026-12-20" });
 });

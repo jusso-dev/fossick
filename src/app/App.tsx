@@ -1,7 +1,7 @@
 import { Component, useCallback, useEffect, useReducer, useRef, useState, type ReactNode } from "react";
 import type { Source } from "../engine/analyse";
 import { readResults } from "../engine/format";
-import { decode, parseTargets, type Target } from "../engine/lookup";
+import { decode, nameIn, parseTargets, type Store, type Target } from "../engine/lookup";
 import { AttacksPage } from "./AttacksPage";
 import { BotCheck } from "./BotCheck";
 import { analyseInWorker } from "./client";
@@ -12,13 +12,13 @@ import { filesFromDrop, sortPicked, type Picked } from "./intake";
 import { fetchDailyReport } from "./Popular";
 import { ReportView } from "./ReportView";
 import type { PopularItem } from "../engine/popular";
+import { searchStore, type Search } from "./search";
 import { reduce, type Item } from "./state";
 import { fetchTarget } from "./stores";
-import { formatBytes, isId, ItemLabel, LevelMark, plural } from "./ui";
+import { formatBytes, isId, ItemLabel, LevelMark, plural, STORE_NAME } from "./ui";
 
 let counter = 0;
 const newKey = () => `item-${++counter}`;
-const STORE_NAME = { chrome: "Chrome Web Store", edge: "Edge Add-ons", firefox: "Firefox Add-ons" } as const;
 const SIGNER = { chrome: "Chrome Web Store", edge: "Microsoft Edge Add-ons" } as const;
 const MAX_LOOKUPS = 50;
 
@@ -144,14 +144,42 @@ function Main() {
     [run],
   );
 
+  const [search, setSearch] = useState<Search | null>(null);
+  const searches = useRef(0);
+  const findByName = useCallback(async (name: string, store: Store) => {
+    const mine = ++searches.current;
+    // Only the newest search may change the page, however long an older one takes.
+    const update = (change: Partial<Search>) => mine === searches.current && setSearch({ name, store, note: "", results: null, ...change });
+    update({ note: "Searching" });
+    try {
+      update(await searchStore(store, name, (note) => update({ note })));
+    } catch (e) {
+      update({ problem: (e as Error).message });
+    }
+  }, []);
+
   const submitText = useCallback(
-    (text: string, store: "chrome" | "edge") => {
-      const { targets, unknown } = parseTargets(text, store);
-      if (!targets.length) return setMessage("That doesn't look like a store link or an extension ID. Chrome and Edge IDs are 32 letters from a to p.");
+    (text: string, store: Store) => {
+      const { targets, unknown } = parseTargets(text, store === "edge" ? "edge" : "chrome");
+      if (!targets.length) {
+        const name = nameIn(text);
+        setMessage(name ? "" : "That doesn't look like a name, a store link or an extension ID. Search for one name at a time. Links and IDs can be pasted as a list.");
+        if (name) void findByName(name, store);
+        return;
+      }
       setMessage(
         [targets.length > MAX_LOOKUPS ? `Only the first ${MAX_LOOKUPS} were added.` : "", unknown.length ? `Skipped ${plural(unknown.length, "entry", "entries")} that didn't look like an ID.` : ""].filter(Boolean).join(" "),
       );
       void lookUp(targets.slice(0, MAX_LOOKUPS));
+      scrollTo(0, 0);
+      main.current?.focus({ preventScroll: true });
+    },
+    [lookUp, findByName],
+  );
+  const openFound = useCallback(
+    ({ store, id }: Target) => {
+      setMessage("");
+      void lookUp([{ store, id }]);
       scrollTo(0, 0);
       main.current?.focus({ preventScroll: true });
     },
@@ -325,7 +353,7 @@ function Main() {
           </p>
           <BotCheck />
           {state.view === "attacks" && <AttacksPage onExample={openExample} />}
-          {state.view === "home" && <Home onText={submitText} onFiles={addPicked} onSample={trySample} onPopular={openPopular} scans={scans} onPast={openPast} onClearPast={clearPast} />}
+          {state.view === "home" && <Home onText={submitText} search={search} onFound={openFound} onFiles={addPicked} onSample={trySample} onPopular={openPopular} scans={scans} onPast={openPast} onClearPast={clearPast} />}
           {state.view === "all" && <Fleet items={state.items} onOpen={show} dispatch={dispatch} />}
           {current && (
             <Boundary resetKey={current.key}>
