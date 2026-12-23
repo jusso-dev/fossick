@@ -3,6 +3,7 @@ import type { Source } from "../engine/analyse";
 import { readResults } from "../engine/format";
 import { decode, parseTargets, type Target } from "../engine/lookup";
 import { AttacksPage } from "./AttacksPage";
+import { BotCheck } from "./BotCheck";
 import { analyseInWorker } from "./client";
 import { Fleet } from "./Fleet";
 import { forgetScans, pastScans, rememberScan, type PastScan } from "./history";
@@ -13,7 +14,7 @@ import { ReportView } from "./ReportView";
 import type { PopularItem } from "../engine/popular";
 import { reduce, type Item } from "./state";
 import { fetchTarget } from "./stores";
-import { formatBytes, LevelMark, plural } from "./ui";
+import { formatBytes, isId, ItemLabel, LevelMark, plural } from "./ui";
 
 let counter = 0;
 const newKey = () => `item-${++counter}`;
@@ -120,7 +121,7 @@ function Main() {
       const worker = async () => {
         for (let item = pending.shift(); item; item = pending.shift()) {
           const { key, target } = item;
-          dispatch({ type: "update", key, change: { status: "downloading", progress: `Asking ${STORE_NAME[target!.store]}` } });
+          dispatch({ type: "update", key, change: { status: "downloading", progress: `Asking ${target!.store === "chrome" ? "the " : ""}${STORE_NAME[target!.store]}` } });
           try {
             let last = 0;
             const note = (progress: string) => dispatch({ type: "update", key, change: { progress } });
@@ -151,6 +152,8 @@ function Main() {
         [targets.length > MAX_LOOKUPS ? `Only the first ${MAX_LOOKUPS} were added.` : "", unknown.length ? `Skipped ${plural(unknown.length, "entry", "entries")} that didn't look like an ID.` : ""].filter(Boolean).join(" "),
       );
       void lookUp(targets.slice(0, MAX_LOOKUPS));
+      scrollTo(0, 0);
+      main.current?.focus({ preventScroll: true });
     },
     [lookUp],
   );
@@ -268,7 +271,7 @@ function Main() {
           </svg>
           Fossick
         </button>
-        <nav aria-label="Main">
+        <div className="top-actions">
           {state.view !== "home" && (
             <button type="button" className="button" onClick={() => show("home")}>
               Add extensions
@@ -279,6 +282,8 @@ function Main() {
               Back to results
             </button>
           )}
+        </div>
+        <nav aria-label="Main">
           {state.view !== "attacks" && (
             <button type="button" className="button button-quiet" onClick={() => show("attacks")}>
               Past attacks
@@ -304,8 +309,10 @@ function Main() {
                 <li key={i.key}>
                   <button type="button" aria-current={state.view === i.key ? "page" : undefined} onClick={() => show(i.key)}>
                     {i.report ? <LevelMark level={i.report.level} /> : <span className={`dot dot-${i.status}`} aria-hidden="true" />}
-                    <span className="rail-name">{i.label}</span>
-                    <span className="rail-meta">{i.report ? i.report.identity.version : i.status === "failed" ? "Failed" : "Working"}</span>
+                    <span className="rail-name">
+                      <ItemLabel item={i} />
+                    </span>
+                    <span className="rail-meta">{i.report ? i.report.identity.version : i.status === "failed" ? "Failed" : i.status === "waiting" ? "Waiting" : "Working"}</span>
                   </button>
                 </li>
               ))}
@@ -316,6 +323,7 @@ function Main() {
           <p className="message" role="status">
             {message}
           </p>
+          <BotCheck />
           {state.view === "attacks" && <AttacksPage onExample={openExample} />}
           {state.view === "home" && <Home onText={submitText} onFiles={addPicked} onSample={trySample} onPopular={openPopular} scans={scans} onPast={openPast} onClearPast={clearPast} />}
           {state.view === "all" && <Fleet items={state.items} onOpen={show} dispatch={dispatch} />}
@@ -325,8 +333,15 @@ function Main() {
                 <ReportView key={current.key} item={{ ...current, report: current.report }} others={state.items.filter((i) => i.key !== current.key && i.report)} dispatch={dispatch} onAnalyse={current.target ? () => void lookUp([current.target!]) : undefined} />
               ) : (
                 <section className="pending" aria-busy={current.status !== "failed"}>
-                  <h1>{current.label}</h1>
-                  <p>{current.status === "failed" ? current.progress : `${current.progress}…`}</p>
+                  <header>
+                    <h1>{current.target && isId(current) ? `${STORE_NAME[current.target.store]} extension` : current.label}</h1>
+                    {isId(current) && <ItemLabel item={current} />}
+                  </header>
+                  <p className="progress">
+                    <span className={`dot dot-${current.status}`} aria-hidden="true" />
+                    {current.status === "failed" ? current.progress : `${current.progress}…`}
+                  </p>
+                  <BotCheck />
                   {current.status === "failed" && (
                     <button type="button" className="button" onClick={() => dispatch({ type: "remove", key: current.key })}>
                       Remove
@@ -344,11 +359,6 @@ function Main() {
           Fossick is open source under the MIT licence. Library data comes from <a href="https://github.com/RetireJS/retire.js">RetireJS</a>. It is an independent project, not connected with CRXcavator, Cisco or Duo.
         </p>
       </footer>
-      {/* Filled in by gate.ts, and only visible when Turnstile wants the visitor to do something. */}
-      <section id="bot-check" className="bot-check" aria-label="Bot check" inert>
-        <p>One quick check before Fossick contacts the store</p>
-        <div />
-      </section>
       {dragging && (
         <div className="drop-cover" aria-hidden="true">
           <p>Drop to analyse</p>

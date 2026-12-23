@@ -265,6 +265,68 @@ for (const width of [320, 375, 768, 1280]) {
   });
 }
 
+/** Stands in for Turnstile when it wants a click, and for a store that has never heard of the extension. */
+async function askForClick(page: Page) {
+  await page.route("https://challenges.cloudflare.com/**", (r) =>
+    r.fulfill({
+      contentType: "text/javascript",
+      body: `window.turnstile = {
+        render(box, options) {
+          const button = document.createElement("button");
+          button.textContent = "I am human";
+          button.onclick = () => { options["after-interactive-callback"](); options.callback("token"); };
+          box.replaceChildren(button);
+          setTimeout(options["before-interactive-callback"]);
+          return "widget";
+        },
+        remove() { document.querySelectorAll(".bot-check button").forEach((b) => b.remove()); },
+      };`,
+    }),
+  );
+  await page.route("**/api/pass", (r) => r.fulfill({ json: { pass: "pass" } }));
+  await page.route(/\/api\/(package|listing)\//, (r) => (r.request().headers()["x-fossick-pass"] ? r.fulfill({ status: 404, json: { error: "No public extension has that ID." } }) : r.fulfill({ status: 401, json: { sitekey: "site" } })));
+}
+const lookUp = async (page: Page, text: string) => {
+  await page.getByLabel("Store links or extension IDs").fill(text);
+  await page.getByRole("button", { name: "Analyse" }).click();
+};
+const left = async (page: Page, selector: string) => Math.round((await page.locator(selector).boundingBox())!.x);
+
+for (const width of [320, 1440]) {
+  test(`the bot check opens beside the lookup that needs it at ${width}px`, async ({ page }) => {
+    await page.setViewportSize({ width, height: 800 });
+    await askForClick(page);
+    await page.goto("/");
+    const open = page.locator(".bot-check:not([inert])");
+    const human = open.getByRole("button", { name: "I am human" });
+
+    await lookUp(page, ID);
+    await expect(page.locator(".pending").locator(open)).toHaveCount(1);
+    await expect(human).toBeInViewport({ ratio: 1 });
+    expect((await new AxeBuilder({ page }).analyze()).violations).toEqual([]);
+    // Leaving the screen part way through must not lose the check.
+    await page.getByRole("button", { name: "Past attacks" }).click();
+    await expect(open).toHaveCount(1);
+    await expect(human).toBeInViewport({ ratio: 1 });
+    await human.click();
+    await page.getByRole("button", { name: "Back to results" }).click();
+    await expect(page.getByText("No public extension has that ID.")).toBeVisible();
+    await expect(open).toHaveCount(0);
+
+    await page.reload();
+    await page.goto("/");
+    await lookUp(page, [ID, ID.replace("dd", "aa"), ID.replace("dd", "bb")].join("\n"));
+    await expect(page.locator(".fleet").locator(open)).toHaveCount(1);
+    await expect(human).toBeInViewport({ ratio: 1 });
+    expect(await page.evaluate(() => document.body.scrollWidth - document.documentElement.clientWidth)).toBeLessThanOrEqual(0);
+    expect(await left(page, ".rail")).toBe(await left(page, ".foot p"));
+    expect((await new AxeBuilder({ page }).analyze()).violations).toEqual([]);
+    await human.click();
+    await expect(page.getByText("No public extension has that ID.")).toHaveCount(3);
+    await expect(open).toHaveCount(0);
+  });
+}
+
 // Needs the real stores, so it only runs when asked: LIVE=1 pnpm test:e2e. Local builds use Turnstile's test keys. A
 // deployed copy uses real ones, which are there to stop automated browsers like this one.
 test.describe("live stores", () => {

@@ -1,5 +1,6 @@
 import { useState, type ReactNode } from "react";
 import type { Category, Level, Severity } from "../engine/types";
+import type { Item } from "./state";
 
 export const CATEGORY_LABEL: Record<Category, string> = {
   sites: "Site access",
@@ -63,6 +64,10 @@ export function SeverityTag({ severity }: { severity: Severity }) {
     </span>
   );
 }
+
+/** Until a lookup finishes, the store ID is the only name there is. */
+export const isId = (item: Item) => item.label === item.target?.id;
+export const ItemLabel = ({ item }: { item: Item }) => (isId(item) ? <code>{item.label}</code> : <>{item.label}</>);
 
 export function CopyButton({ text, label = "Copy" }: { text: string; label?: string }) {
   const [state, setState] = useState<"idle" | "copied" | "failed">("idle");

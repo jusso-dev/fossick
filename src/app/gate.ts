@@ -36,37 +36,66 @@ function loadTurnstile(): Promise<Turnstile> {
   });
 }
 
+/** Every place the check could appear, with the one on the current screen last. */
+const places: HTMLElement[] = [];
+/** Draws the check in the current place. Only set while one is under way. */
+let draw: (() => void) | null = null;
+
+/** A ref for a place. Changing screens part way through a check starts it again on the new one, so it is never lost. */
+export function botCheckPlace(box: HTMLElement | null) {
+  if (!box) return;
+  places.push(box);
+  draw?.();
+  return () => {
+    places.splice(places.indexOf(box), 1);
+    draw?.();
+  };
+}
+
 async function solve(sitekey: string): Promise<string> {
   const api = await loadTurnstile();
-  const box = document.getElementById("bot-check")!;
-  let widget = "";
+  let clear = () => {};
   try {
     return await new Promise<string>((resolve, reject) => {
       const stop = (reason: string) => reject(new Error(`${reason} ${FALLBACK}`));
-      widget = api.render(box.querySelector("div")!, {
-        sitekey,
-        action: "lookup",
-        appearance: "interaction-only",
-        retry: "never",
-        theme: document.documentElement.dataset.theme ?? "auto",
-        callback: resolve,
-        "error-callback": (code: unknown) => {
-          stop(`The bot check failed${code ? ` (code ${String(code)})` : ""}.`);
-          return true;
-        },
-        "timeout-callback": () => stop("The bot check timed out."),
-        "unsupported-callback": () => stop("This browser can't run the bot check."),
-        "before-interactive-callback": () => {
-          box.inert = false;
-        },
-        "after-interactive-callback": () => {
+      draw = () => {
+        clear();
+        clear = () => {};
+        const box = places.at(-1);
+        if (!box) return;
+        const widget = api.render(box.querySelector("div")!, {
+          sitekey,
+          action: "lookup",
+          appearance: "interaction-only",
+          // The usual box is 300 pixels wide, which is too much for the smallest phones.
+          size: innerWidth < 360 ? "compact" : "normal",
+          retry: "never",
+          theme: document.documentElement.dataset.theme ?? "auto",
+          callback: resolve,
+          "error-callback": (code: unknown) => {
+            stop(`The bot check failed${code ? ` (code ${String(code)})` : ""}.`);
+            return true;
+          },
+          "timeout-callback": () => stop("The bot check timed out."),
+          "unsupported-callback": () => stop("This browser can't run the bot check."),
+          "before-interactive-callback": () => {
+            box.inert = false;
+            box.scrollIntoView({ block: "nearest" });
+          },
+          "after-interactive-callback": () => {
+            box.inert = true;
+          },
+        });
+        clear = () => {
           box.inert = true;
-        },
-      });
+          api.remove(widget);
+        };
+      };
+      draw();
     });
   } finally {
-    box.inert = true;
-    if (widget) api.remove(widget);
+    draw = null;
+    clear();
   }
 }
 

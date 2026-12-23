@@ -5,7 +5,8 @@ import { TOOL } from "../engine/tool";
 import { levelRank } from "../engine/score";
 import type { Report } from "../engine/types";
 import type { Action, Item } from "./state";
-import { LevelTag, plural, save } from "./ui";
+import { BotCheck } from "./BotCheck";
+import { ItemLabel, LevelTag, plural, save } from "./ui";
 
 type Sort = "level" | "name" | "access" | "code";
 const isDone = (i: Item): i is Item & { report: Report } => i.report !== undefined;
@@ -34,19 +35,24 @@ export function Fleet({ items, onOpen, dispatch }: { items: Item[]; onOpen: (key
       <header>
         <h1>All extensions</h1>
         <p role="status">{working ? `${done.length} of ${items.length} analysed` : `${plural(done.length, "extension")} analysed`}</p>
-        <div className="row">
-          <button type="button" className="button" disabled={!done.length} onClick={() => save("fossick-extensions.json", toJson(done, TOOL), "application/json")}>
-            Save as JSON
-          </button>
-          <button type="button" className="button" disabled={!done.length} onClick={() => save("fossick-extensions.csv", toCsv(done.map((i) => i.report), Object.fromEntries(done.flatMap((i) => (i.decision ? [[i.report.analysedAt + i.report.source.name, i.decision]] : []))), (r) => r.analysedAt + r.source.name), "text/csv")}>
-            Save as CSV
-          </button>
-          <button type="button" className="button" disabled={!decided.length} onClick={() => save("fossick-policy.json", toPolicy(decided.map((i) => ({ id: i.report.identity.id, decision: i.decision! }))), "application/json")}>
-            Save browser policy{policySize ? ` (${policySize})` : ""}
-          </button>
-        </div>
-        <p className="help">Mark extensions as allowed or blocked to save them as ExtensionInstallAllowlist and ExtensionInstallBlocklist for Chrome or Edge. An allowlist only has an effect when your blocklist also contains *.</p>
+        {done.length > 0 && (
+          <>
+            <div className="row">
+              <button type="button" className="button" onClick={() => save("fossick-extensions.json", toJson(done, TOOL), "application/json")}>
+                Save as JSON
+              </button>
+              <button type="button" className="button" onClick={() => save("fossick-extensions.csv", toCsv(done.map((i) => i.report), Object.fromEntries(done.flatMap((i) => (i.decision ? [[i.report.analysedAt + i.report.source.name, i.decision]] : []))), (r) => r.analysedAt + r.source.name), "text/csv")}>
+                Save as CSV
+              </button>
+              <button type="button" className="button" disabled={!decided.length} onClick={() => save("fossick-policy.json", toPolicy(decided.map((i) => ({ id: i.report.identity.id, decision: i.decision! }))), "application/json")}>
+                Save browser policy{policySize ? ` (${policySize})` : ""}
+              </button>
+            </div>
+            <p className="help">Mark extensions as allowed or blocked to save them as ExtensionInstallAllowlist and ExtensionInstallBlocklist for Chrome or Edge. An allowlist only has an effect when your blocklist also contains *.</p>
+          </>
+        )}
       </header>
+      <BotCheck />
       {done.length > 0 && (
         <div className="scroll" tabIndex={0} role="region" aria-label="Extensions table">
           <table className="fleet-table">
@@ -98,7 +104,9 @@ export function Fleet({ items, onOpen, dispatch }: { items: Item[]; onOpen: (key
           {rest.map((i) => (
             <li key={i.key}>
               <span className={`dot dot-${i.status}`} aria-hidden="true" />
-              <span className="queue-name">{i.label}</span>
+              <span className="queue-name">
+                <ItemLabel item={i} />
+              </span>
               <span>{i.progress}</span>
               {i.status === "failed" && (
                 <button type="button" className="button button-quiet" onClick={() => dispatch({ type: "remove", key: i.key })}>

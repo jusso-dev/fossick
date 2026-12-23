@@ -3,6 +3,7 @@ import { fits, list } from "../engine/shape";
 import { ADDRESS_CHECK, AI_REVIEW, type AddressCheck, type AiReview, type Verdict } from "../engine/opinion";
 import type { EndpointFlag, Evidence, Report } from "../engine/types";
 import type { Target } from "../engine/lookup";
+import { BotCheck } from "./BotCheck";
 import { storeFetch } from "./gate";
 import { OutLink, plural, ScanDate, SeverityMark } from "./ui";
 
@@ -199,6 +200,7 @@ export function AddressOpinion({ report, onAddresses }: { report: Report; onAddr
               {note}
             </span>
           </div>
+          <BotCheck />
         </>
       )}
     </section>
