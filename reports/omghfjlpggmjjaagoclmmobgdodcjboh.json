@@ -1,0 +1,5217 @@
+{
+  "$schema": "https://fossick.middler.io/schema/results-1.json",
+  "schema": "fossick.results/1",
+  "tool": "Fossick 0.2.0",
+  "exported": "2026-12-24T22:02:45.111Z",
+  "count": 1,
+  "results": [
+    {
+      "schema": "fossick.report/1",
+      "tool": "Fossick 0.2.0",
+      "analysedAt": "2026-12-24T22:02:38.470Z",
+      "identity": {
+        "id": "omghfjlpggmjjaagoclmmobgdodcjboh",
+        "name": "Browsec VPN - Free VPN for Chrome",
+        "version": "4.3.0",
+        "description": "Browsec VPN is a Chrome VPN extension that protects your IP from Internet threats and lets you browse privately for free.",
+        "author": "",
+        "homepage": "https://browsec.com/",
+        "manifestVersion": 3,
+        "browser": "chromium",
+        "icon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAACACAYAAADDPmHLAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAA4RpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuNi1jMDY3IDc5LjE1Nzc0NywgMjAxNS8wMy8zMC0yMzo0MDo0MiAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wTU09Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9tbS8iIHhtbG5zOnN0UmVmPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvc1R5cGUvUmVzb3VyY2VSZWYjIiB4bWxuczp4bXA9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC8iIHhtcE1NOk9yaWdpbmFsRG9jdW1lbnRJRD0ieG1wLmRpZDoxODBhOGVmYy1mNWUyLTIzNDktYTE0Ny1jZTg2MTFjMGQwNWYiIHhtcE1NOkRvY3VtZW50SUQ9InhtcC5kaWQ6RDhFMTU3RTZEQkM1MTFFNUFDMDk4ODUxQkFENTM4QUMiIHhtcE1NOkluc3RhbmNlSUQ9InhtcC5paWQ6RDhFMTU3RTVEQkM1MTFFNUFDMDk4ODUxQkFENTM4QUMiIHhtcDpDcmVhdG9yVG9vbD0iQWRvYmUgUGhvdG9zaG9wIENDIDIwMTUgKFdpbmRvd3MpIj4gPHhtcE1NOkRlcml2ZWRGcm9tIHN0UmVmOmluc3RhbmNlSUQ9InhtcC5paWQ6NzY3YmY5NGQtOGNlYS05MDQ4LTg5NjktZTNmNjU0Mzk2ZWU5IiBzdFJlZjpkb2N1bWVudElEPSJhZG9iZTpkb2NpZDpwaG90b3Nob3A6NmUxZDBiYTEtZDQ3NC0xMWU1LWIxYTktOTc4NTUwMmVhYzU0Ii8+IDwvcmRmOkRlc2NyaXB0aW9uPiA8L3JkZjpSREY+IDwveDp4bXBtZXRhPiA8P3hwYWNrZXQgZW5kPSJyIj8+rJ72SQAAHqlJREFUeNrsXQl4jFcXPpKIyIYgZJOFiC2WEFH7WmoXa5TSInSxK1W0f4u/C1q6aPFrqdaa2kvVUpTWGvsSlOwhSEQWERL/fe+4X75JJsnMNzNZZN7nmSdfwszc855z7z333nPPKfPs2TMyofTCzESByQBMMBmACSYDMMFkACaYDMAEkwGYYDIAE0wGYELpgIU2/6lMmTIlSqivl69zsLO17mFrY93O1ta6jr2djYu9nW0lO1sbK/b3sjbW5c0sLcuqvScj4wmlpj3KSk5Je5Kckpr+MDkl8WFyakxKStrVlNS0Q+zvv40PDkooSTxos8tbRqv/VMwNYNmPIU0qVbQPrubo0NbdzcnLzcXJyszMsG3OynpGUTFx6RFRcTfvxCccTkpOWTbmtcCzJgMoIqxcsyXQxclxcu1a7k093V3KF0UbbkXEPLp2I+J0TFz8l6OG99tsMgAj47sfNjZ0c6m+sGF973bsp6Wm//P0aaZqbrMw19iLjxwLpd/3HSVXl+r01qhB/O9LV26k6Jjb1K1zK2rdwo80jR75fS4QFXM74/yl64fYz2lvvjHofEkxAAsqAVi9bse4ej5ec5o09HE2NzfPJeTZi2H09/FzFBkdRz1ebkNtWzZV+z937yXS2l9306atf/BnYERQb+nfHyQl06879vNX1SqVaGDfl2lo/1f4s0QUU/zhv0/Tb3/8RTVcnahlQCNq3MBH6hwwSPbqkpmVda5Z40uxl8Nuzh0R1Ov74s5tsR4Bft742+xmjetN9/H2sMup9JOhl2jH74do/+HjlPjgIQ0f3IumvD2crMplDwxxd+4x/2AThWzfR0+ePFX7bBjA+1NG8ef/frGSGdl2tX8vW9aCBvTuTGNfH0hO1apIf09/nEFffLuG1mzYQczvoE5tA6hXt3bk71c/F09h18OTT529/PmwQT3mmaYAHfDT+h2TApr6zmXzu23Onrxhyx4K2baXKxdwrOpAi+ZNpeZ+DaT/xzx2+vZ/62FAuRSvrQHIDYEpkN4ePYTYCkL6+4nQizR19iKKv6taGMBIBvTpQoP7dVUbOQDmJ6QcP31hzmtDei02GUA+WL4qpG0jX5+1TJkuOXoSrfhpM+3ed0Sai4FWAY1p4dwp5FCpgvQ3DNHzF62g+wlJ+X6XtgYgUNmhAs2aOoZPMQIJiUk0bc4XdPT4WbWp4pXOrYmtEIiNXGqfwYwm5tyFsKHBIwccNhmA+rrdyqOG86+d27foLh/CWc+hJcvW0v5Dx3MJw3oTzZw8SnLYMI/P/PgrOnD4hFbfqasBCHRs25w++WACVaxgJzmWn3y5EqNWLs46tQugiWOHEhvJ1KaQfQeP7QqPjO0/PjgovagNoMh3Av+3ZnMv1mMSenZtKykfQ/3Mj76iPq9OBFlqgoDYOe8Gs944WlL+idMXqVfQBK2Vrw/wHfgufCcnkLUBbUGb5B0FbUbbIQNkEc4nZISsTOb7kL2o+S8yA2C93mzLzgPr2fy6vaana3nRm9ATu/Z/kzbv3M9/l8PczIwWfDyFz8kyR5FGvv2BNBcXBvBd+E58twDahLahjTmXnpAFMq1au12SiclsDdnBATOWMqXKANh6vhqb5yP69ugwuJylqtffuBVFA0dO48NxatqjXO8BsYvmT2Ued1uJWMz1cxcsp8zMzEKXAd+J70YbhFLRtoXMIc1pBABkwlQBGSErANnBAfMNIsBJqTAA5sy1Y8NfRPOmDVyz1/nbKXDYFLp45UaePsj8OeO5cyU2ZSbPWsDm3Z1Fvo5GG9AW4Zx279Ka5s15J0+/CTJCVrnPwTqDGzgBNy+0ATChxwzs0+WAu5tTOfz+MDmV3n73E97rH2dk5Pm+yW8No349O0rKHz/jU76bV1yAtqBNwggCe3bibc4LkBUyQ3ZwAIATcAOOXkgDWBuye96gfl2XV7C35d95MzyaBoyYxh2l/AAyx44cIP3+3keLC8XZU+IcYhUigDaj7fkBsoMDcAGAG3AErl4oA9iwZc9iZt2zhJePdfPAke9SRFRsvu9rULcWffz+W9Lvny35kXb8fpiKK7bvPsjbKIC2Q4b8AA7AhdhLAEfgCpy9EAYAQQb07jJRHKJgo2bs5LmUkpqW7/vs7W3pq89m8J044Nft++iHn7dScQfaiLaKXUTIAFnyA7gAJ+BGbCaBs8IwAqMaAIYyNgxOFOv1db/+TtPmLMpze1aOj957k1ycHPnz+UvX6T+fFftzFQloK9oMQAbIUhDACbgBR2J/AdwZezowmgHAmWGO2yzR89dv3kMfMWJyru01AZ40XgD29SfO/JxH7JQUoK1oM9qeU578AG7AEbgSIwE4NKZjaBQDwHKmT/cO34s5H/P2x0wwbbYmscX64Yxx0u8ffrKUYuPiqaQBbUbbJTmYTBUKmAoAcASuhK8DDsGlsZaIBjcAbGh0ad9ij/D2/zl5jnnHSygzK0ur9097Z4S0z/7Hn/9I82JJBNoOGYRhvzt+pHabTIwrcAbuxOoAnBpjs8igBoDtXb+GdU+JdT6s+bsfNmk15wO+9bxpQJ/OkmOEnbaSDsggHF7IBhm1ATgDd2LUBKd+jeqeNPS2sUENwNW52lr5Dh92w1YvnUvzZr2T64xcE6ZPHCntoC35/pdC3d83FiADZBF8TJ9Q8CgArubPfodzJ99RxI7h1t/+XFcsDYCf6nVpNVj8fi/hgST0wL5daP+25TRj4us8ikYTEMYlgjqwNmbeL70ogCxiz4N1kFwhawLgBhyBKwSXCOULLgFwbMhTRIMYAM7z27fy3yAOdtYxgTv3CeZDmPDe8W9vDOtLB3eupP8wh8ijhrPaZ7wzZoj0vOCr1WqBHyUdkAUyaZIVABfg5NBvKzlHgkdwBw7B5brnHQL/xrheD84N0TaDBIUimEMc6cLSsRv2KP0xLf7uZ9q4ZQ+NHxsET5afksGrDRrwCg3p342OHjtLG7f+QWmP0qlRg9r8s65cu0X7Dh2nFw2QCbLVre3JZcUoUN6qHA3q9zKPbJIP9XAC2VBP3yxfR7G37/K/gVMEorq7OfOjZHDO/txD33bpHRGEMK7hQ3odgmLR8KBRM+jcxWu5/h9zYvj+OAwhZ2g12iC+Y8KMz2jPgb+NrhClEUH6oGvHlnxnMKfMcsdv264/afnqX1lHisv1fhjOupWf8Y6EyKI163e0yy+8rFDCwhHDJ9b7v2zcpVH5qpEhjt6f+zV9yUaFVwf24H5BFYeKuQzsg+nB1OYlPzrw1wn658Q5PpKUZKCXv9S8EXVs05w6tGmmsVNhjt+0dS8PMLl3PzHPzwK34Pi1IT35SAru4XsX2QiA6N3hg3t+iWcESHYd8BY9fJii3dzDRgGEVL836XVyfr7lq2nuPH/pGlsPn6dTZy7x7dWCzhCKegSwtbGmhvW9qVmT+vSSf0P2XDvPyyTYLPp08Y88tF1bnwfnCntClkqBsGs27JycV7Sx0UcAhG6L58Xf/aK18oVyIfhHM1X75BlPM+jf+GtUu3pdNsSZS0bC1r78JQS6GR5D5y6F8YBRvMLYK79eY0xUqVyJfGq586BPvBrV9yEvD5c8O0xmViZdu32FajrWJksLSypf3kon5QPgGFyLU9LnOlB8aKTYAHBpQ8TtX/83gjZt+0Pnz2jXqpm0LDwVfoy+P7CYrC1tqFENP2rk5kd1nX2pko2D2kjEHCD+kiMtLZ0iY+IoMvo2RcfcYQbxgO7cvc+HVlwaAWkIvNAUaqYJNtblyd7Ohvc2tA9TVbWqlZnCK5KrSzWq4Vqdarg4kbV1wY54YmoCXYm9QOeiQulcZCilZaTSuI6TqGWttvyz4QzqGt8ArocP7kHeNbnh2UIXSi+fKJ4Crl679VDc2Jkya6GiLdvFn7wrhXl9vutjuhid+7KtU0UXquNUn7yrsd7Feo5zRRe9ei2WVo/Zy9LSQlpuIUInI+Mp+70s5bw2riviHsTwkez6nTC6GneJ/54TDVwb0/TuH/Bn3HWYNHOBzt+D+wlfzJ/Gn3EDqU5tT/tCmwJwV08o/99b0VwIXQGi27dSOUUP0x7S5ZjzeRKK159XVCOMtaU1uVX2oBoOHuTqUIOcK7mSo111tZGioO/NqWQYgjAGbZGYlkDxD29TbGI0RSdEUmRCOEXdD2c9vGAfBbImpz8kOyt7zgHao+tpJzjHbSWMhtAFdKLkLqIiA8BFTfH8/Y+btDrizYmWzDPGHAiciTxBWc+0OywCwWFxl/lLTbEW5cjRvho52FSmitYO3CAqlK9INuVs2cuGrNlPS3Om6LLlmI9hQTZsqilvqbrq9Yh9ZiobmjOzntLjJ48pIzOD0h6nUOpjNm2wn0mPHvCh/AFTekLqfab4O8xnUb46gayh4SeoXZ3OnANwcfDIKd0+g3EO7hd8PFmuE+MbAK5o45auWL7s2qvstK59a3/p+XS4/hs/UAh6Il5arcl9e9KrL73BnzefXk97LhRuhDFkhgEILnQ1AADcz2CrKPgo0Al0o+vVdJ23gnE/X1zR3rx9v+ItW+x+8dVAZiZdjr1IpQ2QGasCORdKtpihAwA6gW50/QydDQDJGcRzyPa9ihruXL0q96S5AxNzVa/htKQCMl+/c5U/gwtwogRyHch1YxQDQFoWkZkDd+M0bVdqA3/ZVe6wOxeotOJyzAWNnOgC6EDcU4RuoCOjGQBy8ojn3/crv5jR2Le29HzjblipNYAb8WEaOdEVcl3IdWRwA0BCJvG8X48TO2yPSjt78ddLrQFA9mekWkFpGymkCXJdyHVkUANAKjaRjevSlX/pdvx9ZVuPFuZUx9uTP8fcjdVq3fyiArLffqAKFKlb2yvPM4OCAF1AJwB0tOKnzY0NbgDIwyee/zxyUrHQnjVcJEGj7kdQaYdYtoITcKMUcp1UsLMda3ADQBJGaQ179rLihtb0cpOe41KiTAaQmL1v4eWp/GRXrhO5rgxmAMjAiZ/YgUJaNsUG4JEtZFxSdKk3AGwlC9TydFP8OdCJ2JEVujKYASD3LtKv8mXbjXB++qYULs7Zoe3xybdLvQHcTb6jkRud/QmmE+hGtRx0soLODGYASLws7vdduKyf1+4i2/C4n3Kv1BvAvZS7GrlRAqEb6Ao6M5gBIOu2eP73ln7ztoj+yXjyhB4+Sir1BgAOnmQ+UeNGKeS6ketMfwOwta4jniMV7v4JiAsiCckJZIIKOGmUc6MUct3Y2dn4GMwAkG9fPIfrYQA4c0eQJJCSnmzS/HOkPFZxAW50jUuQQ64bNgW4GtAAbCXTjIpR7riJS59c6AyTAUhcyDqDnCNdIdeNXGcGcAJt+AoAMXXaXvTUaAAVs4VLfWwygJwjQE6OdAV0I+Iehc4MtQrgMVRJOkT9aoJ8qzOLMk2aF1xkZWrkSJFT+TzrmNCZQQwANXbwM/n5hysFom2ldeuTVJPmxWiYkaqRI0UG8LyTCp0V2Cm1+U8iiBLxa/JCC7oC18MEPCp78bCsogIijTU9FwXAhUC3Tq34wZBSiDhLbaObtQoLZ3hm6qclEgUmkzDVDSzl0CkqGDdv5BmylUwBrw7szp8R1o3bQEU5BTT1CODPiNDFJY6iQjOPFuTjVI8//7Jpl+JQOwBZy0W8pcEMIIPfpClLjx6l63WJEtkxhAGE379Z6KHYOSEMAMovyrZUsXOUDADhXSLGTwn69+qkpjODTAGoqMmXFnY2+nm7srt51mVtyITnnr+ljUaOlEDoSOjMIAaAcqr4qU2eu/wgv0NQ5pm5SfNCCWbmGjlSAqEjoTMDGUBqulijity9SvDgQfaOl205O5PmNXAh50hXQDdiH0HozCAGgELK4tnNpbpyA0gyGYBGA7Cy08iRrpDrRq4zAxhAqnTH2UO2maMrcA1bpHyRC20aAVRcgJv8CmcUBLlu2BQQbTADQAl18VxDDwMARPUsB3sHk+afQ1xtF9wohVw3ycmpYYYzgNS0Q+K5ph6Bi4BI/GxpUZbsy1co9coHB2XNy6pxoxRy3ch1ZohVwG8i4lSfGyxAzO3sGLjKtlVKvQFUsa2qkRslELqBrqAzgxnA+OCghKiYOO5V+tTy0Co3Tp4GEJsdBYvMHqUdVe2qaeRGV0An0A0AXUFnBjMAICIq7qZqzVqGl01Xin/Ds30TpHcp7ZBzcEOPgFvoRERuC10Z1ADuxCdIGSlF2jZFBnAzW0hn+xql3gBcK2VzcPOW8osycp3IdWUwA0h88FBK3o+sl0pxKzJG2u2SC19qDcBBxQE4ATdKIddJUnLKMoMbwNjXB5y5FRHDN6rr161J1R0rK2ooBL16/ZZqBKjszLN+lVZA9uoVVVnTr1y7qXgbGLqATngHYzoa81rgWYMbAHDtRsRp8YzS6EqB9K8A8g96OXqXWgOA7GVI/xtXcl3IdWRwA4iJi/9SPCN0SSnOXshOKF3L0afUGoBcdjknukKuC7mODG4Ao4b32xwVc5vvVeJs313hruDJ0Ozz7jrVfEutAdRz8dXIiS6ADqAL1fLvdgZ0ZDQDUA3f16Udpv69OytqNIogILoIqO1chyd5LG2AzN7VVDfuwEWswk0guQ7kujGaATArm5aZmSl9udI4dlEr18LcnOo5Nyh9vZ/JLLKiCy50BbgXBoBiHdCNzp+h6xuQibJZ40uxzZrUc0aGyu5d2vCiybri4JGTFNS/m2oN6x5AZyNP692jdE0VKxDYdAh19e1VaKliARGOJrhQAnAvim6cOXc1VtcsoYoMALgcdnMuM4Dv8Dzu9YG0c88hnfMF/41qII/SeRx7kxrNyazM91rlC9aYLNq+OlWyVn66iJzB5XVcjuqTLNqsjBmXGQAH4ELnodusDOderhNFo4iSNyErdUDTW58jSzWyVSPlu67p4hG0ePDoKf7eCjb2zCFqWGC6eBRacNIzXfzTzCeshz/hJ3DiFA738/GyZL9bmGt3oQIGh5dP9Xpqf9cmXTxktbdWZXcHB0rqIoM3UTcB6eKVZApXbADAqbOXYQBzVdPCQJ6+XNdRAPVxRb2AVjXbcwPIr2BEXkh/ks57I153k+MpKS2R99CktAc8LTuuXqWx4Tz9SXbApTxZ9MYTa9Sigq3KlmdThg2fJpDSvYJ1Ra7sCtaVqKqdIx9x8LIqa6XRYPFqXbuDaqTQUDCitXcH6f9v331IUe8H53JdKNWjXjWDYHmiasgH/11KG7bs0dmJObJ7Fa+c8TjjMd28d12tZExOIKkihtybd69TFM8MHsF+RnBF6wq5Afzyzw+KwsJhGG4O7mwqcmc/a5BXVW8+JZWhAkrGVK1NlmUteTWT1q+M1HkHcHC/rlLJmGs3IlJE7YZcfBm7ZtDx0xfmMAPgGw+T3nyVdu8/qnPRKMyBMIByluVYj2+QizBk07wUe55fJLl59wbP7V9cAMPD62L0OTV/wqtqLR7nX9+5Id/tEwaNn3IZITs40LVoFLiW60AfGfSuG8gaEN3crwGfmH9av5PmL1qR72eh0BJur8jLxuUk9UzkKToTcZIuxZw3WiZxQ4wA2q5OGrA5v7G7P3P8mvFRIye0LRsHzJo6hpeNA06EXowJaOqb55l6odQNPHchbGjD+rV54chXB3XnKwJ9CkeuPrqcTt06Ri8KYMChzJjxaubZgiZ0mZ5LZnQEzOmjh/crsHAkOOZ+z+MMzr2+7dP7cigqV+47eGyXaogz4yVMRB4gAHnwP/lwAu0OWaq2cQQCjhw7wyuFBk/KXsH0bjQwzzm0JAMy9fLNdtzGTPyYyw4ORE9FXD+KRoMrcCavIQBOwS04BsB5flVDjb4KkCM8Mrb/v7eiE1A/GLVtUQH7s69W8R4/alhftTtqsNwtO/bTqnXb8b7skYSNGrBwD0dP8vNobpAyMsUJkMmzuqck61//hPJnlMlF8eiRQb0psHcnniQKSg7s2Yl6vtyWVv68lZb9uIlzCm4BxnUaODeIYerrAwigpDmb27eLLFeY1+RzPOLdUfYUwxu835xA/bwVS1Sl1OIS4uj9zROkkiol2QcQzt/8vl+RcxUnqfcf/jv3ziec4eAR/fkwL88WJucSPDJfoffo4YE7CvpebXRrsPwAaNDuvUc3SM7e8wajEXBwOvUJ5hWwNSkfACEnnp+IOTk4Uad63V6Y3t+xTjdJ+bj5q0n5fM+AcQOOwBU4EwqUdyRwrI3yC80HkCM69s5QJmC03AJHvDWHZs//RqtLD58vWSUJHegXRBWtK5V45WMDKbBpkMTH52xqLAjgCpyBO3kvZh0kqm+PDkGGbJ9BDWB8cFBW6PkrzZgH+1hMHfButb1QiqiYkG37+LO1lTUNazGmxBtAULPRZFNedc4A2bSN/AFn4E5Mv+A09NwVf/b7s2JrAKpt4UF39h481jXpYQo/2XnJvxF98sFEyXstCAu/WS1dkGxeqwW1qNm6xCo/wLM1tajTgj9DpgVfr9LqfeAKnIE7vjfCuASn4NbQbTRKjqAxrwUeYuvZcfD4gV7d2tIHM8Zp5UyCqI8+yz7XGNFynNrtmZICtHlk63HS75BJmzyL4AhcgTOxagKX4NQY7TRakqgRQb1XbNl5YL7Y4hwS2JU+ZIKJywv5YdfeI/wFYPh8s900rU/pigPQ1rFtpklDv1yefJXBuAFH4AoAd+AQXBqrrUbNEjZ0wCuzN+/cv0ScEiIAZOHcqVr5BB9++h0CHPmzt4s3DQ8ILjEGMMw/mHzcVNHOkAGyaDPngxsRJAPOwB04NGZbjZ4mbnC/rpNCtu9dIkYClD1f9uUc5LPP9304VMJOmchN3KFBJ+par3exV/7LrI0dG6oSNaHtkKGgAzJwAU7Ajej54AzcGbu9hZInEIJs2rZ3vvAJUCt306oF0s5WXrh45QY/ZhZ4tfVICvBoU4ydvjY0jLVRAG2HDPkBHIALUT8YHIGrwlB+oRmAmA42btkTLFYHXh6uFLJ6IXVu3yLf97FhkJatCpF+H9txAjVy8S92ym/s6s/bJoA2o+35AbKDA6/nhbTADTgy9rBfJAYgHENm3R3FPoG9nQ19u2AmvT9lVL6FEr5c+jOcIZWDZWFOE7tOp6ZuLYuN8v3dW9IE1iaL51XV0Va0OS9AVsgM2e2fp3UDJ+DGmA5fkRuAWCLu3nfEXb5jiATUm3/+ghrUraXxPdgNmzX3ax52JoxgfLep1MGrR5Erv7NPD3r75amS8tFGtDWvfXjICFnlSbexwwdOjLXUK1YGIDaLmNDuW3/7c4NIioSaeZtWLeQ9Q1PKdMS9T521iMcR8oaz9fLrnUfRIN/ReYaQGRP4zqHNRtNr7UbxtgBoG9qItuYEZJo5eRSXUdQHhOzgoLlfA3djbPJoA4OdBioFThHbt/JfX9PTVVoWYC/8i2/X0NZdB3IFmqIts6eN4VFFAmevXqSVJxZTUrr2haj0OQ3E/v7olpPI1ys7vAvRPPMWrsjV87G279u9I015e7haUSgc6R48enKIIQ92NI2cxd4AgK+Xr7PyqOH8K3OKuiOySODajQhasmwtr46ds50YQt+b9Ia0sZT0MJmW7v6GriSdNKoBNGLO3ui271AFWztpvf7p4h9y5VAGZ7i1O3HsUFT0lv4OLx/BHDjPHx8clG5MXkuMAQgsXxXStpGvz1oRYygQdj2cVvy0mc+v8uDJ1i81oUVzp6oVWtp/7C/adPEHSstKMqgBIJvX4MajqI1v9tlEQmISTZvzhdrVLvgnCHVn8zn5eHuofQZi+BDGZYhInhfSAAR+Wr9jUkBT37ki5Fw+NSD0PGTbXoq7o6o6iuQIi+ZNo2ZNsi9oJKek0S9/bKBj8bspy+ypXgZgYWZB7Wt2p8CAQWRrbS1XJk2dvYji76qmHadqVXg4F0K2c9b/Q+g2ondfG9JrcWHyWGINQDavzm7WuN70nHHvaPPJ0EvM6TrEQ6oRSDF8cC8+z8qnkNvx92jDnyEUmniAnuUwhIIMAIp/yb0T9fHrT46Vq6gN4fBP1mzYwSN4ENbdq1s78vern4sn3JvApQ3mr8wrCv5KvAEIrF63Y1w9H685TRr6OJub544oRuXsv4+fo8joOH5hsl2rpmr/5+79RNpxeDcdi9tP6RaJ+RpAxfKVKMC5M3X160ZVKqn3ZETy4ApcDVcnahnQiGfmyskNVgC4qIm7ekqva5kMIA9898PGhm4u1Rc2rO/djv3UuHMkfARN19bhsP0TeoaOXfubPGtWY8O6Kkp3W+gmioy6Q809W5J/gyYaTyzz+1wAyRlwPx9XtJXc0jUZgI5YuWZLoIuT42TmJzT1dHcpXxRtQEIm5ORBWhZdM3OYDMCAYCuExhXsbMdWc3Ro6+7m5OXm4mSlTdyBLsDogQycSMKIPHxIxaZLNi6TARQivl6+zsHO1roHSqij8jmKX6OWLsqpoqImiirmrKeDK9oos4JKGyi2gHz7SJOPTOlIvIzcu9qmX33hDMCEFxemuoEmAzDBZAAmmAzABJMBmGAyABNMBmBCqcL/BRgANeLhXYl7HA0AAAAASUVORK5CYII="
+      },
+      "level": "very high",
+      "access": {
+        "score": 84,
+        "level": "very high",
+        "raw": 185,
+        "parts": [
+          {
+            "category": "sites",
+            "severity": "critical",
+            "points": 45,
+            "share": 20
+          },
+          {
+            "category": "permissions",
+            "severity": "high",
+            "points": 92,
+            "share": 42
+          },
+          {
+            "category": "combinations",
+            "severity": "high",
+            "points": 40,
+            "share": 18
+          },
+          {
+            "category": "content-scripts",
+            "severity": "medium",
+            "points": 8,
+            "share": 4
+          }
+        ]
+      },
+      "code": {
+        "score": 43,
+        "level": "moderate",
+        "raw": 56,
+        "parts": [
+          {
+            "category": "behaviour",
+            "severity": "high",
+            "points": 40,
+            "share": 31
+          },
+          {
+            "category": "network",
+            "severity": "medium",
+            "points": 14,
+            "share": 11
+          },
+          {
+            "category": "remote-code",
+            "severity": "low",
+            "points": 2,
+            "share": 1
+          }
+        ]
+      },
+      "decision": null,
+      "signature": {
+        "status": "store",
+        "signedBy": "Chrome Web Store",
+        "summary": "Signatures verified. Published through Chrome Web Store and unchanged since."
+      },
+      "source": {
+        "name": "omghfjlpggmjjaagoclmmobgdodcjboh.crx",
+        "kind": "crx",
+        "size": 4849449,
+        "sha256": "8603e8052e7764afc0130b420d6b831a53465f924a93095ba2d44aa1a19f4122"
+      },
+      "listing": {
+        "store": "chrome",
+        "url": "https://chromewebstore.google.com/detail/omghfjlpggmjjaagoclmmobgdodcjboh",
+        "name": "Browsec VPN - Free VPN for Chrome",
+        "publisher": null,
+        "users": "8,000,000",
+        "rating": "4.5",
+        "updated": null
+      },
+      "capabilities": [
+        "Read and change the pages you visit, on every site",
+        "Send the browser's traffic through a server the extension chooses",
+        "Answer HTTP and proxy sign-in prompts",
+        "Erase history, cookies, cache and saved passwords",
+        "Block or redirect requests, and change headers on sites it can reach, using rules",
+        "Run code inside pages on the sites it can reach",
+        "Watch network requests for the sites it can reach"
+      ],
+      "findings": [
+        {
+          "id": "sites-all",
+          "axis": "access",
+          "category": "sites",
+          "severity": "critical",
+          "points": 45,
+          "title": "Can reach every site you visit",
+          "detail": "This is standing access. The extension can read and change pages, and send requests with your sign-in cookies, on any matching site without asking again. A hijacked update would inherit it.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 34,
+              "column": 25,
+              "offset": 5780,
+              "length": 10,
+              "excerpt": "\"host_permissions\": [\"<all_urls>\"],"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:proxy",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "high",
+          "points": 20,
+          "title": "Can send the browser's traffic through a server the extension chooses",
+          "detail": "Send the browser's traffic through a server the extension chooses.",
+          "api": "proxy",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 14,
+              "column": 19,
+              "offset": 383,
+              "length": 7,
+              "excerpt": "\"permissions\": [\"proxy\", \"storage\", \"webRequest\", \"alarms\", \"background\", \"browsingData\", \"declarativeNetRequest\", \"scripting\", \"webRequestAuthProvider\"],"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:webRequestAuthProvider",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "high",
+          "points": 20,
+          "title": "Can answer HTTP and proxy sign-in prompts",
+          "detail": "Answer HTTP and proxy sign-in prompts.",
+          "api": "webRequestAuthProvider",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 14,
+              "column": 131,
+              "offset": 495,
+              "length": 24,
+              "excerpt": "…, \"declarativeNetRequest\", \"scripting\", \"webRequestAuthProvider\"],"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "combo-webrequest",
+          "axis": "access",
+          "category": "combinations",
+          "severity": "high",
+          "points": 20,
+          "title": "Can watch web traffic on every site",
+          "detail": "webRequest plus every site exposes the addresses, headers and submitted form data of nearly all browsing.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 14,
+              "column": 39,
+              "offset": 403,
+              "length": 12,
+              "excerpt": "\"permissions\": [\"proxy\", \"storage\", \"webRequest\", \"alarms\", \"background\", \"browsingData\", \"declarativeNetRequest\", \"scripting\", \"webRequestAuthProvider\"],"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "combo-scripting",
+          "axis": "access",
+          "category": "combinations",
+          "severity": "high",
+          "points": 20,
+          "title": "Can run code in any page on demand",
+          "detail": "The extension can inject scripts into any open page at any time, not only the scripts listed in its manifest.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 14,
+              "column": 118,
+              "offset": 482,
+              "length": 11,
+              "excerpt": "…browsingData\", \"declarativeNetRequest\", \"scripting\", \"webRequestAuthProvider\"],"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "manage-extensions",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "high",
+          "points": 20,
+          "title": "Can switch off or remove other extensions",
+          "detail": "Malicious extensions use this to disable security tools.",
+          "api": null,
+          "attack": null,
+          "count": 2,
+          "evidence": [
+            {
+              "path": "pages/unblock_proxy/unblock_proxy.js",
+              "line": 78,
+              "column": 2366,
+              "offset": 7555,
+              "length": 95,
+              "excerpt": "…st{id:n}of e)await new Promise(((e,s)=>{t.management.setEnabled(n,!1,(()=>{const n=t.runtime.lastError;n?s(new Error(n.message)):e()}))}))}await x(),this.mode=\"success\"}}))}extensi…"
+            },
+            {
+              "path": "pages/diagnostics/diagnostics.js",
+              "line": 1,
+              "column": 1521,
+              "offset": 1520,
+              "length": 31,
+              "excerpt": "…Promise.all(e.map((e=>new Promise((s=>{t.management.setEnabled(e,!1,s)}))))),new Promise((e=>{t.management.getAll(e)}))):[]};(Object.getOwnPropertyDescriptor(y,\"name\")||{}).writab…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:management",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "high",
+          "points": 10,
+          "title": "Can list, disable or remove other extensions, if you agree later",
+          "detail": "List, disable or remove other extensions, including security tools. The browser asks before granting it.",
+          "api": "management",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 29,
+              "column": 28,
+              "offset": 5624,
+              "length": 12,
+              "excerpt": "\"optional_permissions\": [\"management\", \"privacy\", \"tabs\"],"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:browsingData",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can erase history, cookies, cache and saved passwords",
+          "detail": "Erase history, cookies, cache and saved passwords.",
+          "api": "browsingData",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 14,
+              "column": 77,
+              "offset": 441,
+              "length": 14,
+              "excerpt": "…, \"webRequest\", \"alarms\", \"background\", \"browsingData\", \"declarativeNetRequest\", \"scripting\", \"webRequestAuthProvider\"],"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:declarativeNetRequest",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can block or redirect requests, and change headers on sites it can reach",
+          "detail": "Block or redirect requests, and change headers on sites it can reach, using rules.",
+          "api": "declarativeNetRequest",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 14,
+              "column": 93,
+              "offset": 457,
+              "length": 23,
+              "excerpt": "…\"alarms\", \"background\", \"browsingData\", \"declarativeNetRequest\", \"scripting\", \"webRequestAuthProvider\"],"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:scripting",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can run code inside pages on the sites it can reach",
+          "detail": "Run code inside pages on the sites it can reach.",
+          "api": "scripting",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 14,
+              "column": 118,
+              "offset": 482,
+              "length": 11,
+              "excerpt": "…browsingData\", \"declarativeNetRequest\", \"scripting\", \"webRequestAuthProvider\"],"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:webRequest",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can watch network requests",
+          "detail": "Watch network requests for the sites it can reach.",
+          "api": "webRequest",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 14,
+              "column": 39,
+              "offset": 403,
+              "length": 12,
+              "excerpt": "\"permissions\": [\"proxy\", \"storage\", \"webRequest\", \"alarms\", \"background\", \"browsingData\", \"declarativeNetRequest\", \"scripting\", \"webRequestAuthProvider\"],"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "content-all",
+          "axis": "access",
+          "category": "content-scripts",
+          "severity": "medium",
+          "points": 8,
+          "title": "Runs its own code on every page",
+          "detail": "Content scripts load automatically on each matching page and can read what is shown and typed there.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 15,
+              "column": 3,
+              "offset": 524,
+              "length": 17,
+              "excerpt": "\"content_scripts\": [{"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "proxy-set",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "medium",
+          "points": 8,
+          "title": "Changes the browser's proxy",
+          "detail": "Traffic can be sent through a server chosen by the extension. Check which server and when.",
+          "api": null,
+          "attack": null,
+          "count": 4,
+          "evidence": [
+            {
+              "path": "common.js",
+              "line": 19,
+              "column": 9824,
+              "offset": 114638,
+              "length": 86,
+              "excerpt": "…smartSettings:_,pacTextString:b}),await c().proxy.settings.set({scope:\"regular\",value:{mode:\"pac_script\",pacScript:{data:y}}}),(0,a.A)(\"setActualPac/chrome: PAC script updated\"),d.…"
+            },
+            {
+              "path": "common.js",
+              "line": 19,
+              "column": 13135,
+              "offset": 117949,
+              "length": 600,
+              "excerpt": "…des(\"background\");(0,w.isFirefox)()&&L&&c().proxy.onRequest.addListener((async e=>{const{fromCache:t,requestId:r,timeStamp:n,url:o}=e;if(D){const{lowLevelPac:e}=await m.A.getStateA…"
+            },
+            {
+              "path": "background.js",
+              "line": 2,
+              "column": 67706,
+              "offset": 67773,
+              "length": 109,
+              "excerpt": "…ed\",smartSettings,pacTextString}),await code_default().proxy.settings.set({scope:\"regular\",value:{mode:\"pac_script\",pacScript:{data:pacScriptText}}}),(0,log.A)(\"setActualPac/chrome…"
+            },
+            {
+              "path": "background.js",
+              "line": 2,
+              "column": 71525,
+              "offset": 71592,
+              "length": 600,
+              "excerpt": "…d\");if((0,utils.isFirefox)()&&bgRequest)code_default().proxy.onRequest.addListener((async details=>{const{fromCache,requestId,timeStamp,url}=details;if(firstStart){const{lowLevelPa…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "network-paste",
+          "axis": "code",
+          "category": "network",
+          "severity": "medium",
+          "points": 8,
+          "title": "Refers to a paste or raw file host",
+          "detail": "Content on these hosts can change at any time and is sometimes used to deliver settings or code. Found: gist.githubusercontent.com.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "promoPageExecutor.js",
+              "line": 1,
+              "column": 695,
+              "offset": 694,
+              "length": 81,
+              "excerpt": "https://gist.githubusercontent.com/brwinfo/0d4c6d2ebbe6fd716a43f0ac9d37ce22/raw"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:privacy",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 4,
+          "title": "Can change browser privacy settings, if you agree later",
+          "detail": "Change browser privacy settings, such as Safe Browsing and password saving. The browser asks before granting it.",
+          "api": "privacy",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 29,
+              "column": 42,
+              "offset": 5638,
+              "length": 9,
+              "excerpt": "…\"optional_permissions\": [\"management\", \"privacy\", \"tabs\"],"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:tabs",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 4,
+          "title": "Can see the address and title of every open tab, if you agree later",
+          "detail": "See the address and title of every open tab. The browser asks before granting it.",
+          "api": "tabs",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 29,
+              "column": 53,
+              "offset": 5649,
+              "length": 6,
+              "excerpt": "…permissions\": [\"management\", \"privacy\", \"tabs\"],"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:background",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "low",
+          "points": 2,
+          "title": "Can keep the browser running in the background after its windows close",
+          "detail": "Keep the browser running in the background after its windows close.",
+          "api": "background",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 14,
+              "column": 63,
+              "offset": 427,
+              "length": 12,
+              "excerpt": "…xy\", \"storage\", \"webRequest\", \"alarms\", \"background\", \"browsingData\", \"declarativeNetRequest\", \"scripting\", \"webRequestAuthProvider\"],"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "look-alike",
+          "axis": "code",
+          "category": "network",
+          "severity": "low",
+          "points": 2,
+          "title": "Outside address that resembles the extension's own name",
+          "detail": "Attackers register names like the developer's to blend in. Check that these belong to the developer: browsec-pay.com, browsec.biz, browsecrus.com and browsecrus.net.",
+          "api": null,
+          "attack": null,
+          "count": 4,
+          "evidence": [
+            {
+              "path": "common.js",
+              "line": null,
+              "column": null,
+              "offset": null,
+              "length": null,
+              "excerpt": "https://browsec-pay.com/api/v1/test"
+            },
+            {
+              "path": "common.js",
+              "line": null,
+              "column": null,
+              "offset": null,
+              "length": null,
+              "excerpt": "https://browsec.biz/api/v1/test"
+            },
+            {
+              "path": "common.js",
+              "line": null,
+              "column": null,
+              "offset": null,
+              "length": null,
+              "excerpt": "https://browsecrus.com/api/v1/test"
+            },
+            {
+              "path": "common.js",
+              "line": null,
+              "column": null,
+              "offset": null,
+              "length": null,
+              "excerpt": "https://browsecrus.net/api/v1/test"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "html-sink",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Writes HTML built at run time",
+          "detail": "If page or server content reaches innerHTML unfiltered, it can lead to script injection. Common in ordinary code, so treat this as a pointer for manual review.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "common.js",
+              "line": 176,
+              "column": 2750,
+              "offset": 260624,
+              "length": 13,
+              "excerpt": "…st r=l.createElement(\"template\");return r.innerHTML=e,r}}function O(e,t,r=e,n){var o,s,i,a;if(t===S)return t;let u=void 0!==n?null===(o=r._$Co)||void 0===o?void 0:o[n]:r._$Cl;const…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "message-no-origin",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Accepts window messages without an obvious origin check",
+          "detail": "Any page or frame can post a message. The handler doesn't appear to check who sent it.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "browsecSiteContentScript.js",
+              "line": 1,
+              "column": 51753,
+              "offset": 51752,
+              "length": 502,
+              "excerpt": "…defined\"!=typeof browser?browser:chrome;self.addEventListener(\"message\",(event=>{const{isTrusted,data}=event;if(!isTrusted){if(!isProd)console.warn(\"browsecSiteContentScript: event…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "eval",
+          "axis": "code",
+          "category": "remote-code",
+          "severity": "low",
+          "points": 2,
+          "title": "Runs text as code",
+          "detail": "eval or the Function constructor turns a string into running code. If that string can come from a server or a page, so can the behaviour. This extension's policy blocks it on its own pages, so these are probably unused library fallbacks.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "background.js",
+              "line": 2,
+              "column": 374243,
+              "offset": 374310,
+              "length": 48,
+              "excerpt": "…\";var result=attempt((function(){return Function(importsKeys,sourceURL+\"return \"+source).apply(undefined,importsValues)}));if(result.source=source,isError(result))throw result;retu…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "request-headers",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Reads or changes request headers",
+          "detail": "Headers can carry sign-in tokens.",
+          "api": null,
+          "attack": null,
+          "count": 5,
+          "evidence": [
+            {
+              "path": "background.js",
+              "line": 2,
+              "column": 497547,
+              "offset": 497614,
+              "length": 600,
+              "excerpt": "…quire__(3025);if((0,utils.isChromium)())code_default().webRequest.onBeforeSendHeaders.addListener((async({url,requestId,timeStamp})=>{if(!url)return;if(!0!==await storage.A.get(\"Di…"
+            },
+            {
+              "path": "background.js",
+              "line": 2,
+              "column": 1667501,
+              "offset": 1667568,
+              "length": 554,
+              "excerpt": "…atchPatterns.length)await store.A.ready,code_default().webRequest.onBeforeSendHeaders.addListener((({requestHeaders,url})=>{const excludedPath=isSiteHeaderExcludedUrl(url),headers=…"
+            },
+            {
+              "path": "background.js",
+              "line": 2,
+              "column": 1671550,
+              "offset": 1671617,
+              "length": 600,
+              "excerpt": "…me.getManifest().version,sentDomains=[];code_default().webRequest.onHeadersReceived.addListener((async details=>{var _details$responseHead;const domain=(()=>{try{return new URL(det…"
+            },
+            {
+              "path": "background.js",
+              "line": 2,
+              "column": 1685252,
+              "offset": 1685319,
+              "length": 389,
+              "excerpt": "…rowsec.com available: set\",data:\"no\"})};code_default().webRequest.onBeforeSendHeaders.addListener((async details=>{const{requestId,url}=details,{lowLevelPac}=await store.A.getState…"
+            },
+            {
+              "path": "background.js",
+              "line": 2,
+              "column": 1718311,
+              "offset": 1718378,
+              "length": 475,
+              "excerpt": "…ils.requestId})}),6e4,{trailing:!1});if(code_default().webRequest.onBeforeSendHeaders.addListener((async details=>{if(isBrowsecRequest(details))(details=>{const{requestId}=details;…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "dynamic-rules",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Changes network rules while running",
+          "detail": "Rules added at run time are not visible in the package. They can block, redirect or change requests.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "background.js",
+              "line": 2,
+              "column": 1694201,
+              "offset": 1694268,
+              "length": 94,
+              "excerpt": "…nedRules)!==rulesSignature(rules))await chrome.declarativeNetRequest.updateDynamicRules({removeRuleIds:OWNED_RULE_IDS,addRules:rules})};let declarativeNetRequest_queue=Promise.reso…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "key-listener",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Listens for key presses",
+          "detail": "Most often used for keyboard shortcuts. It matters more in a script that runs on every page.",
+          "api": null,
+          "attack": null,
+          "count": 3,
+          "evidence": [
+            {
+              "path": "popup/popup.js",
+              "line": 559,
+              "column": 1300,
+              "offset": 23509,
+              "length": 57,
+              "excerpt": "…ectedCallback(),this.charsBuffer=new ea,document.addEventListener(\"keydown\",this.keydownListener)}stateChanged(a){const{user:o,pingInProcess:m}=a,e=ra(a);this.pingInProcess=m,this.…"
+            },
+            {
+              "path": "popup/popup.js",
+              "line": 1204,
+              "column": 2017,
+              "offset": 58980,
+              "length": 154,
+              "excerpt": "…\"value-changed\",{detail:{value:m}}))})),e.addEventListener(\"keypress\",(a=>{let{code:o,which:m}=a;\"Enter\"!==o&&13!==m||(a.preventDefault(),this.dispatchEvent(new CustomEvent(\"save\")…"
+            },
+            {
+              "path": "popup/popup.js",
+              "line": 2732,
+              "column": 2286,
+              "offset": 1207145,
+              "length": 57,
+              "excerpt": "…this.shadowRoot;this.charsBuffer=new ea,document.addEventListener(\"keydown\",this.keydownListener),await this.forceRenderAndGenerateNamesList();const o=a.querySelector(\"div.List\");i…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "password-field",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Looks for password fields",
+          "detail": "Expected in a password manager. Worth a close look in anything else.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "popup/popup.js",
+              "line": 818,
+              "column": 1257,
+              "offset": 33818,
+              "length": 41,
+              "excerpt": "…'input[type=\"text\"][name=\"email\"]'),i=e('input[type=\"password\"][name=\"password\"]');if(!t||!i)throw new Error(\"No input elements in main-login\");this.elements={mail:t,password:i},F(…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "network-insecure",
+          "axis": "code",
+          "category": "network",
+          "severity": "low",
+          "points": 2,
+          "title": "Has unencrypted web addresses",
+          "detail": "Anything loaded over http:// can be read or changed in transit. Some may be plain links. Found: www.root-servers.org.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "background.js",
+              "line": 2,
+              "column": 481418,
+              "offset": 481485,
+              "length": 30,
+              "excerpt": "http://www.root-servers.org/"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "network-analytics",
+          "axis": "code",
+          "category": "network",
+          "severity": "low",
+          "points": 2,
+          "title": "Includes analytics or error reporting",
+          "detail": "Usage data is likely sent to a third party. Found: www.google-analytics.com.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "common.js",
+              "line": 19,
+              "column": 5040,
+              "offset": 109854,
+              "length": 59,
+              "excerpt": "https://www.google-analytics.com/mp/collect?measurement_id="
+            }
+          ],
+          "links": []
+        }
+      ],
+      "permissions": [
+        {
+          "name": "management",
+          "severity": "high",
+          "summary": "List, disable or remove other extensions, including security tools.",
+          "optional": true,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "proxy",
+          "severity": "high",
+          "summary": "Send the browser's traffic through a server the extension chooses.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "webRequestAuthProvider",
+          "severity": "high",
+          "summary": "Answer HTTP and proxy sign-in prompts.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "browsingData",
+          "severity": "medium",
+          "summary": "Erase history, cookies, cache and saved passwords.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "declarativeNetRequest",
+          "severity": "medium",
+          "summary": "Block or redirect requests, and change headers on sites it can reach, using rules.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "privacy",
+          "severity": "medium",
+          "summary": "Change browser privacy settings, such as Safe Browsing and password saving.",
+          "optional": true,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "scripting",
+          "severity": "medium",
+          "summary": "Run code inside pages on the sites it can reach.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "tabs",
+          "severity": "medium",
+          "summary": "See the address and title of every open tab.",
+          "optional": true,
+          "known": true,
+          "referenced": null
+        },
+        {
+          "name": "webRequest",
+          "severity": "medium",
+          "summary": "Watch network requests for the sites it can reach.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "background",
+          "severity": "low",
+          "summary": "Keep the browser running in the background after its windows close.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        },
+        {
+          "name": "alarms",
+          "severity": "info",
+          "summary": "Run code on a timer.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "storage",
+          "severity": "info",
+          "summary": "Save its own settings.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        }
+      ],
+      "hosts": [
+        {
+          "pattern": "<all_urls>",
+          "scope": "all",
+          "host": "every site",
+          "sensitive": null,
+          "from": "host permission"
+        },
+        {
+          "pattern": "https://*/*",
+          "scope": "all",
+          "host": "every site",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "https://browsec.com/*",
+          "scope": "site",
+          "host": "browsec.com",
+          "sensitive": null,
+          "from": "content script"
+        }
+      ],
+      "contentScripts": [
+        {
+          "matches": [
+            "https://*/*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "browsecSiteContentScript.js"
+          ],
+          "css": [],
+          "runAt": "document_start",
+          "allFrames": false,
+          "world": "ISOLATED",
+          "scope": "all"
+        },
+        {
+          "matches": [
+            "https://browsec.com/*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "orderStatusButton.js"
+          ],
+          "css": [],
+          "runAt": "document_start",
+          "allFrames": false,
+          "world": "ISOLATED",
+          "scope": "site"
+        }
+      ],
+      "csp": [
+        {
+          "scope": "extension pages",
+          "declared": true,
+          "raw": "default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://*.google.com https://*.gstatic.com chrome:; font-src 'self'; media-src 'self'; frame-src 'self'; object-src 'none'; connect-src 'self' https: http://detectportal.firefox.com http://*/api/test http://connectivitycheck.android.com http://example.com http://*.webstat.me http://*.webstat.me/*  http://www.root-servers.org http://prmsrvs.com http://*.prmsrvs.com http://trafcfy.com http://*.trafcfy.com http://prmdom.com http://*.prmdom.com http://frmdom.com http://*.frmdom.com http://static-fn.com http://*.static-fn.com http://fn-cdn.com http://*.fn-cdn.com http://bd-assets.com http://*.bd-assets.com http://cdnflow.net http://*.cdnflow.net http://promptmesh.net http://*.promptmesh.net http://contentnode.net http://*.contentnode.net http://swiftcdn.org http://*.swiftcdn.org http://rapidwebserve.com http://*.rapidwebserve.com http://datafrenzy.org http://*.datafrenzy.org http://fastcache.xyz http://*.fastcache.xyz http://quickedgecdn.com http://*.quickedgecdn.com http://cacheflow.cloud http://*.cacheflow.cloud http://cacheflow.live http://*.cacheflow.live http://cacheflow.pro http://*.cacheflow.pro http://cachequick.info http://*.cachequick.info http://cachequick.live http://*.cachequick.live http://cachequick.pro http://*.cachequick.pro http://cachequick.xyz http://*.cachequick.xyz http://cdnaccelerate.site http://*.cdnaccelerate.site http://cdnaccelerate.space http://*.cdnaccelerate.space http://cdnaccelerate.xyz http://*.cdnaccelerate.xyz http://cdnexpress.art http://*.cdnexpress.art http://cdnexpress.live http://*.cdnexpress.live http://cdnnetwork.fun http://*.cdnnetwork.fun http://cdnnetwork.live http://*.cdnnetwork.live http://cdnnetwork.xyz http://*.cdnnetwork.xyz http://contentboost.click http://*.contentboost.click http://contentboost.website http://*.contentboost.website http://contentrush.fun http://*.contentrush.fun http://contentrush.space http://*.contentrush.space http://datadispatch.xyz http://*.datadispatch.xyz http://datadistribute.cloud http://*.datadistribute.cloud http://datadistribute.live http://*.datadistribute.live http://edgeaccelerator.space http://*.edgeaccelerator.space http://edgeaccelerator.website http://*.edgeaccelerator.website http://edgecache.fun http://*.edgecache.fun http://edgecache.live http://*.edgecache.live http://edgecache.online http://*.edgecache.online http://edgecache.xyz http://*.edgecache.xyz http://fastcontent.live http://*.fastcontent.live http://fastcontent.store http://*.fastcontent.store http://fastcontent.xyz http://*.fastcontent.xyz http://fastfetch.fun http://*.fastfetch.fun http://fastfetch.info http://*.fastfetch.info http://fastfetch.live http://*.fastfetch.live http://fastfetch.xyz http://*.fastfetch.xyz http://quickcache.click http://*.quickcache.click http://quickcache.space http://*.quickcache.space http://quickcache.website http://*.quickcache.website http://rapidcdn.click http://*.rapidcdn.click http://speedstream.click http://*.speedstream.click http://speedstream.info http://*.speedstream.info http://speedstream.live http://*.speedstream.live http://speedycdn.fun http://*.speedycdn.fun http://speedycdn.space http://*.speedycdn.space http://streamlined.delivery http://*.streamlined.delivery http://streamlineddata.space http://*.streamlineddata.space http://datadistribute.xyz http://*.datadistribute.xyz http://edgeaccelerator.xyz http://*.edgeaccelerator.xyz http://rapidcdn.xyz http://*.rapidcdn.xyz http://speedycdn.xyz http://*.speedycdn.xyz http://streamlineddata.pro http://*.streamlineddata.pro http://speedcdn.me http://*.speedcdn.me http://cdnflow.xyz http://*.cdnflow.xyz http://cdnboost.xyz http://*.cdnboost.xyz http://tiktokcdn.org http://*.tiktokcdn.org http://fastcdn.club http://*.fastcdn.club http://cdnboost.me http://*.cdnboost.me http://edgecdn.org http://*.edgecdn.org http://speedcdn.pro http://*.speedcdn.pro http://cdnboost.org http://*.cdnboost.org http://cdnbridge.org http://*.cdnbridge.org http://cdnrocket.org http://*.cdnrocket.org http://datafrenzy.org http://*.datafrenzy.org http://cdncloudhost.com http://*.cdncloudhost.com http://cdnflare.org http://*.cdnflare.org http://cdnaccelerate.com http://*.cdnaccelerate.com http://swiftcdn.org http://*.swiftcdn.org http://cdnexpress.org http://*.cdnexpress.org http://cdnstreamer.com http://*.cdnstreamer.com http://cdnflow.net http://*.cdnflow.net http://cdnzone.net http://*.cdnzone.net http://speedserve.org http://*.speedserve.org http://staticrush.com http://*.staticrush.com http://contentnode.net http://*.contentnode.net http://bd-assets.com http://*.bd-assets.com http://fastcache.xyz http://*.fastcache.xyz",
+          "directives": [
+            {
+              "name": "default-src",
+              "values": [
+                "'none'"
+              ]
+            },
+            {
+              "name": "script-src",
+              "values": [
+                "'self'"
+              ]
+            },
+            {
+              "name": "style-src",
+              "values": [
+                "'self'",
+                "'unsafe-inline'"
+              ]
+            },
+            {
+              "name": "img-src",
+              "values": [
+                "'self'",
+                "data:",
+                "https://*.google.com",
+                "https://*.gstatic.com",
+                "chrome:"
+              ]
+            },
+            {
+              "name": "font-src",
+              "values": [
+                "'self'"
+              ]
+            },
+            {
+              "name": "media-src",
+              "values": [
+                "'self'"
+              ]
+            },
+            {
+              "name": "frame-src",
+              "values": [
+                "'self'"
+              ]
+            },
+            {
+              "name": "object-src",
+              "values": [
+                "'none'"
+              ]
+            },
+            {
+              "name": "connect-src",
+              "values": [
+                "'self'",
+                "https:",
+                "http://detectportal.firefox.com",
+                "http://*/api/test",
+                "http://connectivitycheck.android.com",
+                "http://example.com",
+                "http://*.webstat.me",
+                "http://*.webstat.me/*",
+                "http://www.root-servers.org",
+                "http://prmsrvs.com",
+                "http://*.prmsrvs.com",
+                "http://trafcfy.com",
+                "http://*.trafcfy.com",
+                "http://prmdom.com",
+                "http://*.prmdom.com",
+                "http://frmdom.com",
+                "http://*.frmdom.com",
+                "http://static-fn.com",
+                "http://*.static-fn.com",
+                "http://fn-cdn.com",
+                "http://*.fn-cdn.com",
+                "http://bd-assets.com",
+                "http://*.bd-assets.com",
+                "http://cdnflow.net",
+                "http://*.cdnflow.net",
+                "http://promptmesh.net",
+                "http://*.promptmesh.net",
+                "http://contentnode.net",
+                "http://*.contentnode.net",
+                "http://swiftcdn.org",
+                "http://*.swiftcdn.org",
+                "http://rapidwebserve.com",
+                "http://*.rapidwebserve.com",
+                "http://datafrenzy.org",
+                "http://*.datafrenzy.org",
+                "http://fastcache.xyz",
+                "http://*.fastcache.xyz",
+                "http://quickedgecdn.com",
+                "http://*.quickedgecdn.com",
+                "http://cacheflow.cloud",
+                "http://*.cacheflow.cloud",
+                "http://cacheflow.live",
+                "http://*.cacheflow.live",
+                "http://cacheflow.pro",
+                "http://*.cacheflow.pro",
+                "http://cachequick.info",
+                "http://*.cachequick.info",
+                "http://cachequick.live",
+                "http://*.cachequick.live",
+                "http://cachequick.pro",
+                "http://*.cachequick.pro",
+                "http://cachequick.xyz",
+                "http://*.cachequick.xyz",
+                "http://cdnaccelerate.site",
+                "http://*.cdnaccelerate.site",
+                "http://cdnaccelerate.space",
+                "http://*.cdnaccelerate.space",
+                "http://cdnaccelerate.xyz",
+                "http://*.cdnaccelerate.xyz",
+                "http://cdnexpress.art",
+                "http://*.cdnexpress.art",
+                "http://cdnexpress.live",
+                "http://*.cdnexpress.live",
+                "http://cdnnetwork.fun",
+                "http://*.cdnnetwork.fun",
+                "http://cdnnetwork.live",
+                "http://*.cdnnetwork.live",
+                "http://cdnnetwork.xyz",
+                "http://*.cdnnetwork.xyz",
+                "http://contentboost.click",
+                "http://*.contentboost.click",
+                "http://contentboost.website",
+                "http://*.contentboost.website",
+                "http://contentrush.fun",
+                "http://*.contentrush.fun",
+                "http://contentrush.space",
+                "http://*.contentrush.space",
+                "http://datadispatch.xyz",
+                "http://*.datadispatch.xyz",
+                "http://datadistribute.cloud",
+                "http://*.datadistribute.cloud",
+                "http://datadistribute.live",
+                "http://*.datadistribute.live",
+                "http://edgeaccelerator.space",
+                "http://*.edgeaccelerator.space",
+                "http://edgeaccelerator.website",
+                "http://*.edgeaccelerator.website",
+                "http://edgecache.fun",
+                "http://*.edgecache.fun",
+                "http://edgecache.live",
+                "http://*.edgecache.live",
+                "http://edgecache.online",
+                "http://*.edgecache.online",
+                "http://edgecache.xyz",
+                "http://*.edgecache.xyz",
+                "http://fastcontent.live",
+                "http://*.fastcontent.live",
+                "http://fastcontent.store",
+                "http://*.fastcontent.store",
+                "http://fastcontent.xyz",
+                "http://*.fastcontent.xyz",
+                "http://fastfetch.fun",
+                "http://*.fastfetch.fun",
+                "http://fastfetch.info",
+                "http://*.fastfetch.info",
+                "http://fastfetch.live",
+                "http://*.fastfetch.live",
+                "http://fastfetch.xyz",
+                "http://*.fastfetch.xyz",
+                "http://quickcache.click",
+                "http://*.quickcache.click",
+                "http://quickcache.space",
+                "http://*.quickcache.space",
+                "http://quickcache.website",
+                "http://*.quickcache.website",
+                "http://rapidcdn.click",
+                "http://*.rapidcdn.click",
+                "http://speedstream.click",
+                "http://*.speedstream.click",
+                "http://speedstream.info",
+                "http://*.speedstream.info",
+                "http://speedstream.live",
+                "http://*.speedstream.live",
+                "http://speedycdn.fun",
+                "http://*.speedycdn.fun",
+                "http://speedycdn.space",
+                "http://*.speedycdn.space",
+                "http://streamlined.delivery",
+                "http://*.streamlined.delivery",
+                "http://streamlineddata.space",
+                "http://*.streamlineddata.space",
+                "http://datadistribute.xyz",
+                "http://*.datadistribute.xyz",
+                "http://edgeaccelerator.xyz",
+                "http://*.edgeaccelerator.xyz",
+                "http://rapidcdn.xyz",
+                "http://*.rapidcdn.xyz",
+                "http://speedycdn.xyz",
+                "http://*.speedycdn.xyz",
+                "http://streamlineddata.pro",
+                "http://*.streamlineddata.pro",
+                "http://speedcdn.me",
+                "http://*.speedcdn.me",
+                "http://cdnflow.xyz",
+                "http://*.cdnflow.xyz",
+                "http://cdnboost.xyz",
+                "http://*.cdnboost.xyz",
+                "http://tiktokcdn.org",
+                "http://*.tiktokcdn.org",
+                "http://fastcdn.club",
+                "http://*.fastcdn.club",
+                "http://cdnboost.me",
+                "http://*.cdnboost.me",
+                "http://edgecdn.org",
+                "http://*.edgecdn.org",
+                "http://speedcdn.pro",
+                "http://*.speedcdn.pro",
+                "http://cdnboost.org",
+                "http://*.cdnboost.org",
+                "http://cdnbridge.org",
+                "http://*.cdnbridge.org",
+                "http://cdnrocket.org",
+                "http://*.cdnrocket.org",
+                "http://datafrenzy.org",
+                "http://*.datafrenzy.org",
+                "http://cdncloudhost.com",
+                "http://*.cdncloudhost.com",
+                "http://cdnflare.org",
+                "http://*.cdnflare.org",
+                "http://cdnaccelerate.com",
+                "http://*.cdnaccelerate.com",
+                "http://swiftcdn.org",
+                "http://*.swiftcdn.org",
+                "http://cdnexpress.org",
+                "http://*.cdnexpress.org",
+                "http://cdnstreamer.com",
+                "http://*.cdnstreamer.com",
+                "http://cdnflow.net",
+                "http://*.cdnflow.net",
+                "http://cdnzone.net",
+                "http://*.cdnzone.net",
+                "http://speedserve.org",
+                "http://*.speedserve.org",
+                "http://staticrush.com",
+                "http://*.staticrush.com",
+                "http://contentnode.net",
+                "http://*.contentnode.net",
+                "http://bd-assets.com",
+                "http://*.bd-assets.com",
+                "http://fastcache.xyz",
+                "http://*.fastcache.xyz"
+              ]
+            }
+          ]
+        }
+      ],
+      "endpoints": [
+        {
+          "host": "browsec.com",
+          "called": true,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://browsec.com/",
+            "https://browsec.com/api/v1",
+            "https://browsec.com/api/v1/test"
+          ],
+          "files": [
+            "promoPageExecutor.js",
+            "orderStatusButton.js",
+            "notification.js"
+          ]
+        },
+        {
+          "host": "a1.bmtr.org",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://a1.bmtr.org/api/v1/test"
+          ],
+          "files": [
+            "common.js",
+            "background.js"
+          ]
+        },
+        {
+          "host": "a2.bmtr.org",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://a2.bmtr.org/api/v1/test"
+          ],
+          "files": [
+            "common.js",
+            "background.js"
+          ]
+        },
+        {
+          "host": "a20.browpay.org",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://a20.browpay.org/api/v1/test"
+          ],
+          "files": [
+            "common.js",
+            "background.js"
+          ]
+        },
+        {
+          "host": "a3.bmtr.org",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://a3.bmtr.org/api/v1/test"
+          ],
+          "files": [
+            "common.js",
+            "background.js"
+          ]
+        },
+        {
+          "host": "a4.bropay.org",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://a4.bropay.org/api/v1/test"
+          ],
+          "files": [
+            "common.js",
+            "background.js"
+          ]
+        },
+        {
+          "host": "a6.bropay.org",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://a6.bropay.org/api/v1/test"
+          ],
+          "files": [
+            "common.js",
+            "background.js"
+          ]
+        },
+        {
+          "host": "addons.mozilla.org",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://addons.mozilla.org/en-US/firefox/addon/browsec/privacy",
+            "https://addons.mozilla.org/en-US/firefox/addon/browsec/",
+            "https://addons.mozilla.org/ru/firefox/addon/browsec/"
+          ],
+          "files": [
+            "common.js",
+            "background.js",
+            "popup/popup.js"
+          ]
+        },
+        {
+          "host": "addons.opera.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://addons.opera.com/en/extensions/details/browsec/",
+            "https://addons.opera.com/ru/extensions/details/browsec/"
+          ],
+          "files": [
+            "popup/popup.js"
+          ]
+        },
+        {
+          "host": "ai.staticstream.org",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://ai.staticstream.org/api/v1/test"
+          ],
+          "files": [
+            "common.js",
+            "background.js"
+          ]
+        },
+        {
+          "host": "api.seeip.org",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://api.seeip.org/geoip"
+          ],
+          "files": [
+            "background.js"
+          ]
+        },
+        {
+          "host": "bro-ru.net",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://bro-ru.net/api/v1/test"
+          ],
+          "files": [
+            "common.js",
+            "background.js"
+          ]
+        },
+        {
+          "host": "browsec-pay.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://browsec-pay.com/api/v1/test"
+          ],
+          "files": [
+            "common.js",
+            "background.js"
+          ]
+        },
+        {
+          "host": "browsec-uninstall.s3.eu-central-1.amazonaws.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://browsec-uninstall.s3.eu-central-1.amazonaws.com/test/main.html",
+            "https://browsec-uninstall.s3.eu-central-1.amazonaws.com/main.html"
+          ],
+          "files": [
+            "background.js"
+          ]
+        },
+        {
+          "host": "browsec.biz",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://browsec.biz/api/v1/test"
+          ],
+          "files": [
+            "common.js",
+            "background.js"
+          ]
+        },
+        {
+          "host": "browsecrus.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://browsecrus.com/api/v1/test"
+          ],
+          "files": [
+            "common.js",
+            "background.js"
+          ]
+        },
+        {
+          "host": "browsecrus.net",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://browsecrus.net/api/v1/test"
+          ],
+          "files": [
+            "common.js",
+            "background.js"
+          ]
+        },
+        {
+          "host": "chromewebstore.google.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://chromewebstore.google.com/detail/",
+            "https://chromewebstore.google.com/detail/browsec-vpn-free-vpn-for/omghfjlpggmjjaagoclmmobgdodcjboh/reviews"
+          ],
+          "files": [
+            "background.js",
+            "popup/popup.js"
+          ]
+        },
+        {
+          "host": "css.staticstream.org",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://css.staticstream.org/api/v1/test"
+          ],
+          "files": [
+            "common.js",
+            "background.js"
+          ]
+        },
+        {
+          "host": "d1-a.bmtr.org",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://d1-a.bmtr.org/api/v1/test"
+          ],
+          "files": [
+            "common.js",
+            "background.js"
+          ]
+        },
+        {
+          "host": "d14.bmtr.org",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://d14.bmtr.org/api/v1/test"
+          ],
+          "files": [
+            "common.js",
+            "background.js"
+          ]
+        },
+        {
+          "host": "d2s035gz3ngj10.cloudfront.net",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://d2s035gz3ngj10.cloudfront.net/"
+          ],
+          "files": [
+            "promoPageExecutor.js",
+            "orderStatusButton.js",
+            "notification.js"
+          ]
+        },
+        {
+          "host": "d3.bmtr.org",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://d3.bmtr.org/api/v1/test"
+          ],
+          "files": [
+            "common.js",
+            "background.js"
+          ]
+        },
+        {
+          "host": "d4.bmtr.org",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://d4.bmtr.org/api/v1/test"
+          ],
+          "files": [
+            "common.js",
+            "background.js"
+          ]
+        },
+        {
+          "host": "d6.bmtr.org",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://d6.bmtr.org/api/v1/test"
+          ],
+          "files": [
+            "common.js",
+            "background.js"
+          ]
+        },
+        {
+          "host": "data-a3.brmtr.org",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://data-a3.brmtr.org/api/test"
+          ],
+          "files": [
+            "common.js",
+            "background.js"
+          ]
+        },
+        {
+          "host": "data-d4.bmtr.org",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://data-d4.bmtr.org/api/test"
+          ],
+          "files": [
+            "common.js",
+            "background.js"
+          ]
+        },
+        {
+          "host": "data-i2.brmtr.org",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://data-i2.brmtr.org/api/test"
+          ],
+          "files": [
+            "common.js",
+            "background.js"
+          ]
+        },
+        {
+          "host": "data-ls.brmtr.org",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://data-ls.brmtr.org/api/test"
+          ],
+          "files": [
+            "common.js",
+            "background.js"
+          ]
+        },
+        {
+          "host": "data-pt2.brmtr.org",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://data-pt2.brmtr.org/api/test"
+          ],
+          "files": [
+            "common.js",
+            "background.js"
+          ]
+        },
+        {
+          "host": "detectportal.firefox.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://detectportal.firefox.com/success.txt"
+          ],
+          "files": [
+            "background.js"
+          ]
+        },
+        {
+          "host": "docs.staticstream.org",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://docs.staticstream.org/api/v1/test"
+          ],
+          "files": [
+            "common.js",
+            "background.js"
+          ]
+        },
+        {
+          "host": "e5.bmtr.org",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://e5.bmtr.org/api/",
+            "https://e5.bmtr.org/api/v1/test"
+          ],
+          "files": [
+            "promoPageExecutor.js",
+            "orderStatusButton.js",
+            "notification.js"
+          ]
+        },
+        {
+          "host": "e6.bmtr.org",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://e6.bmtr.org/api/"
+          ],
+          "files": [
+            "promoPageExecutor.js",
+            "orderStatusButton.js",
+            "notification.js"
+          ]
+        },
+        {
+          "host": "firebaseremoteconfig.googleapis.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://firebaseremoteconfig.googleapis.com/$discovery/rest?version=v1"
+          ],
+          "files": [
+            "common.js",
+            "background.js"
+          ]
+        },
+        {
+          "host": "g2.bmtr.org",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://g2.bmtr.org/ef7f684e524d01137b84313a60e1ed01/raw/",
+            "https://g2.bmtr.org/b4f02650d4c91a27f64d0c75679b9f1d/raw"
+          ],
+          "files": [
+            "promoPageExecutor.js",
+            "orderStatusButton.js",
+            "notification.js"
+          ]
+        },
+        {
+          "host": "gist.githubusercontent.com",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "paste"
+          ],
+          "urls": [
+            "https://gist.githubusercontent.com/brwinfo/0d4c6d2ebbe6fd716a43f0ac9d37ce22/raw",
+            "https://gist.githubusercontent.com/brwinfo/ef7f684e524d01137b84313a60e1ed01/raw/",
+            "https://gist.githubusercontent.com/brwinfo/b4f02650d4c91a27f64d0c75679b9f1d/raw"
+          ],
+          "files": [
+            "promoPageExecutor.js",
+            "orderStatusButton.js",
+            "notification.js"
+          ]
+        },
+        {
+          "host": "i1-a.bmtr.org",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://i1-a.bmtr.org/api/v1/test"
+          ],
+          "files": [
+            "common.js",
+            "background.js"
+          ]
+        },
+        {
+          "host": "i3.bmtr.org",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://i3.bmtr.org/api/v1/test"
+          ],
+          "files": [
+            "common.js",
+            "background.js"
+          ]
+        },
+        {
+          "host": "i4.bmtr.org",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://i4.bmtr.org/api/v1/test"
+          ],
+          "files": [
+            "common.js",
+            "background.js"
+          ]
+        },
+        {
+          "host": "images.staticstream.org",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://images.staticstream.org/api/v1/test"
+          ],
+          "files": [
+            "common.js",
+            "background.js"
+          ]
+        },
+        {
+          "host": "ipinfo.io",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://ipinfo.io/json"
+          ],
+          "files": [
+            "background.js"
+          ]
+        },
+        {
+          "host": "ipwho.is",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://ipwho.is/?fields=ip"
+          ],
+          "files": [
+            "background.js"
+          ]
+        },
+        {
+          "host": "ls1.bmtr.org",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://ls1.bmtr.org/api/v1/test"
+          ],
+          "files": [
+            "common.js",
+            "background.js"
+          ]
+        },
+        {
+          "host": "microsoftedge.microsoft.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://microsoftedge.microsoft.com/addons/detail/browsec-vpn-%D0%B1%D0%B5%D1%81%D0%BF%D0%BB%D0%B0%D1%82%D0%BD%D1%8B%D0%B9-/fjnehcbecaggobjholekjijaaekbnlgj"
+          ],
+          "files": [
+            "popup/popup.js"
+          ]
+        },
+        {
+          "host": "ml.staticstream.org",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://ml.staticstream.org/api/v1/test"
+          ],
+          "files": [
+            "common.js",
+            "background.js"
+          ]
+        },
+        {
+          "host": "prm.staticstream.org",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://prm.staticstream.org/bf2025/extension/images/star.svg"
+          ],
+          "files": [
+            "common.js",
+            "background.js"
+          ]
+        },
+        {
+          "host": "publicsuffix.org",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://publicsuffix.org/list/public_suffix_list.dat"
+          ],
+          "files": [
+            "background.js"
+          ]
+        },
+        {
+          "host": "sn.staticstream.org",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://sn.staticstream.org/api/v1/test"
+          ],
+          "files": [
+            "common.js",
+            "background.js"
+          ]
+        },
+        {
+          "host": "speed.cloudflare.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://speed.cloudflare.com/__down?bytes=20000"
+          ],
+          "files": [
+            "common.js",
+            "background.js"
+          ]
+        },
+        {
+          "host": "storage.googleapis.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://storage.googleapis.com/brwsc-desktop/test.txt"
+          ],
+          "files": [
+            "common.js",
+            "background.js"
+          ]
+        },
+        {
+          "host": "t.me",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://t.me/favicon.ico",
+            "https://t.me/+c_VcDz5cb5I4OTgx",
+            "https://t.me/+iI40KV59jUFjNGE5",
+            "https://t.me/BrowsecVPNofficial/34",
+            "https://t.me/BrowsecVPNru/53"
+          ],
+          "files": [
+            "background.js",
+            "popup/popup.js",
+            "pages/congratulations/congratulations.js"
+          ]
+        },
+        {
+          "host": "t3.gstatic.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE"
+          ],
+          "files": [
+            "popup/popup.js"
+          ]
+        },
+        {
+          "host": "tb2.browpay.org",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://tb2.browpay.org/api/v1/test"
+          ],
+          "files": [
+            "common.js",
+            "background.js"
+          ]
+        },
+        {
+          "host": "telegram.org",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://telegram.org/css/telegram.css"
+          ],
+          "files": [
+            "background.js"
+          ]
+        },
+        {
+          "host": "web.telegram.org",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://web.telegram.org/a/favicon.ico"
+          ],
+          "files": [
+            "background.js"
+          ]
+        },
+        {
+          "host": "www.google-analytics.com",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "analytics"
+          ],
+          "urls": [
+            "https://www.google-analytics.com/mp/collect?measurement_id=",
+            "https://www.google-analytics.com/g/collect"
+          ],
+          "files": [
+            "common.js",
+            "background.js"
+          ]
+        },
+        {
+          "host": "www.iana.org",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.iana.org/favicon.ico"
+          ],
+          "files": [
+            "background.js"
+          ]
+        },
+        {
+          "host": "www.mozilla.org",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.mozilla.org/favicon.ico"
+          ],
+          "files": [
+            "background.js"
+          ]
+        },
+        {
+          "host": "www.ripe.net",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.ripe.net/favicon.ico"
+          ],
+          "files": [
+            "background.js"
+          ]
+        },
+        {
+          "host": "www.root-servers.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "insecure"
+          ],
+          "urls": [
+            "http://www.root-servers.org/"
+          ],
+          "files": [
+            "background.js"
+          ]
+        },
+        {
+          "host": "creativecommons.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "http://creativecommons.org/ns"
+          ],
+          "files": [
+            "images/flags/vu.svg",
+            "images/flags/vi.svg",
+            "images/flags/tv.svg"
+          ]
+        },
+        {
+          "host": "example.com",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "http://example.com/",
+            "https://example.com/"
+          ],
+          "files": [
+            "background.js"
+          ]
+        },
+        {
+          "host": "npms.io",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "https://npms.io/search?q=ponyfill"
+          ],
+          "files": [
+            "lodash.js",
+            "common.js",
+            "background.js"
+          ]
+        },
+        {
+          "host": "purl.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "http://purl.org/dc/elements/1.1/",
+            "http://purl.org/dc/dcmitype/StillImage"
+          ],
+          "files": [
+            "images/flags/vu.svg",
+            "images/flags/vi.svg",
+            "images/flags/tv.svg"
+          ]
+        },
+        {
+          "host": "redux.js.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "https://redux.js.org/Errors?code="
+          ],
+          "files": [
+            "common.js",
+            "background.js"
+          ]
+        },
+        {
+          "host": "sodipodi.sourceforge.net",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+          ],
+          "files": [
+            "images/flags/rs.svg",
+            "images/flags/li.svg"
+          ]
+        },
+        {
+          "host": "www.inkscape.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "http://www.inkscape.org/namespaces/inkscape"
+          ],
+          "files": [
+            "images/flags/rs.svg"
+          ]
+        },
+        {
+          "host": "www.w3.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "http://www.w3.org/1999/xhtml",
+            "http://www.w3.org/2000/svg",
+            "http://www.w3.org/1999/xlink",
+            "http://www.w3.org/1999/02/22-rdf-syntax-ns"
+          ],
+          "files": [
+            "popup/popup.html",
+            "images/tip_arrow.svg",
+            "images/premium-waves.svg"
+          ]
+        }
+      ],
+      "libraries": [
+        {
+          "name": "lodash",
+          "version": "4.18.1",
+          "path": "lodash.js",
+          "detectedBy": "file content",
+          "vulnerabilities": []
+        }
+      ],
+      "files": [
+        {
+          "path": "_locales/cs/messages.json",
+          "size": 43822,
+          "sha256": "948b795085e65babaeadf59aaed017ec98d5fb6e7f151347dcb179d8662faada"
+        },
+        {
+          "path": "_locales/da/messages.json",
+          "size": 43063,
+          "sha256": "20b3aface6bb7c240e8e1bb9c2faa7d1e3a6c85cd991f065116fffb3723cf2d7"
+        },
+        {
+          "path": "_locales/el/messages.json",
+          "size": 54973,
+          "sha256": "3e1c88d0d54879df03f40d819b45b42582440032d12427d733cceb926c9b6da7"
+        },
+        {
+          "path": "_locales/en_GB/messages.json",
+          "size": 45990,
+          "sha256": "16dae5987090e27d38cc384bd688af510494c99fad6ac278eaafa71c9f743f29"
+        },
+        {
+          "path": "_locales/en/messages.json",
+          "size": 55246,
+          "sha256": "9675ba9eb7e6c0092a4e48ebf29cabfa2558a1157fab7ce4fd95efcf50fd057f"
+        },
+        {
+          "path": "_locales/hu/messages.json",
+          "size": 45189,
+          "sha256": "219a93b94e37fe37a89202aada449e8af165210e44e8bd01c2272a44d3f3d2a2"
+        },
+        {
+          "path": "_locales/ro/messages.json",
+          "size": 44079,
+          "sha256": "0b6b15cfae4b870fb65cc84871ee4847d0f63665de13b4d5b8a5e33c5f63595c"
+        },
+        {
+          "path": "_locales/ru/messages.json",
+          "size": 64121,
+          "sha256": "1f6d5368d7a49f5e8490f57104c783f435f0aa346ac5878467698f3694538e6e"
+        },
+        {
+          "path": "_locales/th/messages.json",
+          "size": 60540,
+          "sha256": "576499f46d52fba4b71ea19a4d7c02cf990f2ca1330062c8c62f4d012727ec63"
+        },
+        {
+          "path": "_locales/uk/messages.json",
+          "size": 63737,
+          "sha256": "2c3effe9ec6afb85a98a813062f142e871bb78730b232bb6b222f96cd2047be6"
+        },
+        {
+          "path": "_metadata/verified_contents.json",
+          "size": 72497,
+          "sha256": "bbe0e8a526d39fbd13b106a1d8ca48cd68d85a925071d4754d43397a20a6131f"
+        },
+        {
+          "path": "background.js",
+          "size": 1776235,
+          "sha256": "20b2aeab8c70bacf4f839d65d2612d1e2a4505f4799ef763d042972458925cda"
+        },
+        {
+          "path": "background.js.LICENSE.txt",
+          "size": 525,
+          "sha256": "f48a9f3d19715b3126eeac92b77cc73e8116585c7b476e8d1451fb614e33c2b1"
+        },
+        {
+          "path": "browsecSiteContentScript.js",
+          "size": 52263,
+          "sha256": "118d83c5cc160ad418a51b22d7354678fdf859ca532fce2d4d7b703bc917a9d9"
+        },
+        {
+          "path": "common.js",
+          "size": 321177,
+          "sha256": "dcb6e61e9ba60abd9676f143c646361b9dda9d20ffe9dd4f3c646e33ca61aa0c"
+        },
+        {
+          "path": "fonts/GEIST-LICENSE.txt",
+          "size": 4384,
+          "sha256": "934b987e215a2bc463d7b1a99456c1d83e9505f5ef6d8b0dd439181fb2414b1b"
+        },
+        {
+          "path": "fonts/geist-medium.woff2",
+          "size": 34716,
+          "sha256": "40073e90816315c92e4f4381bd50b6fdc950b22b0dd010a4179046cf588d4f12"
+        },
+        {
+          "path": "fonts/inter-400-cyrillic.woff2",
+          "size": 18748,
+          "sha256": "71d5ee93cc1e9f1d520a3a8b66456de18c7879d8df09d57fcd2eaff75fef0075"
+        },
+        {
+          "path": "fonts/inter-400-latin.woff2",
+          "size": 48256,
+          "sha256": "3100e775e8616cd2611beecfa23a4263d7037586789b43f035236a2e6fbd4c62"
+        },
+        {
+          "path": "fonts/inter-500-cyrillic.woff2",
+          "size": 18748,
+          "sha256": "71d5ee93cc1e9f1d520a3a8b66456de18c7879d8df09d57fcd2eaff75fef0075"
+        },
+        {
+          "path": "fonts/inter-500-latin.woff2",
+          "size": 48256,
+          "sha256": "3100e775e8616cd2611beecfa23a4263d7037586789b43f035236a2e6fbd4c62"
+        },
+        {
+          "path": "fonts/inter-600-cyrillic.woff2",
+          "size": 18748,
+          "sha256": "71d5ee93cc1e9f1d520a3a8b66456de18c7879d8df09d57fcd2eaff75fef0075"
+        },
+        {
+          "path": "fonts/inter-600-latin.woff2",
+          "size": 48256,
+          "sha256": "3100e775e8616cd2611beecfa23a4263d7037586789b43f035236a2e6fbd4c62"
+        },
+        {
+          "path": "fonts/inter-700-cyrillic.woff2",
+          "size": 18748,
+          "sha256": "71d5ee93cc1e9f1d520a3a8b66456de18c7879d8df09d57fcd2eaff75fef0075"
+        },
+        {
+          "path": "fonts/inter-700-latin.woff2",
+          "size": 48256,
+          "sha256": "3100e775e8616cd2611beecfa23a4263d7037586789b43f035236a2e6fbd4c62"
+        },
+        {
+          "path": "fonts/opensans-bold.woff2",
+          "size": 63592,
+          "sha256": "5317589c8b5ad362dc0a07b627a39ae02075e74c626456a28bb57c821ace8f12"
+        },
+        {
+          "path": "fonts/opensans-extrabold.woff2",
+          "size": 63492,
+          "sha256": "2a7b866804a5ac2f41188a36e794d6391be125efb0787dfd270a4f3bb25b8338"
+        },
+        {
+          "path": "fonts/opensans-italic.woff2",
+          "size": 75776,
+          "sha256": "6e0a38333ffb8879e0d782840716e2662f62d3fa20760191dc4ed398472c080d"
+        },
+        {
+          "path": "fonts/opensans-light.woff2",
+          "size": 59712,
+          "sha256": "db45aec1c520ebca5a2609c3f3f4eaf53e30aaa67dec5e7cc29d8c09f1d843e1"
+        },
+        {
+          "path": "fonts/opensans-regular.woff2",
+          "size": 62976,
+          "sha256": "6618d372171ea8d167bfd4591821f81d42c97111552f34292b92d0986c73e93c"
+        },
+        {
+          "path": "fonts/opensans-semibold.woff2",
+          "size": 63664,
+          "sha256": "13f9127e7304f68e9f322fac0361f13daac8b1f858333b2cae6fdce4dd352d85"
+        },
+        {
+          "path": "images/browsec-mark.svg",
+          "size": 2783,
+          "sha256": "04b22a21f439aabb7e99d0b220e11402385419978c2d3429a0d8a5400a12a733"
+        },
+        {
+          "path": "images/congratulations/telegram-logo.svg",
+          "size": 1261,
+          "sha256": "cd0835e4110a587e3a3f8b34439924024dca46f5ee7b39c153910d49ab70de7b"
+        },
+        {
+          "path": "images/empty.png",
+          "size": 110,
+          "sha256": "6f064b11007507ecebb88b25c6b21a41e51189b079c5a30342c8dc8950019c0c"
+        },
+        {
+          "path": "images/fixit-paywall.png",
+          "size": 71187,
+          "sha256": "667f3214f34a3ce48acc484dda4bf8c0039875c96a534c7bee553cfd24f97156"
+        },
+        {
+          "path": "images/flags/ad.svg",
+          "size": 64698,
+          "sha256": "7cd569c0ab7513071e9cebe94582aca2c83b27b1bfca1b35a8cabe8430e26e70"
+        },
+        {
+          "path": "images/flags/ae.svg",
+          "size": 319,
+          "sha256": "1841f4ec310e2a44719f1b053866a209b6cf739e436ed42722bfd08ede3e25c4"
+        },
+        {
+          "path": "images/flags/af.svg",
+          "size": 401,
+          "sha256": "2782d29eaf82c4c13bb8f2ab43c6066cbc4f7a91bd101b1e5a0e07f1a8249197"
+        },
+        {
+          "path": "images/flags/ag.svg",
+          "size": 578,
+          "sha256": "a6c867b8ad588a2f489c4e113dbc450d0d363504c8aaf96ac0ab7faba20dc72e"
+        },
+        {
+          "path": "images/flags/ai.svg",
+          "size": 5307,
+          "sha256": "44a64dabc8cf0127a331330328f8f34e4ff1977438d5ab06b5796bcae86dd85f"
+        },
+        {
+          "path": "images/flags/al.svg",
+          "size": 8790,
+          "sha256": "fca90bad337123e561f642ee63fde6011adb65d17de32516f42f869f7f627d78"
+        },
+        {
+          "path": "images/flags/am.svg",
+          "size": 235,
+          "sha256": "6ad6758206174054feae0db1c5776391082e25c2178da54991980ea87ea64402"
+        },
+        {
+          "path": "images/flags/an.svg",
+          "size": 472,
+          "sha256": "9dc77cbac23e6334e106cf673af7941d7217efb4611ab962a1797d9f4cdd59ea"
+        },
+        {
+          "path": "images/flags/ao.svg",
+          "size": 2227,
+          "sha256": "c1b3fb116d39434b4426bae3b90c2162ff5aa257a585eaf8535ae8412776dc33"
+        },
+        {
+          "path": "images/flags/aq.svg",
+          "size": 6833,
+          "sha256": "58d57fd54b89288266415e40459dab30a6b0cd8c4f034dcde128cfbe5cfa9cae"
+        },
+        {
+          "path": "images/flags/ar.svg",
+          "size": 5060,
+          "sha256": "19e333d4adecc9e33c97464b6acf886d316fbddf333d8fcc8b667dca94b58b42"
+        },
+        {
+          "path": "images/flags/as.svg",
+          "size": 609,
+          "sha256": "43a3e932b03357e6fea4bf8a1a8d61bdb8be845cf6dea626f0c00c263c1137bd"
+        },
+        {
+          "path": "images/flags/at.svg",
+          "size": 212,
+          "sha256": "ae1e189f4f1c4df76b71b2f4e6239eaa4aba8cf1ca622c6aee1eb952883f11bd"
+        },
+        {
+          "path": "images/flags/au.svg",
+          "size": 1865,
+          "sha256": "75d476152dbb56ead187e6f0c7c39ac5307243ce63ba3a158c1759504b2e5737"
+        },
+        {
+          "path": "images/flags/aw.svg",
+          "size": 410,
+          "sha256": "9be605962a7236f5d8c3d8df7af0285eac379186312697f56325eb664c1b3095"
+        },
+        {
+          "path": "images/flags/ax.svg",
+          "size": 385,
+          "sha256": "779ccfc7e1cafb63add7b25318c9fe7d9ef18feda5ec9576692190cf5d08bd2b"
+        },
+        {
+          "path": "images/flags/az.svg",
+          "size": 565,
+          "sha256": "5e511cbeac3d83f937d81ed257f3d167fa2e6a1844eb71590bb87a618613d08e"
+        },
+        {
+          "path": "images/flags/ba.svg",
+          "size": 649,
+          "sha256": "1bdde2871f7fe3ba073d2ae0d5c735525d84ed6423a521686cfdd39a444a7666"
+        },
+        {
+          "path": "images/flags/bb.svg",
+          "size": 985,
+          "sha256": "6a8c5fbcfd2fc827dc2563d94ca2526609c854a8ae83ca4d8e66e5b933a300d7"
+        },
+        {
+          "path": "images/flags/bd.svg",
+          "size": 205,
+          "sha256": "f3e777a8b560594f72f815e6b7697413fc56072f979e2bd61002e9acf04e3b3b"
+        },
+        {
+          "path": "images/flags/be.svg",
+          "size": 252,
+          "sha256": "dfad1ee4cdc60da715c022d5fab15bc06ce38651a1848aeda61d067e52bf9e84"
+        },
+        {
+          "path": "images/flags/bf.svg",
+          "size": 658,
+          "sha256": "477e1e1dc2ef13ad00bbd8b80c5a57c171c0a18d6b374d9f557e3303741729fe"
+        },
+        {
+          "path": "images/flags/bg.svg",
+          "size": 295,
+          "sha256": "7b334f6612710c6f47215f14c79fd5afe764180210d84874f61283fa4b8ce51f"
+        },
+        {
+          "path": "images/flags/bh.svg",
+          "size": 284,
+          "sha256": "d5121cf02fd3e58cdb6a1e808b6667825604f275bfd34ec7f519b8bd749f2ca1"
+        },
+        {
+          "path": "images/flags/bi.svg",
+          "size": 954,
+          "sha256": "e89673c8165ba10ce1a8d1888b87c54bc85d349c9ffb9244a56a5860bbbe07c5"
+        },
+        {
+          "path": "images/flags/bj.svg",
+          "size": 267,
+          "sha256": "8049ef4e7ddd2e0930e4cfd4234b2d74a92cfb9420f5dc0ae7f20e1dfe8bfce5"
+        },
+        {
+          "path": "images/flags/bl.svg",
+          "size": 249,
+          "sha256": "241dac7da9d2782f58c2ffdc05090ac486b49cde149c879675d189dee66aedf6"
+        },
+        {
+          "path": "images/flags/bm.svg",
+          "size": 41478,
+          "sha256": "739173c55eb8e83dc82b4770fbd192e740e89cac2f17869b264a79c73c7f3d5c"
+        },
+        {
+          "path": "images/flags/bn.svg",
+          "size": 25046,
+          "sha256": "3b617a8aa60611557e2a1fb04d57b9ced50219ca8d3ffcbe7003ac2e72098ede"
+        },
+        {
+          "path": "images/flags/bo.svg",
+          "size": 329963,
+          "sha256": "2c2b0a977e55a88d0af5a8aef79e2dbeb15cf63f2e4b681abee78076a7d7a0ca"
+        },
+        {
+          "path": "images/flags/bq.svg",
+          "size": 219,
+          "sha256": "494874a05c407cfb2315f6aa8fc056e62fb7d5b6d8cde0761bbbb4ad477c9fbb"
+        },
+        {
+          "path": "images/flags/br.svg",
+          "size": 6617,
+          "sha256": "c746f6e1bebb9538690831dbb570ad678918a02301809b378bba17d7baff8baa"
+        },
+        {
+          "path": "images/flags/bs.svg",
+          "size": 232,
+          "sha256": "2285baa309c2cbb00e2e35b511a6b25db19df37b946c9b01a5870dd51c3b9d2a"
+        },
+        {
+          "path": "images/flags/bt.svg",
+          "size": 48736,
+          "sha256": "9aacc2524b032c455f3a2fd4487db7145e53c30688a708db13ec81ec247c150d"
+        },
+        {
+          "path": "images/flags/bv.svg",
+          "size": 414,
+          "sha256": "5c5732d02f1c0e81e4a0d82f51c891580b98a50b18b4702da907e5c448464146"
+        },
+        {
+          "path": "images/flags/bw.svg",
+          "size": 263,
+          "sha256": "d5916ee4fb9e6ef28185f32bb55748f1f6154e3b90f09e782256e8babdcac7d1"
+        },
+        {
+          "path": "images/flags/by.svg",
+          "size": 2199,
+          "sha256": "a8aac0ba28dfbd4d07650a1b6ab0efae08fdf46c1ded7c2111811a546f1cccb2"
+        },
+        {
+          "path": "images/flags/bz.svg",
+          "size": 78819,
+          "sha256": "6476f4068836360006e059a4b27c9827d1b8a43b79be5a65055e36ac2ea991bf"
+        },
+        {
+          "path": "images/flags/ca.svg",
+          "size": 705,
+          "sha256": "c82e09587aadccd8f5bd63dc7d83fdcdc3826fc9e6b9a5fe384a3b97b0eb76d9"
+        },
+        {
+          "path": "images/flags/cd.svg",
+          "size": 498,
+          "sha256": "0d7f27ea2d1602118ccee1a87d2277474094ac0d73ec249cd3ba416cbd5dd0ff"
+        },
+        {
+          "path": "images/flags/cf.svg",
+          "size": 375,
+          "sha256": "abdf9228194b58e5b5b964a27f39a5e51031517754d587d1a894e82cdfa475e3"
+        },
+        {
+          "path": "images/flags/cg.svg",
+          "size": 415,
+          "sha256": "8c9551b979e4ec6fd02a4bf4b58d27563da0198988ac35efe84d28be8f59b076"
+        },
+        {
+          "path": "images/flags/ch.svg",
+          "size": 285,
+          "sha256": "3a6cadced2ef52b5dfebbf02a40f8501712da94aad0c04d0e6d7b97eb12a49ae"
+        },
+        {
+          "path": "images/flags/ci.svg",
+          "size": 194,
+          "sha256": "aaf7093dc7c4b1e65d6cd0a65cf20dc957971205a04985897fb3980bccb3a394"
+        },
+        {
+          "path": "images/flags/ck.svg",
+          "size": 2482,
+          "sha256": "2ac49000965ef9857819844fd0a5bcf297c1f91c176da343541483ca0966606e"
+        },
+        {
+          "path": "images/flags/cl.svg",
+          "size": 298,
+          "sha256": "4e54143784ccb842ef434cf499927e8fc7455434f27059d86a5b0feb0e26af16"
+        },
+        {
+          "path": "images/flags/cm.svg",
+          "size": 262,
+          "sha256": "5e40dead7ccf36a4d74acad2306a96a4726cb0e959ad06be7fca69e4108d0e66"
+        },
+        {
+          "path": "images/flags/cn.svg",
+          "size": 677,
+          "sha256": "281c1ae097994abebf0c1e56a84620b5b636092607f4709450f1580d38f315be"
+        },
+        {
+          "path": "images/flags/co.svg",
+          "size": 201,
+          "sha256": "833cebf72c84df1ad872a74e100de30e2997808ac14752c2f7cd84ecdadca987"
+        },
+        {
+          "path": "images/flags/cr.svg",
+          "size": 78270,
+          "sha256": "1f4db6d9c31e51bbe8873aca3a36e543d176dbc7378e3c537a80b16bccc6c570"
+        },
+        {
+          "path": "images/flags/cu.svg",
+          "size": 320,
+          "sha256": "01440f8e68fe4dcae3280b6870c5d3276087d566acac368d564ec2a6be8742d1"
+        },
+        {
+          "path": "images/flags/cv.svg",
+          "size": 964,
+          "sha256": "641e3bf318f95a5c84b9193faedf246a0ad123a4832a502a6a5f70ea623f773f"
+        },
+        {
+          "path": "images/flags/cw.svg",
+          "size": 656,
+          "sha256": "cb6b6a733d3f489036f8c67fcfddd65a816c58a0d41b6ca2fce53c209b0fc31c"
+        },
+        {
+          "path": "images/flags/cy.svg",
+          "size": 13028,
+          "sha256": "b2267f54fb2b018991523cbf8cba77b51a48c5fc8d098ffa15d13c9235667f25"
+        },
+        {
+          "path": "images/flags/cz.svg",
+          "size": 270,
+          "sha256": "5a5ccd91a977661b5df38458f3ce469099367d2e3f7171e1144d43118337a1b1"
+        },
+        {
+          "path": "images/flags/de.svg",
+          "size": 441,
+          "sha256": "b1c518b1ceb16726782e7635fa33416535b31bd089eadd3d568337d6e2089409"
+        },
+        {
+          "path": "images/flags/dj.svg",
+          "size": 590,
+          "sha256": "136ff1812505502b1481d461fd1ffceba55730c9596ca93e76d1b27d03558ae1"
+        },
+        {
+          "path": "images/flags/dk.svg",
+          "size": 273,
+          "sha256": "14a2a18d7a8df800f329516acef945ab22ffec7d7d4db3bc11b4f6565c915c6f"
+        },
+        {
+          "path": "images/flags/dm.svg",
+          "size": 11849,
+          "sha256": "d2ba74fe099965a361bf405598980052235e61e37bc078ed0b2be2a1928a1279"
+        },
+        {
+          "path": "images/flags/do.svg",
+          "size": 148584,
+          "sha256": "fc916d9ee1d4acdc8ccc30521581b22638d57d85ddb936384d1a5fa36baef26f"
+        },
+        {
+          "path": "images/flags/dz.svg",
+          "size": 260,
+          "sha256": "e49bb536ff70849bf49600e7e4392af29b74ec2ab19c00e99766d3270c9bebd6"
+        },
+        {
+          "path": "images/flags/ec.svg",
+          "size": 277767,
+          "sha256": "1c74aa1c3baab24afb3afe1b46b4cc3c300d65ea13424aadfc7e2ea0ca0d0a8b"
+        },
+        {
+          "path": "images/flags/ee.svg",
+          "size": 258,
+          "sha256": "32de9038f12ba2c2f4a813b60c3aa8e61daefc276b9eafd4f4ab35102fc85f48"
+        },
+        {
+          "path": "images/flags/eg.svg",
+          "size": 15201,
+          "sha256": "29bdc01e140e2800cec917d28759326646de9ce721d1e5f31693b0aebf649a1d"
+        },
+        {
+          "path": "images/flags/eh.svg",
+          "size": 727,
+          "sha256": "cd8a5502def0dd611679fd03155744644526ce2ac691d76dbdd08dd137e79125"
+        },
+        {
+          "path": "images/flags/es.svg",
+          "size": 59850,
+          "sha256": "e5f821235ec30ea62ba59b72c423299d90890547431d1a178f124d8528a850dc"
+        },
+        {
+          "path": "images/flags/et.svg",
+          "size": 928,
+          "sha256": "f539012a79646978b4802f7789244074a9b297da1f906801760f64791a22b4fb"
+        },
+        {
+          "path": "images/flags/eu.svg",
+          "size": 855,
+          "sha256": "a12d97766bf26e1c3b7e3f1bea7c1af9685d38db37c74ac5c876000adc29f9a1"
+        },
+        {
+          "path": "images/flags/fi.svg",
+          "size": 275,
+          "sha256": "db521e08fc1f34bfaf53e2c58ab150de42df920d2847e563641d5c6b521dc70a"
+        },
+        {
+          "path": "images/flags/fj.svg",
+          "size": 51069,
+          "sha256": "6fbfab500b5be387d364c46abea10de2ace56f3e839e0a669bd6efbbc77ca8ed"
+        },
+        {
+          "path": "images/flags/fm.svg",
+          "size": 832,
+          "sha256": "3674df3982dcde45b30a50b943aa85d337e309f81638a7fdc95a0a87e97878d5"
+        },
+        {
+          "path": "images/flags/fo.svg",
+          "size": 371,
+          "sha256": "d6ede6e407def33b3524361e36ceec6856e55998a521ba07077436c4a13e9bb5"
+        },
+        {
+          "path": "images/flags/fr.svg",
+          "size": 249,
+          "sha256": "241dac7da9d2782f58c2ffdc05090ac486b49cde149c879675d189dee66aedf6"
+        },
+        {
+          "path": "images/flags/ga.svg",
+          "size": 255,
+          "sha256": "bddff6c232004c9eed954c704d31b143313d31364facb42684fb56eed8af85c1"
+        },
+        {
+          "path": "images/flags/gb.svg",
+          "size": 644,
+          "sha256": "01fc241f6cdde37a38967f8980308cfc9a1599cf92ff3c873fcb743a9d9453bb"
+        },
+        {
+          "path": "images/flags/gd.svg",
+          "size": 1684,
+          "sha256": "ea2326a774939ce0f06c88cfb4a5f67256d396fd749fb034bf0d3a614dfab477"
+        },
+        {
+          "path": "images/flags/ge.svg",
+          "size": 958,
+          "sha256": "52eea8e7561f0493a0ef69eb98bab023df2570a3fba4b111d9c3d8b2cf25888c"
+        },
+        {
+          "path": "images/flags/gf.svg",
+          "size": 859,
+          "sha256": "44348791a4e3caff5c3aed48c03fc047bb1b905b78192ee18f3cc0cd43cb6f8c"
+        },
+        {
+          "path": "images/flags/gg.svg",
+          "size": 335,
+          "sha256": "6149ed8b9c2145e36349ff531365eea2d47b28d4a86ebde588ac03b6f43c0b37"
+        },
+        {
+          "path": "images/flags/gh.svg",
+          "size": 337,
+          "sha256": "8d4c2a8ad1fd2f1ac765c8e27ab0517988ec9e3a7ec4cfe7a323d9c6598ac381"
+        },
+        {
+          "path": "images/flags/gi.svg",
+          "size": 4970,
+          "sha256": "d6e484fe6d48b0770216b46411b972fe8e9760e028e4624a94a5e3a17db0134f"
+        },
+        {
+          "path": "images/flags/gl.svg",
+          "size": 246,
+          "sha256": "85cd44e4c9a362ae25de307f65eb8c96e93c40fbb434f15be46fc3b22f655a17"
+        },
+        {
+          "path": "images/flags/gm.svg",
+          "size": 287,
+          "sha256": "ddd5c46f644d35b47d3b8d43dbd181362cf46183b5714f0ba98f8cefb39dc1cc"
+        },
+        {
+          "path": "images/flags/gn.svg",
+          "size": 304,
+          "sha256": "3f3dbe13697c81bf481175cb13261c877e89d9d7d4f2e2f0cdb74be02b97758e"
+        },
+        {
+          "path": "images/flags/gp.svg",
+          "size": 249,
+          "sha256": "241dac7da9d2782f58c2ffdc05090ac486b49cde149c879675d189dee66aedf6"
+        },
+        {
+          "path": "images/flags/gq.svg",
+          "size": 8291,
+          "sha256": "26e9ed416faef98f7d72ff7f08cfa6be2bbb0973539f6a190de6c3bab316926d"
+        },
+        {
+          "path": "images/flags/gr.svg",
+          "size": 284,
+          "sha256": "d65b82614f0cd167a767abfda1abc1ef99e87ef48e5755f3d33e4526e3cad365"
+        },
+        {
+          "path": "images/flags/gt.svg",
+          "size": 76208,
+          "sha256": "dc193ca2547b6e75942d37de472257d00051e879d1995bf177d268f11a8f6e90"
+        },
+        {
+          "path": "images/flags/gu.svg",
+          "size": 11591,
+          "sha256": "47fe5241bd4a67e69f58edb531dc96c38e2b5314bd0745c29e7fc90fb365ee20"
+        },
+        {
+          "path": "images/flags/gw.svg",
+          "size": 715,
+          "sha256": "de9a341621a5596a4bf742b95a2fa28b9c89c255fe1ed6f0b6810d8a3e586110"
+        },
+        {
+          "path": "images/flags/gy.svg",
+          "size": 356,
+          "sha256": "1d3615d9744914ddf6cb5c948c27d17ee459425b7adcbe1ac3e237a0f67251b4"
+        },
+        {
+          "path": "images/flags/hk.svg",
+          "size": 1267,
+          "sha256": "6d8c53fba72e28ad110f0b41b710ae0276ac44a50007d6235292aa773d70fa23"
+        },
+        {
+          "path": "images/flags/hn.svg",
+          "size": 997,
+          "sha256": "1e9915f7629a107cf3a75a7f0f003514a33b6d41694ab94d8f6b359b81793b6f"
+        },
+        {
+          "path": "images/flags/hr.svg",
+          "size": 68326,
+          "sha256": "01d8f8e66e69d25595a12e5709c1bd894b4f47b7eea63b87e972920ecd8f7791"
+        },
+        {
+          "path": "images/flags/ht.svg",
+          "size": 23629,
+          "sha256": "23e6ef4a742e18c1d981c56ac565abcf889f5f57aa6f09d34b27e8eff395a2d4"
+        },
+        {
+          "path": "images/flags/hu.svg",
+          "size": 219,
+          "sha256": "84d1c1766d479739ddf98f5e717298de5bb9792c6abf5e171ffc5f352535346c"
+        },
+        {
+          "path": "images/flags/id.svg",
+          "size": 211,
+          "sha256": "5a0aa81c19c24b25ca83211013b2df99f7b40cc87b2bf3338c88ecc4b9b86ac1"
+        },
+        {
+          "path": "images/flags/ie.svg",
+          "size": 269,
+          "sha256": "549f231dcf67cea2e88f778173bc6852bd9a56775e1e7628f910e6ecf6a0200b"
+        },
+        {
+          "path": "images/flags/il.svg",
+          "size": 667,
+          "sha256": "0fe93cb5babe32b12f0b280844581fdc7630f7dec05e641a3cd51cc4ebc561a4"
+        },
+        {
+          "path": "images/flags/im.svg",
+          "size": 9934,
+          "sha256": "3dda51b1c52249c57017c298303853f9f29b3572beb55fd6641fe727f890d6aa"
+        },
+        {
+          "path": "images/flags/in.svg",
+          "size": 850,
+          "sha256": "7d64707048b121839aef9e9999487d23b524fcb025860cf4f8cfe0c22e857edd"
+        },
+        {
+          "path": "images/flags/iq.svg",
+          "size": 2197,
+          "sha256": "9e3f1b7416b6a6a0de7e4a4835c49bb956cfdd3ccd49189c9d4842ca6145d280"
+        },
+        {
+          "path": "images/flags/ir.svg",
+          "size": 1705,
+          "sha256": "24100ea1dd8bb7d0eff13a5f2c94760868bb9ac8303b1cf977def5c3fa8e138c"
+        },
+        {
+          "path": "images/flags/is.svg",
+          "size": 281,
+          "sha256": "db23adb9a317ae6037463a90684705ce9933c5aa0ce474d5f3930d07765c0f1c"
+        },
+        {
+          "path": "images/flags/it.svg",
+          "size": 273,
+          "sha256": "c939e50605c5a08df1aaf19818f74d2919a9d3c3b7aa7cd90520b8bfc9c5dddc"
+        },
+        {
+          "path": "images/flags/je.svg",
+          "size": 213845,
+          "sha256": "adfaf2e6e664bf139d97e193ac74cf09e61b7a1f7706bebf2f29527a8e11377d"
+        },
+        {
+          "path": "images/flags/jm.svg",
+          "size": 267,
+          "sha256": "0d4ee151a6f06aff9da970f9fd27804c147f4117ee265c0564d27db493d0d774"
+        },
+        {
+          "path": "images/flags/jo.svg",
+          "size": 578,
+          "sha256": "29f9d27c53520f359125e71f66a540cc00a4e5f1a83a85ccd3dbf966e3f5f51c"
+        },
+        {
+          "path": "images/flags/jp.svg",
+          "size": 207,
+          "sha256": "faf1e9b91a9f0f8f9b9a9963e4530426a7e754d60ca24bbd7a6668abba02d8af"
+        },
+        {
+          "path": "images/flags/ke.svg",
+          "size": 1284,
+          "sha256": "4de47a005cf0c4609f85a8e8297d8df9162b65361c8d41db4669b97c5e0f572e"
+        },
+        {
+          "path": "images/flags/kg.svg",
+          "size": 19945,
+          "sha256": "e13d652b9f6ec162a41a350d583507f623b171358f327b39e8210212ed29fc6f"
+        },
+        {
+          "path": "images/flags/kh.svg",
+          "size": 10124,
+          "sha256": "9af062addfced2255d4a686cdc8beb31be6a34d336b3b7c037b98270ea5a4727"
+        },
+        {
+          "path": "images/flags/ki.svg",
+          "size": 2876,
+          "sha256": "ac82c9a6d5e8bef25f2143e840e949fccce8c9ce32e399b169c4237586486a05"
+        },
+        {
+          "path": "images/flags/km.svg",
+          "size": 1163,
+          "sha256": "b8b661e28865c60edeea3f43c82320a2e80f97aab619e81795c7dd2984c6143f"
+        },
+        {
+          "path": "images/flags/kn.svg",
+          "size": 816,
+          "sha256": "775dacb998adba7dacde1e1cae08b444244968c363bcff9a58811a3551f9d69d"
+        },
+        {
+          "path": "images/flags/kp.svg",
+          "size": 858,
+          "sha256": "43abac5be8fca9b408e212ab66753ff9ec6afb1f5af9bc24b7958db26d4c30d7"
+        },
+        {
+          "path": "images/flags/kr.svg",
+          "size": 731,
+          "sha256": "7819689a31bc0a7e942e33139314e020242d13e5e877bfbc3308360ebd45ec3b"
+        },
+        {
+          "path": "images/flags/kw.svg",
+          "size": 313,
+          "sha256": "9c74a3d73e2a86f8d653f8d35d08110aff0b47a78d078f7b34e02d252715b3bc"
+        },
+        {
+          "path": "images/flags/ky.svg",
+          "size": 39384,
+          "sha256": "d5efe0fdc491058b3c900b9937369bc38f8d5f6ebb5d618e14203999df98346c"
+        },
+        {
+          "path": "images/flags/kz.svg",
+          "size": 11390,
+          "sha256": "1e9114e9075815d36f365cf6a8a9620dfa655d1a42a977a41d7ab9f53125670f"
+        },
+        {
+          "path": "images/flags/la.svg",
+          "size": 279,
+          "sha256": "013af6c889b25be6ca46aa7419cba6ef1ada68f967ce6a943d65af813e7fcc6e"
+        },
+        {
+          "path": "images/flags/lb.svg",
+          "size": 6015,
+          "sha256": "258ae2cec2a4ee73dc917b0862b001be8f4ad14a5dce3317bd96d02466751f27"
+        },
+        {
+          "path": "images/flags/lc.svg",
+          "size": 328,
+          "sha256": "9727fc5341c2c5e6ea88ccb7d5b3450bfa46140fd7a98903880467ba9cfa1eb7"
+        },
+        {
+          "path": "images/flags/li.svg",
+          "size": 15323,
+          "sha256": "5c46f4c3d63deaebc57d3ef24227725b6668152b5f9810df2f574289dd850a0c"
+        },
+        {
+          "path": "images/flags/lk.svg",
+          "size": 22842,
+          "sha256": "86a0eb77e970ad62dca1986c8dac5100fbff8dfdc0118f9a4982101359479e46"
+        },
+        {
+          "path": "images/flags/lr.svg",
+          "size": 727,
+          "sha256": "0eba08b5b7d4c3bb7ab7c5ae940a7bc76bb05c1f8cec3ae6b9f21ef6c31f6655"
+        },
+        {
+          "path": "images/flags/ls.svg",
+          "size": 2115,
+          "sha256": "a2aa68e132e6d0785653983d3bd804016589f469794c56b42dec0e4b9fc69c32"
+        },
+        {
+          "path": "images/flags/lt.svg",
+          "size": 262,
+          "sha256": "133b204b4ebe774b8e2dc933d44aff3e6009771d415ed93e5bc3464cc638e7e4"
+        },
+        {
+          "path": "images/flags/lu.svg",
+          "size": 272,
+          "sha256": "bfb231c6c7896b647e21a3f3fbf14f7a3c322c46e05fe40dd79d6c4ca36ba843"
+        },
+        {
+          "path": "images/flags/lv.svg",
+          "size": 194,
+          "sha256": "e57956d3a0a963efeee5e874959e1a657a2b93e0f7e792603b2e546d8bc14859"
+        },
+        {
+          "path": "images/flags/ly.svg",
+          "size": 459,
+          "sha256": "918328f42e400c07277fca086e50eea6cd0019b7119170f02e1c213ab7670ef1"
+        },
+        {
+          "path": "images/flags/ma.svg",
+          "size": 310,
+          "sha256": "f47ddf90d54313c91e8c9ff25aa3511f6c2d72ec5561bb13d1b397ece2fda80a"
+        },
+        {
+          "path": "images/flags/mc.svg",
+          "size": 204,
+          "sha256": "eea41d6f84fc93b67bb35047d68729a25e902bafe45eba0420d6b3872cd2137f"
+        },
+        {
+          "path": "images/flags/md.svg",
+          "size": 28194,
+          "sha256": "78b3b6905dad76dc903e0a30b5e5cd39a4a85e21b63ecedc586f03c045256a18"
+        },
+        {
+          "path": "images/flags/me.svg",
+          "size": 88663,
+          "sha256": "df527dd963b3fa13773da63b04c61c43b817d67de201894b0a8bc72a571bf96a"
+        },
+        {
+          "path": "images/flags/mf.svg",
+          "size": 249,
+          "sha256": "241dac7da9d2782f58c2ffdc05090ac486b49cde149c879675d189dee66aedf6"
+        },
+        {
+          "path": "images/flags/mg.svg",
+          "size": 252,
+          "sha256": "85e32153d22823a0bc4a92ca07f141fa1524bb5c7f85a7c6157eb1e558ab11df"
+        },
+        {
+          "path": "images/flags/mh.svg",
+          "size": 916,
+          "sha256": "cd89bdb17601c42b9fa799f601547a3442c120348e3885844c628c5886b0ed69"
+        },
+        {
+          "path": "images/flags/mk.svg",
+          "size": 1086,
+          "sha256": "ed202e29b8010d5414c577cb1ab75f88752b9b65b34f68ede5b50c344c22ce66"
+        },
+        {
+          "path": "images/flags/ml.svg",
+          "size": 197,
+          "sha256": "ae9516c41b4bb5385e047fc66da8e0e3e3b9360a5850c36d4b5c21950be3853c"
+        },
+        {
+          "path": "images/flags/mm.svg",
+          "size": 636,
+          "sha256": "b96625d297f111bf6f588251780f972d3f6e3b1f663831c164bd35e93a06ba2a"
+        },
+        {
+          "path": "images/flags/mn.svg",
+          "size": 2942,
+          "sha256": "a89b8ffa7b789a19f6b9ee4eac87fe438db6fda6fbe30bd732f77f0c414660e2"
+        },
+        {
+          "path": "images/flags/mo.svg",
+          "size": 2349,
+          "sha256": "877118fd7194667e644bbf6d7c142f44955616e7510bcdfc19c35dec0f7af3ee"
+        },
+        {
+          "path": "images/flags/mp.svg",
+          "size": 30441,
+          "sha256": "362e4e94c19bfd3367e5be33da632e7c6ea0f108a8e105ca410e424b606e0b37"
+        },
+        {
+          "path": "images/flags/mq.svg",
+          "size": 249,
+          "sha256": "241dac7da9d2782f58c2ffdc05090ac486b49cde149c879675d189dee66aedf6"
+        },
+        {
+          "path": "images/flags/mr.svg",
+          "size": 919,
+          "sha256": "326365ca04f7aea16ab4489afe5b440d4f214cb1b58ba27e76b161d97fc60a39"
+        },
+        {
+          "path": "images/flags/ms.svg",
+          "size": 13322,
+          "sha256": "ec588c59ce25aed8b52c779ff132c4ad3b98a518e50f56c2a015442280e3525a"
+        },
+        {
+          "path": "images/flags/mt.svg",
+          "size": 22986,
+          "sha256": "d06471d1d9233ad4a5690a2c0c2bde1639c52841b4bd15f14081cfdf57cd8f73"
+        },
+        {
+          "path": "images/flags/mu.svg",
+          "size": 305,
+          "sha256": "0667a8f79dece7f599921734fe1c63fbcb4f9ce961c0661686dea916416339fc"
+        },
+        {
+          "path": "images/flags/mv.svg",
+          "size": 314,
+          "sha256": "7068beed1f0d48dde1dec7986e987ac7b8dfdae1fc548514f422ecf177e9fa69"
+        },
+        {
+          "path": "images/flags/mw.svg",
+          "size": 1071,
+          "sha256": "b126f721b05715e05e2c214fad87b59fa6ff42f2f7507735698f455f5a4ffa21"
+        },
+        {
+          "path": "images/flags/mx.svg",
+          "size": 175208,
+          "sha256": "8f75c776060118bbd908dccef1da844a4584b38ce4e35f76ceea34a6a5f19c4e"
+        },
+        {
+          "path": "images/flags/my.svg",
+          "size": 1424,
+          "sha256": "9b4c3091c3e898bc31d0b9174c0e395234cf357ecb9b92b21992dc5b8d834f87"
+        },
+        {
+          "path": "images/flags/mz.svg",
+          "size": 4825,
+          "sha256": "0d72f693f6cda8e5d733ba1088f9b13e2a9d5d2bc9736ce71cbed7a6aef6ce44"
+        },
+        {
+          "path": "images/flags/na.svg",
+          "size": 609,
+          "sha256": "61a22656b90a478656aff02c452b2935c419b6ae22861c97df0e6070a6d31eeb"
+        },
+        {
+          "path": "images/flags/nc.svg",
+          "size": 1487,
+          "sha256": "e29e8f91203a64dd0c2920dcf28f4a7b8d2a4f3a3915e6a6276aa97479cc249b"
+        },
+        {
+          "path": "images/flags/ne.svg",
+          "size": 286,
+          "sha256": "2e32f8d601fb46ad34e3acc346b696ec71850d18ebc05502c88c2867c4536038"
+        },
+        {
+          "path": "images/flags/ng.svg",
+          "size": 197,
+          "sha256": "04367bb3b073bdb394484982a71ebe0da1a953a606856203c64ad97d722e4910"
+        },
+        {
+          "path": "images/flags/ni.svg",
+          "size": 35334,
+          "sha256": "c34dd4c8950a472663003aa350d3b4332b76c12f61dd1084487591b343feaaa0"
+        },
+        {
+          "path": "images/flags/nl.svg",
+          "size": 219,
+          "sha256": "494874a05c407cfb2315f6aa8fc056e62fb7d5b6d8cde0761bbbb4ad477c9fbb"
+        },
+        {
+          "path": "images/flags/no.svg",
+          "size": 414,
+          "sha256": "5c5732d02f1c0e81e4a0d82f51c891580b98a50b18b4702da907e5c448464146"
+        },
+        {
+          "path": "images/flags/np.svg",
+          "size": 1126,
+          "sha256": "fe29df8efd7d187c9e393e194b5f16535fd64a9887091eacf9717af068591cda"
+        },
+        {
+          "path": "images/flags/nr.svg",
+          "size": 608,
+          "sha256": "17936ff417c14c1aa19e6ce7683e8804ced9d9e3326a8a34976a898aa4449f57"
+        },
+        {
+          "path": "images/flags/nu.svg",
+          "size": 1476,
+          "sha256": "6a238e6720ba8e27cc57631e07ae8b5c167114aea65273c9dd8bc3f2c2b4a058"
+        },
+        {
+          "path": "images/flags/nz.svg",
+          "size": 2277,
+          "sha256": "85012b8f6f1d5e40f82047e8db73696a4c739d4dc10ec33489f25d4fb94e30a0"
+        },
+        {
+          "path": "images/flags/oc.svg",
+          "size": 485,
+          "sha256": "bae36b1ce14ea1ee58790c693da0ef759bb4a2594f06dd225198c7364cbe95c6"
+        },
+        {
+          "path": "images/flags/om.svg",
+          "size": 22949,
+          "sha256": "949aade5b6c8d9f9fb2c5586d5a43814609f34041e7aca235dcf11a48907f0b2"
+        },
+        {
+          "path": "images/flags/pa.svg",
+          "size": 884,
+          "sha256": "51a10a9b149143f99a4a892d2759a47f2e89ffdb536041b742c16b4af2a49dee"
+        },
+        {
+          "path": "images/flags/pe.svg",
+          "size": 372,
+          "sha256": "8ef8bbbfc057bf9f504836a52b8b1a82bd2f7d222f723b8708dfa63ae6983c33"
+        },
+        {
+          "path": "images/flags/pf.svg",
+          "size": 10652,
+          "sha256": "23554db9a9537e2fa93e64f5dabb601910e7097847d89596a3b055450dc0b955"
+        },
+        {
+          "path": "images/flags/pg.svg",
+          "size": 3482,
+          "sha256": "6ed024993969657afdda4a89633c94f98bde15fee1e192b28e187586d1204af4"
+        },
+        {
+          "path": "images/flags/ph.svg",
+          "size": 1491,
+          "sha256": "49e53713c366e21eefdc646d74e3b93027fc84730592b40e1f9e71fccc728d33"
+        },
+        {
+          "path": "images/flags/pk.svg",
+          "size": 707,
+          "sha256": "d6ace20003ef4172b2cb2f090614f06602fb139a900cd1c65c4f8cc17367bc37"
+        },
+        {
+          "path": "images/flags/pl.svg",
+          "size": 205,
+          "sha256": "21b082b98a46b432f1b2055413323fd52086bccd8d5072292d8d2375adf177df"
+        },
+        {
+          "path": "images/flags/pm.svg",
+          "size": 249,
+          "sha256": "241dac7da9d2782f58c2ffdc05090ac486b49cde149c879675d189dee66aedf6"
+        },
+        {
+          "path": "images/flags/pr.svg",
+          "size": 297,
+          "sha256": "2f603445515f585446980878bbfeeb1cc987a0457dd1cb1bc9792275a962c052"
+        },
+        {
+          "path": "images/flags/ps.svg",
+          "size": 275,
+          "sha256": "79deeb324b7df78ae1668ed9a6bef72f4d02af6b8470dd72239019357873a756"
+        },
+        {
+          "path": "images/flags/pt.svg",
+          "size": 13160,
+          "sha256": "c63cbe703a180854b5e8bb01c286a11a9a2527a397a25f07fd583651cab6a62c"
+        },
+        {
+          "path": "images/flags/pw.svg",
+          "size": 210,
+          "sha256": "a301903810467026c58382b97c544abc2c5eb3f094d114315eb8b11ca38cef41"
+        },
+        {
+          "path": "images/flags/py.svg",
+          "size": 26264,
+          "sha256": "f7cc98a377eb40c480da3eda816943f5b272fc1bcf9b512b9895c222488c9932"
+        },
+        {
+          "path": "images/flags/qa.svg",
+          "size": 417,
+          "sha256": "6dc9f430c5963080924a89b02da56cfcf52ac89481b1ca1281ba4c9889375d87"
+        },
+        {
+          "path": "images/flags/re.svg",
+          "size": 249,
+          "sha256": "241dac7da9d2782f58c2ffdc05090ac486b49cde149c879675d189dee66aedf6"
+        },
+        {
+          "path": "images/flags/ro.svg",
+          "size": 297,
+          "sha256": "57e1c4d27feec8e7a459e2dc522b9e6ec3eec996d9504733a9a17d9b4fce3026"
+        },
+        {
+          "path": "images/flags/rs.svg",
+          "size": 153385,
+          "sha256": "e342cf26017de4232b0a67c2effb5a0859ab32b066bf4e24376ddff36967db31"
+        },
+        {
+          "path": "images/flags/ru.svg",
+          "size": 265,
+          "sha256": "a522f2a2c90b45c61d0ea15898c102061eb7d72195e1ede1318734979c6c538b"
+        },
+        {
+          "path": "images/flags/rw.svg",
+          "size": 831,
+          "sha256": "cbd83bab72b537dfa1b27c24005afcbf4b199ffba6b977c34cd273e27ec517b7"
+        },
+        {
+          "path": "images/flags/sa.svg",
+          "size": 377,
+          "sha256": "1ec3051e5d337765d75dc25942b820f9c661e3410786c91f478fc105c5aa1130"
+        },
+        {
+          "path": "images/flags/sb.svg",
+          "size": 1087,
+          "sha256": "04de96240ba58620ba26f7a28a61adc022cce4fa5ab79d25455b9cbca1ff1795"
+        },
+        {
+          "path": "images/flags/sc.svg",
+          "size": 320,
+          "sha256": "a04e7698c283e54ab082eac9684492ee7b6b80df0db9eb8d839939bd392a5338"
+        },
+        {
+          "path": "images/flags/sd.svg",
+          "size": 242,
+          "sha256": "b066cf2de26236e32b43d326025bc21cc5b2371da9f4e8373d2939be1f5a6151"
+        },
+        {
+          "path": "images/flags/se.svg",
+          "size": 283,
+          "sha256": "a22699c99d6cce281d2c392ebbe80c278d3874fcdb937a8f02bf98a76efeaa77"
+        },
+        {
+          "path": "images/flags/sg.svg",
+          "size": 1002,
+          "sha256": "408641c4eb12a9589e18f70642150bea0ad00ecc85967a6711d2f0475e94698b"
+        },
+        {
+          "path": "images/flags/sh.svg",
+          "size": 699,
+          "sha256": "736fd4162882e56bc5eeab1fdd953df3daf5a177b99c8c160db81283514ba391"
+        },
+        {
+          "path": "images/flags/si.svg",
+          "size": 6394,
+          "sha256": "62a5d3cb36d05cd60c9e5a66ea8414f707474aa2585b6af00bca54fee03608d2"
+        },
+        {
+          "path": "images/flags/sj.svg",
+          "size": 414,
+          "sha256": "5c5732d02f1c0e81e4a0d82f51c891580b98a50b18b4702da907e5c448464146"
+        },
+        {
+          "path": "images/flags/sk.svg",
+          "size": 2163,
+          "sha256": "8e3e686442337883b09d75ff9df7b4295b311bf009c35f51b90124003e972e6e"
+        },
+        {
+          "path": "images/flags/sl.svg",
+          "size": 194,
+          "sha256": "21d7e0663d2b8e1d455a0e1456c63dfbb273becdacbf7c1fa0e22d915f136cf4"
+        },
+        {
+          "path": "images/flags/sm.svg",
+          "size": 143728,
+          "sha256": "8e8c24b75e4e1b7d47b2a988d38c548662a0cea84222dc861c4068c4d18495a7"
+        },
+        {
+          "path": "images/flags/sn.svg",
+          "size": 727,
+          "sha256": "d09b9dbab719238ea7181dc87d6f48860780414eb202695d42d31ba2ee13327f"
+        },
+        {
+          "path": "images/flags/so.svg",
+          "size": 612,
+          "sha256": "8cae3fd0b5e63f437323c93c7f7c72533cad80a89772367a0f4663da84035441"
+        },
+        {
+          "path": "images/flags/sr.svg",
+          "size": 393,
+          "sha256": "1dc6655865009e3a89ad49b18ed9e76bb6b723722ea254bb38e78b2f52484f83"
+        },
+        {
+          "path": "images/flags/ss.svg",
+          "size": 387,
+          "sha256": "10461cbc0bd3942e73335a476e5bb55285334dd6d775acced4a87dd2ccd76c5b"
+        },
+        {
+          "path": "images/flags/st.svg",
+          "size": 791,
+          "sha256": "000c2f93777fdd3601381b94c3b611739bbd40ffc628c8b09be9f6ab5e659483"
+        },
+        {
+          "path": "images/flags/sv.svg",
+          "size": 253020,
+          "sha256": "0f26deff9c876e6b7dbe80274298f8f976f3af80b9bf8c7c180c70fac75bfb19"
+        },
+        {
+          "path": "images/flags/sx.svg",
+          "size": 19095,
+          "sha256": "5edee2ee334fd509959886be924d1897c7a6a5a1179a7f1352018e9dfc63f0a7"
+        },
+        {
+          "path": "images/flags/sy.svg",
+          "size": 385,
+          "sha256": "d241750922b2360ca27737c8a64db00f0f98c31b0d3da2cca1340f8653b32b6a"
+        },
+        {
+          "path": "images/flags/sz.svg",
+          "size": 6836,
+          "sha256": "ed1fbf35f3ec5781ca6f010d4ec24403e52689202c4ecadece976135f3accd0e"
+        },
+        {
+          "path": "images/flags/tc.svg",
+          "size": 6909,
+          "sha256": "89f6e310994b237dbb4030b74e90c4a64f30bfe07981180da48bd7634a073c69"
+        },
+        {
+          "path": "images/flags/td.svg",
+          "size": 197,
+          "sha256": "46d9a786225c476c021be32564d43497ec48d654694379969ac86d4aec8cf8a0"
+        },
+        {
+          "path": "images/flags/tf.svg",
+          "size": 969,
+          "sha256": "1773eb5f37458ee8f9d48b45e246536c6e357a3851678a503b2e26c9ccbc7695"
+        },
+        {
+          "path": "images/flags/tg.svg",
+          "size": 860,
+          "sha256": "a6809d8f3d6e894fab2325860ba5783b515d8152eba85aa39168f5cd9f2788b5"
+        },
+        {
+          "path": "images/flags/th.svg",
+          "size": 254,
+          "sha256": "568c6e46b24c3b6482e81503455e4e184624eefbe12b90dc7358b70ae0e10589"
+        },
+        {
+          "path": "images/flags/tj.svg",
+          "size": 2192,
+          "sha256": "0dabfcae27775139525927151e86db04c2090f2e70849f178aa7bf026b5c0fa6"
+        },
+        {
+          "path": "images/flags/tl.svg",
+          "size": 726,
+          "sha256": "9fbaccdc8093e9ca71709dfa916c68fb2f276b184a174b8264bdf6bbafadf188"
+        },
+        {
+          "path": "images/flags/tm.svg",
+          "size": 75449,
+          "sha256": "f0bf471d0f3070cd1ece9c66ccb7bfc5e86e32072b657e9a3a426a624dd72510"
+        },
+        {
+          "path": "images/flags/tn.svg",
+          "size": 402,
+          "sha256": "a818635604470c75f95af521b72df7fadecc42873c08f4a82147986906aa7106"
+        },
+        {
+          "path": "images/flags/to.svg",
+          "size": 314,
+          "sha256": "d35add441cf3e4cf278886a1a0a36e4c04b223e3e0a5494d7aa06a88fa577c5e"
+        },
+        {
+          "path": "images/flags/tr.svg",
+          "size": 396,
+          "sha256": "861e268e870de769940cbcef0755c102339c10ed9fb90bf801ce7afc24765e72"
+        },
+        {
+          "path": "images/flags/tt.svg",
+          "size": 366,
+          "sha256": "ea021c5b500fe2087a6f5a6d7e07b372bffd31bb4bf9c65a13e4112bc7997d4f"
+        },
+        {
+          "path": "images/flags/tv.svg",
+          "size": 2673,
+          "sha256": "8bed8dae4e8453964ff953ac3ba5cbc32e92157a4e4658cc71b16f064be0aa75"
+        },
+        {
+          "path": "images/flags/tw.svg",
+          "size": 610,
+          "sha256": "c2beea28dbb555ddcac17d15a3c352af9b306dc96be4ebd08849b79161493a9f"
+        },
+        {
+          "path": "images/flags/tz.svg",
+          "size": 322,
+          "sha256": "65d3725d3bea4318fb82731efdeb4e05a3f4dfbf34581a653b1e94092f1fac14"
+        },
+        {
+          "path": "images/flags/ua.svg",
+          "size": 179,
+          "sha256": "277832ac494bea8eae6647f3236acf4e09c93d0c5f8b4c5281d0b2f6b526405a"
+        },
+        {
+          "path": "images/flags/ug.svg",
+          "size": 6666,
+          "sha256": "a37b9628b3a61486a2598277cc6374b3c9e67b4bbdee1364f576ffb6af1eca03"
+        },
+        {
+          "path": "images/flags/um.svg",
+          "size": 1495,
+          "sha256": "32493decd71ab6455e8ca8d15d110e81fc298521219e06c300545a589f159451"
+        },
+        {
+          "path": "images/flags/us.svg",
+          "size": 1456,
+          "sha256": "818c3a4ea8909bd304189dcf9a9456962fff06fa3a9fd4da0d8ceea71a3cecdf"
+        },
+        {
+          "path": "images/flags/uy.svg",
+          "size": 2263,
+          "sha256": "acbfc80aed8fee2da318de076f4287d212ed15658a9893989f888784d9d385a4"
+        },
+        {
+          "path": "images/flags/uz.svg",
+          "size": 1397,
+          "sha256": "2169a05ab0c0dd51b5ee3988fbf0c7adca162b63d17bd854cfa2b6e852e5b1ef"
+        },
+        {
+          "path": "images/flags/va.svg",
+          "size": 45347,
+          "sha256": "a622d82f3dd9c3c537f6c1a34a2d4548bf75594c7ff763f4b46bf0cf17a6ef55"
+        },
+        {
+          "path": "images/flags/vc.svg",
+          "size": 398,
+          "sha256": "bdfd3e77faa07893f901a3c7d4d300333ffc20c9ad76d397284642ce0b1d26fe"
+        },
+        {
+          "path": "images/flags/ve.svg",
+          "size": 244674,
+          "sha256": "46b7256a0392bc8c15bd3b539bc510aabdd97e374f599ee123486b0526338374"
+        },
+        {
+          "path": "images/flags/vg.svg",
+          "size": 18387,
+          "sha256": "89db849552ec6566dd48560d3df761b615445987bf52a033ff2efd7674bdca72"
+        },
+        {
+          "path": "images/flags/vi.svg",
+          "size": 27856,
+          "sha256": "3df584fe02d13c27cd784ebec8ffd65ab81f56d9bd4ffa0fb5c4b5b81cbe5f42"
+        },
+        {
+          "path": "images/flags/vn.svg",
+          "size": 278,
+          "sha256": "21a15e55860a0e2b283c179b1500e90bc1fc474575689163ff567b230a49e5e0"
+        },
+        {
+          "path": "images/flags/vu.svg",
+          "size": 3050,
+          "sha256": "d1d911a7f7ab05bd35f220ff991d4a78fdd8a286e0eae16e461364872179c025"
+        },
+        {
+          "path": "images/flags/wf.svg",
+          "size": 249,
+          "sha256": "241dac7da9d2782f58c2ffdc05090ac486b49cde149c879675d189dee66aedf6"
+        },
+        {
+          "path": "images/flags/ws.svg",
+          "size": 810,
+          "sha256": "2bc709477df1ce522d1f5b74710b57a015daa74193588eaffd51e41a7cae66c8"
+        },
+        {
+          "path": "images/flags/ye.svg",
+          "size": 179,
+          "sha256": "a92f3989182049dc218f7698c45d8cdfc64e6f945c71f20a9d188dd01698df2d"
+        },
+        {
+          "path": "images/flags/yt.svg",
+          "size": 249,
+          "sha256": "241dac7da9d2782f58c2ffdc05090ac486b49cde149c879675d189dee66aedf6"
+        },
+        {
+          "path": "images/flags/za.svg",
+          "size": 626,
+          "sha256": "2253db02a0ae15047aac9e0e46c174430af132bc0a105bbc814415d6500655cb"
+        },
+        {
+          "path": "images/flags/zm.svg",
+          "size": 13024,
+          "sha256": "827c2fd56e6842290dfe9652a1b18fe1d5141656d2bc38d80f053e63fbee7323"
+        },
+        {
+          "path": "images/flags/zw.svg",
+          "size": 10909,
+          "sha256": "e3337119f3877cae89b5d539e168a823a6932971e30a2010161d82db2e611850"
+        },
+        {
+          "path": "images/globe/earth-surface.jpg",
+          "size": 238676,
+          "sha256": "5b54cc586c6cbf2b28762ef4d4011f6cf4227a8b93a637b818a0c54090ce6c2c"
+        },
+        {
+          "path": "images/icon128.png",
+          "size": 8855,
+          "sha256": "9835bfd7472482071d654e6d91c2bb2daac84a8f7a09c9b1c08f700777d4678a"
+        },
+        {
+          "path": "images/icon16.png",
+          "size": 725,
+          "sha256": "39a82966c58d6c1202118cd06b02a399333f6ddf33f6a1f3496a0c15bfe9c1be"
+        },
+        {
+          "path": "images/icon48.png",
+          "size": 4319,
+          "sha256": "d25a9738a42447c79df05d2ac2241d58ea51afa1ecdf25772e6ee211eef738aa"
+        },
+        {
+          "path": "images/icons/16x16/disabled_notification.png",
+          "size": 491,
+          "sha256": "c37dc84b18cb6132fbe93e4d41fe4fc69de3994443e0c8fbadff960d49da0497"
+        },
+        {
+          "path": "images/icons/16x16/disabled.png",
+          "size": 427,
+          "sha256": "2e05e8c76b4b923c4115967e281689e4d5f10a3557f87fed47b8f6fb1759f7f2"
+        },
+        {
+          "path": "images/icons/16x16/enabled_notification.png",
+          "size": 560,
+          "sha256": "785a4c5744c891698f088c5ed2f0205697da4afd9b673c0db16038a582091054"
+        },
+        {
+          "path": "images/icons/16x16/enabled.png",
+          "size": 548,
+          "sha256": "207765065ec3977d012fc2542de47c5b9133e9428f34a68198b905ef48cf7701"
+        },
+        {
+          "path": "images/icons/16x16/error.png",
+          "size": 536,
+          "sha256": "f5fce60879916d6b31b6ea5fdc622163c9b8ca72743f30a614821357ca3852d9"
+        },
+        {
+          "path": "images/icons/19x19/disabled_notification.png",
+          "size": 779,
+          "sha256": "2582784bc8053650816ed6a7fea8f0d6234660361604a1e1116abfa8488d38fc"
+        },
+        {
+          "path": "images/icons/19x19/disabled.png",
+          "size": 683,
+          "sha256": "b6e7d9a17e151b3cebdbaf3386dd2ff06bb1b68106ce45602399aefffe8504d9"
+        },
+        {
+          "path": "images/icons/19x19/enabled_notification.png",
+          "size": 945,
+          "sha256": "bd9daecc480287766101b9ff308fa8da17286dd494299203c9f11a70a5059941"
+        },
+        {
+          "path": "images/icons/19x19/enabled.png",
+          "size": 902,
+          "sha256": "daa0a11ea92af0cad0ed9462adec840971c91b29c3ffb77abf1266ab8f3e4c5c"
+        },
+        {
+          "path": "images/icons/19x19/error.png",
+          "size": 816,
+          "sha256": "7423642e9721121c09b35909c8bec2c36f3e6a2885ca3b2b632aeb98e8443934"
+        },
+        {
+          "path": "images/icons/24x24/disabled_notification.png",
+          "size": 664,
+          "sha256": "2a5f683c739648f4e6c23d577e9accaf0d2c268ccfa69b402279e4d5bd3096fd"
+        },
+        {
+          "path": "images/icons/24x24/disabled.png",
+          "size": 569,
+          "sha256": "e8dd6252839edfb870e0d191fbb23ac72d884b4875890c471d4afb0968337e10"
+        },
+        {
+          "path": "images/icons/24x24/enabled_notification.png",
+          "size": 834,
+          "sha256": "1f2204133397329e4721bdbd2b57cbdf4b540f47d7cf2168d7c59c88a43a62ec"
+        },
+        {
+          "path": "images/icons/24x24/enabled.png",
+          "size": 754,
+          "sha256": "84ef380e5a6cede87c64c51ebdc2d63652db33fe1a784387023344edac9877ef"
+        },
+        {
+          "path": "images/icons/24x24/error.png",
+          "size": 692,
+          "sha256": "b4da4a0047e46de0e1894c246744abf037f1108d4092a88e3505848e1b6f7bb7"
+        },
+        {
+          "path": "images/icons/32x32/disabled_notification.png",
+          "size": 896,
+          "sha256": "c97ede5f7c3e47a309dbeb4ab4d15b3c3037bd9626471f2d026ba1fb51a917c1"
+        },
+        {
+          "path": "images/icons/32x32/disabled.png",
+          "size": 795,
+          "sha256": "4c1b64f2b9812cb40a480921b7ebdf7a09f0fb53ad1e231a8aa0f807a87e74fd"
+        },
+        {
+          "path": "images/icons/32x32/enabled_notification.png",
+          "size": 1055,
+          "sha256": "b7218ddddf3903922996739baa2df7595cc60acf9020f8a09f7301fe1fa11a9c"
+        },
+        {
+          "path": "images/icons/32x32/enabled.png",
+          "size": 952,
+          "sha256": "f9265ebc8b9788fc06e02f75b8802f4a1ff5b1869f1444bd86b41c97e762fe26"
+        },
+        {
+          "path": "images/icons/32x32/error.png",
+          "size": 965,
+          "sha256": "3a95796413799a4927ffee356d00a68ee2ba8fc8db2afc63dd47838bbae7db84"
+        },
+        {
+          "path": "images/icons/38x38/disabled_notification.png",
+          "size": 1557,
+          "sha256": "06b2147821d22ff7c58526e40a91149734026cf87bc3a49d604f8e0c02a4787d"
+        },
+        {
+          "path": "images/icons/38x38/disabled.png",
+          "size": 1499,
+          "sha256": "71e9780150c90a9fc7b2be71a7b7aed5d2be1a6d160dd2ca78bb4e1a4a26b0d4"
+        },
+        {
+          "path": "images/icons/38x38/enabled_notification.png",
+          "size": 1882,
+          "sha256": "82a83ae1aef27c2e1dac8f441bea6b6cbcbff56451a1a3f1eee31b27b45a88f4"
+        },
+        {
+          "path": "images/icons/38x38/enabled.png",
+          "size": 1865,
+          "sha256": "718f53f27606a5f3eb542020a5a091f500c09e31632dfcb8bade4d0da0abacea"
+        },
+        {
+          "path": "images/icons/38x38/error.png",
+          "size": 1762,
+          "sha256": "cce70709dab15c48181df2bb78c7bce7b1d6fe40bb2ef90cf033285cf26a9331"
+        },
+        {
+          "path": "images/popup-help/check.svg",
+          "size": 384,
+          "sha256": "9796ec765a02f9cb89d6123306f968c040fbd802f9c0f50611c416bfb08db63e"
+        },
+        {
+          "path": "images/premium-waves.svg",
+          "size": 2270,
+          "sha256": "12216c1a4a018debe8c62f018e5ce3ed90c7c11fce4ae8278994413ed58578c1"
+        },
+        {
+          "path": "images/tip_arrow.svg",
+          "size": 713,
+          "sha256": "903a39d063381fdd380a8ccec0aff38c3fcaeecb59061fc87ffef4a51aeae6ad"
+        },
+        {
+          "path": "images/tutorials/smart-1-en.png",
+          "size": 17771,
+          "sha256": "b978645d1360bb81fc94d603d248bfeda1fa0e84784e90666f8f98b6b6489ea9"
+        },
+        {
+          "path": "images/tutorials/smart-1-en.webm",
+          "size": 172109,
+          "sha256": "e0e9f7a4c87ed18877e57fc0887a6130cc313ef58138b7a05561e2a30400808f"
+        },
+        {
+          "path": "images/tutorials/smart-1-ru.png",
+          "size": 17623,
+          "sha256": "97d1fdb9ddf8e6460c9e0a0c1f2ce5a6f881343a29f489877e71cca4fd0fbbad"
+        },
+        {
+          "path": "images/tutorials/smart-1-ru.webm",
+          "size": 161060,
+          "sha256": "632fcf9ca4398c9c1460868604c92a2f46f58db84a489fed06869e59ddee35de"
+        },
+        {
+          "path": "images/tutorials/smart-2-en.png",
+          "size": 17958,
+          "sha256": "31cafc77e10d8573874632a8c9f37647c542de4601951de3baab4103ae275e0c"
+        },
+        {
+          "path": "images/tutorials/smart-2-en.webm",
+          "size": 215947,
+          "sha256": "6412c89210bfca7a296bb845020a5a8f2e955c34beca6b0d2c622231bfa48556"
+        },
+        {
+          "path": "images/tutorials/smart-2-ru.png",
+          "size": 18002,
+          "sha256": "f9bf660b7943c6b9008faa24b1be423edff9045bebca43d6fae571b64649970a"
+        },
+        {
+          "path": "images/tutorials/smart-2-ru.webm",
+          "size": 217144,
+          "sha256": "b9497c671e64fc0abebfcef8a3baa71c9fec0aaaf03950a893df73250bd7b58b"
+        },
+        {
+          "path": "images/tutorials/smart-3-en.png",
+          "size": 19930,
+          "sha256": "782c6cc8dfd444e0d205a893b360510ddd143a1d2ed5ce1685164fcdb852a6b7"
+        },
+        {
+          "path": "images/tutorials/smart-3-en.webm",
+          "size": 293444,
+          "sha256": "ede668031d0aea107aa9fd904ecca2735460954ae690cc70ff776f8885367028"
+        },
+        {
+          "path": "images/tutorials/smart-3-ru.png",
+          "size": 19775,
+          "sha256": "f4adf0f279ea6d679b3746fe6c181bcc303db861a980d8ab6b5c2dfaea02dc06"
+        },
+        {
+          "path": "images/tutorials/smart-3-ru.webm",
+          "size": 269534,
+          "sha256": "d630b1ce952574f1f309e24bdba9d5f1f62a40e9a7c1a97cf102e51b18b5af60"
+        },
+        {
+          "path": "images/tutorials/start-en.png",
+          "size": 42056,
+          "sha256": "3d385d811e01c16d579521094ad09a12bffa420b2f7842d01338105246218e20"
+        },
+        {
+          "path": "images/tutorials/start-en.webm",
+          "size": 221499,
+          "sha256": "32573377ea22176db70721d97e55fc6400b607d29d8e9fb4d258f76503c0ec6d"
+        },
+        {
+          "path": "images/tutorials/start-ru.png",
+          "size": 41253,
+          "sha256": "716143fe38c3cfabe5c2b1dbda82158514cbba1c9c245272c483694bf649d61d"
+        },
+        {
+          "path": "images/tutorials/start-ru.webm",
+          "size": 212084,
+          "sha256": "a32b659962efe9ace44c2a1ae193d7762717152b50d79f532c4a54b5a3dc617a"
+        },
+        {
+          "path": "lodash.js",
+          "size": 73234,
+          "sha256": "a8d7e6291ad80256f976ace90824a71018d2f706992c9107b20bdced97bee27b"
+        },
+        {
+          "path": "manifest.json",
+          "size": 6178,
+          "sha256": "32f16255adbf35180502f233c6e5a5cd7434e95e05f721d60e8c5b7df67d4578"
+        },
+        {
+          "path": "notification.js",
+          "size": 76624,
+          "sha256": "0786230fe047390700c85e5c1aea75b59238c0501280c6965835c61d151d4f0f"
+        },
+        {
+          "path": "orderStatusButton.js",
+          "size": 54475,
+          "sha256": "531e498d2456492c980faa5f653ab653ed0d3e00cdd3e3a0549b85fa86e936d2"
+        },
+        {
+          "path": "pages/congratulations/congratulations.html",
+          "size": 453,
+          "sha256": "4d2e9b4ba9532c1c1438cbe81bb27c689753421172b4cc34c057811a5b4f2220"
+        },
+        {
+          "path": "pages/congratulations/congratulations.js",
+          "size": 5685,
+          "sha256": "77ad48fa116431917f8f74d3be92d8c2f3689463d5de372b8d5e557a1062194c"
+        },
+        {
+          "path": "pages/diagnostics/diagnostics.html",
+          "size": 740,
+          "sha256": "ad9a014606421d6aeb3bc2233fb76113b9daf4840b4c954a480596e1fb4227cb"
+        },
+        {
+          "path": "pages/diagnostics/diagnostics.js",
+          "size": 25886,
+          "sha256": "6f054e326443934c1413612014b3800470cec1908a3048c133c395fb2006190d"
+        },
+        {
+          "path": "pages/firefoxAgreeConditions/firefoxAgreeConditions.html",
+          "size": 550,
+          "sha256": "caf71e0e802c8772bbfe09eacf95383776c2eaf47d788af5f0d381ca87cc0f4e"
+        },
+        {
+          "path": "pages/firefoxAgreeConditions/firefoxAgreeConditions.js",
+          "size": 8205,
+          "sha256": "1f156b61e1e478c89975ac481dc7a0ba4b9895dc350d759cc9d3863b21e93c47"
+        },
+        {
+          "path": "pages/help/help.html",
+          "size": 474,
+          "sha256": "9e759f1076889c7150d9ea57ca2a3674123b21bf876ff996f604a44b69735482"
+        },
+        {
+          "path": "pages/help/help.js",
+          "size": 4638,
+          "sha256": "f5033b586fce1a47cb6150d165f895f1dd2f9d014213ac61bc59f98c6563ede4"
+        },
+        {
+          "path": "pages/installed_compare/installed_compare.html",
+          "size": 456,
+          "sha256": "13b3524418ad42f2ab10f5bb89d6bb7104b7fd693c6682e22ac7caf00c8c23af"
+        },
+        {
+          "path": "pages/installed_compare/installed_compare.js",
+          "size": 20977,
+          "sha256": "b34ee4ea030b17857b2b4b5167bb25db8a8b98f8fc7bde204baa1edad272e075"
+        },
+        {
+          "path": "pages/management/management.html",
+          "size": 450,
+          "sha256": "4781120a3593138db80fa38e91ecf9f4d11b199a464a6027c29604da19b3dd30"
+        },
+        {
+          "path": "pages/management/management.js",
+          "size": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "pages/unblock_proxy/unblock_proxy.html",
+          "size": 495,
+          "sha256": "2d53dc4ecc82cceab251565d6ae867c2375533cba2cc373bce7bef496984d1d8"
+        },
+        {
+          "path": "pages/unblock_proxy/unblock_proxy.js",
+          "size": 10504,
+          "sha256": "6bdcfd1593a0813247b55af856d8d0f758b07466f9901f83a157de2a14c639fb"
+        },
+        {
+          "path": "polyfills.js",
+          "size": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "popup/popup.html",
+          "size": 451,
+          "sha256": "74eb0066f5fa8d50235050515782edb6dbf31eb961025c3def65228c1ab1402a"
+        },
+        {
+          "path": "popup/popup.js",
+          "size": 1312979,
+          "sha256": "13052e56364ec8e4e44c4823fea1b155b509236053b1520273728d4a42b853e8"
+        },
+        {
+          "path": "popup/styles/popup.css",
+          "size": 887,
+          "sha256": "a57a16abd2d836d7b6f7dfeb42ae9e8e39ec64ce00654499ed16c1f70f3b1ce3"
+        },
+        {
+          "path": "promoPageExecutor.js",
+          "size": 52952,
+          "sha256": "4813aef376c93b0c8593b5534482e5ab85b899a2682f15d7335c9668f35a4d2a"
+        },
+        {
+          "path": "styles/congratulations.css",
+          "size": 37,
+          "sha256": "7807a23e4315fc4e4c5e65739fe4702a26cb8e1c610e2056b671b61bfb761b6f"
+        },
+        {
+          "path": "styles/diagnostics.css",
+          "size": 431,
+          "sha256": "1beaaca82c778b5d58aec3517be210e568d9f383cd756df88c71ea58ec6f3a92"
+        },
+        {
+          "path": "styles/global.css",
+          "size": 1344,
+          "sha256": "2eaa8f7b4f058170892330fc43cfc57908ad35504f3c10f146de838dadaeb739"
+        },
+        {
+          "path": "styles/help.css",
+          "size": 37,
+          "sha256": "7807a23e4315fc4e4c5e65739fe4702a26cb8e1c610e2056b671b61bfb761b6f"
+        },
+        {
+          "path": "styles/installed_compare.css",
+          "size": 37,
+          "sha256": "7807a23e4315fc4e4c5e65739fe4702a26cb8e1c610e2056b671b61bfb761b6f"
+        },
+        {
+          "path": "styles/internalPages.css",
+          "size": 997,
+          "sha256": "5ea376ea41a1c5a8d1a77dd34c706633dd3a950dd9857a4a837e9aaa01fab976"
+        },
+        {
+          "path": "styles/popupTheme.css",
+          "size": 5152,
+          "sha256": "4f52483b0a36d66d1b98ed06b2a5d50152cf3c56502602c9450b5de6851c813f"
+        },
+        {
+          "path": "styles/unblock_proxy.css",
+          "size": 37,
+          "sha256": "7807a23e4315fc4e4c5e65739fe4702a26cb8e1c610e2056b671b61bfb761b6f"
+        },
+        {
+          "path": "timezoneChange.js",
+          "size": 11951,
+          "sha256": "862f014945943cf18c4091fe32552afe41df8acdd21669bd0ed311c87110bd49"
+        },
+        {
+          "path": "timezones/ad.js",
+          "size": 39,
+          "sha256": "8a757945824bedfba64586ce253db4a6968a97f8f315e8f5cb12aefd339b0426"
+        },
+        {
+          "path": "timezones/ae.js",
+          "size": 35,
+          "sha256": "80ce088682bf7e3c3a81f0c7d948e7693e549453b9aa3c19ceb9723c9f9032d9"
+        },
+        {
+          "path": "timezones/af.js",
+          "size": 44,
+          "sha256": "d1a237e30152cd276e491132d7bff3e8f8896a1a4a0480a4301b9fa92ebdbadb"
+        },
+        {
+          "path": "timezones/ag.js",
+          "size": 40,
+          "sha256": "45524a83365c2e49411f9f1e48319c63dc88d78a69469042b30dee9f25af97f9"
+        },
+        {
+          "path": "timezones/ai.js",
+          "size": 41,
+          "sha256": "0ec396fbdaaeafa349fb086d736a4f3bd29e4ee8b16ae679b397c1f0098e7b36"
+        },
+        {
+          "path": "timezones/al.js",
+          "size": 38,
+          "sha256": "3336d4d60fc1ea122886141fc6972847a181187ae4652b44faa5c7f137dc4d3c"
+        },
+        {
+          "path": "timezones/am.js",
+          "size": 37,
+          "sha256": "980e6e3f63942fcaaa95ace6f3c15ac9493db0e37ae18974a321acd767cb0251"
+        },
+        {
+          "path": "timezones/an.js",
+          "size": 43,
+          "sha256": "e48da17d917257fadce128680d9c7628198663ec5f00a7dcba56c8b54b342126"
+        },
+        {
+          "path": "timezones/ao.js",
+          "size": 38,
+          "sha256": "448da24e6b70025f8faa17b821bca167778586ce219d055621d77a3a9825be04"
+        },
+        {
+          "path": "timezones/aq.js",
+          "size": 43,
+          "sha256": "e48da17d917257fadce128680d9c7628198663ec5f00a7dcba56c8b54b342126"
+        },
+        {
+          "path": "timezones/ar.js",
+          "size": 55,
+          "sha256": "c831177051dd3a241734de8a4800386def6683da3c558b01f36b51c32b070513"
+        },
+        {
+          "path": "timezones/as.js",
+          "size": 39,
+          "sha256": "a5d6376e60cf4c21d11745d79fe8d7bef2a28555367c2012f5d666b00ef09953"
+        },
+        {
+          "path": "timezones/at.js",
+          "size": 38,
+          "sha256": "db7f9608ad1be8897245c66a7688f893d4c5f3c260fe3dea788622f8b234e059"
+        },
+        {
+          "path": "timezones/au.js",
+          "size": 41,
+          "sha256": "f70225cbe3d36574fca16feb7f65c92a52adf262e74464d203d9c098e33dc5da"
+        },
+        {
+          "path": "timezones/aw.js",
+          "size": 38,
+          "sha256": "f3ec8ba2c018a95d485b88ca05b12b48b50dccb4749a2ec54081e8771214b358"
+        },
+        {
+          "path": "timezones/ax.js",
+          "size": 41,
+          "sha256": "0d21c71e72dc6ed4cd5eee00137888ae92e1ef5b52b3a4686347b6d28d864c28"
+        },
+        {
+          "path": "timezones/az.js",
+          "size": 34,
+          "sha256": "41815a093728c4d3b4be45118cdd26f85e3e19a3edb48eb9b852ea692711a2b9"
+        },
+        {
+          "path": "timezones/ba.js",
+          "size": 40,
+          "sha256": "fd5911c75d6470aaf8848781e575d48bb6792300256a861d80b511fc46df23af"
+        },
+        {
+          "path": "timezones/bb.js",
+          "size": 41,
+          "sha256": "04ebde7f881216855c0e26a0d22b61d5596a02f884a016a53e5508b0371eedd5"
+        },
+        {
+          "path": "timezones/bd.js",
+          "size": 35,
+          "sha256": "c9f224c2aa4b4b110cd5d794138f38143eb366d1d6be9488ba24b508b828eeeb"
+        },
+        {
+          "path": "timezones/be.js",
+          "size": 40,
+          "sha256": "b0b5d17ec212a44b65a00b2412db2e32ae766b4b5d6dac3a5d996b88efe7d729"
+        },
+        {
+          "path": "timezones/bf.js",
+          "size": 43,
+          "sha256": "f3af735b6a2f2ab6743d1091f503255aa06486855d6e8383bb5fd0ff5ced6714"
+        },
+        {
+          "path": "timezones/bg.js",
+          "size": 37,
+          "sha256": "a73b0802008830f1a23c5ad818b927f64726e5907a9991662dce41b45d0f3131"
+        },
+        {
+          "path": "timezones/bh.js",
+          "size": 37,
+          "sha256": "a05ded4f97ad44ca4481b874976d00cb498d17170f4620ee8afdfbcb5d6caabe"
+        },
+        {
+          "path": "timezones/bi.js",
+          "size": 41,
+          "sha256": "bab97e1ede875e53719ae1a9e26ee035b1d72041abd720c2f5a1d2a70ceebb46"
+        },
+        {
+          "path": "timezones/bj.js",
+          "size": 42,
+          "sha256": "7b56887362570ac33ee776abaa3154b69060bea361957a0e5c1d4846597f7d8c"
+        },
+        {
+          "path": "timezones/bl.js",
+          "size": 46,
+          "sha256": "4ed39c7f81eca4092514fa8e27f76bd3274bb4ad3cd254f84f209655af6d732b"
+        },
+        {
+          "path": "timezones/bm.js",
+          "size": 41,
+          "sha256": "bc6e1ae05b362fe86c40638c865e805e9723d940036f7e2d9406f03fdfcaa378"
+        },
+        {
+          "path": "timezones/bn.js",
+          "size": 36,
+          "sha256": "999ad94af28a9e8c4f9ffe90a2d5fc08a5958c0fa14fb6bc4926a13eac27bd78"
+        },
+        {
+          "path": "timezones/bo.js",
+          "size": 39,
+          "sha256": "cf9bdf59894a703e4b10a6926d8a63befcd417a750167105ab489815b9602d5f"
+        },
+        {
+          "path": "timezones/bq.js",
+          "size": 43,
+          "sha256": "54f5dc7f3517dd62d16911c195a3812e2c6d63f6837d173b9ab1bc7db8751c29"
+        },
+        {
+          "path": "timezones/br.js",
+          "size": 42,
+          "sha256": "4d9abd2bbf4e1284faaa3c9c97ab973495943f9ffd4294d7ffb46626a7a81069"
+        },
+        {
+          "path": "timezones/bs.js",
+          "size": 39,
+          "sha256": "2c1df5f7d67f36fcdfb6b78801172d61969177a37a418145145c1d3d7f19b453"
+        },
+        {
+          "path": "timezones/bt.js",
+          "size": 37,
+          "sha256": "8e339d8fed84fe4c2029b69ddc2b2c4c668d077df3cb914ff1c207b6c5d352b9"
+        },
+        {
+          "path": "timezones/bv.js",
+          "size": 36,
+          "sha256": "4a47cb5d4b670ae4a9c3be19c40d27266630087c12f1124cf108e1f4f8be6bad"
+        },
+        {
+          "path": "timezones/bw.js",
+          "size": 40,
+          "sha256": "cbfe6fc86a0867b46ad6c3f358c266f871ea9c2a27062ed66cf2e20968259bd2"
+        },
+        {
+          "path": "timezones/by.js",
+          "size": 37,
+          "sha256": "fca67a3f256e56c39eccef10769247b8b00bd805d7a9a7524c6c8f7d92f78ecc"
+        },
+        {
+          "path": "timezones/bz.js",
+          "size": 39,
+          "sha256": "5801919482e2d19120637c89922212fc23adfa5c1874a194d7a960c97ba1384e"
+        },
+        {
+          "path": "timezones/ca.js",
+          "size": 40,
+          "sha256": "5a7c69846a4975c8e757c7f585ba2032870a3e85576ad32d8927730ffd722917"
+        },
+        {
+          "path": "timezones/cd.js",
+          "size": 40,
+          "sha256": "61c107187c7541ca964190c1aa3e4295820c9f94e1c96a227f2bd7d4419a6822"
+        },
+        {
+          "path": "timezones/cf.js",
+          "size": 38,
+          "sha256": "faf99f65c7126b081c9e65e2ff1091df30f08d99eab4cbc95aeb022f0f2aed9b"
+        },
+        {
+          "path": "timezones/cg.js",
+          "size": 43,
+          "sha256": "e0cbb234b04f7ab4db363f3ba8c9728c47e77447c8015e171d7b5a5b7dd38035"
+        },
+        {
+          "path": "timezones/ch.js",
+          "size": 38,
+          "sha256": "d5794f538b26e04e71ea41074f15300262626f2eb79b3696ae1e6c7b2a1b94a9"
+        },
+        {
+          "path": "timezones/ci.js",
+          "size": 39,
+          "sha256": "1559cf9a034e557d0c179687efb98864b3616a41aa5e965c80e378ca2e4b3793"
+        },
+        {
+          "path": "timezones/ck.js",
+          "size": 42,
+          "sha256": "00bb16069f280d2b8c67f8ef9d4fb5d67e21b373b1745f1e43310b1e60735f80"
+        },
+        {
+          "path": "timezones/cl.js",
+          "size": 41,
+          "sha256": "3b6b64ba73dc9b96ce09276fe35a1142867d565deda58ee358c8a0f1d4413cec"
+        },
+        {
+          "path": "timezones/cm.js",
+          "size": 38,
+          "sha256": "671dad6ab31f36143e03cb621a305b48cb3fddcf9839b071c69f7abbba9f4f33"
+        },
+        {
+          "path": "timezones/cn.js",
+          "size": 38,
+          "sha256": "25f22005319190aebb4cbf71d7143e38f6266f077aabbebb7e495520471a2398"
+        },
+        {
+          "path": "timezones/co.js",
+          "size": 39,
+          "sha256": "c602016938e1f265b86dd09c7f7a1f858c0bbdd8cdb1cddf0498abb0c12e58af"
+        },
+        {
+          "path": "timezones/cr.js",
+          "size": 43,
+          "sha256": "d4d4ed7d253699f9a80e918294d70f5b5ab38881ff122db707343e69d5120ee8"
+        },
+        {
+          "path": "timezones/cu.js",
+          "size": 39,
+          "sha256": "303827bfa8fec3f360279a97319986530a0c6c63032cf95b346252b716624a47"
+        },
+        {
+          "path": "timezones/cv.js",
+          "size": 44,
+          "sha256": "be64ecd5d6cb35b575ce523a23e051a21ecca1a163ad9255b3be5a7568cedd4b"
+        },
+        {
+          "path": "timezones/cw.js",
+          "size": 40,
+          "sha256": "c05d19fa975e8b9cc5ec3918e52063040bcf2c15450765a0ec753bbe03087c59"
+        },
+        {
+          "path": "timezones/cy.js",
+          "size": 37,
+          "sha256": "7f4e843e2152e9d6f46fe6d548e19d61830adff4253680719a144713f09c0a25"
+        },
+        {
+          "path": "timezones/cz.js",
+          "size": 38,
+          "sha256": "220815d9a320cd5ff745d2493d0e888529dbedec379905ae2ae4cf33714f1de7"
+        },
+        {
+          "path": "timezones/de.js",
+          "size": 38,
+          "sha256": "94492fe5b404b3142ac12eff47ce0df7be069beea44027f8ac1de7dac471d332"
+        },
+        {
+          "path": "timezones/dj.js",
+          "size": 40,
+          "sha256": "0347b08af673e05fb38b41c29f30d279fad0b307f731097486267d4e4e43405c"
+        },
+        {
+          "path": "timezones/dk.js",
+          "size": 42,
+          "sha256": "bc9c057d5a5bb9f6a162db3efe1a92269fa042a07f22c788b4a4324e6f553ccc"
+        },
+        {
+          "path": "timezones/dm.js",
+          "size": 41,
+          "sha256": "6679897a9c4b1ccbea4a4763e3a6ebe8b1719a3d0ecebe35dd12100be7c030d0"
+        },
+        {
+          "path": "timezones/do.js",
+          "size": 46,
+          "sha256": "e8c14565f01827c9c40a48781581f9394020ee54106f73219452a2006e6c3a4b"
+        },
+        {
+          "path": "timezones/dz.js",
+          "size": 39,
+          "sha256": "505922147cb5e5228ba5c8d6efbfab71ad1a04bd8ab3c29fc2bf32990d19b729"
+        },
+        {
+          "path": "timezones/ec.js",
+          "size": 42,
+          "sha256": "d25a8b1bef2f3524a80000b54c0ed0fae3afbabedeb0f408eb36be9697512b34"
+        },
+        {
+          "path": "timezones/ee.js",
+          "size": 39,
+          "sha256": "b9ec4cf3d389e45ea76d25855c8ecf34dae75fd65a839c40b777f2ba3b247511"
+        },
+        {
+          "path": "timezones/eg.js",
+          "size": 37,
+          "sha256": "c7b4b661cb3bedb28d83e73cd0d810c42889c2df893217616e3f8521ea5d95fe"
+        },
+        {
+          "path": "timezones/eh.js",
+          "size": 40,
+          "sha256": "3eefdac29bfdddad46246ae711b033eb1573d6eff72f7798e16ee343ae3ff87f"
+        },
+        {
+          "path": "timezones/es.js",
+          "size": 38,
+          "sha256": "3bf59daa898869e69b8e5edac75bd40a79ac0f7dd6e62aeda9faa5380ba69044"
+        },
+        {
+          "path": "timezones/et.js",
+          "size": 43,
+          "sha256": "a4891c15607697166ed97c7607af3335af17a59753d169d2f42f013158e8a9c7"
+        },
+        {
+          "path": "timezones/eu.js",
+          "size": 38,
+          "sha256": "94492fe5b404b3142ac12eff47ce0df7be069beea44027f8ac1de7dac471d332"
+        },
+        {
+          "path": "timezones/fi.js",
+          "size": 40,
+          "sha256": "08849ecbfe35c468e10544ca5cd269b03fbe752a7e8410474c4f0ece3a9f7d36"
+        },
+        {
+          "path": "timezones/fj.js",
+          "size": 37,
+          "sha256": "747568ca0b0bf82297b84d029bc188e85d196282806d02a9048ffabeb24ee106"
+        },
+        {
+          "path": "timezones/fm.js",
+          "size": 40,
+          "sha256": "707f4fbd66c8ded49259001fe887e8a9735eb7573b94ef6b2d4e2da271bafc43"
+        },
+        {
+          "path": "timezones/fo.js",
+          "size": 39,
+          "sha256": "c83f7f88dac61067dc9503db2e3130aadf6d4969fdd121da0870046ce7d3872b"
+        },
+        {
+          "path": "timezones/fr.js",
+          "size": 37,
+          "sha256": "5f39e556c219276b4bf50eb4ad615e47c0be87d5ecab50226a57330984de0760"
+        },
+        {
+          "path": "timezones/ga.js",
+          "size": 42,
+          "sha256": "e3c481746780a03e4721cd62dfa96683d8c3911e67bf9f5f4b982adeeb1e6362"
+        },
+        {
+          "path": "timezones/gb.js",
+          "size": 38,
+          "sha256": "52ab0c5d1e653fbbe8d54c752a88bdd06340bf0fd8666c4b82bda7183a0af7aa"
+        },
+        {
+          "path": "timezones/gd.js",
+          "size": 40,
+          "sha256": "02448debdc7571777ebf1f6c975b3f5224a7a157dc00ecd8d2fbe6c83d0938be"
+        },
+        {
+          "path": "timezones/ge.js",
+          "size": 37,
+          "sha256": "c55f84c234a962a57f5851cb04119e27349002343817eb876e608041915655e4"
+        },
+        {
+          "path": "timezones/gf.js",
+          "size": 40,
+          "sha256": "71985a1766723f7f2f37d8b9f6d3e97fa11556658d99d1938cbc34ac9a99df8f"
+        },
+        {
+          "path": "timezones/gg.js",
+          "size": 40,
+          "sha256": "45e1da95b86050610466ef05b544719c096e4c6fb6e012972023ae19eadd4e12"
+        },
+        {
+          "path": "timezones/gh.js",
+          "size": 37,
+          "sha256": "dee01e2edbb5dd9161730d2b5c2f565eed4378038d415df051c73bae666d99c4"
+        },
+        {
+          "path": "timezones/gi.js",
+          "size": 41,
+          "sha256": "dbbdbfbf0e708760788c80632b42f2a8f035e622bb939895ae9053a4d6e14a73"
+        },
+        {
+          "path": "timezones/gl.js",
+          "size": 37,
+          "sha256": "3a7a0263d1b10a621a120bc8d2ce1772729a17eb8200d8544c5bbd304a53ae70"
+        },
+        {
+          "path": "timezones/gm.js",
+          "size": 38,
+          "sha256": "cc4757024112d7faae80dd4dba071f31d9077f35f6401a79d25d5313deef956b"
+        },
+        {
+          "path": "timezones/gn.js",
+          "size": 39,
+          "sha256": "f6373b72e47881b3fb247c417f316234cd8a423e2925c437d88f25c0f76eedda"
+        },
+        {
+          "path": "timezones/gp.js",
+          "size": 43,
+          "sha256": "2933605963bbeb52a0d68e7f7272eaf4f355831f82bce22c214ca8a2f26933e8"
+        },
+        {
+          "path": "timezones/gq.js",
+          "size": 38,
+          "sha256": "2b3f6bf48993d00538901ac0719160d6e6404878c9f1b6d841289775d05d0e5e"
+        },
+        {
+          "path": "timezones/gr.js",
+          "size": 38,
+          "sha256": "fe3353371caad2fc36f65c26dbc3fec7fd2a91585bc367f727da38edfbfa5e23"
+        },
+        {
+          "path": "timezones/gt.js",
+          "size": 42,
+          "sha256": "9c34ffd659ef5a74a6b65b56efbb2911c811242c5badc050d65ef69f6d89815f"
+        },
+        {
+          "path": "timezones/gu.js",
+          "size": 37,
+          "sha256": "379b0990c17193e0748942fa3be65021318d10250643f08a7a63ff0743a0a2ef"
+        },
+        {
+          "path": "timezones/gw.js",
+          "size": 38,
+          "sha256": "5068102dd852873f081a7e0dfd5d34cc0e24aacb7803eea27cae7f642a1426c2"
+        },
+        {
+          "path": "timezones/gy.js",
+          "size": 39,
+          "sha256": "6838b892779a66b5e5626cf7fa8f81d8be65c2bbcd354b8cea66a4964a8b610a"
+        },
+        {
+          "path": "timezones/hk.js",
+          "size": 39,
+          "sha256": "28001cdd4df65b66c937052941dda033b933f87d1c660dc3ac2a7eac5b04979c"
+        },
+        {
+          "path": "timezones/hn.js",
+          "size": 44,
+          "sha256": "0e1e9f5f6b34556e0b3fa099dc20434521aafda7cde80cb7f539095e67e04c79"
+        },
+        {
+          "path": "timezones/hr.js",
+          "size": 38,
+          "sha256": "d4d1ec348313e73e50b167b8f546dd69bc7aaed38531f666c1a4ec37a42bda29"
+        },
+        {
+          "path": "timezones/ht.js",
+          "size": 47,
+          "sha256": "88060f3fa20d9ea46d4dd8d87a5fc655733b3ab8a800acb162c048a65f9b7579"
+        },
+        {
+          "path": "timezones/hu.js",
+          "size": 40,
+          "sha256": "49efe648cd9430f162eb5b2e2682014319f34970bda4a4743481a5fa46ffc902"
+        },
+        {
+          "path": "timezones/id.js",
+          "size": 37,
+          "sha256": "c25fbbec5950f88a7b093de4778a0decde41707a14cb201665c53a8945ddc9e6"
+        },
+        {
+          "path": "timezones/ie.js",
+          "size": 38,
+          "sha256": "954bf9ff2892926793c0202a401e670ddd6d7ef6529a387596a7e6944e638ea7"
+        },
+        {
+          "path": "timezones/il.js",
+          "size": 39,
+          "sha256": "659bcbe26979385365ab9e03d45b8f5cc1c867084af6d599c3ebf94dc92d14d0"
+        },
+        {
+          "path": "timezones/im.js",
+          "size": 43,
+          "sha256": "4923a84e506e68629c5a2255666cf6acdfd313309dfd787c4240949a5e346688"
+        },
+        {
+          "path": "timezones/in.js",
+          "size": 37,
+          "sha256": "d2e8bed5e9af746c4d5458710535b37d1c6db0c6a76048fc6f78225575aa871b"
+        },
+        {
+          "path": "timezones/iq.js",
+          "size": 37,
+          "sha256": "19dbbe967af826cd561cf9f9d141c1595a8899c6e920edd688bf8beaf6f78e4f"
+        },
+        {
+          "path": "timezones/ir.js",
+          "size": 36,
+          "sha256": "1e879b040294e60a8e3eede0321e3a966e680053166c73c12260b9b66a7fec09"
+        },
+        {
+          "path": "timezones/is.js",
+          "size": 43,
+          "sha256": "4d9b6f8082373f7b3a6d3007287c0ee14e515e7ead84cefbddef53e847069ea3"
+        },
+        {
+          "path": "timezones/it.js",
+          "size": 36,
+          "sha256": "24eccfd93b2d51b9257c90dbddd05fab8da5168b28f86305ee102f918189fd62"
+        },
+        {
+          "path": "timezones/je.js",
+          "size": 38,
+          "sha256": "21585b6ee0438854b0f940f222574ec6172434ab892cc6d724cad53d6cc71f4b"
+        },
+        {
+          "path": "timezones/jm.js",
+          "size": 40,
+          "sha256": "475366ea007878732a732894f6948c17fe66803e61668bf53f8f0bde9351c707"
+        },
+        {
+          "path": "timezones/jo.js",
+          "size": 35,
+          "sha256": "6d81a2aedec6e817c2a9e1951cbce334897d519b422b8ed03b818dea01a57d8e"
+        },
+        {
+          "path": "timezones/jp.js",
+          "size": 35,
+          "sha256": "94f9a62d8305f34afb203faef5cc1a2b8ccb96139069273682b35e6ba37c9992"
+        },
+        {
+          "path": "timezones/ke.js",
+          "size": 39,
+          "sha256": "36f9bff3f1e2a57c71df98b539d60c50c0f9361e7a387d16efeb06948283b8f8"
+        },
+        {
+          "path": "timezones/kg.js",
+          "size": 37,
+          "sha256": "c033281b149c3017117ccfd28250bb6bb3c0382d0b45be19733a13d831efdd7d"
+        },
+        {
+          "path": "timezones/kh.js",
+          "size": 40,
+          "sha256": "4ced3a11183bc54bf6adcdd357e6159b242308c1af48fbad2c4573b55b770259"
+        },
+        {
+          "path": "timezones/ki.js",
+          "size": 39,
+          "sha256": "68c71f2fd0b94aa1d9e07ecc359688857c9bf8dab62ab0944822486b8f304b2b"
+        },
+        {
+          "path": "timezones/km.js",
+          "size": 38,
+          "sha256": "df618edf47bd928023c3880d666bf15b4ac927c86a9efc06e3debbf151ec8a6a"
+        },
+        {
+          "path": "timezones/kn.js",
+          "size": 41,
+          "sha256": "02d8c921a627b1f71a7623c04be814d99b96973fa791cb2c7a8b1f60604b985e"
+        },
+        {
+          "path": "timezones/kp.js",
+          "size": 39,
+          "sha256": "db7b9922e3c0f5a320736543875a36af18cf0c5e60faaa1cacf5b511d1e97cdb"
+        },
+        {
+          "path": "timezones/kr.js",
+          "size": 35,
+          "sha256": "2e5263197f30a2757c9fa7dbb39bf497959c8eca9ecf2aa100c1d1b3be415535"
+        },
+        {
+          "path": "timezones/kw.js",
+          "size": 36,
+          "sha256": "4d268cbc7268e68c3d148f8a89c61cc88ccbc4ec6f9f28747c0304817df681bf"
+        },
+        {
+          "path": "timezones/ky.js",
+          "size": 39,
+          "sha256": "dbeb65dc9ca31a2efb47aa54d9a1df14da3c8167d8bd455d106d6d3e3b37ddb7"
+        },
+        {
+          "path": "timezones/kz.js",
+          "size": 36,
+          "sha256": "e29e8de08277c602d8df9d378f745c93c29977cf6dee59cf7e4970e2a6fe5f43"
+        },
+        {
+          "path": "timezones/la.js",
+          "size": 39,
+          "sha256": "1e7a6b54a774d9329eec2173d1cecdff23ef1e0fd55fa90d54e159a38a64cf77"
+        },
+        {
+          "path": "timezones/lb.js",
+          "size": 36,
+          "sha256": "edd7544dfeb94f31e92d20a8c40611ce1e6d90d52c7cd1901992937013112f5e"
+        },
+        {
+          "path": "timezones/lc.js",
+          "size": 41,
+          "sha256": "d7a598d57ecf7cc500081ea491a596db567eb86d3189b4ced8fd7ef5a0f2f40a"
+        },
+        {
+          "path": "timezones/li.js",
+          "size": 37,
+          "sha256": "9c417cf279adad45345cc3013e2b184efdfac8bc53533683c06fcd4112b69e1e"
+        },
+        {
+          "path": "timezones/lk.js",
+          "size": 37,
+          "sha256": "bc843b5894b78f4988977b5d1788b90f7fdf78fd5e9768868c87754d164d006b"
+        },
+        {
+          "path": "timezones/lr.js",
+          "size": 40,
+          "sha256": "a5929a60f43dd140f635ac9ac7c9fb64f941fb02658af04104eaa968e27ccb33"
+        },
+        {
+          "path": "timezones/ls.js",
+          "size": 38,
+          "sha256": "f1c055ede21a98c61317d035e5338969d94d46e1fe4d785187073e010dc8f8f7"
+        },
+        {
+          "path": "timezones/lt.js",
+          "size": 39,
+          "sha256": "b1a0509eb97455bf868cb6c10256708765b898e0ed66b44f706ebda585a61c46"
+        },
+        {
+          "path": "timezones/lu.js",
+          "size": 42,
+          "sha256": "996f48adac6bda1a8e8a11a1cb4cfb882a6bcdabc078b72cfd526e4b5de71691"
+        },
+        {
+          "path": "timezones/lv.js",
+          "size": 36,
+          "sha256": "cb6926e8340dbcccdf8057af6aa4baed731d3939a90fe8e3648e8376356a44c2"
+        },
+        {
+          "path": "timezones/ly.js",
+          "size": 39,
+          "sha256": "3ec99da0f1444129e026e78fc5e5a22313685eeb9e59f45f285cc4b0421abf1d"
+        },
+        {
+          "path": "timezones/ma.js",
+          "size": 42,
+          "sha256": "004a25d2ea5f455b4929931e9d62c14aa6ec36e6a817bd37d0c47478275d4fd5"
+        },
+        {
+          "path": "timezones/mc.js",
+          "size": 38,
+          "sha256": "33b5cedd7c6ffa84bc0a920676698a64f5ab6e0c50b57c1b666e12c0adb1b8ef"
+        },
+        {
+          "path": "timezones/md.js",
+          "size": 40,
+          "sha256": "e17937886ccbedcb4d2e28206ef1e619b051cd96673c09bc77ecb92afd644e85"
+        },
+        {
+          "path": "timezones/me.js",
+          "size": 41,
+          "sha256": "f4d70e9c05295756b31b2991c388dafe0dad02d102c2f394d3ee68695a1b4d9f"
+        },
+        {
+          "path": "timezones/mf.js",
+          "size": 40,
+          "sha256": "43d10bbc710139524a86bea02d5f14f599ebd7f40074f4215dd1fb2fa88f10c7"
+        },
+        {
+          "path": "timezones/mg.js",
+          "size": 44,
+          "sha256": "aeb131682a7ce69bfb8f76a78b17e8547e71ece973774a26b19d2bf8943fc0d8"
+        },
+        {
+          "path": "timezones/mh.js",
+          "size": 39,
+          "sha256": "50e489bd14f0d1daec742240b7db8778233177e6551726a2cfa9ea0a834edd4c"
+        },
+        {
+          "path": "timezones/mk.js",
+          "size": 38,
+          "sha256": "4c8926222a7befeac176cbca56f0b4c7fe2ac1ef76141f3b2112b0a5a1d7a9ab"
+        },
+        {
+          "path": "timezones/ml.js",
+          "size": 38,
+          "sha256": "8a78c7e9e0dc97dee855d86e2cf9a67f395a0c7e0ff22c1d851480c5b5869e34"
+        },
+        {
+          "path": "timezones/mm.js",
+          "size": 36,
+          "sha256": "e8bf7c231fc4d107da3b7364629e994687385438d609b5b560d38b1b64bfc980"
+        },
+        {
+          "path": "timezones/mn.js",
+          "size": 41,
+          "sha256": "77e7e4caa50b444009bfe7e77f6439390896e6c39f3077909dd547ab6f2094f4"
+        },
+        {
+          "path": "timezones/mo.js",
+          "size": 35,
+          "sha256": "2f17d572e9d14c0ccaba2b8ea928ffc3946556328f367bc826dbf9514e1e4055"
+        },
+        {
+          "path": "timezones/mp.js",
+          "size": 39,
+          "sha256": "f29482a9b3d2cc066542abbd1dfc7050d8d71f7d207a4258ae09cd35a508ef2c"
+        },
+        {
+          "path": "timezones/mq.js",
+          "size": 43,
+          "sha256": "a45cd9029ffc2d89c12d03302a6eb785c9ea3b48467c33cf0e6959a44af8b783"
+        },
+        {
+          "path": "timezones/mr.js",
+          "size": 42,
+          "sha256": "8c740c32c81f41a784dfa4385dbd35bb86d147e72ccc87020b7b8e039433f63a"
+        },
+        {
+          "path": "timezones/ms.js",
+          "size": 43,
+          "sha256": "96076f1f89a49fda4ed6bfdeb802423ace83a0f37fb3fad412dcfecfef200c8d"
+        },
+        {
+          "path": "timezones/mt.js",
+          "size": 37,
+          "sha256": "ff2b276ef8b3b403671c6ec1a18952cc1ff9e809b0fa6e74ee7d10f504ddb684"
+        },
+        {
+          "path": "timezones/mu.js",
+          "size": 41,
+          "sha256": "28224c04ff926bca882e6fe4ed826191d43107bc743c4619eb9dbc5305839359"
+        },
+        {
+          "path": "timezones/mv.js",
+          "size": 40,
+          "sha256": "d554bb042144ba154ca321d427e8a781dc2beb0008ad0d7fa1c84da6bfd23119"
+        },
+        {
+          "path": "timezones/mw.js",
+          "size": 40,
+          "sha256": "05851f0d924a65fd5432d07969e0244cbb32c47646f7d740a51d9ba5aa71a021"
+        },
+        {
+          "path": "timezones/mx.js",
+          "size": 44,
+          "sha256": "75de5134bf66eed12393975644561df582c31eb1fa7410831c97a5518bbb25b9"
+        },
+        {
+          "path": "timezones/my.js",
+          "size": 42,
+          "sha256": "558d7eb357e2e047f297ff7a305993bb47c51a797af9ed5a23f2eebf94fdc03f"
+        },
+        {
+          "path": "timezones/mz.js",
+          "size": 38,
+          "sha256": "cd04732e80924198e83052319471a5e533a8582ae12c51ca8d5ae64f83a1beed"
+        },
+        {
+          "path": "timezones/na.js",
+          "size": 41,
+          "sha256": "6da10abed5c4a6c69fafd81cacc265b197ba427829b281f7ec1f29109b454c33"
+        },
+        {
+          "path": "timezones/nc.js",
+          "size": 39,
+          "sha256": "4a915904bfa0d7534fd79c4f36cad2d724c3ae94270733b92e33824f44e9d5d9"
+        },
+        {
+          "path": "timezones/ne.js",
+          "size": 38,
+          "sha256": "bc3b6a1421824352985107f7ff241873e4f82e90567b3b5ccf0e202a6d717c6d"
+        },
+        {
+          "path": "timezones/ng.js",
+          "size": 37,
+          "sha256": "1b06d489d44dd3efbd07fbc267036c424b3ae49203e0314a334e06318be9481f"
+        },
+        {
+          "path": "timezones/ni.js",
+          "size": 40,
+          "sha256": "1d8af6036e67fe225261ffdd58e5a9269d84597f106aa5abcb354057893fa64b"
+        },
+        {
+          "path": "timezones/nl.js",
+          "size": 41,
+          "sha256": "b180bd787166f34aaaafb2607734b2eebf92b1ef9d8b6dea11d918d6a4ce3ef2"
+        },
+        {
+          "path": "timezones/no.js",
+          "size": 36,
+          "sha256": "4a47cb5d4b670ae4a9c3be19c40d27266630087c12f1124cf108e1f4f8be6bad"
+        },
+        {
+          "path": "timezones/np.js",
+          "size": 39,
+          "sha256": "290238f23903eacbc9a97e738075ca45973504ebf2d6d499402c1a497cb59a35"
+        },
+        {
+          "path": "timezones/nr.js",
+          "size": 38,
+          "sha256": "61534f0a2d5c7abc9d102148d37bf300c3cd750382fafec0eb0587ae50674c4f"
+        },
+        {
+          "path": "timezones/nu.js",
+          "size": 37,
+          "sha256": "c6b5d34d7f70a7021bef467e29e83091e66f782897eb78643f13d92cf8a35eea"
+        },
+        {
+          "path": "timezones/nz.js",
+          "size": 41,
+          "sha256": "e413b2fedfbf276e59a1f7479f3b05951331e4edcf2e3e7a0f31f2f1465278d2"
+        },
+        {
+          "path": "timezones/oc.js",
+          "size": 41,
+          "sha256": "f70225cbe3d36574fca16feb7f65c92a52adf262e74464d203d9c098e33dc5da"
+        },
+        {
+          "path": "timezones/om.js",
+          "size": 36,
+          "sha256": "b68b9ee029991678ce6d039ab5e527e7f37bbd701a8500e920e9951b079ca426"
+        },
+        {
+          "path": "timezones/pa.js",
+          "size": 39,
+          "sha256": "975622d6331baf28167ff87eeb8b7ca1d2c8aebdafa40c5d0cc4661781e9f0ac"
+        },
+        {
+          "path": "timezones/pe.js",
+          "size": 37,
+          "sha256": "948ef6451b2b858ee5a8f53e5e6917268e6459997d018e6729579aef5b03b2c6"
+        },
+        {
+          "path": "timezones/pf.js",
+          "size": 39,
+          "sha256": "a13106fb4d6c3e204d939d080df82966fd61ad956ed2d7b60dbc3cbe610b6072"
+        },
+        {
+          "path": "timezones/pg.js",
+          "size": 45,
+          "sha256": "215a121662f6f4774115fdc094cf55f4532ab6b30589680c1dfd023ec13f3ebb"
+        },
+        {
+          "path": "timezones/ph.js",
+          "size": 36,
+          "sha256": "b5200cfcdcabfbcb5843fd7e64cc0216c31e228b1dd30f3d635889af4d84950d"
+        },
+        {
+          "path": "timezones/pk.js",
+          "size": 37,
+          "sha256": "cd4a79d600da1e0549ffdc815adf35a1f1c21d213d0434c37488b53da493ed61"
+        },
+        {
+          "path": "timezones/pl.js",
+          "size": 38,
+          "sha256": "8a99049a04a1dc527d62f77c0f04ebf80fb25e5acdb40ff45112f7ed53949803"
+        },
+        {
+          "path": "timezones/pm.js",
+          "size": 41,
+          "sha256": "cac75300653423d2eb4a6edc1c6526b55e8aa06dd2e24a73e35202cfe8c5691c"
+        },
+        {
+          "path": "timezones/pr.js",
+          "size": 44,
+          "sha256": "bb774b3814c7ffb66516be3041f752ffca4cc18ca04fd4e407cbe52ca6b1ac53"
+        },
+        {
+          "path": "timezones/ps.js",
+          "size": 34,
+          "sha256": "e562176f045029aaa7f015ab639b2c4432d2cb7795f8ee1a2ba10da4f7bffaee"
+        },
+        {
+          "path": "timezones/pt.js",
+          "size": 38,
+          "sha256": "faabd9cd0e34439f7727f07aa2a7c638ba98e63862409c28bb9e7e3ab2fb432c"
+        },
+        {
+          "path": "timezones/pw.js",
+          "size": 38,
+          "sha256": "ff5d4aab9e4c2a2aa439bc71f266b45dc5107e02debeec7d19b87fd3c0b6490a"
+        },
+        {
+          "path": "timezones/py.js",
+          "size": 41,
+          "sha256": "558568934738bbe99e6222881cdcdea255b724abf5120397bd192e2132fd1c09"
+        },
+        {
+          "path": "timezones/qa.js",
+          "size": 35,
+          "sha256": "523a1d43914b16b8da78771708673d0fe526ff819ec5a749200185c307d84535"
+        },
+        {
+          "path": "timezones/re.js",
+          "size": 39,
+          "sha256": "7bd01c3a2400ccde0c26ad12b7a52783eeaf46b5ce2bd4a0457f13daf858569c"
+        },
+        {
+          "path": "timezones/ro.js",
+          "size": 41,
+          "sha256": "c449e70270fdddeac4808cd22d69daf807b56d02f7aea845c28e4a89bae0c216"
+        },
+        {
+          "path": "timezones/rs.js",
+          "size": 40,
+          "sha256": "59b4e7c626a02d7a2a5a5f3cdd3c4b2e89f5ccbf4515b47ab9da3a74aeae1267"
+        },
+        {
+          "path": "timezones/ru.js",
+          "size": 38,
+          "sha256": "b04cbe1c1767398ea194462dac809220a50fa6bcf8050cfb4fb195553b7f9631"
+        },
+        {
+          "path": "timezones/rw.js",
+          "size": 38,
+          "sha256": "ece7a5456285dac7fa4a338cecede1e29f90cb8a937cdda0d00e880658cb2542"
+        },
+        {
+          "path": "timezones/sa.js",
+          "size": 42,
+          "sha256": "4d9abd2bbf4e1284faaa3c9c97ab973495943f9ffd4294d7ffb46626a7a81069"
+        },
+        {
+          "path": "timezones/sb.js",
+          "size": 44,
+          "sha256": "365b66942ccf52ce123996ff10891837dc7217ac4203a496b12071a754c4bf70"
+        },
+        {
+          "path": "timezones/sc.js",
+          "size": 36,
+          "sha256": "30f9e0db2bad294f6fee16fc738752afa18edc1463d8ba49cae552807bb7f8f4"
+        },
+        {
+          "path": "timezones/sd.js",
+          "size": 40,
+          "sha256": "4c9cc6f42035bc1baddf00fc1fa58f0281c781307d363a47e2f1a1311b428913"
+        },
+        {
+          "path": "timezones/se.js",
+          "size": 41,
+          "sha256": "b6a0d8ec15b4b6fe4d97ad849152a85e7dfbb323488bc171f79088662bbdbe36"
+        },
+        {
+          "path": "timezones/sg.js",
+          "size": 39,
+          "sha256": "a5d6376e60cf4c21d11745d79fe8d7bef2a28555367c2012f5d666b00ef09953"
+        },
+        {
+          "path": "timezones/sh.js",
+          "size": 43,
+          "sha256": "6b81029236c57a61dea294f7518f3e0393dc6d06f575cbbc775d6cbd8dacd3c8"
+        },
+        {
+          "path": "timezones/si.js",
+          "size": 41,
+          "sha256": "622be263cb2d730ebc91623b088195eaf6c5e9eb9560e99c72efd555e345b409"
+        },
+        {
+          "path": "timezones/sj.js",
+          "size": 44,
+          "sha256": "b8080e9dec0cebea923f95581579ec6150ca09f1bd235ef742f9db2cad8ce1be"
+        },
+        {
+          "path": "timezones/sk.js",
+          "size": 42,
+          "sha256": "28ee4f5f7f3aedcb2793dac368a1562449a80913805be64312da1d6f29411dbc"
+        },
+        {
+          "path": "timezones/sl.js",
+          "size": 40,
+          "sha256": "4ccc2ed3ff14fbc9d24b24305e800b8e77dc51388d82a21ab3785a5566046ecf"
+        },
+        {
+          "path": "timezones/sm.js",
+          "size": 42,
+          "sha256": "9c0672c461c2836313fe3ce22877f40acd2ae20e5522cc4c236a87575c555c16"
+        },
+        {
+          "path": "timezones/sn.js",
+          "size": 37,
+          "sha256": "1e0387d0728479d774958b4e76067e7e2539242ee66c8cbba334c7398111261b"
+        },
+        {
+          "path": "timezones/so.js",
+          "size": 41,
+          "sha256": "b4625fe962d04a3acda8f9e83a94a3929e4dae59562355d6433639cd6d831625"
+        },
+        {
+          "path": "timezones/sr.js",
+          "size": 43,
+          "sha256": "24ff21e92a67294ed85cb26760f60d6852c0d6d9d33eee9a7836f5562cd2357a"
+        },
+        {
+          "path": "timezones/ss.js",
+          "size": 36,
+          "sha256": "8fe2314e9b16ff43b36d1052932897358980005502f20352c94eb3fc64b16ed0"
+        },
+        {
+          "path": "timezones/st.js",
+          "size": 40,
+          "sha256": "ac0ae9a6227672df1e73cfc8d8c0d2f7a85a3969fc512ffdee02901b17aff4cf"
+        },
+        {
+          "path": "timezones/sv.js",
+          "size": 44,
+          "sha256": "6c34b04fd6f3418542587e0246ffa9201637ba38ef46f94fedf15922fb56349d"
+        },
+        {
+          "path": "timezones/sx.js",
+          "size": 46,
+          "sha256": "43e7fa837e0202be3937d67b3b6447dec591da3316fad137df1ad4c119bea0c8"
+        },
+        {
+          "path": "timezones/sy.js",
+          "size": 38,
+          "sha256": "0ccbdf0f5a449d73e39fb78d5da73931c9e61d7bfc8dad841c91b4c8fb30a3d9"
+        },
+        {
+          "path": "timezones/sz.js",
+          "size": 39,
+          "sha256": "49acccc20bc0d0287c2d059ae83055dd7985e0c20afcca62b89da36ae879efe5"
+        },
+        {
+          "path": "timezones/tc.js",
+          "size": 43,
+          "sha256": "a8a30f23563015307c94310e7dcc369da5d0f46135d43b606de07956adf5a5fc"
+        },
+        {
+          "path": "timezones/td.js",
+          "size": 40,
+          "sha256": "c3d5c29362f6f8e35b7d1950f24ccb4ff38e4ac8ce241daa0dba5a3d58488f4a"
+        },
+        {
+          "path": "timezones/tf.js",
+          "size": 41,
+          "sha256": "5762c227b0a51f48c2243bd9a171db2309492d370c4c4db8fbb432cf0c23dabb"
+        },
+        {
+          "path": "timezones/tg.js",
+          "size": 36,
+          "sha256": "c68c49a1b703d6fcac546f9476ec2e1ca12b7145d8e4d9a2bb652707dc7a129a"
+        },
+        {
+          "path": "timezones/th.js",
+          "size": 37,
+          "sha256": "6f33434e2fb7935cb0ba3bc1ab77717d5f0e9904a4838923155e62d3e7a8e2a1"
+        },
+        {
+          "path": "timezones/tj.js",
+          "size": 38,
+          "sha256": "a6b31762c61fff76ba1cd56141666a4af6386e79812a0a83d2f8fba25e5c250f"
+        },
+        {
+          "path": "timezones/tl.js",
+          "size": 34,
+          "sha256": "505cd1c0cc59af1ac7c708e6e76562e257057b153b6cf4dcd81da22973a70054"
+        },
+        {
+          "path": "timezones/tm.js",
+          "size": 38,
+          "sha256": "0a0dca2cb5c93e1856185eaba58c18cb3a6afd918b7cb7e0a2cfa421fc69f41a"
+        },
+        {
+          "path": "timezones/tn.js",
+          "size": 37,
+          "sha256": "614c093c34d93d5db46cd8709ef75d916b745ed74bf1218a0fb080c1b77ebcd3"
+        },
+        {
+          "path": "timezones/to.js",
+          "size": 42,
+          "sha256": "818e8b2d8bb818dac922e23c0f75a33c38f4506cdaf99f4b7b7f75c467309319"
+        },
+        {
+          "path": "timezones/tr.js",
+          "size": 40,
+          "sha256": "2aacfc99780dbb58e489607e7c33250c8e332d99ac0af0a39d47a4cdc1d9e5ef"
+        },
+        {
+          "path": "timezones/tt.js",
+          "size": 46,
+          "sha256": "83069b1d6100b10f6e380df941cc264fbf605cb51e1c6ab0089c3df3cad9ba94"
+        },
+        {
+          "path": "timezones/tv.js",
+          "size": 41,
+          "sha256": "2bada2ff9ec4473aab13e5fc9a3f591c7f755861a444984fbb8a630b0cce805f"
+        },
+        {
+          "path": "timezones/tw.js",
+          "size": 36,
+          "sha256": "3c24d95ec53316f298a696b721eeaef3100817e1d5689975418a9c62433e0db7"
+        },
+        {
+          "path": "timezones/tz.js",
+          "size": 45,
+          "sha256": "2533de912cd6cd0240e226978974e67c0217c7d402d66c472e976cf653d502c2"
+        },
+        {
+          "path": "timezones/ua.js",
+          "size": 36,
+          "sha256": "4254835be01fc17a6fa20a8399ca164941730b631d740d9d276ef14de3f93cf9"
+        },
+        {
+          "path": "timezones/ug.js",
+          "size": 39,
+          "sha256": "07d144ed6c24b707b40ece62e4393d458f167c096635d5706e2faf3b8cf2d252"
+        },
+        {
+          "path": "timezones/uk.js",
+          "size": 38,
+          "sha256": "52ab0c5d1e653fbbe8d54c752a88bdd06340bf0fd8666c4b82bda7183a0af7aa"
+        },
+        {
+          "path": "timezones/um.js",
+          "size": 37,
+          "sha256": "1326b06cc357bd1c603aa17bfdde31ef49a92be41c7ff5ea2e82aa4c7d7b7377"
+        },
+        {
+          "path": "timezones/us.js",
+          "size": 41,
+          "sha256": "6da10abed5c4a6c69fafd81cacc265b197ba427829b281f7ec1f29109b454c33"
+        },
+        {
+          "path": "timezones/usw.js",
+          "size": 44,
+          "sha256": "f4216d9b069c9e7403638f451cbf7fcc91b1e0396691c7faf6004d633978eabf"
+        },
+        {
+          "path": "timezones/uy.js",
+          "size": 43,
+          "sha256": "939fa7d89c80568d42459c877a4051d2751ad92ba77d92165996aa98ad5a84b1"
+        },
+        {
+          "path": "timezones/uz.js",
+          "size": 38,
+          "sha256": "bca3fb12a122b62e8539d6d409a7d1894b8bdfaed4b72e357d314add018ddc25"
+        },
+        {
+          "path": "timezones/va.js",
+          "size": 39,
+          "sha256": "e06dbfb530d9e7e12c937bd80d3aef8cd6e64ed084d9e475a085ee45c2523fe7"
+        },
+        {
+          "path": "timezones/vc.js",
+          "size": 43,
+          "sha256": "3fb5ee92e2ca0ee40fb4eeb0dd6ca247c56568e6c03fa82f6236dcf99fffaf9a"
+        },
+        {
+          "path": "timezones/ve.js",
+          "size": 40,
+          "sha256": "08e735803fe050c312f5e7239e0d987a28e706a5e248060d3dec052bff18e19c"
+        },
+        {
+          "path": "timezones/vg.js",
+          "size": 40,
+          "sha256": "230a1ac37be4622d14a47cbf954ca958b6dc14152116ba4e160f7cc60c83bbc4"
+        },
+        {
+          "path": "timezones/vi.js",
+          "size": 42,
+          "sha256": "832e59439c1642b29701d4c521c12eecfd327f197cfe6c42676befedaa55cb73"
+        },
+        {
+          "path": "timezones/vn.js",
+          "size": 41,
+          "sha256": "e77f0dfe499ce4bdd8c19e9aa7ab0108b90f4914124de8590afc5fb18a1790f8"
+        },
+        {
+          "path": "timezones/vu.js",
+          "size": 38,
+          "sha256": "95fe9ec1fa43cc35179bce1e75dece1ff950f1ad64d5a9a444815ee95daee959"
+        },
+        {
+          "path": "timezones/wf.js",
+          "size": 39,
+          "sha256": "f322020eae7ae285a4714472aa42e2a66be631d21a724bd67b8a6b953b7c4d06"
+        },
+        {
+          "path": "timezones/ws.js",
+          "size": 37,
+          "sha256": "8c2d52be623760f20d5cae04df6e87c36a000750eb8f4142cb1c73efb24d5c3e"
+        },
+        {
+          "path": "timezones/ye.js",
+          "size": 34,
+          "sha256": "df9511de2648809256250d2e1bb8e2dd33dd494b86d5bc5dd237c417e61c3634"
+        },
+        {
+          "path": "timezones/yt.js",
+          "size": 39,
+          "sha256": "042585a62145dde02e05321ee6c700b72278ca60ab73b18fc4ad6fea31ff1e79"
+        },
+        {
+          "path": "timezones/za.js",
+          "size": 44,
+          "sha256": "d1a237e30152cd276e491132d7bff3e8f8896a1a4a0480a4301b9fa92ebdbadb"
+        },
+        {
+          "path": "timezones/zm.js",
+          "size": 38,
+          "sha256": "80cbab0d64062e8775972712b2629010c174180b567ee0c90f45514f562f4104"
+        },
+        {
+          "path": "timezones/zw.js",
+          "size": 38,
+          "sha256": "cd25dfe2c8703b4c5632b8617fd1b06717fbd110c50030e7b0374642f51b02e1"
+        },
+        {
+          "path": "webrtcProtection.js",
+          "size": 4360,
+          "sha256": "6ecc3037f5dc4b3c6eef873483330ea80475809675fae7bc95a791bc47af327c"
+        }
+      ],
+      "manifest": "{\n\"update_url\": \"https://clients2.google.com/service/update2/crx\",\n\n  \"name\": \"__MSG_extension_name__\",\n  \"short_name\": \"__MSG_esn__\",\n  \"description\": \"__MSG_extension_description__\",\n  \"homepage_url\": \"https://browsec.com/\",\n  \"default_locale\": \"en\",\n  \"icons\": {\n    \"16\": \"images/icon16.png\",\n    \"48\": \"images/icon48.png\",\n    \"128\": \"images/icon128.png\"\n  },\n  \"permissions\": [\"proxy\", \"storage\", \"webRequest\", \"alarms\", \"background\", \"browsingData\", \"declarativeNetRequest\", \"scripting\", \"webRequestAuthProvider\"],\n  \"content_scripts\": [{\n    \"matches\": [\"https://*/*\"],\n    \"js\": [\"browsecSiteContentScript.js\"],\n    \"run_at\": \"document_start\"\n  }, {\n    \"matches\": [\"https://browsec.com/*\"],\n    \"js\": [\"orderStatusButton.js\"],\n    \"run_at\": \"document_start\"\n  }],\n  \"content_security_policy\": {\n    \"extension_pages\": \"default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://*.google.com https://*.gstatic.com chrome:; font-src 'self'; media-src 'self'; frame-src 'self'; object-src 'none'; connect-src 'self' https: http://detectportal.firefox.com http://*/api/test http://connectivitycheck.android.com http://example.com http://*.webstat.me http://*.webstat.me/*  http://www.root-servers.org http://prmsrvs.com http://*.prmsrvs.com http://trafcfy.com http://*.trafcfy.com http://prmdom.com http://*.prmdom.com http://frmdom.com http://*.frmdom.com http://static-fn.com http://*.static-fn.com http://fn-cdn.com http://*.fn-cdn.com http://bd-assets.com http://*.bd-assets.com http://cdnflow.net http://*.cdnflow.net http://promptmesh.net http://*.promptmesh.net http://contentnode.net http://*.contentnode.net http://swiftcdn.org http://*.swiftcdn.org http://rapidwebserve.com http://*.rapidwebserve.com http://datafrenzy.org http://*.datafrenzy.org http://fastcache.xyz http://*.fastcache.xyz http://quickedgecdn.com http://*.quickedgecdn.com http://cacheflow.cloud http://*.cacheflow.cloud http://cacheflow.live http://*.cacheflow.live http://cacheflow.pro http://*.cacheflow.pro http://cachequick.info http://*.cachequick.info http://cachequick.live http://*.cachequick.live http://cachequick.pro http://*.cachequick.pro http://cachequick.xyz http://*.cachequick.xyz http://cdnaccelerate.site http://*.cdnaccelerate.site http://cdnaccelerate.space http://*.cdnaccelerate.space http://cdnaccelerate.xyz http://*.cdnaccelerate.xyz http://cdnexpress.art http://*.cdnexpress.art http://cdnexpress.live http://*.cdnexpress.live http://cdnnetwork.fun http://*.cdnnetwork.fun http://cdnnetwork.live http://*.cdnnetwork.live http://cdnnetwork.xyz http://*.cdnnetwork.xyz http://contentboost.click http://*.contentboost.click http://contentboost.website http://*.contentboost.website http://contentrush.fun http://*.contentrush.fun http://contentrush.space http://*.contentrush.space http://datadispatch.xyz http://*.datadispatch.xyz http://datadistribute.cloud http://*.datadistribute.cloud http://datadistribute.live http://*.datadistribute.live http://edgeaccelerator.space http://*.edgeaccelerator.space http://edgeaccelerator.website http://*.edgeaccelerator.website http://edgecache.fun http://*.edgecache.fun http://edgecache.live http://*.edgecache.live http://edgecache.online http://*.edgecache.online http://edgecache.xyz http://*.edgecache.xyz http://fastcontent.live http://*.fastcontent.live http://fastcontent.store http://*.fastcontent.store http://fastcontent.xyz http://*.fastcontent.xyz http://fastfetch.fun http://*.fastfetch.fun http://fastfetch.info http://*.fastfetch.info http://fastfetch.live http://*.fastfetch.live http://fastfetch.xyz http://*.fastfetch.xyz http://quickcache.click http://*.quickcache.click http://quickcache.space http://*.quickcache.space http://quickcache.website http://*.quickcache.website http://rapidcdn.click http://*.rapidcdn.click http://speedstream.click http://*.speedstream.click http://speedstream.info http://*.speedstream.info http://speedstream.live http://*.speedstream.live http://speedycdn.fun http://*.speedycdn.fun http://speedycdn.space http://*.speedycdn.space http://streamlined.delivery http://*.streamlined.delivery http://streamlineddata.space http://*.streamlineddata.space http://datadistribute.xyz http://*.datadistribute.xyz http://edgeaccelerator.xyz http://*.edgeaccelerator.xyz http://rapidcdn.xyz http://*.rapidcdn.xyz http://speedycdn.xyz http://*.speedycdn.xyz http://streamlineddata.pro http://*.streamlineddata.pro http://speedcdn.me http://*.speedcdn.me http://cdnflow.xyz http://*.cdnflow.xyz http://cdnboost.xyz http://*.cdnboost.xyz http://tiktokcdn.org http://*.tiktokcdn.org http://fastcdn.club http://*.fastcdn.club http://cdnboost.me http://*.cdnboost.me http://edgecdn.org http://*.edgecdn.org http://speedcdn.pro http://*.speedcdn.pro http://cdnboost.org http://*.cdnboost.org http://cdnbridge.org http://*.cdnbridge.org http://cdnrocket.org http://*.cdnrocket.org http://datafrenzy.org http://*.datafrenzy.org http://cdncloudhost.com http://*.cdncloudhost.com http://cdnflare.org http://*.cdnflare.org http://cdnaccelerate.com http://*.cdnaccelerate.com http://swiftcdn.org http://*.swiftcdn.org http://cdnexpress.org http://*.cdnexpress.org http://cdnstreamer.com http://*.cdnstreamer.com http://cdnflow.net http://*.cdnflow.net http://cdnzone.net http://*.cdnzone.net http://speedserve.org http://*.speedserve.org http://staticrush.com http://*.staticrush.com http://contentnode.net http://*.contentnode.net http://bd-assets.com http://*.bd-assets.com http://fastcache.xyz http://*.fastcache.xyz\"\n  },\n  \"manifest_version\": 3,\n  \"version\": \"4.3.0\",\n  \"optional_permissions\": [\"management\", \"privacy\", \"tabs\"],\n  \"minimum_chrome_version\": \"108.0\",\n  \"background\": {\n    \"service_worker\": \"background.js\"\n  },\n  \"host_permissions\": [\"<all_urls>\"],\n  \"action\": {\n    \"default_icon\": {\n      \"16\": \"images/icons/16x16/disabled.png\",\n      \"19\": \"images/icons/19x19/disabled.png\",\n      \"24\": \"images/icons/24x24/disabled.png\",\n      \"32\": \"images/icons/32x32/disabled.png\",\n      \"38\": \"images/icons/38x38/disabled.png\"\n    },\n    \"default_title\": \"__MSG_browser_action_inactive_title__\",\n    \"default_popup\": \"popup/popup.html\"\n  }\n}",
+      "review": null,
+      "addresses": [],
+      "coverage": {
+        "scripts": 262,
+        "parsed": 262,
+        "textOnly": [],
+        "addressLists": [],
+        "skipped": [],
+        "libraryDataFrom": "2026-12-22"
+      }
+    }
+  ]
+}

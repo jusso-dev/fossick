@@ -1,0 +1,1001 @@
+{
+  "$schema": "https://fossick.middler.io/schema/results-1.json",
+  "schema": "fossick.results/1",
+  "tool": "Fossick 0.2.0",
+  "exported": "2026-12-23T04:24:43.769Z",
+  "count": 1,
+  "results": [
+    {
+      "schema": "fossick.report/1",
+      "tool": "Fossick 0.2.0",
+      "analysedAt": "2026-12-23T04:24:39.652Z",
+      "identity": {
+        "id": "gebbhagfogifgggkldgodflihgfeippi",
+        "name": "Return YouTube Dislike",
+        "version": "4.1.7",
+        "description": "Returns ability to see dislikes",
+        "author": "",
+        "homepage": null,
+        "manifestVersion": 3,
+        "browser": "chromium",
+        "icon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAACACAYAAADDPmHLAAAS8npUWHRSYXcgcHJvZmlsZSB0eXBlIGV4aWYAAHjarZppcuM4Ekb/4xRzBAKJ9ThYEhFzgzn+vATl3XKXu9uKslSkSAK5fAtgp//773b/4SflVF1MpeaW88VPbLGFzod6vf3o4/0+5q94fr/8+Mdv7749EXgX3uU+WOLjrDyOv3w/v75zo29O+PTpAnl9THj/4NIfx8MVPoyoNW7x/qe+/dt71b31nl2PmTDke1L3I9zLbfjiIEpyLsu8Cv8Sn8t5NV716tf08VrXvAav6ZsPXq7to1/Od7+9+sX79JMxxqCh8B7CDHKOVSmhhSmXeIn28jsUabKkSpAZVESik/A6Fn+e287zpq88eXm+Gjw381zy48v91Rf+5LX3vIiR98zeP2LFuEKwPHgLo9hvvkZC/H7kLZ0Av7xef9y7xAoZTCfMlQn2a9y3GMm/1ZacAhC+l3i/68uXZVkLp0oiz04MxgspuLKX5LO/SgjF+yihkqDOyIPEMMiATyksBhmiSCY3lTri2VxT/PluSOE+TquQnyRZCrlp0klWjIn6KbFSQz1JiinRZSXV1FJ3WXLMKedcsvVcL1JiSSWXUmpppVepsaaaa6m1ttpbaEJLppZbabW11jvP7NH11Lm6843eRxgy4kgjjzLqaKNPymfGmWaeZdbZZl9hyYorrbzKqqutrl4pJadRk2YtWrVp39Talh132nmXXXfb/TVrj6x+ef0ia/6RtXAyZd8rr1njaCl2o3MLbziTLGdkLERPxotlgIIOlrOr+hiDZc5ydrVAV6TAIJPlZvmrO59JYVQf0vavuXvL3B/nzRHrv8pb+JPMOUvdv5C54FQ+5e2brC1DwnkydnehxfQSuo/zWnuonWCH+8N573P13DYT22PrXD7v1epam3vUuaP2sjrhiXxVV+spECkmkQh28XkNrS0t6rx2bdzBe1q+F908c9bEkFriyFWrHVnCWDUG+6yzM3sdDWDbXHrlMvzWvpTxbNFhXwqZ61qbDCwtKXtSCXY87sXx63xnkNj7we7rk9MEfefaFTTeKW+Jdr4Rtt0kcsOpOX8Zu/uDwdfdNV1b8waAy+6jtM79LA1c3WxMuThwO5W4nt+E9xoZiDYSsIMvdiSnWBZFW7YUvabs5dKYXKsc5nKwaotQYGH0/PwWj3CdYDFpC9dwRMuC/oj5W8SpE4v5ibhR56eYf7iJRdzd8bquE7ETLqb3JebX9Yj6iTk3+BJ19+Q2xhkWtLeQ/Rz16R5Bf4v5NzfoneKuOWj3q23ae4/IJWOAW6Ms6U2z613q6GGtFmvtgwS0ljhEbzYZgT4hLiVkWqXE5O1xXqEjb/9hxj71kwR3VeL7FtwGKO1pEa5EIb1FZdZKKCS1MkpPxGfoZkxEensmAmZnbljvggf3aN0ld+Lv+zxq+nGfk3rZ/a0gFbA7I/Jd1liBOKUNkO2cVLikzGmnAVMLVc6vU/h+BgDbqMvr1oUkaj1XyTMP0GuBGL5J1cnhDoqNAfTuMVvLadVZI+WRABQOqt2RXguBe0V7pJ/5xBDZlpvWwhiAmA3gNpBpFGaaxgbFfbsKkQEmS+6qeYi4KNYhEw6QOevIibztvih0adMzpF255Ui5rQJuDwp/BdBvEKqUlJodQzvyWBIJ4Lp8QhfTCKUHrRvsvww6w2h1lw84+u27e3JihlVQEXtQfpqX1TEZ80GZbUYuSwvFZEwqwSel9Ny8dBAAIqR9cOkFGNdVsl4I10mvk4qkXS/YpXHJBBdgExRo0tSiWkKCNrJGd0A/c6k2IhvpuaCjkO+OHr7WGnOE3CnzEDRT8jKmRjKaAo0si75S61ey1sq0kixGGwAF7Cak0fqbdJkeXXlSBJDoOqBs/VI0QF79xGEbimdXP0cHZLuDrER5Sg190zE2+ZU7cpfqV62LQcPedaqPTVeKLg9L16RuGyKOCFMoetcw3KnkekrfpVPrED3JjEY/wythKDWUOmeJwWdnbDjoG60EYwICNMda95ioo536XQW4iB/f3U9f0CQTNYFFKDJN4WiIrXAAcTLJY2W6iUkIeXOnvwvVXL2B2OBUJZqolU1GuF6BbcqAFosZ1YC2AElmKxoNaY0k6GMQchAQ9MEG+Pr7E++P7zh8439MmwjyfKn5hhCSCVSsmyBXSG3JgTx6B/nR6xv+nXcPaN3ouMTTwz6APIS0oCCmlbA274Yg0i6x31bCFfaY4LMxxlhlhHlgK/FWkCjTgzHgIdQBLJdZyKS0jTZxtXC7GQY3SnQYxSCGRRopH2o969p5pEe1qRft8XPlleOOPGObKMVxGAQHd6EoGcq8Fh4CcGZefYPPfhsXQC49bjBn0a+AJNKzptVrdg1xx9SpsgWe6UDoGbzDXgjSqLFBK8jNuCHFOsFEgXcmY9/+Up/7ysykD3X2VcaOEESpMXukNaXdA1IzdqAN64fsnL0MfUHPb9+dfTjxhVo0TfO/5ZZQ1thPzyg8XvEJaEhr7hkdhBAI8aGjfLpbocpnFfW80tz+UGpk90up/VmluVNqaTT1dRCdvhuNXlQm/OVnAepNMCRSsdH5EFjHvQueETYjbXiALKaWHb5waYSbkn11mfKPy1QwUjzMLCMvZBa2QGE8RFiIaCMYcZ1KRzJ3UrtGdkUtp82mgs/Uq88W4PMY75xw7DMqCDi9LTazIk1o9WwkT6/FLCYxLC8HAWLcg5yMW7d18X2ASZsCSqDqPSmBHukohP08+kAY0enmbc9JfLhwExH41zJsnlBEW2g2Cj4DdCgsgPWiLMpEivTUvMw16IfgMjpKjZwvpZYpQVrcJ4wUgrLKwlPDJvgoAIxAcSmuZddOB3UELYYJNYMMbW7jlPCfmasRA6d3su9Q+qJ1BqHIcVhztEmFMwiep7Y6BVfTT8XEAId6QoxuOp+mwTM2ZrWWjBW1wE/Dep0JNcYE9aPqGACxoZ8gj+LVVMrq/PcGtn0BGjnd9Vahh+tTtdHnB5ZRQ+UWYf6W87SovJxz352s6BOZhWA0z4h9IDmA0ZEZCCXUCmWBrEcYz9vohO1Ojs2L4Jc+nnp3ZgllvC8CGPYBUHrJ1Bo3PG1cBiOixqnlG5IrBdz7Z5hAZ61SpHs9987X8KCdKSCGC1sj69t0erVZAF8EF2PCjdCooAF85CvScS0/spqV9W3iifkSuoouAfP5Ei54J3q9VBQbDhXTrBKIzlrJmg6OGIZnYN1Dbc0Jf9dnMgvx5MCQfWISiskpyvSEFA2SDJblBc6oYUUVKt2MH6Zrue0wP11A0R0FPKrTiGahEDZcP9eNNSljx1KUkvIAH6hkOCnkjQ6Bb5ipaVEUSzKcyooY5RHF8CgZOaP3sfWtbaDgHttEzdLP0e/SKMaex+y6gRQFb0ez1QHMzhwOiuAJiwnmiQpCO22ckg+2vkKnTdjfnArOcN3OjUZGF4BgYSEroxBuk44u0IFmsSLOBQMPRKG74ZE0UcNUa8CBN3KOcLL6gAqYOnaCDhncmqRW66XmGuoDsJkx8xSEvJ7nQhLwAbkKd9Iq594JJbTATMvU5i3JbmADdmCG704+zgHSm/HteRsfCiGYazJxdNc1F0THPEXMrJod0rQt39TrON34/fGO3uN/cXCYvFxrYuncBpX7ubOtqiCY55tanRuV+VXKfys53QfFeYtH6DL5BYwhCDpi2BaPPWKCF7LTYg7ddZOkINd9/yquzx/q/pQ9n96X/eeif5S8e1rzH0oeKHgUPcIqXSviM+MYWYpHjKFXvLsATCwEXkhA6AWA7dBOQSbwKQOvu4dg7kkoHxyfmJMD3hlktEU2YtnjWHha+uKafQCzaktIIIrSA5anHRa8amA06aSM6kA3SdjGwgAoVgeGa+A0Jeuu0xW04OmKyZWpgRmYUp0NH6Q7FLM1ao6yRRgyIMJoP9rKrF6xkocwnBKtYe6VqcH0NlhFLMwcaVB0BdTK8Og5OmYG0p4Em4gyNV5PVv/zupV/1yhav2IWEL490Z7jAOwjfzkdQfv1nHs5OQ+LeNQm6cGo7YpUUGoGftdF66xAMc1Xf/bJnk339JSCvoKsIGPF+lDKtUyBcEOrKD6TLKFJbyh2Ymb5zwzQ13c4H35NuHPvSpVgGaD8oZ12eh4hYKuCdzXBOoM5+Y6EX70n0ojFkWy8Y6wxTaYluD9SJihytAWAMWEh3END62NekeW4OPKH0AHaqJM5zXioZARzF3B8t0h/XBRkKJZuLJmJR2q85WX9eHxAX0hUVM8g4DQ0YNADNbQFsZEW3b0qJG97Ub27wxjTVKAqRrLWowADj0sImh7ucDSfn8r1W4u7fybT31S6+2cy/U2lu38i09+/u2cnfvvuPkqyz0ZZnp/5pMbcOzl2xBhJ/yjHHorrum56+qDH3p1z98nvJZlpkCPKTJKZv/xBk7n7Q0yQkYfy4oUwwkR3yVMh3Gq/TecOoEyr7z2CSVR6oKK9n4AvhASrOpCD2qRlEOQtIbRDlS4yKJpakFpC59NqArYDdIgRaJbHMC1aag+6oZ9adYyFGu8/2sw/eXcfC/37OscNtIApaIKNwVQP8TNV8yhYgl6Drfg4FGQ+3FJ3Q4bWDoSUVqK1J9zVgGzS2nzdX4UAj7olwsBB+jEq4gkaDEi4CUlgIOu8FBka6+mC5AtNHCLiqMyaR8w0kykG6ivDoFAlQisT40dCQ9ER30/ecAFkMBUpUI5kW8Yzxgn3qinMf5ZMQTpYZIagKZTMAwWIkYwYsbWffA8dYsZOCRyJMSp+CYqx2KIrUiJMLG7sc/ldnW3bgOEpJDHlQdX2hhpFZja1DFdYBwdUFFydGfuLI7PFGLTjMFHQ7LxU9JHey8iw7zjbD8hNHyoMWjyR60zNn6XyXmNG9mMumy2Vm8G89xLSQVMXYTLa7k63Pxs41qO9+Hs5fNj+/DpL+Zg5q1K6SAP1DLfLyy6OmRo0mrXtvZdw9/m5y7kHnVjXvZXwMoeDW8kw4J5C3cTiQh8lKMeWYme7txTWvZGTjWdfthO+uclZzLcCxhOdqYVwc7qtIi+47d3oBQsV730cNRs/GFoQ28L5cIv7Ds5ukW3J2/tiq+AdUbLP7gNYA+zMqcKQbJkU8I4ByQJ75x2wukABAWiVhyqYjTbI+HMPQucZkIhJGtIOzQNHUuhzE+pOIwIf8CoDwXIUIptNj3L+lLQ7Nc3Y248N/tc17t6K/F2Nd0g+d1ixYUMoqNFxGPQkWmTVIMJ0K/yL97JlHEn0tmMeU4a5MDTChAIVQeob3WArMV2Savb4/RFoV4T1hNrgA3BwjwhGKnUImxcHLba8IXckiiZ0iIyH81uQabaVlhmiv7dUziacnE647tplTCer46zVBkazazrbKK2My7Z0UBJ6tnSSnC2dbfsr1R/Zcwr6/V0oC+fPskA9O2HtyrYJI489tGtZKw3bBkLfwCYmW8wq5Z7Pbs6O924OjKbup8F3WvdgCqVMROY4S1v4/H5lkWWqOx9EkYo+orEwtT4dOqLJKtd74LEha5bYonwe5vKPVMR5Ptkace8F8TMlggi+xfFEWC0mdTHk7n03zqZ2I07jBFtJdUeUJH5RbT4FZHgADhJGD61Gvz20K8G1dbhvpKkJdpgmIBp9p/7GYzfLto34XXL3QOLCS4UWM/0YbB8w+mJ/npBsYUvoaxrQJRObV7PfGAi09KnpgOOTajVNT5+a9mvYsjc1TQODlbQsjGsrUmtaw7hiS2tXyRpxnhR+6SlRErlcFKbVPvCvwcwAxSwmM81FFQNTA3rb3y4EITjEjlLZDPdRz2jk9TeUlntyopwdRaJLv4f5sjVlC/qn321ZHxJtmyqknTGebo3yAmLGN1hOIPGCYeX8VYPH+Ptqf5QwscUeK0iEES7o2YUQUXw4cn/Wx/6a7S6P8iGdv82me5bO32bTPUvnb7PpnqXzt9l0f0tYI6H00OZul6ZhnYkX2dELhg1iaJi2UUEfkNaEmUcujpKv6VFL5A6BoVTELDggYH3ZFms0pweCOFueKnTpsnVysmuCVEHe9gBcZPMK5zN080NGHCm58IM6a4PN5ILwIromEFMb3GNrOhs5qBD+aL89nq7mB3/c9OGe8QffWQTfFpIv0NvKCOjDOIx7tWwWWaGT3SG2INAdSW+AvS9IBkVfbJsKcDVMhizbCEeKDqv9YsscpTPax44U+Jlf1wvcX+4t/+H7642Qf2UtRFUwHUGU7j2MBACB07HAUHks26WaOmx3+pRhqSC6rTTUA7VIh6N90Je2N4A6mmjzCTcQxU746RJQ2AJMRKr9FRcgntai4QpKpiM2HZIibix7T4gPjMxZ4LIFw59zNm2/FhAoWsdpW/cchX/Xtu45Cv+ubd1zFP5d27p/wRd/uJFnQEltHGhd1J+tI3XxaIasF51ru1hZMYgQ+rexcp8YK2F9UMoEIzMTtV0y8nsWdPCe9jdtPa/pi2V6pLO94tGma7jxWP1AB9X4D8rb3Yugtv3BPP8PmR8b3Cyhnc4AAAGEaUNDUElDQyBwcm9maWxlAAB4nH2RPUjDQBzFX1OlRaoOdhBxyFCdLIiKOEorFsFCaSu06mBy6Rc0aUhSXBwF14KDH4tVBxdnXR1cBUHwA8TNzUnRRUr8X1JoEePBcT/e3XvcvQOEZpWpZs8koGqWkU7ExFx+VQy8IoQgBAwgKjFTT2YWs/AcX/fw8fUuyrO8z/05+pWCyQCfSDzPdMMi3iCe3bR0zvvEYVaWFOJz4gmDLkj8yHXZ5TfOJYcFnhk2suk4cZhYLHWx3MWsbKjEM8QRRdUoX8i5rHDe4qxW66x9T/7CUEFbyXCd5igSWEISKYiQUUcFVViI0qqRYiJN+zEP/4jjT5FLJlcFjBwLqEGF5PjB/+B3t2ZxespNCsWA3hfb/hgDArtAq2Hb38e23ToB/M/Aldbx15rA3CfpjY4WOQIGt4GL644m7wGXO8Dwky4ZkiP5aQrFIvB+Rt+UB4Zugb41t7f2Pk4fgCx1tXwDHBwC4yXKXvd4d7C7t3/PtPv7AVb4cpy/J7ghAAAACXBIWXMAAFXlAABV5QGUf7F3AAAAB3RJTUUH5QwJDzI4/IspyAAABsZJREFUeNrtnUtsFVUYx39TChREpSJQWEBELPJoQTEksoAiD6UUhQUxkcAGBDGhJW4aFjw2GqIJrgwPV3QJRoMQAalgKBA1KSjyKqE85CUvC+VhSoXjYsYIpMC9vTP3zpnz/yezoLnhnvn+v/N93zlzZwYkSZIkSZIkSXJLXtRfYGAQ8C4wGhgGFAJdExbH68A54AiwEdjsQZPTABgYDnwKTHJwYt0APgM+9+BmhnF8HvgIGAf0ytwWLgE/ACsjgdSAZ6DaQKsB4/hxzMCQDGLZ18CpiMZ23GQOVJvmfyHjHziaDYxtZzxrIh7bl2EDsFiGt3n8ZeDldsSzKeJxXfRCNP8V4Gego3rrNnUYGOFBa4rxzCfFz2ZiW16I/9nHMv+xGgJUxWmFBnheSLO/FPhNHj9R14C+HvydQkw7AneiHlBYGaBS3qak7sC0OA0oL4TZ3wN4T96mrBmJAgCYC3SRrynr1cTsBBroADQC/eVrWrtxz3r+bqH1PcA7Mr9dky4210IyBWCh/LRb7QbAwFDaucUpJaMJrCI7mxVS3AAw/jV9Lf0czgDvA08pfA4CECz9PlDo3M0AbwMvKHTuAqCln6sABEu/sqyOsE8fKCyUUzHJAJVZX/qVlEBjI1RXQ6dOcixXABj/UubMnIyysBBWrIADB6CiQq7lKAPMzfnSb9Ag2LQJtm/3M4OUHQCM/7kFsRn1hAmwbx+sWQO9esnFLGSAqcCAWI08Px/mzYOjR/3+oHNnuRkhAPFd+t3fH8yYIUfDBiC4s+WN2J9JcTGsXw+1tVBaKmdDzAALsemq3/jxsH8/1NSoP8gUgGDpN8u+s8qDWbOgoUH9QYYZYA42X/Xr3t3vDw4eVH+QLgDB0u/DRJzlwIF+f7BjBwwfLtdTzAAVsVv6Zapx4/z9g5oa6N1b7j8BgGRe9fuvPzh+HJYvh4ICAdBG+h8MjE/0mXfrBsuW+Y3i7NkCwOqlXybq1w/WrYOdO2HECAFg4BlyddUvlyorg/p6vz8oKnI6A8zBh8DBfBj0B3v3OtMk5j00+z1c/sFnayusXQujRsHFi06ccv5D/54CFDtpfm0tLFoEhw453QO494PPI0egvBwmTnTO/AcAMPASMNGZM7961Z/xJSWwZYuzVe/+EuDGvX6trbBqFSxdCtev47ryg9n/NDZe9UtXmzf7s76xEenBEpDspd/hwzB5MkydKvMfBiBY+i1I5NldueLP+NJS2LpVbj+iBLyVuKXfnTuwejUsWQLNzXL5CQBMSVydr6qCEyfkboo9wOhEnMm+fTB2rF/nZX5aALxo9RlcuADz5/vbt7t2ydF2lAA7X9+iOh8aAPlW1vnKSjh5Ug6GtA9gh+rrYcwYv87LfIcAOH/+/zpfVyfXQpRn/GfXxlc9e8Lt23DrVpLiXuTBY39wkK1nBce//l++rGmqHkASAJIAkASAJAAkASCFCsBdhcFtALTQdhyA8wqD2wDsURjcBmCjwuA2AD/iv9pcchEAz18FLFYosqrWWO0DePAtUCNfsqIWoCmFz90j+kv1zfdvBM0DdsufyHXaS8HYIDNHvULbk3ffF7YAbwLr5VGk2pbGZ6PMygZY3tZfPQNzDJwzYHSEfpSl4VCBgS0RjOGugepg4j/yy7vivx10Ov7Twgs0eTPWLi/N9y0H925OCTwI47G9TcAGD+ofC0AbA+kJFAFxe3NTDf4j7eOuu8BoD37RPAiviHUwcNOS1L9IjoUPwDBLzF8b240gyxkYacEY1xPj5y8IgGi1AZjp6TcXkZWAPTFO+18ZG++7VAMYyvF1cGeP5GAD+J0Ba15SZHMPEMf6vw2YHmyrCwDHAPgemGaT+WoAwzu2G+giV9xsAOuMza/WsxSAoTExf7eBbjbH0tYeIA71fy8w2YObAsA9AH4KzL9hezYVAOlrP1DugZ5Nl6P6n2fgRo5q/n4Dz8kFNxvAXw30SFo8bSwBuUj/vwMTPLgqANwDoAGY5MEV5d94lIDdWUz7DQb6KOpuNoDHDPRV1OMFwJAsmX/KQH8XYmpbD5CN+v8HUObBaQHgHgBnAvNPKd/GswTURZj2zxjb357iAADXIzL/rIGBinC8zX8mIvP/NHbcWuY8AAMiMn+womsHAF0N3AvR/EsGhimydkFwNiTzLxsoVUTtA2BlCOY3GXhN0bQTgGID/2Ro/khF0m4IPmmn+dcMjFIE7QegQ3DjZTrmNxt4XdFLDgQdDXyTovm3TJrP5ZGSA8EtA+MULTchuG38J2tJDkLQYqBc0XETghYDFYqKexB0MrBB5kuSJEmSJEmSJD1O/wJtDZRFQi7/mAAAAABJRU5ErkJggg=="
+      },
+      "level": "low",
+      "access": {
+        "score": 8,
+        "level": "low",
+        "raw": 8,
+        "parts": [
+          {
+            "category": "permissions",
+            "severity": "medium",
+            "points": 4,
+            "share": 4
+          },
+          {
+            "category": "sites",
+            "severity": "low",
+            "points": 2,
+            "share": 2
+          },
+          {
+            "category": "surface",
+            "severity": "low",
+            "points": 2,
+            "share": 2
+          }
+        ]
+      },
+      "code": {
+        "score": 15,
+        "level": "low",
+        "raw": 16,
+        "parts": [
+          {
+            "category": "libraries",
+            "severity": "medium",
+            "points": 8,
+            "share": 7
+          },
+          {
+            "category": "behaviour",
+            "severity": "low",
+            "points": 4,
+            "share": 4
+          },
+          {
+            "category": "network",
+            "severity": "low",
+            "points": 2,
+            "share": 2
+          },
+          {
+            "category": "remote-code",
+            "severity": "low",
+            "points": 2,
+            "share": 2
+          }
+        ]
+      },
+      "decision": null,
+      "signature": {
+        "status": "store",
+        "signedBy": "Chrome Web Store",
+        "summary": "Signatures verified. Published through Chrome Web Store and unchanged since."
+      },
+      "source": {
+        "name": "gebbhagfogifgggkldgodflihgfeippi.crx",
+        "kind": "crx",
+        "size": 2303261,
+        "sha256": "ed8a2ce0dfb6188a4066dc907dbac46f4356130df4502fc3bbdcc7a965b11383"
+      },
+      "listing": {
+        "store": "chrome",
+        "url": "https://chromewebstore.google.com/detail/gebbhagfogifgggkldgodflihgfeippi",
+        "name": "Return YouTube Dislike",
+        "publisher": null,
+        "users": "5,000,000",
+        "rating": "4.8",
+        "updated": null
+      },
+      "capabilities": [
+        "Read and change pages on youtube.com, www.youtube.com and m.youtube.com"
+      ],
+      "findings": [
+        {
+          "id": "library:echarts@6.0.0",
+          "axis": "code",
+          "category": "libraries",
+          "severity": "medium",
+          "points": 8,
+          "title": "echarts 6.0.0 has 1 known vulnerability",
+          "detail": "Apache ECharts has a cross-site scripting (XSS) vulnerability. Whether it can be exploited here depends on how the library is used.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "ryd.content-script.js",
+              "line": null,
+              "column": null,
+              "offset": null,
+              "length": null,
+              "excerpt": "Found by file content"
+            }
+          ],
+          "links": [
+            "https://github.com/apache/echarts/pull/21608",
+            "https://github.com/apache/echarts/commit/1e39b00eedda0e4a0b048e099c0e13ce7149d90f",
+            "https://echarts.apache.org/en/option.html#series-lines"
+          ]
+        },
+        {
+          "id": "permission:identity",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 4,
+          "title": "Can request OAuth tokens for the signed-in account, if you agree later",
+          "detail": "Request OAuth tokens for the signed-in account. The browser asks before granting it.",
+          "api": "identity",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 24,
+              "column": 5,
+              "offset": 522,
+              "length": 10,
+              "excerpt": "\"identity\""
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "sites-named",
+          "axis": "access",
+          "category": "sites",
+          "severity": "low",
+          "points": 2,
+          "title": "Has access to 1 named site",
+          "detail": "Access is limited to youtube.com.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 18,
+              "column": 6,
+              "offset": 426,
+              "length": 19,
+              "excerpt": "\"*://*.youtube.com/*\""
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "external-connect",
+          "axis": "access",
+          "category": "surface",
+          "severity": "low",
+          "points": 2,
+          "title": "1 website pattern can send it messages",
+          "detail": "Pages on *://*.youtube.com/* can message the extension directly. A flaw on one of those sites could reach the extension's permissions.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 47,
+              "column": 3,
+              "offset": 931,
+              "length": 24,
+              "excerpt": "\"externally_connectable\": {"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "look-alike",
+          "axis": "code",
+          "category": "network",
+          "severity": "low",
+          "points": 2,
+          "title": "Outside address that resembles the extension's own name",
+          "detail": "Attackers register names like the developer's to blend in. Check that these belong to the developer: returnyoutubedislikeapi.com.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "popup.js",
+              "line": null,
+              "column": null,
+              "offset": null,
+              "length": null,
+              "excerpt": "https://returnyoutubedislikeapi.com/"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "html-sink",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Writes HTML built at run time",
+          "detail": "If page or server content reaches innerHTML unfiltered, it can lead to script injection. Common in ordinary code, so treat this as a pointer for manual review.",
+          "api": null,
+          "attack": null,
+          "count": 23,
+          "evidence": [
+            {
+              "path": "changelog/changelog.js",
+              "line": 37,
+              "column": 7,
+              "offset": 2634,
+              "length": 23,
+              "excerpt": "obj.innerHTML = valNewH;"
+            },
+            {
+              "path": "popup.js",
+              "line": 1111,
+              "column": 31,
+              "offset": 175094,
+              "length": 39,
+              "excerpt": "if (localizedBody !== body) document.body.innerHTML = localizedBody;"
+            },
+            {
+              "path": "popup.js",
+              "line": 2059,
+              "column": 7,
+              "offset": 210510,
+              "length": 59,
+              "excerpt": "advancedToggle.innerHTML = popup_config.hideAdvancedMessage;"
+            },
+            {
+              "path": "popup.js",
+              "line": 2054,
+              "column": 7,
+              "offset": 210314,
+              "length": 59,
+              "excerpt": "advancedToggle.innerHTML = popup_config.showAdvancedMessage;"
+            },
+            {
+              "path": "popup.js",
+              "line": 2087,
+              "column": 3,
+              "offset": 211329,
+              "length": 64,
+              "excerpt": "document.getElementById(\"ext-version\").innerHTML = \"v\" + version;"
+            },
+            {
+              "path": "popup.js",
+              "line": 2147,
+              "column": 3,
+              "offset": 213301,
+              "length": 123,
+              "excerpt": "document.getElementById(\"number_format_compactShort\").innerHTML ="
+            },
+            {
+              "path": "popup.js",
+              "line": 2149,
+              "column": 3,
+              "offset": 213429,
+              "length": 116,
+              "excerpt": "document.getElementById(\"number_format_compactLong\").innerHTML = getNumberFormatter(\"compactLong\").format(testValue);"
+            },
+            {
+              "path": "popup.js",
+              "line": 2150,
+              "column": 3,
+              "offset": 213550,
+              "length": 110,
+              "excerpt": "document.getElementById(\"number_format_standard\").innerHTML = getNumberFormatter(\"standard\").format(testValue);"
+            },
+            {
+              "path": "ryd.changelog.js",
+              "line": 1092,
+              "column": 22,
+              "offset": 43990,
+              "length": 36,
+              "excerpt": "if (tooltip) tooltip.innerHTML = tooltipInnerHTML;"
+            },
+            {
+              "path": "ryd.changelog.js",
+              "line": 1051,
+              "column": 9,
+              "offset": 41887,
+              "length": 600,
+              "excerpt": "(actions || querySelector(extConfig.selectors.rateBar.mobileActionBar)).insertAdjacentHTML("
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "key-listener",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Listens for key presses",
+          "detail": "Most often used for keyboard shortcuts. It matters more in a script that runs on every page.",
+          "api": null,
+          "attack": null,
+          "count": 5,
+          "evidence": [
+            {
+              "path": "popup.js",
+              "line": 820,
+              "column": 3,
+              "offset": 162970,
+              "length": 47,
+              "excerpt": "document.addEventListener(\"keydown\", onKeyDown);"
+            },
+            {
+              "path": "ryd.content-script.js",
+              "line": 2149,
+              "column": 3,
+              "offset": 99269,
+              "length": 97,
+              "excerpt": "shadow.addEventListener(\"keydown\", (event) => {"
+            },
+            {
+              "path": "ryd.content-script.js",
+              "line": 3456,
+              "column": 5,
+              "offset": 281748,
+              "length": 199,
+              "excerpt": "input.addEventListener(\"keydown\", (event) => {"
+            },
+            {
+              "path": "ryd.content-script.js",
+              "line": 4267,
+              "column": 3,
+              "offset": 313985,
+              "length": 52,
+              "excerpt": "document.addEventListener(\"keydown\", keyboard, true);"
+            },
+            {
+              "path": "ryd.content-script.js",
+              "line": 4698,
+              "column": 3,
+              "offset": 329541,
+              "length": 47,
+              "excerpt": "document.addEventListener(\"keydown\", onKeyDown);"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "eval",
+          "axis": "code",
+          "category": "remote-code",
+          "severity": "low",
+          "points": 2,
+          "title": "Runs text as code",
+          "detail": "eval or the Function constructor turns a string into running code. If that string can come from a server or a page, so can the behaviour. This extension's policy blocks it on its own pages, so these are probably unused library fallbacks.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "ryd.content-script.js",
+              "line": 64475,
+              "column": 109,
+              "offset": 2448695,
+              "length": 40,
+              "excerpt": "…d' && JSON.parse ? JSON.parse(source) : new Function('return (' + source + ');')();"
+            }
+          ],
+          "links": []
+        }
+      ],
+      "permissions": [
+        {
+          "name": "identity",
+          "severity": "medium",
+          "summary": "Request OAuth tokens for the signed-in account.",
+          "optional": true,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "storage",
+          "severity": "info",
+          "summary": "Save its own settings.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        }
+      ],
+      "hosts": [
+        {
+          "pattern": "*://*.youtube.com/*",
+          "scope": "site",
+          "host": "*.youtube.com",
+          "sensitive": null,
+          "from": "host permission"
+        },
+        {
+          "pattern": "*://youtube.com/*",
+          "scope": "site",
+          "host": "youtube.com",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "*://www.youtube.com/*",
+          "scope": "site",
+          "host": "www.youtube.com",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "*://m.youtube.com/*",
+          "scope": "site",
+          "host": "m.youtube.com",
+          "sensitive": null,
+          "from": "content script"
+        }
+      ],
+      "contentScripts": [
+        {
+          "matches": [
+            "*://youtube.com/*",
+            "*://www.youtube.com/*",
+            "*://m.youtube.com/*"
+          ],
+          "excludeMatches": [
+            "*://*.music.youtube.com/*"
+          ],
+          "js": [
+            "ryd.content-script.js"
+          ],
+          "css": [
+            "content-style.css"
+          ],
+          "runAt": "document_idle",
+          "allFrames": false,
+          "world": "ISOLATED",
+          "scope": "site"
+        }
+      ],
+      "csp": [
+        {
+          "scope": "extension pages",
+          "declared": false,
+          "raw": "script-src 'self'; object-src 'self'",
+          "directives": [
+            {
+              "name": "script-src",
+              "values": [
+                "'self'"
+              ]
+            },
+            {
+              "name": "object-src",
+              "values": [
+                "'self'"
+              ]
+            }
+          ]
+        }
+      ],
+      "endpoints": [
+        {
+          "host": "aka.ms",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://aka.ms/signalr-core-differences"
+          ],
+          "files": [
+            "ryd.background.js"
+          ]
+        },
+        {
+          "host": "chromewebstore.google.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://chromewebstore.google.com/detail/return-youtube-dislike/gebbhagfogifgggkldgodflihgfeippi/reviews"
+          ],
+          "files": [
+            "ryd.content-script.js"
+          ]
+        },
+        {
+          "host": "discord.gg",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://discord.gg/mYnESY4Md5"
+          ],
+          "files": [
+            "changelog/changelog.js",
+            "popup.js",
+            "ryd.background.js"
+          ]
+        },
+        {
+          "host": "github.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://github.com/Anarios/return-youtube-dislike",
+            "https://github.com/"
+          ],
+          "files": [
+            "changelog/changelog.js",
+            "popup.js",
+            "ryd.background.js"
+          ]
+        },
+        {
+          "host": "learn.microsoft.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://learn.microsoft.com/aspnet/core/signalr/javascript-client"
+          ],
+          "files": [
+            "ryd.background.js"
+          ]
+        },
+        {
+          "host": "returnyoutubedislike.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://returnyoutubedislike.com/install",
+            "https://returnyoutubedislike.com/",
+            "https://returnyoutubedislike.com/donate",
+            "https://returnyoutubedislike.com/faq",
+            "https://returnyoutubedislike.com/help"
+          ],
+          "files": [
+            "popup.html",
+            "changelog/changelog.js",
+            "popup.js"
+          ]
+        },
+        {
+          "host": "returnyoutubedislikeapi.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://returnyoutubedislikeapi.com/"
+          ],
+          "files": [
+            "popup.js",
+            "ryd.background.js",
+            "ryd.changelog.js"
+          ]
+        },
+        {
+          "host": "www.patreon.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.patreon.com/join/returnyoutubedislike/checkout?rid=8008649",
+            "https://www.patreon.com/returnyoutubedislike/membership"
+          ],
+          "files": [
+            "ryd.background.js",
+            "ryd.changelog.js",
+            "ryd.content-script.js"
+          ]
+        },
+        {
+          "host": "www.youtube.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.youtube.com/watch",
+            "https://www.youtube.com/"
+          ],
+          "files": [
+            "popup.js",
+            "ryd.background.js",
+            "ryd.content-script.js"
+          ]
+        },
+        {
+          "host": "www.w3.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "http://www.w3.org/2000/svg",
+            "http://www.w3.org/1999/xlink",
+            "http://www.w3.org/2000/xmlns/",
+            "http://www.w3.org/XML/1998/namespace"
+          ],
+          "files": [
+            "icons/logo.svg",
+            "icons/server.svg",
+            "popup.html"
+          ]
+        },
+        {
+          "host": "accounts.google.com",
+          "called": false,
+          "listed": true,
+          "flags": [],
+          "urls": [
+            "https://accounts.google.com/ServiceLogin"
+          ],
+          "files": [
+            "ryd.changelog.js",
+            "ryd.content-script.js"
+          ]
+        }
+      ],
+      "libraries": [
+        {
+          "name": "echarts",
+          "version": "6.0.0",
+          "path": "ryd.content-script.js",
+          "detectedBy": "file content",
+          "vulnerabilities": [
+            {
+              "severity": "medium",
+              "summary": "Apache ECharts has a cross-site scripting (XSS) vulnerability",
+              "ids": [
+                "CVE-2026-45249",
+                "GHSA-fgmj-fm8m-jvvx"
+              ],
+              "links": [
+                "https://github.com/apache/echarts/pull/21608",
+                "https://github.com/apache/echarts/commit/1e39b00eedda0e4a0b048e099c0e13ce7149d90f",
+                "https://echarts.apache.org/en/option.html#series-lines"
+              ],
+              "below": "6.1.0"
+            }
+          ]
+        },
+        {
+          "name": "zrender",
+          "version": "6.0.0",
+          "path": "ryd.content-script.js",
+          "detectedBy": "file content",
+          "vulnerabilities": []
+        }
+      ],
+      "files": [
+        {
+          "path": "_locales/az/messages.json",
+          "size": 36045,
+          "sha256": "c9fe09550d9a428875b0fc1343e026ef722849e085651d317fea85626565c595"
+        },
+        {
+          "path": "_locales/be/messages.json",
+          "size": 45900,
+          "sha256": "e714ec5c212faee6ca2c78618306ceac6688cf4dcfc4de3adfa67b2cc667607f"
+        },
+        {
+          "path": "_locales/cs/messages.json",
+          "size": 34827,
+          "sha256": "4e2c6afbe09dde3cb87ccb1a7ff4fe49f80f7ed3dd70f22c0a065f498212d2ab"
+        },
+        {
+          "path": "_locales/de/messages.json",
+          "size": 35214,
+          "sha256": "b2f8b7370dc0f4360ee56a2c6bec473f2a5ac9e02b30e46078859bb3b22adf84"
+        },
+        {
+          "path": "_locales/el/messages.json",
+          "size": 48287,
+          "sha256": "ca2e008c3ea4ee188935b6c0a9b45da15290b25d7eb016753b29c1a291acaa1a"
+        },
+        {
+          "path": "_locales/en/messages.json",
+          "size": 31327,
+          "sha256": "c4b687aab48db124b44956dd0f6a41514e4cd946f1912650e5cd9fcfd90bfe9b"
+        },
+        {
+          "path": "_locales/es/messages.json",
+          "size": 35349,
+          "sha256": "4c79da2f88aea04fc598a2871439f0234e6cf18856da6a4e79ac7e69239eda11"
+        },
+        {
+          "path": "_locales/fa/messages.json",
+          "size": 42909,
+          "sha256": "caae0d51e496ba735db1b19225f7540436a417400613b221980d8f6d9699d8be"
+        },
+        {
+          "path": "_locales/fr/messages.json",
+          "size": 36528,
+          "sha256": "2573e46f5385434681e4946b6b0b15b16f9a0261d650532cfd16df904ea693b7"
+        },
+        {
+          "path": "_locales/hu/messages.json",
+          "size": 36216,
+          "sha256": "33d74dd5a9ac9974112ee6bed0f6cfe6bf9047bc45000dd67b04ed3b34e8247f"
+        },
+        {
+          "path": "_locales/id/messages.json",
+          "size": 33421,
+          "sha256": "bda7ba72882c7a6753209a752486b033d7c33e878d0342f68549b21c2fa0294f"
+        },
+        {
+          "path": "_locales/it/messages.json",
+          "size": 34596,
+          "sha256": "35269c4fb7575bc496619bc89598479cf828ddfa9b52cda93b2e4ed9198cf36d"
+        },
+        {
+          "path": "_locales/ja/messages.json",
+          "size": 39384,
+          "sha256": "5904d5d5d2d4ae57edcae9502c924f0eb8641f00e5cab298e02dc18e8af781a6"
+        },
+        {
+          "path": "_locales/ko/messages.json",
+          "size": 36529,
+          "sha256": "27ed1862d12e43f0371b48678e7a2004e9c5e582e91c0d37a2b54b6a729820e6"
+        },
+        {
+          "path": "_locales/nl/messages.json",
+          "size": 34335,
+          "sha256": "ee618b58566aaacbca2b96df00863e7021ca6f45e8b9f8984d8045e617f8b68a"
+        },
+        {
+          "path": "_locales/pl/messages.json",
+          "size": 34861,
+          "sha256": "4ba63de764ef6135b1c1c34a77bdee2d3ea3d6915eb53df5b4888397a76efe0b"
+        },
+        {
+          "path": "_locales/pt_BR/messages.json",
+          "size": 34847,
+          "sha256": "7b7f22759247c9fbaaf1a7a7128a7f5b793e4264cf5044c980e7255fc0432481"
+        },
+        {
+          "path": "_locales/ru/messages.json",
+          "size": 44919,
+          "sha256": "c084d63d4736b33880ec20cd5b33b8a947e28d59bd2d8950c0a4e90ee4c96501"
+        },
+        {
+          "path": "_locales/sl/messages.json",
+          "size": 33808,
+          "sha256": "9c785db9d7efec5a1f7b1a4082c76838b11c64c4ada44ad9ebe613feda1dc234"
+        },
+        {
+          "path": "_locales/sv_SE/messages.json",
+          "size": 34040,
+          "sha256": "2c8d0f55791c05456e15ed44632af084f506f3eb369dced1f6d9335c7c865fbe"
+        },
+        {
+          "path": "_locales/tr/messages.json",
+          "size": 35228,
+          "sha256": "d6df1eb6ee6b735b1a9c292674773ebbd2b4e84de22402b32415700bef5c36e9"
+        },
+        {
+          "path": "_locales/uk/messages.json",
+          "size": 45582,
+          "sha256": "b362a4004687f24263cf714621bba1f7bceeb156eae115c243e5f429bb6883ba"
+        },
+        {
+          "path": "_locales/vi/messages.json",
+          "size": 38511,
+          "sha256": "e4bc7c93914e65fea28dd348679448c8253a1ea9312d23b0853c7b5ff89ba097"
+        },
+        {
+          "path": "_locales/zh_CN/messages.json",
+          "size": 31885,
+          "sha256": "a5265ab4b30da4aa1c98e86c85c0c16cb4049c36b0f3df1a01e9bc0e208f0bb9"
+        },
+        {
+          "path": "_locales/zh_TW/messages.json",
+          "size": 32131,
+          "sha256": "c15cd6b9af178f146e8bac3879cda4009d9222bc22f3d53ffb44de6843ee3349"
+        },
+        {
+          "path": "_metadata/verified_contents.json",
+          "size": 8755,
+          "sha256": "7a47b13de19bc9392f0f7ad4e2780d263ec175250efb763de8a5073431f2411d"
+        },
+        {
+          "path": "changelog/3/changelog_3.0.html",
+          "size": 3512,
+          "sha256": "117fe9ebe78a00b691819d91b142c9b0cf9d756ce934bdcfb273a5422f93ec23"
+        },
+        {
+          "path": "changelog/4/changelog_4.1.html",
+          "size": 10220,
+          "sha256": "3ca050762f254ccf2c0f935c4c020d91fe4b2a91a572602b1807e90c76e86407"
+        },
+        {
+          "path": "changelog/changelog.css",
+          "size": 982,
+          "sha256": "815581d16e1d68793d8ab3ea0309676982e71410425517dbefc1c0b8072dfe02"
+        },
+        {
+          "path": "changelog/changelog.js",
+          "size": 3153,
+          "sha256": "efae9bb050842fa788bac8d52a76bda7fabc2904a83b854b85c42579fde83fd0"
+        },
+        {
+          "path": "changelog/images/analytics-activity.png",
+          "size": 79876,
+          "sha256": "7ab74dbdc4c2d4742d2cd125ede6bb01776560e4188d1e6ebe14f45ae4908f6f"
+        },
+        {
+          "path": "changelog/images/analytics-top-countries.png",
+          "size": 107572,
+          "sha256": "37f68031a9c3eb8e5c0ef45d8736b126d7ae1967e7e735d898b659bfb4e3f0cd"
+        },
+        {
+          "path": "changelog/images/analytics-us-map.png",
+          "size": 129023,
+          "sha256": "7f377ceab716353a41dc56af45b284ec4b4160a2997be89d04a689a0d609eb38"
+        },
+        {
+          "path": "changelog/images/analytics-world-map.png",
+          "size": 198117,
+          "sha256": "c7c7e3807ad7caf257d53ec798ff5ac307fe7e0c39346f4f38c93ed0d10c9d5d"
+        },
+        {
+          "path": "changelog/images/colorize_example.jpg",
+          "size": 8411,
+          "sha256": "efeb04b7badc07054d6f89afda81d4ea107357827088a7c64626af76c69f04de"
+        },
+        {
+          "path": "changelog/images/colorize.jpg",
+          "size": 25640,
+          "sha256": "e23565bca89bc809c4a04660d8134746b74efa6b46b4a8d97ff3d9051ca7e41e"
+        },
+        {
+          "path": "changelog/images/comments-notifications.png",
+          "size": 76849,
+          "sha256": "ef2b1deb9bb3ad9d430ce345ee6a8f666d572a6d1c1d450c53a29d5e108aa988"
+        },
+        {
+          "path": "changelog/images/comments-watch.png",
+          "size": 166281,
+          "sha256": "63d73b6cef90563a634f9f8cda280563f1bca5087d71f93a337d653e3f7e8194"
+        },
+        {
+          "path": "changelog/images/map1.png",
+          "size": 43599,
+          "sha256": "16889b2a1a63b61a23c70777d16c95eda76cab535256e91f93c2548fdc54bd39"
+        },
+        {
+          "path": "changelog/images/number_format.jpg",
+          "size": 23679,
+          "sha256": "b40ca38cded6a74a3abc8ca3bd19036d11752fcef45b1f9123b1b5666e79962a"
+        },
+        {
+          "path": "changelog/release-page.css",
+          "size": 12417,
+          "sha256": "55a9917a1742d93e36ab47b24631ef2404fe0002c63cc71112e1a03d871e68a6"
+        },
+        {
+          "path": "comments-bridge.js",
+          "size": 5796,
+          "sha256": "6fd42d5e8f215d28bcb93c335a1a57056bb6443d83c0a9b821d4934dc01a068a"
+        },
+        {
+          "path": "content-style.css",
+          "size": 43530,
+          "sha256": "fd86328aa6a8239f22275b5fbc7ff111768a7ec631c912bd7d29b5b25d0686a2"
+        },
+        {
+          "path": "icons/icon_hold128.png",
+          "size": 1931,
+          "sha256": "83c7dda0ce9b2a05e0d2cf7a73177d630fa726ba009de0d739e532b5b310c69c"
+        },
+        {
+          "path": "icons/icon128.png",
+          "size": 7093,
+          "sha256": "cd67e93f72dc331a890ff7a9cf7d7c19f593faf4bf0d205ffdc1840ae07fd509"
+        },
+        {
+          "path": "icons/icon1400 .png",
+          "size": 38592,
+          "sha256": "188dfb35b2021e0a344582bd42c5498bd38b9c56d6fb100a37b974e31fa05471"
+        },
+        {
+          "path": "icons/icon440.png",
+          "size": 15648,
+          "sha256": "70b23afadef40e1005b1ac6f3762925fdece99d11ae6068b3f7c2eda2a2f9f29"
+        },
+        {
+          "path": "icons/icon48.png",
+          "size": 4454,
+          "sha256": "fe5966540034d45ca10c9cba40920cdb2bb1586ad017db2b45a2bad7a640bd2e"
+        },
+        {
+          "path": "icons/logo.svg",
+          "size": 426,
+          "sha256": "8abeaecccdd50a58f79cc0972a81ea924cdb94f775af0c1d8f3cd184578cd576"
+        },
+        {
+          "path": "icons/server.svg",
+          "size": 940,
+          "sha256": "837f12daa10b0c8481d09bf46ea04184697bf0b9559338e9de6184477d148706"
+        },
+        {
+          "path": "images/hide-clutter-after.png",
+          "size": 3552,
+          "sha256": "da7de88fd1af666e8ca48b4cec808bb028426e22d6b5a9aaae134bd20fa366ca"
+        },
+        {
+          "path": "images/hide-clutter-before.png",
+          "size": 6320,
+          "sha256": "7be46c4c635f67a9f49ed6ba68a5c3f4be0885b73a31f2fc8f53e0f8c2c5a23c"
+        },
+        {
+          "path": "manifest.json",
+          "size": 1304,
+          "sha256": "a26b6cb742b00904237c883fe199d99cbbe8b8b26e000b09606bbd93a142747f"
+        },
+        {
+          "path": "menu-fixer.js",
+          "size": 20391,
+          "sha256": "89faab1c8ab7d3b3e2836743cc2c4f423a29954d59c03ed34eef21fd8ecc5a75"
+        },
+        {
+          "path": "popup-context.js",
+          "size": 361,
+          "sha256": "c56da148355f4869b4778a29d1531b63ec62ab03b962706a296ac20bd25c4b06"
+        },
+        {
+          "path": "popup.css",
+          "size": 21982,
+          "sha256": "34fe4e6e56682cc8866fc3fa3f7ff897a963d0a3a6090a6d105578f356eaf81e"
+        },
+        {
+          "path": "popup.html",
+          "size": 15365,
+          "sha256": "293145248513282115e2b57b85557c77d2ab132052f3dd5e92631d1c25e834cb"
+        },
+        {
+          "path": "popup.js",
+          "size": 239460,
+          "sha256": "eb38e979b5b1f9c26174fce2aa64f4c9b9a69b472104b316a037bb47011a0498"
+        },
+        {
+          "path": "ryd.background.js",
+          "size": 273909,
+          "sha256": "bcd44e060d7e6b52fec316f5954530f4319a85745449b06fc40f7621accc19d4"
+        },
+        {
+          "path": "ryd.changelog.js",
+          "size": 108343,
+          "sha256": "905ba28ed1a0b4ec5d2607bd169055768a47a2c92aae629c6f91ae7821a092d3"
+        },
+        {
+          "path": "ryd.content-script.js",
+          "size": 4954184,
+          "sha256": "ba85a51733d9142b023db36b80bc2eff139a0ef8d1a8da9d771b709c564623af"
+        }
+      ],
+      "manifest": "{\n\"update_url\": \"https://clients2.google.com/service/update2/crx\",\n\n  \"name\": \"__MSG_extensionName__\",\n  \"description\": \"__MSG_extensionDesc__\",\n  \"default_locale\": \"en\",\n  \"version\": \"4.1.7\",\n  \"manifest_version\": 3,\n  \"minimum_chrome_version\": \"116\",\n  \"background\": {\n    \"service_worker\": \"ryd.background.js\"\n  },\n  \"icons\": {\n    \"48\": \"icons/icon48.png\",\n    \"128\": \"icons/icon128.png\"\n  },\n  \"host_permissions\": [\n    \"*://*.youtube.com/*\"\n  ],\n  \"permissions\": [\n    \"storage\"\n  ],\n  \"optional_permissions\": [\n    \"identity\"\n  ],\n  \"action\": {\n    \"default_popup\": \"popup.html\"\n  },\n  \"content_scripts\": [\n    {\n      \"matches\": [\n        \"*://youtube.com/*\",\n        \"*://www.youtube.com/*\",\n        \"*://m.youtube.com/*\"\n      ],\n      \"exclude_matches\": [\n        \"*://*.music.youtube.com/*\"\n      ],\n      \"js\": [\n        \"ryd.content-script.js\"\n      ],\n      \"css\": [\n        \"content-style.css\"\n      ]\n    }\n  ],\n  \"externally_connectable\": {\n    \"matches\": [\n      \"*://*.youtube.com/*\"\n    ]\n  },\n  \"web_accessible_resources\": [\n    {\n      \"resources\": [\n        \"ryd.script.js\",\n        \"menu-fixer.js\",\n        \"comments-bridge.js\"\n      ],\n      \"matches\": [\n        \"*://*.youtube.com/*\"\n      ]\n    }\n  ],\n  \"options_ui\": {\n    \"page\": \"popup.html\",\n    \"open_in_tab\": false\n  }\n}",
+      "review": null,
+      "addresses": [],
+      "coverage": {
+        "scripts": 8,
+        "parsed": 8,
+        "textOnly": [],
+        "addressLists": [],
+        "skipped": [],
+        "libraryDataFrom": "2026-12-22"
+      }
+    }
+  ]
+}

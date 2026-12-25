@@ -1,0 +1,2547 @@
+{
+  "$schema": "https://fossick.middler.io/schema/results-1.json",
+  "schema": "fossick.results/1",
+  "tool": "Fossick 0.2.0",
+  "exported": "2026-12-23T04:23:33.711Z",
+  "count": 1,
+  "results": [
+    {
+      "schema": "fossick.report/1",
+      "tool": "Fossick 0.2.0",
+      "analysedAt": "2026-12-23T04:23:20.982Z",
+      "identity": {
+        "id": "mmeijimgabbpbgpdklnllpncmdofkcpn",
+        "name": "Screencastify - Screen Video Recorder",
+        "version": "4.25.1.5535",
+        "description": "Used by 15M+ people. An easy-to-use screen recorder for your browser. Capture, edit and share videos in seconds.",
+        "author": "",
+        "homepage": null,
+        "manifestVersion": 3,
+        "browser": "chromium",
+        "icon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAACACAYAAADDPmHLAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAaVSURBVHgB7d1PbBRVHAfw72z50zZ0qVIUSBsFBDTIgZgA1YtgZBf8RxRqC9GTcjNKNd5MOfjnIsvFxAPFi5E2hYMnKCRouNDGePEP8cDBw2oAtUSr0CXQju/t7sC23X8z82Z25r3vJyml25KQvm/f773fzJsCRERERERERERERESkMwsRZ+8/k4JtpYsfjsHOjVnDe7IgJSIbALv36y5YzSfFX7vmfCoLG8et4fQxkG+RDECVwS8lZ4GMNZQeAXmWQBRZzd2oPvgofv6o3Td6NB8Y8iSaM0Df6Cnxrtvdv8KgWB8Mcn3gTjRnAG/ekGVDhKcHVDedAiA5ZWFcvG0E1aRbABwyCOe4PqhN1wA4ekRZkLPBu6CydA+Ao79YFrg+mMOUAEjO+uAUy8I9JgXA0V0sC1wfwMwAOHry28be0TdhMJMDIImWMw6bvD4wPQAOY9vKDMBsd7eNpgSBASiv35S2MgNQ2b22ssazAQNQW5fO20YGoH5yfXBOt7YyA+BOEpq1lRkAb7RpKzMA/sS+rcwAqNET120jA6BO6d1IacQEA6CeDMLxuJQFBiA4sWgrMwDBi3Rb+e65APvA6SRmEvLauLwfX95Rm0SjvL+5A13JRYiC6zlg/Kp4u1L+8//dnsBt+xbqk4Wd2xelswv5ANR5FCs8A1s6sOG+aATAIUPw5S/zX3cXAMeICEImCkFIRG7wo2rbCuC51VCk0FZ+58J7aLCE+I/0g4Nfn+2dQMsCKPHC6lXof+LjRreV5SIwNnvWhpOD39EMXzYtW4yBrR3oW59Ea5P8/jv9gy8asVuQcW7cYi+OWhbCkwdbm/D6o0uxeXmlBKXEbJwSQQh1fcBtYNCWLLLw6ro2fNT9QJXBLxVqW5kBCNKOzlZ8Igb+pTVtaF3g5ih+aG1lRSsamkXW+ZcfacOGdr9bWaetHFhZYABUknV+79oknlrVArVkWegRQciIIIyoDAJLgAqldV794JdS3lbmDODXlhWL0bu+HcuamxAOZ33Qr6KtzAB4JcYcu0VncF37EjSGc7eyr/UBS4BbLeIH/bXHgLc3y8FHBPi6W5kBcOvgpsJ1gWjxfLcyA6AX13crMwB6qvtuZQZAbzUfgsEA6K/qQzAYAHOUfQgGA2Ae527l/GzARpC5xGxwJssZwGhWDwNgtm4GwGyTDIDZLjEAZhtkAIxlH7GG0pe4DTTPpHgTg79rUH7AABjFPoKEPWh9tXvSeYUBMIJ1ETb6reH0vLuGGAC9iQG3D4laP1bpCxgAPRXrfHqw1hcyALqxrGOwpjOldb4aBsAt+ZAI+ZyA+32eElZO1HnMZKwTlaf7chgAt67fAj4Q3+NtK0UQHo5CELKwmgasE8+ehQcMgFfymUE//Ak83ZnD86sbkQIxxdvHCtu6dF3TfTkMgB9Td4CTl2/gfPYf7FvXhidXtiIcI7CtTLltnVsMgArXpqbx2Y9/48LvUzj4eIDHxIp1fmiXqzpfDQOg0k8Tt/DWhWt4prMVe9a2KQxCcVuXqrmtc4sBCML5327iZxGG7SIIL65pgy/z27cqMQBBkWVh+PK/+FaEwdP6oHL7ViUGIGjO+uD7P3I4sGFpHWWhZvtWJRkAObXwSWFBG7+ay79VXh/U3b5VSd4QcglUv4kp+CLXBx9+9xcuXrl59zXZvk3MbA178KUFYj95CJZ9DpwFapPPC57IwTenLLQvGhfT/adu27cqJazhVFaEYCfytYcqkk8NP/0rFJF1fq/1+Y5XVO7pvcgvAvMhEN1te/+ZlAhDWrzSiUZa2PSQ+HM5Gu3G7aXITScxJtq+34hv0c078KmkfRvMts4tNw8vDI18wAEKv7dAJyOizg9EZeAd3AYGTn37ViUGIDjyJ31AtG9HEGEMgHqRq/PVMABKhdO+VYkBUEM00+yBsNq3KjEA/jSkfasSA+CVy7tvo4oBcK1Y54dSWnROGYD6hXqZNiwMQG35bZ1o5GSgIQagGk3qfDUMQFneTtnEEQMwm69TNnHEABQoOWUTRwyAwlM2cWRwAKJ9mTYsJgYgsFM2cWRSAGJ1mTYshgQgfpdpw6J7AGJ7mTYsugYg9pdpw6JfAAxo36qkUQDkts4+bJ1I8aibCxENgC0G06r3XICWl2nDEs2nhduJkyjU8WomCw9PmNlpejPHj0ieDJLsvtGN4t1xFH7d2VyRPGUTR5ENgGT3nhWDP50WV+h25l+wxLbOnjnLn3giIiIiIiIiIiIiIqL6/A9ESoq99iiicQAAAABJRU5ErkJggg=="
+      },
+      "level": "very high",
+      "access": {
+        "score": 76,
+        "level": "very high",
+        "raw": 141,
+        "parts": [
+          {
+            "category": "sites",
+            "severity": "critical",
+            "points": 45,
+            "share": 24
+          },
+          {
+            "category": "permissions",
+            "severity": "high",
+            "points": 72,
+            "share": 39
+          },
+          {
+            "category": "combinations",
+            "severity": "high",
+            "points": 20,
+            "share": 11
+          },
+          {
+            "category": "surface",
+            "severity": "low",
+            "points": 4,
+            "share": 2
+          }
+        ]
+      },
+      "code": {
+        "score": 15,
+        "level": "low",
+        "raw": 16,
+        "parts": [
+          {
+            "category": "behaviour",
+            "severity": "medium",
+            "points": 14,
+            "share": 13
+          },
+          {
+            "category": "network",
+            "severity": "low",
+            "points": 2,
+            "share": 2
+          }
+        ]
+      },
+      "decision": null,
+      "signature": {
+        "status": "store",
+        "signedBy": "Chrome Web Store",
+        "summary": "Signatures verified. Published through Chrome Web Store and unchanged since."
+      },
+      "source": {
+        "name": "mmeijimgabbpbgpdklnllpncmdofkcpn.crx",
+        "kind": "crx",
+        "size": 38862424,
+        "sha256": "3a446c4b7b4d76be70a90af58ec279c315842cfd2fac9e5318dd7d09daa76ef7"
+      },
+      "listing": {
+        "store": "chrome",
+        "url": "https://chromewebstore.google.com/detail/mmeijimgabbpbgpdklnllpncmdofkcpn",
+        "name": "Screencastify - Screen Video Recorder",
+        "publisher": null,
+        "users": "8,000,000",
+        "rating": "3.5",
+        "updated": null
+      },
+      "capabilities": [
+        "Read and change the pages you visit, on every site",
+        "Capture the screen, a window or a tab",
+        "Record the video and audio of a tab",
+        "Run code inside pages on the sites it can reach",
+        "See the address and title of every open tab",
+        "See every page visit as it happens"
+      ],
+      "findings": [
+        {
+          "id": "sites-all",
+          "axis": "access",
+          "category": "sites",
+          "severity": "critical",
+          "points": 45,
+          "title": "Can reach every site you visit",
+          "detail": "This is standing access. The extension can read and change pages, and send requests with your sign-in cookies, on any matching site without asking again. A hijacked update would inherit it.",
+          "api": null,
+          "attack": null,
+          "count": 2,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 3,
+              "column": 1503,
+              "offset": 1569,
+              "length": 10,
+              "excerpt": "…esume Recording\"}},\"host_permissions\":[\"<all_urls>\",\"*://*/*\"],\"web_accessible_resources\":[{\"resources\":[\"webcam.html\"],\"matches\":[\"<all_urls>\"]},{\"resources\":[\"webcam-debug.html\"]…"
+            },
+            {
+              "path": "manifest.json",
+              "line": 3,
+              "column": 1516,
+              "offset": 1582,
+              "length": 7,
+              "excerpt": "…ng\"}},\"host_permissions\":[\"<all_urls>\",\"*://*/*\"],\"web_accessible_resources\":[{\"resources\":[\"webcam.html\"],\"matches\":[\"<all_urls>\"]},{\"resources\":[\"webcam-debug.html\"],\"matches\":[\"…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:desktopCapture",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "high",
+          "points": 20,
+          "title": "Can capture the screen, a window or a tab",
+          "detail": "Capture the screen, a window or a tab.",
+          "api": "desktopCapture",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 3,
+              "column": 1003,
+              "offset": 1069,
+              "length": 16,
+              "excerpt": "…ipting\",\"unlimitedStorage\",\"tabCapture\",\"desktopCapture\",\"webNavigation\",\"notifications\",\"system.display\"],\"storage\":{\"managed_schema\":\"assets/other/managed_schema.json\"},\"commands…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:tabCapture",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "high",
+          "points": 20,
+          "title": "Can record the video and audio of a tab",
+          "detail": "Record the video and audio of a tab.",
+          "api": "tabCapture",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 3,
+              "column": 990,
+              "offset": 1056,
+              "length": 12,
+              "excerpt": "…fscreen\",\"scripting\",\"unlimitedStorage\",\"tabCapture\",\"desktopCapture\",\"webNavigation\",\"notifications\",\"system.display\"],\"storage\":{\"managed_schema\":\"assets/other/managed_schema.jso…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "combo-scripting",
+          "axis": "access",
+          "category": "combinations",
+          "severity": "high",
+          "points": 20,
+          "title": "Can run code in any page on demand",
+          "detail": "The extension can inject scripts into any open page at any time, not only the scripts listed in its manifest.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 3,
+              "column": 959,
+              "offset": 1025,
+              "length": 11,
+              "excerpt": "…storage\",\"tabs\",\"activeTab\",\"offscreen\",\"scripting\",\"unlimitedStorage\",\"tabCapture\",\"desktopCapture\",\"webNavigation\",\"notifications\",\"system.display\"],\"storage\":{\"managed_schema\":\"…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:scripting",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can run code inside pages on the sites it can reach",
+          "detail": "Run code inside pages on the sites it can reach.",
+          "api": "scripting",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 3,
+              "column": 959,
+              "offset": 1025,
+              "length": 11,
+              "excerpt": "…storage\",\"tabs\",\"activeTab\",\"offscreen\",\"scripting\",\"unlimitedStorage\",\"tabCapture\",\"desktopCapture\",\"webNavigation\",\"notifications\",\"system.display\"],\"storage\":{\"managed_schema\":\"…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:tabs",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can see the address and title of every open tab",
+          "detail": "See the address and title of every open tab.",
+          "api": "tabs",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 3,
+              "column": 928,
+              "offset": 994,
+              "length": 6,
+              "excerpt": "…:\"en\",\"permissions\":[\"alarms\",\"storage\",\"tabs\",\"activeTab\",\"offscreen\",\"scripting\",\"unlimitedStorage\",\"tabCapture\",\"desktopCapture\",\"webNavigation\",\"notifications\",\"system.display\"…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:webNavigation",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can see every page visit as it happens",
+          "detail": "See every page visit as it happens.",
+          "api": "webNavigation",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 3,
+              "column": 1020,
+              "offset": 1086,
+              "length": 15,
+              "excerpt": "…dStorage\",\"tabCapture\",\"desktopCapture\",\"webNavigation\",\"notifications\",\"system.display\"],\"storage\":{\"managed_schema\":\"assets/other/managed_schema.json\"},\"commands\":{\"_execute_acti…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "screen-capture",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "medium",
+          "points": 8,
+          "title": "Captures what is on screen",
+          "detail": "Screenshots or recordings of tabs can include anything visible. Check when it happens and where the image goes.",
+          "api": null,
+          "attack": null,
+          "count": 3,
+          "evidence": [
+            {
+              "path": "chunks/controller-DpWcBXSV.js",
+              "line": 1,
+              "column": 8033,
+              "offset": 8032,
+              "length": 314,
+              "excerpt": "…tate(),t=e?kn:On;return new Promise(e=>{chrome.desktopCapture.chooseDesktopMedia(t,t=>{t?e(t):(d.debug.warn(`desktop capture picker closed without a source`,{recordingId:this.recor…"
+            },
+            {
+              "path": "chunks/controller-DpWcBXSV.js",
+              "line": 1,
+              "column": 18577,
+              "offset": 18576,
+              "length": 402,
+              "excerpt": "…aStreamId(e){return new Promise((t,n)=>{chrome.tabCapture.getMediaStreamId({targetTabId:e.activeTabId,consumerTabId:e.controllerTabId},e=>{if(e)t(e);else{let e=Error(`could not get…"
+            },
+            {
+              "path": "chunks/initializer-xaH9_8Cp.js",
+              "line": 278,
+              "column": 9600,
+              "offset": 134153,
+              "length": 98,
+              "excerpt": "…current=!1}}},yo=e=>new Promise(t=>{try{chrome.tabCapture.getMediaStreamId({targetTabId:e},e=>{let n=chrome.runtime.lastError;t(!n&&!!e)})}catch(e){W.debug.warn(`tab capture is una…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:activeTab",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "low",
+          "points": 2,
+          "title": "Can reach the current tab when you click the extension",
+          "detail": "Reach the current tab when you click the extension.",
+          "api": "activeTab",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 3,
+              "column": 935,
+              "offset": 1001,
+              "length": 11,
+              "excerpt": "…permissions\":[\"alarms\",\"storage\",\"tabs\",\"activeTab\",\"offscreen\",\"scripting\",\"unlimitedStorage\",\"tabCapture\",\"desktopCapture\",\"webNavigation\",\"notifications\",\"system.display\"],\"stor…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:notifications",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "low",
+          "points": 2,
+          "title": "Can show desktop notifications",
+          "detail": "Show desktop notifications.",
+          "api": "notifications",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 3,
+              "column": 1036,
+              "offset": 1102,
+              "length": 15,
+              "excerpt": "…pture\",\"desktopCapture\",\"webNavigation\",\"notifications\",\"system.display\"],\"storage\":{\"managed_schema\":\"assets/other/managed_schema.json\"},\"commands\":{\"_execute_action\":{\"suggested_…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:offscreen",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "low",
+          "points": 2,
+          "title": "Can run hidden pages in the background",
+          "detail": "Run hidden pages in the background.",
+          "api": "offscreen",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 3,
+              "column": 947,
+              "offset": 1013,
+              "length": 11,
+              "excerpt": "…:[\"alarms\",\"storage\",\"tabs\",\"activeTab\",\"offscreen\",\"scripting\",\"unlimitedStorage\",\"tabCapture\",\"desktopCapture\",\"webNavigation\",\"notifications\",\"system.display\"],\"storage\":{\"manag…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:system.display",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "low",
+          "points": 2,
+          "title": "Can read display details",
+          "detail": "Read display details, which help identify a device.",
+          "api": "system.display",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 3,
+              "column": 1052,
+              "offset": 1118,
+              "length": 16,
+              "excerpt": "…apture\",\"webNavigation\",\"notifications\",\"system.display\"],\"storage\":{\"managed_schema\":\"assets/other/managed_schema.json\"},\"commands\":{\"_execute_action\":{\"suggested_key\":{\"windows\":…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "external-connect",
+          "axis": "access",
+          "category": "surface",
+          "severity": "low",
+          "points": 2,
+          "title": "8 website patterns can send it messages",
+          "detail": "Pages on https://app.castify.com/*, https://app.cfy-local.com/*, https://app.cfy-stage.com/*, https://app.dev1.screencastify.com/* and 4 more can message the extension directly. A flaw on one of those sites could reach the extension's permissions.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 3,
+              "column": 2208,
+              "offset": 2274,
+              "length": 24,
+              "excerpt": "…ts/fonts/*\"],\"matches\":[\"<all_urls>\"]}],\"externally_connectable\":{\"matches\":[\"https://app.castify.com/*\",\"https://app.cfy-local.com/*\",\"https://app.cfy-stage.com/*\",\"https://app.de…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "exposed-files",
+          "axis": "access",
+          "category": "surface",
+          "severity": "low",
+          "points": 2,
+          "title": "Any website can load some of its files",
+          "detail": "Pages can open webcam.html, webcam-debug.html, controller.html, getting-started.html and 6 more. That reveals the extension is installed, and framing an exposed page can trick users into clicking in it.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 3,
+              "column": 1526,
+              "offset": 1592,
+              "length": 26,
+              "excerpt": "…t_permissions\":[\"<all_urls>\",\"*://*/*\"],\"web_accessible_resources\":[{\"resources\":[\"webcam.html\"],\"matches\":[\"<all_urls>\"]},{\"resources\":[\"webcam-debug.html\"],\"matches\":[\"<all_urls>…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "external-message",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Accepts messages from other extensions or sites",
+          "detail": "Check that the handler confirms who is calling before it acts.",
+          "api": null,
+          "attack": null,
+          "count": 3,
+          "evidence": [
+            {
+              "path": "background.js",
+              "line": 1,
+              "column": 29742,
+              "offset": 29741,
+              "length": 47,
+              "excerpt": "…ome.storage.session.set({appEmail:e})});chrome.runtime.onMessageExternal.addListener(u);async function f(){return(await chrome.tabs.query({url:`${globalThis.location.origin}/contro…"
+            },
+            {
+              "path": "chunks/controller-DpWcBXSV.js",
+              "line": 357,
+              "column": 120937,
+              "offset": 232429,
+              "length": 47,
+              "excerpt": "…Listener(()=>{t.delete(e.name)})}return chrome.runtime.onConnectExternal.addListener(e),()=>{chrome.runtime.onConnectExternal.removeListener(e)}},[]);let{mutateAsync:l}=Fs({onUploa…"
+            },
+            {
+              "path": "chunks/controller-DpWcBXSV.js",
+              "line": 383,
+              "column": 4750,
+              "offset": 245262,
+              "length": 47,
+              "excerpt": "…onRequest`})}},[]);(0,q.useEffect)(()=>(chrome.runtime.onMessageExternal.addListener(T),()=>{chrome.runtime.onMessageExternal.removeListener(T)}),[T]);let D=e===`tab`?Gr:e===`deskt…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "html-sink",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Writes HTML built at run time",
+          "detail": "If page or server content reaches innerHTML unfiltered, it can lead to script injection. Common in ordinary code, so treat this as a pointer for manual review.",
+          "api": null,
+          "attack": null,
+          "count": 20,
+          "evidence": [
+            {
+              "path": "base-dom-injection.js",
+              "line": 1,
+              "column": 15324,
+              "offset": 15323,
+              "length": 13,
+              "excerpt": "…t,this.namespaceURI,this.localName);for(i.innerHTML=e;0<r.childNodes.length;)u.call(r,r.childNodes[0]);for(e=n?i.content:i;0<e.childNodes.length;)c.call(r,e.childNodes[0])}})}),Ele…"
+            },
+            {
+              "path": "base-dom-injection.js",
+              "line": 5,
+              "column": 6225,
+              "offset": 42403,
+              "length": 52,
+              "excerpt": "…{for(Oe||=document.createElement(`div`),Oe.innerHTML=`<svg>`+t.valueOf().toString()+`</svg>`,t=Oe.firstChild;e.firstChild;)e.removeChild(e.firstChild);for(;t.firstChild;)e.appendCh…"
+            },
+            {
+              "path": "base-dom-injection.js",
+              "line": 5,
+              "column": 6167,
+              "offset": 42345,
+              "length": 13,
+              "excerpt": "…//www.w3.org/2000/svg`||`innerHTML`in e)e.innerHTML=t;else{for(Oe||=document.createElement(`div`),Oe.innerHTML=`<svg>`+t.valueOf().toString()+`</svg>`,t=Oe.firstChild;e.firstChild;…"
+            },
+            {
+              "path": "chunks/OnUnhandledRejection-Dffrfc-7.js",
+              "line": 5,
+              "column": 6224,
+              "offset": 24564,
+              "length": 52,
+              "excerpt": "…{for(Te||=document.createElement(`div`),Te.innerHTML=`<svg>`+t.valueOf().toString()+`</svg>`,t=Te.firstChild;e.firstChild;)e.removeChild(e.firstChild);for(;t.firstChild;)e.appendCh…"
+            },
+            {
+              "path": "chunks/OnUnhandledRejection-Dffrfc-7.js",
+              "line": 5,
+              "column": 6166,
+              "offset": 24506,
+              "length": 13,
+              "excerpt": "…//www.w3.org/2000/svg`||`innerHTML`in e)e.innerHTML=t;else{for(Te||=document.createElement(`div`),Te.innerHTML=`<svg>`+t.valueOf().toString()+`</svg>`,t=Te.firstChild;e.firstChild;…"
+            },
+            {
+              "path": "chunks/initializer-xaH9_8Cp.js",
+              "line": 113,
+              "column": 20562,
+              "offset": 94506,
+              "length": 35,
+              "excerpt": "….createDocument(Yt,`template`,null);try{t.documentElement.innerHTML=Xt?Ke:i}catch{}}let a=t.body||t.documentElement;return e&&r&&a.insertBefore(n.createTextNode(r),a.childNodes[0]|…"
+            },
+            {
+              "path": "content-scripts/gmail.js",
+              "line": 5,
+              "column": 6224,
+              "offset": 24083,
+              "length": 52,
+              "excerpt": "…{for(De||=document.createElement(`div`),De.innerHTML=`<svg>`+t.valueOf().toString()+`</svg>`,t=De.firstChild;e.firstChild;)e.removeChild(e.firstChild);for(;t.firstChild;)e.appendCh…"
+            },
+            {
+              "path": "content-scripts/gmail.js",
+              "line": 5,
+              "column": 6166,
+              "offset": 24025,
+              "length": 13,
+              "excerpt": "…//www.w3.org/2000/svg`||`innerHTML`in e)e.innerHTML=t;else{for(De||=document.createElement(`div`),De.innerHTML=`<svg>`+t.valueOf().toString()+`</svg>`,t=De.firstChild;e.firstChild;…"
+            },
+            {
+              "path": "content-scripts/google-calendar.js",
+              "line": 5,
+              "column": 6229,
+              "offset": 28038,
+              "length": 52,
+              "excerpt": "…{for(De||=document.createElement(`div`),De.innerHTML=`<svg>`+t.valueOf().toString()+`</svg>`,t=De.firstChild;e.firstChild;)e.removeChild(e.firstChild);for(;t.firstChild;)e.appendCh…"
+            },
+            {
+              "path": "content-scripts/google-calendar.js",
+              "line": 5,
+              "column": 6171,
+              "offset": 27980,
+              "length": 13,
+              "excerpt": "…//www.w3.org/2000/svg`||`innerHTML`in e)e.innerHTML=t;else{for(De||=document.createElement(`div`),De.innerHTML=`<svg>`+t.valueOf().toString()+`</svg>`,t=De.firstChild;e.firstChild;…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "key-listener",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Listens for key presses",
+          "detail": "Most often used for keyboard shortcuts. It matters more in a script that runs on every page.",
+          "api": null,
+          "attack": null,
+          "count": 30,
+          "evidence": [
+            {
+              "path": "base-dom-injection.js",
+              "line": 16,
+              "column": 103593,
+              "offset": 336089,
+              "length": 34,
+              "excerpt": "…ate===`hidden`&&a&&(i=!0)}function f(e){e.addEventListener(`keydown`,l,!0),e.addEventListener(`mousedown`,u,!0),e.addEventListener(`pointerdown`,u,!0),e.addEventListener(`touchstar…"
+            },
+            {
+              "path": "base-dom-injection.js",
+              "line": 134,
+              "column": 46711,
+              "offset": 512758,
+              "length": 38,
+              "excerpt": "…ion e(e){e.key===`Escape`&&pe(e)}return document.addEventListener(`keydown`,e),()=>{document.removeEventListener(`keydown`,e)}},[pe,R]);let Se=Zm(Ba(M),F,t);!O&&O!==0&&(R=!1);let C…"
+            },
+            {
+              "path": "base-dom-injection.js",
+              "line": 968,
+              "column": 137592,
+              "offset": 1236212,
+              "length": 36,
+              "excerpt": "…h.min(qG,n+2):Math.max(KG,n-2))};return window.addEventListener(`keydown`,e),()=>{window.removeEventListener(`keydown`,e)}},[]),null),YG=()=>{let e=(0,B.useRef)(window),t=yH(e=>e.c…"
+            },
+            {
+              "path": "base-dom-injection.js",
+              "line": 972,
+              "column": 5613,
+              "offset": 1248513,
+              "length": 36,
+              "excerpt": "…!EU.getState().useVideoDevice)}};return window.addEventListener(`keydown`,e),()=>{window.removeEventListener(`keydown`,e)}},[]),null),wK=e=>Object.keys(e),TK=Wm((0,V.jsx)(`path`,{d…"
+            },
+            {
+              "path": "base-dom-injection.js",
+              "line": 972,
+              "column": 7125,
+              "offset": 1250025,
+              "length": 36,
+              "excerpt": "…h.min(kK,n+2):Math.max(OK,n-2))};return window.addEventListener(`keydown`,e),()=>{window.removeEventListener(`keydown`,e)}},[]),null),jK=()=>{let e=(0,B.useRef)(window);return LG()…"
+            },
+            {
+              "path": "base-dom-injection.js",
+              "line": 972,
+              "column": 11024,
+              "offset": 1253924,
+              "length": 36,
+              "excerpt": "…urn;ZV()}}};return e.on(`mouse:down`,a),window.addEventListener(`keydown`,o),()=>{WK=null,e.off(`mouse:down`,a),window.removeEventListener(`keydown`,o),e.discardActiveObject(),e.re…"
+            },
+            {
+              "path": "base-dom-injection.js",
+              "line": 972,
+              "column": 14331,
+              "offset": 1257231,
+              "length": 36,
+              "excerpt": "…e.on(`mouse:move`,c),e.on(`mouse:up`,l),window.addEventListener(`keydown`,u),()=>{e.off(`mouse:down`,s),e.off(`mouse:move`,c),e.off(`mouse:up`,l),window.removeEventListener(`keydow…"
+            },
+            {
+              "path": "chunks/OnUnhandledRejection-Dffrfc-7.js",
+              "line": 81,
+              "column": 57621,
+              "offset": 212434,
+              "length": 38,
+              "excerpt": "…ion e(e){e.key===`Escape`&&_e(e)}return document.addEventListener(`keydown`,e),()=>{document.removeEventListener(`keydown`,e)}},[_e,fe]);let we=kt(qe(j),P,t);!k&&k!==0&&(fe=!1);let…"
+            },
+            {
+              "path": "chunks/QueryClientProvider-MUOu8utC.js",
+              "line": 2,
+              "column": 14814,
+              "offset": 16794,
+              "length": 34,
+              "excerpt": "…ocus()};e.addEventListener(`focusin`,n),e.addEventListener(`keydown`,t,!0);let i=setInterval(()=>{e.activeElement&&e.activeElement.tagName===`BODY`&&n()},50);return()=>{clearInterv…"
+            },
+            {
+              "path": "chunks/getFflagNoCache-DFEw0zWg.js",
+              "line": 28,
+              "column": 7059,
+              "offset": 8599,
+              "length": 38,
+              "excerpt": "…`Escape`&&r?.(e,`escapeKeyDown`)}return document.addEventListener(`keydown`,e),()=>{document.removeEventListener(`keydown`,e)}},[i,r]);let s=M((e,t)=>{r?.(e,t)}),c=M(e=>{r&&e!=null…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "network-insecure",
+          "axis": "code",
+          "category": "network",
+          "severity": "low",
+          "points": 2,
+          "title": "Has unencrypted web addresses",
+          "detail": "Anything loaded over http:// can be read or changed in transit. Some may be plain links. Found: bit.ly.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "base-dom-injection.js",
+              "line": 142,
+              "column": 42116,
+              "offset": 595235,
+              "length": 58,
+              "excerpt": "http://bit.ly/2kdckMn"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "wasm",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "info",
+          "points": 0,
+          "title": "Runs WebAssembly",
+          "detail": "Compiled code is much harder to review than JavaScript, and Fossick does not analyse it.",
+          "api": null,
+          "attack": null,
+          "count": 9,
+          "evidence": [
+            {
+              "path": "assets/ffmpeg/ffmpeg-core.js",
+              "line": 350,
+              "column": 18,
+              "offset": 11383,
+              "length": 40,
+              "excerpt": "return WebAssembly.instantiate(binary, imports);"
+            },
+            {
+              "path": "assets/ffmpeg/ffmpeg-core.js",
+              "line": 369,
+              "column": 26,
+              "offset": 12019,
+              "length": 51,
+              "excerpt": "var result = WebAssembly.instantiateStreaming(response, imports);"
+            },
+            {
+              "path": "assets/mediapipe/0.10.35/vision_wasm_internal.js",
+              "line": 333,
+              "column": 30,
+              "offset": 12925,
+              "length": 40,
+              "excerpt": "var instance = await WebAssembly.instantiate(binary, imports);"
+            },
+            {
+              "path": "assets/mediapipe/0.10.35/vision_wasm_internal.js",
+              "line": 347,
+              "column": 43,
+              "offset": 13413,
+              "length": 88,
+              "excerpt": "…var instantiationResult = await WebAssembly.instantiateStreaming("
+            },
+            {
+              "path": "assets/mediapipe/0.10.35/vision_wasm_module_internal.js",
+              "line": 340,
+              "column": 28,
+              "offset": 12661,
+              "length": 40,
+              "excerpt": "var instance = await WebAssembly.instantiate(binary, imports);"
+            },
+            {
+              "path": "assets/mediapipe/0.10.35/vision_wasm_module_internal.js",
+              "line": 354,
+              "column": 41,
+              "offset": 13123,
+              "length": 82,
+              "excerpt": "var instantiationResult = await WebAssembly.instantiateStreaming("
+            },
+            {
+              "path": "assets/mediapipe/0.10.35/vision_wasm_nosimd_internal.js",
+              "line": 333,
+              "column": 30,
+              "offset": 12932,
+              "length": 40,
+              "excerpt": "var instance = await WebAssembly.instantiate(binary, imports);"
+            },
+            {
+              "path": "assets/mediapipe/0.10.35/vision_wasm_nosimd_internal.js",
+              "line": 347,
+              "column": 43,
+              "offset": 13420,
+              "length": 88,
+              "excerpt": "…var instantiationResult = await WebAssembly.instantiateStreaming("
+            },
+            {
+              "path": "chunks/Webcam-ChRJ2pU_.js",
+              "line": 14,
+              "column": 47337,
+              "offset": 51108,
+              "length": 27,
+              "excerpt": "…{if(e)return!0;if(Bs===void 0)try{await WebAssembly.instantiate(Vs),Bs=!0}catch{Bs=!1}return Bs}async function Us(e,t,n){return{wasmLoaderPath:`${t}/${e}_${n=`wasm${n?`_module`:``}…"
+            }
+          ],
+          "links": []
+        }
+      ],
+      "permissions": [
+        {
+          "name": "desktopCapture",
+          "severity": "high",
+          "summary": "Capture the screen, a window or a tab.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "tabCapture",
+          "severity": "high",
+          "summary": "Record the video and audio of a tab.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "scripting",
+          "severity": "medium",
+          "summary": "Run code inside pages on the sites it can reach.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "tabs",
+          "severity": "medium",
+          "summary": "See the address and title of every open tab.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        },
+        {
+          "name": "webNavigation",
+          "severity": "medium",
+          "summary": "See every page visit as it happens.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "activeTab",
+          "severity": "low",
+          "summary": "Reach the current tab when you click the extension.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        },
+        {
+          "name": "notifications",
+          "severity": "low",
+          "summary": "Show desktop notifications.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "offscreen",
+          "severity": "low",
+          "summary": "Run hidden pages in the background.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "system.display",
+          "severity": "low",
+          "summary": "Read display details, which help identify a device.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        },
+        {
+          "name": "alarms",
+          "severity": "info",
+          "summary": "Run code on a timer.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "storage",
+          "severity": "info",
+          "summary": "Save its own settings.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        },
+        {
+          "name": "unlimitedStorage",
+          "severity": "info",
+          "summary": "Save more of its own data than the usual limit.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        }
+      ],
+      "hosts": [
+        {
+          "pattern": "<all_urls>",
+          "scope": "all",
+          "host": "every site",
+          "sensitive": null,
+          "from": "host permission"
+        },
+        {
+          "pattern": "*://*/*",
+          "scope": "all",
+          "host": "every site",
+          "sensitive": null,
+          "from": "host permission"
+        },
+        {
+          "pattern": "https://app.castify.com/*",
+          "scope": "site",
+          "host": "app.castify.com",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "https://app.cfy-local.com/*",
+          "scope": "site",
+          "host": "app.cfy-local.com",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "https://app.cfy-stage.com/*",
+          "scope": "site",
+          "host": "app.cfy-stage.com",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "https://app.dev1.screencastify.com/*",
+          "scope": "site",
+          "host": "app.dev1.screencastify.com",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "https://app.screencastify.com/*",
+          "scope": "site",
+          "host": "app.screencastify.com",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "https://app.staging.screencastify.com/*",
+          "scope": "site",
+          "host": "app.staging.screencastify.com",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "https://mail.google.com/*",
+          "scope": "site",
+          "host": "mail.google.com",
+          "sensitive": "Gmail",
+          "from": "content script"
+        },
+        {
+          "pattern": "https://calendar.google.com/*",
+          "scope": "site",
+          "host": "calendar.google.com",
+          "sensitive": "Google",
+          "from": "content script"
+        },
+        {
+          "pattern": "https://drive.google.com/*",
+          "scope": "site",
+          "host": "drive.google.com",
+          "sensitive": "Google Drive",
+          "from": "content script"
+        },
+        {
+          "pattern": "https://meet.google.com/*",
+          "scope": "site",
+          "host": "meet.google.com",
+          "sensitive": "Google",
+          "from": "content script"
+        },
+        {
+          "pattern": "https://docs.google.com/presentation/*",
+          "scope": "site",
+          "host": "docs.google.com",
+          "sensitive": "Google Docs",
+          "from": "content script"
+        },
+        {
+          "pattern": "https://outlook.live.com/*",
+          "scope": "site",
+          "host": "outlook.live.com",
+          "sensitive": "Outlook",
+          "from": "content script"
+        },
+        {
+          "pattern": "https://www.youtube.com/*",
+          "scope": "site",
+          "host": "www.youtube.com",
+          "sensitive": null,
+          "from": "content script"
+        }
+      ],
+      "contentScripts": [
+        {
+          "matches": [
+            "https://app.castify.com/*",
+            "https://app.cfy-local.com/*",
+            "https://app.cfy-stage.com/*",
+            "https://app.dev1.screencastify.com/*",
+            "https://app.screencastify.com/*",
+            "https://app.staging.screencastify.com/*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "content-scripts/extension-installed-post-message.js"
+          ],
+          "css": [],
+          "runAt": "document_idle",
+          "allFrames": true,
+          "world": "ISOLATED",
+          "scope": "site"
+        },
+        {
+          "matches": [
+            "https://mail.google.com/*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "content-scripts/gmail.js"
+          ],
+          "css": [],
+          "runAt": "document_idle",
+          "allFrames": false,
+          "world": "ISOLATED",
+          "scope": "site"
+        },
+        {
+          "matches": [
+            "https://calendar.google.com/*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "content-scripts/google-calendar.js"
+          ],
+          "css": [],
+          "runAt": "document_idle",
+          "allFrames": false,
+          "world": "ISOLATED",
+          "scope": "site"
+        },
+        {
+          "matches": [
+            "https://drive.google.com/*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "content-scripts/google-drive.js"
+          ],
+          "css": [],
+          "runAt": "document_idle",
+          "allFrames": false,
+          "world": "ISOLATED",
+          "scope": "site"
+        },
+        {
+          "matches": [
+            "https://meet.google.com/*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "content-scripts/google-meet.js"
+          ],
+          "css": [],
+          "runAt": "document_idle",
+          "allFrames": false,
+          "world": "ISOLATED",
+          "scope": "site"
+        },
+        {
+          "matches": [
+            "https://docs.google.com/presentation/*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "content-scripts/google-slides.js"
+          ],
+          "css": [],
+          "runAt": "document_idle",
+          "allFrames": false,
+          "world": "ISOLATED",
+          "scope": "site"
+        },
+        {
+          "matches": [
+            "https://outlook.live.com/*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "content-scripts/outlook.js"
+          ],
+          "css": [],
+          "runAt": "document_idle",
+          "allFrames": false,
+          "world": "ISOLATED",
+          "scope": "site"
+        },
+        {
+          "matches": [
+            "https://docs.google.com/presentation/*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "content-scripts/pointer-tracker.js"
+          ],
+          "css": [],
+          "runAt": "document_start",
+          "allFrames": true,
+          "world": "ISOLATED",
+          "scope": "site"
+        },
+        {
+          "matches": [
+            "https://www.youtube.com/*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "content-scripts/youtube.js"
+          ],
+          "css": [],
+          "runAt": "document_idle",
+          "allFrames": false,
+          "world": "ISOLATED",
+          "scope": "site"
+        }
+      ],
+      "csp": [
+        {
+          "scope": "extension pages",
+          "declared": true,
+          "raw": "script-src 'self' 'wasm-unsafe-eval';",
+          "directives": [
+            {
+              "name": "script-src",
+              "values": [
+                "'self'",
+                "'wasm-unsafe-eval'"
+              ]
+            }
+          ]
+        }
+      ],
+      "endpoints": [
+        {
+          "host": "api.screencastify.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://api.screencastify.com/logging/external-logs",
+            "https://api.screencastify.com/features",
+            "https://api.screencastify.com/branding",
+            "https://api.screencastify.com/content",
+            "https://api.screencastify.com/auth"
+          ],
+          "files": [
+            "base-dom-injection.js",
+            "chunks/logging-CLhPDL94.js",
+            "content-scripts/gmail.js"
+          ]
+        },
+        {
+          "host": "app.castify.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://app.castify.com/*"
+          ],
+          "files": [
+            "content-scripts/extension-installed-post-message.js"
+          ]
+        },
+        {
+          "host": "app.cfy-local.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://app.cfy-local.com/",
+            "https://app.cfy-local.com/*"
+          ],
+          "files": [
+            "base-dom-injection.js",
+            "chunks/logging-CLhPDL94.js",
+            "content-scripts/extension-installed-post-message.js"
+          ]
+        },
+        {
+          "host": "app.cfy-stage.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://app.cfy-stage.com/*"
+          ],
+          "files": [
+            "content-scripts/extension-installed-post-message.js"
+          ]
+        },
+        {
+          "host": "app.dev1.screencastify.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://app.dev1.screencastify.com/*"
+          ],
+          "files": [
+            "content-scripts/extension-installed-post-message.js"
+          ]
+        },
+        {
+          "host": "app.screencastify.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://app.screencastify.com/",
+            "https://app.screencastify.com/v2/watch",
+            "https://app.screencastify.com/edit",
+            "https://app.screencastify.com/*"
+          ],
+          "files": [
+            "base-dom-injection.js",
+            "chunks/logging-CLhPDL94.js",
+            "content-scripts/extension-installed-post-message.js"
+          ]
+        },
+        {
+          "host": "app.staging.screencastify.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://app.staging.screencastify.com/*"
+          ],
+          "files": [
+            "content-scripts/extension-installed-post-message.js"
+          ]
+        },
+        {
+          "host": "askcastify.zendesk.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://askcastify.zendesk.com/hc/en-us/articles/7589057200023-I-Accidentally-Blocked-Screencastify-from-Accessing-my-Webcam-and-Microphone",
+            "https://askcastify.zendesk.com/hc/en-us/articles/7148797038231",
+            "https://askcastify.zendesk.com/hc/en-us/articles/7554638182167"
+          ],
+          "files": [
+            "base-dom-injection.js",
+            "chunks/controller-DpWcBXSV.js",
+            "chunks/logging-CLhPDL94.js"
+          ]
+        },
+        {
+          "host": "bit.ly",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "insecure"
+          ],
+          "urls": [
+            "http://bit.ly/2kdckMn"
+          ],
+          "files": [
+            "base-dom-injection.js",
+            "chunks/logging-CLhPDL94.js",
+            "content-scripts/gmail.js"
+          ]
+        },
+        {
+          "host": "calendar.google.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://calendar.google.com/*"
+          ],
+          "files": [
+            "content-scripts/google-calendar.js"
+          ]
+        },
+        {
+          "host": "castify-storage.firebaseio.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://castify-storage.firebaseio.com/"
+          ],
+          "files": [
+            "base-dom-injection.js",
+            "chunks/logging-CLhPDL94.js",
+            "content-scripts/gmail.js"
+          ]
+        },
+        {
+          "host": "docs.google.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://docs.google.com/forms/d/e/1FAIpQLSdeMNF0ZPyCR3M2CdUUpBAhdQngqT7Wg4q_u-bAebBBnzmWFg/viewform",
+            "https://docs.google.com/presentation/*"
+          ],
+          "files": [
+            "base-dom-injection.js",
+            "chunks/logging-CLhPDL94.js",
+            "content-scripts/gmail.js"
+          ]
+        },
+        {
+          "host": "drive.google.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://drive.google.com/*"
+          ],
+          "files": [
+            "content-scripts/google-drive.js"
+          ]
+        },
+        {
+          "host": "emscripten.org",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://emscripten.org/docs/compiling/Dynamic-Linking.html"
+          ],
+          "files": [
+            "assets/ffmpeg/ffmpeg-core.js"
+          ]
+        },
+        {
+          "host": "firebaseinstallations.googleapis.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://firebaseinstallations.googleapis.com/v1"
+          ],
+          "files": [
+            "base-dom-injection.js",
+            "chunks/logging-CLhPDL94.js",
+            "content-scripts/gmail.js"
+          ]
+        },
+        {
+          "host": "firebaseremoteconfig.googleapis.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://firebaseremoteconfig.googleapis.com/"
+          ],
+          "files": [
+            "base-dom-injection.js",
+            "chunks/logging-CLhPDL94.js",
+            "content-scripts/gmail.js"
+          ]
+        },
+        {
+          "host": "github.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://github.com/uuidjs/uuid"
+          ],
+          "files": [
+            "base-dom-injection.js",
+            "chunks/controller-DpWcBXSV.js"
+          ]
+        },
+        {
+          "host": "i.ytimg.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://i.ytimg.com/vi/"
+          ],
+          "files": [
+            "content-scripts/gmail.js",
+            "content-scripts/outlook.js"
+          ]
+        },
+        {
+          "host": "learn.screencastify.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://learn.screencastify.com/hc/en-us/articles/360049302954-How-to-make-your-first-recording",
+            "https://learn.screencastify.com/hc/en-us/requests/new"
+          ],
+          "files": [
+            "base-dom-injection.js",
+            "chunks/OnUnhandledRejection-Dffrfc-7.js",
+            "chunks/logging-CLhPDL94.js"
+          ]
+        },
+        {
+          "host": "mail.google.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://mail.google.com/*"
+          ],
+          "files": [
+            "content-scripts/gmail.js"
+          ]
+        },
+        {
+          "host": "meet.google.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://meet.google.com/",
+            "https://meet.google.com/*"
+          ],
+          "files": [
+            "content-scripts/google-calendar.js",
+            "content-scripts/google-meet.js"
+          ]
+        },
+        {
+          "host": "oauth2.googleapis.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://oauth2.googleapis.com/revoke"
+          ],
+          "files": [
+            "background.js"
+          ]
+        },
+        {
+          "host": "outlook.live.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://outlook.live.com/*"
+          ],
+          "files": [
+            "content-scripts/outlook.js"
+          ]
+        },
+        {
+          "host": "screencastify.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://screencastify.com/context"
+          ],
+          "files": [
+            "background.js",
+            "base-dom-injection.js",
+            "chunks/logging-CLhPDL94.js"
+          ]
+        },
+        {
+          "host": "securetoken.google.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://securetoken.google.com/"
+          ],
+          "files": [
+            "chunks/logging-CLhPDL94.js",
+            "content-scripts/gmail.js",
+            "content-scripts/outlook.js"
+          ]
+        },
+        {
+          "host": "tinyurl.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://tinyurl.com/y2uuvskb"
+          ],
+          "files": [
+            "base-dom-injection.js",
+            "chunks/logging-CLhPDL94.js",
+            "content-scripts/gmail.js"
+          ]
+        },
+        {
+          "host": "umbrella.svc.screencastify.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://umbrella.svc.screencastify.com/api/umbrellaService"
+          ],
+          "files": [
+            "base-dom-injection.js",
+            "chunks/logging-CLhPDL94.js",
+            "content-scripts/gmail.js"
+          ]
+        },
+        {
+          "host": "unpkg.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://unpkg.com/@ffmpeg/core@0.12.9/dist/umd/ffmpeg-core.js"
+          ],
+          "files": [
+            "assets/worker-BOtfBjWk.js",
+            "ffmpeg-worker.js"
+          ]
+        },
+        {
+          "host": "www.castify.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.castify.com/meetings"
+          ],
+          "files": [
+            "content-scripts/google-calendar.js",
+            "content-scripts/google-meet.js"
+          ]
+        },
+        {
+          "host": "www.googleapis.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.googleapis.com/auth/drive.meet.readonly",
+            "https://www.googleapis.com/auth/calendar.events.owned.readonly",
+            "https://www.googleapis.com/auth/drive.file",
+            "https://www.googleapis.com/auth/cloud-identity.groups.readonly",
+            "https://www.googleapis.com/drive/v3"
+          ],
+          "files": [
+            "background.js",
+            "base-dom-injection.js",
+            "chunks/getFreshTokens-DvXbgbSi.js"
+          ]
+        },
+        {
+          "host": "www.screencastify.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.screencastify.com/pricing",
+            "https://www.screencastify.com/blog",
+            "https://www.screencastify.com/"
+          ],
+          "files": [
+            "base-dom-injection.js",
+            "chunks/logging-CLhPDL94.js",
+            "content-scripts/gmail.js"
+          ]
+        },
+        {
+          "host": "www.youtube.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.youtube.com/*"
+          ],
+          "files": [
+            "content-scripts/youtube.js"
+          ]
+        },
+        {
+          "host": "fb.me",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "http://fb.me/use-check-prop-types"
+          ],
+          "files": [
+            "base-dom-injection.js",
+            "chunks/useRecordingSettingsStore-Dx-UJZlf.js",
+            "content-scripts/gmail.js"
+          ]
+        },
+        {
+          "host": "mui.com",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "https://mui.com/production-error/?code=",
+            "https://mui.com/r/caveat-with-refs-guide"
+          ],
+          "files": [
+            "base-dom-injection.js",
+            "chunks/useRecordingSettingsStore-Dx-UJZlf.js",
+            "content-scripts/gmail.js"
+          ]
+        },
+        {
+          "host": "npms.io",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "https://npms.io/search?q=ponyfill"
+          ],
+          "files": [
+            "chunks/lodash-DyS8EU7Y.js"
+          ]
+        },
+        {
+          "host": "reactjs.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "https://reactjs.org/docs/error-decoder.html?invariant="
+          ],
+          "files": [
+            "base-dom-injection.js",
+            "chunks/OnUnhandledRejection-Dffrfc-7.js",
+            "content-scripts/gmail.js"
+          ]
+        },
+        {
+          "host": "www.w3.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "http://www.w3.org/2000/svg",
+            "http://www.w3.org/1999/xlink",
+            "http://www.w3.org/1999/xhtml",
+            "http://www.w3.org/XML/1998/namespace",
+            "http://www.w3.org/1998/Math/MathML"
+          ],
+          "files": [
+            "assets/images/castify-logo-blue.svg",
+            "assets/images/castify-tm-logo.svg",
+            "assets/images/pin-extension-screenshot-edge.svg"
+          ]
+        }
+      ],
+      "libraries": [],
+      "files": [
+        {
+          "path": "_locales/en/messages.json",
+          "size": 143,
+          "sha256": "8cec519568f65c21744d1d5afe76d1c2cb72beb07522b1b448b2f5f329554322"
+        },
+        {
+          "path": "_metadata/verified_contents.json",
+          "size": 24725,
+          "sha256": "eefd3c80e8b8e1b1a3cc6f73618cafedbcb0003ac07ad9a262a0281ea4779830"
+        },
+        {
+          "path": "assets/audio/countdown-done.mp3",
+          "size": 20942,
+          "sha256": "4ce34a3c9d390b6250b1474ee029ce4f8b92c8ca08e15c5b0d30b53f5530c865"
+        },
+        {
+          "path": "assets/audio/countdown-tick.mp3",
+          "size": 39750,
+          "sha256": "c48d208d2169e9376081b4f2c4958352fe35fa04ba2b34404df72bae5b2dbe34"
+        },
+        {
+          "path": "assets/CastifyLogo-CTC9MMxP.png",
+          "size": 7630,
+          "sha256": "5cb1fd1a443447470d559209c042f816104c3f6b13a34785fb59a914e32cf315"
+        },
+        {
+          "path": "assets/ffmpeg/ffmpeg-core.js",
+          "size": 178391,
+          "sha256": "ae913f02401ad0b934a9106b8783392342134e0172ae2b7c499d4cc51213457e"
+        },
+        {
+          "path": "assets/ffmpeg/ffmpeg-core.wasm",
+          "size": 32232419,
+          "sha256": "9f57947a5bd530d8f00c5b3f2cb2a3492faa7e5d823315342d6a8656d0a6b7b7"
+        },
+        {
+          "path": "assets/fonts/Fellix-Bold.woff2",
+          "size": 42560,
+          "sha256": "bfb19df3a698c8c7999f7a3e960e46e53a564465fedd266884a512eb6174a10f"
+        },
+        {
+          "path": "assets/fonts/Fellix-BoldItalic.woff2",
+          "size": 45528,
+          "sha256": "2a13fd49c70c43abfb0ad5ba9b2c07fea20ca288d967bf0776b3d497ede7d9f6"
+        },
+        {
+          "path": "assets/fonts/Fellix-Medium.woff2",
+          "size": 42384,
+          "sha256": "8a94c0e520b4fc14a2345e1f836e73d0464f2942915381348f80823cb85f5b59"
+        },
+        {
+          "path": "assets/fonts/Fellix-MediumItalic.woff2",
+          "size": 44632,
+          "sha256": "49f6c6a2c2d4abc06567dee1d3e97761e5c2e99e2ea229659df4540bc299423c"
+        },
+        {
+          "path": "assets/fonts/Fellix-Regular.woff2",
+          "size": 42100,
+          "sha256": "3269531c53dd21e7b7c320d3ade74488b0f83ba3e6b5f12e40192127e0e27b3e"
+        },
+        {
+          "path": "assets/fonts/Fellix-RegularItalic.woff2",
+          "size": 44684,
+          "sha256": "a039b6ddab6fc9a93b382670048b0e1609ab8aad4c63ac7df9aa7dac66073caf"
+        },
+        {
+          "path": "assets/fonts/Fellix-SemiBold.woff2",
+          "size": 42640,
+          "sha256": "be42064d08418a35c26676dc906adf6f545f1aa76886e8e05516fd0a77677361"
+        },
+        {
+          "path": "assets/fonts/Fellix-SemiBoldItalic.woff2",
+          "size": 44708,
+          "sha256": "3804c6219a69501eb626245a001cbc056919f8869b40760d50034c35089e2ed9"
+        },
+        {
+          "path": "assets/fonts/fellix.css",
+          "size": 1367,
+          "sha256": "5cc23d5fbbd5a2f41eb9801590b35935091781e8d2e8ca3d8469df816b4a3f7b"
+        },
+        {
+          "path": "assets/fonts/source-sans-pro.css",
+          "size": 729,
+          "sha256": "80718e7908b17f62f4946c9c2e243abab1d08db897935969aa0414b070b60411"
+        },
+        {
+          "path": "assets/fonts/SourceSansPro-Bold-latin-ext.woff2",
+          "size": 22924,
+          "sha256": "3fbcbab63801644b5ee648bac0d2f2c9819caf58a44b31614447bbbd153ba63c"
+        },
+        {
+          "path": "assets/fonts/SourceSansPro-Bold-latin.woff2",
+          "size": 14628,
+          "sha256": "45c6a51457cd1a536fcbf11d51ecdc225daf9635073cf6bc95381f57e87f6f46"
+        },
+        {
+          "path": "assets/images/bg-edu-1.jpg",
+          "size": 223007,
+          "sha256": "2761b01c63cb2e3a405dfe25e1b2d31016387780fb8cf5805a9334438a1643cb"
+        },
+        {
+          "path": "assets/images/bg-edu-2.jpg",
+          "size": 329045,
+          "sha256": "95c0c8d89d655f7978ad280c7da6e38a0da8fc575a679c4b1e9acf748dc5e876"
+        },
+        {
+          "path": "assets/images/bg-edu-3.jpg",
+          "size": 441548,
+          "sha256": "0b4252713a70c8a632cc64949f9c919e8f4c804b7019735c8ac3ef6cf3921318"
+        },
+        {
+          "path": "assets/images/bg-edu-4.jpg",
+          "size": 373924,
+          "sha256": "56bd73ec662ba00c9e1b473c401d15b586ecd1dda134fbc514fb762a41c0bcc3"
+        },
+        {
+          "path": "assets/images/bg-edu-5.jpg",
+          "size": 254237,
+          "sha256": "9cf163b84b07cbbb226427fc8b4ea0fa6a2847f2718d69cc2d214db78ada4a3c"
+        },
+        {
+          "path": "assets/images/bg-edu-6.jpg",
+          "size": 221753,
+          "sha256": "45e7cafe80d0379247194d2eb8da300e97f578343dc3ee419be28d34dca63cc3"
+        },
+        {
+          "path": "assets/images/bg-edu-7.jpg",
+          "size": 146689,
+          "sha256": "8fa62ccaf24b8a8d0520372fadab35ebb26ed17ccf26b671967cb3a5c31df094"
+        },
+        {
+          "path": "assets/images/bg-edu-8.jpg",
+          "size": 269583,
+          "sha256": "de4e210208e4885faee3b6b5216674b00e147763f796593778418aa071f04ee0"
+        },
+        {
+          "path": "assets/images/bg-edu-9.jpg",
+          "size": 488608,
+          "sha256": "f49a1533eefdc570dc632d630e89cd12a8a8442faea8a51f14daa3ba2012d720"
+        },
+        {
+          "path": "assets/images/bg-nat-1.jpg",
+          "size": 358224,
+          "sha256": "215a04a97464033c98ba4cfda4e010ab4cf55c4a900284ccfe2ccc7ed5781892"
+        },
+        {
+          "path": "assets/images/bg-nat-2.jpg",
+          "size": 326753,
+          "sha256": "d2345013467b818ee59bb85f504ebd8e04a5d3ab2e8082931a85f0fe95c0691f"
+        },
+        {
+          "path": "assets/images/bg-pro-1.jpg",
+          "size": 245897,
+          "sha256": "d68a49de3f502857ec84d56164206586f3277caa176e69e425d3fd564d42b5d7"
+        },
+        {
+          "path": "assets/images/bg-pro-2.jpg",
+          "size": 225393,
+          "sha256": "a72087eefe39e76369798ae79e9fbfb1fcd20ae5fd976e50b8fa1b88faf74cf3"
+        },
+        {
+          "path": "assets/images/bg-pro-3.jpg",
+          "size": 302423,
+          "sha256": "4ea22e4e0613ed46048cae367382dc9efef9beae74740f36c11a267a06860613"
+        },
+        {
+          "path": "assets/images/bg-pro-4.jpg",
+          "size": 498112,
+          "sha256": "1b467f13cfc514a417d1b1bce78186136d3f3f3bc0a09245cf6d71f0ce21b770"
+        },
+        {
+          "path": "assets/images/bg-pro-5.jpg",
+          "size": 210341,
+          "sha256": "643c11edfbfb67e0748fbdd8ed8ed31fac650f1d78defd1cde41bf515e400e9c"
+        },
+        {
+          "path": "assets/images/castify-logo-blue.svg",
+          "size": 995,
+          "sha256": "5833254657ed03a990810adc48d364d3e1da97f1e8a412e4f37d6e82ed4cd257"
+        },
+        {
+          "path": "assets/images/castify-logo.jpg",
+          "size": 16480,
+          "sha256": "bb868dcdf651b03850bc6186cbc5cbd961681009e1badf8e877ebc127cab81a9"
+        },
+        {
+          "path": "assets/images/castify-tm-logo.svg",
+          "size": 28505,
+          "sha256": "72143165630cf62ff4d5fdc62055762c095d25ad145ca71779ed98a365a73cf7"
+        },
+        {
+          "path": "assets/images/castify-watermark.png",
+          "size": 29105,
+          "sha256": "a0f702905c5fffcaa0744ee455f26334139e6c494b6883d333ea33d4c5c62a7c"
+        },
+        {
+          "path": "assets/images/default-icon128-dev.png",
+          "size": 1611,
+          "sha256": "9b859f4d818801f8eded68d67b6341cc132c6e574ba8ed834797bf3608136eae"
+        },
+        {
+          "path": "assets/images/default-icon128-staging.png",
+          "size": 1621,
+          "sha256": "27b850f808223535dfc43eb4f0be71a2eb5e8a4fbd717622c55dbf3cf1311ec3"
+        },
+        {
+          "path": "assets/images/default-icon128.png",
+          "size": 1792,
+          "sha256": "29767b5d99469e141b95b41f56cf48203df53893430a021932d9fd10c453476b"
+        },
+        {
+          "path": "assets/images/default-icon16-dev.png",
+          "size": 547,
+          "sha256": "af3dc01b7a076954a054e960180f0eb9f09394fd6880d2acf54baa662c990b8f"
+        },
+        {
+          "path": "assets/images/default-icon16-staging.png",
+          "size": 553,
+          "sha256": "795a4c766de89cec9248c6d3c774999be9b896e2d55d397420f3e6e05445d439"
+        },
+        {
+          "path": "assets/images/default-icon16.png",
+          "size": 388,
+          "sha256": "94a515bbb2bd3774416890d9184200685c544d8106a1e6b5f1c0218f2a535ca5"
+        },
+        {
+          "path": "assets/images/default-icon19-dev.png",
+          "size": 703,
+          "sha256": "d04b69e5e3868e4a71c49c2e59971ec89f06b5f18a86b473007e58d2cd490c1d"
+        },
+        {
+          "path": "assets/images/default-icon19-staging.png",
+          "size": 703,
+          "sha256": "6bb888e94dc5c6e6e605d0ac7b70a0de86489a85cba1c848bf4f751158a56537"
+        },
+        {
+          "path": "assets/images/default-icon19.png",
+          "size": 435,
+          "sha256": "2e6292ae751338885d239fd0bd476b31a44bc1c48e4dd58ea7ce6998fc201543"
+        },
+        {
+          "path": "assets/images/default-icon32.png",
+          "size": 619,
+          "sha256": "dc9e1f885aabb6c395027c6b6add7e946be8888314774044ec39980c8514b3c4"
+        },
+        {
+          "path": "assets/images/default-icon38-dev.png",
+          "size": 1336,
+          "sha256": "9ddac78d8870e89b8f939024bf9800c808eb90c1e101c1a531a353a3f16f7b21"
+        },
+        {
+          "path": "assets/images/default-icon38-staging.png",
+          "size": 1370,
+          "sha256": "f48a1f7c410faa8f1493404f1144aea8cb038924bc1f73c6879c01e792ee99af"
+        },
+        {
+          "path": "assets/images/default-icon38.png",
+          "size": 733,
+          "sha256": "8f5984db8b03531d336ebe40920e281e69e4c18a9d5ea6012fa3e2b7847329c9"
+        },
+        {
+          "path": "assets/images/default-icon48-dev.png",
+          "size": 1460,
+          "sha256": "3d2f7f3d9a513d6a4fbc253c4f6e9d5a07c439eed7a665dd325a7b1057e3350e"
+        },
+        {
+          "path": "assets/images/default-icon48-staging.png",
+          "size": 1480,
+          "sha256": "e598ef825d9153a978b76c9ade2e6aed4bdf0c81f216ee03391afacbb9b21064"
+        },
+        {
+          "path": "assets/images/default-icon48-unread-dot.png",
+          "size": 964,
+          "sha256": "102de11909a4248cb81cb8920053b2ace0453b7d7cb205d0446b52d9d2b8c5d8"
+        },
+        {
+          "path": "assets/images/default-icon48.png",
+          "size": 824,
+          "sha256": "0a0fbb72f0209b8965fd853565d2c25721186310b263d3af9e606be91c102ff0"
+        },
+        {
+          "path": "assets/images/logo-counting-in-1.png",
+          "size": 469,
+          "sha256": "7d1578ea573f14a300b17acc6683b42c8ed2f3b309b8d43fcbe9b3c704e8a935"
+        },
+        {
+          "path": "assets/images/logo-counting-in-2.png",
+          "size": 508,
+          "sha256": "76a47dc585b5e96b68bd1aee879a84fea5a0af29984676df94246d8c37c3008c"
+        },
+        {
+          "path": "assets/images/logo-counting-in-3.png",
+          "size": 512,
+          "sha256": "831f06d33a0799daf83cf1c1e3639015b4502a01d2d9d821ecb896d5f6ae88e8"
+        },
+        {
+          "path": "assets/images/paused-icon.png",
+          "size": 604,
+          "sha256": "0f809a711b76089db00ac8744b1b5e2417eac547ea9d32b9885a0602d7bef846"
+        },
+        {
+          "path": "assets/images/pin-extension-screenshot-edge.svg",
+          "size": 48217,
+          "sha256": "977ef13415b94bc76193e2da4a3ad398145f25c3b0cc287352818221cc6397b9"
+        },
+        {
+          "path": "assets/images/pin-extension-screenshot.png",
+          "size": 450498,
+          "sha256": "7291350b1417675ed64e7b7011a986dc795bb5606426f8cb62f2a2b10d5f68eb"
+        },
+        {
+          "path": "assets/images/recording-icon.png",
+          "size": 645,
+          "sha256": "f368cb7e84fc53d142fc3a092ae607be5fcdffb6d6de95634c5a3017245e069a"
+        },
+        {
+          "path": "assets/images/screencastify-white.svg",
+          "size": 701,
+          "sha256": "67a1357d9ff6ffc841263e57c9da59527b5e2612699d730b84f1aabd6116ce23"
+        },
+        {
+          "path": "assets/images/start-recording-screenshot.png",
+          "size": 370523,
+          "sha256": "21f302a6158a5d04c05da083a1620aa0769b721afd9d2fba7c9e46c1fcca3e20"
+        },
+        {
+          "path": "assets/mediapipe/0.10.35/vision_wasm_internal.js",
+          "size": 372265,
+          "sha256": "b76cecae964f91df55af73325acad05e47b565911fb410a7b8bac502680ad7ca"
+        },
+        {
+          "path": "assets/mediapipe/0.10.35/vision_wasm_internal.wasm",
+          "size": 11153617,
+          "sha256": "6a5c64584c2ab61c763b6e204afbdbc7ce1caf7f5216187322bca8df94f646bc"
+        },
+        {
+          "path": "assets/mediapipe/0.10.35/vision_wasm_module_internal.js",
+          "size": 350778,
+          "sha256": "3c7ba81032e9f32902730f0ae0dcadbb5188034ab9b65912f87f420a85b1711e"
+        },
+        {
+          "path": "assets/mediapipe/0.10.35/vision_wasm_module_internal.wasm",
+          "size": 11153641,
+          "sha256": "617b8e0248dbd27e9d7ece4218004eae4cefb499196d1bb4fa0e3fef21708756"
+        },
+        {
+          "path": "assets/mediapipe/0.10.35/vision_wasm_nosimd_internal.js",
+          "size": 372036,
+          "sha256": "3d3417ec31087720bc589bcabc6b2f601b9418799d1f14b2c2c7a65666460b77"
+        },
+        {
+          "path": "assets/mediapipe/0.10.35/vision_wasm_nosimd_internal.wasm",
+          "size": 10481398,
+          "sha256": "8a3092d34c79d3f57e6ba8592105e8a90f6b07c27891ffecd14cca428bfd3e31"
+        },
+        {
+          "path": "assets/mediapipe/segmenter/selfie_segmenter_landscape.tflite",
+          "size": 250177,
+          "sha256": "490e9ea734313e0de10fa0cd9e3c6133e36ea4db2b7a49bde9ef019f72796b8e"
+        },
+        {
+          "path": "assets/other/managed_schema.json",
+          "size": 236,
+          "sha256": "346bce5e1b1fcfed2c8e9b2ad2c9b7e426e7ce6184876e684cd8cd03a8739120"
+        },
+        {
+          "path": "assets/SignIn-BQLN3T-M.png",
+          "size": 41742,
+          "sha256": "607945de03b1fe5ee07450884bf32a9fc0d510f6d0f1475e01c81488d23d5497"
+        },
+        {
+          "path": "assets/worker-BOtfBjWk.js",
+          "size": 2627,
+          "sha256": "d1dd36d88685ae7570961148f35c367524ba48bf98a3dc0b800cd2a965ef4883"
+        },
+        {
+          "path": "assets/worker-BOtfBjWk.js.map",
+          "size": 10816,
+          "sha256": "d41216ac52b4d5cdac54f372eecd5d2cde1cb5bf7ca891d40a4c9fb76aa20a73"
+        },
+        {
+          "path": "background.js",
+          "size": 34315,
+          "sha256": "d29595ae3e8c3d59a3f0ff43d5e44bac1fa393b6a4daf9a0d649165b4ef2ab23"
+        },
+        {
+          "path": "background.js.map",
+          "size": 140473,
+          "sha256": "2a67136a73138e7284082ba16139e64e0dd723bb49e09cf91eb07e6dbdd52300"
+        },
+        {
+          "path": "base-dom-injection.js",
+          "size": 1315163,
+          "sha256": "a20ef2ade7c2bf4c11e90048085c6a2a2a6956de2572818fbfd38456b1443ff0"
+        },
+        {
+          "path": "base-dom-injection.js.map",
+          "size": 4596342,
+          "sha256": "f0f08d392aac7daa53a52b0bc13c1b2a236ca44a886349d29cdb812f198d7c4f"
+        },
+        {
+          "path": "chunks/AuthGuard-D3B_NpDy.js",
+          "size": 7084,
+          "sha256": "6abde72400571bdaf66d045847cc13a2a4418fbfd2dc953510101428519a2f83"
+        },
+        {
+          "path": "chunks/AuthGuard-D3B_NpDy.js.map",
+          "size": 28481,
+          "sha256": "59718d01e56e1911c6d55f7fea4c31a93ea23288361492366aaa015577011916"
+        },
+        {
+          "path": "chunks/auto-extension-auth-BMcwxi6k.js",
+          "size": 1185,
+          "sha256": "df249ca5c2a6a46003e05bb8fd51b8848f39dd7f6fac73b3606453b1dab5fa34"
+        },
+        {
+          "path": "chunks/auto-extension-auth-BMcwxi6k.js.map",
+          "size": 4333,
+          "sha256": "41809e7914023dde39c45227700b0afa67666be9a3b29cdea1cd810f9eb221f3"
+        },
+        {
+          "path": "chunks/Button-g9EboKgE.js",
+          "size": 7207,
+          "sha256": "479acdbb99f5c862f5b7858d3e5c81bcea1ecababffa2f2468074b72341c8351"
+        },
+        {
+          "path": "chunks/Button-g9EboKgE.js.map",
+          "size": 25183,
+          "sha256": "4c1d23e41f2fee1cdbff48eac6b94750dbca685875a5b4b944d41180ec1a3ecd"
+        },
+        {
+          "path": "chunks/cameraConstraints-BTLYPnM6.js",
+          "size": 598,
+          "sha256": "9a382c5aa041d7494d0a5478597218fee0fe3ce26d6e18d83097489fb8d85bd3"
+        },
+        {
+          "path": "chunks/cameraConstraints-BTLYPnM6.js.map",
+          "size": 2707,
+          "sha256": "8295100fc70e6baa0d98b80bc69e22bd97d2da0006dedcaf4ebb451d64a9f0e6"
+        },
+        {
+          "path": "chunks/controller-DpWcBXSV.js",
+          "size": 246756,
+          "sha256": "729228e61700654d595475c9afa2a131b8d48149cdc0d31b40d1b896799e8327"
+        },
+        {
+          "path": "chunks/controller-DpWcBXSV.js.map",
+          "size": 902353,
+          "sha256": "59698e2f248975f0a9019c4ab6a80c308a35894cdfd095df1420a36589507e0e"
+        },
+        {
+          "path": "chunks/ControllerCommandProtocol-C2oFtxF3.js",
+          "size": 85193,
+          "sha256": "dae7744e9afe396057fa71a759b137439b4a6454644e0947f8b83bf44b991ff1"
+        },
+        {
+          "path": "chunks/ControllerCommandProtocol-C2oFtxF3.js.map",
+          "size": 419151,
+          "sha256": "c7298fffa07fdb7d6f5018726a9cdc569b2a4ac0d5a209ccc4807076e1fafad0"
+        },
+        {
+          "path": "chunks/create-protocol-handler-BsRJ4eMA.js",
+          "size": 530,
+          "sha256": "bf9aac310c5437c5fa9c57537de08f56f0350285c4f6bbe6b1954b4bb8ea492d"
+        },
+        {
+          "path": "chunks/create-protocol-handler-BsRJ4eMA.js.map",
+          "size": 3240,
+          "sha256": "09d0f68b69f6bb248ed11c4be4c7f1fcdc4db7fad3f58069ad3ffb38ed993c77"
+        },
+        {
+          "path": "chunks/FormControl-s4FvYqh0.js",
+          "size": 15840,
+          "sha256": "7b4e656997f236e829cae2c0e67c65e58f2491aa4607269233125f2839f5afc6"
+        },
+        {
+          "path": "chunks/FormControl-s4FvYqh0.js.map",
+          "size": 79327,
+          "sha256": "00dc854477aaf1cf218f98c42854b76fc1000ff78e195a1be0ea4681f0d59e84"
+        },
+        {
+          "path": "chunks/getFflagNoCache-DFEw0zWg.js",
+          "size": 38742,
+          "sha256": "5fde3392e204e55860a0ca3e7bcebd1dff4844517bc33ff3c26cfdbf6ee44743"
+        },
+        {
+          "path": "chunks/getFflagNoCache-DFEw0zWg.js.map",
+          "size": 153550,
+          "sha256": "797bd97e156ca82d68ab6d5e30a53e3f7a8acb7dd1f816a4c9c0c858a0cd0bf8"
+        },
+        {
+          "path": "chunks/getFreshTokens-DvXbgbSi.js",
+          "size": 8407,
+          "sha256": "e79b63f33585563b572ee89225b4219e5f6384000db8da5456a950f597be1255"
+        },
+        {
+          "path": "chunks/getFreshTokens-DvXbgbSi.js.map",
+          "size": 30051,
+          "sha256": "dcaa317476980fdb6891d93897a2b50137e4952da4c105146cd35a472a29d223"
+        },
+        {
+          "path": "chunks/getting-started-BCvPRYBC.js",
+          "size": 7729,
+          "sha256": "af0cd81e99904d4c4f12687facc71aa35c44f47aedfca38838041e57f6acedf5"
+        },
+        {
+          "path": "chunks/getting-started-BCvPRYBC.js.map",
+          "size": 25234,
+          "sha256": "7f77954c3fd853b1de5ce867f8e21a2e76cd702aca9a46d9f2b25dc466fa8f14"
+        },
+        {
+          "path": "chunks/index.esm-BLe9LydD.js",
+          "size": 219812,
+          "sha256": "47bc563fb46b0fa7a84ed7c5555ce029ff5e1ec83836befb74ae22b14f787192"
+        },
+        {
+          "path": "chunks/index.esm-BLe9LydD.js.map",
+          "size": 1357962,
+          "sha256": "6a0bd7a54beae78557075e6cb41b1ab0700aed1700bc9435f6cc9dbedf8a5010"
+        },
+        {
+          "path": "chunks/initializer-xaH9_8Cp.js",
+          "size": 167792,
+          "sha256": "2a5d527ba9b9835a9e965291f17b365890f442eb9fd0e03ac0d78fb30114cb64"
+        },
+        {
+          "path": "chunks/initializer-xaH9_8Cp.js.map",
+          "size": 682958,
+          "sha256": "5a081ca569a380ad9e0011d8401afff33f328f7220360614a5247626ee17a7c7"
+        },
+        {
+          "path": "chunks/isSensitiveRecordingState-DuIsaxUe.js",
+          "size": 140,
+          "sha256": "a40311326a13628dd8207ff976a698f3448c8fac6db1842cf8922dd42605d9ab"
+        },
+        {
+          "path": "chunks/isSensitiveRecordingState-DuIsaxUe.js.map",
+          "size": 431,
+          "sha256": "39b06d7fb6663e2b87ba71957c1003d75cd63465cfc29dab54f863fb30eb90b8"
+        },
+        {
+          "path": "chunks/lodash-DyS8EU7Y.js",
+          "size": 71993,
+          "sha256": "3a2a802b5bc17d5a39a3fb968b91f12ebe8d0d863910d0f7532f54b30cfe1d83"
+        },
+        {
+          "path": "chunks/lodash-DyS8EU7Y.js.map",
+          "size": 712619,
+          "sha256": "ef893c5c73288ec435bb0fe304cfe9ec6659518011ac1935efb6d48675596b55"
+        },
+        {
+          "path": "chunks/logging-CLhPDL94.js",
+          "size": 147580,
+          "sha256": "c84e6efb5b4c877421df9abc162e94060de632dd2a2a41380c1f7a4befc87649"
+        },
+        {
+          "path": "chunks/logging-CLhPDL94.js.map",
+          "size": 597941,
+          "sha256": "4c8c37ce4fa382a8d54a0dc1a1492b3ffd33faa8c5828d079933077f945c73d0"
+        },
+        {
+          "path": "chunks/modulepreload-polyfill-P2Xu9kJm.js",
+          "size": 670,
+          "sha256": "418c206484b89b68ef5f067277831e583fc9193a62aadf4de269acaaeb12a85f"
+        },
+        {
+          "path": "chunks/offscreen-Do7lo38H.js",
+          "size": 1800,
+          "sha256": "2f54ca65a26ebdb51df1c24f7a7e65e8421aac9b426c2e4333eedc7275da2ff1"
+        },
+        {
+          "path": "chunks/offscreen-Do7lo38H.js.map",
+          "size": 5259,
+          "sha256": "8f597cd74880347055fd61b6b2fe9da5e4cd2da16dc6533f25df3affae0c6000"
+        },
+        {
+          "path": "chunks/OnUnhandledRejection-Dffrfc-7.js",
+          "size": 237557,
+          "sha256": "880657f13931a014a0f7010eb538c02ca2f97e9270af053d468ed7be1257d4d2"
+        },
+        {
+          "path": "chunks/OnUnhandledRejection-Dffrfc-7.js.map",
+          "size": 860399,
+          "sha256": "033d8ee3402dba11611c8ed53ddd9c6bb892e51b1dc0789d596050d79f21ce0e"
+        },
+        {
+          "path": "chunks/options-DWehcUl_.js",
+          "size": 20993,
+          "sha256": "092ac0f413a10bf6bccb2aa09c265c7e6b0eaf8d191219f7696911ff24131459"
+        },
+        {
+          "path": "chunks/options-DWehcUl_.js.map",
+          "size": 51719,
+          "sha256": "a804787a22df4e4338be0da52d01316b5c5bccebda9d226b64bbb3e12fb5c15b"
+        },
+        {
+          "path": "chunks/QueryClientProvider-MUOu8utC.js",
+          "size": 72543,
+          "sha256": "ca68eeb6c3b1717fd9f12c211068daf357c3ea9b4c6a4af776bea03050bcfaee"
+        },
+        {
+          "path": "chunks/QueryClientProvider-MUOu8utC.js.map",
+          "size": 378119,
+          "sha256": "904bec0efe46a61c259832c15c68ce8375395771891c0bec61a26aa30ec862d2"
+        },
+        {
+          "path": "chunks/rolldown-runtime-BWaJ3C7D.js",
+          "size": 911,
+          "sha256": "d0e9044430006c5bb48f477501a5af465f0a6377d2fcd7495aa215b8b75aaee3"
+        },
+        {
+          "path": "chunks/Slider-C85uDn6d.js",
+          "size": 19083,
+          "sha256": "be8d28f5b3e1b61301ab7a813710096c9811d84b9c6fd03e189b80dda004d36f"
+        },
+        {
+          "path": "chunks/Slider-C85uDn6d.js.map",
+          "size": 84586,
+          "sha256": "333e452d2e78a9449a6a5d46b58c33bc185feac024bc0370b2b74a77a8d1877e"
+        },
+        {
+          "path": "chunks/SyncStoreProvider-BGdRtoUx.js",
+          "size": 3773,
+          "sha256": "42f1ea877e8f80fcdd820c8640914af29b783c76c709df1c94f07db71aec2a33"
+        },
+        {
+          "path": "chunks/SyncStoreProvider-BGdRtoUx.js.map",
+          "size": 17103,
+          "sha256": "d77c297bfafd7ecedcd40ddc238fc211e8aa5efa4ee0616d32c6a9efc45c4772"
+        },
+        {
+          "path": "chunks/useDeviceList.hook-CzcNUFdP.js",
+          "size": 2261,
+          "sha256": "ddd20a6e55d96ff7f609244836cfa5eeb2126c8f3dcc698d4d574745e4896a51"
+        },
+        {
+          "path": "chunks/useDeviceList.hook-CzcNUFdP.js.map",
+          "size": 7669,
+          "sha256": "668c1c9112f44b1f6e676cc6c3f5f2a53941612c9fe8535dfc5227f814a293cb"
+        },
+        {
+          "path": "chunks/useMeetingRecapsPanelStore-Sv-SE9aq.js",
+          "size": 10548,
+          "sha256": "0be0959f0f8eb5d10eac87d44c3e2521052cc95f74c64a20dcc81d73b9c1539a"
+        },
+        {
+          "path": "chunks/useMeetingRecapsPanelStore-Sv-SE9aq.js.map",
+          "size": 38459,
+          "sha256": "1a831790bf32a5df04cc59e0c146d5844e29e5e6f76cbd43e94e7be4244d1144"
+        },
+        {
+          "path": "chunks/useRecordingSettingsStore-Dx-UJZlf.js",
+          "size": 331574,
+          "sha256": "9f194de81b825ce485719bb30d589560e3a585950ac4b45064b865e3f4456391"
+        },
+        {
+          "path": "chunks/useRecordingSettingsStore-Dx-UJZlf.js.map",
+          "size": 1743149,
+          "sha256": "18139420be75b2696294145b44fa25b500591db6df4405e63baab7044ddde4bb"
+        },
+        {
+          "path": "chunks/videoProcess-BS0YF6yE.js",
+          "size": 1251,
+          "sha256": "012bdd2f361b5b28929abeb4e9b26c8bd8e47ce271e699f06d6a002af0782cb0"
+        },
+        {
+          "path": "chunks/videoProcess-BS0YF6yE.js.map",
+          "size": 4927,
+          "sha256": "bf85ecd7f44afd6834bafa9c38239fe827a6d2e80546feae9233f462cee95761"
+        },
+        {
+          "path": "chunks/VisibilityOffRounded-BxJd68eK.js",
+          "size": 810,
+          "sha256": "b94412fe343e5b49d9d1be6014604ce4af25387528fecbb6eef199a42f0e9203"
+        },
+        {
+          "path": "chunks/VisibilityOffRounded-BxJd68eK.js.map",
+          "size": 1164,
+          "sha256": "0b151608bc3c8a74cc439c86f0a40535b6379227bca0d900e465e12137095738"
+        },
+        {
+          "path": "chunks/webcam-AO-_i9TU.js",
+          "size": 949,
+          "sha256": "44ad7c2b677b2ba3ce6a8c31802ac3f3c0aa8f2c341234ff726d8cdf52726fa8"
+        },
+        {
+          "path": "chunks/webcam-AO-_i9TU.js.map",
+          "size": 2813,
+          "sha256": "dbc939a0373e86865b10b9b35ab76b0849db1be33483196e325bf3dc39d68c1b"
+        },
+        {
+          "path": "chunks/Webcam-ChRJ2pU_.js",
+          "size": 150685,
+          "sha256": "f29e86893765dc4f22ca17c704a9d4981c70a6d04b258af86af253eb614a69fe"
+        },
+        {
+          "path": "chunks/Webcam-ChRJ2pU_.js.map",
+          "size": 418794,
+          "sha256": "ffcc455be50516d2d1be2a5ec238bb606959c9d00808f0994a1c590274273b9f"
+        },
+        {
+          "path": "chunks/webcam-debug-DLrUA8wS.js",
+          "size": 8483,
+          "sha256": "9e6d37c42df67693dfe8c44f69264d3bcdad68c695bb09f7d4deb8289075c483"
+        },
+        {
+          "path": "chunks/webcam-debug-DLrUA8wS.js.map",
+          "size": 27945,
+          "sha256": "458fb8b74abd7f7730d509b703dec1b122ccd6dbe214f92d3288e29628c1b722"
+        },
+        {
+          "path": "content-scripts/extension-installed-post-message.js",
+          "size": 3845,
+          "sha256": "ca84271525f5c3e3483b9306252690255186b3b15a199c441aba0d545654d114"
+        },
+        {
+          "path": "content-scripts/extension-installed-post-message.js.map",
+          "size": 16443,
+          "sha256": "5b1f65364e6f8c8f5afc21f1c8cb8687698cc8c4929f0762a7d6a5406ca86d3f"
+        },
+        {
+          "path": "content-scripts/gmail.js",
+          "size": 1041789,
+          "sha256": "e40c10a03bc9809f1449b2fc41176b986370c3b7d0c84d06e98d3070c40b1798"
+        },
+        {
+          "path": "content-scripts/gmail.js.map",
+          "size": 5251059,
+          "sha256": "c16b5df20b58120cd00993ad583e4bc2f813c5cb3aff1d77797001afcaee5b6a"
+        },
+        {
+          "path": "content-scripts/google-calendar.js",
+          "size": 815006,
+          "sha256": "393f1bfdfa51f0ee59b0ccd8053572725c0fff5ccf5885cc10b0f37f05af80d8"
+        },
+        {
+          "path": "content-scripts/google-calendar.js.map",
+          "size": 3514898,
+          "sha256": "6f292b838c4c2a458e103f0119fbf736fa27055d03cb090af9bde08f5d727395"
+        },
+        {
+          "path": "content-scripts/google-drive.js",
+          "size": 578855,
+          "sha256": "4f243cdb458746cc3186914d08c2c4bd974c0f1d0f4128d77a36a1502d294a71"
+        },
+        {
+          "path": "content-scripts/google-drive.js.map",
+          "size": 2382085,
+          "sha256": "2369f08849533099db3bdbc935efb6c24bd64d21d7f5fd2c28e392f9db9295cc"
+        },
+        {
+          "path": "content-scripts/google-meet.js",
+          "size": 812379,
+          "sha256": "385e98eb71cfbf3288ce32c32a4f9b7bf51006587bbb6f1ca403ffa05b8ff528"
+        },
+        {
+          "path": "content-scripts/google-meet.js.map",
+          "size": 3508216,
+          "sha256": "6f11453eb3322556253ae8d1a0751f6607aae4324dc7397625ed373f43618cc7"
+        },
+        {
+          "path": "content-scripts/google-slides.js",
+          "size": 588313,
+          "sha256": "64d45c0171d4b1ab7410ff5900f4fa5674fd86c7b5e9fbe76877e14279be7dcf"
+        },
+        {
+          "path": "content-scripts/google-slides.js.map",
+          "size": 2396525,
+          "sha256": "c8b239b07dd57fc5eefb53a1de0e7e1d93e710e63ed57d5db93afc095f7951a9"
+        },
+        {
+          "path": "content-scripts/outlook.js",
+          "size": 1051725,
+          "sha256": "984fae370d70d6bda18112577d9734886f3a21044c1ad51c422a54fc553a84c2"
+        },
+        {
+          "path": "content-scripts/outlook.js.map",
+          "size": 5302912,
+          "sha256": "849f06926f4a6312c59b88e72da84952d6ccda420863ae682a64d85a06ce3eba"
+        },
+        {
+          "path": "content-scripts/pointer-tracker.js",
+          "size": 4668,
+          "sha256": "b572288f8dc1304a98c231f4ddbf238d94d1726254e1899b5fc051e7961a3af7"
+        },
+        {
+          "path": "content-scripts/pointer-tracker.js.map",
+          "size": 18815,
+          "sha256": "c822dbf458a8480cba31ece1f14527c0d9af46128458fbec3b457bb0f85c7e92"
+        },
+        {
+          "path": "content-scripts/youtube.js",
+          "size": 730815,
+          "sha256": "1b3833aa02ac1695de45d485555138abf38eac8b251a0d1d0bf9360c0251b043"
+        },
+        {
+          "path": "content-scripts/youtube.js.map",
+          "size": 3104356,
+          "sha256": "3e69dbae89b956f281a12bf6bc830c03895f125ceee8cd61d1f2105176378ba7"
+        },
+        {
+          "path": "controller.html",
+          "size": 2392,
+          "sha256": "32e8f7d5109998bb69a57489e9009fd76db13f74aa7e27c26892a15d81d15970"
+        },
+        {
+          "path": "ffmpeg-worker.js",
+          "size": 3003,
+          "sha256": "f069b1b097e5d13f09f225a8253185fa04b0ad490b88f0d6dc1a69db518cd0ee"
+        },
+        {
+          "path": "ffmpeg-worker.js.map",
+          "size": 11477,
+          "sha256": "714d645a20e141000f5c02cada7290a633ebecc1146cc44dc9f73cdc2a26cfb9"
+        },
+        {
+          "path": "getting-started.html",
+          "size": 1424,
+          "sha256": "d029ff4c4e23a835a23ba79cefa3ac8e6b658e511f6302615504fadc3c2c6968"
+        },
+        {
+          "path": "initializer.html",
+          "size": 2317,
+          "sha256": "cdade985968c6bc73e69c7b3872771f83bccde2bbc9b68b3ec911d6c320a1ed9"
+        },
+        {
+          "path": "manifest.json",
+          "size": 4310,
+          "sha256": "84e32dbaec739d9e1526214654a41df387cde7effda9d7eb678fd4733777d1b3"
+        },
+        {
+          "path": "offscreen.html",
+          "size": 647,
+          "sha256": "e3c7fd92abbbf64bbd7ee3f75b24e1d71d48db78bce7c7a05179e53daa6884bc"
+        },
+        {
+          "path": "options.html",
+          "size": 2066,
+          "sha256": "53b6fcdf4d6896e98d8ca63039951eb5c2765075ce79ef27eac3c395c22275fa"
+        },
+        {
+          "path": "webcam-debug.html",
+          "size": 1625,
+          "sha256": "1a127672d277d644dd62833859f7c8e2ad709875eab32e12f4d48b4211a079a7"
+        },
+        {
+          "path": "webcam.html",
+          "size": 1623,
+          "sha256": "d294ff235b774cd2d5d56858bf1a889b4256a1d050d4f3f9f2b72c6273cecb5a"
+        },
+        {
+          "path": "webm-fix-worker.js",
+          "size": 14122,
+          "sha256": "05dfb56b91073ce11c99a84f5c696f8fcc02b431df6db6223f6459df3ee4c706"
+        },
+        {
+          "path": "webm-fix-worker.js.map",
+          "size": 58592,
+          "sha256": "34124acf701246b235516091bfebbf6eacbbbf2de6f2292e38a9666af9e807f6"
+        }
+      ],
+      "manifest": "{\n\"update_url\": \"https://clients2.google.com/service/update2/crx\",\n\"manifest_version\":3,\"name\":\"Screencastify - Screen Video Recorder\",\"description\":\"Used by 15M+ people. An easy-to-use screen recorder for your browser. Capture, edit and share videos in seconds.\",\"version\":\"4.25.1.5535\",\"icons\":{\"16\":\"assets/images/default-icon16.png\",\"19\":\"assets/images/default-icon19.png\",\"38\":\"assets/images/default-icon38.png\",\"48\":\"assets/images/default-icon48.png\",\"128\":\"assets/images/default-icon128.png\"},\"version_name\":\"4.25.1 (08c87706-1)\",\"key\":\"MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAy6Nhr6FKbqgayQ3nFFiJ758dD1vOsZAfoZFm2A1LetDkf3rEGxTdNmrBaSH9ghfnvwWvIJhwxllg56gsVUbx3umdEpu/iUimezaBHQX1yoAIXFBL3+ojLVTrZJo8U0u/qS2+V9FSYadqDEaBE2fCszAaX9IA0oWmh6w2Q7otIfC37DYfeTpuykG5cJh56Sc10L9PapgOIEg5q908BsQ/SXcXHBbKl0rpUfYyYFzs1zqd6y6ta3dNE4YMwpMK/pGQ9R7lQmuNfGH+uFOIbgbEO8s4HdoVPF0at1H0V8hOxIevnRgbDfo+ekDdwrgRItkXCtKQz+XWYmC6eJEbB7PAywIDAQAB\",\"default_locale\":\"en\",\"permissions\":[\"alarms\",\"storage\",\"tabs\",\"activeTab\",\"offscreen\",\"scripting\",\"unlimitedStorage\",\"tabCapture\",\"desktopCapture\",\"webNavigation\",\"notifications\",\"system.display\"],\"storage\":{\"managed_schema\":\"assets/other/managed_schema.json\"},\"commands\":{\"_execute_action\":{\"suggested_key\":{\"windows\":\"Alt+Shift+S\",\"mac\":\"Alt+Shift+S\",\"chromeos\":\"Alt+Shift+S\",\"linux\":\"Alt+Shift+S\"}},\"toggle-start-stop\":{\"suggested_key\":{\"default\":\"Alt+Shift+R\"},\"description\":\"Start/Stop Recording\"},\"toggle-resume-pause\":{\"suggested_key\":{\"default\":\"Alt+Shift+P\"},\"description\":\"Pause/Resume Recording\"}},\"host_permissions\":[\"<all_urls>\",\"*://*/*\"],\"web_accessible_resources\":[{\"resources\":[\"webcam.html\"],\"matches\":[\"<all_urls>\"]},{\"resources\":[\"webcam-debug.html\"],\"matches\":[\"<all_urls>\"]},{\"resources\":[\"controller.html\"],\"matches\":[\"<all_urls>\"]},{\"resources\":[\"getting-started.html\"],\"matches\":[\"<all_urls>\"]},{\"resources\":[\"options.html\"],\"matches\":[\"<all_urls>\"]},{\"resources\":[\"offscreen.html\"],\"matches\":[\"<all_urls>\"]},{\"resources\":[\"assets/audio/*.mp3\"],\"matches\":[\"<all_urls>\"]},{\"resources\":[\"assets/ffmpeg/*\"],\"matches\":[\"<all_urls>\"]},{\"resources\":[\"assets/mediapipe/*\"],\"matches\":[\"<all_urls>\"]},{\"resources\":[\"assets/images/*\"],\"matches\":[\"<all_urls>\"]},{\"resources\":[\"assets/fonts/*\"],\"matches\":[\"<all_urls>\"]}],\"externally_connectable\":{\"matches\":[\"https://app.castify.com/*\",\"https://app.cfy-local.com/*\",\"https://app.cfy-stage.com/*\",\"https://app.dev1.screencastify.com/*\",\"https://app.staging.screencastify.com/*\",\"https://app.screencastify.com/*\",\"http://localhost:4205/*\",\"http://localhost:8080/*\"]},\"action\":{\"default_icon\":{\"16\":\"assets/images/default-icon16.png\",\"19\":\"assets/images/default-icon19.png\",\"38\":\"assets/images/default-icon38.png\",\"48\":\"assets/images/default-icon48.png\",\"128\":\"assets/images/default-icon128.png\"},\"default_title\":\"Screencastify\",\"default_popup\":\"initializer.html\"},\"content_security_policy\":{\"extension_pages\":\"script-src 'self' 'wasm-unsafe-eval';\"},\"background\":{\"type\":\"module\",\"service_worker\":\"background.js\"},\"content_scripts\":[{\"matches\":[\"https://app.castify.com/*\",\"https://app.cfy-local.com/*\",\"https://app.cfy-stage.com/*\",\"https://app.dev1.screencastify.com/*\",\"https://app.screencastify.com/*\",\"https://app.staging.screencastify.com/*\"],\"all_frames\":true,\"run_at\":\"document_idle\",\"js\":[\"content-scripts/extension-installed-post-message.js\"]},{\"matches\":[\"https://mail.google.com/*\"],\"run_at\":\"document_idle\",\"js\":[\"content-scripts/gmail.js\"]},{\"matches\":[\"https://calendar.google.com/*\"],\"run_at\":\"document_idle\",\"js\":[\"content-scripts/google-calendar.js\"]},{\"matches\":[\"https://drive.google.com/*\"],\"run_at\":\"document_idle\",\"js\":[\"content-scripts/google-drive.js\"]},{\"matches\":[\"https://meet.google.com/*\"],\"run_at\":\"document_idle\",\"js\":[\"content-scripts/google-meet.js\"]},{\"matches\":[\"https://docs.google.com/presentation/*\"],\"run_at\":\"document_idle\",\"js\":[\"content-scripts/google-slides.js\"]},{\"matches\":[\"https://outlook.live.com/*\"],\"match_about_blank\":true,\"run_at\":\"document_idle\",\"js\":[\"content-scripts/outlook.js\"]},{\"matches\":[\"https://docs.google.com/presentation/*\"],\"all_frames\":true,\"match_about_blank\":true,\"run_at\":\"document_start\",\"js\":[\"content-scripts/pointer-tracker.js\"]},{\"matches\":[\"https://www.youtube.com/*\"],\"run_at\":\"document_idle\",\"js\":[\"content-scripts/youtube.js\"]}]}",
+      "review": null,
+      "addresses": [],
+      "coverage": {
+        "scripts": 50,
+        "parsed": 50,
+        "textOnly": [],
+        "addressLists": [],
+        "skipped": [],
+        "libraryDataFrom": "2026-12-22"
+      }
+    }
+  ]
+}

@@ -1,0 +1,471 @@
+{
+  "$schema": "https://fossick.middler.io/schema/results-1.json",
+  "schema": "fossick.results/1",
+  "tool": "Fossick 0.2.0",
+  "exported": "2026-12-23T04:22:51.555Z",
+  "count": 1,
+  "results": [
+    {
+      "schema": "fossick.report/1",
+      "tool": "Fossick 0.2.0",
+      "analysedAt": "2026-12-23T04:22:51.114Z",
+      "identity": {
+        "id": "pfhgbfnnjiafkhfdkmpiflachepdcjod",
+        "name": "Extension for CAdES Browser Plugin",
+        "version": "1.3.17",
+        "description": "Расширение позволяет использовать ЭЦП Browser plugin в браузере. Для работы требует установленного ЭЦП Browser plugin.",
+        "author": "CadesCompany Ltd",
+        "homepage": "https://www.cadescompany.ru/cadesplugin",
+        "manifestVersion": 3,
+        "browser": "chromium",
+        "icon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAACACAYAAADDPmHLAAAACXBIWXMAAFD1AABQ9QGJmEzxAAAAGXRFWHRTb2Z0d2FyZQB3d3cuaW5rc2NhcGUub3Jnm+48GgAABAdJREFUeJzt3buOlVUchvFnDVsxhgSxMZIIic1UFoTGYrgAGxMTaS0kFhaUFHS2XoKSkGipiYUm3oB01MRW4QbUiplilgXKwGYO+/B96396nxtYa/H+5ss0QOu9o+q2Y30BZZsAFK/xyfd7Jic//eth//X2vsnZBrXWrgOXrO+x1NMF/fA3k6MXb10FHpucPbjW2i3gW3x9cQ+ATz1dKGWex++9/+LpUunyPj74uliqIowPvi6Xpijjg68LpijS+ODrkuGLNj74umjoIo4Pvi4btqjjg68Lhyzy+ODr0uGKPj74unioMowPvi4fpizjg68HhCjT+ODrEe7LNj74eojrMo4Pvh7jtqzjg68HuSzz+ODrUe7KPj74epirKowPvh7npirjg68HuqjS+ODrkeZVGx98PdS0iuODr8eaVXV88PVgkyqPD74ePbzq44Ovhw9N4z/L0+OHpfGPWgBPRh74vEffvdPaZwuDkz8A7gJ/jDz08vnXzr25004Cd3jtwvmv7u2+++jvG7vvj7pTX+wcNqt/IaS19idwxeDoG733ByMP/Gdv96Pedn4C3hh57hl1Ol96+gSmzPP4Fx/8/o0AzJj38cHXL0GpijA+CMAsRRkfBGDyIo0PAjBp0cYHAZisiOODAExS1PFBALYu8vggAFsVfXwQgI3LMD4IwEZlGR8EYO0yjQ8CsFbZxgcBWLmM44MArFTW8UEAzizz+CAAp5Z9fBCAE6swPgjAsVUZHwTglSqNDwLwUtXGBwF4XsXxQQCAuuODAJQeH4oDqD4+FAag8Z9VEoDGP6ocgDvvvf2hxj+qATZ/PRjuAF/jC+EBcLP3/rP1RUZl+Yf/A/AFcGh4h+VeB35srX1sfZFRmf709d7vIwSmmX9+hcA2cwAgBJa5AABCYJUbACAEFrkCAEIwOncAQAhG5hIACMGo3AIAIRiRawAgBHPnHgAIwZyFAABCMFdhAIAQzFEoACAEUxcOAAjBlIUEAEIwVWEBgBBMUWgAIATbFh4ACME2pQAAQrBpaQCAEGxSKgAgBOuWDgAIwTqlBABCsGppAYAQrFJqACAEZ5UeAAjBaZUAAEJwUmUAgBAcVykAIATLlQMAQvBiJQGAEPxfWQAgBFAcAAhBeQBQG4EA/FdVBALwQhURCMBS1RAIwDFVQiAAJ1QFgQCcUgUEAnBG2REIwAplRiAAK5YVgQCsUUYEArBm2RAIwAZlQiAAG5YFgQBsUQYEArBl0REIwARFRiAAExUVgQBMWEQEAjBx0RAIwAxFQiAAMxUFgQDMWAQElv917NXe+2Ojs4fWWvscuIevH7gD4GYD9owu8LD3vm909vBaa9eBS9b3WGq/9W71AVAe8vRJUgYJQPH+Ba4rK5O0KRw9AAAAAElFTkSuQmCC"
+      },
+      "level": "moderate",
+      "access": {
+        "score": 34,
+        "level": "moderate",
+        "raw": 42,
+        "parts": [
+          {
+            "category": "permissions",
+            "severity": "high",
+            "points": 20,
+            "share": 16
+          },
+          {
+            "category": "content-scripts",
+            "severity": "high",
+            "points": 20,
+            "share": 16
+          },
+          {
+            "category": "surface",
+            "severity": "low",
+            "points": 2,
+            "share": 2
+          }
+        ]
+      },
+      "code": {
+        "score": 10,
+        "level": "low",
+        "raw": 10,
+        "parts": [
+          {
+            "category": "behaviour",
+            "severity": "medium",
+            "points": 10,
+            "share": 10
+          }
+        ]
+      },
+      "decision": null,
+      "signature": {
+        "status": "store",
+        "signedBy": "Chrome Web Store",
+        "summary": "Signatures verified. Published through Chrome Web Store and unchanged since."
+      },
+      "source": {
+        "name": "pfhgbfnnjiafkhfdkmpiflachepdcjod.crx",
+        "kind": "crx",
+        "size": 46403,
+        "sha256": "00fc89d0dc9bfaff82c398110bb76041ba8dd1f0430ee6224c02013c6194cdb2"
+      },
+      "listing": {
+        "store": "chrome",
+        "url": "https://chromewebstore.google.com/detail/pfhgbfnnjiafkhfdkmpiflachepdcjod",
+        "name": "Extension for CAdES Browser Plugin",
+        "publisher": null,
+        "users": "12,000,000",
+        "rating": "3.3",
+        "updated": null
+      },
+      "capabilities": [
+        "Run its own code on every page you visit",
+        "Exchange messages with a program installed on the computer, outside the browser sandbox"
+      ],
+      "findings": [
+        {
+          "id": "permission:nativeMessaging",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "high",
+          "points": 20,
+          "title": "Can exchange messages with a program installed on the computer",
+          "detail": "Exchange messages with a program installed on the computer, outside the browser sandbox.",
+          "api": "nativeMessaging",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 40,
+              "column": 9,
+              "offset": 1558,
+              "length": 17,
+              "excerpt": "\"nativeMessaging\""
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "content-all",
+          "axis": "access",
+          "category": "content-scripts",
+          "severity": "high",
+          "points": 20,
+          "title": "Runs its own code on every page",
+          "detail": "Content scripts load automatically on each matching page and can read what is shown and typed there.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 21,
+              "column": 5,
+              "offset": 1060,
+              "length": 17,
+              "excerpt": "\"content_scripts\": ["
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "native-message",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "medium",
+          "points": 8,
+          "title": "Talks to a program on the computer",
+          "detail": "Find out which program this is and review it as well. Fossick can only see the extension's side.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "background.js",
+              "line": 151,
+              "column": 42,
+              "offset": 6511,
+              "length": 47,
+              "excerpt": "…g_native_ports[_content_port.name] = browserInstance.runtime.connectNative(hostName);"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "exposed-files",
+          "axis": "access",
+          "category": "surface",
+          "severity": "low",
+          "points": 2,
+          "title": "Any website can load some of its files",
+          "detail": "Pages can open nmcades_plugin_api.js and trusted_sites.html. That reveals the extension is installed, and framing an exposed page can trick users into clicking in it.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 30,
+              "column": 5,
+              "offset": 1278,
+              "length": 26,
+              "excerpt": "\"web_accessible_resources\": ["
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "message-no-origin",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Accepts window messages without an obvious origin check",
+          "detail": "Any page or frame can post a message. The handler doesn't appear to check who sent it.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "trusted_sites.js",
+              "line": 356,
+              "column": 1,
+              "offset": 12465,
+              "length": 222,
+              "excerpt": "window.addEventListener(\"message\", function (event) {"
+            }
+          ],
+          "links": []
+        }
+      ],
+      "permissions": [
+        {
+          "name": "nativeMessaging",
+          "severity": "high",
+          "summary": "Exchange messages with a program installed on the computer, outside the browser sandbox.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        }
+      ],
+      "hosts": [
+        {
+          "pattern": "<all_urls>",
+          "scope": "all",
+          "host": "every site",
+          "sensitive": null,
+          "from": "content script"
+        }
+      ],
+      "contentScripts": [
+        {
+          "matches": [
+            "<all_urls>"
+          ],
+          "excludeMatches": [
+            "*://*.icloud.com/*"
+          ],
+          "js": [
+            "content.js"
+          ],
+          "css": [],
+          "runAt": "document_idle",
+          "allFrames": true,
+          "world": "ISOLATED",
+          "scope": "all"
+        }
+      ],
+      "csp": [
+        {
+          "scope": "extension pages",
+          "declared": true,
+          "raw": "script-src 'self'; object-src 'self';",
+          "directives": [
+            {
+              "name": "script-src",
+              "values": [
+                "'self'"
+              ]
+            },
+            {
+              "name": "object-src",
+              "values": [
+                "'self'"
+              ]
+            }
+          ]
+        }
+      ],
+      "endpoints": [
+        {
+          "host": "cadescompany.ru",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://cadescompany.ru/cadesplugin",
+            "https://cadescompany.ru/sites/default/files/products/cades/demopage/cades_bes_sample.html",
+            "https://cadescompany.ru/sites/default/files/products/cades/demopage/webtools.html",
+            "https://cadescompany.ru/plugin-installation-windows",
+            "https://cadescompany.ru/plugin-installation-unix"
+          ],
+          "files": [
+            "popup.js"
+          ]
+        },
+        {
+          "host": "support.cryptopro.ru",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://support.cryptopro.ru/index.php?/News/NewsItem/View/24/o-perekhode-rsshirenijj-dlja-bruzerov-n-bze-google-chrome-n-manifest-v3"
+          ],
+          "files": [
+            "popup_error.html"
+          ]
+        },
+        {
+          "host": "www.cadescompany.ru",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.cadescompany.ru/products/cades/plugin/get_2_0",
+            "https://www.cadescompany.ru/products/csp/downloads",
+            "https://www.cadescompany.ru/",
+            "https://www.cadescompany.ru/forum2/"
+          ],
+          "files": [
+            "popup_error.html",
+            "popup.js"
+          ]
+        },
+        {
+          "host": "www.w3.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "http://www.w3.org/2000/svg",
+            "http://www.w3.org/1999/xhtml"
+          ],
+          "files": [
+            "icons/logo_plugin.svg",
+            "icons/status/icon_active.svg",
+            "icons/status/icon_error.svg"
+          ]
+        }
+      ],
+      "libraries": [],
+      "files": [
+        {
+          "path": "_metadata/verified_contents.json",
+          "size": 4292,
+          "sha256": "549c2be203c604966b0dedf5029e9302d0f418c2eb5ef70ee647a3dc08c9f924"
+        },
+        {
+          "path": "background.js",
+          "size": 8692,
+          "sha256": "41ed1a9ba616fdf0e048442cf9217bea4bfbee6139d2071e4c44414b6779a992"
+        },
+        {
+          "path": "content.js",
+          "size": 13751,
+          "sha256": "155e4da0b01612464bd87ebc9810854d4d0b79575151cb7d75b1b150a7785a2c"
+        },
+        {
+          "path": "icons/favicon.png",
+          "size": 9167,
+          "sha256": "3920e99604250852df1f941be5d321da79747854cf03d24965bc298a729a71de"
+        },
+        {
+          "path": "icons/logo_plugin.svg",
+          "size": 2050,
+          "sha256": "435837a2dfb4db23cfc5d56a54219a8c2c24f802fb142eb413e93006754bc844"
+        },
+        {
+          "path": "icons/status/icon_active_128.png",
+          "size": 1146,
+          "sha256": "07ae3228dba1655c5c069abfacfcf5fe34352f4d9fb6906807353ecc032a2028"
+        },
+        {
+          "path": "icons/status/icon_active_16.png",
+          "size": 373,
+          "sha256": "0cba50ab44b8a08d5222cd89c3fb7504fcae39ca5b169a57a56f170e4f7ed82a"
+        },
+        {
+          "path": "icons/status/icon_active_48.png",
+          "size": 598,
+          "sha256": "f7d9f82c4012df8f14d4d2e9330d8dd85cd45f60b9b0bf5536fbfc4ccad6984b"
+        },
+        {
+          "path": "icons/status/icon_active.svg",
+          "size": 468,
+          "sha256": "e7297923e5bbb1afd18c455a03d08e2d579d8aef45ddb78cb8beade710bb45f2"
+        },
+        {
+          "path": "icons/status/icon_error_128.png",
+          "size": 2893,
+          "sha256": "0ad528a4c8ee0a944eb4a3604b946ad9a9086d05975c276f1f1dd914fc6a13d2"
+        },
+        {
+          "path": "icons/status/icon_error_16.png",
+          "size": 586,
+          "sha256": "8745e48c90425f442c452c31092f1f3ce2418137361a648066856089f10484bd"
+        },
+        {
+          "path": "icons/status/icon_error_48.png",
+          "size": 1233,
+          "sha256": "442aa1cf20c5aa544793255fa818148efc7b90ee57b5e8756ec55692f7926ce5"
+        },
+        {
+          "path": "icons/status/icon_error.svg",
+          "size": 690,
+          "sha256": "03d063a0ef8ff5b9c41d64c3bbbf1fd028fc9a76a7713bfcbbe363980a0d6c2a"
+        },
+        {
+          "path": "icons/status/icon_not_active_128.png",
+          "size": 1164,
+          "sha256": "fcf1f90f0dc92a2d8a37c3ebf49604c360d180577fcb34aa92ba84ed9f47775c"
+        },
+        {
+          "path": "icons/status/icon_not_active_16.png",
+          "size": 411,
+          "sha256": "cbe5380ff4392609c0410434fa81f1020c9904cd45f84a6db8c640494106aaf5"
+        },
+        {
+          "path": "icons/status/icon_not_active_48.png",
+          "size": 639,
+          "sha256": "fd3c4b9e49f46cbd701f6b8be4e6b7be974e4e1354866223e50ba5e426801bcf"
+        },
+        {
+          "path": "icons/status/icon_not_active.svg",
+          "size": 454,
+          "sha256": "e6a264e2997c5546528644565b2ff217dbaa4e29a9c1c3e7837cca6a7e289cb9"
+        },
+        {
+          "path": "manifest.json",
+          "size": 2045,
+          "sha256": "7dbe76b3570accbd75b5f87d4522744a8ebe1e8378c3540f2554ee50a4cb27d3"
+        },
+        {
+          "path": "nmcades_plugin_api.js",
+          "size": 14377,
+          "sha256": "097c3fd4bad2dac880160d49b3a82132a73fe97844663f16a25cd983e7c6210a"
+        },
+        {
+          "path": "popup_default.html",
+          "size": 3373,
+          "sha256": "9b1a92b5de704055a68b7c5703f91e6ed3e83954aee767bc04a325491baa9f91"
+        },
+        {
+          "path": "popup_error.html",
+          "size": 4106,
+          "sha256": "0b67c96287fe84c12135f5ebc12a075c6eddcfb07e0542cdb1c0c23d1e7c2575"
+        },
+        {
+          "path": "popup_ok.html",
+          "size": 3365,
+          "sha256": "db8549996690b149e918d25a393deb53cc7cdc698ee0fb08fccb33b1aa88117a"
+        },
+        {
+          "path": "popup.css",
+          "size": 2773,
+          "sha256": "fae076e26bf8a100713ef65f7e7d77155838660a0b9cf78030f322915b69abb1"
+        },
+        {
+          "path": "popup.js",
+          "size": 3335,
+          "sha256": "e2949cc5439e3f83d1bd7c659f873b621cbad5ba1ee32cf74d41e03d3cd83a01"
+        },
+        {
+          "path": "trusted_sites.html",
+          "size": 16141,
+          "sha256": "188fb17ed4a863c05f95e194c0a60b21a4bc11578ffa65ea9f8192d4675cea32"
+        },
+        {
+          "path": "trusted_sites.js",
+          "size": 13915,
+          "sha256": "04a5e03f80bc20b5bde2567dda53d30594e2f48538bf7320b1cfa509b4317851"
+        }
+      ],
+      "manifest": "{\n\"update_url\": \"https://clients2.google.com/service/update2/crx\",\n\n    \"manifest_version\": 3,\n    \"key\": \"MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA5mbPcCXE+y3R5iCmWSTHYQzsRm3BYBHYMAK8gmiK4Y3jn8wh3xTjNM6qcWJXr7bCmy+bGfNjJW1Hpr4tVPnVKv45hxZ/7dfzsRUHWxMD/ErWy6UyVYGIR+rUlS8AXSVjx/9rFKqUuaepZ0N1TgvUODaHUWpmNSKkY9o8hI3MV95WQ8FSpmCxVu9iWBjlREtSOWM+8pmvPUccFi38Y9/rvF0OR2h7zbGTMfwZFyTJuVhPL7tKO1rcbO//XM+eIGmYyWlBraEkLpmDHnDcaHjxiB95lBRpW38agTOzL0wTM8UKEA5dZdRDJWqsF8M5cyS3Wmmjmk8TenuAdImhGcU6dwIDAQAB\",\n    \"description\": \"Расширение позволяет использовать ЭЦП Browser plugin в браузере. Для работы требует установленного ЭЦП Browser plugin.\",\n    \"name\": \"Extension for CAdES Browser Plugin\",\n    \"author\": \"CadesCompany Ltd\",\n    \"version\": \"1.3.17\",\n    \"homepage_url\": \"https://www.cadescompany.ru/cadesplugin\",\n    \"icons\": {\n        \"16\": \"icons/status/icon_active_16.png\",\n        \"48\": \"icons/status/icon_active_48.png\",\n        \"128\": \"icons/status/icon_active_128.png\"\n    },\n\n    \"background\": {\n        \"service_worker\": \"background.js\"\n    },\n\n    \"content_scripts\": [\n        {\n            \"matches\": [ \"<all_urls>\" ],\n            \"exclude_matches\": [ \"*://*.icloud.com/*\" ],\n            \"js\": [ \"content.js\" ],\n            \"all_frames\": true\n        }\n    ],\n\n    \"web_accessible_resources\": [\n        {\n            \"resources\": [ \"nmcades_plugin_api.js\", \"trusted_sites.html\", \"icons/status/icon_not_active_16.png\" ],\n            \"matches\": [ \"<all_urls>\" ]\n        }\n    ],\n\n    \"minimum_chrome_version\": \"105\",\n\n    \"permissions\": [\n        \"nativeMessaging\"\n    ],\n    \"content_security_policy\": {\n        \"extension_pages\": \"script-src 'self'; object-src 'self';\"\n    },\n    \"action\": {\n        \"default_icon\": {\n            \"16\": \"icons/status/icon_not_active_16.png\",\n            \"48\": \"icons/status/icon_not_active_48.png\",\n            \"128\": \"icons/status/icon_not_active_128.png\"\n        },\n        \"default_popup\": \"popup_default.html\"\n    }\n}\n",
+      "review": null,
+      "addresses": [],
+      "coverage": {
+        "scripts": 5,
+        "parsed": 5,
+        "textOnly": [],
+        "addressLists": [],
+        "skipped": [],
+        "libraryDataFrom": "2026-12-22"
+      }
+    }
+  ]
+}

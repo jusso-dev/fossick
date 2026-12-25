@@ -1,0 +1,948 @@
+{
+  "$schema": "https://fossick.middler.io/schema/results-1.json",
+  "schema": "fossick.results/1",
+  "tool": "Fossick 0.2.0",
+  "exported": "2026-12-23T04:24:12.312Z",
+  "count": 1,
+  "results": [
+    {
+      "schema": "fossick.report/1",
+      "tool": "Fossick 0.2.0",
+      "analysedAt": "2026-12-23T04:24:11.034Z",
+      "identity": {
+        "id": "pejdijmoenmkgeppbflobdenhhabjlaj",
+        "name": "iCloud Passwords",
+        "version": "3.4.1",
+        "description": "iCloud Passwords lets you fill passwords from iCloud Keychain when signing in to websites using Chrome.",
+        "author": "",
+        "homepage": null,
+        "manifestVersion": 3,
+        "browser": "chromium",
+        "icon": "data:image/png;base64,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"
+      },
+      "level": "very high",
+      "access": {
+        "score": 75,
+        "level": "very high",
+        "raw": 139,
+        "parts": [
+          {
+            "category": "sites",
+            "severity": "critical",
+            "points": 45,
+            "share": 24
+          },
+          {
+            "category": "permissions",
+            "severity": "high",
+            "points": 44,
+            "share": 24
+          },
+          {
+            "category": "combinations",
+            "severity": "high",
+            "points": 40,
+            "share": 22
+          },
+          {
+            "category": "content-scripts",
+            "severity": "medium",
+            "points": 8,
+            "share": 4
+          },
+          {
+            "category": "surface",
+            "severity": "low",
+            "points": 2,
+            "share": 1
+          }
+        ]
+      },
+      "code": {
+        "score": 11,
+        "level": "low",
+        "raw": 12,
+        "parts": [
+          {
+            "category": "behaviour",
+            "severity": "medium",
+            "points": 12,
+            "share": 11
+          }
+        ]
+      },
+      "decision": null,
+      "signature": {
+        "status": "store",
+        "signedBy": "Chrome Web Store",
+        "summary": "Signatures verified. Published through Chrome Web Store and unchanged since."
+      },
+      "source": {
+        "name": "pejdijmoenmkgeppbflobdenhhabjlaj.crx",
+        "kind": "crx",
+        "size": 874985,
+        "sha256": "d0d3319212c0850c8b3005ca66dd1406fdf1e84b06645bb4750c68b03582d13f"
+      },
+      "listing": {
+        "store": "chrome",
+        "url": "https://chromewebstore.google.com/detail/pejdijmoenmkgeppbflobdenhhabjlaj",
+        "name": "iCloud Passwords",
+        "publisher": null,
+        "users": "7,000,000",
+        "rating": "2.6",
+        "updated": null
+      },
+      "capabilities": [
+        "Read and change the pages you visit, on every site",
+        "Exchange messages with a program installed on the computer, outside the browser sandbox",
+        "Change browser privacy settings, such as Safe Browsing and password saving",
+        "Run code inside pages on the sites it can reach",
+        "See every page visit as it happens"
+      ],
+      "findings": [
+        {
+          "id": "sites-all",
+          "axis": "access",
+          "category": "sites",
+          "severity": "critical",
+          "points": 45,
+          "title": "Can reach every site you visit",
+          "detail": "This is standing access. The extension can read and change pages, and send requests with your sign-in cookies, on any matching site without asking again. A hijacked update would inherit it.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 31,
+              "column": 10,
+              "offset": 849,
+              "length": 7,
+              "excerpt": "\"*://*/*\""
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:nativeMessaging",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "high",
+          "points": 20,
+          "title": "Can exchange messages with a program installed on the computer",
+          "detail": "Exchange messages with a program installed on the computer, outside the browser sandbox.",
+          "api": "nativeMessaging",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 24,
+              "column": 9,
+              "offset": 700,
+              "length": 17,
+              "excerpt": "\"nativeMessaging\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "combo-scripting",
+          "axis": "access",
+          "category": "combinations",
+          "severity": "high",
+          "points": 20,
+          "title": "Can run code in any page on demand",
+          "detail": "The extension can inject scripts into any open page at any time, not only the scripts listed in its manifest.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 28,
+              "column": 9,
+              "offset": 795,
+              "length": 11,
+              "excerpt": "\"scripting\""
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "combo-native",
+          "axis": "access",
+          "category": "combinations",
+          "severity": "high",
+          "points": 20,
+          "title": "Links web pages to a program on the computer",
+          "detail": "Reaching every site and a local program gives web content a path out of the browser sandbox. Review the native program as well.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 24,
+              "column": 9,
+              "offset": 700,
+              "length": 17,
+              "excerpt": "\"nativeMessaging\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:privacy",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can change browser privacy settings",
+          "detail": "Change browser privacy settings, such as Safe Browsing and password saving.",
+          "api": "privacy",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 22,
+              "column": 9,
+              "offset": 651,
+              "length": 9,
+              "excerpt": "\"privacy\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:scripting",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can run code inside pages on the sites it can reach",
+          "detail": "Run code inside pages on the sites it can reach.",
+          "api": "scripting",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 28,
+              "column": 9,
+              "offset": 795,
+              "length": 11,
+              "excerpt": "\"scripting\""
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:webNavigation",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can see every page visit as it happens",
+          "detail": "See every page visit as it happens.",
+          "api": "webNavigation",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 25,
+              "column": 9,
+              "offset": 727,
+              "length": 15,
+              "excerpt": "\"webNavigation\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "content-all",
+          "axis": "access",
+          "category": "content-scripts",
+          "severity": "medium",
+          "points": 8,
+          "title": "Runs its own code on every page",
+          "detail": "Content scripts load automatically on each matching page and can read what is shown and typed there.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 36,
+              "column": 5,
+              "offset": 938,
+              "length": 17,
+              "excerpt": "\"content_scripts\": ["
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "native-message",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "medium",
+          "points": 8,
+          "title": "Talks to a program on the computer",
+          "detail": "Find out which program this is and review it as well. Fossick can only see the extension's side.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "background.js",
+              "line": 1,
+              "column": 73435,
+              "offset": 73434,
+              "length": 57,
+              "excerpt": "…((e=>r(e))),!0}}));try{(g_nativeAppPort=chrome.runtime.connectNative(\"com.apple.passwordmanager\")).onMessage.addListener((async function(e){switch(JSON.stringify(e),chrome.storage.…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "exposed-files",
+          "axis": "access",
+          "category": "surface",
+          "severity": "low",
+          "points": 2,
+          "title": "Any website can load some of its files",
+          "detail": "Pages can open completion_list.html. That reveals the extension is installed, and framing an exposed page can trick users into clicking in it.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 52,
+              "column": 5,
+              "offset": 1286,
+              "length": 26,
+              "excerpt": "\"web_accessible_resources\": ["
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "key-listener",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Listens for key presses",
+          "detail": "Most often used for keyboard shortcuts. It matters more in a script that runs on every page.",
+          "api": null,
+          "attack": null,
+          "count": 4,
+          "evidence": [
+            {
+              "path": "page_popup.js",
+              "line": 1,
+              "column": 21218,
+              "offset": 21217,
+              "length": 587,
+              "excerpt": "…OperatingSystemFromClientHintsStorage(),document.documentElement.addEventListener(\"keydown\",(function(e){let t=document.querySelector(\"li.active\"),n=e.key,o=t?t.previousElementSibl…"
+            },
+            {
+              "path": "background.js",
+              "line": 1,
+              "column": 14125,
+              "offset": 14124,
+              "length": 63,
+              "excerpt": "…r(\"mousemove\",this.a.mouseCollector,!1),window.addEventListener(\"keypress\",this.a.keyboardCollector,!1),window.addEventListener(\"devicemotion\",this.a.accelerometerCollector,!1),win…"
+            },
+            {
+              "path": "completion_list.js",
+              "line": 1,
+              "column": 18088,
+              "offset": 18087,
+              "length": 63,
+              "excerpt": "….firstChild;)e.removeChild(e.lastChild)}document.documentElement.addEventListener(\"keydown\",keyHandler);const CompletionListActionWhenUnpaired={OpenExtensionPopup:\"OpenExtensionPop…"
+            },
+            {
+              "path": "content_script.js",
+              "line": 1,
+              "column": 853562,
+              "offset": 853561,
+              "length": 56,
+              "excerpt": "…stener(\"focusout\",focusOutEventHandler),document.addEventListener(\"keydown\",keyDownEventHandler),document.addEventListener(\"input\",inputEventHandler),document.documentElement.addEv…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "html-sink",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Writes HTML built at run time",
+          "detail": "If page or server content reaches innerHTML unfiltered, it can lead to script injection. Common in ordinary code, so treat this as a pointer for manual review.",
+          "api": null,
+          "attack": null,
+          "count": 4,
+          "evidence": [
+            {
+              "path": "completion_list.js",
+              "line": 1,
+              "column": 16287,
+              "offset": 16286,
+              "length": 88,
+              "excerpt": "…assList.add(\"strongPasswordSuggestion\"),t.innerHTML=`<p class=\"title\">${g_localizer.getMessage(\"strongPasswordSuggestion\")}</p>`;let n=selectableAndHoverableListItem();if(n.classLi…"
+            },
+            {
+              "path": "completion_list.js",
+              "line": 1,
+              "column": 16862,
+              "offset": 16861,
+              "length": 156,
+              "excerpt": "….classList.add(\"open-password-manager\"),o.innerHTML=`<span><img src=\"images/PasswordsExtensionIcon_128.png\" class=\"menuIcon\">${g_localizer.getMessage(\"openPasswordsAppToNewPassword…"
+            },
+            {
+              "path": "completion_list.js",
+              "line": 1,
+              "column": 16449,
+              "offset": 16448,
+              "length": 128,
+              "excerpt": "…tem();if(n.classList.add(\"open-safari\"),n.innerHTML=`<span><img src=\"images/safari_macos.png\" class=\"menuIcon\">${g_localizer.getMessage(\"openThisPageInSafari\")}</span>`,addEffectiv…"
+            },
+            {
+              "path": "completion_list.js",
+              "line": 1,
+              "column": 17295,
+              "offset": 17294,
+              "length": 143,
+              "excerpt": "….classList.add(\"open-password-manager\"),e.innerHTML=`<span><img src=\"images/PasswordsExtensionIcon_128.png\" class=\"menuIcon\">${g_localizer.getMessage(\"openPasswordsSettings\")}</spa…"
+            }
+          ],
+          "links": []
+        }
+      ],
+      "permissions": [
+        {
+          "name": "nativeMessaging",
+          "severity": "high",
+          "summary": "Exchange messages with a program installed on the computer, outside the browser sandbox.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "privacy",
+          "severity": "medium",
+          "summary": "Change browser privacy settings, such as Safe Browsing and password saving.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "scripting",
+          "severity": "medium",
+          "summary": "Run code inside pages on the sites it can reach.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "webNavigation",
+          "severity": "medium",
+          "summary": "See every page visit as it happens.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "contextMenus",
+          "severity": "info",
+          "summary": "Add items to the right-click menu.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "declarativeContent",
+          "severity": "info",
+          "summary": "Show its button on certain pages without reading them.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        },
+        {
+          "name": "storage",
+          "severity": "info",
+          "summary": "Save its own settings.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        }
+      ],
+      "hosts": [
+        {
+          "pattern": "*://*/*",
+          "scope": "all",
+          "host": "every site",
+          "sensitive": null,
+          "from": "host permission"
+        },
+        {
+          "pattern": "*://*/*",
+          "scope": "all",
+          "host": "every site",
+          "sensitive": null,
+          "from": "content script"
+        }
+      ],
+      "contentScripts": [
+        {
+          "matches": [
+            "*://*/*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "content_script.js"
+          ],
+          "css": [],
+          "runAt": "document_idle",
+          "allFrames": true,
+          "world": "ISOLATED",
+          "scope": "all"
+        }
+      ],
+      "csp": [
+        {
+          "scope": "extension pages",
+          "declared": false,
+          "raw": "script-src 'self'; object-src 'self'",
+          "directives": [
+            {
+              "name": "script-src",
+              "values": [
+                "'self'"
+              ]
+            },
+            {
+              "name": "object-src",
+              "values": [
+                "'self'"
+              ]
+            }
+          ]
+        }
+      ],
+      "endpoints": [
+        {
+          "host": "discord.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://discord.com/channels/@me"
+          ],
+          "files": [
+            "content_script.js"
+          ]
+        },
+        {
+          "host": "support.apple.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://support.apple.com/kb/DL1455"
+          ],
+          "files": [
+            "background.js"
+          ]
+        },
+        {
+          "host": "www.apple.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.apple.com/macos"
+          ],
+          "files": [
+            "background.js"
+          ]
+        },
+        {
+          "host": "www.w3.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "http://www.w3.org/2000/svg"
+          ],
+          "files": [
+            "images/key.svg",
+            "images/close.svg"
+          ]
+        }
+      ],
+      "libraries": [],
+      "files": [
+        {
+          "path": "_locales/ar/messages.json",
+          "size": 8496,
+          "sha256": "cf93036cbecc465047f23dcdffbcf614f275fb83e8c772492080261afbb7c95c"
+        },
+        {
+          "path": "_locales/ca/messages.json",
+          "size": 7523,
+          "sha256": "a2270d9a889b2df6220093612674742e9ab5f6ffcf7ef07259c1367dd37ed605"
+        },
+        {
+          "path": "_locales/cs/messages.json",
+          "size": 7115,
+          "sha256": "644e7c380726f53b8e022edcde2d4d487f333a4af08eafa5fbe9148ad9f0bc8a"
+        },
+        {
+          "path": "_locales/da/messages.json",
+          "size": 7070,
+          "sha256": "96b3ecd04f16db5bce9a39746ec7b803f48240ff54615f51ebb5472aaeb526a9"
+        },
+        {
+          "path": "_locales/de/messages.json",
+          "size": 7676,
+          "sha256": "bb3f9e9268752340c1788d2af79a11d0e710001551434c78491bf17bfeda393f"
+        },
+        {
+          "path": "_locales/el/messages.json",
+          "size": 10809,
+          "sha256": "36b95c2852d29029e964c45d407022496b68a2f8838d94066de096bd6e9cf461"
+        },
+        {
+          "path": "_locales/en_AU/messages.json",
+          "size": 6551,
+          "sha256": "95c5bc5009d66a7913b4a55bef6e62080be71195200549a6e8184f632740c850"
+        },
+        {
+          "path": "_locales/en_GB/messages.json",
+          "size": 6551,
+          "sha256": "95c5bc5009d66a7913b4a55bef6e62080be71195200549a6e8184f632740c850"
+        },
+        {
+          "path": "_locales/en/messages.json",
+          "size": 6472,
+          "sha256": "2001cf5d225e18e87257144dd17dd314fbff803c1f0ca40f8bfbb38810cafcc8"
+        },
+        {
+          "path": "_locales/es_419/messages.json",
+          "size": 7383,
+          "sha256": "6084a5560a6de4f1ebf0f3e1074b9cbb25e6aeda7b97450c6b9e4ced1ae3f591"
+        },
+        {
+          "path": "_locales/es/messages.json",
+          "size": 7413,
+          "sha256": "f4a7557c475abe5dc4e6a1ae2e296a6577e1328bc9d8ce255a5a3183374359a3"
+        },
+        {
+          "path": "_locales/fi/messages.json",
+          "size": 6942,
+          "sha256": "d85b979121c7ce9b2ee92188cd762e7b66ac574ef53dca050cc096d4743f3aa9"
+        },
+        {
+          "path": "_locales/fr_CA/messages.json",
+          "size": 7651,
+          "sha256": "cd4ccf8700b650cc8a3046823ef8d242ec67057df3a2e34ad1b9d4c8e2434851"
+        },
+        {
+          "path": "_locales/fr/messages.json",
+          "size": 7668,
+          "sha256": "04ab176e0ae60ab0317403109d7c5930ca53b77f228b30aa37b716a99f8fe3de"
+        },
+        {
+          "path": "_locales/he/messages.json",
+          "size": 8219,
+          "sha256": "7b06e256e3d574129a34f8544393d5d0eda4db03127f7f79aea3942d68af925a"
+        },
+        {
+          "path": "_locales/hi/messages.json",
+          "size": 11218,
+          "sha256": "cb2a3b45f1cfafb9da2f054e514ecc40ddfced0aca3a919962ac51f185ffcfc4"
+        },
+        {
+          "path": "_locales/hr/messages.json",
+          "size": 6871,
+          "sha256": "6489a014576562a1b9a29be7c8e2d540d5bd104f5cfc82686c4360c8c9b10d5d"
+        },
+        {
+          "path": "_locales/hu/messages.json",
+          "size": 7501,
+          "sha256": "1e7e9169dd3854738d08ae78c362635746a28ae9b858dcb31651ae3118cfba2a"
+        },
+        {
+          "path": "_locales/id/messages.json",
+          "size": 6884,
+          "sha256": "4a0a74836a1bba9eabdc1e01cee7f8a2f0336a7b7c4d6880e4d6ec2761215f4e"
+        },
+        {
+          "path": "_locales/it/messages.json",
+          "size": 7096,
+          "sha256": "7602ceb6ca7b50d8c9bca52095e7e10ce11979725923fc659e2e3e6c7fec46d8"
+        },
+        {
+          "path": "_locales/ja/messages.json",
+          "size": 8169,
+          "sha256": "8fe0cd97e423df8e38f0abe00975de5c29a32891e9b2bf42b00be9f0629e95d8"
+        },
+        {
+          "path": "_locales/ko/messages.json",
+          "size": 7232,
+          "sha256": "add1ae79a6b73c0213573e65ebf745e3908da2a74f87add04323f6ac940d22ab"
+        },
+        {
+          "path": "_locales/ms/messages.json",
+          "size": 6967,
+          "sha256": "1aa36f3f54168bfe58ece03c0a206a1bec02f9993715acec76d879392ff009aa"
+        },
+        {
+          "path": "_locales/nb/messages.json",
+          "size": 6572,
+          "sha256": "905e51306527f1d78f1fd99a4aabac0ba58a1639e7d3fef30dfb97eb8d38d134"
+        },
+        {
+          "path": "_locales/nl/messages.json",
+          "size": 7263,
+          "sha256": "ca5a04dc71c4048654d4c08aa4f22ecfc88976765ee0866c2df269824807bf2b"
+        },
+        {
+          "path": "_locales/no/messages.json",
+          "size": 6658,
+          "sha256": "2b0cb2650f90cecea299d08325576972f130c4471603a9ed4e3229ad4faf7435"
+        },
+        {
+          "path": "_locales/pl/messages.json",
+          "size": 7182,
+          "sha256": "e9f0d1d540174f07893b8365dc2ccb3a85f6868dcc0e4a2766edf1674a9c87f3"
+        },
+        {
+          "path": "_locales/pt_BR/messages.json",
+          "size": 6918,
+          "sha256": "b7c5e38d8405788ff29a6a7e13a5d4b711b777b8bd295b827d207a8fe38944d1"
+        },
+        {
+          "path": "_locales/pt_PT/messages.json",
+          "size": 7486,
+          "sha256": "ab69739786ab61f7998ac044304b092a3c90d6c358c6ddc87094eef4bce85ae7"
+        },
+        {
+          "path": "_locales/ro/messages.json",
+          "size": 7279,
+          "sha256": "d0bfe5793ce23332422200dbfb7de5c6826e50946e71ccbb5713a252a8452642"
+        },
+        {
+          "path": "_locales/ru/messages.json",
+          "size": 9570,
+          "sha256": "eac5ca782bcc1a36575ef88a0fb04823640f009b49e4cb0913a156850cf3ffcd"
+        },
+        {
+          "path": "_locales/sk/messages.json",
+          "size": 7113,
+          "sha256": "535aea3e0c13d88cb2ac3e1970b9c4cad9e6ce7305076ee30d17fb5e933ada52"
+        },
+        {
+          "path": "_locales/sv/messages.json",
+          "size": 6847,
+          "sha256": "bd3e5dbefeb2b2ed97f5429da2982a7fafafe0da3e6d2731ea6b74e1cde36794"
+        },
+        {
+          "path": "_locales/th/messages.json",
+          "size": 11623,
+          "sha256": "a811df88a670e450c5943da9f16e64d7c5c3678f7160ad1726e792fb008132ce"
+        },
+        {
+          "path": "_locales/tr/messages.json",
+          "size": 7278,
+          "sha256": "387bab6a4a2d9a01e7dd360727848550ecf27826c3830063080bff277bc7cf02"
+        },
+        {
+          "path": "_locales/uk/messages.json",
+          "size": 9245,
+          "sha256": "9dbb7a8fb03c60503290b5c70d93f392ecff9c95993f8b072cf7761a38a4b4af"
+        },
+        {
+          "path": "_locales/vi/messages.json",
+          "size": 8067,
+          "sha256": "fed3931b708b2aa63a63c1b65ee80912be21f815d389f0b408297e7182824a8e"
+        },
+        {
+          "path": "_locales/zh_CN/messages.json",
+          "size": 6341,
+          "sha256": "b46596c6848947596ede0cfb762cfbb42f873b1432eeb774c6c5381d6e02d4b8"
+        },
+        {
+          "path": "_locales/zh_HK/messages.json",
+          "size": 6493,
+          "sha256": "0060774ada1dd19100539f8a5bfe3622a2cac3cf81270a516de1efb6317b38ee"
+        },
+        {
+          "path": "_locales/zh_TW/messages.json",
+          "size": 6473,
+          "sha256": "6e7366dbfea36603eb1013bda11595ea43a106aeb3407341163eb12837751be2"
+        },
+        {
+          "path": "_metadata/verified_contents.json",
+          "size": 9761,
+          "sha256": "a8e1710bacb4aa5415cc7bacd98703d34366be569c7ac2aeda9ff5044c54c185"
+        },
+        {
+          "path": "acknowledgments.html",
+          "size": 12937,
+          "sha256": "677c0d748034d989bab40569b4ea32d3078c75d852fca5444150325fc7db3ea6"
+        },
+        {
+          "path": "background.js",
+          "size": 85946,
+          "sha256": "bec6386848c0242b58b26b007f0a96812b64dc9e54237bfb3abd2ec5d3b9037c"
+        },
+        {
+          "path": "completion_list.html",
+          "size": 372,
+          "sha256": "369c01f034cb927f20d510680451c3719b70c867f182b0959498bb14845f3fe8"
+        },
+        {
+          "path": "completion_list.js",
+          "size": 24634,
+          "sha256": "5cffc66afd211ab954cbdce35b50fa25c83f3d4dac74f468a6c44232f8f43a3b"
+        },
+        {
+          "path": "content_script.js",
+          "size": 854931,
+          "sha256": "2fef6ad2f3a5c122f7fb688c401f7d738f841f1b12663329110c0cbaea2cf3db"
+        },
+        {
+          "path": "images/close.svg",
+          "size": 1461,
+          "sha256": "fc3f213e99e430ab5b8d1c04a3b200fa77bcf39ae323992cff7bc689691256ec"
+        },
+        {
+          "path": "images/key.svg",
+          "size": 2143,
+          "sha256": "392cd5ad15e2477601ed143155b4658d139d34bf7dcbca528fd2a2a60217d424"
+        },
+        {
+          "path": "images/PasswordsExtensionIcon_128.png",
+          "size": 491135,
+          "sha256": "8ae295e8502836db0c9c8543dd9bdb5f2daf29584a72f5419863d8e2076cde09"
+        },
+        {
+          "path": "images/PasswordsExtensionIcon_16.png",
+          "size": 1665,
+          "sha256": "1294089c81ac5a179d73a43cd3a150beb059dc50c783ea6ef55109ab89081824"
+        },
+        {
+          "path": "images/PasswordsExtensionIcon_32.png",
+          "size": 5581,
+          "sha256": "f54bc9b4ae6a553cd80560c6689f611a05cdcd3b4a1e27434f4cfef373c4003b"
+        },
+        {
+          "path": "images/PasswordsToolbar_icon16.png",
+          "size": 466,
+          "sha256": "26cd300bd0b2d31ecb4fdfba6fafb1c6bee592ca8381f7f497e84a6370662443"
+        },
+        {
+          "path": "images/PasswordsToolbar_icon32.png",
+          "size": 879,
+          "sha256": "4b494351238b83edc3ce4fad1df5f76069aa871328f243337621e57baa600f4e"
+        },
+        {
+          "path": "images/PasswordsToolbar-darkmode_icon16.png",
+          "size": 372,
+          "sha256": "d860350aa7790a28c01d39d66286d8cb9235781cfd566d78aca1b0f9547f6a88"
+        },
+        {
+          "path": "images/PasswordsToolbar-darkmode_icon32.png",
+          "size": 712,
+          "sha256": "b91ab24c11e9eb47e5e9e56a1c968eb786b71015005c8a5fe2ff2ea700c3a2d5"
+        },
+        {
+          "path": "images/PasswordsToolbarUnpaired_icon16.png",
+          "size": 483,
+          "sha256": "04cfbd60c268706bdce0ac0555b39aff79fbb5f97d43f0ecb466987a4523c8b3"
+        },
+        {
+          "path": "images/PasswordsToolbarUnpaired_icon32.png",
+          "size": 884,
+          "sha256": "474041d534d3201c597c27304c3dac39bb9d319dffdd15a920fa9c204da81f75"
+        },
+        {
+          "path": "images/PasswordsToolbarUnpaired-darkmode_icon16.png",
+          "size": 366,
+          "sha256": "70e1c72d6c978fc43ce9ce64ba3241d52238e5198905cd2c35b712bb598a5f6b"
+        },
+        {
+          "path": "images/PasswordsToolbarUnpaired-darkmode_icon32.png",
+          "size": 695,
+          "sha256": "b9097477696a90bb6543a7e026947abe439103c7b140fada53fe869a8b18d913"
+        },
+        {
+          "path": "images/safari_macos.png",
+          "size": 4597,
+          "sha256": "1d7193f106856b6d596de4be87c01af6408891e3a348a27ac148ea3b2b781454"
+        },
+        {
+          "path": "manifest.json",
+          "size": 1899,
+          "sha256": "b2deae4a153cdcd0995b71a4b85c2bf74d7be0b265fe78faba418edb01e629a9"
+        },
+        {
+          "path": "page_popup.html",
+          "size": 2131,
+          "sha256": "c5779de81529e2e3f59e51f5b988910a2dee7e93ebdb3dd4e6e5544b8b42bc4e"
+        },
+        {
+          "path": "page_popup.js",
+          "size": 24188,
+          "sha256": "8b2d94f49d28ada7c95d7602fe884b32fb1afca766eee2895fb88297ee564727"
+        },
+        {
+          "path": "settings_browser_overrides.css",
+          "size": 161,
+          "sha256": "67844ec68e9bfe6c71df99292d075531447000907b7cad5f16c690ba321da8d9"
+        },
+        {
+          "path": "settings.css",
+          "size": 1644,
+          "sha256": "3852a4d457b643c0d384ffda9db1dda1e8fdd8510f402d064b408cc1f2930ed2"
+        },
+        {
+          "path": "settings.html",
+          "size": 1980,
+          "sha256": "307141071daae3c74ffe199453f4a616a06dcfd1e8a417526e549ccd79dd0506"
+        },
+        {
+          "path": "settings.js",
+          "size": 8639,
+          "sha256": "e616321360456b8614a2dad5e72e1931515a93ac81b4ad1eb2d185ec00e4055b"
+        },
+        {
+          "path": "style.css",
+          "size": 12156,
+          "sha256": "53a73ee11a4d7e9cce503ed7d4f26d5d29cb157a512cc7cecc5ba35ad53ebfe4"
+        }
+      ],
+      "manifest": "{\n\"update_url\": \"https://clients2.google.com/service/update2/crx\",\n\n    \"name\": \"__MSG_extName__\",\n    \"version\": \"3.4.1\",\n    \"description\": \"__MSG_extDescription__\",\n    \"default_locale\": \"en\",\n    \"manifest_version\": 3,\n    \"action\": {\n        \"default_icon\": {\n            \"16\": \"images/PasswordsToolbar_icon16.png\",\n            \"32\": \"images/PasswordsToolbar_icon32.png\"\n        },\n        \"default_popup\": \"page_popup.html\"\n    },\n    \"icons\": {\n        \"16\": \"images/PasswordsExtensionIcon_16.png\",\n        \"32\": \"images/PasswordsExtensionIcon_32.png\",\n        \"128\": \"images/PasswordsExtensionIcon_128.png\"\n    },\n    \"permissions\": [\n        \"privacy\",\n        \"declarativeContent\",\n        \"nativeMessaging\",\n        \"webNavigation\",\n        \"storage\",\n        \"contextMenus\",\n        \"scripting\"\n    ],\n    \"host_permissions\": [\n        \"*://*/*\"\n    ],\n    \"background\": {\n        \"service_worker\": \"background.js\"\n    },\n    \"content_scripts\": [\n        {\n            \"js\": [\n                \"content_script.js\"\n            ],\n            \"matches\": [\n                \"*://*/*\"\n            ],\n            \"run_at\": \"document_idle\",\n            \"all_frames\": true\n        }\n    ],\n    \"options_ui\": {\n        \"page\": \"settings.html\",\n        \"open_in_tab\": false\n    },\n    \"web_accessible_resources\": [\n        {\n            \"resources\": [\n                \"completion_list.html\"\n            ],\n            \"matches\": [\n                \"<all_urls>\"\n            ]\n        }\n    ],\n    \"key\": \"MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAk4xPYZla5XqlDN0PPiLCQAYRqdaR06jSl3sntEE5jHoe7XldFqhsdBSp4L8mozwjCwi6z5YtEpTV1L2k4WYmDuiwoH7YKGlQD/YbC8QMcPvGLWOr8WYfXWtECKv0Nx7Tahk8nCIDWgJVm8YmPIDhPv4o5VVrq6aUveCKvTOskHWFyRzSTC2VKpzIVX7F65UzqqOmqLfMpo6lfaLcKSC7G6oQLA/wS7hcGZEwZ11si6XWR4o/hDuUSt6zdacy/sc7H80eH3lMnEmvb6HoB7+KvxfGIU7dqRmhA/w/X0qkiIJYeoo4tZrNxBj7TTLz9hnHUbMRwJqsoIU+pkoprgFWDQIDAQAB\"\n}",
+      "review": null,
+      "addresses": [],
+      "coverage": {
+        "scripts": 5,
+        "parsed": 5,
+        "textOnly": [],
+        "addressLists": [],
+        "skipped": [],
+        "libraryDataFrom": "2026-12-22"
+      }
+    }
+  ]
+}

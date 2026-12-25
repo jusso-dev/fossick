@@ -1,0 +1,2051 @@
+{
+  "$schema": "https://fossick.middler.io/schema/results-1.json",
+  "schema": "fossick.results/1",
+  "tool": "Fossick 0.2.0",
+  "exported": "2026-12-23T04:23:39.310Z",
+  "count": 1,
+  "results": [
+    {
+      "schema": "fossick.report/1",
+      "tool": "Fossick 0.2.0",
+      "analysedAt": "2026-12-23T04:23:34.818Z",
+      "identity": {
+        "id": "flliilndjeohchalpbbcdekjklbdgfkk",
+        "name": "Avira Browser Safety",
+        "version": "4.3.1.75",
+        "description": "Your surfing made private and secure",
+        "author": "Avira Operations GmbH & Co. KG",
+        "homepage": null,
+        "manifestVersion": 3,
+        "browser": "chromium",
+        "icon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAACACAYAAAG0OVFdAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAAyppVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuNi1jMTMyIDc5LjE1OTI4NCwgMjAxNi8wNC8xOS0xMzoxMzo0MCAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvIiB4bWxuczp4bXBNTT0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wL21tLyIgeG1sbnM6c3RSZWY9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9zVHlwZS9SZXNvdXJjZVJlZiMiIHhtcDpDcmVhdG9yVG9vbD0iQWRvYmUgUGhvdG9zaG9wIENDIDIwMTUuNSAoTWFjaW50b3NoKSIgeG1wTU06SW5zdGFuY2VJRD0ieG1wLmlpZDoxOThCMUM3RDlDNzYxMUU2QUI5OERGN0FBNTFDNDFEQiIgeG1wTU06RG9jdW1lbnRJRD0ieG1wLmRpZDoxOThCMUM3RTlDNzYxMUU2QUI5OERGN0FBNTFDNDFEQiI+IDx4bXBNTTpEZXJpdmVkRnJvbSBzdFJlZjppbnN0YW5jZUlEPSJ4bXAuaWlkOjE5OEIxQzdCOUM3NjExRTZBQjk4REY3QUE1MUM0MURCIiBzdFJlZjpkb2N1bWVudElEPSJ4bXAuZGlkOjE5OEIxQzdDOUM3NjExRTZBQjk4REY3QUE1MUM0MURCIi8+IDwvcmRmOkRlc2NyaXB0aW9uPiA8L3JkZjpSREY+IDwveDp4bXBtZXRhPiA8P3hwYWNrZXQgZW5kPSJyIj8+VgRqSAAAHgdJREFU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"
+      },
+      "level": "very high",
+      "access": {
+        "score": 82,
+        "level": "very high",
+        "raw": 173,
+        "parts": [
+          {
+            "category": "sites",
+            "severity": "critical",
+            "points": 45,
+            "share": 21
+          },
+          {
+            "category": "combinations",
+            "severity": "high",
+            "points": 60,
+            "share": 28
+          },
+          {
+            "category": "permissions",
+            "severity": "high",
+            "points": 58,
+            "share": 28
+          },
+          {
+            "category": "content-scripts",
+            "severity": "medium",
+            "points": 8,
+            "share": 4
+          },
+          {
+            "category": "surface",
+            "severity": "low",
+            "points": 2,
+            "share": 1
+          }
+        ]
+      },
+      "code": {
+        "score": 27,
+        "level": "moderate",
+        "raw": 32,
+        "parts": [
+          {
+            "category": "behaviour",
+            "severity": "medium",
+            "points": 18,
+            "share": 15
+          },
+          {
+            "category": "remote-code",
+            "severity": "medium",
+            "points": 10,
+            "share": 9
+          },
+          {
+            "category": "network",
+            "severity": "low",
+            "points": 4,
+            "share": 3
+          }
+        ]
+      },
+      "decision": null,
+      "signature": {
+        "status": "store",
+        "signedBy": "Chrome Web Store",
+        "summary": "Signatures verified. Published through Chrome Web Store and unchanged since."
+      },
+      "source": {
+        "name": "flliilndjeohchalpbbcdekjklbdgfkk.crx",
+        "kind": "crx",
+        "size": 1755306,
+        "sha256": "6cf600f4432f5c9483ad2501a3c8a521e713ce73b1c16cc61515f891601fb881"
+      },
+      "listing": {
+        "store": "chrome",
+        "url": "https://chromewebstore.google.com/detail/flliilndjeohchalpbbcdekjklbdgfkk",
+        "name": "Avira Browser Safety",
+        "publisher": null,
+        "users": "8,000,000",
+        "rating": "3.2",
+        "updated": null
+      },
+      "capabilities": [
+        "Read and change the pages you visit, on every site",
+        "Read and change cookies, including sign-in sessions, for the sites it can reach",
+        "Block or redirect requests, and change headers on sites it can reach, using rules",
+        "Run code inside pages on the sites it can reach",
+        "See the address and title of every open tab",
+        "See every page visit as it happens",
+        "Watch network requests for the sites it can reach"
+      ],
+      "findings": [
+        {
+          "id": "sites-all",
+          "axis": "access",
+          "category": "sites",
+          "severity": "critical",
+          "points": 45,
+          "title": "Can reach every site you visit",
+          "detail": "This is standing access. The extension can read and change pages, and send requests with your sign-in cookies, on any matching site without asking again. A hijacked update would inherit it.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 75,
+              "column": 4,
+              "offset": 1449,
+              "length": 10,
+              "excerpt": "\"<all_urls>\""
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "combo-cookies",
+          "axis": "access",
+          "category": "combinations",
+          "severity": "high",
+          "points": 20,
+          "title": "Can copy signed-in sessions from any site",
+          "detail": "Cookies plus every site means session cookies can be read and reused elsewhere, which bypasses passwords and most multi-factor sign-in.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 67,
+              "column": 3,
+              "offset": 1314,
+              "length": 9,
+              "excerpt": "\"cookies\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "combo-webrequest",
+          "axis": "access",
+          "category": "combinations",
+          "severity": "high",
+          "points": 20,
+          "title": "Can watch web traffic on every site",
+          "detail": "webRequest plus every site exposes the addresses, headers and submitted form data of nearly all browsing.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 66,
+              "column": 3,
+              "offset": 1298,
+              "length": 12,
+              "excerpt": "\"webRequest\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "combo-scripting",
+          "axis": "access",
+          "category": "combinations",
+          "severity": "high",
+          "points": 20,
+          "title": "Can run code in any page on demand",
+          "detail": "The extension can inject scripts into any open page at any time, not only the scripts listed in its manifest.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 69,
+              "column": 3,
+              "offset": 1349,
+              "length": 11,
+              "excerpt": "\"scripting\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:management",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "high",
+          "points": 10,
+          "title": "Can list, disable or remove other extensions, if you agree later",
+          "detail": "List, disable or remove other extensions, including security tools. The browser asks before granting it.",
+          "api": "management",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 103,
+              "column": 3,
+              "offset": 2094,
+              "length": 12,
+              "excerpt": "\"management\""
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:cookies",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can read and change cookies",
+          "detail": "Read and change cookies, including sign-in sessions, for the sites it can reach.",
+          "api": "cookies",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 67,
+              "column": 3,
+              "offset": 1314,
+              "length": 9,
+              "excerpt": "\"cookies\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:declarativeNetRequest",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can block or redirect requests, and change headers on sites it can reach",
+          "detail": "Block or redirect requests, and change headers on sites it can reach, using rules.",
+          "api": "declarativeNetRequest",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 70,
+              "column": 3,
+              "offset": 1364,
+              "length": 23,
+              "excerpt": "\"declarativeNetRequest\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:scripting",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can run code inside pages on the sites it can reach",
+          "detail": "Run code inside pages on the sites it can reach.",
+          "api": "scripting",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 69,
+              "column": 3,
+              "offset": 1349,
+              "length": 11,
+              "excerpt": "\"scripting\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:tabs",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can see the address and title of every open tab",
+          "detail": "See the address and title of every open tab.",
+          "api": "tabs",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 64,
+              "column": 3,
+              "offset": 1275,
+              "length": 6,
+              "excerpt": "\"tabs\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:webNavigation",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can see every page visit as it happens",
+          "detail": "See every page visit as it happens.",
+          "api": "webNavigation",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 72,
+              "column": 3,
+              "offset": 1403,
+              "length": 15,
+              "excerpt": "\"webNavigation\""
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:webRequest",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can watch network requests",
+          "detail": "Watch network requests for the sites it can reach.",
+          "api": "webRequest",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 66,
+              "column": 3,
+              "offset": 1298,
+              "length": 12,
+              "excerpt": "\"webRequest\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "content-all",
+          "axis": "access",
+          "category": "content-scripts",
+          "severity": "medium",
+          "points": 8,
+          "title": "Runs its own code on every page",
+          "detail": "Content scripts load automatically on each matching page and can read what is shown and typed there.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 10,
+              "column": 2,
+              "offset": 257,
+              "length": 17,
+              "excerpt": "\"content_scripts\": ["
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "inject-code-string",
+          "axis": "code",
+          "category": "remote-code",
+          "severity": "medium",
+          "points": 8,
+          "title": "Builds code as text and injects it into pages",
+          "detail": "tabs.executeScript is called with code assembled at run time instead of a file from the package. Check where the text comes from.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "adguard/adguard-api.js",
+              "line": 26315,
+              "column": 9,
+              "offset": 738314,
+              "length": 193,
+              "excerpt": "browser.tabs.executeScript(tabId, {"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "cookies-bulk",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "medium",
+          "points": 8,
+          "title": "Reads cookies in bulk",
+          "detail": "cookies.getAll can return every cookie the extension can reach, including session cookies. Check the filter it passes and where the result goes.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "adguard/adguard-api.js",
+              "line": 37184,
+              "column": 9,
+              "offset": 1116054,
+              "length": 99,
+              "excerpt": "browser.cookies.getAll({ name, url }, (cookies) => {"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "exposed-files",
+          "axis": "access",
+          "category": "surface",
+          "severity": "low",
+          "points": 2,
+          "title": "Any website can load some of its files",
+          "detail": "Pages can open html/top.html, html/card.html, html/external.html, html/loading.html and 4 more. That reveals the extension is installed, and framing an exposed page can trick users into clicking in it.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 77,
+              "column": 2,
+              "offset": 1466,
+              "length": 26,
+              "excerpt": "\"web_accessible_resources\": ["
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "eval",
+          "axis": "code",
+          "category": "remote-code",
+          "severity": "low",
+          "points": 2,
+          "title": "Runs text as code",
+          "detail": "eval or the Function constructor turns a string into running code. If that string can come from a server or a page, so can the behaviour. This extension's policy blocks it on its own pages, so these are probably unused library fallbacks.",
+          "api": null,
+          "attack": null,
+          "count": 15,
+          "evidence": [
+            {
+              "path": "adguard/adguard-api.js",
+              "line": 3781,
+              "column": 14,
+              "offset": 112414,
+              "length": 60,
+              "excerpt": "return new Function(params, source.slice(body[0] + 1, body[1] - 1));"
+            },
+            {
+              "path": "adguard/adguard-api.js",
+              "line": 3788,
+              "column": 12,
+              "offset": 112626,
+              "length": 64,
+              "excerpt": "return new Function(params, 'return ' + source.slice(body[0], body[1]));"
+            },
+            {
+              "path": "js/blocked.js",
+              "line": 9,
+              "column": 69983,
+              "offset": 70371,
+              "length": 21,
+              "excerpt": "…ments,'');};\\n\"+r+\"return __p;\\n\";try{s=new Function(o,\"_\",r)}catch(e){throw e.source=r,e}var l=function(e){return s.call(this,e,ie)};return l.source=\"function(\"+o+\"){\\n\"+r+\"}\",l},…"
+            },
+            {
+              "path": "js/blockedIFrame.js",
+              "line": 9,
+              "column": 41186,
+              "offset": 41574,
+              "length": 21,
+              "excerpt": "…ments,'');};\\n\"+r+\"return __p;\\n\";try{o=new Function(s,\"_\",r)}catch(e){throw e.source=r,e}var _=function(e){return o.call(this,e,ie)};return _.source=\"function(\"+s+\"){\\n\"+r+\"}\",_},…"
+            },
+            {
+              "path": "js/background/background.js",
+              "line": 9,
+              "column": 124282,
+              "offset": 124670,
+              "length": 175,
+              "excerpt": "…ength),c=[],l=0;l<s;l++)c[l]=\"$\"+l;if(r=Function(\"binder\",\"return function (\"+function(e,t){for(var r=\"\",n=0;n<e.length;n+=1)r+=e[n],n+1<e.length&&(r+=t);return r}(c,\",\")+\"){ retur…"
+            },
+            {
+              "path": "js/background/background.js",
+              "line": 9,
+              "column": 347553,
+              "offset": 347941,
+              "length": 21,
+              "excerpt": "…ments,'');};\\n\"+a+\"return __p;\\n\";try{o=new Function(s,\"_\",a)}catch(e){throw e.source=a,e}var c=function(e){return o.call(this,e,ne)};return c.source=\"function(\"+s+\"){\\n\"+a+\"}\",c},…"
+            },
+            {
+              "path": "js/content/ExtPermNotification.js",
+              "line": 9,
+              "column": 42222,
+              "offset": 42610,
+              "length": 21,
+              "excerpt": "…ments,'');};\\n\"+r+\"return __p;\\n\";try{o=new Function(s,\"_\",r)}catch(e){throw e.source=r,e}var _=function(e){return o.call(this,e,ie)};return _.source=\"function(\"+s+\"){\\n\"+r+\"}\",_},…"
+            },
+            {
+              "path": "js/content/about.js",
+              "line": 9,
+              "column": 40973,
+              "offset": 41361,
+              "length": 21,
+              "excerpt": "…ments,'');};\\n\"+i+\"return __p;\\n\";try{u=new Function(a,\"_\",i)}catch(e){throw e.source=i,e}var s=function(e){return u.call(this,e,ne)};return s.source=\"function(\"+a+\"){\\n\"+i+\"}\",s},…"
+            },
+            {
+              "path": "js/content/app.js",
+              "line": 9,
+              "column": 163168,
+              "offset": 163556,
+              "length": 21,
+              "excerpt": "…ments,'');};\\n\"+s+\"return __p;\\n\";try{o=new Function(a,\"_\",s)}catch(e){throw e.source=s,e}var l=function(e){return o.call(this,e,ie)};return l.source=\"function(\"+a+\"){\\n\"+s+\"}\",l},…"
+            },
+            {
+              "path": "js/content/content-offers.js",
+              "line": 15,
+              "column": 17535,
+              "offset": 114077,
+              "length": 21,
+              "excerpt": "…ments,'');};\\n\"+o+\"return __p;\\n\";try{s=new Function(a,\"_\",o)}catch(e){throw e.source=o,e}var u=function(e){return s.call(this,e,ne)};return u.source=\"function(\"+a+\"){\\n\"+o+\"}\",u},…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "strip-headers",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Mentions browser security headers",
+          "detail": "The code refers to headers that stop sites being framed or running injected scripts. Check whether it removes them.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "adguard/adguard-api.js",
+              "line": 40063,
+              "column": 29,
+              "offset": 1220321,
+              "length": 25,
+              "excerpt": "const CSP_HEADER_NAME = 'Content-Security-Policy';"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "request-headers",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Reads or changes request headers",
+          "detail": "Headers can carry sign-in tokens.",
+          "api": null,
+          "attack": null,
+          "count": 5,
+          "evidence": [
+            {
+              "path": "adguard/adguard-api.js",
+              "line": 25482,
+              "column": 13,
+              "offset": 707310,
+              "length": 508,
+              "excerpt": "browser.webRequest.onHeadersReceived.addListener((details) => {"
+            },
+            {
+              "path": "adguard/adguard-api.js",
+              "line": 25546,
+              "column": 13,
+              "offset": 710461,
+              "length": 502,
+              "excerpt": "browser.webRequest.onBeforeSendHeaders.addListener((details) => {"
+            },
+            {
+              "path": "adguard/adguard-api.js",
+              "line": 40468,
+              "column": 5,
+              "offset": 1236012,
+              "length": 87,
+              "excerpt": "adguard.webRequest.onBeforeSendHeaders.addListener(onBeforeSendHeaders, ['<all_urls>']);"
+            },
+            {
+              "path": "adguard/adguard-api.js",
+              "line": 40469,
+              "column": 5,
+              "offset": 1236105,
+              "length": 83,
+              "excerpt": "adguard.webRequest.onHeadersReceived.addListener(onHeadersReceived, ['<all_urls>']);"
+            },
+            {
+              "path": "adguard/adguard-api.js",
+              "line": 40992,
+              "column": 13,
+              "offset": 1262288,
+              "length": 82,
+              "excerpt": "adguard.webRequest.onHeadersReceived.addListener(prepareInjection, ['<all_urls>']);"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "html-sink",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Writes HTML built at run time",
+          "detail": "If page or server content reaches innerHTML unfiltered, it can lead to script injection. Common in ordinary code, so treat this as a pointer for manual review.",
+          "api": null,
+          "attack": null,
+          "count": 9,
+          "evidence": [
+            {
+              "path": "adguard/adguard-content.js",
+              "line": 1613,
+              "column": 15,
+              "offset": 57565,
+              "length": 166,
+              "excerpt": "docElem.appendChild(el).innerHTML = \"<a id='\" + expando + \"'></a>\" + \"<select id='\" + expando + \"-\\r\\\\' msallowcapture=''>\" + \"<option selec…"
+            },
+            {
+              "path": "js/content/app.js",
+              "line": 9,
+              "column": 88468,
+              "offset": 88856,
+              "length": 127,
+              "excerpt": "…(g.querySelectorAll))&&(_e((function(e){m.appendChild(e).innerHTML=\"<a id='\"+A+\"'></a><select id='\"+A+\"-\\r\\\\' msallowcapture=''><option selected=''></option></select>\",e.querySelec…"
+            },
+            {
+              "path": "js/content/content-offers.js",
+              "line": 9,
+              "column": 61495,
+              "offset": 61883,
+              "length": 127,
+              "excerpt": "…(g.querySelectorAll))&&(pe((function(e){y.appendChild(e).innerHTML=\"<a id='\"+A+\"'></a><select id='\"+A+\"-\\r\\\\' msallowcapture=''><option selected=''></option></select>\",e.querySelec…"
+            },
+            {
+              "path": "js/content/content-safety.js",
+              "line": 9,
+              "column": 47064,
+              "offset": 47452,
+              "length": 34,
+              "excerpt": "….classList.add(\"__avira__info-warning\"),n.innerHTML=r.render(o,e.category)}closeOpenTooltips(){const e=document.getElementsByClassName(s);Array.prototype.forEach.call(e,(e=>e.class…"
+            },
+            {
+              "path": "js/content/jquery.js",
+              "line": 12,
+              "column": 9830,
+              "offset": 10511,
+              "length": 157,
+              "excerpt": "…lassName(e)},h=[],ne((function(e){var t;f.appendChild(e).innerHTML=\"<a id='\"+y+\"' href='' disabled='disabled'></a><select id='\"+y+\"-\\r\\\\' disabled='disabled'><option selected=''></…"
+            },
+            {
+              "path": "js/content/jquery.js",
+              "line": 12,
+              "column": 36128,
+              "offset": 36809,
+              "length": 40,
+              "excerpt": "…)[1].toLowerCase(),u=Se[s]||Se._default,a.innerHTML=u[1]+T.htmlPrefilter(o)+u[2],c=u[0];c--;)a=a.lastChild;T.merge(p,a.childNodes),(a=f.firstChild).textContent=\"\"}else p.push(t.cre…"
+            },
+            {
+              "path": "js/content/jquery.js",
+              "line": 12,
+              "column": 48485,
+              "offset": 49166,
+              "length": 13,
+              "excerpt": "…]||{}).nodeType&&(T.cleanData(ke(t,!1)),t.innerHTML=e);t=0}catch(e){}}t&&this.empty().append(e)}),null,e,arguments.length)},replaceWith:function(){var e=[];return _e(this,arguments…"
+            },
+            {
+              "path": "js/content/verticalApp.js",
+              "line": 9,
+              "column": 86242,
+              "offset": 86630,
+              "length": 127,
+              "excerpt": "…(g.querySelectorAll))&&(_e((function(e){m.appendChild(e).innerHTML=\"<a id='\"+A+\"'></a><select id='\"+A+\"-\\r\\\\' msallowcapture=''><option selected=''></option></select>\",e.querySelec…"
+            },
+            {
+              "path": "js/popup/popup.js",
+              "line": 9,
+              "column": 88973,
+              "offset": 89361,
+              "length": 127,
+              "excerpt": "…(g.querySelectorAll))&&(_e((function(e){m.appendChild(e).innerHTML=\"<a id='\"+A+\"'></a><select id='\"+A+\"-\\r\\\\' msallowcapture=''><option selected=''></option></select>\",e.querySelec…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "external-message",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Accepts messages from other extensions or sites",
+          "detail": "Check that the handler confirms who is calling before it acts.",
+          "api": null,
+          "attack": null,
+          "count": 2,
+          "evidence": [
+            {
+              "path": "js/background/background.js",
+              "line": 32,
+              "column": 160473,
+              "offset": 513380,
+              "length": 91,
+              "excerpt": "…jectDontShowAgain(e)}async initialize(){this.chrome.runtime.onMessageExternal.addListener(this.onMessageExternalHandler.bind(this)),this.chrome.tabs.onUpdated.addListener(this.onUp…"
+            },
+            {
+              "path": "js/background/background.js",
+              "line": 32,
+              "column": 234251,
+              "offset": 587158,
+              "length": 69,
+              "excerpt": "…External.bind(this)}init(){super.init(),chrome.runtime.onMessageExternal.addListener(this._onMessageExternal)}_disable(){i.default.setItem(\"promoEligible\",!1)}_markPromoClosed(){co…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "dynamic-rules",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Changes network rules while running",
+          "detail": "Rules added at run time are not visible in the package. They can block, redirect or change requests.",
+          "api": null,
+          "attack": null,
+          "count": 2,
+          "evidence": [
+            {
+              "path": "js/background/background.js",
+              "line": 32,
+              "column": 164947,
+              "offset": 517854,
+              "length": 126,
+              "excerpt": "…t.length>0){i=[...new Set([...i,...t])]}chrome.declarativeNetRequest.updateDynamicRules({addRules:e,removeRuleIds:i},(e=>{let t=chrome.runtime.lastError;t?n(t):r()}))}))}removeDyna…"
+            },
+            {
+              "path": "js/background/background.js",
+              "line": 32,
+              "column": 165179,
+              "offset": 518086,
+              "length": 115,
+              "excerpt": "…th?chrome&&chrome.declarativeNetRequest?chrome.declarativeNetRequest.updateDynamicRules({removeRuleIds:e},(e=>{let n=chrome.runtime.lastError;n?r(n):t()})):r(\"chrome is null or chr…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "network-insecure",
+          "axis": "code",
+          "category": "network",
+          "severity": "low",
+          "points": 2,
+          "title": "Has unencrypted web addresses",
+          "detail": "Anything loaded over http:// can be read or changed in transit. Some may be plain links. Found: www.bohemiancoding.com, www.avira.com and trackers-test-page.avira.org.",
+          "api": null,
+          "attack": null,
+          "count": 3,
+          "evidence": [
+            {
+              "path": "img/classification_safe_lg.svg",
+              "line": 4,
+              "column": 1,
+              "offset": 236,
+              "length": null,
+              "excerpt": "http://www.bohemiancoding.com/sketch/ns"
+            },
+            {
+              "path": "js/blocked.js",
+              "line": 32,
+              "column": 14747,
+              "offset": 90083,
+              "length": 30,
+              "excerpt": "http://www.avira.com/abs-ftu"
+            },
+            {
+              "path": "js/background/background.js",
+              "line": 9,
+              "column": 26396,
+              "offset": 26784,
+              "length": 48,
+              "excerpt": "http://trackers-test-page.avira.org/rules.json"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "network-analytics",
+          "axis": "code",
+          "category": "network",
+          "severity": "low",
+          "points": 2,
+          "title": "Includes analytics or error reporting",
+          "detail": "Usage data is likely sent to a third party. Found: api.mixpanel.com.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "js/background/background.js",
+              "line": 9,
+              "column": 57565,
+              "offset": 57953,
+              "length": 26,
+              "excerpt": "https://api.mixpanel.com/"
+            }
+          ],
+          "links": []
+        }
+      ],
+      "permissions": [
+        {
+          "name": "management",
+          "severity": "high",
+          "summary": "List, disable or remove other extensions, including security tools.",
+          "optional": true,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "cookies",
+          "severity": "medium",
+          "summary": "Read and change cookies, including sign-in sessions, for the sites it can reach.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "declarativeNetRequest",
+          "severity": "medium",
+          "summary": "Block or redirect requests, and change headers on sites it can reach, using rules.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "scripting",
+          "severity": "medium",
+          "summary": "Run code inside pages on the sites it can reach.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "tabs",
+          "severity": "medium",
+          "summary": "See the address and title of every open tab.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        },
+        {
+          "name": "webNavigation",
+          "severity": "medium",
+          "summary": "See every page visit as it happens.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "webRequest",
+          "severity": "medium",
+          "summary": "Watch network requests for the sites it can reach.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "alarms",
+          "severity": "info",
+          "summary": "Run code on a timer.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "storage",
+          "severity": "info",
+          "summary": "Save its own settings.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        },
+        {
+          "name": "unlimitedStorage",
+          "severity": "info",
+          "summary": "Save more of its own data than the usual limit.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        }
+      ],
+      "hosts": [
+        {
+          "pattern": "<all_urls>",
+          "scope": "all",
+          "host": "every site",
+          "sensitive": null,
+          "from": "host permission"
+        },
+        {
+          "pattern": "*://*/*",
+          "scope": "all",
+          "host": "every site",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "http://*.avira.com/*",
+          "scope": "site",
+          "host": "*.avira.com",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "https://*.avira.com/*",
+          "scope": "site",
+          "host": "*.avira.com",
+          "sensitive": null,
+          "from": "content script"
+        }
+      ],
+      "contentScripts": [
+        {
+          "matches": [
+            "*://*/*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "js/content/common.js",
+            "js/content/content.js"
+          ],
+          "css": [
+            "css/content/content.css",
+            "css/content/search.css"
+          ],
+          "runAt": "document_idle",
+          "allFrames": false,
+          "world": "ISOLATED",
+          "scope": "all"
+        },
+        {
+          "matches": [
+            "http://*.avira.com/*",
+            "https://*.avira.com/*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "js/content/jquery.js",
+            "js/content/landingPage.js"
+          ],
+          "css": [],
+          "runAt": "document_idle",
+          "allFrames": false,
+          "world": "ISOLATED",
+          "scope": "site"
+        }
+      ],
+      "csp": [
+        {
+          "scope": "extension pages",
+          "declared": true,
+          "raw": "script-src 'self' http://localhost:4000; object-src 'self';",
+          "directives": [
+            {
+              "name": "script-src",
+              "values": [
+                "'self'",
+                "http://localhost:4000"
+              ]
+            },
+            {
+              "name": "object-src",
+              "values": [
+                "'self'"
+              ]
+            }
+          ]
+        }
+      ],
+      "endpoints": [
+        {
+          "host": "addons.mozilla.org",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://addons.mozilla.org/firefox/addon/avira-browser-safety/",
+            "https://addons.mozilla.org/"
+          ],
+          "files": [
+            "js/blocked.js",
+            "js/blockedIFrame.js",
+            "js/background/background.js"
+          ]
+        },
+        {
+          "host": "addons.opera.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://addons.opera.com/extensions/details/avira-browser-safety/",
+            "https://addons.opera.com/"
+          ],
+          "files": [
+            "js/blocked.js",
+            "js/blockedIFrame.js",
+            "js/background/background.js"
+          ]
+        },
+        {
+          "host": "adguard.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://adguard.com/?aid=27248"
+          ],
+          "files": [
+            "js/blocked.js",
+            "js/blockedIFrame.js",
+            "js/background/background.js"
+          ]
+        },
+        {
+          "host": "analytics.avcdn.net",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://analytics.avcdn.net/v4/receive/json/167"
+          ],
+          "files": [
+            "js/blocked.js",
+            "js/blockedIFrame.js",
+            "js/background/background.js"
+          ]
+        },
+        {
+          "host": "api.ciuvo.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://api.ciuvo.com/api/"
+          ],
+          "files": [
+            "js/content/app.js",
+            "js/content/content-offers.js",
+            "js/content/verticalApp.js"
+          ]
+        },
+        {
+          "host": "api.mixpanel.com",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "analytics"
+          ],
+          "urls": [
+            "https://api.mixpanel.com/"
+          ],
+          "files": [
+            "js/background/background.js"
+          ]
+        },
+        {
+          "host": "chrome.adtidy.org",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://chrome.adtidy.org/"
+          ],
+          "files": [
+            "adguard/adguard-api.js"
+          ]
+        },
+        {
+          "host": "chrome.google.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://chrome.google.com/webstore/detail/avira-browser-safety/flliilndjeohchalpbbcdekjklbdgfkk",
+            "https://chrome.google.com/webstore/detail/avira-safe-shopping/ccbpbkebodcjkknkfkpmfeciinhidaeh",
+            "https://chrome.google.com/webstore/detail/avira-safe-shopping",
+            "https://chrome.google.com/webstore/detail/avira-browser-safety",
+            "https://chrome.google.com/webstore/detail/avira-safe-shopping/ccbpbkebodcjkknkfkpmfeciinhidaeh?subSource=abspromo"
+          ],
+          "files": [
+            "js/blocked.js",
+            "js/blockedIFrame.js",
+            "js/background/background.js"
+          ]
+        },
+        {
+          "host": "ciuvo.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://ciuvo.com/"
+          ],
+          "files": [
+            "js/content/app.js",
+            "js/content/content-offers.js",
+            "js/content/verticalApp.js"
+          ]
+        },
+        {
+          "host": "dispatch.avira-update.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://dispatch.avira-update.com/"
+          ],
+          "files": [
+            "js/blocked.js",
+            "js/blockedIFrame.js",
+            "js/background/background.js"
+          ]
+        },
+        {
+          "host": "download.avira.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://download.avira.com/update/donottrack/rules.json",
+            "https://download.avira.com/update/adguard/filters.json",
+            "https://download.avira.com/update/adguard/filters/%7Bfilter_id",
+            "https://download.avira.com/update/donottrack/offers_wl.json",
+            "https://download.avira.com/update/nophishwhitelist/common/int/NophishWhitelist.json"
+          ],
+          "files": [
+            "js/blocked.js",
+            "js/blockedIFrame.js",
+            "js/background/background.js"
+          ]
+        },
+        {
+          "host": "extensions.avira.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://extensions.avira.com/",
+            "https://extensions.avira.com/abs/uninstall",
+            "https://extensions.avira.com/sse/uninstall",
+            "https://extensions.avira.com/safe-shopping-migration"
+          ],
+          "files": [
+            "js/blocked.js",
+            "js/blockedIFrame.js",
+            "js/background/background.js"
+          ]
+        },
+        {
+          "host": "filters.adtidy.org",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://filters.adtidy.org/extension/firefox",
+            "https://filters.adtidy.org/extension/edge",
+            "https://filters.adtidy.org/extension/opera",
+            "https://filters.adtidy.org/extension/chromium"
+          ],
+          "files": [
+            "adguard/adguard-api.js"
+          ]
+        },
+        {
+          "host": "github.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://github.com/AdguardTeam/AdguardBrowserExtension/issues/1046"
+          ],
+          "files": [
+            "adguard/adguard-api.js"
+          ]
+        },
+        {
+          "host": "microsoftedge.microsoft.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://microsoftedge.microsoft.com/addons/detail/avira-safe-shopping/caiblelclndcckfafdaggpephhgfpoip",
+            "https://microsoftedge.microsoft.com/addons/detail/avira-safe-shopping"
+          ],
+          "files": [
+            "js/blocked.js",
+            "js/blockedIFrame.js",
+            "js/background/background.js"
+          ]
+        },
+        {
+          "host": "offers.avira.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://offers.avira.com/aviraoffers/api/v2"
+          ],
+          "files": [
+            "js/blocked.js",
+            "js/blockedIFrame.js",
+            "js/background/background.js"
+          ]
+        },
+        {
+          "host": "sb.adtidy.org",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://sb.adtidy.org/safebrowsing-lookup-short-hash.html"
+          ],
+          "files": [
+            "adguard/adguard-api.js"
+          ]
+        },
+        {
+          "host": "sentry.avira.net",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://sentry.avira.net/20"
+          ],
+          "files": [
+            "js/blocked.js",
+            "js/blockedIFrame.js",
+            "js/background/background.js"
+          ]
+        },
+        {
+          "host": "stage-stats.securebrowser.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://stage-stats.securebrowser.com/"
+          ],
+          "files": [
+            "js/background/background.js"
+          ]
+        },
+        {
+          "host": "stats.securebrowser.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://stats.securebrowser.com/"
+          ],
+          "files": [
+            "js/background/background.js"
+          ]
+        },
+        {
+          "host": "trackers-test-page.avira.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "insecure"
+          ],
+          "urls": [
+            "http://trackers-test-page.avira.org/rules.json"
+          ],
+          "files": [
+            "js/background/background.js"
+          ]
+        },
+        {
+          "host": "urlite.ff.avast.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://urlite.ff.avast.com/v3/urlinfo"
+          ],
+          "files": [
+            "js/blocked.js",
+            "js/blockedIFrame.js",
+            "js/background/background.js"
+          ]
+        },
+        {
+          "host": "www.avira.com",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "insecure"
+          ],
+          "urls": [
+            "https://www.avira.com/",
+            "https://www.avira.com/de/general-privacy",
+            "https://www.avira.com/de/license-agreement-terms-of-use",
+            "https://www.avira.com/de/",
+            "https://www.avira.com/de-de/potentially-unwanted-applications"
+          ],
+          "files": [
+            "js/blocked.js",
+            "js/blockedIFrame.js",
+            "js/background/background.js"
+          ]
+        },
+        {
+          "host": "www.bohemiancoding.com",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "insecure"
+          ],
+          "urls": [
+            "http://www.bohemiancoding.com/sketch/ns"
+          ],
+          "files": [
+            "img/classification_safe_lg.svg",
+            "img/classification_unsafe_lg.svg"
+          ]
+        },
+        {
+          "host": "www.w3.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "http://www.w3.org/2000/svg",
+            "http://www.w3.org/1999/xlink"
+          ],
+          "files": [
+            "img/abs-ads-blocked.svg",
+            "img/abs-close.svg",
+            "img/abs-danger.svg"
+          ]
+        },
+        {
+          "host": "twitter.com",
+          "called": false,
+          "listed": true,
+          "flags": [],
+          "urls": [
+            "https://twitter.com/share?url="
+          ],
+          "files": [
+            "js/content/trackerNotification.js"
+          ]
+        },
+        {
+          "host": "www.facebook.com",
+          "called": false,
+          "listed": true,
+          "flags": [],
+          "urls": [
+            "https://www.facebook.com/sharer/sharer.php?u="
+          ],
+          "files": [
+            "js/content/trackerNotification.js"
+          ]
+        }
+      ],
+      "libraries": [
+        {
+          "name": "jquery",
+          "version": "3.7.1",
+          "path": "js/content/jquery.js",
+          "detectedBy": "file content",
+          "vulnerabilities": []
+        },
+        {
+          "name": "mustache.js",
+          "version": "2.3.2",
+          "path": "js/content/common.js",
+          "detectedBy": "file content",
+          "vulnerabilities": []
+        },
+        {
+          "name": "ua-parser-js",
+          "version": "0.7.40",
+          "path": "js/background/background.js",
+          "detectedBy": "file content",
+          "vulnerabilities": []
+        }
+      ],
+      "files": [
+        {
+          "path": "_locales/de/messages.json",
+          "size": 243,
+          "sha256": "94765ae608f6a20bc0031804dca7c8d6236e235039d96116aea298f3f2a09eb4"
+        },
+        {
+          "path": "_locales/en_US/messages.json",
+          "size": 225,
+          "sha256": "49a05fc37600b7be604af11cfcc48f017d735ef205f0831208a85f5a51bd6a68"
+        },
+        {
+          "path": "_locales/en/messages.json",
+          "size": 225,
+          "sha256": "49a05fc37600b7be604af11cfcc48f017d735ef205f0831208a85f5a51bd6a68"
+        },
+        {
+          "path": "_locales/es/messages.json",
+          "size": 229,
+          "sha256": "1a7c375fb6f22c8a6a2a412c1b4e859965cea6b9a92dcfdd7c4777387adc6232"
+        },
+        {
+          "path": "_locales/fr/messages.json",
+          "size": 226,
+          "sha256": "553d584d0c147967adc4505470bf721d30855e36a0ea70d25d850da2bca0c669"
+        },
+        {
+          "path": "_locales/it/messages.json",
+          "size": 231,
+          "sha256": "49f369b9e0ce4f3b8855adb80dcedc03e2334127a93e5460eed968c4d8696655"
+        },
+        {
+          "path": "_locales/ja/messages.json",
+          "size": 252,
+          "sha256": "cd1dba340e9a459f796f99e6503d1943011a4107384349b96bae645a504ed953"
+        },
+        {
+          "path": "_locales/nl/messages.json",
+          "size": 212,
+          "sha256": "8a64e620aff4ab9f6126c312991c42d58e2adb4013c321f10d5a5f8f602aab00"
+        },
+        {
+          "path": "_locales/pt_BR/messages.json",
+          "size": 238,
+          "sha256": "e678271e302d37bb01b0be138752e8c68aa5c53c2f2a171d2191cceeba1b175b"
+        },
+        {
+          "path": "_locales/ru/messages.json",
+          "size": 268,
+          "sha256": "eab7277bcc1d4938ad50f7c275bceee7ee7239d47cc66c5a61f079b05211e085"
+        },
+        {
+          "path": "_locales/tr/messages.json",
+          "size": 229,
+          "sha256": "6f587d63e839bc2571403ab4c3d463a9ac68fe3d1251fa818748f29b3acc1000"
+        },
+        {
+          "path": "_locales/zh_CN/messages.json",
+          "size": 232,
+          "sha256": "88f2118e26c7d8b20ce36c67497554e0b04a00c9bc622f43fc43f94b93f0d98f"
+        },
+        {
+          "path": "_locales/zh_TW/messages.json",
+          "size": 226,
+          "sha256": "08f74fa00926f33ea69b2d866f101e831ee3222a1d8b2e1b05dc6e73021828b3"
+        },
+        {
+          "path": "_metadata/verified_contents.json",
+          "size": 15943,
+          "sha256": "906d29fddfe6f7dcd973b154f69db35d679b6ace3590e4637b068073edf7483e"
+        },
+        {
+          "path": "adguard/adguard-api.js",
+          "size": 1274312,
+          "sha256": "dd68d572adfde2bd5dcb25da06696b1fb86cbf78a97c4253338ae5a8c98022ca"
+        },
+        {
+          "path": "adguard/adguard-assistant.js",
+          "size": 9951,
+          "sha256": "e2077bbf36602a43735d574dc84a91475bd1f02bc13b71907f661ab119dd277c"
+        },
+        {
+          "path": "adguard/adguard-content.js",
+          "size": 213515,
+          "sha256": "26eba787912ef87717430e78b53dc832bd6290db089c742526933e8d8711f660"
+        },
+        {
+          "path": "adguard/filters_i18n.json",
+          "size": 447508,
+          "sha256": "fa8990401281d12b5e5706f92495b20cc78a23208e36c283e4f05264caaab2eb"
+        },
+        {
+          "path": "adguard/filters.json",
+          "size": 51988,
+          "sha256": "82fc71eb962b234562ba7c19ec7c5a694908678a876a66a5f0c7cc1e5d388d65"
+        },
+        {
+          "path": "adguard/redirects.yml",
+          "size": 65525,
+          "sha256": "74898ace1f0b1175e27bfef0f7c0b68aea8fc035408f2658823046d364991869"
+        },
+        {
+          "path": "css/abs-page.css",
+          "size": 12784,
+          "sha256": "c843cf85905283be1d1efb8c08237fa66110654008b711f9437557c6b95bea10"
+        },
+        {
+          "path": "css/app.css",
+          "size": 36830,
+          "sha256": "b5a1a33c55ae4b96e12482b55b9789444374350098f56efb04d136913f7e3771"
+        },
+        {
+          "path": "css/blockedIFrame.css",
+          "size": 2358,
+          "sha256": "4182e6a2069509bc20848d95dcae49413a811848587f5dcc3377b503ecebc9b3"
+        },
+        {
+          "path": "css/content/content.css",
+          "size": 54,
+          "sha256": "e61a1a270d678bc281c6d857da661c2b9ab77dec18f2723dcc106463e1911c63"
+        },
+        {
+          "path": "css/content/search.css",
+          "size": 4210,
+          "sha256": "98b0a8047168a3c7424df463c1959578103360e8ccddd76575da1ad4addaeca7"
+        },
+        {
+          "path": "css/external.css",
+          "size": 3699,
+          "sha256": "52b084ea2e3d746a187e2f84ac41c4dfa0a77d92d3aad16e4e9d26bedbad6fd7"
+        },
+        {
+          "path": "css/ExtPermNotification.css",
+          "size": 10770,
+          "sha256": "46ce82b6dce797e99ab0697cd4f3be331089bec746e4e1a1f8de9101709054d5"
+        },
+        {
+          "path": "css/fonts/KievitWebPro-Bold.woff",
+          "size": 57084,
+          "sha256": "16b555282ea8c779478cb1d8674dae40f689dcdeb4664cd762cbdfe47c476d8b"
+        },
+        {
+          "path": "css/fonts/KievitWebPro-Light.woff",
+          "size": 56020,
+          "sha256": "a791aba3842d3766494ad0aa2a1b9cdbd2bb8aa8b2235aedea82e993c851a1ab"
+        },
+        {
+          "path": "css/fonts/KievitWebPro.woff",
+          "size": 55076,
+          "sha256": "01fba482f08656e11cbf03333b07048a33b574dc7024d5651f94b0b3cff89c3a"
+        },
+        {
+          "path": "css/fonts/OpenSans-Regular.woff",
+          "size": 59816,
+          "sha256": "4f5c5dfcbbb7f9a09d7e27232c922994a6a82227e11e4299e922e4c6d9f2119c"
+        },
+        {
+          "path": "css/fonts/OpenSans-Regular.woff2",
+          "size": 44648,
+          "sha256": "408fe165dff48eb2f8cb3a2fcbc1dd92b94d56b4ab11813be55c776871c691cf"
+        },
+        {
+          "path": "css/fonts/OpenSans-SemiBold.woff",
+          "size": 62172,
+          "sha256": "029855f6870fb95f6331f9d8510e4b36cba265a694ebd643824bcc48a219f170"
+        },
+        {
+          "path": "css/fonts/OpenSans-SemiBold.woff2",
+          "size": 46576,
+          "sha256": "7a32484e166e1337fbb0cf4f4262bb385ed9081f1ac20f9efe39e8e50490367a"
+        },
+        {
+          "path": "css/loading.css",
+          "size": 605,
+          "sha256": "a75340fb208ed7435f8398e400118e4ae6df8550eae19615dbf1ee79ca990af2"
+        },
+        {
+          "path": "css/popup.css",
+          "size": 29086,
+          "sha256": "ecac4a151534201461e939d65481c6926ff506c43fc4739a2835f4dd9268b640"
+        },
+        {
+          "path": "css/trackerNotification.css",
+          "size": 14412,
+          "sha256": "678aeceb1e74c14231c0882101678d245414a9df83df9aa2e07b76ef9f132984"
+        },
+        {
+          "path": "css/vertical.css",
+          "size": 4111,
+          "sha256": "79be9f9442f938c064dd661dc9299849141c94627253d897de31c1781586d1ef"
+        },
+        {
+          "path": "html/about.html",
+          "size": 955,
+          "sha256": "693c2c387a95641d5b326f9c622cc737d0c5b8413d4f9d67739c67fddbf5ec24"
+        },
+        {
+          "path": "html/absLog.html",
+          "size": 1308,
+          "sha256": "505d536d6ad2b17081b0733cd46be87e05aa593caa110e6ff21b95774cd133e7"
+        },
+        {
+          "path": "html/blocked.html",
+          "size": 320,
+          "sha256": "837f56c30fbf15f104d35552163ceffcc26bb1ca0196341f213a6b9b46774df3"
+        },
+        {
+          "path": "html/blockedIFrame.html",
+          "size": 361,
+          "sha256": "1594d272506b1a93c8100488c44bc64436407dc58c9f9d5b64cc9eb6c2ea0fc5"
+        },
+        {
+          "path": "html/card.html",
+          "size": 592,
+          "sha256": "67e778413af1b332c6cffee9942ca68838b805dfa6a6529231c691db5564d595"
+        },
+        {
+          "path": "html/external.html",
+          "size": 597,
+          "sha256": "6ddb5c8e2c6ccbce556f28f854881ece3efb3562c3d8b3e190f0a77b97f5ea21"
+        },
+        {
+          "path": "html/ExtPermNotification.html",
+          "size": 609,
+          "sha256": "3d56f32de79184fe57c3f821134135d3d8d73b2e63dc4159926f73e4141fb129"
+        },
+        {
+          "path": "html/loading.html",
+          "size": 424,
+          "sha256": "70994d24863e27a8ebd783771d447a56119d0d6e6162aed1ff85323a656d8767"
+        },
+        {
+          "path": "html/popup.html",
+          "size": 772,
+          "sha256": "0cf5d796ef3e9843f65fcf1558ff57afb90d252c5aa4640bc2a06d01e3f13dce"
+        },
+        {
+          "path": "html/top.html",
+          "size": 577,
+          "sha256": "9000981a015ef6373cffb830a76480db05e9bc2bcb2870b1fcabe9c12bd491a8"
+        },
+        {
+          "path": "html/trackerNotification.html",
+          "size": 608,
+          "sha256": "643a1f7a63657a6fce9a2e117f3d990a65682e1ca58a922314f3b106a9dc6e63"
+        },
+        {
+          "path": "img/abs_logo_small.png",
+          "size": 1063,
+          "sha256": "8bf36ea0ab8264f7c610cfef27d7d6f02640fb63d020a0d1d47df9fbefc8c071"
+        },
+        {
+          "path": "img/abs-ads-blocked.svg",
+          "size": 2743,
+          "sha256": "e336dd768b43b8998613c3b0aa21b9df68e444b55b936d78cdde057d3328ca90"
+        },
+        {
+          "path": "img/abs-attention-small-yellow.png",
+          "size": 322,
+          "sha256": "d2c167d2dcd520cc2c3e811b38dd2a6910f20ea2a8941f022531cecc2344fee6"
+        },
+        {
+          "path": "img/abs-attention.png",
+          "size": 3859,
+          "sha256": "c729663d6b86abef0640f1c636102c3c22672c39867b0aa4b8b850386e9eeb72"
+        },
+        {
+          "path": "img/abs-check-small.png",
+          "size": 450,
+          "sha256": "b25c550ccf4551386baf8e9d7f0bd3a7f5164af0ff27ced82e213f788ea8ef43"
+        },
+        {
+          "path": "img/abs-check.png",
+          "size": 3124,
+          "sha256": "1c30bc9cee8956c1e53b6068ae489414b7b7be764ebe54430f0568eb71ef2788"
+        },
+        {
+          "path": "img/abs-checkbox.png",
+          "size": 542,
+          "sha256": "731cc89589e63418b6e4c2b1d5fb29ee90496ed1ee7a48a7d180288251cacad4"
+        },
+        {
+          "path": "img/abs-close.svg",
+          "size": 704,
+          "sha256": "d245b82012e36af73493b6a19ff75d413a99a94ef4000258f927c2c933d3fc2a"
+        },
+        {
+          "path": "img/abs-danger.svg",
+          "size": 6004,
+          "sha256": "a14331e5319102332854b7733def47b904f432b2da3108332d1c6089f2bd61f1"
+        },
+        {
+          "path": "img/abs-info-badge.svg",
+          "size": 1284,
+          "sha256": "22ffd29dbb44509ddc46b0a07935169999f39e2c36c4f861df4ec1ebe36e5cc5"
+        },
+        {
+          "path": "img/abs-menu-close.png",
+          "size": 232,
+          "sha256": "81955385b42701de114434ade08e7a734805461a8599608f1d424eee493b571c"
+        },
+        {
+          "path": "img/abs-menu-help.png",
+          "size": 230,
+          "sha256": "e8e9a356841705900ffb68a0e3e0a5779fb91e1d57d99e76321d582e90212885"
+        },
+        {
+          "path": "img/abs-menu-settings.png",
+          "size": 379,
+          "sha256": "67bbb5c10a75aef381a30df66d2084d2f188e08d2a109358cd1567425ecd8d4d"
+        },
+        {
+          "path": "img/abs-trackers-blocked.svg",
+          "size": 11278,
+          "sha256": "65ba0bb6492f913720037f9305a6b548b94bee7c8a83014f6d105422852e8f94"
+        },
+        {
+          "path": "img/absb-checks.png",
+          "size": 972,
+          "sha256": "255e63f5a3d6fad430830b7d45e998681f11151bddf2ec984ed6753fc5fe24fc"
+        },
+        {
+          "path": "img/avira_icon128.png",
+          "size": 8603,
+          "sha256": "0446301856f9d49f1c032e05e1702ba9843cbd417d4a9b20f09cd9e8091fba8e"
+        },
+        {
+          "path": "img/avira_icon16.png",
+          "size": 1307,
+          "sha256": "4194a20166afe02d45282e04743da90232434b74b18757cefca220e863e4b7d4"
+        },
+        {
+          "path": "img/avira_icon19.png",
+          "size": 1409,
+          "sha256": "b385bd241ecb6514f1355177c10c423aa4a8ad821011b9d9f66e395eff50ff01"
+        },
+        {
+          "path": "img/avira_icon24.png",
+          "size": 1448,
+          "sha256": "a0dc1bedb0a81d85956fcf4d5d5350a9a8e7d04ff9fccf6809847e9fd45e0a73"
+        },
+        {
+          "path": "img/avira_icon32.png",
+          "size": 1593,
+          "sha256": "a8a388fd2f579566650d8b475e9c5645a7a1137557265c519c38f93b7e1d102f"
+        },
+        {
+          "path": "img/avira_icon38.png",
+          "size": 1763,
+          "sha256": "ac74feaf8ac6e298da48488f5b790d7cd84289a8ea86b34a7a515e7fadc434a6"
+        },
+        {
+          "path": "img/avira_icon48.png",
+          "size": 3314,
+          "sha256": "11799d00f75e58a8df3fe34ed00a905237b783b44200cd3597ee1efcd8913e2f"
+        },
+        {
+          "path": "img/avira_logo.png",
+          "size": 1950,
+          "sha256": "ed5d230d1873f584e3db681a5ec9de20de041471f185c19030ce12b28f76c565"
+        },
+        {
+          "path": "img/avira-app-icon.svg",
+          "size": 28060,
+          "sha256": "8a7c8542da69184612838cf0efeb813ff0efa8162d835ca72746331dc408e44a"
+        },
+        {
+          "path": "img/classification_safe_lg.svg",
+          "size": 1428,
+          "sha256": "7e21228879ce8134bc996752e4787addd4d86eb436ea7ca3e82af8fbe8118e13"
+        },
+        {
+          "path": "img/classification_unsafe_lg.svg",
+          "size": 3450,
+          "sha256": "b0a49a28ac0d9c6af6474398914a53b100bdc74ff0eb8d095b7ea374891d492d"
+        },
+        {
+          "path": "img/close-offers-bar.svg",
+          "size": 1179,
+          "sha256": "22c2c102f04eb02727aed25210803b9e71df6a2b5d2852c0f78bca4ea2faa54f"
+        },
+        {
+          "path": "img/close.svg",
+          "size": 1191,
+          "sha256": "8cd490aa33cfb692920b422d275aacc2481c23ac28d39dfc8644334a7a24d230"
+        },
+        {
+          "path": "img/ico_tick.png",
+          "size": 5099,
+          "sha256": "3597d9c7edb983c73dc7a49352a3781f8822b405338df08bc77931346a7ea877"
+        },
+        {
+          "path": "img/icon-facebook.png",
+          "size": 348,
+          "sha256": "4929d0b2ff33e77e2ce83907667157000726ef6463c9c798d6faa6ffadf6662e"
+        },
+        {
+          "path": "img/icon-facebook.svg",
+          "size": 1269,
+          "sha256": "3fe37b00c10fcf84f37e82315ae5bf4e895a598e6554455b105e87a1bbc7c5a3"
+        },
+        {
+          "path": "img/icon-tab-alert.svg",
+          "size": 903,
+          "sha256": "13ff0e548ee018c0b696599debd453b66a69697883cf76bf738bcca31c90deb5"
+        },
+        {
+          "path": "img/icon-twitter.png",
+          "size": 620,
+          "sha256": "21429131a8d20a91367bcf989179c27a407a288703e9f0d5a083a17efc75e058"
+        },
+        {
+          "path": "img/icon-twitter.svg",
+          "size": 1840,
+          "sha256": "7e1ee1ddc297260c20f418ce5562cba892c984e4d35ec4ffabc59de1a29774a7"
+        },
+        {
+          "path": "img/info_empty.svg",
+          "size": 874,
+          "sha256": "6e64269fc58d3aa150fee6f72eac7eef391b414c794b1f6ad745b2039e7ac4a5"
+        },
+        {
+          "path": "img/info_full.svg",
+          "size": 1047,
+          "sha256": "dbde26f6347cedb6e96c6bf657c451d15896a0392d960cc7f989d640cf41f951"
+        },
+        {
+          "path": "img/logo-avira-antivirus.png",
+          "size": 840,
+          "sha256": "054d3344e60e8d3e76150d829f6a7bd555de218a3bd57ff1b127c1a01575fb06"
+        },
+        {
+          "path": "img/serp_info_safe.svg",
+          "size": 256,
+          "sha256": "af7f5412f18ea3af7ec1f46393fcb875f88d37cd98b55bb4547a5f158c08bb9c"
+        },
+        {
+          "path": "img/serp_info_unsafe.svg",
+          "size": 231,
+          "sha256": "c920a9fce3aa568b5604e57798395a3fe40a74ee2bf47c7edb435405e249738a"
+        },
+        {
+          "path": "img/serp_info_warning.svg",
+          "size": 437,
+          "sha256": "d6c72240ceaaa88e4ba8d5767c1de986c47ba65782dc159c863d6d459ec17025"
+        },
+        {
+          "path": "img/tracker-milestone-confetti.png",
+          "size": 7088,
+          "sha256": "bb66e678fb57e2216d6b595b12402afccc197b7a4cdc013133541510884dd64e"
+        },
+        {
+          "path": "img/tracker-milestone-medal.png",
+          "size": 1633,
+          "sha256": "918d521185d8fbafe24c2b151b7b6a8d0939a454b14bdb18594e6f90a7806edd"
+        },
+        {
+          "path": "img/tracker-milestone-medal.svg",
+          "size": 2429,
+          "sha256": "6f3e6c9c71314393bb919fd98e586d0819fb1accc4ed01662ff3f2c75220a61e"
+        },
+        {
+          "path": "img/tracker-milestone-ribbon.png",
+          "size": 1809,
+          "sha256": "a39905dec7e6e5a521b8553d519b5cd7aced1f15603343eb6e4d666530fd3744"
+        },
+        {
+          "path": "img/warning.svg",
+          "size": 1141,
+          "sha256": "166e48f491c2cf4858544208342972d4bb7391d24f5a45a2156a37581eb8c1c4"
+        },
+        {
+          "path": "js/absLog.js",
+          "size": 10487,
+          "sha256": "99eb5533d61045518439275236e32321acbdff2c6b465ab993e522fe1d2ff9fc"
+        },
+        {
+          "path": "js/background/background.js",
+          "size": 607463,
+          "sha256": "af2ada0412c1c51a3cbb46a5896851eb77d708c3a943152a1079e6f27ed19c4c"
+        },
+        {
+          "path": "js/background/ServiceWorker.js",
+          "size": 1111,
+          "sha256": "0ab83ffc086ccb3b62c0f6f056c7bc49969ca2020d01cd204d2a22ce8ef56a5c"
+        },
+        {
+          "path": "js/blocked.js",
+          "size": 212792,
+          "sha256": "a3a48d8a95b67aef31b9b88af91ae032fa8485298986a16e8855f687382a9900"
+        },
+        {
+          "path": "js/blockedIFrame.js",
+          "size": 176010,
+          "sha256": "6b6aa63d8755c3475ab72e2d2bd78551fa3c572cf8cade0762d51e994bde2c91"
+        },
+        {
+          "path": "js/content/about.js",
+          "size": 47622,
+          "sha256": "ef3c020851f2d0bb5d3a819dfa75ba4d31c5b0974cb791bceabfdf60c8999971"
+        },
+        {
+          "path": "js/content/app.js",
+          "size": 343190,
+          "sha256": "d4835b4a572e3df5c607460d96d124ed1392d79b50616ccc23b04d7116c5921a"
+        },
+        {
+          "path": "js/content/common.js",
+          "size": 5992,
+          "sha256": "593ba5536ea92a87e55004874648ff12f096c71bc4dc81c084f0c59cf662cef8"
+        },
+        {
+          "path": "js/content/content-offers.js",
+          "size": 133352,
+          "sha256": "5c3e3d4acfbbac07b426ea2297952286b2daaa342c00d5028894d343e434f5fe"
+        },
+        {
+          "path": "js/content/content-safety.js",
+          "size": 53556,
+          "sha256": "5c16f2e1409218d4c16aa329a6ffb2f2101df3a33a547599b31499e1bcf94d20"
+        },
+        {
+          "path": "js/content/content.js",
+          "size": 15210,
+          "sha256": "82de4ee9e64c13e4749a888582978d32d0022476916ddd93cb7af0555f94bb93"
+        },
+        {
+          "path": "js/content/ExtPermNotification.js",
+          "size": 178396,
+          "sha256": "890bca9d93444b4e0549132ac68637b60b49cd084bdb74fac9331fcbc2589754"
+        },
+        {
+          "path": "js/content/jquery.js",
+          "size": 87746,
+          "sha256": "af2bc92878eb59fc448bf27565def15a60f01ecc7d5b5a919504ed69479ea633"
+        },
+        {
+          "path": "js/content/landingPage.js",
+          "size": 54842,
+          "sha256": "66f774f97e3438ca0c1922c6d1dd1aa017890b4146040010efa2b25aeff6b009"
+        },
+        {
+          "path": "js/content/trackerNotification.js",
+          "size": 179731,
+          "sha256": "fb93f34a5d71477f63a604843ca92ffdeeb1237e8fd1af38480226517eb4f9fe"
+        },
+        {
+          "path": "js/content/verticalApp.js",
+          "size": 340177,
+          "sha256": "6a9ec23aa28667404658324393eb03d1fb11ee4c460dfb12e382e6142592377e"
+        },
+        {
+          "path": "js/modules/offers/content/iframe/external.js",
+          "size": 11282,
+          "sha256": "77e04c5629c06469356678b693d1f965ba10b5c7709cdbf22dc721ed8d6a188d"
+        },
+        {
+          "path": "js/popup/popup.js",
+          "size": 364602,
+          "sha256": "1268aac57f8da8f114bef01ba7c18dd84238b57fdd39df00535e11bf43a35c4d"
+        },
+        {
+          "path": "js/webRequestListenerWrapper.js",
+          "size": 1082,
+          "sha256": "6812d26dea89315371c21370d25d2cf702d2648459571f25c2c0aaf173e8198e"
+        },
+        {
+          "path": "manifest.json",
+          "size": 2111,
+          "sha256": "51b5b5b83b9587a7c7242193193aa9db93d04cc3f259bbe396c6451f40044938"
+        },
+        {
+          "path": "offers_js/cms_ao2.js",
+          "size": 23119,
+          "sha256": "8ba8ed15a663ccabb6de0100149bff0fd6c07024a2bed7bf98f6f0c086b3cbb2"
+        },
+        {
+          "path": "offers_js/cms_aon.js",
+          "size": 8467,
+          "sha256": "3b7deb17b3868e08e3b0d0bfa55988e66a1e59bfb2d22479941ef856a35779de"
+        },
+        {
+          "path": "offers_js/cms_ass.js",
+          "size": 8496,
+          "sha256": "1cc480d6702efdfcbf54a1408fe53cb84749a4ede31600b79ce2c697684ba03a"
+        },
+        {
+          "path": "offers_js/cms_ss2.js",
+          "size": 1283,
+          "sha256": "ea2299d44948ae88d95e31cec8677f05a2174b70b896465ad787e19143eafe6f"
+        },
+        {
+          "path": "offers_js/external-splashoffer.js",
+          "size": 1283,
+          "sha256": "ea2299d44948ae88d95e31cec8677f05a2174b70b896465ad787e19143eafe6f"
+        },
+        {
+          "path": "rules/rules_1.json",
+          "size": 4460,
+          "sha256": "8535a49dddd7b6b2c6e4888e4fa5fe9bbbc2c51cebcddf620a32d16242642d9f"
+        }
+      ],
+      "manifest": "{\n\"update_url\": \"https://clients2.google.com/service/update2/crx\",\n\n\t\"manifest_version\": 3,\n\t\"author\": \"Avira Operations GmbH & Co. KG\",\n\t\"default_locale\": \"en\",\n\t\"name\": \"__MSG_extName__\",\n\t\"description\": \"__MSG_extDescription__\",\n\t\"version\": \"4.3.1.75\",\n\t\"content_scripts\": [\n\t\t{\n\t\t\t\"matches\": [\n\t\t\t\t\"*://*/*\"\n\t\t\t],\n\t\t\t\"js\": [\n\t\t\t\t\"js/content/common.js\",\n\t\t\t\t\"js/content/content.js\"\n\t\t\t],\n\t\t\t\"css\": [\n\t\t\t\t\"css/content/content.css\",\n\t\t\t\t\"css/content/search.css\"\n\t\t\t]\n\t\t},\n\t\t{\n\t\t\t\"js\": [\n\t\t\t\t\"js/content/jquery.js\",\n\t\t\t\t\"js/content/landingPage.js\"\n\t\t\t],\n\t\t\t\"matches\": [\n\t\t\t\t\"http://*.avira.com/*\",\n\t\t\t\t\"https://*.avira.com/*\"\n\t\t\t]\n\t\t}\n\t],\n\t\"declarative_net_request\": {\n\t\t\"rule_resources\": [\n\t\t\t{\n\t\t\t\t\"id\": \"ruleset_1\",\n\t\t\t\t\"enabled\": false,\n\t\t\t\t\"path\": \"rules/rules_1.json\"\n\t\t\t}\n\t\t]\n\t},\n\t\"icons\": {\n\t\t\"16\": \"img/avira_icon16.png\",\n\t\t\"48\": \"img/avira_icon48.png\",\n\t\t\"128\": \"img/avira_icon128.png\"\n\t},\n\t\"background\": {\n\t\t\"service_worker\": \"js/background/ServiceWorker.js\"\n\t},\n\t\"action\": {\n\t\t\"default_title\": \"__MSG_extName__\",\n\t\t\"default_icon\": {\n\t\t\t\"16\": \"img/avira_icon16.png\",\n\t\t\t\"19\": \"img/avira_icon19.png\",\n\t\t\t\"24\": \"img/avira_icon24.png\",\n\t\t\t\"32\": \"img/avira_icon32.png\",\n\t\t\t\"38\": \"img/avira_icon38.png\"\n\t\t},\n\t\t\"default_popup\": \"html/popup.html\"\n\t},\n\t\"permissions\": [\n\t\t\"tabs\",\n\t\t\"storage\",\n\t\t\"webRequest\",\n\t\t\"cookies\",\n\t\t\"unlimitedStorage\",\n\t\t\"scripting\",\n\t\t\"declarativeNetRequest\",\n\t\t\"alarms\",\n\t\t\"webNavigation\"\n\t],\n\t\"host_permissions\": [\n\t\t\"<all_urls>\"\n\t],\n\t\"web_accessible_resources\": [\n\t\t{\n\t\t\t\"resources\": [\n\t\t\t\t\"html/top.html\",\n\t\t\t\t\"html/card.html\",\n\t\t\t\t\"html/external.html\",\n\t\t\t\t\"html/loading.html\",\n\t\t\t\t\"html/blocked.html\",\n\t\t\t\t\"html/blockedIFrame.html\",\n\t\t\t\t\"html/trackerNotification.html\",\n\t\t\t\t\"html/ExtPermNotification.html\",\n\t\t\t\t\"img/serp_info_safe.svg\",\n\t\t\t\t\"img/serp_info_unsafe.svg\",\n\t\t\t\t\"img/serp_info_warning.svg\",\n\t\t\t\t\"img/logo-avira-antivirus.png\"\n\t\t\t],\n\t\t\t\"matches\": [\n\t\t\t\t\"<all_urls>\"\n\t\t\t],\n\t\t\t\"extension_ids\": []\n\t\t}\n\t],\n\t\"content_security_policy\": {\n\t\t\"extension_pages\": \"script-src 'self' http://localhost:4000; object-src 'self';\"\n\t},\n\t\"optional_permissions\": [\n\t\t\"management\"\n\t]\n}",
+      "review": null,
+      "addresses": [],
+      "coverage": {
+        "scripts": 27,
+        "parsed": 27,
+        "textOnly": [],
+        "addressLists": [
+          "js/blockedIFrame.js",
+          "js/content/ExtPermNotification.js",
+          "js/content/about.js",
+          "js/content/trackerNotification.js"
+        ],
+        "skipped": [],
+        "libraryDataFrom": "2026-12-22"
+      }
+    }
+  ]
+}

@@ -1,0 +1,2327 @@
+{
+  "$schema": "https://fossick.middler.io/schema/results-1.json",
+  "schema": "fossick.results/1",
+  "tool": "Fossick 0.2.0",
+  "exported": "2026-12-23T04:25:35.479Z",
+  "count": 1,
+  "results": [
+    {
+      "schema": "fossick.report/1",
+      "tool": "Fossick 0.2.0",
+      "analysedAt": "2026-12-23T04:25:33.604Z",
+      "identity": {
+        "id": "lgblnfidahcdcjddiepkckcfdhpknnjh",
+        "name": "Ad Blocker: Stands AdBlocker",
+        "version": "2.1.77",
+        "description": "Stands AdBlocker – it's a free ad blocker for YouTube, Twitch, Pop-Ups, Video Ads, and websites. Block ads everywhere with Stands!",
+        "author": "",
+        "homepage": null,
+        "manifestVersion": 3,
+        "browser": "chromium",
+        "icon": "data:image/png;base64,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"
+      },
+      "level": "high",
+      "access": {
+        "score": 71,
+        "level": "high",
+        "raw": 125,
+        "parts": [
+          {
+            "category": "sites",
+            "severity": "critical",
+            "points": 45,
+            "share": 26
+          },
+          {
+            "category": "permissions",
+            "severity": "high",
+            "points": 48,
+            "share": 27
+          },
+          {
+            "category": "combinations",
+            "severity": "high",
+            "points": 20,
+            "share": 11
+          },
+          {
+            "category": "content-scripts",
+            "severity": "medium",
+            "points": 10,
+            "share": 6
+          },
+          {
+            "category": "surface",
+            "severity": "low",
+            "points": 2,
+            "share": 1
+          }
+        ]
+      },
+      "code": {
+        "score": 6,
+        "level": "low",
+        "raw": 6,
+        "parts": [
+          {
+            "category": "behaviour",
+            "severity": "low",
+            "points": 6,
+            "share": 6
+          }
+        ]
+      },
+      "decision": null,
+      "signature": {
+        "status": "store",
+        "signedBy": "Chrome Web Store",
+        "summary": "Signatures verified. Published through Chrome Web Store and unchanged since."
+      },
+      "source": {
+        "name": "lgblnfidahcdcjddiepkckcfdhpknnjh.crx",
+        "kind": "crx",
+        "size": 2104503,
+        "sha256": "0b4a61c1ae20d764faf2456e2ee58055732f1ce66f609eec8564962eed533398"
+      },
+      "listing": {
+        "store": "chrome",
+        "url": "https://chromewebstore.google.com/detail/lgblnfidahcdcjddiepkckcfdhpknnjh",
+        "name": "Ad Blocker: Stands AdBlocker",
+        "publisher": null,
+        "users": "4,000,000",
+        "rating": "4.8",
+        "updated": null
+      },
+      "capabilities": [
+        "Read and change the pages you visit, on every site",
+        "Block or redirect requests, and change headers on sites it can reach, using rules",
+        "Run code inside pages on the sites it can reach",
+        "See the address and title of every open tab",
+        "See every page visit as it happens"
+      ],
+      "findings": [
+        {
+          "id": "sites-all",
+          "axis": "access",
+          "category": "sites",
+          "severity": "critical",
+          "points": 45,
+          "title": "Can reach every site you visit",
+          "detail": "This is standing access. The extension can read and change pages, and send requests with your sign-in cookies, on any matching site without asking again. A hijacked update would inherit it.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 36,
+              "column": 6,
+              "offset": 749,
+              "length": 10,
+              "excerpt": "\"<all_urls>\""
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "combo-scripting",
+          "axis": "access",
+          "category": "combinations",
+          "severity": "high",
+          "points": 20,
+          "title": "Can run code in any page on demand",
+          "detail": "The extension can inject scripts into any open page at any time, not only the scripts listed in its manifest.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 23,
+              "column": 5,
+              "offset": 499,
+              "length": 11,
+              "excerpt": "\"scripting\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:management",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "high",
+          "points": 10,
+          "title": "Can list, disable or remove other extensions, if you agree later",
+          "detail": "List, disable or remove other extensions, including security tools. The browser asks before granting it.",
+          "api": "management",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 33,
+              "column": 5,
+              "offset": 702,
+              "length": 12,
+              "excerpt": "\"management\""
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:declarativeNetRequest",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can block or redirect requests, and change headers on sites it can reach",
+          "detail": "Block or redirect requests, and change headers on sites it can reach, using rules.",
+          "api": "declarativeNetRequest",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 29,
+              "column": 5,
+              "offset": 604,
+              "length": 23,
+              "excerpt": "\"declarativeNetRequest\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:scripting",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can run code inside pages on the sites it can reach",
+          "detail": "Run code inside pages on the sites it can reach.",
+          "api": "scripting",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 23,
+              "column": 5,
+              "offset": 499,
+              "length": 11,
+              "excerpt": "\"scripting\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:tabs",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can see the address and title of every open tab",
+          "detail": "See the address and title of every open tab.",
+          "api": "tabs",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 27,
+              "column": 5,
+              "offset": 571,
+              "length": 6,
+              "excerpt": "\"tabs\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:webNavigation",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can see every page visit as it happens",
+          "detail": "See every page visit as it happens.",
+          "api": "webNavigation",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 28,
+              "column": 5,
+              "offset": 583,
+              "length": 15,
+              "excerpt": "\"webNavigation\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "content-all",
+          "axis": "access",
+          "category": "content-scripts",
+          "severity": "medium",
+          "points": 8,
+          "title": "Runs its own code on every page",
+          "detail": "Content scripts load automatically on each matching page and can read what is shown and typed there.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 44,
+              "column": 3,
+              "offset": 891,
+              "length": 17,
+              "excerpt": "\"content_scripts\": ["
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:activeTab",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "low",
+          "points": 2,
+          "title": "Can reach the current tab when you click the extension",
+          "detail": "Reach the current tab when you click the extension.",
+          "api": "activeTab",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 22,
+              "column": 5,
+              "offset": 482,
+              "length": 11,
+              "excerpt": "\"activeTab\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:declarativeNetRequestFeedback",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "low",
+          "points": 2,
+          "title": "Can see which network rules matched",
+          "detail": "See which network rules matched, which reveals pages visited.",
+          "api": "declarativeNetRequestFeedback",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 30,
+              "column": 5,
+              "offset": 633,
+              "length": 31,
+              "excerpt": "\"declarativeNetRequestFeedback\""
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:notifications",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "low",
+          "points": 2,
+          "title": "Can show desktop notifications",
+          "detail": "Show desktop notifications.",
+          "api": "notifications",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 26,
+              "column": 5,
+              "offset": 550,
+              "length": 15,
+              "excerpt": "\"notifications\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "content-early",
+          "axis": "access",
+          "category": "content-scripts",
+          "severity": "low",
+          "points": 2,
+          "title": "Runs before the page loads, in every frame",
+          "detail": "The scripts start first and also run inside embedded frames, such as payment and sign-in forms.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 72,
+              "column": 17,
+              "offset": 1784,
+              "length": 16,
+              "excerpt": "\"run_at\": \"document_start\""
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "exposed-files",
+          "axis": "access",
+          "category": "surface",
+          "severity": "low",
+          "points": 2,
+          "title": "Any website can load some of its files",
+          "detail": "Pages can open content/popups-script.js and views/web_accessible/*. That reveals the extension is installed, and framing an exposed page can trick users into clicking in it.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 94,
+              "column": 3,
+              "offset": 2297,
+              "length": 26,
+              "excerpt": "\"web_accessible_resources\": ["
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "html-sink",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Writes HTML built at run time",
+          "detail": "If page or server content reaches innerHTML unfiltered, it can lead to script injection. Common in ordinary code, so treat this as a pointer for manual review.",
+          "api": null,
+          "attack": null,
+          "count": 9,
+          "evidence": [
+            {
+              "path": "content/custom-blocking/block-elements.js",
+              "line": 44,
+              "column": 7,
+              "offset": 1724,
+              "length": 43,
+              "excerpt": "item.innerHTML = `Blocked Element ${i + 1}`;"
+            },
+            {
+              "path": "content/custom-blocking/dialog.js",
+              "line": 29,
+              "column": 7,
+              "offset": 850,
+              "length": 108,
+              "excerpt": "this.container.innerHTML = data.replace(/{{path}}/g, getExtensionRelativeUrl('/views/web_accessible')) || '';"
+            },
+            {
+              "path": "content/custom-blocking/dialog.js",
+              "line": 62,
+              "column": 9,
+              "offset": 2003,
+              "length": 38,
+              "excerpt": "button.innerHTML = `Done (${seconds})`;"
+            },
+            {
+              "path": "content/popups-script.js",
+              "line": 338,
+              "column": 5,
+              "offset": 12177,
+              "length": 600,
+              "excerpt": "div.innerHTML = `"
+            },
+            {
+              "path": "assets/index-BUwZVFP5.js",
+              "line": 37,
+              "column": 6273,
+              "offset": 26839,
+              "length": 52,
+              "excerpt": "…or(Rr=Rr||document.createElement(\"div\"),Rr.innerHTML=\"<svg>\"+a.valueOf().toString()+\"</svg>\",a=Rr.firstChild;n.firstChild;)n.removeChild(n.firstChild);for(;a.firstChild;)n.appendCh…"
+            },
+            {
+              "path": "assets/index-BUwZVFP5.js",
+              "line": 37,
+              "column": 6213,
+              "offset": 26779,
+              "length": 13,
+              "excerpt": "…//www.w3.org/2000/svg\"||\"innerHTML\"in n)n.innerHTML=a;else{for(Rr=Rr||document.createElement(\"div\"),Rr.innerHTML=\"<svg>\"+a.valueOf().toString()+\"</svg>\",a=Rr.firstChild;n.firstChil…"
+            },
+            {
+              "path": "assets/index-BUwZVFP5.js",
+              "line": 61,
+              "column": 11707,
+              "offset": 198516,
+              "length": 13,
+              "excerpt": "…d=r,o.type=\"text/css\",i.appendChild(o)),o.innerHTML=e}function z5(){var e=arguments.length>0&&arguments[0]!==void 0?arguments[0]:{},t=arguments.length>1&&arguments[1]!==void 0?argu…"
+            },
+            {
+              "path": "assets/index-BUwZVFP5.js",
+              "line": 89,
+              "column": 120400,
+              "offset": 542475,
+              "length": 16,
+              "excerpt": "…TML=\"\"}function IE(e){return function(){this.innerHTML=e}}function HE(e){return function(){var t=e.apply(this,arguments);this.innerHTML=t??\"\"}}function FE(e){return arguments.lengt…"
+            },
+            {
+              "path": "assets/index-BUwZVFP5.js",
+              "line": 89,
+              "column": 120481,
+              "offset": 542556,
+              "length": 20,
+              "excerpt": "…unction(){var t=e.apply(this,arguments);this.innerHTML=t??\"\"}}function FE(e){return arguments.length?this.each(e==null?BE:(typeof e==\"function\"?HE:IE)(e)):this.node().innerHTML}fun…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "key-listener",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Listens for key presses",
+          "detail": "Most often used for keyboard shortcuts. It matters more in a script that runs on every page.",
+          "api": null,
+          "attack": null,
+          "count": 5,
+          "evidence": [
+            {
+              "path": "content/custom-blocking/block-elements.js",
+              "line": 266,
+              "column": 3,
+              "offset": 9591,
+              "length": 50,
+              "excerpt": "currentDocument.addEventListener('keyup', onKeyUp);"
+            },
+            {
+              "path": "assets/index-BUwZVFP5.js",
+              "line": 82,
+              "column": 19995,
+              "offset": 281692,
+              "length": 51,
+              "excerpt": "…entListener(\"mousedown\",t,{capture:!0}),document.addEventListener(\"keydown\",r,{capture:!0})},[]),c=h.useCallback(function(){document.removeEventListener(\"mousedown\",t,{capture:!0})…"
+            },
+            {
+              "path": "assets/index-BUwZVFP5.js",
+              "line": 83,
+              "column": 8503,
+              "offset": 292048,
+              "length": 76,
+              "excerpt": "…0)),W7.apply(void 0,arguments)}};ut()&&(document.addEventListener(\"keydown\",function(e){t_=Date.now()},{capture:!0}),document.addEventListener(\"mousedown\",function(){t_=Date.now()}…"
+            },
+            {
+              "path": "assets/index-BUwZVFP5.js",
+              "line": 83,
+              "column": 11102,
+              "offset": 294647,
+              "length": 43,
+              "excerpt": "…t.body.addEventListener(\"touchstart\",v),document.body.addEventListener(\"keydown\",y),document.body.addEventListener(qr.keydown,y),i&&setTimeout(function(){oo(r.current,it(o)===\"obje…"
+            },
+            {
+              "path": "assets/index-BUwZVFP5.js",
+              "line": 89,
+              "column": 88144,
+              "offset": 510219,
+              "length": 31,
+              "excerpt": "…rn($=document.body)===null||$===void 0||$.addEventListener(\"keydown\",B),function(){var O;return(O=document.body)===null||O===void 0?void 0:O.removeEventListener(\"keydown\",B)}}},[v]…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "dynamic-rules",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Changes network rules while running",
+          "detail": "Rules added at run time are not visible in the package. They can block, redirect or change requests.",
+          "api": null,
+          "attack": null,
+          "count": 2,
+          "evidence": [
+            {
+              "path": "common/platform/declarative-net-request.js",
+              "line": 7,
+              "column": 10,
+              "offset": 190,
+              "length": 57,
+              "excerpt": "return browser.declarativeNetRequest.updateDynamicRules(options);"
+            },
+            {
+              "path": "assets/index-BUwZVFP5.js",
+              "line": 49,
+              "column": 27695,
+              "offset": 177158,
+              "length": 249,
+              "excerpt": "…veNetRequest.ResourceType.MAIN_FRAME]}};chrome.declarativeNetRequest.updateSessionRules({addRules:[p],removeRuleIds:[]},async()=>{chrome.runtime.lastError?await is.update({action:\"…"
+            }
+          ],
+          "links": []
+        }
+      ],
+      "permissions": [
+        {
+          "name": "management",
+          "severity": "high",
+          "summary": "List, disable or remove other extensions, including security tools.",
+          "optional": true,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "declarativeNetRequest",
+          "severity": "medium",
+          "summary": "Block or redirect requests, and change headers on sites it can reach, using rules.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "scripting",
+          "severity": "medium",
+          "summary": "Run code inside pages on the sites it can reach.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "tabs",
+          "severity": "medium",
+          "summary": "See the address and title of every open tab.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        },
+        {
+          "name": "webNavigation",
+          "severity": "medium",
+          "summary": "See every page visit as it happens.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "activeTab",
+          "severity": "low",
+          "summary": "Reach the current tab when you click the extension.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        },
+        {
+          "name": "declarativeNetRequestFeedback",
+          "severity": "low",
+          "summary": "See which network rules matched, which reveals pages visited.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        },
+        {
+          "name": "notifications",
+          "severity": "low",
+          "summary": "Show desktop notifications.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "alarms",
+          "severity": "info",
+          "summary": "Run code on a timer.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "contextMenus",
+          "severity": "info",
+          "summary": "Add items to the right-click menu.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "storage",
+          "severity": "info",
+          "summary": "Save its own settings.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        },
+        {
+          "name": "unlimitedStorage",
+          "severity": "info",
+          "summary": "Save more of its own data than the usual limit.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        }
+      ],
+      "hosts": [
+        {
+          "pattern": "<all_urls>",
+          "scope": "all",
+          "host": "every site",
+          "sensitive": null,
+          "from": "host permission"
+        },
+        {
+          "pattern": "<all_urls>",
+          "scope": "all",
+          "host": "every site",
+          "sensitive": null,
+          "from": "content script"
+        }
+      ],
+      "contentScripts": [
+        {
+          "matches": [
+            "<all_urls>"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "browser-polyfill.js",
+            "common/debug.js",
+            "common/constants/block-css-value.js",
+            "common/constants/block-types.js",
+            "common/constants/message-types.js",
+            "common/platform/runtime.js",
+            "common/platform/storage-service.js",
+            "common/platform/messages.js",
+            "common/helpers.js",
+            "content/helpers.js",
+            "content/custom-blocking/dialog.js",
+            "content/custom-blocking/overlay.js",
+            "content/custom-blocking/block-elements.js",
+            "content/extended-rules.js",
+            "content/matched-nodes-counter.js",
+            "content/set-css.js",
+            "content/messaging.js",
+            "content/popups.js",
+            "content/start.js"
+          ],
+          "css": [],
+          "runAt": "document_start",
+          "allFrames": true,
+          "world": "ISOLATED",
+          "scope": "all"
+        }
+      ],
+      "csp": [
+        {
+          "scope": "extension pages",
+          "declared": false,
+          "raw": "script-src 'self'; object-src 'self'",
+          "directives": [
+            {
+              "name": "script-src",
+              "values": [
+                "'self'"
+              ]
+            },
+            {
+              "name": "object-src",
+              "values": [
+                "'self'"
+              ]
+            }
+          ]
+        }
+      ],
+      "endpoints": [
+        {
+          "host": "chromewebstore.google.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://chromewebstore.google.com/",
+            "https://chromewebstore.google.com/detail/stands-adblocker/lgblnfidahcdcjddiepkckcfdhpknnjh/reviews"
+          ],
+          "files": [
+            "common/platform/browser-info.js"
+          ]
+        },
+        {
+          "host": "developer.semrush.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://developer.semrush.com/intergalactic/style/design-tokens/"
+          ],
+          "files": [
+            "assets/index-BUwZVFP5.js"
+          ]
+        },
+        {
+          "host": "formatjs.github.io",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://formatjs.github.io/docs/tooling/babel-plugin",
+            "https://formatjs.github.io/docs/tooling/ts-transformer",
+            "https://formatjs.github.io/docs/tooling/linter",
+            "https://formatjs.github.io/docs/getting-started/message-distribution",
+            "https://formatjs.github.io/docs/react-intl/api"
+          ],
+          "files": [
+            "assets/index-BUwZVFP5.js"
+          ]
+        },
+        {
+          "host": "formatjs.io",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://formatjs.io/docs/tooling/babel-plugin",
+            "https://formatjs.io/docs/tooling/ts-transformer",
+            "https://formatjs.io/docs/tooling/linter",
+            "https://formatjs.io/docs/getting-started/message-distribution",
+            "https://formatjs.io/docs/react-intl/api"
+          ],
+          "files": [
+            "assets/PlotA11yView-Cz8BLmzb.js"
+          ]
+        },
+        {
+          "host": "gql.twitch.tv",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://gql.twitch.tv/gql"
+          ],
+          "files": [
+            "content/custom-scripts/twitch.tv.js"
+          ]
+        },
+        {
+          "host": "prod.standsapp.org",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://prod.standsapp.org/api/v2/events",
+            "https://prod.standsapp.org/api/v2/user",
+            "https://prod.standsapp.org/user/heartbeat",
+            "https://prod.standsapp.org/geolookup",
+            "https://prod.standsapp.org/api/v2/user/notifications/"
+          ],
+          "files": [
+            "common/constants/api-urls.js",
+            "common/constants/resources.js"
+          ]
+        },
+        {
+          "host": "static.standsapp.org",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://static.standsapp.org/"
+          ],
+          "files": [
+            "common/constants/api-urls.js"
+          ]
+        },
+        {
+          "host": "support.google.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://support.google.com/youtube/answer/3037019"
+          ],
+          "files": [
+            "content/custom-scripts/youtube/isolated.js"
+          ]
+        },
+        {
+          "host": "thepromise-event.standsapp.org",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://thepromise-event.standsapp.org/convert"
+          ],
+          "files": [
+            "common/constants/api-urls.js"
+          ]
+        },
+        {
+          "host": "twitch.tv",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://twitch.tv/"
+          ],
+          "files": [
+            "content/custom-scripts/twitch.tv.js"
+          ]
+        },
+        {
+          "host": "usher.ttvnw.net",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://usher.ttvnw.net/api/channel/hls/"
+          ],
+          "files": [
+            "content/custom-scripts/twitch.tv.js"
+          ]
+        },
+        {
+          "host": "www.facebook.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.facebook.com/ads/",
+            "https://www.facebook.com/standsapp"
+          ],
+          "files": [
+            "content/custom-scripts/meta/instagram/isolated.js",
+            "common/constants/resources.js"
+          ]
+        },
+        {
+          "host": "www.reddit.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.reddit.com/r/StandsFreeAdBlocker/"
+          ],
+          "files": [
+            "common/constants/resources.js"
+          ]
+        },
+        {
+          "host": "www.standsapp.org",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.standsapp.org/thank-you-",
+            "https://www.standsapp.org/privacy-policy/",
+            "https://www.standsapp.org/end-user-license-agreement",
+            "https://www.standsapp.org/blog/cookie-remover/"
+          ],
+          "files": [
+            "background/on-installed.js",
+            "common/constants/resources.js"
+          ]
+        },
+        {
+          "host": "www.twitch.tv",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.twitch.tv/"
+          ],
+          "files": [
+            "content/custom-scripts/twitch.tv.js"
+          ]
+        },
+        {
+          "host": "www.youtube.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.youtube.com/tv"
+          ],
+          "files": [
+            "content/custom-scripts/youtube/isolated.js"
+          ]
+        },
+        {
+          "host": "zapier.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://zapier.com/hooks/catch/b2t6v9/?type="
+          ],
+          "files": [
+            "background/messages/send-email.js"
+          ]
+        },
+        {
+          "host": "reactjs.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "https://reactjs.org/docs/error-decoder.html?invariant="
+          ],
+          "files": [
+            "assets/index-BUwZVFP5.js"
+          ]
+        },
+        {
+          "host": "www.w3.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "http://www.w3.org/1999/xlink",
+            "http://www.w3.org/XML/1998/namespace",
+            "http://www.w3.org/2000/svg",
+            "http://www.w3.org/1998/Math/MathML",
+            "http://www.w3.org/1999/xhtml"
+          ],
+          "files": [
+            "assets/index-BUwZVFP5.js"
+          ]
+        }
+      ],
+      "libraries": [
+        {
+          "name": "react-dom",
+          "version": "18.3.1",
+          "path": "assets/index-BUwZVFP5.js",
+          "detectedBy": "file content",
+          "vulnerabilities": []
+        }
+      ],
+      "files": [
+        {
+          "path": "_locales/am/messages.json",
+          "size": 6820,
+          "sha256": "dadc85f9498cf00f360da93b53f65b8bf4e37e6261d13348fa14689dc2426c52"
+        },
+        {
+          "path": "_locales/ar/messages.json",
+          "size": 6975,
+          "sha256": "27e6ac90b786599138977f4c303386d598d7b057ec44a40806d4f13f0833215a"
+        },
+        {
+          "path": "_locales/bg/messages.json",
+          "size": 8645,
+          "sha256": "1795befbc1e267e67734d0fd2d465cb3e484f150afc5ac583a32958b94216be6"
+        },
+        {
+          "path": "_locales/bn/messages.json",
+          "size": 7378,
+          "sha256": "c37aec301c255c190d792051654f78785440a5d53b2b38f4685131d347fec4ce"
+        },
+        {
+          "path": "_locales/ca/messages.json",
+          "size": 6377,
+          "sha256": "67ad0ba15d9f1f6ed6c361bee4b3756dbe1b5880080b41086599efb92c85956f"
+        },
+        {
+          "path": "_locales/cs/messages.json",
+          "size": 6722,
+          "sha256": "ec343d414951e8b8c4986d9c6892ed5aa2e0d83a1afc58138b17fd752b98499d"
+        },
+        {
+          "path": "_locales/da/messages.json",
+          "size": 6415,
+          "sha256": "90176138e126f045c04f3bdf077ab3038a5f7617bbe3f28b8bf64ebdb11c716d"
+        },
+        {
+          "path": "_locales/de/messages.json",
+          "size": 6814,
+          "sha256": "17ac338e253755ed0e23fa34c5320edb190af59b7407a6e776e64ba7963851ef"
+        },
+        {
+          "path": "_locales/el/messages.json",
+          "size": 9297,
+          "sha256": "2b12d7a16c828104431ce8bb6d77fbb1708c0e0bcdd9bc367d0ff8495a672c48"
+        },
+        {
+          "path": "_locales/en_AU/messages.json",
+          "size": 6192,
+          "sha256": "eb24408eb2a2ae529fe3ad830eee768dd037e368efc409534d40fba7786ec402"
+        },
+        {
+          "path": "_locales/en_GB/messages.json",
+          "size": 6192,
+          "sha256": "eb24408eb2a2ae529fe3ad830eee768dd037e368efc409534d40fba7786ec402"
+        },
+        {
+          "path": "_locales/en_US/messages.json",
+          "size": 6192,
+          "sha256": "eb24408eb2a2ae529fe3ad830eee768dd037e368efc409534d40fba7786ec402"
+        },
+        {
+          "path": "_locales/en/messages.json",
+          "size": 7265,
+          "sha256": "5cb065d16a251a12c7b9dde91baff2e44acd8aefd1698a0f27b77f5648ec0bc2"
+        },
+        {
+          "path": "_locales/es_419/messages.json",
+          "size": 6834,
+          "sha256": "7704b15f6a7c7269edf118138dea6e919f29af61cf69e86e79c8c3ef34aed739"
+        },
+        {
+          "path": "_locales/es/messages.json",
+          "size": 6834,
+          "sha256": "7704b15f6a7c7269edf118138dea6e919f29af61cf69e86e79c8c3ef34aed739"
+        },
+        {
+          "path": "_locales/et/messages.json",
+          "size": 6456,
+          "sha256": "246fe8e98428ac664d03602ab00abd5c3e808e47eebd4903d5ee793f4e3d6b9d"
+        },
+        {
+          "path": "_locales/fa/messages.json",
+          "size": 6860,
+          "sha256": "bca5d666eff95341b0dbb5df492474b5ee7faafa82d63a6f7f9135a93f5e9c2f"
+        },
+        {
+          "path": "_locales/fi/messages.json",
+          "size": 6589,
+          "sha256": "bfd985e5a87b4b3c16e7a6f55696110be025575bad0f1c2291f6b6ed2438be4b"
+        },
+        {
+          "path": "_locales/fil/messages.json",
+          "size": 6423,
+          "sha256": "67cfafd03295b349bb53d6d03146f9e1718a3a039868a55b5d85ea18c41c1e52"
+        },
+        {
+          "path": "_locales/fr/messages.json",
+          "size": 6851,
+          "sha256": "b555a7b20316f2619ceadbb14ee33deaf6db02c41d0ca377c892f78a104ea114"
+        },
+        {
+          "path": "_locales/gu/messages.json",
+          "size": 7323,
+          "sha256": "7f0f9ea75632c9664b8d706329016a69080c13a1782748f30078ce0c69b1da82"
+        },
+        {
+          "path": "_locales/he/messages.json",
+          "size": 7375,
+          "sha256": "62a5336d198350b6b0ff542391c2e6abd4647d0fcfa33261db86263b76a4d714"
+        },
+        {
+          "path": "_locales/hi/messages.json",
+          "size": 7429,
+          "sha256": "001c974f6fc9991dc6491c3373c3910cc92cf4e74f17453dc962969f18a649a9"
+        },
+        {
+          "path": "_locales/hr/messages.json",
+          "size": 6570,
+          "sha256": "6813a1b65c790083873dbc132d8fd0298e971ffc25324c7955dc96632b1c8903"
+        },
+        {
+          "path": "_locales/hu/messages.json",
+          "size": 6885,
+          "sha256": "057fc58a71b8880713213385f4a0de1018939de70d041c4fadb4adeb949a3300"
+        },
+        {
+          "path": "_locales/id/messages.json",
+          "size": 6298,
+          "sha256": "d886313b341ab4255576da71b014bf033498b41a81ec71f4a2462ac8a02501e3"
+        },
+        {
+          "path": "_locales/it/messages.json",
+          "size": 6534,
+          "sha256": "ffd80e1bab9e20cf6a6ec5d6d3affd31d1b8a22a1b5ab708c6094ca92c4046d1"
+        },
+        {
+          "path": "_locales/ja/messages.json",
+          "size": 7347,
+          "sha256": "c9f8eccc2d3549f99691ca3907a7793f3e20d2b66a36e9628604b7d7998e6298"
+        },
+        {
+          "path": "_locales/kn/messages.json",
+          "size": 7717,
+          "sha256": "4dd6aa7fff1a8a6f8e0c37a51bdce3dfc5d5ccf06b8fae002d21308daa5565a8"
+        },
+        {
+          "path": "_locales/ko/messages.json",
+          "size": 6854,
+          "sha256": "824d7da78f0ab4539addd67132b632889bf525af4d55ba336b3903809332f283"
+        },
+        {
+          "path": "_locales/lt/messages.json",
+          "size": 6653,
+          "sha256": "21d7797d7cc08314aad49c4d18d1235ff735d1a1c5c6f58408c788935e68e33a"
+        },
+        {
+          "path": "_locales/lv/messages.json",
+          "size": 6734,
+          "sha256": "8202517a5b6dbf1db5be777f3c4d9948f7589098194c8b4e0b643d9fba313098"
+        },
+        {
+          "path": "_locales/ml/messages.json",
+          "size": 7720,
+          "sha256": "e86f9784d18cec3c1413809c32ea64e76412de0cd7987fe529e6c6104f112c24"
+        },
+        {
+          "path": "_locales/mr/messages.json",
+          "size": 7324,
+          "sha256": "f6416ca5451f68f06bc76218b4de5985a6b0cbe84b12746b76be3c2b7eed99d2"
+        },
+        {
+          "path": "_locales/ms/messages.json",
+          "size": 6285,
+          "sha256": "2289ce4ab8d6275fbfdd4601df01d35d3ffaaf9e510b44f71f4d6be68182f63f"
+        },
+        {
+          "path": "_locales/nl/messages.json",
+          "size": 6467,
+          "sha256": "9724a4d1d83e84e30501a06128344a6cb5d12bb799a02926db8432023854091e"
+        },
+        {
+          "path": "_locales/no/messages.json",
+          "size": 6414,
+          "sha256": "0720ad7c3544acb6f324dda1fe138ec10a3e122738324a29904bfb8014cb98f5"
+        },
+        {
+          "path": "_locales/pl/messages.json",
+          "size": 6804,
+          "sha256": "7082f19b10895767a5d2b37b49828a93d4d0b202a55c78e491b5e8377fc7df49"
+        },
+        {
+          "path": "_locales/pt_BR/messages.json",
+          "size": 6760,
+          "sha256": "3cbb9c6520cb4f3e7f186fb581df1de37aeb5e67d63962893f6b8fb3869de901"
+        },
+        {
+          "path": "_locales/pt_PT/messages.json",
+          "size": 6718,
+          "sha256": "a5a183ef1a9f2de528b7bbe5572dd61304f80d73a6b9217bcac676bf39a58f70"
+        },
+        {
+          "path": "_locales/ro/messages.json",
+          "size": 6742,
+          "sha256": "17d0d715436555f7196c8d4f0e823e66bd69e053f79fb874e3a64d8833046d4a"
+        },
+        {
+          "path": "_locales/ru/messages.json",
+          "size": 7577,
+          "sha256": "ac8298abd9e9755479ad87c015ac66f8a1d6650ab752603663575c5a99cb47b1"
+        },
+        {
+          "path": "_locales/sk/messages.json",
+          "size": 6831,
+          "sha256": "b821756ecdeefdfc2984b524db5040f19e346a16ee1b9a0a123d488bdd1eb535"
+        },
+        {
+          "path": "_locales/sl/messages.json",
+          "size": 6537,
+          "sha256": "d8991732274c999ef590db6a375de26ff8d664ea14d0bba5078bfb646f3be8c1"
+        },
+        {
+          "path": "_locales/sr/messages.json",
+          "size": 6988,
+          "sha256": "00e0625421b58442acced3c6d0d606ccfaccaf98948a8f1eb37ff98040d6f98a"
+        },
+        {
+          "path": "_locales/sv/messages.json",
+          "size": 6578,
+          "sha256": "fe70401f48a8ef670018b1614b991de68559cdb7b6e4a4f49985fc85361b8352"
+        },
+        {
+          "path": "_locales/sw/messages.json",
+          "size": 6311,
+          "sha256": "6095623e1553ff4052646f76a8f9edf93a8ca717a400bd16a9c7c2d3f6c282bd"
+        },
+        {
+          "path": "_locales/ta/messages.json",
+          "size": 7095,
+          "sha256": "69fa532ff75803c8c5b02eaef6e574f99de242e3df03df491a352bd3e5e73d97"
+        },
+        {
+          "path": "_locales/te/messages.json",
+          "size": 7645,
+          "sha256": "1f24e738024532ff392f35acf00c6a656825938e5f8302c36a7da979b79280d2"
+        },
+        {
+          "path": "_locales/th/messages.json",
+          "size": 7472,
+          "sha256": "6ee6adb0decfabb0033a60c206dd7de70a29f86811cd40be6c3d33dc87e96fa9"
+        },
+        {
+          "path": "_locales/tr/messages.json",
+          "size": 5968,
+          "sha256": "85808b302c6e77f5de64ba77c3ce9b312bc65c549f9bed6ba51da1662cd4a26e"
+        },
+        {
+          "path": "_locales/uk/messages.json",
+          "size": 7049,
+          "sha256": "931d78c93ab36597e85533a4343bdf1b7ed8ff66970cca4cf2279beb64aeed56"
+        },
+        {
+          "path": "_locales/vi/messages.json",
+          "size": 6503,
+          "sha256": "14f80d862ff5fe75a804572952e1444f4898181b3a2144acd707cbc76c886dd5"
+        },
+        {
+          "path": "_locales/zh_CN/messages.json",
+          "size": 6183,
+          "sha256": "837801273a3e413ef11502a4686fbc87a397aa26445543bcbb104c44be6c2894"
+        },
+        {
+          "path": "_locales/zh_TW/messages.json",
+          "size": 6185,
+          "sha256": "b457bb3819037e76dca6556b8d3a4de1f7dd88fb5a46f769171f83785cc36d75"
+        },
+        {
+          "path": "_metadata/verified_contents.json",
+          "size": 37993,
+          "sha256": "df47e599d3b5cdc177572fadbb4af6ebff8575c8ef6d8e07173d6f6ea4cdc6fc"
+        },
+        {
+          "path": "assets/index-BeyJ18OK.css",
+          "size": 7492,
+          "sha256": "37c6e77bf7100d862b0140dabe49301731c461ba117c02d099eecc103f062fcc"
+        },
+        {
+          "path": "assets/index-BUwZVFP5.js",
+          "size": 664198,
+          "sha256": "7658d3dbe6a9d56e4b5e3fc648ea989bc1e7a72ee194f00659bfd91198f1f0d2"
+        },
+        {
+          "path": "assets/PlotA11yView-Cz8BLmzb.js",
+          "size": 114773,
+          "sha256": "c19916891b63e1221ba68a1d1f113f7551e5ffed2f21605f6454b32c05f72928"
+        },
+        {
+          "path": "background.js",
+          "size": 3203,
+          "sha256": "b756d68bad4c4612aab892d9ec924f194587f34a0873e96440e7ef64d6ff418c"
+        },
+        {
+          "path": "background/anony-id.js",
+          "size": 324,
+          "sha256": "391058d16c21a0b2b9bd6018dfe66efee067fb8d9fbacf423046fca275b68d37"
+        },
+        {
+          "path": "background/api.js",
+          "size": 1300,
+          "sha256": "078ccac50636ddddeca2b824b066dc3e19798fd851f682ec2038db6065402bc9"
+        },
+        {
+          "path": "background/components/analysis-reporter.js",
+          "size": 2249,
+          "sha256": "123c75a01cd0a1a981463b561198e4ac4cbd8756f0e8c59b3babb614f17d0875"
+        },
+        {
+          "path": "background/components/cookie-banners-allowed-sites.js",
+          "size": 9984,
+          "sha256": "c51443236a1cca8b0791a639f69ae9c4b26f9d3db02a30a1d0aede7fbb599a51"
+        },
+        {
+          "path": "background/components/css-list-data.js",
+          "size": 3808,
+          "sha256": "3528a8296f68f97111b1c9215f9ed7c5d42baceb11c2a00a729e8825091ac113"
+        },
+        {
+          "path": "background/components/custom-css-rules.js",
+          "size": 1114,
+          "sha256": "97e9602c184da3aa05808c98d5feb5d53dbac10bff63811a9361141476593fb5"
+        },
+        {
+          "path": "background/components/data-processing-consent.js",
+          "size": 402,
+          "sha256": "eaddeeac8615b602ce38756a47c1357b923b75c94b5938839ae63731b51088c2"
+        },
+        {
+          "path": "background/components/data-updater-from-server.js",
+          "size": 982,
+          "sha256": "32a814387eb33e310727b23ce064f35cb2981745b2b9b3dd05d33f703fd15785"
+        },
+        {
+          "path": "background/components/deactivated-sites.js",
+          "size": 18548,
+          "sha256": "1b9fa5b261de29dba64e6ec1db2d0811ce6604be060c12952d84808b9780b5b0"
+        },
+        {
+          "path": "background/components/message-processor.js",
+          "size": 1665,
+          "sha256": "72c86ebf3a2005db4206edf9254065fe437866cc41fb4a423b70bfe94cbf79a9"
+        },
+        {
+          "path": "background/components/page-data.js",
+          "size": 3865,
+          "sha256": "fa34e86c3a39a0dd9c42f95e42c922b9fe07909980cac8a4b85e0d6c530c1b87"
+        },
+        {
+          "path": "background/components/popup-allowed-sites.js",
+          "size": 820,
+          "sha256": "7144ec62a07d61760361afe96155deb1c858bca463a8f4812be7e220d38bed51"
+        },
+        {
+          "path": "background/components/popup-notifications.js",
+          "size": 575,
+          "sha256": "11f05d988a5bed03920964905a81b6274c740abdf0ff20f5d9dcc8c6951ddf4e"
+        },
+        {
+          "path": "background/components/server-logger.js",
+          "size": 3575,
+          "sha256": "fce475f970f495d84d45e83b8178280ad7365e42d77462c692d302e41aed91e4"
+        },
+        {
+          "path": "background/components/statistics.js",
+          "size": 3815,
+          "sha256": "40615328c1633ff295e9a6d58e398c793f96a03cdd9edb844bb2ab8ae705a580"
+        },
+        {
+          "path": "background/components/tab.js",
+          "size": 4139,
+          "sha256": "b10de32defe7d56aaac29720c745572d70f9177a322130f050bdf1ab75331ce3"
+        },
+        {
+          "path": "background/components/url-filter.js",
+          "size": 13,
+          "sha256": "5ecf2f4d83e6260dabd6ec48e76d8ddebccf956563f34072221bf960d3b8c255"
+        },
+        {
+          "path": "background/components/user-data.js",
+          "size": 1647,
+          "sha256": "983c5644960b28a6d87d64737a3db042ef3d75e8e7070dc5eef8e46fc73f2465"
+        },
+        {
+          "path": "background/context-menus.js",
+          "size": 4662,
+          "sha256": "e77791e247d38a73ce7b24468598440d488882fc9b98b58e2179ba00d1458a37"
+        },
+        {
+          "path": "background/count-matched-rules.js",
+          "size": 1059,
+          "sha256": "de91ed76a3fc892e279b2a17ac33862ff7e003c1d26812d5cd710edc7c1a2227"
+        },
+        {
+          "path": "background/data-container.js",
+          "size": 627,
+          "sha256": "bf32006027d1e545811ea1429e64c41b86a1c64ca0e0cf05a9a46c126e793611"
+        },
+        {
+          "path": "background/heartbeat.js",
+          "size": 1059,
+          "sha256": "7932f0aac7717b6d916d5fa89452728406e8a02b37744dc88c9c857849e4ca6a"
+        },
+        {
+          "path": "background/job-runner.js",
+          "size": 865,
+          "sha256": "cc9d140be94e88f2ea3d6fdfd3c5ed33ec341cb8b7c21856ca9bd9979a96eb8c"
+        },
+        {
+          "path": "background/listeners.js",
+          "size": 1305,
+          "sha256": "6287803090dacdb09b772da41941193e825d5aaac0a3a27ce040f250f2bf3653"
+        },
+        {
+          "path": "background/lists.js",
+          "size": 269,
+          "sha256": "b5f40d7afb20121243aa85fc17f8c320b42b88efa73bd57fd533a625b20bbb8c"
+        },
+        {
+          "path": "background/messages/add-custom-css.js",
+          "size": 293,
+          "sha256": "daaa35477ff7a4b824f91c7190c586abf40070a06f862a7a0a70f75c5e58e14b"
+        },
+        {
+          "path": "background/messages/block-element.js",
+          "size": 205,
+          "sha256": "81a9935eb40b87e6619fc4ee523db3c06ba9501d179ac7e590e67d5229a91472"
+        },
+        {
+          "path": "background/messages/count-blocked-elements.js",
+          "size": 322,
+          "sha256": "4ed70a78bd1223ec6f31641b3ba000325edb3a3983da42504735df7e91cc3241"
+        },
+        {
+          "path": "background/messages/extension-url-opened.js",
+          "size": 129,
+          "sha256": "5763127d3e3216a4519eca6139058d308a693acb633bb9298d60debe7f858025"
+        },
+        {
+          "path": "background/messages/filtering-url-action.js",
+          "size": 517,
+          "sha256": "73b8610e6eef22981ec32ff2965d54fc8ec041af1f0e32f8b9da3591698c0405"
+        },
+        {
+          "path": "background/messages/get-app-data.js",
+          "size": 919,
+          "sha256": "c21357689543f34252e7a459e6f3c71c11fa0cb9b488b679129786ed26179a0f"
+        },
+        {
+          "path": "background/messages/get-blocking-data.js",
+          "size": 236,
+          "sha256": "eebec74e002ea50dcb0148365a3f5387222c4a203b977950b73539379b18c9ea"
+        },
+        {
+          "path": "background/messages/get-data-processing-consent.js",
+          "size": 311,
+          "sha256": "263c41412bdd47a96b826a577b1c1564b214be5d2adc3ab8905df018074deaee"
+        },
+        {
+          "path": "background/messages/get-page-data-for-content.js",
+          "size": 496,
+          "sha256": "c0da01ce5d545a41adbd04eaa19c9ccd3d31567f6866958e08a1cb7a70e5f4cb"
+        },
+        {
+          "path": "background/messages/get-user-settings.js",
+          "size": 245,
+          "sha256": "a45ca445d4583cd4fae8bb2bace6c952de2e56c4f375c01b164e9641c0438d81"
+        },
+        {
+          "path": "background/messages/open-settings-page.js",
+          "size": 134,
+          "sha256": "787903c31d80950b47fa760140ee30775c4387fa1da64f5c069aac92fc69a345"
+        },
+        {
+          "path": "background/messages/popup-user-action.js",
+          "size": 894,
+          "sha256": "c85b94e2f02b40bc914d0f02dd56b6192eb1b999a61bafceabc4cd7744886dc1"
+        },
+        {
+          "path": "background/messages/send-email.js",
+          "size": 1178,
+          "sha256": "0e1d7ea61825555ee594470e1f322e4cc0c98bebf55d9696269b4dd09ce6e26d"
+        },
+        {
+          "path": "background/messages/set-data-processing-consent.js",
+          "size": 608,
+          "sha256": "8d2407b5256b85803953ea3398f59aa347750414b8eeb1c2415fed758e333352"
+        },
+        {
+          "path": "background/messages/toggle-site-in-list.js",
+          "size": 138,
+          "sha256": "fec710089f6856b70287eed128e920cade977bb8b1b747cb24d88a3931a5a97a"
+        },
+        {
+          "path": "background/messages/undo-blocked-elements.js",
+          "size": 403,
+          "sha256": "89910e8c81918d8c46f646cc76cd455c56339135eeeb1a4f916a80f137499f3c"
+        },
+        {
+          "path": "background/messages/update-statistics.js",
+          "size": 289,
+          "sha256": "19c2595a1cfe9d6d569a1b7c42386c3da1511b3fa3c3d60ab6df22f3bd2698c9"
+        },
+        {
+          "path": "background/messages/update-user-settings.js",
+          "size": 143,
+          "sha256": "a7232d9e72dad0572f7ae40902e6d70fc2c9f3463dd3ece820be1f91092cc6d9"
+        },
+        {
+          "path": "background/new-settings.js",
+          "size": 802,
+          "sha256": "2401ce2a93dec8a2915dfb857d3e90ab5b0c7a35c2c521c380f83d24e5c8e3b1"
+        },
+        {
+          "path": "background/notifications.js",
+          "size": 4083,
+          "sha256": "ef676a02d255076886878b9fe4ba6d98c1d079459ff17bfe0c4890797683f0b5"
+        },
+        {
+          "path": "background/on-installed.js",
+          "size": 5026,
+          "sha256": "48fcc118fcd66f20a7508293711529300655f53a3610fe4b768aa539ff08465c"
+        },
+        {
+          "path": "background/start-app.js",
+          "size": 1391,
+          "sha256": "67173da28e9fa818d2b0c987bc662568e77b58de0db08985a8fe2ea4355e2a71"
+        },
+        {
+          "path": "background/toggle-site-in-list.js",
+          "size": 1247,
+          "sha256": "462ec0bb265f212b10cb99c9f2ac2b0bb3d87af42bc82cfc600a096cb38bf42b"
+        },
+        {
+          "path": "background/unblock-elements-on-page.js",
+          "size": 455,
+          "sha256": "d0216cf189d59ae6d39c586f10678d9ccea24af4e3ceefa14f364df24bc9f1d2"
+        },
+        {
+          "path": "background/update-browser-properties.js",
+          "size": 304,
+          "sha256": "66d649ddce89c08293d69b6716f3498b82156a9ef2429e4ea2bb2ad9141bf4bb"
+        },
+        {
+          "path": "background/update-icon.js",
+          "size": 1157,
+          "sha256": "102671081a16158d290a724c57cd18e29b2158df9d4df876797838291845e6e1"
+        },
+        {
+          "path": "background/update-user-settings.js",
+          "size": 2285,
+          "sha256": "ebbcb41cb47413bab852b5a4fce151f953e92f0a259d6df0f2512aa06f531e56"
+        },
+        {
+          "path": "browser-polyfill.js",
+          "size": 38412,
+          "sha256": "6f0cf1ba93c1a1fa2048b17adbb3803f459e2648f0e174c35422af5650ce059a"
+        },
+        {
+          "path": "common/constants/allowed-rule-ids.js",
+          "size": 77,
+          "sha256": "f7270acc54cd7ca32ed7f4ce8f14142f80af02fdd6c2ccfb4436c74e23573882"
+        },
+        {
+          "path": "common/constants/api-urls.js",
+          "size": 701,
+          "sha256": "babaa3f8045216d07358bf286d532b6ba44ff93ebd6444a67c4b97e546d61858"
+        },
+        {
+          "path": "common/constants/block-css-value.js",
+          "size": 199,
+          "sha256": "98e33938d83686b6dda2bf421c01f3f0d4989def61f58925005c05af4856b5b2"
+        },
+        {
+          "path": "common/constants/block-types.js",
+          "size": 92,
+          "sha256": "0c52e7661e68c286ad9b7d6e3194f54a46f42e9cee37f23d599e157f7d86df43"
+        },
+        {
+          "path": "common/constants/message-types.js",
+          "size": 1854,
+          "sha256": "08cabaf0c434b197c38a13317983ad116beddb98c995b1699ba8896dc5136eaf"
+        },
+        {
+          "path": "common/constants/resources.js",
+          "size": 398,
+          "sha256": "a563291c6dfe64473a4c008271086c38f1c48396fdc79899b7cc42ac59e10802"
+        },
+        {
+          "path": "common/debug.js",
+          "size": 72,
+          "sha256": "1eb43b19946f58d3ee78abfca58a36475cf0bd83b447f635e272d3e74850602f"
+        },
+        {
+          "path": "common/helpers.js",
+          "size": 459,
+          "sha256": "a4353c01eba2607308578a6d4e9a5725d589446e5912eafc959f7f027aa294fe"
+        },
+        {
+          "path": "common/md5.js",
+          "size": 4813,
+          "sha256": "71b6c814b99d75ccabd711929042d63a58a81a10b8518f86d72d698e9e609959"
+        },
+        {
+          "path": "common/platform/browser-actions.js",
+          "size": 736,
+          "sha256": "cb6c2954d7973a37a60eeebd87bc896404bfc7081bb430b613efe3951f080ca8"
+        },
+        {
+          "path": "common/platform/browser-info.js",
+          "size": 1919,
+          "sha256": "405c54cfdd1791cf4d95e947516353603de454e7c38e8ea71fd2d3d31fbd9b21"
+        },
+        {
+          "path": "common/platform/context-menu.js",
+          "size": 846,
+          "sha256": "0f5e4a760e10c7d67acab284992eb9323749588e5afb99b1b9e160bffd28c049"
+        },
+        {
+          "path": "common/platform/declarative-net-request.js",
+          "size": 358,
+          "sha256": "af0ab4c5dc69bd800598a94da7c5fa69995e0485f36a36c0222ffe0a73f4f607"
+        },
+        {
+          "path": "common/platform/localization.js",
+          "size": 106,
+          "sha256": "69ac2d7fc635629c6dcd87285346627b4ba28a01e8deb2faa45ea753108003c2"
+        },
+        {
+          "path": "common/platform/management.js",
+          "size": 90,
+          "sha256": "34c379dbb7dc2ed3cacc4d3bd18e1993ec528e352c4d0f740d8b756eb7320e94"
+        },
+        {
+          "path": "common/platform/messages.js",
+          "size": 209,
+          "sha256": "1723b2c25944a950a3a91c7e675fa23acf5a31d06c378f05c79458e715b9a86d"
+        },
+        {
+          "path": "common/platform/notifications.js",
+          "size": 282,
+          "sha256": "ead51a0589b828f4859e4935f2a0e9bafe769b1dc330f278e187fac927931f5a"
+        },
+        {
+          "path": "common/platform/permissions.js",
+          "size": 135,
+          "sha256": "4ece19c972f5c507afdbf857161ef43dfb77fcec4c4b970827b9bc5cd40f3417"
+        },
+        {
+          "path": "common/platform/runtime.js",
+          "size": 563,
+          "sha256": "21d64273b41c5d9556db58b9cd593cd9d9c715e318d0e87f6919ba9bd326c28a"
+        },
+        {
+          "path": "common/platform/scripting.js",
+          "size": 623,
+          "sha256": "e683aac9933fb82bcf5b3525f76af8fc040e934de935b8abd92c8a259cbe383d"
+        },
+        {
+          "path": "common/platform/storage-service.js",
+          "size": 512,
+          "sha256": "9b62f1c015a51d72a3e012f1f80cf621da6608ef81e02ec323f46c81aea52783"
+        },
+        {
+          "path": "common/platform/tabs.js",
+          "size": 2191,
+          "sha256": "3c0701ba5e77332735e78f62786be4791067839d3d135cdead9f311ec3d81011"
+        },
+        {
+          "path": "common/platform/window.js",
+          "size": 187,
+          "sha256": "3a1ca745097d5cbe0e71e3c8ea42dee8dcf67e8fcd802bf9e7ee550df705ea99"
+        },
+        {
+          "path": "content/custom-blocking/block-elements.js",
+          "size": 9644,
+          "sha256": "7de76fbc74d4b5cb53c074a7fe692c47b68d2a1d2647c3a234057e94dbfba003"
+        },
+        {
+          "path": "content/custom-blocking/dialog.js",
+          "size": 2226,
+          "sha256": "9a441a65fd651991ab8466ecb626dd37cd59b7a6957febea57ab8f998646500a"
+        },
+        {
+          "path": "content/custom-blocking/overlay.js",
+          "size": 2683,
+          "sha256": "e8f992a5d6bdf4177e7e2ae98d9b89375702f352db21492d527a3460087fd65c"
+        },
+        {
+          "path": "content/custom-scripts/2gis.ru.js",
+          "size": 776,
+          "sha256": "a9901403786d72b5a110d61b18c63e31c1dc4b5531090ba83a56358348bd8f39"
+        },
+        {
+          "path": "content/custom-scripts/9animetv.to.js",
+          "size": 65,
+          "sha256": "a0dedb11fd2d916124994574ed0d9a193e71688f7b75caf06101c247b9441423"
+        },
+        {
+          "path": "content/custom-scripts/aniworld.to.js",
+          "size": 60,
+          "sha256": "5629928047a5417b1530fd706727ca43f8b79448e0150b029fc1d94bf8d04347"
+        },
+        {
+          "path": "content/custom-scripts/bbc.com.js",
+          "size": 409,
+          "sha256": "fccd14b4579929584bbac8693330aabf1f69c48e9e6bcc5f39fef928de08aac9"
+        },
+        {
+          "path": "content/custom-scripts/bing.com.js",
+          "size": 188,
+          "sha256": "529432f93a413920d5c48c3be168f3e6f29eed01f6bf08807e0860a21fda2c25"
+        },
+        {
+          "path": "content/custom-scripts/bolasport.com.js",
+          "size": 54,
+          "sha256": "31556b7d593e7b4188f2155805667a74bab067025cd4ac74187b597c3683c1d1"
+        },
+        {
+          "path": "content/custom-scripts/buffsports.io.js",
+          "size": 507,
+          "sha256": "0ea5da3b03ec66a0725457f048fcce507b4c02d37a427808d3d6914434941287"
+        },
+        {
+          "path": "content/custom-scripts/cookie-banners/bing.com.js",
+          "size": 468,
+          "sha256": "da24f8f6933d96bcc238e091c58d8a9ec2f703e1ffe5c1f037feb3eb1f4d9258"
+        },
+        {
+          "path": "content/custom-scripts/cookie-banners/consent.yahoo.com.js",
+          "size": 241,
+          "sha256": "084b7aba24ca5b54256439690adf6361414b5a48d9049b4cb21070500be5e5b1"
+        },
+        {
+          "path": "content/custom-scripts/cookie-banners/dailymail.co.uk.js",
+          "size": 373,
+          "sha256": "d52a6a6beeae82d11e4c47dfa95357c93f6aa805c49ce0cd9a6d37bdc8200e2f"
+        },
+        {
+          "path": "content/custom-scripts/cookie-banners/didomi.js",
+          "size": 334,
+          "sha256": "a353c5258274ff17403aebc2b0c5828f8593061375ffa664f479fd48ea9ee543"
+        },
+        {
+          "path": "content/custom-scripts/cookie-banners/facebook.com.js",
+          "size": 1524,
+          "sha256": "7992c4563ac05012e4e06456dd601bd41c05cee7476f2047598a42b05b8294b3"
+        },
+        {
+          "path": "content/custom-scripts/cookie-banners/geoguessr.com.js",
+          "size": 317,
+          "sha256": "d7ac835cefae0d4775676eb968b08a4afa33b6948e25b4819173ab05385c3ec5"
+        },
+        {
+          "path": "content/custom-scripts/cookie-banners/globo.com.js",
+          "size": 322,
+          "sha256": "8176b6d35e4ad702f8615b05e0d0312635586a5d2063ee591f3d23bf3e98a2cc"
+        },
+        {
+          "path": "content/custom-scripts/cookie-banners/google.com.js",
+          "size": 467,
+          "sha256": "fe6386a6cfd69302657ce166b468fedadf171a98155eb03a9f778f7756d19ac7"
+        },
+        {
+          "path": "content/custom-scripts/cookie-banners/instagram.com.js",
+          "size": 1662,
+          "sha256": "3ed71287acf7654968183cd6a18bdb382510e82c9e79ea12cb8ce8c6e8a5c98c"
+        },
+        {
+          "path": "content/custom-scripts/cookie-banners/letras.mus.br.js",
+          "size": 509,
+          "sha256": "4bdcef136fb613d873ee3894431960d47e9947634231c019e2fbfdc71eda5020"
+        },
+        {
+          "path": "content/custom-scripts/cookie-banners/nouvelobs.com.js",
+          "size": 363,
+          "sha256": "7fcb691267e7286f724eaa7f3e59f07f879de7d693662e575b14945d9a2454af"
+        },
+        {
+          "path": "content/custom-scripts/cookie-banners/outlook.live.com.js",
+          "size": 348,
+          "sha256": "23574f076edae6030d218bdb1d8029b9d35c2169237e99941e13ea9c3658d7d4"
+        },
+        {
+          "path": "content/custom-scripts/cookie-banners/quizlet.com.js",
+          "size": 381,
+          "sha256": "e2a33bb2d6cf9a4f8d8ef21eba98c34d2f9dfcb8a142a1a7ca5a77e5544a36f1"
+        },
+        {
+          "path": "content/custom-scripts/cookie-banners/reddit.com.js",
+          "size": 248,
+          "sha256": "90d4fd8291d91d33d45856e11815667e8aec06e6e62171e1c9dcc08d7fdc584c"
+        },
+        {
+          "path": "content/custom-scripts/cookie-banners/sp-message-iframe.js",
+          "size": 306,
+          "sha256": "72986fe6ab63d99988aebe70a63e06131be0612022e0f7c798613678128b8548"
+        },
+        {
+          "path": "content/custom-scripts/deezer.com.js",
+          "size": 357,
+          "sha256": "87ba311924d0787483b857c6e7453aaa23f854d2f593c415753abac1310e9030"
+        },
+        {
+          "path": "content/custom-scripts/dependencies/abort-current-script.js",
+          "size": 3178,
+          "sha256": "b00589c95d0a39ac5ffa3f61bd1cdf947638ed0bfa833426f5e6611b4d9c1483"
+        },
+        {
+          "path": "content/custom-scripts/dependencies/addEventListener-defuser.js",
+          "size": 3233,
+          "sha256": "d5e252db7441d92e7eda2dbeed0a2d5ab43f077202e223cb9dc0c79b601d4958"
+        },
+        {
+          "path": "content/custom-scripts/dependencies/change-style-for-redirect-element.js",
+          "size": 1403,
+          "sha256": "7a93052cb936d25d96a16043de466f36f9b458f3ba3ddf883b132868f73c4c15"
+        },
+        {
+          "path": "content/custom-scripts/dependencies/collate-fetch-arguments.js",
+          "size": 1023,
+          "sha256": "d718530c21cb406d7e43016f37c38e3142b1b44d3973165e6d72b9cefc7c7118"
+        },
+        {
+          "path": "content/custom-scripts/dependencies/create-property-match-map.js",
+          "size": 785,
+          "sha256": "0daa3fcd20f61eb4a0b3270eb0862eed866de4866b379539e76e33094cf3a1ef"
+        },
+        {
+          "path": "content/custom-scripts/dependencies/define-constant.js",
+          "size": 4079,
+          "sha256": "1c3698c351e288819ce3eb2a792d0bb7b82caea470129a1e2d7a38c2cf322b7c"
+        },
+        {
+          "path": "content/custom-scripts/dependencies/does-object-match-properties.js",
+          "size": 1048,
+          "sha256": "3774ad1a4dad9d5718facb00fffcea6ce568d57751e78d1ea7a2170f1153c415"
+        },
+        {
+          "path": "content/custom-scripts/dependencies/edit-inbound-object.js",
+          "size": 1702,
+          "sha256": "957401476c2589d3650630c3067c14c32c2cb63972c958ff21c2b743a1f4825a"
+        },
+        {
+          "path": "content/custom-scripts/dependencies/find-object-owner.js",
+          "size": 1883,
+          "sha256": "0f7bf68d65a74ef904140481d1b318cc2ad5bb407ad556bcf658e905a727ebbd"
+        },
+        {
+          "path": "content/custom-scripts/dependencies/generate-exception-token.js",
+          "size": 475,
+          "sha256": "300004b61f0a0f19002496f5b40b3bd4329b1556789e058d7d519c5c604e9219"
+        },
+        {
+          "path": "content/custom-scripts/dependencies/get-validated-constant.js",
+          "size": 1814,
+          "sha256": "cfaf5e613b0ba4529f149794af64529855e5ac180926dd49ae30638785998562"
+        },
+        {
+          "path": "content/custom-scripts/dependencies/globals.js",
+          "size": 71,
+          "sha256": "a90cb11a6f49c3e2c589b7be0cfadc3a5fe4bff4b79e459efca49bbfbb9e41a1"
+        },
+        {
+          "path": "content/custom-scripts/dependencies/hide-before-content.js",
+          "size": 388,
+          "sha256": "e4eb3005bd824965562f12c60a5f547f457a61d91acc1c256d6925a96e3362ca"
+        },
+        {
+          "path": "content/custom-scripts/dependencies/hide-elems-in-shadow-dom.js",
+          "size": 2008,
+          "sha256": "e8e706b327ec7c68544764974aada0db360d61d8d7a27532ef553e66102bb902"
+        },
+        {
+          "path": "content/custom-scripts/dependencies/json-edit-fetch-request.js",
+          "size": 1838,
+          "sha256": "58075c4481f3227b9b05d7c29d2e0546ace3672383b180fbb2ab0d716d5b3a15"
+        },
+        {
+          "path": "content/custom-scripts/dependencies/json-edit-xhr-request.js",
+          "size": 1770,
+          "sha256": "116614d5d03413b75602c37e436374175b5f0a0857a3f78213082a3e0a3634d7"
+        },
+        {
+          "path": "content/custom-scripts/dependencies/json-prune-fetch-response.js",
+          "size": 2568,
+          "sha256": "eed09a02d46e41d5e6815b9d4d2db9fd3cae42d5b26de4f8ef5bf30eca155099"
+        },
+        {
+          "path": "content/custom-scripts/dependencies/json-prune-xhr-response.js",
+          "size": 2639,
+          "sha256": "ed9a1bc185fcd1cf13c5784305193ccf8b1aec425496085900b66b8bbd6963a3"
+        },
+        {
+          "path": "content/custom-scripts/dependencies/jsonl-edit-xhr-response.js",
+          "size": 2049,
+          "sha256": "bcc1e252ca183c056b3277c8f9f4ff38e1a25b10c59f35f14ba592dcce0641c5"
+        },
+        {
+          "path": "content/custom-scripts/dependencies/jsonl-edit.js",
+          "size": 649,
+          "sha256": "3533556959474610c42ea4497f265446714c7158290e0fb10ec3059dab97191d"
+        },
+        {
+          "path": "content/custom-scripts/dependencies/JSONPath.js",
+          "size": 15156,
+          "sha256": "995c3ec60691a4c8c39e9f192c4ff0c1c4bbac5365364e132fbcf54d81bcc21b"
+        },
+        {
+          "path": "content/custom-scripts/dependencies/match-object-properties.js",
+          "size": 696,
+          "sha256": "eb61f4eba96a6c119d38662ae458b4d156ab63a99f2ec7a6940baba5d3ff934a"
+        },
+        {
+          "path": "content/custom-scripts/dependencies/matches-stack-trace.js",
+          "size": 1397,
+          "sha256": "25af22710343a6b00e22f0f2454227987dda14e4fa842976915cdeb59c2de567"
+        },
+        {
+          "path": "content/custom-scripts/dependencies/modify-setTimeout.js",
+          "size": 831,
+          "sha256": "c490560d4ce6246bf85674b660cd13f35baa1137e9506a8dd30e043cb7643664"
+        },
+        {
+          "path": "content/custom-scripts/dependencies/override-json.js",
+          "size": 1072,
+          "sha256": "4952a3174c362fc38cac4f8838970425c574bd540917def3d25fcc4b123b32b6"
+        },
+        {
+          "path": "content/custom-scripts/dependencies/prevent-dom-bypass.js",
+          "size": 1431,
+          "sha256": "3db53d74a56a7adbe5e7eb0b938dd7fa6126ce81713722a72162f91b61add065"
+        },
+        {
+          "path": "content/custom-scripts/dependencies/proxy-apply.js",
+          "size": 3074,
+          "sha256": "6ef11c96badc1bd5a0cfc966ba39dc65cabb6f68adda8d1511e56f831be47fab"
+        },
+        {
+          "path": "content/custom-scripts/dependencies/prune-inbound-object.js",
+          "size": 2049,
+          "sha256": "016f1088c7b4bcb672d183604d24c8b655edde2a7afea81da9b54067bf96667f"
+        },
+        {
+          "path": "content/custom-scripts/dependencies/prune-json.js",
+          "size": 962,
+          "sha256": "876325574342cdf7b024e9252c0b7854b9a32767129f1ecb1e27445d647dec6a"
+        },
+        {
+          "path": "content/custom-scripts/dependencies/prune-object.js",
+          "size": 1190,
+          "sha256": "4850d201587086d6b25ee9dc5c79c49b317dd7cbd1cee0759d58239380e49e3b"
+        },
+        {
+          "path": "content/custom-scripts/dependencies/replace-fetch-response-content.js",
+          "size": 2540,
+          "sha256": "1d2de423b8fe4eb5426a9f5187f3694624cd7f14d738dbabd60d12abb100ea69"
+        },
+        {
+          "path": "content/custom-scripts/dependencies/replace-xhr-response-content.js",
+          "size": 2442,
+          "sha256": "ef98e426c7b223586928306273f829a79c1944c9778568fea6573a5f7e2fce6c"
+        },
+        {
+          "path": "content/custom-scripts/dependencies/safe-self.js",
+          "size": 4333,
+          "sha256": "7600e7aa74fe7c29963fbf607e8a48ace7fb2cfa5d9371771abcd64ca37c731e"
+        },
+        {
+          "path": "content/custom-scripts/dependencies/schedule-execution.js",
+          "size": 1075,
+          "sha256": "4ef04f3beb784bd95d8637d1c809137ee7f5c51d530e87ebc90906980367d641"
+        },
+        {
+          "path": "content/custom-scripts/dependencies/set-css-value.js",
+          "size": 336,
+          "sha256": "896095a2da5e290dc138046cf0ae83e159d1e891cd2afdf2fa8ab01535a69b2c"
+        },
+        {
+          "path": "content/custom-scripts/dependencies/stop-malicious-redirect.js",
+          "size": 309,
+          "sha256": "f1e96d0250737b0584041ee78cc4d8d0ab34f2f089c23fc426bb064974b20504"
+        },
+        {
+          "path": "content/custom-scripts/dependencies/unblock-content-scrolling.js",
+          "size": 1048,
+          "sha256": "54dafe030d9af4320784c8ce17013180ef38b438a34bb5d0ad0c136e32f19b04"
+        },
+        {
+          "path": "content/custom-scripts/dorawatch.net.js",
+          "size": 652,
+          "sha256": "4ff218915e5824aff3894a8d1d7d64cd44b1ac0bdae5a18e3f3bfe88d890b4d9"
+        },
+        {
+          "path": "content/custom-scripts/ebay.com.js",
+          "size": 330,
+          "sha256": "724c3d52dce4cedcb5691cc5e97a0efe12c3c0495a0834629707eb22497d31fd"
+        },
+        {
+          "path": "content/custom-scripts/eltiempo.com.js",
+          "size": 58,
+          "sha256": "ae61e3c63e486ed3440d96ad52f1ca04aaab50537c642b8adb85b4c72f4bccd4"
+        },
+        {
+          "path": "content/custom-scripts/eltiempo.es.js",
+          "size": 128,
+          "sha256": "084e76dc1acc5c2153c2eef67b9d9b59dd3e2d6e8215735fab826f12e6c296fa"
+        },
+        {
+          "path": "content/custom-scripts/fc-ab-root.js",
+          "size": 60,
+          "sha256": "ac51028f55338d3216bf5831538b5d84bf22e7db767df28ea5c079a0ab283c86"
+        },
+        {
+          "path": "content/custom-scripts/inquirer.net.js",
+          "size": 510,
+          "sha256": "9297e3426591e83c7c15aa4ec6f9a74bc2eae4a8c759ba87524888e38925c43f"
+        },
+        {
+          "path": "content/custom-scripts/jilliandescribecompany.com.js",
+          "size": 151,
+          "sha256": "d7fe49fbe1249cb9b8f4270ce139b1119669eec5baa08cf850b7174de3bd335b"
+        },
+        {
+          "path": "content/custom-scripts/lauradaydo.com.js",
+          "size": 151,
+          "sha256": "d7fe49fbe1249cb9b8f4270ce139b1119669eec5baa08cf850b7174de3bd335b"
+        },
+        {
+          "path": "content/custom-scripts/ligainsider.de.js",
+          "size": 527,
+          "sha256": "20cb0bdd072174f0a194e08dbed91f394a79c0ab2ba9e45a83f45266420f6aad"
+        },
+        {
+          "path": "content/custom-scripts/malicious-redirect-frame.js",
+          "size": 70,
+          "sha256": "d1c0583b84c3bdf4f750bf2fafad43f453f93434e7e5aa24040821a27b93a45c"
+        },
+        {
+          "path": "content/custom-scripts/marca.com.js",
+          "size": 288,
+          "sha256": "e1816ba2b9d36d61011bacd5f9ea8a6a5272a0189e67c4e6acf75176d781d462"
+        },
+        {
+          "path": "content/custom-scripts/meta/common.js",
+          "size": 2305,
+          "sha256": "3421c3763187775cf3e018b85f34439a1ef3559c3e89cbf3c9e875efde539c80"
+        },
+        {
+          "path": "content/custom-scripts/meta/facebook/isolated.js",
+          "size": 788,
+          "sha256": "7764d3955ad4dd2450d9868392a2dba78a30bd5b0ab28e230f612fa73f4926a5"
+        },
+        {
+          "path": "content/custom-scripts/meta/facebook/main.js",
+          "size": 2069,
+          "sha256": "171b6666eecc760f59f5fdf960c18738b5c49239de598f7878ffa9ef2d36e086"
+        },
+        {
+          "path": "content/custom-scripts/meta/instagram/isolated.js",
+          "size": 529,
+          "sha256": "d541783fcab613694e9089c474b4b8cd07d0564781f829585e27b1ff47730bb8"
+        },
+        {
+          "path": "content/custom-scripts/meta/instagram/main.js",
+          "size": 132,
+          "sha256": "ccb45784130cc1c928da7fb83d23a6cdc3f5eeb9b1706d7aa320d3300e22d6e8"
+        },
+        {
+          "path": "content/custom-scripts/msn.com.js",
+          "size": 183,
+          "sha256": "919b4a1c7a820ceab066bd056336a655417def13268560cee2607b381137d4a2"
+        },
+        {
+          "path": "content/custom-scripts/naver.com.js",
+          "size": 719,
+          "sha256": "f92a95aa525e19a1b7e657d9ef4888acdd1ebc6f60db8fae7c9bd31d36a2aa53"
+        },
+        {
+          "path": "content/custom-scripts/pandora.com.js",
+          "size": 307,
+          "sha256": "a1182d06aa3f953ee4c4da713545bf567cf7deeca9373f8fa2a66cee08de99cf"
+        },
+        {
+          "path": "content/custom-scripts/picrew.me.js",
+          "size": 901,
+          "sha256": "bac5a7cad2a39a6856e6cb95835cb765c7100f42d512f2578f6ff1b72625d96a"
+        },
+        {
+          "path": "content/custom-scripts/qq.com.js",
+          "size": 35,
+          "sha256": "2c2b646deef577a1a990e59b549eee8b66793cc095e3d027b69f86c8c42717cf"
+        },
+        {
+          "path": "content/custom-scripts/quizlet.com.js",
+          "size": 814,
+          "sha256": "586798a158571221b7e32be633f8dc9c6e5e2622972431873d56cdd374d61c6c"
+        },
+        {
+          "path": "content/custom-scripts/sdamgia.ru.js",
+          "size": 68,
+          "sha256": "870340331bb49554902245d56e11e09ec17b88763479fc51fc4ff7f4c1e94941"
+        },
+        {
+          "path": "content/custom-scripts/sporcle.com.js",
+          "size": 78,
+          "sha256": "106be8da3d819f14c95b33407511bdcd940ad61677965420d65b0ee9457cfd6c"
+        },
+        {
+          "path": "content/custom-scripts/spotify/main.js",
+          "size": 3063,
+          "sha256": "113d488cd6c8525257bca31e0745024f68071f378e243d36f7bdfaf3d81ef8be"
+        },
+        {
+          "path": "content/custom-scripts/twitch.tv.js",
+          "size": 60462,
+          "sha256": "9b6e47f542093e27b28aa3df453efc57ca67ddb3ed276a86e9ef87294217f198"
+        },
+        {
+          "path": "content/custom-scripts/usatoday.com.js",
+          "size": 123,
+          "sha256": "1aa4f1864fe51a6997f4617a2a326b89a61f6cc28da0c5c5733e258642824549"
+        },
+        {
+          "path": "content/custom-scripts/youtube/globals.js",
+          "size": 71,
+          "sha256": "a90cb11a6f49c3e2c589b7be0cfadc3a5fe4bff4b79e459efca49bbfbb9e41a1"
+        },
+        {
+          "path": "content/custom-scripts/youtube/isolated.js",
+          "size": 16430,
+          "sha256": "20d742c698a0833cdf4c5e7d27ae87b7435a58f7bb7829db1de448bc4545ddcd"
+        },
+        {
+          "path": "content/custom-scripts/youtube/main.js",
+          "size": 3429,
+          "sha256": "c67549769911d0f6147482aa8a5a64e292c15a42f830ac5596643e739efcaab5"
+        },
+        {
+          "path": "content/extended-rules.js",
+          "size": 11436,
+          "sha256": "9650ac719a57468d8579a1c981bbb4453ef8b5d37de9cb3f048be3a8f2cc521c"
+        },
+        {
+          "path": "content/helpers.js",
+          "size": 1050,
+          "sha256": "1bd23f1e1192ffb87d53b4363bedf292cc7dfbb6b4b4413cf521bf4258fd0f29"
+        },
+        {
+          "path": "content/matched-nodes-counter.js",
+          "size": 2814,
+          "sha256": "b8640e1509d90b7144cd293ec32d1af903e3398f3cf080ba22f1502a9fd5b5ac"
+        },
+        {
+          "path": "content/messaging.js",
+          "size": 1655,
+          "sha256": "52a7ff7a0b8b34a6b7ae8e1be03a625fb4b51e1b75527c3b0538374a063d740d"
+        },
+        {
+          "path": "content/popups-script.js",
+          "size": 15242,
+          "sha256": "75eee368d7805462ee4bc922dbbdc9630ab67d98ea2d9d04e66ea1b9474bc5e3"
+        },
+        {
+          "path": "content/popups.js",
+          "size": 1301,
+          "sha256": "8d7c99988a88869651ba682d4f9782b0d2b1a2535b829efebc2ca65fa06bfe77"
+        },
+        {
+          "path": "content/set-css.js",
+          "size": 4315,
+          "sha256": "e7c5bac4dab46ff6ba05baca235c3ccf2545ad2afc6674b002c9ad9849ff4d52"
+        },
+        {
+          "path": "content/start.js",
+          "size": 1372,
+          "sha256": "ae956195de320b236ebcf46b34b1d30a73581dd672016279b0b2e1d652bea33f"
+        },
+        {
+          "path": "declarative_net_request/cookie-banners-requests.json",
+          "size": 526033,
+          "sha256": "19946104a004dc49d8bf93f3251fb084d9255297eb1967bf040892af6190e234"
+        },
+        {
+          "path": "declarative_net_request/filter1-requests.json",
+          "size": 5423468,
+          "sha256": "4fcdd088f16159cf5516a75e7b033d974aadde369f00f937fce33851734b01a4"
+        },
+        {
+          "path": "declarative_net_request/requests.json",
+          "size": 2310064,
+          "sha256": "f6b97eb91ad669bf35d8c5dc4fb3fb65690d34750ea4066bd4f2d85e7c2e447b"
+        },
+        {
+          "path": "favicon.ico",
+          "size": 170606,
+          "sha256": "6d7179db6d81f0567b604e04216ea5b244524a51de3759d41bba7509465bf484"
+        },
+        {
+          "path": "icons/128.png",
+          "size": 13921,
+          "sha256": "8087c6aa3b0825e6d6601eb3dbeec9cc8178f48e8e676be1f1e717ff72210953"
+        },
+        {
+          "path": "icons/19_gray.png",
+          "size": 964,
+          "sha256": "23c7fb23909aebe074569781fd8797cb33fe9135da6e0ea8dc171f54e45ad03a"
+        },
+        {
+          "path": "icons/19.png",
+          "size": 1473,
+          "sha256": "9211cce6b7c26c44f9e89ab5e629965da2daefc1b248a143dbf25ea12002ee13"
+        },
+        {
+          "path": "icons/38_gray.png",
+          "size": 2496,
+          "sha256": "813bfdf11aee0610d466193261d9d8bf17ea35c4561f294847fb1d8bdbb32aae"
+        },
+        {
+          "path": "icons/38.png",
+          "size": 2543,
+          "sha256": "51f8719341a67f3f18d91057ea3720570118c3cb93a41643159f81306e941a58"
+        },
+        {
+          "path": "icons/rate-star.png",
+          "size": 1695,
+          "sha256": "640498e4ebb23ab26bf1e07214d37dc4c55720d6ff54848adde25bad689bc471"
+        },
+        {
+          "path": "index.html",
+          "size": 619,
+          "sha256": "5d9714ba0d14fd65d7c72becf6e7a3caa125c37877ca81849337ada232572138"
+        },
+        {
+          "path": "manifest.json",
+          "size": 2492,
+          "sha256": "67dd83d8dd1fa83abc3b5cbb61eccdde4f43ee9a0e9413602711e550c3202d54"
+        },
+        {
+          "path": "views/web_accessible/block-element/view.html",
+          "size": 6489,
+          "sha256": "6e0496928807d925ac9022c12689f9fdd6cdc363afaf73b5d08f5983d5124ce1"
+        },
+        {
+          "path": "views/web_accessible/fonts/Roboto-Light.woff2",
+          "size": 4652,
+          "sha256": "29bb28fde89937d90407058aaa40627bc3f307a4a93c2d806bc96b5a8f09a910"
+        },
+        {
+          "path": "views/web_accessible/fonts/Roboto-Medium.woff2",
+          "size": 4532,
+          "sha256": "514c998c9a3b5dd3dddbe1034fdd2d28f8c4e1a1dbe8b2e7183c4ec2db9ed163"
+        },
+        {
+          "path": "views/web_accessible/images/check.png",
+          "size": 1724,
+          "sha256": "8dbd44a7c97c25aa327c2f9af138df90c0f8adbb35deb6fbefaf2c870f3394f2"
+        },
+        {
+          "path": "views/web_accessible/images/close.png",
+          "size": 471,
+          "sha256": "044aa3c255a3ab9fae1b1c0d4245c74fcbd416b173c4389b9692d73880122445"
+        },
+        {
+          "path": "views/web_accessible/images/help.png",
+          "size": 4306,
+          "sha256": "0185118ff2c38d79d96e35c00038ddc83f476bf7f805ab131aed2982ef559f3e"
+        },
+        {
+          "path": "views/web_accessible/images/hint.png",
+          "size": 12436,
+          "sha256": "4ef4229887e41da09b664edba0c586c4f2b10d1cd1cfc03057c2ace51f0d76ac"
+        },
+        {
+          "path": "views/web_accessible/images/icon.png",
+          "size": 14718,
+          "sha256": "a98bb3d780133113aee3cc8c94cf64ecfcf04df3984e67e90eec04847483a4cc"
+        },
+        {
+          "path": "views/web_accessible/images/trash-red.png",
+          "size": 2352,
+          "sha256": "8faedff4ac82659eeca664e4fc831db6d6365da5b09524d548b3e9c4a1f7c2b6"
+        },
+        {
+          "path": "views/web_accessible/images/trash-white.png",
+          "size": 2414,
+          "sha256": "6832170d51ef21a0d2dd699b5d4b5544eed6a88cd0fd516dd89fba18945e7e06"
+        },
+        {
+          "path": "views/web_accessible/lists/start-css-list.json",
+          "size": 2102996,
+          "sha256": "d7fd378a3760207f56b078f4bf2c5b19665ab6ee6449b756205b998dec09af40"
+        }
+      ],
+      "manifest": "{\n\"update_url\": \"https://clients2.google.com/service/update2/crx\",\n\n  \"name\": \"__MSG_appName__\",\n  \"description\": \"__MSG_appDesc__\",\n  \"version\": \"2.1.77\",\n  \"manifest_version\": 3,\n  \"action\": {\n    \"default_icon\": {\n      \"19\": \"icons/19.png\",\n      \"38\": \"icons/38.png\"\n    },\n    \"default_popup\": \"index.html\",\n    \"default_title\": \"Stands AdBlocker\"\n  },\n  \"background\": {\n    \"service_worker\": \"background.js\"\n  },\n  \"permissions\": [\n    \"storage\",\n    \"unlimitedStorage\",\n    \"activeTab\",\n    \"scripting\",\n    \"contextMenus\",\n    \"alarms\",\n    \"notifications\",\n    \"tabs\",\n    \"webNavigation\",\n    \"declarativeNetRequest\",\n    \"declarativeNetRequestFeedback\"\n  ],\n  \"optional_permissions\": [\n    \"management\"\n  ],\n  \"host_permissions\": [\n    \"<all_urls>\"\n  ],\n  \"icons\": {\n    \"16\": \"icons/19.png\",\n    \"48\": \"icons/38.png\",\n    \"128\": \"icons/128.png\"\n  },\n  \"default_locale\": \"en\",\n  \"content_scripts\": [\n    {\n      \"all_frames\": true,\n      \"js\": [\n        \"browser-polyfill.js\",\n        \"common/debug.js\",\n        \"common/constants/block-css-value.js\",\n        \"common/constants/block-types.js\",\n        \"common/constants/message-types.js\",\n        \"common/platform/runtime.js\",\n        \"common/platform/storage-service.js\",\n        \"common/platform/messages.js\",\n        \"common/helpers.js\",\n        \"content/helpers.js\",\n        \"content/custom-blocking/dialog.js\",\n        \"content/custom-blocking/overlay.js\",\n        \"content/custom-blocking/block-elements.js\",\n        \"content/extended-rules.js\",\n        \"content/matched-nodes-counter.js\",\n        \"content/set-css.js\",\n        \"content/messaging.js\",\n        \"content/popups.js\",\n        \"content/start.js\"\n      ],\n      \"match_about_blank\": false,\n      \"matches\": [\n        \"<all_urls>\"\n      ],\n      \"run_at\": \"document_start\"\n    }\n  ],\n  \"declarative_net_request\": {\n    \"rule_resources\": [\n      {\n        \"id\": \"requests\",\n        \"enabled\": true,\n        \"path\": \"declarative_net_request/requests.json\"\n      },\n      {\n        \"id\": \"cookie-banners-requests\",\n        \"enabled\": true,\n        \"path\": \"declarative_net_request/cookie-banners-requests.json\"\n      },\n      {\n        \"id\": \"filter1-requests\",\n        \"enabled\": true,\n        \"path\": \"declarative_net_request/filter1-requests.json\"\n      }\n    ]\n  },\n  \"web_accessible_resources\": [\n    {\n      \"matches\": [\n        \"<all_urls>\"\n      ],\n      \"resources\": [\n        \"content/popups-script.js\",\n        \"views/web_accessible/*\"\n      ]\n    }\n  ]\n}\n",
+      "review": null,
+      "addresses": [],
+      "coverage": {
+        "scripts": 180,
+        "parsed": 180,
+        "textOnly": [],
+        "addressLists": [],
+        "skipped": [],
+        "libraryDataFrom": "2026-12-22"
+      }
+    }
+  ]
+}

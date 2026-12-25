@@ -1,0 +1,394 @@
+{
+  "$schema": "https://fossick.middler.io/schema/results-1.json",
+  "schema": "fossick.results/1",
+  "tool": "Fossick 0.2.0",
+  "exported": "2026-12-23T04:24:24.795Z",
+  "count": 1,
+  "results": [
+    {
+      "schema": "fossick.report/1",
+      "tool": "Fossick 0.2.0",
+      "analysedAt": "2026-12-23T04:24:24.692Z",
+      "identity": {
+        "id": "ooadnieabchijkibjpeieeliohjidnjj",
+        "name": "네이버 동영상 플러그인",
+        "version": "1.0.2.4",
+        "description": "네이버 동영상 서비스 이용을 위한 확장 프로그램",
+        "author": "",
+        "homepage": null,
+        "manifestVersion": 3,
+        "browser": "chromium",
+        "icon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAACACAYAAADDPmHLAAADSUlEQVR42u3dP2gTURzA8aDi4uCgq221IIJoOwah4CC2g+Di5CB0cRNRVFwUFerkP7QUrIJT5tatOomL5NqY1vM0HdS2RtNiiWl6TZN66fN+gWxtc2DM/XnfB9/1Et77cLnc5S4xpVSM9I1JAACTAAACAAGAAEAAIAAQAAgABAACAAGAAEAAIAAQAAgABAACAAGAAEAAIAAQAAgApCWA+mg3YoNtyZjtpui/Zstc1+c9EADcN2WxMC3PCgQAV+MQi+FPMve+A2C37+/HQRAAsBA+BgAABBfAsckOakKhBcBozgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA1Ia1kvZ08WR0MbHpNpac3562Ia8FgJACODyxW2XLMwDQFYB05lOPctYdAOgKQHryYwAAOgM4YOxQU/Y4AHQFIB2fOqhWqjYAdAUgXf92HgA6A5Be518CQGcA3am9amHtJwB0BSCdy/Spwp88AHQFID3K3gaAzgD2G9sBEHUAJ80j/wwFACEG8MGeUIfGdwFAVwBypJ9YeAoAnQHI6J8+BQCdAfxam699/weApgBkjOVHAKAzABlXvvYDQGcAy85Sw1uwARBhADKSxbeqI7kNALoCkHF37hoAdAZQWS+rXvMoAMIKIFfJqluzFxu2Wi1tuo3p0kdP25DXAgA3hgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAqPUqP0pNiP8LIAAQAAgABAACAEUQgNyvNzB3Vb1fflf7xU2mZKrnuYcqnt7HQkcdQDzdpr6sZjY8CWI7RXX28wkWO6oA5OfYpp3a8kyYIGBPEEIAfWZ3w+7MXvZ0OnRkMeFpe1GMawFcCwAAAEIIQJ7K3aiiU/A0CZVq2dP2olikDwJ7zS5PAG7OXOCgL6pfA1/MP95y8eW5Pp3GThY8qgDk8WzDufsbPsP/TWFMdaX2sNg6nArumex0vxZeUs9yD9S97zfUaSvOInMtgIIOwGYhfMv2HUC7ERtiIfxJ5t53ADLcN2OxIC3PkrkPBAAZrsZBPg5as9uXua7Pu+8AKNwxCQBgEgBAACAAEAAIAAQAAgABgABAACAAEAAIAAQAAgABgABAACAAEAAIAAQAAgCFtL8mxU3CaRE0bQAAAABJRU5ErkJggg=="
+      },
+      "level": "low",
+      "access": {
+        "score": 23,
+        "level": "low",
+        "raw": 26,
+        "parts": [
+          {
+            "category": "permissions",
+            "severity": "high",
+            "points": 22,
+            "share": 19
+          },
+          {
+            "category": "sites",
+            "severity": "low",
+            "points": 2,
+            "share": 2
+          },
+          {
+            "category": "surface",
+            "severity": "low",
+            "points": 2,
+            "share": 2
+          }
+        ]
+      },
+      "code": {
+        "score": 10,
+        "level": "low",
+        "raw": 10,
+        "parts": [
+          {
+            "category": "behaviour",
+            "severity": "medium",
+            "points": 10,
+            "share": 10
+          }
+        ]
+      },
+      "decision": null,
+      "signature": {
+        "status": "store",
+        "signedBy": "Chrome Web Store",
+        "summary": "Signatures verified. Published through Chrome Web Store and unchanged since."
+      },
+      "source": {
+        "name": "ooadnieabchijkibjpeieeliohjidnjj.crx",
+        "kind": "crx",
+        "size": 6190,
+        "sha256": "7742e0fa08ba41e35ed0cca13bf11cc3916b38703c0775c1a40c8c99e3247a32"
+      },
+      "listing": {
+        "store": "chrome",
+        "url": "https://chromewebstore.google.com/detail/ooadnieabchijkibjpeieeliohjidnjj",
+        "name": "네이버 동영상 플러그인",
+        "publisher": null,
+        "users": "6,000,000",
+        "rating": "1.2",
+        "updated": null
+      },
+      "capabilities": [
+        "Read and change pages on navercorp.com and naver.com",
+        "Exchange messages with a program installed on the computer, outside the browser sandbox"
+      ],
+      "findings": [
+        {
+          "id": "permission:nativeMessaging",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "high",
+          "points": 20,
+          "title": "Can exchange messages with a program installed on the computer",
+          "detail": "Exchange messages with a program installed on the computer, outside the browser sandbox.",
+          "api": "nativeMessaging",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 30,
+              "column": 3,
+              "offset": 577,
+              "length": 17,
+              "excerpt": "\"nativeMessaging\""
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "native-message",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "medium",
+          "points": 8,
+          "title": "Talks to a program on the computer",
+          "detail": "Find out which program this is and review it as well. Fossick can only see the extension's side.",
+          "api": null,
+          "attack": null,
+          "count": 2,
+          "evidence": [
+            {
+              "path": "background.js",
+              "line": 32,
+              "column": 4,
+              "offset": 757,
+              "length": 406,
+              "excerpt": "chrome.runtime.sendNativeMessage(hostName,"
+            },
+            {
+              "path": "background.js",
+              "line": 105,
+              "column": 15,
+              "offset": 2290,
+              "length": 38,
+              "excerpt": "port[svc] = chrome.runtime.connectNative(hostName);"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "sites-named",
+          "axis": "access",
+          "category": "sites",
+          "severity": "low",
+          "points": 2,
+          "title": "Has access to 2 named sites",
+          "detail": "Access is limited to navercorp.com and naver.com.",
+          "api": null,
+          "attack": null,
+          "count": 3,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 17,
+              "column": 6,
+              "offset": 340,
+              "length": 24,
+              "excerpt": "\"http://*.navercorp.com/*\","
+            },
+            {
+              "path": "manifest.json",
+              "line": 18,
+              "column": 6,
+              "offset": 373,
+              "length": 25,
+              "excerpt": "\"https://*.navercorp.com/*\","
+            },
+            {
+              "path": "manifest.json",
+              "line": 19,
+              "column": 6,
+              "offset": 407,
+              "length": 21,
+              "excerpt": "\"https://*.naver.com/*\""
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:activeTab",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "low",
+          "points": 2,
+          "title": "Can reach the current tab when you click the extension",
+          "detail": "Reach the current tab when you click the extension.",
+          "api": "activeTab",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 29,
+              "column": 3,
+              "offset": 561,
+              "length": 11,
+              "excerpt": "\"activeTab\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "external-connect",
+          "axis": "access",
+          "category": "surface",
+          "severity": "low",
+          "points": 2,
+          "title": "3 website patterns can send it messages",
+          "detail": "Pages on http://*.navercorp.com/*, https://*.navercorp.com/* and https://*.naver.com/* can message the extension directly. A flaw on one of those sites could reach the extension's permissions.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 37,
+              "column": 2,
+              "offset": 721,
+              "length": 24,
+              "excerpt": "\"externally_connectable\": {"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "external-message",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Accepts messages from other extensions or sites",
+          "detail": "Check that the handler confirms who is calling before it acts.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "background.js",
+              "line": 10,
+              "column": 1,
+              "offset": 214,
+              "length": 600,
+              "excerpt": "chrome.runtime.onMessageExternal.addListener("
+            }
+          ],
+          "links": []
+        }
+      ],
+      "permissions": [
+        {
+          "name": "nativeMessaging",
+          "severity": "high",
+          "summary": "Exchange messages with a program installed on the computer, outside the browser sandbox.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "activeTab",
+          "severity": "low",
+          "summary": "Reach the current tab when you click the extension.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        }
+      ],
+      "hosts": [
+        {
+          "pattern": "http://*.navercorp.com/*",
+          "scope": "site",
+          "host": "*.navercorp.com",
+          "sensitive": null,
+          "from": "host permission"
+        },
+        {
+          "pattern": "https://*.navercorp.com/*",
+          "scope": "site",
+          "host": "*.navercorp.com",
+          "sensitive": null,
+          "from": "host permission"
+        },
+        {
+          "pattern": "https://*.naver.com/*",
+          "scope": "site",
+          "host": "*.naver.com",
+          "sensitive": null,
+          "from": "host permission"
+        },
+        {
+          "pattern": "http://*.navercorp.com/*",
+          "scope": "site",
+          "host": "*.navercorp.com",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "https://*.navercorp.com/*",
+          "scope": "site",
+          "host": "*.navercorp.com",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "https://*.naver.com/*",
+          "scope": "site",
+          "host": "*.naver.com",
+          "sensitive": null,
+          "from": "content script"
+        }
+      ],
+      "contentScripts": [
+        {
+          "matches": [
+            "http://*.navercorp.com/*",
+            "https://*.navercorp.com/*",
+            "https://*.naver.com/*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "content.js"
+          ],
+          "css": [],
+          "runAt": "document_start",
+          "allFrames": true,
+          "world": "ISOLATED",
+          "scope": "site"
+        }
+      ],
+      "csp": [
+        {
+          "scope": "extension pages",
+          "declared": false,
+          "raw": "script-src 'self'; object-src 'self'",
+          "directives": [
+            {
+              "name": "script-src",
+              "values": [
+                "'self'"
+              ]
+            },
+            {
+              "name": "object-src",
+              "values": [
+                "'self'"
+              ]
+            }
+          ]
+        }
+      ],
+      "endpoints": [],
+      "libraries": [],
+      "files": [
+        {
+          "path": "_metadata/verified_contents.json",
+          "size": 1631,
+          "sha256": "12eb71269b458afec0dab207bc1a6e38257e702c271c9843b1bb4b439e104a73"
+        },
+        {
+          "path": "background.js",
+          "size": 2689,
+          "sha256": "a3764a21044cb499c86001dee3eb165827ed178999a9b8fde85c030ee5c37d4a"
+        },
+        {
+          "path": "content.js",
+          "size": 670,
+          "sha256": "dbe224218dd093b9eaf5bf76598bf8e4afa4e4a0961dd06e18019bffa8c94b95"
+        },
+        {
+          "path": "icon.png",
+          "size": 898,
+          "sha256": "e7539e3de89a73405a00ce5e99839855448652da2ad8da3b9e8ee89d76197fab"
+        },
+        {
+          "path": "manifest.json",
+          "size": 929,
+          "sha256": "0865b6703de59e60ceb97729285e100acdcea9f69861e66a2b9b377aa94ac782"
+        }
+      ],
+      "manifest": "{\n\"update_url\": \"https://clients2.google.com/service/update2/crx\",\n\r\n\t\"manifest_version\": 3,\r\n\t\"name\": \"네이버 동영상 플러그인\",\r\n\t\"version\": \"1.0.2.4\",\r\n\t\"description\": \"네이버 동영상 서비스 이용을 위한 확장 프로그램\",\r\n\t\"icons\": {\r\n\t\t\"128\": \"icon.png\"\r\n\t},\r\n\t\"background\": {\r\n\t\t\"service_worker\": \"background.js\"\r\n\t},\r\n\t\"content_scripts\": [\r\n\t\t{\r\n\t\t\t\"matches\": [\r\n\t\t\t\t\"http://*.navercorp.com/*\",\r\n\t\t\t\t\"https://*.navercorp.com/*\",\r\n\t\t\t\t\"https://*.naver.com/*\"\r\n\t\t\t],\r\n\t\t\t\"js\": [\r\n\t\t\t\t\"content.js\"\r\n\t\t\t],\r\n\t\t\t\"run_at\": \"document_start\",\r\n\t\t\t\"all_frames\": true\r\n\t\t}\r\n\t],\r\n\t\"permissions\": [\r\n\t\t\"activeTab\",\r\n\t\t\"nativeMessaging\"\r\n\t],\r\n\t\"host_permissions\": [\r\n\t\t\"http://*.navercorp.com/*\",\r\n\t\t\"https://*.navercorp.com/*\",\r\n\t\t\"https://*.naver.com/*\"\r\n\t],\r\n\t\"externally_connectable\": {\r\n\t\t\"matches\": [\r\n\t\t\t\"http://*.navercorp.com/*\",\r\n\t\t\t\"https://*.navercorp.com/*\",\r\n\t\t\t\"https://*.naver.com/*\"\r\n\t\t]\r\n\t}\r\n}",
+      "review": null,
+      "addresses": [],
+      "coverage": {
+        "scripts": 2,
+        "parsed": 2,
+        "textOnly": [],
+        "addressLists": [],
+        "skipped": [],
+        "libraryDataFrom": "2026-12-22"
+      }
+    }
+  ]
+}

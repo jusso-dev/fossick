@@ -1,0 +1,2415 @@
+{
+  "$schema": "https://fossick.middler.io/schema/results-1.json",
+  "schema": "fossick.results/1",
+  "tool": "Fossick 0.2.0",
+  "exported": "2026-12-23T04:24:27.024Z",
+  "count": 1,
+  "results": [
+    {
+      "schema": "fossick.report/1",
+      "tool": "Fossick 0.2.0",
+      "analysedAt": "2026-12-23T04:24:18.769Z",
+      "identity": {
+        "id": "lmjnegcaeklhafolokijcfjliaokphfk",
+        "name": "Video Download Helper",
+        "version": "10.7.27.2",
+        "description": "Download Videos from the Web.",
+        "author": "Video Download Helper Team",
+        "homepage": "https://downloadhelper.net",
+        "manifestVersion": 3,
+        "browser": "chromium",
+        "icon": "data:image/png;base64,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"
+      },
+      "level": "very high",
+      "access": {
+        "score": 77,
+        "level": "very high",
+        "raw": 145,
+        "parts": [
+          {
+            "category": "sites",
+            "severity": "critical",
+            "points": 45,
+            "share": 24
+          },
+          {
+            "category": "combinations",
+            "severity": "high",
+            "points": 40,
+            "share": 21
+          },
+          {
+            "category": "permissions",
+            "severity": "medium",
+            "points": 60,
+            "share": 32
+          }
+        ]
+      },
+      "code": {
+        "score": 8,
+        "level": "low",
+        "raw": 8,
+        "parts": [
+          {
+            "category": "behaviour",
+            "severity": "low",
+            "points": 6,
+            "share": 6
+          },
+          {
+            "category": "network",
+            "severity": "low",
+            "points": 2,
+            "share": 2
+          }
+        ]
+      },
+      "decision": null,
+      "signature": {
+        "status": "store",
+        "signedBy": "Chrome Web Store",
+        "summary": "Signatures verified. Published through Chrome Web Store and unchanged since."
+      },
+      "source": {
+        "name": "lmjnegcaeklhafolokijcfjliaokphfk.crx",
+        "kind": "crx",
+        "size": 4732436,
+        "sha256": "a5d4974675b3d1918e03688882459401ad6c5e77921a1ecf074b6d4e3f3f5c40"
+      },
+      "listing": {
+        "store": "chrome",
+        "url": "https://chromewebstore.google.com/detail/lmjnegcaeklhafolokijcfjliaokphfk",
+        "name": "Video Download Helper",
+        "publisher": null,
+        "users": "6,000,000",
+        "rating": "4.7",
+        "updated": null
+      },
+      "capabilities": [
+        "Read and change the pages you visit, on every site",
+        "Block or redirect requests, and change headers on sites it can reach, using rules",
+        "Start, watch and change downloads",
+        "Run code inside pages on the sites it can reach",
+        "See the address and title of every open tab",
+        "See every page visit as it happens",
+        "Watch network requests for the sites it can reach"
+      ],
+      "findings": [
+        {
+          "id": "sites-all",
+          "axis": "access",
+          "category": "sites",
+          "severity": "critical",
+          "points": 45,
+          "title": "Can reach every site you visit",
+          "detail": "This is standing access. The extension can read and change pages, and send requests with your sign-in cookies, on any matching site without asking again. A hijacked update would inherit it.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 29,
+              "column": 6,
+              "offset": 634,
+              "length": 10,
+              "excerpt": "\"<all_urls>\""
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "combo-webrequest",
+          "axis": "access",
+          "category": "combinations",
+          "severity": "high",
+          "points": 20,
+          "title": "Can watch web traffic on every site",
+          "detail": "webRequest plus every site exposes the addresses, headers and submitted form data of nearly all browsing.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 15,
+              "column": 5,
+              "offset": 366,
+              "length": 12,
+              "excerpt": "\"webRequest\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "combo-scripting",
+          "axis": "access",
+          "category": "combinations",
+          "severity": "high",
+          "points": 20,
+          "title": "Can run code in any page on demand",
+          "detail": "The extension can inject scripts into any open page at any time, not only the scripts listed in its manifest.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 17,
+              "column": 5,
+              "offset": 405,
+              "length": 11,
+              "excerpt": "\"scripting\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:declarativeNetRequest",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can block or redirect requests, and change headers on sites it can reach",
+          "detail": "Block or redirect requests, and change headers on sites it can reach, using rules.",
+          "api": "declarativeNetRequest",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 18,
+              "column": 5,
+              "offset": 422,
+              "length": 23,
+              "excerpt": "\"declarativeNetRequest\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:downloads",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can start, watch and change downloads",
+          "detail": "Start, watch and change downloads.",
+          "api": "downloads",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 13,
+              "column": 5,
+              "offset": 332,
+              "length": 11,
+              "excerpt": "\"downloads\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:scripting",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can run code inside pages on the sites it can reach",
+          "detail": "Run code inside pages on the sites it can reach.",
+          "api": "scripting",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 17,
+              "column": 5,
+              "offset": 405,
+              "length": 11,
+              "excerpt": "\"scripting\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:tabs",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can see the address and title of every open tab",
+          "detail": "See the address and title of every open tab.",
+          "api": "tabs",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 11,
+              "column": 5,
+              "offset": 303,
+              "length": 6,
+              "excerpt": "\"tabs\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:webNavigation",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can see every page visit as it happens",
+          "detail": "See every page visit as it happens.",
+          "api": "webNavigation",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 16,
+              "column": 5,
+              "offset": 384,
+              "length": 15,
+              "excerpt": "\"webNavigation\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:webRequest",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can watch network requests",
+          "detail": "Watch network requests for the sites it can reach.",
+          "api": "webRequest",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 15,
+              "column": 5,
+              "offset": 366,
+              "length": 12,
+              "excerpt": "\"webRequest\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:browsingData",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 4,
+          "title": "Can erase history, cookies, cache and saved passwords, if you agree later",
+          "detail": "Erase history, cookies, cache and saved passwords. The browser asks before granting it.",
+          "api": "browsingData",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 25,
+              "column": 5,
+              "offset": 563,
+              "length": 14,
+              "excerpt": "\"browsingData\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:downloads.open",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 4,
+          "title": "Can open downloaded files, if you agree later",
+          "detail": "Open downloaded files. The browser asks before granting it.",
+          "api": "downloads.open",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 26,
+              "column": 5,
+              "offset": 583,
+              "length": 16,
+              "excerpt": "\"downloads.open\""
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:notifications",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "low",
+          "points": 2,
+          "title": "Can show desktop notifications",
+          "detail": "Show desktop notifications.",
+          "api": "notifications",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 20,
+              "column": 5,
+              "offset": 466,
+              "length": 15,
+              "excerpt": "\"notifications\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:offscreen",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "low",
+          "points": 2,
+          "title": "Can run hidden pages in the background",
+          "detail": "Run hidden pages in the background.",
+          "api": "offscreen",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 12,
+              "column": 5,
+              "offset": 315,
+              "length": 11,
+              "excerpt": "\"offscreen\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "html-sink",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Writes HTML built at run time",
+          "detail": "If page or server content reaches innerHTML unfiltered, it can lead to script injection. Common in ordinary code, so treat this as a pointer for manual review.",
+          "api": null,
+          "attack": null,
+          "count": 3,
+          "evidence": [
+            {
+              "path": "content/smartnaming.js",
+              "line": 3,
+              "column": 2284,
+              "offset": 28683,
+              "length": 20,
+              "excerpt": "…(V,{language:$,ignoreIllegals:!0}):m(V);x.innerHTML=ee.value,x.dataset.highlighted=\"yes\",p(x,$,ee.language),x.result={language:ee.language,re:ee.relevance,relevance:ee.relevance},e…"
+            },
+            {
+              "path": "content/smartnaming.js",
+              "line": 117,
+              "column": 3,
+              "offset": 1593193,
+              "length": 30,
+              "excerpt": "`,e.innerHTML=this.escapeHtml(t),this.pluginEvt(\"beforeHighlight\"),this.template.includeCodeInputInHighlightFunc?this.template.highlight(e,thi…"
+            },
+            {
+              "path": "content/smartnaming.js",
+              "line": 117,
+              "column": 2214,
+              "offset": 1595404,
+              "length": 26,
+              "excerpt": "…ea\");n.placeholder=a,t!=\"\"&&(n.value=t),n.innerHTML=this.innerHTML,n.setAttribute(\"spellcheck\",\"false\"),n.setAttribute(\"tabindex\",this.getAttribute(\"tabindex\")||0),this.setAttribut…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "dynamic-rules",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Changes network rules while running",
+          "detail": "Rules added at run time are not visible in the package. They can block, redirect or change requests.",
+          "api": null,
+          "attack": null,
+          "count": 2,
+          "evidence": [
+            {
+              "path": "service/main.js",
+              "line": 18,
+              "column": 8027,
+              "offset": 186067,
+              "length": 65,
+              "excerpt": "…\"xmlhttprequest\"]}};r.push(s)}try{await ld.default.declarativeNetRequest.updateSessionRules({addRules:r})}catch(o){return console.error(\"Error setting headers for urls\"),console.er…"
+            },
+            {
+              "path": "service/main.js",
+              "line": 18,
+              "column": 8240,
+              "offset": 186280,
+              "length": 70,
+              "excerpt": "…nc function qt(e){if(e.length)try{await ld.default.declarativeNetRequest.updateSessionRules({removeRuleIds:e})}catch(t){console.error(`Error when removing header rules: ${t.toStrin…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "request-headers",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Reads or changes request headers",
+          "detail": "Headers can carry sign-in tokens.",
+          "api": null,
+          "attack": null,
+          "count": 2,
+          "evidence": [
+            {
+              "path": "service/main.js",
+              "line": 23,
+              "column": 58136,
+              "offset": 247147,
+              "length": 188,
+              "excerpt": "…,\"extraHeaders\"]:[\"requestHeaders\"],s=0;Cs.default.webRequest.onSendHeaders.addListener(c=>{c.timeStamp-s>u&&(s=c.timeStamp,l(c.timeStamp)),c.requestHeaders&&t.set(c.requestId,[c.t…"
+            },
+            {
+              "path": "service/main.js",
+              "line": 84,
+              "column": 107827,
+              "offset": 756767,
+              "length": 71,
+              "excerpt": "…uest\",\"media\",\"other\"],t=[\"<all_urls>\"];K.default.webRequest.onSendHeaders.addListener(()=>{},{types:e,urls:t}),K.default.webRequest.onResponseStarted.addListener(()=>{},{types:e,u…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "network-insecure",
+          "axis": "code",
+          "category": "network",
+          "severity": "low",
+          "points": 2,
+          "title": "Has unencrypted web addresses",
+          "detail": "Anything loaded over http:// can be read or changed in transit. Some may be plain links. Found: cami-youtubei.sandbox.googleapis.com, standards.iso.org, dashif.org, oauth.net and gdata.youtube.com.",
+          "api": null,
+          "attack": null,
+          "count": 5,
+          "evidence": [
+            {
+              "path": "injected/youtube.js",
+              "line": 1,
+              "column": 31289,
+              "offset": 31288,
+              "length": 55,
+              "excerpt": "http://cami-youtubei.sandbox.googleapis.com/youtubei/"
+            },
+            {
+              "path": "injected/youtube.js",
+              "line": 5,
+              "column": 5520,
+              "offset": 51714,
+              "length": 124,
+              "excerpt": "http://standards.iso.org/ittf/PubliclyAvailableStandards/MPEG-DASH_schema_files/DASH-MPD.xsd"
+            },
+            {
+              "path": "injected/youtube.js",
+              "line": 5,
+              "column": 7766,
+              "offset": 53960,
+              "length": 34,
+              "excerpt": "http://dashif.org/thumbnail_tile"
+            },
+            {
+              "path": "injected/youtube.js",
+              "line": 72,
+              "column": 5534,
+              "offset": 622512,
+              "length": 40,
+              "excerpt": "http://oauth.net/grant_type/device/1.0"
+            },
+            {
+              "path": "injected/youtube.js",
+              "line": 72,
+              "column": 7528,
+              "offset": 624506,
+              "length": 79,
+              "excerpt": "http://gdata.youtube.com/"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "wasm",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "info",
+          "points": 0,
+          "title": "Runs WebAssembly",
+          "detail": "Compiled code is much harder to review than JavaScript, and Fossick does not analyse it.",
+          "api": null,
+          "attack": null,
+          "count": 4,
+          "evidence": [
+            {
+              "path": "download_worker/libav-6.5.7.1-h264-aac-mp3.wasm.mjs",
+              "line": 660,
+              "column": 4245,
+              "offset": 39135,
+              "length": 28,
+              "excerpt": "…function sa(e,a,t){return __(e).then(_=>WebAssembly.instantiate(_,a)).then(t,_=>{ne(`failed to asynchronously prepare wasm: ${_}`),se(_)})}function n_(e,a,t,_){return!e&&typeof Web…"
+            },
+            {
+              "path": "download_worker/libav-6.5.7.1-h264-aac-mp3.wasm.mjs",
+              "line": 660,
+              "column": 4525,
+              "offset": 39415,
+              "length": 37,
+              "excerpt": "…dentials:\"same-origin\"}).then(n=>{var i=WebAssembly.instantiateStreaming(n,t);return i.then(_,function(m){return ne(`wasm streaming compile failed: ${m}`),ne(\"falling back to Array…"
+            },
+            {
+              "path": "service/main.js",
+              "line": 10,
+              "column": 9851,
+              "offset": 123570,
+              "length": 28,
+              "excerpt": "…function bv(h,_,E){return IA(h).then(U=>WebAssembly.instantiate(U,_)).then(E,U=>{b(`failed to asynchronously prepare wasm: ${U}`),Se(U)})}function EA(h,_){var E=yt;return T||typeof…"
+            },
+            {
+              "path": "service/main.js",
+              "line": 10,
+              "column": 10125,
+              "offset": 123844,
+              "length": 37,
+              "excerpt": "…(E,{credentials:\"same-origin\"}).then(U=>WebAssembly.instantiateStreaming(U,h).then(_,function(Z){return b(`wasm streaming compile failed: ${Z}`),b(\"falling back to ArrayBuffer inst…"
+            }
+          ],
+          "links": []
+        }
+      ],
+      "permissions": [
+        {
+          "name": "browsingData",
+          "severity": "medium",
+          "summary": "Erase history, cookies, cache and saved passwords.",
+          "optional": true,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "declarativeNetRequest",
+          "severity": "medium",
+          "summary": "Block or redirect requests, and change headers on sites it can reach, using rules.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "downloads",
+          "severity": "medium",
+          "summary": "Start, watch and change downloads.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "downloads.open",
+          "severity": "medium",
+          "summary": "Open downloaded files.",
+          "optional": true,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "scripting",
+          "severity": "medium",
+          "summary": "Run code inside pages on the sites it can reach.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "tabs",
+          "severity": "medium",
+          "summary": "See the address and title of every open tab.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        },
+        {
+          "name": "webNavigation",
+          "severity": "medium",
+          "summary": "See every page visit as it happens.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "webRequest",
+          "severity": "medium",
+          "summary": "Watch network requests for the sites it can reach.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "notifications",
+          "severity": "low",
+          "summary": "Show desktop notifications.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "offscreen",
+          "severity": "low",
+          "summary": "Run hidden pages in the background.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "contextMenus",
+          "severity": "info",
+          "summary": "Add items to the right-click menu.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "sidePanel",
+          "severity": "info",
+          "summary": "Show a side panel.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        },
+        {
+          "name": "storage",
+          "severity": "info",
+          "summary": "Save its own settings.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        },
+        {
+          "name": "unlimitedStorage",
+          "severity": "info",
+          "summary": "Save more of its own data than the usual limit.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        }
+      ],
+      "hosts": [
+        {
+          "pattern": "<all_urls>",
+          "scope": "all",
+          "host": "every site",
+          "sensitive": null,
+          "from": "host permission"
+        },
+        {
+          "pattern": "*://*.youtube.com/*",
+          "scope": "site",
+          "host": "*.youtube.com",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "*://*.vimeo.com/*",
+          "scope": "site",
+          "host": "*.vimeo.com",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "*://*.facebook.com/*",
+          "scope": "site",
+          "host": "*.facebook.com",
+          "sensitive": "Facebook",
+          "from": "content script"
+        },
+        {
+          "pattern": "*://*.instagram.com/*",
+          "scope": "site",
+          "host": "*.instagram.com",
+          "sensitive": "Instagram",
+          "from": "content script"
+        },
+        {
+          "pattern": "*://*.threads.com/*",
+          "scope": "site",
+          "host": "*.threads.com",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "*://*.ok.ru/*",
+          "scope": "site",
+          "host": "*.ok.ru",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "*://*.m.ok.ru/*",
+          "scope": "site",
+          "host": "*.m.ok.ru",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "*://*.vk.com/*",
+          "scope": "site",
+          "host": "*.vk.com",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "*://*.vk.ru/*",
+          "scope": "site",
+          "host": "*.vk.ru",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "*://*.vkvideo.ru/*",
+          "scope": "site",
+          "host": "*.vkvideo.ru",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "*://live.vkvideo.ru/*",
+          "scope": "site",
+          "host": "live.vkvideo.ru",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "*://*.canva.com/*",
+          "scope": "site",
+          "host": "*.canva.com",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "*://*.iq.com/*",
+          "scope": "site",
+          "host": "*.iq.com",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "*://*.twitcasting.tv/*",
+          "scope": "site",
+          "host": "*.twitcasting.tv",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "*://*.bilibili.tv/*",
+          "scope": "site",
+          "host": "*.bilibili.tv",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "*://*.bilibili.com/*",
+          "scope": "site",
+          "host": "*.bilibili.com",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "*://*.taiav.com/*",
+          "scope": "site",
+          "host": "*.taiav.com",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "*://*.osmosis.org/*",
+          "scope": "site",
+          "host": "*.osmosis.org",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "*://*.kick.com/*",
+          "scope": "site",
+          "host": "*.kick.com",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "*://*.chaturbate.com/*",
+          "scope": "site",
+          "host": "*.chaturbate.com",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "*://*.chaturbate.eu/*",
+          "scope": "site",
+          "host": "*.chaturbate.eu",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "*://*.chaturbate.global/*",
+          "scope": "site",
+          "host": "*.chaturbate.global",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "*://*.91porna.com/*",
+          "scope": "site",
+          "host": "*.91porna.com",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "*://*.9n6gyt.umydsfs.cc/*",
+          "scope": "site",
+          "host": "*.9n6gyt.umydsfs.cc",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "*://*.javrank.com/*",
+          "scope": "site",
+          "host": "*.javrank.com",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "*://*.sociofyme.com/*",
+          "scope": "site",
+          "host": "*.sociofyme.com",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "*://supjav.com/*",
+          "scope": "site",
+          "host": "supjav.com",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "https://downloadhelper.net/activate*",
+          "scope": "site",
+          "host": "downloadhelper.net",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "https://app.downloadhelper.net/activate*",
+          "scope": "site",
+          "host": "app.downloadhelper.net",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "https://v10.downloadhelper.net/activate*",
+          "scope": "site",
+          "host": "v10.downloadhelper.net",
+          "sensitive": null,
+          "from": "content script"
+        }
+      ],
+      "contentScripts": [
+        {
+          "matches": [
+            "*://*.youtube.com/*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "injected/youtube.js"
+          ],
+          "css": [],
+          "runAt": "document_end",
+          "allFrames": true,
+          "world": "ISOLATED",
+          "scope": "site"
+        },
+        {
+          "matches": [
+            "*://*.youtube.com/*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "injected/youtube_untrusted.js"
+          ],
+          "css": [],
+          "runAt": "document_end",
+          "allFrames": true,
+          "world": "MAIN",
+          "scope": "site"
+        },
+        {
+          "matches": [
+            "*://*.vimeo.com/*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "injected/vimeo.js"
+          ],
+          "css": [],
+          "runAt": "document_start",
+          "allFrames": true,
+          "world": "ISOLATED",
+          "scope": "site"
+        },
+        {
+          "matches": [
+            "*://*.vimeo.com/*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "injected/vimeo_untrusted.js"
+          ],
+          "css": [],
+          "runAt": "document_start",
+          "allFrames": true,
+          "world": "MAIN",
+          "scope": "site"
+        },
+        {
+          "matches": [
+            "*://*.facebook.com/*",
+            "*://*.instagram.com/*",
+            "*://*.threads.com/*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "injected/meta.js"
+          ],
+          "css": [],
+          "runAt": "document_end",
+          "allFrames": true,
+          "world": "ISOLATED",
+          "scope": "site"
+        },
+        {
+          "matches": [
+            "*://*.ok.ru/*",
+            "*://*.m.ok.ru/*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "injected/ok.js"
+          ],
+          "css": [],
+          "runAt": "document_end",
+          "allFrames": true,
+          "world": "ISOLATED",
+          "scope": "site"
+        },
+        {
+          "matches": [
+            "*://*.vk.com/*",
+            "*://*.vk.ru/*",
+            "*://*.vkvideo.ru/*",
+            "*://live.vkvideo.ru/*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "injected/vk.js"
+          ],
+          "css": [],
+          "runAt": "document_end",
+          "allFrames": true,
+          "world": "ISOLATED",
+          "scope": "site"
+        },
+        {
+          "matches": [
+            "*://*.canva.com/*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "injected/canva.js"
+          ],
+          "css": [],
+          "runAt": "document_end",
+          "allFrames": true,
+          "world": "ISOLATED",
+          "scope": "site"
+        },
+        {
+          "matches": [
+            "*://*.iq.com/*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "injected/iq.js"
+          ],
+          "css": [],
+          "runAt": "document_end",
+          "allFrames": true,
+          "world": "ISOLATED",
+          "scope": "site"
+        },
+        {
+          "matches": [
+            "*://*.iq.com/*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "injected/iq_untrusted.js"
+          ],
+          "css": [],
+          "runAt": "document_end",
+          "allFrames": true,
+          "world": "MAIN",
+          "scope": "site"
+        },
+        {
+          "matches": [
+            "*://*.twitcasting.tv/*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "injected/twitcasting.js"
+          ],
+          "css": [],
+          "runAt": "document_end",
+          "allFrames": true,
+          "world": "ISOLATED",
+          "scope": "site"
+        },
+        {
+          "matches": [
+            "*://*.bilibili.tv/*",
+            "*://*.bilibili.com/*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "injected/bilibili.js"
+          ],
+          "css": [],
+          "runAt": "document_end",
+          "allFrames": true,
+          "world": "ISOLATED",
+          "scope": "site"
+        },
+        {
+          "matches": [
+            "*://*.bilibili.tv/*",
+            "*://*.bilibili.com/*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "injected/bilibili_untrusted.js"
+          ],
+          "css": [],
+          "runAt": "document_end",
+          "allFrames": true,
+          "world": "MAIN",
+          "scope": "site"
+        },
+        {
+          "matches": [
+            "*://*.taiav.com/*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "injected/taiav.js"
+          ],
+          "css": [],
+          "runAt": "document_end",
+          "allFrames": true,
+          "world": "MAIN",
+          "scope": "site"
+        },
+        {
+          "matches": [
+            "*://*.osmosis.org/*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "injected/osmosis.js"
+          ],
+          "css": [],
+          "runAt": "document_end",
+          "allFrames": true,
+          "world": "ISOLATED",
+          "scope": "site"
+        },
+        {
+          "matches": [
+            "*://*.kick.com/*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "injected/kick.js"
+          ],
+          "css": [],
+          "runAt": "document_end",
+          "allFrames": true,
+          "world": "ISOLATED",
+          "scope": "site"
+        },
+        {
+          "matches": [
+            "*://*.chaturbate.com/*",
+            "*://*.chaturbate.eu/*",
+            "*://*.chaturbate.global/*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "injected/chaturbate.js"
+          ],
+          "css": [],
+          "runAt": "document_end",
+          "allFrames": true,
+          "world": "ISOLATED",
+          "scope": "site"
+        },
+        {
+          "matches": [
+            "*://*.91porna.com/*",
+            "*://*.9n6gyt.umydsfs.cc/*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "injected/xgplayer_crypto.js"
+          ],
+          "css": [],
+          "runAt": "document_start",
+          "allFrames": true,
+          "world": "ISOLATED",
+          "scope": "site"
+        },
+        {
+          "matches": [
+            "*://*.91porna.com/*",
+            "*://*.9n6gyt.umydsfs.cc/*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "injected/xgplayer_crypto_untrusted.js"
+          ],
+          "css": [],
+          "runAt": "document_start",
+          "allFrames": true,
+          "world": "MAIN",
+          "scope": "site"
+        },
+        {
+          "matches": [
+            "*://*.javrank.com/*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "injected/javrank.js"
+          ],
+          "css": [],
+          "runAt": "document_start",
+          "allFrames": true,
+          "world": "ISOLATED",
+          "scope": "site"
+        },
+        {
+          "matches": [
+            "*://*.javrank.com/*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "injected/javrank_untrusted.js"
+          ],
+          "css": [],
+          "runAt": "document_start",
+          "allFrames": true,
+          "world": "MAIN",
+          "scope": "site"
+        },
+        {
+          "matches": [
+            "*://*.sociofyme.com/*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "injected/sociofyme.js"
+          ],
+          "css": [],
+          "runAt": "document_end",
+          "allFrames": true,
+          "world": "ISOLATED",
+          "scope": "site"
+        },
+        {
+          "matches": [
+            "*://*.sociofyme.com/*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "injected/sociofyme_untrusted.js"
+          ],
+          "css": [],
+          "runAt": "document_end",
+          "allFrames": true,
+          "world": "MAIN",
+          "scope": "site"
+        },
+        {
+          "matches": [
+            "*://supjav.com/*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "injected/supjav.js"
+          ],
+          "css": [],
+          "runAt": "document_end",
+          "allFrames": true,
+          "world": "ISOLATED",
+          "scope": "site"
+        },
+        {
+          "matches": [
+            "https://downloadhelper.net/activate*",
+            "https://app.downloadhelper.net/activate*",
+            "https://v10.downloadhelper.net/activate*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "injected/activate.js"
+          ],
+          "css": [],
+          "runAt": "document_start",
+          "allFrames": false,
+          "world": "ISOLATED",
+          "scope": "site"
+        }
+      ],
+      "csp": [
+        {
+          "scope": "extension pages",
+          "declared": true,
+          "raw": "script-src 'self' 'wasm-unsafe-eval'",
+          "directives": [
+            {
+              "name": "script-src",
+              "values": [
+                "'self'",
+                "'wasm-unsafe-eval'"
+              ]
+            }
+          ]
+        }
+      ],
+      "endpoints": [
+        {
+          "host": "api.bilibili.com",
+          "called": true,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://api.bilibili.com/x/web-interface/nav",
+            "https://api.bilibili.com/x/player/wbi/playurl"
+          ],
+          "files": [
+            "injected/bilibili.js"
+          ]
+        },
+        {
+          "host": "api.bilibili.tv",
+          "called": true,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://api.bilibili.tv/intl/gateway/web/playurl"
+          ],
+          "files": [
+            "injected/bilibili.js"
+          ]
+        },
+        {
+          "host": "en.twitcasting.tv",
+          "called": true,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://en.twitcasting.tv/streamserver.php?target="
+          ],
+          "files": [
+            "injected/twitcasting.js"
+          ]
+        },
+        {
+          "host": "a.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://a.com/"
+          ],
+          "files": [
+            "download_worker/main.js",
+            "injected/vimeo.js",
+            "injected/canva.js"
+          ]
+        },
+        {
+          "host": "addons.mozilla.org",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://addons.mozilla.org/en-US/firefox/addon/video-downloadhelper/"
+          ],
+          "files": [
+            "service/main.js"
+          ]
+        },
+        {
+          "host": "api.live.vkvideo.ru",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://api.live.vkvideo.ru/v1/channel/",
+            "https://api.live.vkvideo.ru/v1/blog/"
+          ],
+          "files": [
+            "injected/vk.js"
+          ]
+        },
+        {
+          "host": "cami-youtubei.sandbox.googleapis.com",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "insecure"
+          ],
+          "urls": [
+            "http://cami-youtubei.sandbox.googleapis.com/youtubei/"
+          ],
+          "files": [
+            "injected/youtube.js"
+          ]
+        },
+        {
+          "host": "chromewebstore.google.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://chromewebstore.google.com/detail/video-downloadhelper/lmjnegcaeklhafolokijcfjliaokphfk"
+          ],
+          "files": [
+            "service/main.js"
+          ]
+        },
+        {
+          "host": "dashif.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "insecure"
+          ],
+          "urls": [
+            "http://dashif.org/thumbnail_tile"
+          ],
+          "files": [
+            "injected/youtube.js"
+          ]
+        },
+        {
+          "host": "downloadhelper.net",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://downloadhelper.net/",
+            "https://downloadhelper.net/tos-freemium"
+          ],
+          "files": [
+            "content/panel.js",
+            "content/smartnaming.js",
+            "content/global_persistent.js"
+          ]
+        },
+        {
+          "host": "esm.sh",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://esm.sh/@bufbuild/protobuf@2.0.0/wire"
+          ],
+          "files": [
+            "injected/youtube.js"
+          ]
+        },
+        {
+          "host": "files.downloadhelper.net",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://files.downloadhelper.net/"
+          ],
+          "files": [
+            "content/panel.js",
+            "content/smartnaming.js",
+            "content/global_persistent.js"
+          ]
+        },
+        {
+          "host": "gdata.youtube.com",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "insecure"
+          ],
+          "urls": [
+            "http://gdata.youtube.com/"
+          ],
+          "files": [
+            "injected/youtube.js"
+          ]
+        },
+        {
+          "host": "github.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://github.com/highlightjs/highlight.js/issues/2277",
+            "https://github.com/highlightjs/highlight.js/wiki/security",
+            "https://github.com/LuanRT",
+            "https://github.com/sponsors/LuanRT",
+            "https://github.com/wykerd/"
+          ],
+          "files": [
+            "content/smartnaming.js",
+            "injected/youtube.js"
+          ]
+        },
+        {
+          "host": "green-youtubei.sandbox.googleapis.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://green-youtubei.sandbox.googleapis.com/youtubei/"
+          ],
+          "files": [
+            "injected/youtube.js"
+          ]
+        },
+        {
+          "host": "help.downloadhelper.net",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://help.downloadhelper.net/",
+            "https://help.downloadhelper.net/article/17-play",
+            "https://help.downloadhelper.net/article/29-non-premium-restrictions",
+            "https://help.downloadhelper.net/article/15-smartnaming"
+          ],
+          "files": [
+            "content/panel.js",
+            "content/smartnaming.js",
+            "content/register_components.js"
+          ]
+        },
+        {
+          "host": "kick.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://kick.com/api/v2/clips/",
+            "https://kick.com/api/v2/channels/"
+          ],
+          "files": [
+            "injected/kick.js"
+          ]
+        },
+        {
+          "host": "microsoftedge.microsoft.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://microsoftedge.microsoft.com/addons/detail/video-downloadhelper/jmkaglaafmhbcpleggkmaliipiilhldn"
+          ],
+          "files": [
+            "service/main.js"
+          ]
+        },
+        {
+          "host": "music.youtube.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://music.youtube.com/"
+          ],
+          "files": [
+            "injected/youtube.js"
+          ]
+        },
+        {
+          "host": "oauth.net",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "insecure"
+          ],
+          "urls": [
+            "http://oauth.net/grant_type/device/1.0"
+          ],
+          "files": [
+            "injected/youtube.js"
+          ]
+        },
+        {
+          "host": "ok.ru",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://ok.ru/videoembed/"
+          ],
+          "files": [
+            "injected/ok.js"
+          ]
+        },
+        {
+          "host": "release-youtubei.sandbox.googleapis.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://release-youtubei.sandbox.googleapis.com/youtubei/"
+          ],
+          "files": [
+            "injected/youtube.js"
+          ]
+        },
+        {
+          "host": "standards.iso.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "insecure"
+          ],
+          "urls": [
+            "http://standards.iso.org/ittf/PubliclyAvailableStandards/MPEG-DASH_schema_files/DASH-MPD.xsd"
+          ],
+          "files": [
+            "injected/youtube.js"
+          ]
+        },
+        {
+          "host": "suggestqueries-clients6.youtube.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://suggestqueries-clients6.youtube.com/"
+          ],
+          "files": [
+            "injected/youtube.js"
+          ]
+        },
+        {
+          "host": "support.mozilla.org",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://support.mozilla.org/en-US/kb/where-find-and-manage-downloaded-files-firefox",
+            "https://support.mozilla.org/en-US/kb/extensions-private-browsing"
+          ],
+          "files": [
+            "content/panel.js",
+            "content/register_components.js",
+            "content/history.js"
+          ]
+        },
+        {
+          "host": "test-youtubei.sandbox.googleapis.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://test-youtubei.sandbox.googleapis.com/youtubei/"
+          ],
+          "files": [
+            "injected/youtube.js"
+          ]
+        },
+        {
+          "host": "thumb.live.mmcdn.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://thumb.live.mmcdn.com/ri/"
+          ],
+          "files": [
+            "injected/chaturbate.js"
+          ]
+        },
+        {
+          "host": "upload.youtube.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://upload.youtube.com/"
+          ],
+          "files": [
+            "injected/youtube.js"
+          ]
+        },
+        {
+          "host": "uytfe.sandbox.google.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://uytfe.sandbox.google.com/youtubei/"
+          ],
+          "files": [
+            "injected/youtube.js"
+          ]
+        },
+        {
+          "host": "vk.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://vk.com/al_video.php",
+            "https://vk.com/"
+          ],
+          "files": [
+            "injected/vk.js"
+          ]
+        },
+        {
+          "host": "web.kick.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://web.kick.com/api/v1/channels/",
+            "https://web.kick.com/api/v1/stream/"
+          ],
+          "files": [
+            "injected/kick.js"
+          ]
+        },
+        {
+          "host": "www.google.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.google.com/"
+          ],
+          "files": [
+            "injected/youtube.js"
+          ]
+        },
+        {
+          "host": "www.googleapis.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.googleapis.com/auth/youtube-paid-content"
+          ],
+          "files": [
+            "injected/youtube.js"
+          ]
+        },
+        {
+          "host": "www.osmosis.org",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.osmosis.org/videoPlaylist?hash=",
+            "https://www.osmosis.org/"
+          ],
+          "files": [
+            "injected/osmosis.js"
+          ]
+        },
+        {
+          "host": "www.youtube.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.youtube.com/",
+            "https://www.youtube.com/youtubei/",
+            "https://www.youtube.com/tv",
+            "https://www.youtube.com/embed/"
+          ],
+          "files": [
+            "injected/youtube.js"
+          ]
+        },
+        {
+          "host": "youtubei.googleapis.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://youtubei.googleapis.com/",
+            "https://youtubei.googleapis.com/youtubei/"
+          ],
+          "files": [
+            "injected/youtube.js"
+          ]
+        },
+        {
+          "host": "ytjs.dev",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://ytjs.dev/guide/getting-started.html"
+          ],
+          "files": [
+            "injected/youtube.js"
+          ]
+        },
+        {
+          "host": "ytjs.googlevideo.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://ytjs.googlevideo.com/videoplayback?expire=1234567890&"
+          ],
+          "files": [
+            "injected/youtube.js"
+          ]
+        },
+        {
+          "host": "example.com",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "https://example.com/"
+          ],
+          "files": [
+            "injected/ok.js",
+            "injected/meta.js",
+            "service/main.js"
+          ]
+        },
+        {
+          "host": "json-schema.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "http://json-schema.org/draft-04/schema",
+            "http://json-schema.org/draft-07/schema",
+            "https://json-schema.org/draft/2020-12/schema"
+          ],
+          "files": [
+            "content/panel.js",
+            "content/smartnaming.js",
+            "content/global_persistent.js"
+          ]
+        },
+        {
+          "host": "www.w3.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "http://www.w3.org/1999/xhtml",
+            "http://www.w3.org/2000/svg",
+            "http://www.w3.org/XML/1998/namespace",
+            "http://www.w3.org/2000/xmlns/",
+            "http://www.w3.org/2001/XMLSchema-instance"
+          ],
+          "files": [
+            "injected/ok.js",
+            "injected/meta.js",
+            "injected/youtube.js"
+          ]
+        },
+        {
+          "host": "dood.re",
+          "called": false,
+          "listed": true,
+          "flags": [],
+          "urls": [
+            "https://dood.re/"
+          ],
+          "files": [
+            "injected/supjav.js"
+          ]
+        },
+        {
+          "host": "evsishere.xyz",
+          "called": false,
+          "listed": true,
+          "flags": [],
+          "urls": [
+            "https://evsishere.xyz/"
+          ],
+          "files": [
+            "injected/supjav.js"
+          ]
+        },
+        {
+          "host": "fc2stream.tv",
+          "called": false,
+          "listed": true,
+          "flags": [],
+          "urls": [
+            "https://fc2stream.tv/"
+          ],
+          "files": [
+            "injected/supjav.js"
+          ]
+        },
+        {
+          "host": "lk1.supremejav.com",
+          "called": false,
+          "listed": true,
+          "flags": [],
+          "urls": [
+            "https://lk1.supremejav.com/supjav.php?c="
+          ],
+          "files": [
+            "injected/supjav.js"
+          ]
+        },
+        {
+          "host": "luminscdn.xyz",
+          "called": false,
+          "listed": true,
+          "flags": [],
+          "urls": [
+            "https://luminscdn.xyz/"
+          ],
+          "files": [
+            "injected/supjav.js"
+          ]
+        },
+        {
+          "host": "streamtape.com",
+          "called": false,
+          "listed": true,
+          "flags": [],
+          "urls": [
+            "https://streamtape.com/"
+          ],
+          "files": [
+            "injected/supjav.js"
+          ]
+        },
+        {
+          "host": "supjav.com",
+          "called": false,
+          "listed": true,
+          "flags": [],
+          "urls": [
+            "https://supjav.com/"
+          ],
+          "files": [
+            "injected/supjav.js"
+          ]
+        },
+        {
+          "host": "voe.sx",
+          "called": false,
+          "listed": true,
+          "flags": [],
+          "urls": [
+            "https://voe.sx/"
+          ],
+          "files": [
+            "injected/supjav.js"
+          ]
+        },
+        {
+          "host": "vvaassjjav.xyz",
+          "called": false,
+          "listed": true,
+          "flags": [],
+          "urls": [
+            "https://vvaassjjav.xyz/"
+          ],
+          "files": [
+            "injected/supjav.js"
+          ]
+        }
+      ],
+      "libraries": [],
+      "files": [
+        {
+          "path": "_locales/ar/messages.json",
+          "size": 11267,
+          "sha256": "ab8f6750a4353c03dd3594cba3f9abbe4b2628fb9d73d3a51377b8c598e8eecc"
+        },
+        {
+          "path": "_locales/bg/messages.json",
+          "size": 15745,
+          "sha256": "840b21e6baa1445e685da4b000403e6a00a46022bbcc51d88380304cf6c6f4d4"
+        },
+        {
+          "path": "_locales/ca/messages.json",
+          "size": 664,
+          "sha256": "f19ddcc6a467123a3472e9bf110fd9ab05714c4a24a14b307738dd954a31cd1f"
+        },
+        {
+          "path": "_locales/co/messages.json",
+          "size": 633,
+          "sha256": "56876216f1858746284c45d8f89e9c7d35c9af23117ba5998c865ee1f891779b"
+        },
+        {
+          "path": "_locales/cs/messages.json",
+          "size": 12131,
+          "sha256": "32aa17e29d422cdb9098926f0cd4d6eee0c4bfce9264007987423d5e658b08b2"
+        },
+        {
+          "path": "_locales/da/messages.json",
+          "size": 605,
+          "sha256": "a03d34ef59c18f77f61aa66079f74a47e74aa54abd8703612e474fcb9e0cff56"
+        },
+        {
+          "path": "_locales/de/messages.json",
+          "size": 12788,
+          "sha256": "03e40900ba59865db9221898e5cc1832f29d06d83e42be716d1e4b12da3eb391"
+        },
+        {
+          "path": "_locales/dsb/messages.json",
+          "size": 654,
+          "sha256": "ba4b894288481f4a4806040199f741b18ed7f46d32153cd632f8a3cf05c7e08f"
+        },
+        {
+          "path": "_locales/el/messages.json",
+          "size": 955,
+          "sha256": "63cf3698a8a675f29ce85dfd35d88cbd1337c5971d9182611e1c98d372675378"
+        },
+        {
+          "path": "_locales/en/messages.json",
+          "size": 11727,
+          "sha256": "ccad8bf459df87232462e2970e959ffe73c932ceee0a09af3e7489f0265d50fe"
+        },
+        {
+          "path": "_locales/es/messages.json",
+          "size": 7689,
+          "sha256": "25648fcb8fa47a2d349cc5332d0edc341bbba98435487af7726fc34bfd9d9b2f"
+        },
+        {
+          "path": "_locales/fa/messages.json",
+          "size": 15233,
+          "sha256": "0964e890bbca037f42748522feb2ab51ec0560f8458d81890a6da6dc3a18f2ae"
+        },
+        {
+          "path": "_locales/fr/messages.json",
+          "size": 13200,
+          "sha256": "b0740aa25b82cc3ad30fefd433eea954c7acbfe09bcb986e820e1d0dacf69fb3"
+        },
+        {
+          "path": "_locales/hi/messages.json",
+          "size": 19627,
+          "sha256": "6166cedd620ce96a6fd8186334b26e5f946d60b58feb2e2f7dc59c5c6e0ec61e"
+        },
+        {
+          "path": "_locales/hsb/messages.json",
+          "size": 643,
+          "sha256": "e535d593815867732de8fd7be146fae8596909cce4fd855b3dd398aa87c9550e"
+        },
+        {
+          "path": "_locales/hu/messages.json",
+          "size": 680,
+          "sha256": "a2f1b2621382d55f2ead6f9f67d1bbe423965dc965aebc6461db0965f278fa77"
+        },
+        {
+          "path": "_locales/id/messages.json",
+          "size": 613,
+          "sha256": "fa159991c6f7827869afba84d3aaef5aa9d0f67f476cd77dc495a5f280205865"
+        },
+        {
+          "path": "_locales/is/messages.json",
+          "size": 628,
+          "sha256": "9678cf098290bf581a02a28398c44df27a6c1dfe6738e19046a3b04c892ca96e"
+        },
+        {
+          "path": "_locales/it/messages.json",
+          "size": 12541,
+          "sha256": "fbefd2a38d493d99cd6d4d28e8b95b83a4476f0e718c3a04edd992980c1b1731"
+        },
+        {
+          "path": "_locales/ja/messages.json",
+          "size": 12782,
+          "sha256": "aa6cf805ba9c72f03f7313ab125c2f377c0ea33992b37770cd70ddc76bc849ef"
+        },
+        {
+          "path": "_locales/ko/messages.json",
+          "size": 10199,
+          "sha256": "3a54dff79f6cff9daeacbf12725922b09d0b75f60850687d26c3c4c78ea036ed"
+        },
+        {
+          "path": "_locales/nb/messages.json",
+          "size": 598,
+          "sha256": "7e33fea9655d12d213e522549b1885afe58c76b54727561e840f312352083983"
+        },
+        {
+          "path": "_locales/nl/messages.json",
+          "size": 608,
+          "sha256": "c7c27aed19222cfcf95b27e83e0d72cf4ea87e150cf2665512f4e7878c7ee609"
+        },
+        {
+          "path": "_locales/pl/messages.json",
+          "size": 12443,
+          "sha256": "971585fc5f239d4bc637a4fdb25fa35371dbc16c88484506a0a1beb82df877b7"
+        },
+        {
+          "path": "_locales/pt_BR/messages.json",
+          "size": 11247,
+          "sha256": "dcd3da384dd9a62473a94ed08b4641cf58dd7e1f46025096fe8a4e4593b44f7b"
+        },
+        {
+          "path": "_locales/ro/messages.json",
+          "size": 644,
+          "sha256": "2ed9f5528cd3caa159aa2291c90aea72bc3ccd6f799ef51c2d001bdce64fdf94"
+        },
+        {
+          "path": "_locales/ru/messages.json",
+          "size": 16409,
+          "sha256": "fa7cd596a6d6165ce1263d45816d6f2642d968069cbb27a4de4ffb49ae741ce0"
+        },
+        {
+          "path": "_locales/sk/messages.json",
+          "size": 12720,
+          "sha256": "4a4f7aa2cdf1dea1c4fa53ea56f5a58899232c3754e7b8ed412c9f7974a56c59"
+        },
+        {
+          "path": "_locales/sl/messages.json",
+          "size": 638,
+          "sha256": "94dceb81ba42369752523c86cfba510294874724b788e72402a722a95b4c44ec"
+        },
+        {
+          "path": "_locales/sv/messages.json",
+          "size": 606,
+          "sha256": "d36ed0f1301446ce556724185a3b2485dbdc2cc54ba6bb0573515ac5bfd3c67d"
+        },
+        {
+          "path": "_locales/tr/messages.json",
+          "size": 12206,
+          "sha256": "961cc74b5532f31fb3c7f6da1c90743d894751b9a4963937544d7c0a4819040a"
+        },
+        {
+          "path": "_locales/uk/messages.json",
+          "size": 15796,
+          "sha256": "c78caf1fdbbae18d36acd5937e3df9e67029c8b588609251f37b6d7c77b4014f"
+        },
+        {
+          "path": "_locales/zh_CN/messages.json",
+          "size": 10402,
+          "sha256": "df8625f121dfae8848c778ea1facf640b245af59b00378a66ecc12c3b2540cd5"
+        },
+        {
+          "path": "_locales/zh_TW/messages.json",
+          "size": 7087,
+          "sha256": "8de0d9ffabd79eb41532dd541c9ae8fd9549480d7cba4d62e21a576f7cf201f5"
+        },
+        {
+          "path": "_metadata/verified_contents.json",
+          "size": 11593,
+          "sha256": "cd33c518e56fa158ff3dd3238c8c5354f87349f76b1ad53398e693bfdaf59be7"
+        },
+        {
+          "path": "bitmaps/empty-thumbnail.png",
+          "size": 39646,
+          "sha256": "ef8b9806daba7c9ba90e5008a1c56b9baefb254231b9a25d6ff564bb5aedc24b"
+        },
+        {
+          "path": "bitmaps/logo-128-color.png",
+          "size": 12226,
+          "sha256": "5e844a5329b4872973fc832a2616e60f64d259585066099f2822a4615a318ebf"
+        },
+        {
+          "path": "bitmaps/logo-128-grey.png",
+          "size": 5758,
+          "sha256": "58014e402f1fbcdf1cc3b1fba1d80716e07a828d03dbae88bbe3a4d81d5f2651"
+        },
+        {
+          "path": "bitmaps/logo-128-nooutline.png",
+          "size": 7048,
+          "sha256": "546569dde5ff270978f6abbeb35a60617ad44f48e7e4d0296347e28bd1f84453"
+        },
+        {
+          "path": "content/details.html",
+          "size": 835,
+          "sha256": "764f22582e241ee31bb393fdc57e6c8fb30751b2550eba01f10047e8d9f27915"
+        },
+        {
+          "path": "content/details.js",
+          "size": 532887,
+          "sha256": "5c5b6bcaf602425595ee885148519b4a8d93ef875c8d2b30f86e94a8438b485e"
+        },
+        {
+          "path": "content/global_persistent.js",
+          "size": 499842,
+          "sha256": "74ceec3a82c9f3a4093783d46ed913a7bb5569c6424f79e537d46a11b2050a2b"
+        },
+        {
+          "path": "content/history.html",
+          "size": 378936,
+          "sha256": "fde276b3184b2be8ab6394310fb3c461e8230123ba92c9e7cfc29bf3c602685e"
+        },
+        {
+          "path": "content/history.js",
+          "size": 576724,
+          "sha256": "4d0cab1a9e4c3578bb8778d889ac8d81292e47480e4a6008594f8dedcef4acda"
+        },
+        {
+          "path": "content/panel.js",
+          "size": 575701,
+          "sha256": "df485469264de5b94a1ae7b0f2658b918f45f9d5c64df79537a66175d5b63fb0"
+        },
+        {
+          "path": "content/popup.html",
+          "size": 378114,
+          "sha256": "ad59100aca1d1a3fc50c94a2ae117c23a58085403f4327b6153b651d9742e3ce"
+        },
+        {
+          "path": "content/register_components.js",
+          "size": 573472,
+          "sha256": "41da6c4c387018bbd8b95cee2edae60032ee8970784beabd08c5992a52e6e43e"
+        },
+        {
+          "path": "content/sidebar.html",
+          "size": 378116,
+          "sha256": "3ab013aa8b96ef3244e9c51fa7c1834ec7f967086784adf952ebd93d0459dce2"
+        },
+        {
+          "path": "content/smartnaming.html",
+          "size": 27785,
+          "sha256": "ea0da76564db866c3218c5755e4d1f50b06a4ed780bdd48abf81873274baea47"
+        },
+        {
+          "path": "content/smartnaming.js",
+          "size": 1605268,
+          "sha256": "4f00ef2cacd9eaaa7933a8b091a8f4745ad03ef5d9b3db0bdf07c00ca8fd8b00"
+        },
+        {
+          "path": "download_worker/libav-6.5.7.1-h264-aac-mp3.wasm.mjs",
+          "size": 202476,
+          "sha256": "db88617b578c52f682e558fe9a3bb1bb5167b3753d4f3cb9c84780cbc80b0484"
+        },
+        {
+          "path": "download_worker/libav-6.5.7.1-h264-aac-mp3.wasm.wasm",
+          "size": 4857955,
+          "sha256": "ff5dda1037732153c58f2e06b6502d8b6170cc072c14f7b3961a00f8ec20130f"
+        },
+        {
+          "path": "download_worker/main.js",
+          "size": 180594,
+          "sha256": "e9ad7f9310ac7c9a4c3e1b3e7cefedaedf06bfe8a25e4efbfc53b40c8b2fab5b"
+        },
+        {
+          "path": "factory/factory.html",
+          "size": 60,
+          "sha256": "7b2029be479699a3aa800cc909299dff129d14e849e830daa52176a83985cef2"
+        },
+        {
+          "path": "factory/factory.js",
+          "size": 11432,
+          "sha256": "7205ab247348c8e1504923dfc19308a7ab44cfc8bbc6a598ac8a04beb8fa100b"
+        },
+        {
+          "path": "injected/activate.js",
+          "size": 11135,
+          "sha256": "0f953705d1a227a6c4dfa8d60ddbf4993cfc1a78df0d3567b84dd898eab1a48d"
+        },
+        {
+          "path": "injected/bilibili_untrusted.js",
+          "size": 1632,
+          "sha256": "c81023c8dd186a8f7c768ccf9409b81ffd69a1b7b4b11572f5f371c1fb2d8ee4"
+        },
+        {
+          "path": "injected/bilibili.js",
+          "size": 34603,
+          "sha256": "a6f0c09e1e3f6e669e5b7bc54b42dac70b458263f8629b21fb36c56238270a14"
+        },
+        {
+          "path": "injected/canva.js",
+          "size": 55976,
+          "sha256": "20d0f518edc9fda740d682cf39fbe96cc045927a2d8700005426588f3a543c0c"
+        },
+        {
+          "path": "injected/chaturbate.js",
+          "size": 55668,
+          "sha256": "f1d8dd20dce363b6e165fcf2d7fed530adce1d1a8af76c9f54e050f8843a2408"
+        },
+        {
+          "path": "injected/iq_untrusted.js",
+          "size": 1148,
+          "sha256": "cc165bd3e10f3c581232b525819dce2e4058cc0d85bc6a21565a00ffa260ca88"
+        },
+        {
+          "path": "injected/iq.js",
+          "size": 53957,
+          "sha256": "3c214cce2d6e9fcd4f4f2febc68621a34d12ff147e620891a5cc3ec4bd1816e6"
+        },
+        {
+          "path": "injected/javrank_untrusted.js",
+          "size": 1306,
+          "sha256": "f37a0004005120ab5389f1e59ad351357cc30e942f880047ef6ffc64cbb25690"
+        },
+        {
+          "path": "injected/javrank.js",
+          "size": 52318,
+          "sha256": "d04d91fea5f5db9cf8d21d54939ba56791a61ee5196418b18a66b541fccce994"
+        },
+        {
+          "path": "injected/kick.js",
+          "size": 59628,
+          "sha256": "611c6cff5e4f6c6951a37d5fd3cf6c402aaee272cfee14367e5377d568f09a7a"
+        },
+        {
+          "path": "injected/meta.js",
+          "size": 594172,
+          "sha256": "da200e7f4d083d74b0a774170f5877c0cb6fdf0513fd4baa8d6e1b98b8fe7de8"
+        },
+        {
+          "path": "injected/ok.js",
+          "size": 622033,
+          "sha256": "e4a7deffaa62625862e25301a6d9e2b41d9be4c44296f3402e0224cf048c2067"
+        },
+        {
+          "path": "injected/osmosis.js",
+          "size": 53265,
+          "sha256": "fe491d72c94164f05ef336367b368e583c03d8a3b12a4b5a9fd7bbba5cb3820f"
+        },
+        {
+          "path": "injected/premium.js",
+          "size": 495541,
+          "sha256": "9fecf639cceab8c1f53f81e982336458fdf6d655bde920331538f54a36ae4e1d"
+        },
+        {
+          "path": "injected/sociofyme_untrusted.js",
+          "size": 13513,
+          "sha256": "1d75e9087907f284886bd0ec24c31c01e87fa1a9513387f13f22f4b17535bc87"
+        },
+        {
+          "path": "injected/sociofyme.js",
+          "size": 52944,
+          "sha256": "19ef26e0103a1c3efaaf2d48b30dfa8019a3541ea7f05a27df24ea4af6acec6f"
+        },
+        {
+          "path": "injected/supjav.js",
+          "size": 63417,
+          "sha256": "137883f25330fc04346149620be1617825b1215b1f335235c109bad475c4a604"
+        },
+        {
+          "path": "injected/taiav.js",
+          "size": 367,
+          "sha256": "3118363ef242ae3e1357357d74cb3eab920b7fd3af9f52b3c8a75213674bb387"
+        },
+        {
+          "path": "injected/twitcasting.js",
+          "size": 12248,
+          "sha256": "21d4b93b145959d3b01f778d4c984c3dd6b267ee2e984a1c742750c6e5b353a3"
+        },
+        {
+          "path": "injected/vimeo_untrusted.js",
+          "size": 1280,
+          "sha256": "2310a9b321a3f0d7dedad9831b0ce42031c5c3cb85f29b35feebc82479fbce1a"
+        },
+        {
+          "path": "injected/vimeo.js",
+          "size": 528285,
+          "sha256": "ea3fe31a5117cbf1d85d7be6522ff6ad412ebe3c5321ad74c29d3b544b4b945b"
+        },
+        {
+          "path": "injected/vk.js",
+          "size": 531097,
+          "sha256": "3287fe0912eac365cccd26113a0716a7c8ec4e30315743d69860497ae71a1c7e"
+        },
+        {
+          "path": "injected/xgplayer_crypto_untrusted.js",
+          "size": 7513,
+          "sha256": "adf21abe992b5e0ed332a4d4464ab2976836bfdcd9205ea656f5bc3e848ec25d"
+        },
+        {
+          "path": "injected/xgplayer_crypto.js",
+          "size": 52591,
+          "sha256": "63bc92a63a31d5c4b5817df8605bfc90579a2969967caa2f08e161dfcc897118"
+        },
+        {
+          "path": "injected/youtube_untrusted.js",
+          "size": 1104,
+          "sha256": "2b6fa45539502897faeecca23be0274d0dd675566053da467e487e63b4c1f6d2"
+        },
+        {
+          "path": "injected/youtube.js",
+          "size": 1246561,
+          "sha256": "430d4fef9843d22bd2cbeaaec31dc1721e62e88aee92592424943af2d6012a30"
+        },
+        {
+          "path": "manifest.json",
+          "size": 7698,
+          "sha256": "3f8e0e0bfc299ee8607144ce1972335e6ad8630ebb3b853153cfc93915014f7f"
+        },
+        {
+          "path": "service/emscripten-module.wasm",
+          "size": 518880,
+          "sha256": "0c031dd404df00f2d1ed9491a6590d014e88a50424996e5fd70feff1c931c045"
+        },
+        {
+          "path": "service/main.js",
+          "size": 774570,
+          "sha256": "3bb0570b8095ac5f60734a91bc40265d33fc5c0a42de408288cdd9217c9a5ecc"
+        }
+      ],
+      "manifest": "{\n\"update_url\": \"https://clients2.google.com/service/update2/crx\",\n\n  \"author\": \"Video Download Helper Team\",\n  \"name\": \"Video Download Helper\",\n  \"homepage_url\": \"https://downloadhelper.net\",\n  \"description\": \"__MSG_appDesc__\",\n  \"manifest_version\": 3,\n  \"default_locale\": \"en\",\n  \"permissions\": [\n    \"tabs\",\n    \"offscreen\",\n    \"downloads\",\n    \"sidePanel\",\n    \"webRequest\",\n    \"webNavigation\",\n    \"scripting\",\n    \"declarativeNetRequest\",\n    \"storage\",\n    \"notifications\",\n    \"contextMenus\",\n    \"unlimitedStorage\"\n  ],\n  \"optional_permissions\": [\n    \"browsingData\",\n    \"downloads.open\"\n  ],\n  \"host_permissions\": [\n    \"<all_urls>\"\n  ],\n  \"icons\": {\n    \"128\": \"bitmaps/logo-128-nooutline.png\"\n  },\n  \"content_security_policy\": {\n    \"extension_pages\": \"script-src 'self' 'wasm-unsafe-eval'\"\n  },\n  \"action\": {\n    \"default_title\": \"Video Download Helper\",\n    \"default_icon\": {\n      \"128\": \"bitmaps/logo-128-color.png\"\n    }\n  },\n  \"commands\": {\n    \"default-action\": {\n      \"description\": \"Execute default action\",\n      \"suggested_key\": {\n        \"default\": \"Alt+Down\",\n        \"mac\": \"Ctrl+Shift+Down\"\n      }\n    },\n    \"_execute_action\": {\n      \"suggested_key\": {\n        \"default\": \"Alt+Up\",\n        \"mac\": \"Ctrl+Shift+Up\"\n      }\n    }\n  },\n  \"background\": {\n    \"type\": \"module\",\n    \"service_worker\": \"service/main.js\"\n  },\n  \"content_scripts\": [\n    {\n      \"world\": \"ISOLATED\",\n      \"matches\": [\n        \"*://*.youtube.com/*\"\n      ],\n      \"js\": [\n        \"injected/youtube.js\"\n      ],\n      \"run_at\": \"document_end\",\n      \"all_frames\": true\n    },\n    {\n      \"world\": \"MAIN\",\n      \"matches\": [\n        \"*://*.youtube.com/*\"\n      ],\n      \"js\": [\n        \"injected/youtube_untrusted.js\"\n      ],\n      \"run_at\": \"document_end\",\n      \"all_frames\": true\n    },\n    {\n      \"world\": \"ISOLATED\",\n      \"matches\": [\n        \"*://*.vimeo.com/*\"\n      ],\n      \"js\": [\n        \"injected/vimeo.js\"\n      ],\n      \"run_at\": \"document_start\",\n      \"all_frames\": true\n    },\n    {\n      \"world\": \"MAIN\",\n      \"matches\": [\n        \"*://*.vimeo.com/*\"\n      ],\n      \"js\": [\n        \"injected/vimeo_untrusted.js\"\n      ],\n      \"run_at\": \"document_start\",\n      \"all_frames\": true\n    },\n    {\n      \"world\": \"ISOLATED\",\n      \"matches\": [\n        \"*://*.facebook.com/*\",\n        \"*://*.instagram.com/*\",\n        \"*://*.threads.com/*\"\n      ],\n      \"js\": [\n        \"injected/meta.js\"\n      ],\n      \"run_at\": \"document_end\",\n      \"all_frames\": true\n    },\n    {\n      \"world\": \"ISOLATED\",\n      \"matches\": [\n        \"*://*.ok.ru/*\",\n        \"*://*.m.ok.ru/*\"\n      ],\n      \"js\": [\n        \"injected/ok.js\"\n      ],\n      \"run_at\": \"document_end\",\n      \"all_frames\": true\n    },\n    {\n      \"world\": \"ISOLATED\",\n      \"matches\": [\n        \"*://*.vk.com/*\",\n        \"*://*.vk.ru/*\",\n        \"*://*.vkvideo.ru/*\",\n        \"*://live.vkvideo.ru/*\"\n      ],\n      \"js\": [\n        \"injected/vk.js\"\n      ],\n      \"run_at\": \"document_end\",\n      \"all_frames\": true\n    },\n    {\n      \"world\": \"ISOLATED\",\n      \"matches\": [\n        \"*://*.canva.com/*\"\n      ],\n      \"js\": [\n        \"injected/canva.js\"\n      ],\n      \"run_at\": \"document_end\",\n      \"all_frames\": true\n    },\n    {\n      \"world\": \"ISOLATED\",\n      \"matches\": [\n        \"*://*.iq.com/*\"\n      ],\n      \"js\": [\n        \"injected/iq.js\"\n      ],\n      \"run_at\": \"document_end\",\n      \"all_frames\": true\n    },\n    {\n      \"world\": \"MAIN\",\n      \"matches\": [\n        \"*://*.iq.com/*\"\n      ],\n      \"js\": [\n        \"injected/iq_untrusted.js\"\n      ],\n      \"run_at\": \"document_end\",\n      \"all_frames\": true\n    },\n    {\n      \"world\": \"ISOLATED\",\n      \"matches\": [\n        \"*://*.twitcasting.tv/*\"\n      ],\n      \"js\": [\n        \"injected/twitcasting.js\"\n      ],\n      \"run_at\": \"document_end\",\n      \"all_frames\": true\n    },\n    {\n      \"world\": \"ISOLATED\",\n      \"matches\": [\n        \"*://*.bilibili.tv/*\",\n        \"*://*.bilibili.com/*\"\n      ],\n      \"js\": [\n        \"injected/bilibili.js\"\n      ],\n      \"run_at\": \"document_end\",\n      \"all_frames\": true\n    },\n    {\n      \"world\": \"MAIN\",\n      \"matches\": [\n        \"*://*.bilibili.tv/*\",\n        \"*://*.bilibili.com/*\"\n      ],\n      \"js\": [\n        \"injected/bilibili_untrusted.js\"\n      ],\n      \"run_at\": \"document_end\",\n      \"all_frames\": true\n    },\n    {\n      \"world\": \"MAIN\",\n      \"matches\": [\n        \"*://*.taiav.com/*\"\n      ],\n      \"js\": [\n        \"injected/taiav.js\"\n      ],\n      \"run_at\": \"document_end\",\n      \"all_frames\": true\n    },\n    {\n      \"world\": \"ISOLATED\",\n      \"matches\": [\n        \"*://*.osmosis.org/*\"\n      ],\n      \"js\": [\n        \"injected/osmosis.js\"\n      ],\n      \"run_at\": \"document_end\",\n      \"all_frames\": true\n    },\n    {\n      \"world\": \"ISOLATED\",\n      \"matches\": [\n        \"*://*.kick.com/*\"\n      ],\n      \"js\": [\n        \"injected/kick.js\"\n      ],\n      \"run_at\": \"document_end\",\n      \"all_frames\": true\n    },\n    {\n      \"world\": \"ISOLATED\",\n      \"matches\": [\n        \"*://*.chaturbate.com/*\",\n        \"*://*.chaturbate.eu/*\",\n        \"*://*.chaturbate.global/*\"\n      ],\n      \"js\": [\n        \"injected/chaturbate.js\"\n      ],\n      \"run_at\": \"document_end\",\n      \"all_frames\": true\n    },\n    {\n      \"world\": \"ISOLATED\",\n      \"matches\": [\n        \"*://*.91porna.com/*\",\n        \"*://*.9n6gyt.umydsfs.cc/*\"\n      ],\n      \"js\": [\n        \"injected/xgplayer_crypto.js\"\n      ],\n      \"run_at\": \"document_start\",\n      \"all_frames\": true\n    },\n    {\n      \"world\": \"MAIN\",\n      \"matches\": [\n        \"*://*.91porna.com/*\",\n        \"*://*.9n6gyt.umydsfs.cc/*\"\n      ],\n      \"js\": [\n        \"injected/xgplayer_crypto_untrusted.js\"\n      ],\n      \"run_at\": \"document_start\",\n      \"all_frames\": true\n    },\n    {\n      \"world\": \"ISOLATED\",\n      \"matches\": [\n        \"*://*.javrank.com/*\"\n      ],\n      \"js\": [\n        \"injected/javrank.js\"\n      ],\n      \"run_at\": \"document_start\",\n      \"all_frames\": true\n    },\n    {\n      \"world\": \"MAIN\",\n      \"matches\": [\n        \"*://*.javrank.com/*\"\n      ],\n      \"js\": [\n        \"injected/javrank_untrusted.js\"\n      ],\n      \"run_at\": \"document_start\",\n      \"all_frames\": true\n    },\n    {\n      \"world\": \"ISOLATED\",\n      \"matches\": [\n        \"*://*.sociofyme.com/*\"\n      ],\n      \"js\": [\n        \"injected/sociofyme.js\"\n      ],\n      \"run_at\": \"document_end\",\n      \"all_frames\": true\n    },\n    {\n      \"world\": \"MAIN\",\n      \"matches\": [\n        \"*://*.sociofyme.com/*\"\n      ],\n      \"js\": [\n        \"injected/sociofyme_untrusted.js\"\n      ],\n      \"run_at\": \"document_end\",\n      \"all_frames\": true\n    },\n    {\n      \"world\": \"ISOLATED\",\n      \"matches\": [\n        \"*://supjav.com/*\"\n      ],\n      \"js\": [\n        \"injected/supjav.js\"\n      ],\n      \"run_at\": \"document_end\",\n      \"all_frames\": true\n    },\n    {\n      \"world\": \"ISOLATED\",\n      \"js\": [\n        \"injected/activate.js\"\n      ],\n      \"run_at\": \"document_start\",\n      \"matches\": [\n        \"https://downloadhelper.net/activate*\",\n        \"https://app.downloadhelper.net/activate*\",\n        \"https://v10.downloadhelper.net/activate*\"\n      ]\n    }\n  ],\n  \"key\": \"MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAqm/Cdcx4ikjVJbadUGpwrgJXdkc6Is8smuMiuAQbzgOg0cETVxuAY55UxgCxsh3lu4Os0RFK11bMBhu79Jbwv8tyml6mFGLLncLU2dFPZwnZWnIt5U+KC+uOvjryOacIPLxS/PeF2sXScNd0QJg/wTyl5WIizFtbcM3ZmFDFsj39FuUoH/OhO1Ux1/4Xn6dbSRb5F6qgkS2CU9ptTPQz0NJNaEmbL7vnWQkl2C8N4SjlDpRf/lC5r72Ow16hmbNmCGRhbxjPF0Dm+EO2uyF6dBw4n9V8BjBXQ7AdL5J3k4dXJk/oIOD2GQJsGyHK6TobNPPjy6W7bpPBtSfesIXS+wIDAQAB\",\n  \"side_panel\": {\n    \"default_title\": \"Video Download Helper\",\n    \"default_path\": \"/content/sidebar.html\",\n    \"default_icon\": {\n      \"128\": \"bitmaps/logo-128-color.png\"\n    }\n  },\n  \"version\": \"10.7.27.2\"\n}",
+      "review": null,
+      "addresses": [],
+      "coverage": {
+        "scripts": 36,
+        "parsed": 36,
+        "textOnly": [],
+        "addressLists": [
+          "injected/supjav.js"
+        ],
+        "skipped": [],
+        "libraryDataFrom": "2026-12-22"
+      }
+    }
+  ]
+}

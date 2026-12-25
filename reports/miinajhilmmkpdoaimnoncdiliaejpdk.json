@@ -1,0 +1,2953 @@
+{
+  "$schema": "https://fossick.middler.io/schema/results-1.json",
+  "schema": "fossick.results/1",
+  "tool": "Fossick 0.2.0",
+  "exported": "2026-12-23T04:24:03.130Z",
+  "count": 1,
+  "results": [
+    {
+      "schema": "fossick.report/1",
+      "tool": "Fossick 0.2.0",
+      "analysedAt": "2026-12-23T04:23:44.789Z",
+      "identity": {
+        "id": "miinajhilmmkpdoaimnoncdiliaejpdk",
+        "name": "Nexthink",
+        "version": "26.10.4",
+        "description": "Extends Nexthink Infinity to add experience optimization for SaaS and other web applications",
+        "author": "",
+        "homepage": null,
+        "manifestVersion": 3,
+        "browser": "chromium",
+        "icon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAACACAYAAADDPmHLAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAPqSURBVHgB7d1NSFRRGMbx10wRR3LaOEEolFSLUmlTUNLSoA9IcBPUXnNZUdSmXQm1TF1npCtrYwtdBGIGbcKPFhmSaEJOCxtzRJSw+95pwjbpnHNHz5nn+cEw04cyeP5zP947g0Xxpr4NIVh7hKAxAHAMABwDAMcAwDEAcAwAHAMAxwDAMQBwDAAcAwDHAMAxAHAMABwDAMcAwDEAcAwAHAMAxwDAMQBwDAAcAwDHAMDtlQJVGSuRfRUl4eOaRCxzfyD236+Z/ZbO3C+kZW5hRRB4G4AucHWwoHW1cak7HA/+XBo+rqwozdxiJWJrYnoxiGElvB8ZT8rb8e9SaIp8+GxgdaJcGhuqwoWuSVSEC519Ve+kVHpdRsaSMjD6VXqHZqQQOBfA5sWuq90f3qJ4NUdNdxMvhr5I7+BM+NhXzgRQGeyvhzvP78or24Yu/qOeSW+3CM6cBeg+3LfFV/qcO2+dlrFnl7x8/jwNjIguvm7BWpuPik8YQIR0N/aw9aTcuX5cfMEA8uDutRPeRMAA8kQj8GF3wADySCPQmYXLGEAe6THB05unxGUFdS1AJ3U6z9dz89TyWmamn8zM9LNzfv0/+m9Zm68TVFeV/xk+RTdp1O+nxwMdPR/FRd4HcK/7Q7jQE9M/jCZyf79m/N+/14VrbT4ijfVV1jG0XTkm3f1TYXyuKS6rbXkgDtALOG0GB00t94fl89zPyH+4ycVVeT06H96WltfD8bSpstJiWV3/5eTFJB4DbCEc9T6flHM3Bq1m/roVcPGaBgPYJr0kfPn2G+MI9IDwatMhcQ0DyIEufvvj92Lq4pmD4hoGkCN9Y0jXyykxoQeUru0GGICBjuCYwPSg84JjWwEGYCAVnBV09X8SE65NBhmAoe5XhruBhoS4hAEY0q2Avj8wV/pWN5cwAAsD7+bFRE2iXFzBACxMBuNnE2frzaeKUWMAFvSU0ISOvV3BACxNGGwFXDoOYACWdEScK24BCojJQGirzyjuJAZgyeTikEvjYAZgSecBPmMAlmYXliVXLn2CiAFYWuIWAJuL7/PLBQMAxwDAMQBwDAAcAwDHAMAxAHAMABwDAMcAwDEAcAwAHAMAxwDAMQBwDAAcAwDHAMAxAHAMABwDAMcAwDEAcAwAHAMAxwDAMQBwDAAcAwDHAMAxAHAMABwDAMcAwDEAcAwAHAMAxwDAMQBwDAAcAwDnzG8PT6XXpP2J+W/l3C2+Pu+sonhT34YQLO4CwDEAcAwAHAMAxwDAMQBwDAAcAwDHAMAxAHAMABwDAMcAwDEAcAwAHAMAxwDAMQBwDAAcAwDHAMAxAHAMABwDAMcAwP0GozD5KNTmYBkAAAAASUVORK5CYII="
+      },
+      "level": "very high",
+      "access": {
+        "score": 83,
+        "level": "very high",
+        "raw": 177,
+        "parts": [
+          {
+            "category": "sites",
+            "severity": "critical",
+            "points": 45,
+            "share": 21
+          },
+          {
+            "category": "permissions",
+            "severity": "high",
+            "points": 70,
+            "share": 33
+          },
+          {
+            "category": "combinations",
+            "severity": "high",
+            "points": 60,
+            "share": 28
+          },
+          {
+            "category": "surface",
+            "severity": "low",
+            "points": 2,
+            "share": 1
+          }
+        ]
+      },
+      "code": {
+        "score": 26,
+        "level": "moderate",
+        "raw": 30,
+        "parts": [
+          {
+            "category": "behaviour",
+            "severity": "medium",
+            "points": 22,
+            "share": 19
+          },
+          {
+            "category": "network",
+            "severity": "low",
+            "points": 4,
+            "share": 3
+          },
+          {
+            "category": "remote-code",
+            "severity": "low",
+            "points": 2,
+            "share": 2
+          },
+          {
+            "category": "obfuscation",
+            "severity": "low",
+            "points": 2,
+            "share": 2
+          }
+        ]
+      },
+      "decision": null,
+      "signature": {
+        "status": "store",
+        "signedBy": "Chrome Web Store",
+        "summary": "Signatures verified. Published through Chrome Web Store and unchanged since."
+      },
+      "source": {
+        "name": "miinajhilmmkpdoaimnoncdiliaejpdk.crx",
+        "kind": "crx",
+        "size": 16464406,
+        "sha256": "095a943432039c632d54720802ced6eea180e0692315fd0b92579e9d0f04e612"
+      },
+      "listing": {
+        "store": "chrome",
+        "url": "https://chromewebstore.google.com/detail/miinajhilmmkpdoaimnoncdiliaejpdk",
+        "name": "Nexthink",
+        "publisher": null,
+        "users": "8,000,000",
+        "rating": "3.9",
+        "updated": null
+      },
+      "capabilities": [
+        "Read and change the pages you visit, on every site",
+        "Exchange messages with a program installed on the computer, outside the browser sandbox",
+        "Start, watch and change downloads",
+        "Request OAuth tokens for the signed-in account",
+        "Run code inside pages on the sites it can reach",
+        "See the address and title of every open tab",
+        "See every page visit as it happens",
+        "Watch network requests for the sites it can reach"
+      ],
+      "findings": [
+        {
+          "id": "sites-all",
+          "axis": "access",
+          "category": "sites",
+          "severity": "critical",
+          "points": 45,
+          "title": "Can reach every site you visit",
+          "detail": "This is standing access. The extension can read and change pages, and send requests with your sign-in cookies, on any matching site without asking again. A hijacked update would inherit it.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 32,
+              "column": 8,
+              "offset": 974,
+              "length": 10,
+              "excerpt": "\"<all_urls>\""
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:nativeMessaging",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "high",
+          "points": 20,
+          "title": "Can exchange messages with a program installed on the computer",
+          "detail": "Exchange messages with a program installed on the computer, outside the browser sandbox.",
+          "api": "nativeMessaging",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 37,
+              "column": 10,
+              "offset": 1056,
+              "length": 17,
+              "excerpt": "\"nativeMessaging\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "combo-webrequest",
+          "axis": "access",
+          "category": "combinations",
+          "severity": "high",
+          "points": 20,
+          "title": "Can watch web traffic on every site",
+          "detail": "webRequest plus every site exposes the addresses, headers and submitted form data of nearly all browsing.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 42,
+              "column": 10,
+              "offset": 1169,
+              "length": 12,
+              "excerpt": "\"webRequest\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "combo-scripting",
+          "axis": "access",
+          "category": "combinations",
+          "severity": "high",
+          "points": 20,
+          "title": "Can run code in any page on demand",
+          "detail": "The extension can inject scripts into any open page at any time, not only the scripts listed in its manifest.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 38,
+              "column": 10,
+              "offset": 1084,
+              "length": 11,
+              "excerpt": "\"scripting\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "combo-native",
+          "axis": "access",
+          "category": "combinations",
+          "severity": "high",
+          "points": 20,
+          "title": "Links web pages to a program on the computer",
+          "detail": "Reaching every site and a local program gives web content a path out of the browser sandbox. Review the native program as well.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 37,
+              "column": 10,
+              "offset": 1056,
+              "length": 17,
+              "excerpt": "\"nativeMessaging\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:downloads",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can start, watch and change downloads",
+          "detail": "Start, watch and change downloads.",
+          "api": "downloads",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 35,
+              "column": 10,
+              "offset": 1017,
+              "length": 11,
+              "excerpt": "\"downloads\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:identity",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can request OAuth tokens for the signed-in account",
+          "detail": "Request OAuth tokens for the signed-in account.",
+          "api": "identity",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 44,
+              "column": 10,
+              "offset": 1217,
+              "length": 10,
+              "excerpt": "\"identity\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:scripting",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can run code inside pages on the sites it can reach",
+          "detail": "Run code inside pages on the sites it can reach.",
+          "api": "scripting",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 38,
+              "column": 10,
+              "offset": 1084,
+              "length": 11,
+              "excerpt": "\"scripting\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:tabs",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can see the address and title of every open tab",
+          "detail": "See the address and title of every open tab.",
+          "api": "tabs",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 40,
+              "column": 10,
+              "offset": 1126,
+              "length": 6,
+              "excerpt": "\"tabs\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:webNavigation",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can see every page visit as it happens",
+          "detail": "See every page visit as it happens.",
+          "api": "webNavigation",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 41,
+              "column": 10,
+              "offset": 1143,
+              "length": 15,
+              "excerpt": "\"webNavigation\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:webRequest",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can watch network requests",
+          "detail": "Watch network requests for the sites it can reach.",
+          "api": "webRequest",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 42,
+              "column": 10,
+              "offset": 1169,
+              "length": 12,
+              "excerpt": "\"webRequest\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "native-message",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "medium",
+          "points": 8,
+          "title": "Talks to a program on the computer",
+          "detail": "Find out which program this is and review it as well. Fossick can only see the extension's side.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "background.js",
+              "line": 90,
+              "column": 91173,
+              "offset": 7913222,
+              "length": 45,
+              "excerpt": "…onnect(){void 0===this.port&&(this.port=es().runtime.connectNative(this.nativeHostId),this.port.onMessage.addListener(t=>this.messageHandler(t)),this.port.onDisconnect.addListener(…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "clipboard-read",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "medium",
+          "points": 8,
+          "title": "Reads the clipboard",
+          "detail": "Copied text often includes passwords and tokens.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "content/adopt-ii.js",
+              "line": 9,
+              "column": 923033,
+              "offset": 1452313,
+              "length": 53,
+              "excerpt": "…riginalEvent),_()&&navigator.clipboard?(navigator.clipboard.read({unsanitized:[\"text/html\"]}).then((n=a().m(function e(t){var n,i,l,s,c,u,d;return a().w(function(e){for(;;)switch(e…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:idle",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "low",
+          "points": 2,
+          "title": "Can see when the computer is idle or locked",
+          "detail": "See when the computer is idle or locked.",
+          "api": "idle",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 36,
+              "column": 10,
+              "offset": 1039,
+              "length": 6,
+              "excerpt": "\"idle\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "exposed-files",
+          "axis": "access",
+          "category": "surface",
+          "severity": "low",
+          "points": 2,
+          "title": "Any website can load some of its files",
+          "detail": "Pages can open assets/* and content/assets/fonts/*. That reveals the extension is installed, and framing an exposed page can trick users into clicking in it.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 67,
+              "column": 5,
+              "offset": 1917,
+              "length": 26,
+              "excerpt": "\"web_accessible_resources\": ["
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "eval",
+          "axis": "code",
+          "category": "remote-code",
+          "severity": "low",
+          "points": 2,
+          "title": "Runs text as code",
+          "detail": "eval or the Function constructor turns a string into running code. If that string can come from a server or a page, so can the behaviour. This extension's policy blocks it on its own pages, so these are probably unused library fallbacks.",
+          "api": null,
+          "attack": null,
+          "count": 10,
+          "evidence": [
+            {
+              "path": "background.js",
+              "line": 4,
+              "column": 616603,
+              "offset": 5923649,
+              "length": 91,
+              "excerpt": "…ength),d=[],p=0;p<u;p++)d[p]=\"$\"+p;if(s=Function(\"binder\",\"return function (\"+a(d,\",\")+\"){ return binder.apply(this,arguments); }\")(function(){if(this instanceof s){var o=l.apply(t…"
+            },
+            {
+              "path": "background.js",
+              "line": 4,
+              "column": 632494,
+              "offset": 5939540,
+              "length": 33,
+              "excerpt": "…,d=function(){if(!s)return!1;try{return Function(\"return function*() {}\")()}catch(t){}};t.exports=function(t){if(\"function\"!=typeof t)return!1;if(a(u(t)))return!0;if(!s)return\"[obj…"
+            },
+            {
+              "path": "background.js",
+              "line": 4,
+              "column": 896887,
+              "offset": 6203933,
+              "length": 43,
+              "excerpt": "…)()}catch(t){}}()||function(){try{return(0,eval)(\"(function() { return this; })()\")}catch(t){}}(),r=a(n);function a(t,o){return function(i,r){Object.defineProperty(t,i,{configurabl…"
+            },
+            {
+              "path": "background.js",
+              "line": 18,
+              "column": 27607,
+              "offset": 7118679,
+              "length": 43,
+              "excerpt": "…)()}catch(t){}}()||function(){try{return(0,eval)(\"(function() { return this; })()\")}catch(t){}}(),r=a(n);function a(t,o){return function(i,r){Object.defineProperty(t,i,{configurabl…"
+            },
+            {
+              "path": "content/adopt-ii.js",
+              "line": 1,
+              "column": 397873,
+              "offset": 397872,
+              "length": 11,
+              "excerpt": "…bstring(0,2)&&i.options.allowEvents&&(l=Function(l)),r[a]=l}return r}(e.attributes),(c=(l=e.childNodes)&&Array.prototype.map.call(l,i).filter(s))&&c.length?c:null);return i.visitor…"
+            },
+            {
+              "path": "popup/detached-monitored-popup.js",
+              "line": 3,
+              "column": 275168,
+              "offset": 1767610,
+              "length": 43,
+              "excerpt": "…)()}catch(t){}}()||function(){try{return(0,eval)(\"(function() { return this; })()\")}catch(t){}}(),r=n(l);function n(t,o){return function(a,r){Object.defineProperty(t,a,{configurabl…"
+            },
+            {
+              "path": "popup/disconnected-popup.js",
+              "line": 1,
+              "column": 22470,
+              "offset": 22469,
+              "length": 43,
+              "excerpt": "…)()}catch(e){}}()||function(){try{return(0,eval)(\"(function() { return this; })()\")}catch(e){}}(),n=i(o);function i(e,t){return function(r,n){Object.defineProperty(e,r,{configurabl…"
+            },
+            {
+              "path": "popup/eula-popup.js",
+              "line": 1,
+              "column": 22470,
+              "offset": 22469,
+              "length": 43,
+              "excerpt": "…)()}catch(e){}}()||function(){try{return(0,eval)(\"(function() { return this; })()\")}catch(e){}}(),n=i(o);function i(e,t){return function(r,n){Object.defineProperty(e,r,{configurabl…"
+            },
+            {
+              "path": "popup/inactive-popup.js",
+              "line": 1,
+              "column": 1233611,
+              "offset": 1233610,
+              "length": 43,
+              "excerpt": "…)()}catch(e){}}()||function(){try{return(0,eval)(\"(function() { return this; })()\")}catch(e){}}(),a=l(r);function l(e,t){return function(o,a){Object.defineProperty(e,o,{configurabl…"
+            },
+            {
+              "path": "popup/monitored-popup.js",
+              "line": 1,
+              "column": 1233611,
+              "offset": 1233610,
+              "length": 43,
+              "excerpt": "…)()}catch(e){}}()||function(){try{return(0,eval)(\"(function() { return this; })()\")}catch(e){}}(),a=l(r);function l(e,t){return function(o,a){Object.defineProperty(e,o,{configurabl…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "key-listener",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Listens for key presses",
+          "detail": "Most often used for keyboard shortcuts. It matters more in a script that runs on every page.",
+          "api": null,
+          "attack": null,
+          "count": 51,
+          "evidence": [
+            {
+              "path": "background.js",
+              "line": 9,
+              "column": 2867,
+              "offset": 7080219,
+              "length": 45,
+              "excerpt": "…document.addEventListener(\"click\",o,!1),_A.document.addEventListener(\"keypress\",o,!1),[\"EventTarget\",\"Node\"].forEach(o=>{let i=_A[o]?.prototype;i?.hasOwnProperty?.(\"addEventListene…"
+            },
+            {
+              "path": "content/adopt-ii.js",
+              "line": 9,
+              "column": 1777151,
+              "offset": 2306431,
+              "length": 29,
+              "excerpt": "…Time)},t.listenForFocusKeys=function(e){e.addEventListener(\"keyup\",l)},o(r(83224));var n=o(r(76144)),a={focusKeyPressed:!1,keyUpEventTimeout:-1},i=[9,13,27,32,37,38,39,40],l=functi…"
+            },
+            {
+              "path": "content/adopt-ii.js",
+              "line": 9,
+              "column": 2822231,
+              "offset": 3351511,
+              "length": 55,
+              "excerpt": "…ener(\"click\",_,{capture:!0,passive:!1}),n.addEventListener(\"keydown\",M,{capture:!0,passive:!1}),r},L=function(){if(v.active)return n.removeEventListener(\"focusin\",T,!0),n.removeEve…"
+            },
+            {
+              "path": "content/adopt-ii.js",
+              "line": 10,
+              "column": 232466,
+              "offset": 3924332,
+              "length": 38,
+              "excerpt": "…){return\"Escape\"===t.key&&e(!0)};return document.addEventListener(\"keydown\",t),function(){return document.removeEventListener(\"keydown\",t)}})};function pc(){var e,t;return pl(this,…"
+            },
+            {
+              "path": "content/adopt-ii.js",
+              "line": 10,
+              "column": 673891,
+              "offset": 4365757,
+              "length": 39,
+              "excerpt": "…e/i.test(navigator.vendor)&&o(\"button\"),document.addEventListener(\"keydown\",PX),()=>{document.removeEventListener(\"keydown\",PX)}),[]);let n={ref:t,tabIndex:0,role:r,\"aria-hidden\":!…"
+            },
+            {
+              "path": "content/adopt-ii.js",
+              "line": 10,
+              "column": 684349,
+              "offset": 4376215,
+              "length": 51,
+              "excerpt": "…lt(),e.stopPropagation(),o(!1))};return document.addEventListener(\"keydown\",e,{capture:!0}),function(){return document.removeEventListener(\"keydown\",e,{capture:!0})}}},[a.current,i…"
+            },
+            {
+              "path": "content/adopt-ii.js",
+              "line": 10,
+              "column": 699475,
+              "offset": 4391341,
+              "length": 31,
+              "excerpt": "…Listener(\"keydown\",r)};null==(t=_1(e))||t.addEventListener(\"keydown\",r)}),O=PD(e=>{let t=A.current;A.current=!1;let r=x.current;if(x.current=!1,\"click\"===p&&r||t||\"function\"==typeo…"
+            },
+            {
+              "path": "content/adopt-ii.js",
+              "line": 10,
+              "column": 700760,
+              "offset": 4392626,
+              "length": 37,
+              "excerpt": "….__outsidePressBubbles=S;let t=_Q(l);u&&t.addEventListener(\"keydown\",k?T:B,k),y&&t.addEventListener(p,E?M:O,E);let n=[];return g&&(_N(i)&&(n=_Y(i)),_N(l)&&(n=n.concat(_Y(l))),!_N(a…"
+            },
+            {
+              "path": "content/adopt-ii.js",
+              "line": 10,
+              "column": 1477700,
+              "offset": 5169566,
+              "length": 36,
+              "excerpt": "…[n]);(0,bP.useEffect)(function(){return window.addEventListener(\"keydown\",s),null==i||i.addEventListener(\"keydown\",s),function(){window.removeEventListener(\"keydown\",s),null==i||i.…"
+            },
+            {
+              "path": "content/adopt-ii.js",
+              "line": 10,
+              "column": 1477746,
+              "offset": 5169612,
+              "length": 31,
+              "excerpt": "….addEventListener(\"keydown\",s),null==i||i.addEventListener(\"keydown\",s),function(){window.removeEventListener(\"keydown\",s),null==i||i.removeEventListener(\"keydown\",s)}},[s]);var c=…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "request-headers",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Reads or changes request headers",
+          "detail": "Headers can carry sign-in tokens.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "background.js",
+              "line": 90,
+              "column": 2878,
+              "offset": 7824927,
+              "length": 136,
+              "excerpt": "…dRequests.delete(t)}registerListeners(){es().webRequest.onHeadersReceived.addListener(this.onHeadersReceived,{urls:[\"<all_urls>\"],types:[\"xmlhttprequest\"]},[\"responseHeaders\"]),es(…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "text-direction",
+          "axis": "code",
+          "category": "obfuscation",
+          "severity": "low",
+          "points": 2,
+          "title": "Hidden characters change how the code reads",
+          "detail": "Invisible text-direction characters can make code look different on screen from what runs. Text editors and language libraries include them for real reasons, so check where they appear.",
+          "api": null,
+          "attack": null,
+          "count": 2,
+          "evidence": [
+            {
+              "path": "content/adopt-ii.js",
+              "line": 10,
+              "column": 278108,
+              "offset": 3969974,
+              "length": 1,
+              "excerpt": "…ῷĀ;vῼ´拔;櫙artint;樍Āao‌⁕Ācs‑⁒α‚‰‸⁅⁈\\0⁐β•‥‧[U+202A][U+202C]\\0[U+202E]耻½䂽;慓耻¼䂼;慕;慙;慛Ƴ‴\\0‶;慔;慖ʴ‾⁁\\0\\0⁃耻¾䂾;慗;慜5;慘ƶ⁌\\0⁎;慚;慝8;慞l;恄wn;挢cr;쀀𝒻ࢀEabcdefgijlnorstv₂₉₟₥₰₴⃰⃵⃺⃿℃ℒℸ̗ℾ⅒↞Ā;lٍ₇;檌ƀcmpₐₕ₝ute;䇵maĀ;dₜ᳚䎳;檆reve;…"
+            },
+            {
+              "path": "content/guide-recording.js",
+              "line": 22,
+              "column": 157280,
+              "offset": 1047043,
+              "length": 1,
+              "excerpt": "…ῷĀ;vῼ´拔;櫙artint;樍Āao‌⁕Ācs‑⁒α‚‰‸⁅⁈\\0⁐β•‥‧[U+202A][U+202C]\\0[U+202E]耻½䂽;慓耻¼䂼;慕;慙;慛Ƴ‴\\0‶;慔;慖ʴ‾⁁\\0\\0⁃耻¾䂾;慗;慜5;慘ƶ⁌\\0⁎;慚;慝8;慞l;恄wn;挢cr;쀀𝒻ࢀEabcdefgijlnorstv₂₉₟₥₰₴⃰⃵⃺⃿℃ℒℸ̗ℾ⅒↞Ā;lٍ₇;檌ƀcmpₐₕ₝ute;䇵maĀ;dₜ᳚䎳;檆reve;…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "html-sink",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Writes HTML built at run time",
+          "detail": "If page or server content reaches innerHTML unfiltered, it can lead to script injection. Common in ordinary code, so treat this as a pointer for manual review.",
+          "api": null,
+          "attack": null,
+          "count": 140,
+          "evidence": [
+            {
+              "path": "content/adopt-ii.js",
+              "line": 1,
+              "column": 419437,
+              "offset": 419436,
+              "length": 20,
+              "excerpt": "…tml==f.__html||p.__html==e.innerHTML)||(e.innerHTML=p.__html),t.__k=[];else if(f&&(e.innerHTML=\"\"),O(\"template\"==t.type?e.content:e,v(h)?h:[h],t,r,a,\"foreignObject\"==w?\"http://www.…"
+            },
+            {
+              "path": "content/adopt-ii.js",
+              "line": 9,
+              "column": 757422,
+              "offset": 1286702,
+              "length": 23,
+              "excerpt": "…entNode&&\"svg\"===d.parentNode.tagName||(d.outerHTML=d.innerHTML);else{var y=d.attributes;if(y)for(var A=y.length-1;0<=A;A--){var x=y[A],w=x.nodeName.match(o),S=null;\"style\"===x.nod…"
+            },
+            {
+              "path": "content/adopt-ii.js",
+              "line": 9,
+              "column": 756571,
+              "offset": 1285851,
+              "length": 37,
+              "excerpt": "….concat(d.innerHTML,\"</\").concat(i,\">\"),d.insertAdjacentHTML(\"beforebegin\",s),(d=d.previousSibling).parentNode.removeChild(d.nextSibling)),e.opts.htmlAllowComments||d.nodeType!==No…"
+            },
+            {
+              "path": "content/adopt-ii.js",
+              "line": 9,
+              "column": 755597,
+              "offset": 1284877,
+              "length": 35,
+              "excerpt": "…&0<=(s=(i=d).innerHTML).indexOf(\"\\n\")&&(i.innerHTML=s.replace(/\\n/g,\"<br>\")),d.nodeType===Node.ELEMENT_NODE&&(d.getAttribute(\"data-fr-src\")&&0!==d.getAttribute(\"data-fr-src\").index…"
+            },
+            {
+              "path": "content/adopt-ii.js",
+              "line": 9,
+              "column": 756171,
+              "offset": 1285451,
+              "length": 30,
+              "excerpt": "…DY\",\"TFOOT\",\"TR\"].indexOf(d.tagName))&&(d.innerHTML=d.innerHTML.trim()),!e.opts.pasteAllowLocalImages&&d.nodeType===Node.ELEMENT_NODE&&\"IMG\"===d.tagName&&d.getAttribute(\"data-fr-sr…"
+            },
+            {
+              "path": "content/adopt-ii.js",
+              "line": 9,
+              "column": 762877,
+              "offset": 1292157,
+              "length": 105,
+              "excerpt": "…\"fr-highlight-change\"':\"\",a=t.innerHTML,t.innerHTML='<span data-tracking=\"true\" data-track-id=\"'.concat(r,'\" ').concat(o,\">\").concat(a,\"</span>\"),e.track_changes.pushChange(r))}),o…"
+            },
+            {
+              "path": "content/adopt-ii.js",
+              "line": 9,
+              "column": 797014,
+              "offset": 1326294,
+              "length": 45,
+              "excerpt": "…t(o).parentsUntil(e.el).last().get(0))&&o.insertAdjacentHTML(\"beforebegin\",O.MARKERS),o.insertAdjacentHTML(\"beforebegin\",O.INVISIBLE_SPACE),a=a.nextSibling),e.opts.trackChangesEnab…"
+            },
+            {
+              "path": "content/adopt-ii.js",
+              "line": 9,
+              "column": 797060,
+              "offset": 1326340,
+              "length": 53,
+              "excerpt": "…rtAdjacentHTML(\"beforebegin\",O.MARKERS),o.insertAdjacentHTML(\"beforebegin\",O.INVISIBLE_SPACE),a=a.nextSibling),e.opts.trackChangesEnabled&&0===a.textContent.length&&t(a.parentEleme…"
+            },
+            {
+              "path": "content/adopt-ii.js",
+              "line": 9,
+              "column": 833933,
+              "offset": 1363213,
+              "length": 29,
+              "excerpt": "…\"strong\").each(function(){var e=t(this);e[0].outerHTML=e[0].innerHTML}),E)&&(e.node.isBlock(E)?\"HR\"===E.tagName?s(E.nextSibling,a,i):s(E.firstChild,a,i):s(E,a,i))}m.is(\":empty\")?m.…"
+            },
+            {
+              "path": "content/adopt-ii.js",
+              "line": 9,
+              "column": 837105,
+              "offset": 1366385,
+              "length": 29,
+              "excerpt": "…> \").concat(a(r,n))),p=0;p<u.length;p++)u[p].outerHTML=u[p].innerHTML;while(u.length)e.el.normalize();for(var d=e.el.querySelectorAll(\".fr-marker\"),p=0;p<d.length;p++){var f=t(d[p]…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "network-insecure",
+          "axis": "code",
+          "category": "network",
+          "severity": "low",
+          "points": 2,
+          "title": "Has unencrypted web addresses",
+          "detail": "Anything loaded over http:// can be read or changed in transit. Some may be plain links. Found: bit.ly.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "background.js",
+              "line": 4,
+              "column": 825647,
+              "offset": 6132693,
+              "length": 493,
+              "excerpt": "http://bit.ly/redux-logger-options"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "network-analytics",
+          "axis": "code",
+          "category": "network",
+          "severity": "low",
+          "points": 2,
+          "title": "Includes analytics or error reporting",
+          "detail": "Usage data is likely sent to a third party. Found: docs.datadoghq.com, docs.sentry.io and o783994.ingest.us.sentry.io.",
+          "api": null,
+          "attack": null,
+          "count": 3,
+          "evidence": [
+            {
+              "path": "background.js",
+              "line": 1,
+              "column": 5290902,
+              "offset": 5290901,
+              "length": 28,
+              "excerpt": "https://docs.datadoghq.com/"
+            },
+            {
+              "path": "background.js",
+              "line": 18,
+              "column": 9303,
+              "offset": 7100375,
+              "length": 147,
+              "excerpt": "https://docs.sentry.io/platforms/javascript/best-practices/browser-extensions/"
+            },
+            {
+              "path": "background.js",
+              "line": 90,
+              "column": 121729,
+              "offset": 7943778,
+              "length": 78,
+              "excerpt": "https://o783994.ingest.us.sentry.io/5798986"
+            }
+          ],
+          "links": []
+        }
+      ],
+      "permissions": [
+        {
+          "name": "nativeMessaging",
+          "severity": "high",
+          "summary": "Exchange messages with a program installed on the computer, outside the browser sandbox.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "downloads",
+          "severity": "medium",
+          "summary": "Start, watch and change downloads.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "identity",
+          "severity": "medium",
+          "summary": "Request OAuth tokens for the signed-in account.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "scripting",
+          "severity": "medium",
+          "summary": "Run code inside pages on the sites it can reach.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "tabs",
+          "severity": "medium",
+          "summary": "See the address and title of every open tab.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        },
+        {
+          "name": "webNavigation",
+          "severity": "medium",
+          "summary": "See every page visit as it happens.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "webRequest",
+          "severity": "medium",
+          "summary": "Watch network requests for the sites it can reach.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "idle",
+          "severity": "low",
+          "summary": "See when the computer is idle or locked.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "contextMenus",
+          "severity": "info",
+          "summary": "Add items to the right-click menu.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "storage",
+          "severity": "info",
+          "summary": "Save its own settings.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        },
+        {
+          "name": "unlimitedStorage",
+          "severity": "info",
+          "summary": "Save more of its own data than the usual limit.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        }
+      ],
+      "hosts": [
+        {
+          "pattern": "<all_urls>",
+          "scope": "all",
+          "host": "every site",
+          "sensitive": null,
+          "from": "host permission"
+        },
+        {
+          "pattern": "https://nexthink.cloud/share/adopt/*",
+          "scope": "site",
+          "host": "nexthink.cloud",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "https://*.nexthink.cloud/share/adopt/*",
+          "scope": "site",
+          "host": "*.nexthink.cloud",
+          "sensitive": null,
+          "from": "content script"
+        }
+      ],
+      "contentScripts": [
+        {
+          "matches": [
+            "https://nexthink.cloud/share/adopt/*",
+            "https://*.nexthink.cloud/share/adopt/*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "content/sharelinks-probe.js"
+          ],
+          "css": [],
+          "runAt": "document_start",
+          "allFrames": false,
+          "world": "ISOLATED",
+          "scope": "site"
+        }
+      ],
+      "csp": [
+        {
+          "scope": "extension pages",
+          "declared": true,
+          "raw": "default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; connect-src https://*.nexthink.cloud https://*.nexthink.cloud:* https://*.nexthink.com https://*.nexthink.com:* https://*.nexthink.io https://*.nexthink.io:* wss://*.nexthink.cloud wss://*.nexthink.com wss://*.nexthink.io;",
+          "directives": [
+            {
+              "name": "default-src",
+              "values": [
+                "'none'"
+              ]
+            },
+            {
+              "name": "script-src",
+              "values": [
+                "'self'"
+              ]
+            },
+            {
+              "name": "style-src",
+              "values": [
+                "'self'",
+                "'unsafe-inline'"
+              ]
+            },
+            {
+              "name": "connect-src",
+              "values": [
+                "https://*.nexthink.cloud",
+                "https://*.nexthink.cloud:*",
+                "https://*.nexthink.com",
+                "https://*.nexthink.com:*",
+                "https://*.nexthink.io",
+                "https://*.nexthink.io:*",
+                "wss://*.nexthink.cloud",
+                "wss://*.nexthink.com",
+                "wss://*.nexthink.io"
+              ]
+            }
+          ]
+        }
+      ],
+      "endpoints": [
+        {
+          "host": "bit.ly",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "insecure"
+          ],
+          "urls": [
+            "http://bit.ly/redux-logger-options",
+            "https://bit.ly/3cXEKWf"
+          ],
+          "files": [
+            "background.js",
+            "content/adopt-ii.js"
+          ]
+        },
+        {
+          "host": "cors-anywhere.froala.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://cors-anywhere.froala.com/"
+          ],
+          "files": [
+            "content/adopt-ii.js"
+          ]
+        },
+        {
+          "host": "d20xtzwzcl0ceb.cloudfront.net",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://d20xtzwzcl0ceb.cloudfront.net/"
+          ],
+          "files": [
+            "background.js"
+          ]
+        },
+        {
+          "host": "d3uc069fcn7uxw.cloudfront.net",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://d3uc069fcn7uxw.cloudfront.net/"
+          ],
+          "files": [
+            "background.js"
+          ]
+        },
+        {
+          "host": "docs.datadoghq.com",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "analytics"
+          ],
+          "urls": [
+            "https://docs.datadoghq.com/"
+          ],
+          "files": [
+            "background.js"
+          ]
+        },
+        {
+          "host": "docs.sentry.io",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "analytics"
+          ],
+          "urls": [
+            "https://docs.sentry.io/platforms/javascript/best-practices/browser-extensions/"
+          ],
+          "files": [
+            "background.js"
+          ]
+        },
+        {
+          "host": "facebook.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://facebook.com/"
+          ],
+          "files": [
+            "content/adopt-ii.js"
+          ]
+        },
+        {
+          "host": "fonts.googleapis.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://fonts.googleapis.com/css2?family=Inter:wght@400",
+            "https://fonts.googleapis.com/icon?family=Material+Icons"
+          ],
+          "files": [
+            "content/adopt-ii.js"
+          ]
+        },
+        {
+          "host": "formatjs.io",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://formatjs.io/docs/react-intl/api",
+            "https://formatjs.io/docs/react-intl",
+            "https://formatjs.io/docs/getting-started/message-distribution"
+          ],
+          "files": [
+            "content/adopt-ii.js"
+          ]
+        },
+        {
+          "host": "froala.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://froala.com/wysiwyg-editor/terms/",
+            "https://froala.com/wysiwyg-editor",
+            "https://froala.com/"
+          ],
+          "files": [
+            "content/adopt-ii.js"
+          ]
+        },
+        {
+          "host": "github.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://github.com/uuidjs/uuid",
+            "https://github.com/awslabs/aws-crt-nodejs",
+            "https://github.com/awslabs/aws-crt-nodejs.git",
+            "https://github.com/styled-components/styled-components/blob/master/packages/styled-components/src/utils/errors.md",
+            "https://github.com/zloirock/core-js/blob/v3.50.0/LICENSE"
+          ],
+          "files": [
+            "background.js",
+            "content/adopt-ii.js",
+            "content/ai-compliance.js"
+          ]
+        },
+        {
+          "host": "google.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://google.com/"
+          ],
+          "files": [
+            "content/adopt-ii.js"
+          ]
+        },
+        {
+          "host": "i.froala.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://i.froala.com/upload"
+          ],
+          "files": [
+            "content/adopt-ii.js"
+          ]
+        },
+        {
+          "host": "mail.google.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://mail.google.com/mail"
+          ],
+          "files": [
+            "content/adopt-ii.js"
+          ]
+        },
+        {
+          "host": "marked.js.org",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://marked.js.org/"
+          ],
+          "files": [
+            "content/adopt-ii.js"
+          ]
+        },
+        {
+          "host": "o783994.ingest.us.sentry.io",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "analytics"
+          ],
+          "urls": [
+            "https://o783994.ingest.us.sentry.io/5798986",
+            "https://o783994.ingest.us.sentry.io/4507374135803904"
+          ],
+          "files": [
+            "background.js",
+            "content/adopt-ii.js"
+          ]
+        },
+        {
+          "host": "play.vidyard.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://play.vidyard.com/$1"
+          ],
+          "files": [
+            "content/adopt-ii.js"
+          ]
+        },
+        {
+          "host": "player.vimeo.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://player.vimeo.com/video/"
+          ],
+          "files": [
+            "content/adopt-ii.js"
+          ]
+        },
+        {
+          "host": "rutube.ru",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://rutube.ru/play/embed/$1"
+          ],
+          "files": [
+            "content/adopt-ii.js"
+          ]
+        },
+        {
+          "host": "useast2-main-login.us.dev.nexthink.cloud",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://useast2-main-login.us.dev.nexthink.cloud/"
+          ],
+          "files": [
+            "background.js"
+          ]
+        },
+        {
+          "host": "vimeo.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://vimeo.com/"
+          ],
+          "files": [
+            "content/adopt-ii.js"
+          ]
+        },
+        {
+          "host": "www.dailymotion.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.dailymotion.com/embed/video/$1"
+          ],
+          "files": [
+            "content/adopt-ii.js"
+          ]
+        },
+        {
+          "host": "www.datad0g-browser-agent.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.datad0g-browser-agent.com/"
+          ],
+          "files": [
+            "background.js"
+          ]
+        },
+        {
+          "host": "www.datadoghq-browser-agent.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.datadoghq-browser-agent.com/"
+          ],
+          "files": [
+            "background.js"
+          ]
+        },
+        {
+          "host": "www.froala.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.froala.com/wysiwyg-editor"
+          ],
+          "files": [
+            "content/adopt-ii.js"
+          ]
+        },
+        {
+          "host": "www.youtube.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.youtube.com/embed/$1?$2"
+          ],
+          "files": [
+            "content/adopt-ii.js"
+          ]
+        },
+        {
+          "host": "www.example.com",
+          "called": true,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "http://www.example.com/"
+          ],
+          "files": [
+            "background.js"
+          ]
+        },
+        {
+          "host": "fb.me",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "http://fb.me/use-check-prop-types",
+            "https://fb.me/react-async-component-lifecycle-hooks"
+          ],
+          "files": [
+            "content/adopt-ii.js",
+            "content/guide-recording.js",
+            "popup/detached-monitored-popup.js"
+          ]
+        },
+        {
+          "host": "json-schema.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "http://json-schema.org/draft-04/schema",
+            "http://json-schema.org/draft-07/schema",
+            "https://json-schema.org/draft/2020-12/schema"
+          ],
+          "files": [
+            "background.js",
+            "popup/detached-monitored-popup.js"
+          ]
+        },
+        {
+          "host": "reactjs.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "https://reactjs.org/docs/error-decoder.html?invariant=",
+            "https://reactjs.org/link/react-polyfills"
+          ],
+          "files": [
+            "content/adopt-ii.js"
+          ]
+        },
+        {
+          "host": "redux.js.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "https://redux.js.org/Errors?code="
+          ],
+          "files": [
+            "background.js",
+            "content/adopt-ii.js"
+          ]
+        },
+        {
+          "host": "www.w3.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "http://www.w3.org/2000/svg",
+            "http://www.w3.org/1999/xlink",
+            "http://www.w3.org/1999/xhtml",
+            "http://www.w3.org/1998/Math/MathML",
+            "http://www.w3.org/XML/1998/namespace"
+          ],
+          "files": [
+            "assets/fonts/flag-border.svg",
+            "assets/fonts/flag.svg",
+            "assets/images/logo-question.svg"
+          ]
+        }
+      ],
+      "libraries": [
+        {
+          "name": "froala",
+          "version": "5.0.1",
+          "path": "content/adopt-ii.js",
+          "detectedBy": "file content",
+          "vulnerabilities": []
+        },
+        {
+          "name": "react-dom",
+          "version": "17.0.1",
+          "path": "content/adopt-ii.js",
+          "detectedBy": "file content",
+          "vulnerabilities": []
+        }
+      ],
+      "files": [
+        {
+          "path": "_metadata/verified_contents.json",
+          "size": 43001,
+          "sha256": "260a17829b427efbea84212ad4e1691c662cea42e0db68a05063196fb75d4df9"
+        },
+        {
+          "path": "assets/css/accessibility.min.css",
+          "size": 145,
+          "sha256": "b040be47fe629a9ed3dceaf191d562ba735dbf3f9dda1dcd7c2c2a9ea166a319"
+        },
+        {
+          "path": "assets/css/ai-compliance.css",
+          "size": 9053,
+          "sha256": "5ff489490e78b75b187c0f0e219fe397234d79c63e7f9899c9c3cc426ec2ce2d"
+        },
+        {
+          "path": "assets/css/animation.css",
+          "size": 503,
+          "sha256": "33969fafe757161400bee267fd155eac2572cb6f043efc569c6d578e7c95d355"
+        },
+        {
+          "path": "assets/css/element-selector-iframe.css",
+          "size": 50,
+          "sha256": "d5fc084845a1fc2fc071cad009a7ab35747222221f336ecac0973ddc21e4e29f"
+        },
+        {
+          "path": "assets/css/element-selector.css",
+          "size": 3875,
+          "sha256": "a5831bfd195374e42fc449d198ee7add2e4a06eb288bd0921bf210359bd1b4d1"
+        },
+        {
+          "path": "assets/css/engage.css",
+          "size": 9046,
+          "sha256": "279a23310d8ee54e447ccde5d88c01240e345123628492cc6438293e5a666ddd"
+        },
+        {
+          "path": "assets/css/frame-reset.css",
+          "size": 4478,
+          "sha256": "78c1ce7652a197a8e9d22e99e89d2400f5b5215c5bfdf7f17fab8302ffbb10c8"
+        },
+        {
+          "path": "assets/css/guide-recording.css",
+          "size": 9055,
+          "sha256": "0570011642b8076fee2a80fea1f843e7fefcd531d5ff75690334310e31f58dab"
+        },
+        {
+          "path": "assets/css/help-ui-themes.css",
+          "size": 25520,
+          "sha256": "92ecb1fbda273113ce97b4d40a8fd27d83cce4feaee37ca9afa63ac55992dce6"
+        },
+        {
+          "path": "assets/css/help-ui/button.css",
+          "size": 2877,
+          "sha256": "c50e3248953f39c5340c240240e85ded5a28cf804eab1a39319f2ae21be3bb48"
+        },
+        {
+          "path": "assets/css/nexthink-default-old.css",
+          "size": 74377,
+          "sha256": "c2ce2c9036d78289c996c5203c61e1325055705a49b811eebb107268e6ef5449"
+        },
+        {
+          "path": "assets/css/nexthink-default.css",
+          "size": 77021,
+          "sha256": "015d51b167179153ca6dbcd7beb80b125401bc854de37d978319a0f881c41da1"
+        },
+        {
+          "path": "assets/css/reset.min.css",
+          "size": 8661,
+          "sha256": "089a7b903c38e984c1eab67adb64b55d597012529a836473f293ede39d2b006e"
+        },
+        {
+          "path": "assets/css/sharelinks.css",
+          "size": 1874,
+          "sha256": "6c9556614891517c1781138e6c2f4bce3a7693711f1754f50ce6ba80ca8c88f3"
+        },
+        {
+          "path": "assets/css/survey.css",
+          "size": 796,
+          "sha256": "2bc3cad13b6df526d356d11cfd5d85d7bea896872b898810b119d1819a55f8bf"
+        },
+        {
+          "path": "assets/fonts/FiraCode-Bold.woff2",
+          "size": 107788,
+          "sha256": "d778c19803c672d294663e9283c7b752cc125ab266f0ddb8e53b039da92caf67"
+        },
+        {
+          "path": "assets/fonts/FiraCode-Light.woff2",
+          "size": 102924,
+          "sha256": "e3aa3db06cfb19dfc0b0f1f38355add3e8d1ef45d3af39ce95d9ca7d96114e6c"
+        },
+        {
+          "path": "assets/fonts/FiraCode-Medium.woff2",
+          "size": 102384,
+          "sha256": "0e04bafb989ea46e840a581e49557b229662a00021493a5744c595d0882adf28"
+        },
+        {
+          "path": "assets/fonts/FiraCode-Regular.woff2",
+          "size": 103240,
+          "sha256": "a6ce59520b90e15d7062ffef214f94c8add5a4085c0bbb1683602ef227a4d1fe"
+        },
+        {
+          "path": "assets/fonts/FiraCode-SemiBold.woff2",
+          "size": 106992,
+          "sha256": "d16779aa6dfc7c4effe686ece5bdf4b1356a7352167e37fa256f596a9d428f11"
+        },
+        {
+          "path": "assets/fonts/FiraCode-VF.woff2",
+          "size": 113088,
+          "sha256": "408e876a202f15ea6ee307a70a65cf40ceb222c589a0b17e0a3a371db96dd49f"
+        },
+        {
+          "path": "assets/fonts/flag-border.svg",
+          "size": 381,
+          "sha256": "ee025a1774610cef25f9e916064972db63555bf24ad212d6c8dbf71f096165aa"
+        },
+        {
+          "path": "assets/fonts/flag.svg",
+          "size": 361,
+          "sha256": "9de87ca99f51b0149721d52b216539b0d8544ccc42825e1806e27076ce871460"
+        },
+        {
+          "path": "assets/fonts/geist-latin-ext-wght-normal.woff2",
+          "size": 16512,
+          "sha256": "824f485b5d26e2f2da3c2b236132ece1bc8e4e43373452950bb0e40548b4313f"
+        },
+        {
+          "path": "assets/fonts/geist-latin-wght-normal.woff2",
+          "size": 29400,
+          "sha256": "19f9c92546aa300c312235e3125af1b81394d8db9a4bc4a425cd5b641d2d54e1"
+        },
+        {
+          "path": "assets/fonts/geist-mono-latin-ext-wght-normal.woff2",
+          "size": 14784,
+          "sha256": "63e27dba1a5baa700f1e279593c25ea6cfe24d2dff5badd2ecba178a35a49bb9"
+        },
+        {
+          "path": "assets/fonts/geist-mono-latin-wght-normal.woff2",
+          "size": 29896,
+          "sha256": "af61b969e7f999969f6af576e584ee85dca301a008a76be1251d172d56b9904c"
+        },
+        {
+          "path": "assets/fonts/Inter-Black.woff2",
+          "size": 111668,
+          "sha256": "12ed0eed6749099b46c7b2e8198dc30c2d7e0f2a4e5fb1d12f0b6ae2c4f33cc4"
+        },
+        {
+          "path": "assets/fonts/Inter-BlackItalic.woff2",
+          "size": 118420,
+          "sha256": "308e101141e9dee3b6b121614da03969eb8179886975a9eeb5348021b04368fe"
+        },
+        {
+          "path": "assets/fonts/Inter-Bold.woff2",
+          "size": 114840,
+          "sha256": "fa888127b6da015b65569f0351f3b5c391ad928904951f1c20e9f8462a8d95ea"
+        },
+        {
+          "path": "assets/fonts/Inter-BoldItalic.woff2",
+          "size": 121500,
+          "sha256": "4a10532d76c90c4597c0ad4bfc9284600e597d3012dd1ec16c1d44e0ad0058ab"
+        },
+        {
+          "path": "assets/fonts/inter-cyrillic-400-normal.woff2",
+          "size": 7712,
+          "sha256": "f0bb586459ce8f09b238285040f17e3e9e9538b2c5a7aae0775194e33c36c3c3"
+        },
+        {
+          "path": "assets/fonts/inter-cyrillic-500-normal.woff2",
+          "size": 7900,
+          "sha256": "b77a86ec16aadc157f4a99e8898d71cd75ea264753d9bdf13f962f8c3988cbb0"
+        },
+        {
+          "path": "assets/fonts/inter-cyrillic-600-normal.woff2",
+          "size": 7972,
+          "sha256": "6c2a37f82a676bcd441b735e4e2cda4edb8873a059ab9c362a84f0711f257041"
+        },
+        {
+          "path": "assets/fonts/inter-cyrillic-700-normal.woff2",
+          "size": 7904,
+          "sha256": "5917871d3cc970d8ce195101cbf65c1f68ec948022eb6070030342bb7edfb3bb"
+        },
+        {
+          "path": "assets/fonts/inter-cyrillic-ext-400-normal.woff2",
+          "size": 10232,
+          "sha256": "ef572f9187a8be018d9d9c2c6b77c1f6cb2af4199f02fc16c292ea10ab25a2cc"
+        },
+        {
+          "path": "assets/fonts/inter-cyrillic-ext-500-normal.woff2",
+          "size": 10432,
+          "sha256": "1c2db92d3cd9b237ca7c9c07af556d542f28ded1db54cd4382cf776501c5291f"
+        },
+        {
+          "path": "assets/fonts/inter-cyrillic-ext-600-normal.woff2",
+          "size": 10484,
+          "sha256": "509fca9c59564f9a846fa69bc647f9b050fc11abf1c9f6f3da71fb2d5ed425bd"
+        },
+        {
+          "path": "assets/fonts/inter-cyrillic-ext-700-normal.woff2",
+          "size": 10496,
+          "sha256": "a46b99781170971e2c99a87ff7ee9f5cf90a9dfcd18175e1be6300201d030123"
+        },
+        {
+          "path": "assets/fonts/Inter-ExtraBold.woff2",
+          "size": 114856,
+          "sha256": "6f75025856f8db1b2186e9cb89be9de9894932c8b7b20f4df5e65916ff714e34"
+        },
+        {
+          "path": "assets/fonts/Inter-ExtraBoldItalic.woff2",
+          "size": 121516,
+          "sha256": "53bb20ba292e2ac28a0777bf0f56f31b98be432a3cc04359e2eb608c758349c7"
+        },
+        {
+          "path": "assets/fonts/Inter-ExtraLight.woff2",
+          "size": 112728,
+          "sha256": "ba4fc81dbb25871f1bcabc664b1e37703fca0a05f7248a923e7db497c6d211cc"
+        },
+        {
+          "path": "assets/fonts/Inter-ExtraLightItalic.woff2",
+          "size": 119320,
+          "sha256": "38bad3a6a9ad1a7fcd8082e6423ba5e0baea16598f2cf304e527844f697e32b2"
+        },
+        {
+          "path": "assets/fonts/inter-greek-400-normal.woff2",
+          "size": 7776,
+          "sha256": "c15ddd00a9927b56f5c655a41f976f79bd848a20cce91fc14227751872a1cc27"
+        },
+        {
+          "path": "assets/fonts/inter-greek-500-normal.woff2",
+          "size": 7920,
+          "sha256": "cc197d79d33a3615a047baae85f4d1957f6f98b8898313658e160b1d519b1b6f"
+        },
+        {
+          "path": "assets/fonts/inter-greek-600-normal.woff2",
+          "size": 7944,
+          "sha256": "9c5a897f9d9fcfe60d90631d766ae62b4bf1edd76633fa7a4b2f8c87e036789b"
+        },
+        {
+          "path": "assets/fonts/inter-greek-700-normal.woff2",
+          "size": 7920,
+          "sha256": "737c6c91cd60372d30e6540096ada83c89c9b4613cd7472e3366bf2e07ad99f1"
+        },
+        {
+          "path": "assets/fonts/inter-greek-ext-400-normal.woff2",
+          "size": 5264,
+          "sha256": "eadedd9e13c2582430a9fb1519eb86152fdabb483a6f66d90f8d8a52e977a1b7"
+        },
+        {
+          "path": "assets/fonts/inter-greek-ext-500-normal.woff2",
+          "size": 5428,
+          "sha256": "75a9ec9383a3b7a7bf7cfb94f64edf38d9cfdc5f7ffa0cbed2733627a6e4426d"
+        },
+        {
+          "path": "assets/fonts/inter-greek-ext-600-normal.woff2",
+          "size": 5432,
+          "sha256": "399f94d75aa73403e40e2353e8c0cc75c38f7362a6ca263b3b02d9723157ffe5"
+        },
+        {
+          "path": "assets/fonts/inter-greek-ext-700-normal.woff2",
+          "size": 5444,
+          "sha256": "b7b2732ebc981b30a5463ffc850407649dba41e625aee124cc63293da4547629"
+        },
+        {
+          "path": "assets/fonts/Inter-Italic.woff2",
+          "size": 117700,
+          "sha256": "2d078cb3bc8f934740d53b39dd23b0678f2f97477e49ec785dd9d8acd8b96bfc"
+        },
+        {
+          "path": "assets/fonts/inter-latin-400-normal.woff",
+          "size": 30696,
+          "sha256": "e20fa0b4fd2dd26e4d14b3ac3cc922509c3a63fa5e910e90c614544aa042dd45"
+        },
+        {
+          "path": "assets/fonts/inter-latin-400-normal.woff2",
+          "size": 23664,
+          "sha256": "8909904ab6c872eb994093482a88a28eca2cd95912d7b6fecd72103b0dc07edc"
+        },
+        {
+          "path": "assets/fonts/inter-latin-500-normal.woff",
+          "size": 31284,
+          "sha256": "9b42c108da48b5ed55a3072e815ffee2d271562e6c0dd6998910e8f9c09e0a3d"
+        },
+        {
+          "path": "assets/fonts/inter-latin-500-normal.woff2",
+          "size": 24272,
+          "sha256": "f3779f1efccc4bdcdf9c0a02ab95bf6bd092ed09c48c08cedc725889edd1d19f"
+        },
+        {
+          "path": "assets/fonts/inter-latin-600-normal.woff",
+          "size": 31260,
+          "sha256": "6a9cb3a509b4eeaf12b7dda6c4aacac3e85d07f4201bf4dd716e332e692b87bd"
+        },
+        {
+          "path": "assets/fonts/inter-latin-600-normal.woff2",
+          "size": 24452,
+          "sha256": "f9a06e79cd3a2a20951c0f0e28f66dd0e6d3fda73911d640a2125c8fcb78f21a"
+        },
+        {
+          "path": "assets/fonts/inter-latin-700-normal.woff",
+          "size": 31320,
+          "sha256": "7c5ed5655730de337704d3fc94628515cd7e3d8d32368871709bf56ac0397e7a"
+        },
+        {
+          "path": "assets/fonts/inter-latin-700-normal.woff2",
+          "size": 24356,
+          "sha256": "6f56409fd3d64bb85f7d070bce20749db2d66b6d63cec586cc22d1c761be2491"
+        },
+        {
+          "path": "assets/fonts/inter-latin-ext-400-normal.woff",
+          "size": 47560,
+          "sha256": "22ae8360fbad24d2af7c6c9898a346c881774dc87f7cf94bd262c48ad58d7116"
+        },
+        {
+          "path": "assets/fonts/inter-latin-ext-400-normal.woff2",
+          "size": 35000,
+          "sha256": "6744a7f509ebc6ab220a6cd4ea77e898adf014f03d88dcda5d45d8a9feefb4e9"
+        },
+        {
+          "path": "assets/fonts/inter-latin-ext-500-normal.woff",
+          "size": 48492,
+          "sha256": "30d2903ce97f8a89ea0e9c083b42cb8bf97e7bbb5607e7f00352815f19cb0d5b"
+        },
+        {
+          "path": "assets/fonts/inter-latin-ext-500-normal.woff2",
+          "size": 36024,
+          "sha256": "2c6fbc42d315528beb06c1096df45487bf4186c4b78b8111d12c9c951f8acca2"
+        },
+        {
+          "path": "assets/fonts/inter-latin-ext-600-normal.woff",
+          "size": 48668,
+          "sha256": "22ff20a6170674fb9637c2a072227be86303bb6ec52b829b9d7077405f7196a6"
+        },
+        {
+          "path": "assets/fonts/inter-latin-ext-600-normal.woff2",
+          "size": 36260,
+          "sha256": "e4bdf67b0cd15ca9e184509275be95db942195d3cc2b17f6a0452f2adf75d0bf"
+        },
+        {
+          "path": "assets/fonts/inter-latin-ext-700-normal.woff",
+          "size": 48632,
+          "sha256": "1761edba32014180deab3dbbe3f7156c64ef6f34bc76313ba31ce227fc9ff391"
+        },
+        {
+          "path": "assets/fonts/inter-latin-ext-700-normal.woff2",
+          "size": 36244,
+          "sha256": "143f9504f1377012aa3e39c90c4354ef429cb0494b9ac0e1437f1a81e5412236"
+        },
+        {
+          "path": "assets/fonts/Inter-Light.woff2",
+          "size": 112592,
+          "sha256": "e111a1e2ad914ccda9179b95e83fb10234dd52a1932e0b93c480476227983fd9"
+        },
+        {
+          "path": "assets/fonts/Inter-LightItalic.woff2",
+          "size": 119608,
+          "sha256": "050265b27d11860a26c66c054210852661abb5d229c4e0bb3525757a830f3790"
+        },
+        {
+          "path": "assets/fonts/Inter-Medium.woff2",
+          "size": 114348,
+          "sha256": "0ff3e94614e1493eb556314fd247ae6c4a85a7783b4cc86be539940cf83f2a48"
+        },
+        {
+          "path": "assets/fonts/Inter-MediumItalic.woff2",
+          "size": 120784,
+          "sha256": "1b0df503de488a92082a8c5d72ddc4c0229183ceb645ae1c25c2d0d63778517c"
+        },
+        {
+          "path": "assets/fonts/Inter-Regular.woff2",
+          "size": 111268,
+          "sha256": "e06f6b1bc553aaea4e4668023ed0ab0a147129c3107f511bc7d03d361b0ae085"
+        },
+        {
+          "path": "assets/fonts/Inter-SemiBold.woff2",
+          "size": 114812,
+          "sha256": "5cb7103e4e605989afebc03d989c79201e54b21b5183db33981f70db9178a301"
+        },
+        {
+          "path": "assets/fonts/Inter-SemiBoldItalic.woff2",
+          "size": 121416,
+          "sha256": "5e2a2bc3b5b9af0644f005693b10499dab18065d6aedbf46c8b74ccede27daeb"
+        },
+        {
+          "path": "assets/fonts/Inter-Thin.woff2",
+          "size": 109548,
+          "sha256": "70ca998635d9fc627dede8108f04d0989e6e03346183f0ad0917723e790f6973"
+        },
+        {
+          "path": "assets/fonts/Inter-ThinItalic.woff2",
+          "size": 116880,
+          "sha256": "930d666b74e0dc0c26c2821f5643b701f8a41beaf3bb95ce146298104f29169c"
+        },
+        {
+          "path": "assets/fonts/inter-vietnamese-400-normal.woff2",
+          "size": 4972,
+          "sha256": "547ad9fdaeb0ae43487f4b8a02e47c36553c0c0cb73c8aa98f93b7b615f6b55d"
+        },
+        {
+          "path": "assets/fonts/inter-vietnamese-500-normal.woff2",
+          "size": 5112,
+          "sha256": "44e36aa5a8f12130029a29bb0e6695d0262b67446ce321e878b1fb56162b5de6"
+        },
+        {
+          "path": "assets/fonts/inter-vietnamese-600-normal.woff2",
+          "size": 5100,
+          "sha256": "1aeb94ae9db052a4a2fe6f3046f928cff1fdbd7abdf870a9a01c13cae6faeba5"
+        },
+        {
+          "path": "assets/fonts/inter-vietnamese-700-normal.woff2",
+          "size": 5104,
+          "sha256": "5fafa3829a16d9ea5ac3a67c51e54186353122790b604a3e361f96cab188da8b"
+        },
+        {
+          "path": "assets/icons/AddIcon.tsx",
+          "size": 1055,
+          "sha256": "9ae0e80b84511e389e7f58d0195a3d5ee552bd7cc66ebcb69029121851fa13a0"
+        },
+        {
+          "path": "assets/icons/AssetPickerIcon.png",
+          "size": 646,
+          "sha256": "7c09b332dcc7ae779a537541db92cd840215a72bd99a8e1c93774ad120e508c6"
+        },
+        {
+          "path": "assets/icons/CloseIcon.tsx",
+          "size": 857,
+          "sha256": "29ad3d220788a7f1ffe34fda17cf5697462aa2b482ad040d39f9cb5e01556789"
+        },
+        {
+          "path": "assets/icons/GetAiSuggestionsIcon.tsx",
+          "size": 2650,
+          "sha256": "92155ad6958722b9b016f708eb80fc163d2e315a9db34e029715d30f2892081f"
+        },
+        {
+          "path": "assets/icons/SwitchToLeftIcon.tsx",
+          "size": 3707,
+          "sha256": "e0b3460001cbf96a6778d424bb4596e07185940426212d7d92a82122a296e7f3"
+        },
+        {
+          "path": "assets/icons/SwitchToRightIcon.tsx",
+          "size": 3722,
+          "sha256": "ed6cb9dca24e873ebfdd5a0c60012651543c55b4de8fd44bc9b808ebce66b362"
+        },
+        {
+          "path": "assets/images/AssetPickerIcon.png",
+          "size": 646,
+          "sha256": "7c09b332dcc7ae779a537541db92cd840215a72bd99a8e1c93774ad120e508c6"
+        },
+        {
+          "path": "assets/images/help/firotourLogoBlue.png",
+          "size": 1814,
+          "sha256": "1d8f359d69fc2e1cfd14f3fa5bd7649a1a6dd1be00981fdfeb640cb88c92d1eb"
+        },
+        {
+          "path": "assets/images/help/firotourLogoWhite.png",
+          "size": 45686,
+          "sha256": "28eca8e8c535579a1db824d474e64cc577033197b4396b463f4b6bf67a3cfc0d"
+        },
+        {
+          "path": "assets/images/icon-128.png",
+          "size": 1109,
+          "sha256": "d99a37c08fc2fbb5dbad500440be41a296a23e5b2f43e64d018d4504082a1cb7"
+        },
+        {
+          "path": "assets/images/icon-active-16.png",
+          "size": 291,
+          "sha256": "cab48c390bed9c4ce80bf9309da9dc2d044a1f3a9ca3db960eb20de2411e54a4"
+        },
+        {
+          "path": "assets/images/icon-active-24.png",
+          "size": 324,
+          "sha256": "53d8318ce6475a4669c383e6fd020845b0c9b32ccf243d4e12d92dfda45d8117"
+        },
+        {
+          "path": "assets/images/icon-active-32.png",
+          "size": 412,
+          "sha256": "223c57b5dfb10e8cba2e2f8b2fb3bb253725286fbf0156bd8523d0482d7ef1b0"
+        },
+        {
+          "path": "assets/images/icon-active-48.png",
+          "size": 488,
+          "sha256": "5bf06140e27029c28c81344025aa580606cce3aad782b2c7d3d4c45638f24198"
+        },
+        {
+          "path": "assets/images/icon-inactive-16.png",
+          "size": 281,
+          "sha256": "ba7c66333f4c8165c98c5981266cc9b2607fc0ebfdf6faafa36b7ea764f95922"
+        },
+        {
+          "path": "assets/images/icon-inactive-24.png",
+          "size": 322,
+          "sha256": "24ab73207827ec5862ef33a917b40d8f9c8e9516dcdafd7f2349a3475d0b35d3"
+        },
+        {
+          "path": "assets/images/icon-inactive-32.png",
+          "size": 408,
+          "sha256": "d6d69a0d36eb6c3b67d5698f8f32a9d0c07e1cfea633ea3e3bd34efc94976e3b"
+        },
+        {
+          "path": "assets/images/icon-inactive-48.png",
+          "size": 464,
+          "sha256": "d1456453460ae0cf464a9c9f1d780031214424d400b825d866d173901a53e9c5"
+        },
+        {
+          "path": "assets/images/icon-pending-16.png",
+          "size": 653,
+          "sha256": "8f4f7f50536f75924bb960a837d3451e6788b12855a6dc0d86ac4178ac803956"
+        },
+        {
+          "path": "assets/images/icon-pending-24.png",
+          "size": 750,
+          "sha256": "c4ff2efa04fd9a32b219fa37696e0f4cf8e71d22ecc19b7588452ffc6645bd97"
+        },
+        {
+          "path": "assets/images/icon-pending-32.png",
+          "size": 849,
+          "sha256": "3cf973a9fd35131041d5c2ff5b396cac08117e14094007e232109d14ebdf9986"
+        },
+        {
+          "path": "assets/images/icon-pending-48.png",
+          "size": 947,
+          "sha256": "224569e6c3330f801b37d0821403836d4aa0f088810e075763b90535e6d7bdf9"
+        },
+        {
+          "path": "assets/images/logo-question.svg",
+          "size": 541,
+          "sha256": "42cd2c7edbc95faf73b1a51a2fa2893a515680432a7f438700f797b468fa5754"
+        },
+        {
+          "path": "assets/images/nexthink-whiteout.png",
+          "size": 13519,
+          "sha256": "4a572beb453107b50285e5a1824e1e55270c389d1025d4fc391279bb88336030"
+        },
+        {
+          "path": "assets/images/nexthink-whiteout.svg",
+          "size": 4737,
+          "sha256": "67be62ed0f8e177605a1cea2ddbc46b2597a0d08063643eb8874203aa1c9d5de"
+        },
+        {
+          "path": "assets/images/nexthink.png",
+          "size": 16313,
+          "sha256": "094e44ef938444b1a1c090549ed2490a6b9c4db510ccb3b027720389787da385"
+        },
+        {
+          "path": "assets/images/switch_off_icon.svg",
+          "size": 201,
+          "sha256": "552bbad04614b73c3b752bba76ff85334b2239dbbf958300ac47ec1d3b8f2ed0"
+        },
+        {
+          "path": "assets/images/switch_on_icon.svg",
+          "size": 202,
+          "sha256": "26ba3ec3496694079d25fe89568903ebc20ef77f5a7f4ff896996cd124b89045"
+        },
+        {
+          "path": "assets/images/themes/adopt-midnight-blue/powered-by-applearn-logo.png",
+          "size": 65700,
+          "sha256": "3f46bcbbb975bdefacc0fde6317a194a00f81de3bc54924e4a5cdd71082a7ef1"
+        },
+        {
+          "path": "background.js",
+          "size": 7952089,
+          "sha256": "dda0a781e468c86c05054ae400740b7a52cfe5e194a5584206516e675fabbdb0"
+        },
+        {
+          "path": "content/adopt-ii.js",
+          "size": 6304020,
+          "sha256": "df0f8f0e02531437abf09f95959a1d48bd2adf607c0daf97694635c66a72e650"
+        },
+        {
+          "path": "content/ai-compliance.js",
+          "size": 453519,
+          "sha256": "4d4d8a927218a5dbe316f7b6b273e68ea4f4c8abe151f577b4b8ad587ccdd8b0"
+        },
+        {
+          "path": "content/appex.js",
+          "size": 78079,
+          "sha256": "04fcdac1da9438d640a1787b34ca5166ab7dc2f92b6c98c811a7a54f80e49e16"
+        },
+        {
+          "path": "content/assets/fonts/1411920ad1e161af.woff",
+          "size": 6684,
+          "sha256": "8a7b2f72e8ef9cd75008b2d4f1b70dc8ec75327a8a792e2eabd1546bab1ce48c"
+        },
+        {
+          "path": "content/assets/fonts/1cce283dc5dcd0a8.woff2",
+          "size": 102384,
+          "sha256": "0e04bafb989ea46e840a581e49557b229662a00021493a5744c595d0882adf28"
+        },
+        {
+          "path": "content/assets/fonts/1dfcfb334802097e.woff2",
+          "size": 119608,
+          "sha256": "050265b27d11860a26c66c054210852661abb5d229c4e0bb3525757a830f3790"
+        },
+        {
+          "path": "content/assets/fonts/1ead6aeb7be9b4f3.woff2",
+          "size": 109548,
+          "sha256": "70ca998635d9fc627dede8108f04d0989e6e03346183f0ad0917723e790f6973"
+        },
+        {
+          "path": "content/assets/fonts/2440d5f845445e6d.woff2",
+          "size": 10216,
+          "sha256": "ef323d84e475d3c42c1a13921fc21ce67c89ffea3815e77f27c05d1ff25f2d42"
+        },
+        {
+          "path": "content/assets/fonts/26a4f6ebc0639325.woff",
+          "size": 6824,
+          "sha256": "856527615be7346697650dff06f14d8a9012880ccb68b5e54d1bc572e05e682e"
+        },
+        {
+          "path": "content/assets/fonts/2754fe0d543252a7.woff2",
+          "size": 118420,
+          "sha256": "308e101141e9dee3b6b121614da03969eb8179886975a9eeb5348021b04368fe"
+        },
+        {
+          "path": "content/assets/fonts/34ba43c981b106ea.woff2",
+          "size": 111268,
+          "sha256": "e06f6b1bc553aaea4e4668023ed0ab0a147129c3107f511bc7d03d361b0ae085"
+        },
+        {
+          "path": "content/assets/fonts/34eb831db5b87a61.woff",
+          "size": 7272,
+          "sha256": "fdf992337a03d14ee52344205276e7d1bda5fdf03e4ce71c0016fac54de22e3a"
+        },
+        {
+          "path": "content/assets/fonts/360a94a925a1dbae.woff2",
+          "size": 23692,
+          "sha256": "dd05e326cf8eac3b55acecf29c842ed73e6e6dd06491cf47f7e8800680ab3e33"
+        },
+        {
+          "path": "content/assets/fonts/384941e3fcb186cb.woff",
+          "size": 10028,
+          "sha256": "0dcfe48558143e6eece3d46424c3075a49ad02f0463e0d15421aec17bd3b0574"
+        },
+        {
+          "path": "content/assets/fonts/38abad60f39deb3b.woff",
+          "size": 31196,
+          "sha256": "31656ddbb58d39790f910df827596106a5d91ce80dd4309a6aad91e08a90f9e4"
+        },
+        {
+          "path": "content/assets/fonts/411652e25fa3b9ae.woff2",
+          "size": 5420,
+          "sha256": "e802f23686b6768b1e5fb442549661efc7cdfcc8b3b446f3e97258caf8cafd49"
+        },
+        {
+          "path": "content/assets/fonts/41e5ab752a8cad97.woff2",
+          "size": 117700,
+          "sha256": "2d078cb3bc8f934740d53b39dd23b0678f2f97477e49ec785dd9d8acd8b96bfc"
+        },
+        {
+          "path": "content/assets/fonts/43dc1cee65cb8caf.woff2",
+          "size": 31968,
+          "sha256": "656a3e303ed0dc46fb8b6fbb87cde1137740b960a02df887bb5279b84a246910"
+        },
+        {
+          "path": "content/assets/fonts/47873655032f492f.woff2",
+          "size": 120784,
+          "sha256": "1b0df503de488a92082a8c5d72ddc4c0229183ceb645ae1c25c2d0d63778517c"
+        },
+        {
+          "path": "content/assets/fonts/4cc6e28c8b446dd6.woff",
+          "size": 10136,
+          "sha256": "bdfe29cb9995fd51d9bab8ea6bab675bae5b230d1f213ec916b87fdf680218f7"
+        },
+        {
+          "path": "content/assets/fonts/547767efe0a44861.woff2",
+          "size": 7712,
+          "sha256": "636d13aab05ed9fa49df19c57fdddbb6f3d084f463743ee5257549dbb7124005"
+        },
+        {
+          "path": "content/assets/fonts/571aeb62caa5ac7e.woff",
+          "size": 10288,
+          "sha256": "879632d7a8f2449909e6f7b5e73896d1533add4638559b1a92ee7f529b8bd6e0"
+        },
+        {
+          "path": "content/assets/fonts/573bacd1a8a1f285.woff2",
+          "size": 7840,
+          "sha256": "150dc4391e5687826df4cdfc90cfec10c507191ca7aa90b682722054f3bbc0de"
+        },
+        {
+          "path": "content/assets/fonts/57dd1b3fbe6e5f1d.woff2",
+          "size": 112728,
+          "sha256": "ba4fc81dbb25871f1bcabc664b1e37703fca0a05f7248a923e7db497c6d211cc"
+        },
+        {
+          "path": "content/assets/fonts/5ec9103b40dabeb7.woff2",
+          "size": 7904,
+          "sha256": "add5aec3a2efb1b3edbe4c70827e47d940dcf7a464ae977d0cade2a089d6d308"
+        },
+        {
+          "path": "content/assets/fonts/5fe403a58e5749a7.woff2",
+          "size": 5404,
+          "sha256": "fb371a44fa785f0ea3f5687838f07948685530c1551561df8e1cfb4b584bec5c"
+        },
+        {
+          "path": "content/assets/fonts/61c756cf615a8ea2.woff",
+          "size": 10080,
+          "sha256": "b7021f75af2d77121cd0bb8b8c0b286f880a222c3b927cc2714eeb2c487204ae"
+        },
+        {
+          "path": "content/assets/fonts/62fe61a7bbf422b0.woff",
+          "size": 14352,
+          "sha256": "13d087fdc992976ff988ec11e470dfe46686802b7a0120455e07a28d4b61f700"
+        },
+        {
+          "path": "content/assets/fonts/647298b6baabc245.woff2",
+          "size": 121516,
+          "sha256": "53bb20ba292e2ac28a0777bf0f56f31b98be432a3cc04359e2eb608c758349c7"
+        },
+        {
+          "path": "content/assets/fonts/656d5a0ed8249dd1.woff",
+          "size": 14340,
+          "sha256": "b3cfd9a3b446ea42898860a62b701a4adb3f18d8b420ffe345ac7a8d3008726f"
+        },
+        {
+          "path": "content/assets/fonts/6b51d3fc6a65b55c.woff2",
+          "size": 24352,
+          "sha256": "aac638f7503cebb084ec494cf00f75f7d8260d50c2f4e7820bccabba09626a3a"
+        },
+        {
+          "path": "content/assets/fonts/6c7ae36fee7d1bbe.woff2",
+          "size": 114856,
+          "sha256": "6f75025856f8db1b2186e9cb89be9de9894932c8b7b20f4df5e65916ff714e34"
+        },
+        {
+          "path": "content/assets/fonts/6e13bad458275b08.woff",
+          "size": 14188,
+          "sha256": "772d96f9ecca0ce8efdf9e0c1ab4a3326f02bc687cbf8479842f51c9f459127e"
+        },
+        {
+          "path": "content/assets/fonts/732723e212f6f7fb.woff2",
+          "size": 30676,
+          "sha256": "941e03c632d7b1d832cf0b961e66791ac91f8e54e395c2b4b9bac78366bc8242"
+        },
+        {
+          "path": "content/assets/fonts/75265c7b733eeace.woff2",
+          "size": 102924,
+          "sha256": "e3aa3db06cfb19dfc0b0f1f38355add3e8d1ef45d3af39ce95d9ca7d96114e6c"
+        },
+        {
+          "path": "content/assets/fonts/7986a549788cbba2.woff",
+          "size": 31772,
+          "sha256": "e7e967e71a1e3afcefab9bb798ecc34f810a0c9b3a1e4d1bec2de15b86417cea"
+        },
+        {
+          "path": "content/assets/fonts/7b90681b8d0f716f.woff2",
+          "size": 116880,
+          "sha256": "930d666b74e0dc0c26c2821f5643b701f8a41beaf3bb95ce146298104f29169c"
+        },
+        {
+          "path": "content/assets/fonts/7c0a695f6fa5005e.woff2",
+          "size": 5112,
+          "sha256": "44e36aa5a8f12130029a29bb0e6695d0262b67446ce321e878b1fb56162b5de6"
+        },
+        {
+          "path": "content/assets/fonts/8756e10d4fd06960.woff",
+          "size": 43984,
+          "sha256": "72df2c24bd2da828300e1dc263bf0046c2725c4d49d73981858d64f23e03f5a4"
+        },
+        {
+          "path": "content/assets/fonts/8ad7b5a951a18625.woff",
+          "size": 31780,
+          "sha256": "a96e5ee7ab248008e5e6cc92dd561eceb892d19a10a537aa1b2e64f979351add"
+        },
+        {
+          "path": "content/assets/fonts/8b0a74d02524db57.woff",
+          "size": 6828,
+          "sha256": "76d680d101e4abb888b4b1c7e36a9cdb69e5673b6cdee331fd9c90a93f00c7ea"
+        },
+        {
+          "path": "content/assets/fonts/8c69e1bb16a4ca2d.woff2",
+          "size": 7972,
+          "sha256": "1cb3363002ee1d0c9470c8d5be981a219cdceb959a90ad672e3dd007e085d452"
+        },
+        {
+          "path": "content/assets/fonts/8e9094d388cba418.woff2",
+          "size": 112592,
+          "sha256": "e111a1e2ad914ccda9179b95e83fb10234dd52a1932e0b93c480476227983fd9"
+        },
+        {
+          "path": "content/assets/fonts/8f855dd9a7d74946.woff2",
+          "size": 31760,
+          "sha256": "f2a063e5054e5a4431a1cfe06a1de0f36250a7250c7ac93b6ae33f286c98aedc"
+        },
+        {
+          "path": "content/assets/fonts/947d4ab32cd0d993.woff2",
+          "size": 7904,
+          "sha256": "74df66ba060b044a6f9e264f119a3ac866eea558c674b25c80d2a144e19be441"
+        },
+        {
+          "path": "content/assets/fonts/94d4fa7da0ff766a.woff2",
+          "size": 10464,
+          "sha256": "1590af321a0da8d020c4ab2e1894b824a5349c7b1ae3664fb4bc7c86e1b23a06"
+        },
+        {
+          "path": "content/assets/fonts/95439fb45e443721.woff2",
+          "size": 114812,
+          "sha256": "5cb7103e4e605989afebc03d989c79201e54b21b5183db33981f70db9178a301"
+        },
+        {
+          "path": "content/assets/fonts/9ce56ec32dfe3485.woff2",
+          "size": 8004,
+          "sha256": "2f0d13ed846e9b6c47123b726959eebd8aa1e8fe42e18a10b8dd572ed3a3ab9e"
+        },
+        {
+          "path": "content/assets/fonts/9d5185991feb027c.woff2",
+          "size": 5100,
+          "sha256": "1aeb94ae9db052a4a2fe6f3046f928cff1fdbd7abdf870a9a01c13cae6faeba5"
+        },
+        {
+          "path": "content/assets/fonts/9f916c9a4fa3d959.woff2",
+          "size": 14784,
+          "sha256": "63e27dba1a5baa700f1e279593c25ea6cfe24d2dff5badd2ecba178a35a49bb9"
+        },
+        {
+          "path": "content/assets/fonts/9fa0c048bed6df30.woff",
+          "size": 14340,
+          "sha256": "cdefabf062597077e7280356a675f1fe0ae69549f159b5bdc42ba42c93b7edc6"
+        },
+        {
+          "path": "content/assets/fonts/9ff55a8a9670220d.woff2",
+          "size": 29400,
+          "sha256": "19f9c92546aa300c312235e3125af1b81394d8db9a4bc4a425cd5b641d2d54e1"
+        },
+        {
+          "path": "content/assets/fonts/a094cf2bbd0b6071.woff2",
+          "size": 7932,
+          "sha256": "15d8bef8b39ff74b01a4c4294ded836212c8acbe4aa801818d5c058b342283ab"
+        },
+        {
+          "path": "content/assets/fonts/a1aac96ebeb85566.woff2",
+          "size": 114840,
+          "sha256": "fa888127b6da015b65569f0351f3b5c391ad928904951f1c20e9f8462a8d95ea"
+        },
+        {
+          "path": "content/assets/fonts/a2935e033d013ff9.woff",
+          "size": 43940,
+          "sha256": "7a103bcce647e67d644a1e791493fe5d12c90cd8c7cdd5b3e2edcab1798bfdbc"
+        },
+        {
+          "path": "content/assets/fonts/a46b5cba8f7683b5.woff",
+          "size": 7300,
+          "sha256": "3733f752389e9b7f1432a6e092e3df1d913bc09c1ae833d78f761febaaa6153e"
+        },
+        {
+          "path": "content/assets/fonts/a781ce35ed523309.woff2",
+          "size": 103240,
+          "sha256": "a6ce59520b90e15d7062ffef214f94c8add5a4085c0bbb1683602ef227a4d1fe"
+        },
+        {
+          "path": "content/assets/fonts/ac2885ce0794bef4.woff",
+          "size": 31832,
+          "sha256": "82b0531fe0abacf8ab159cc00c7d7b637bd1685130cdab0dea837b39a0ffa743"
+        },
+        {
+          "path": "content/assets/fonts/af596b86f939eed9.woff",
+          "size": 10036,
+          "sha256": "fc3f9c3e2c59ab8360c097655cac17cee90c9ed423c7d08c9b7356819ce85689"
+        },
+        {
+          "path": "content/assets/fonts/b3be213d1c63b111.woff",
+          "size": 43840,
+          "sha256": "b6ec0a1162cf42ce48f5c8f3597f49fcf32a52845090fa1aad1ace3eca671572"
+        },
+        {
+          "path": "content/assets/fonts/b8cc72bbb358cc6c.woff2",
+          "size": 121500,
+          "sha256": "4a10532d76c90c4597c0ad4bfc9284600e597d3012dd1ec16c1d44e0ad0058ab"
+        },
+        {
+          "path": "content/assets/fonts/b921df26851c5aca.woff2",
+          "size": 16512,
+          "sha256": "824f485b5d26e2f2da3c2b236132ece1bc8e4e43373452950bb0e40548b4313f"
+        },
+        {
+          "path": "content/assets/fonts/befb4216e42a11e2.woff2",
+          "size": 106992,
+          "sha256": "d16779aa6dfc7c4effe686ece5bdf4b1356a7352167e37fa256f596a9d428f11"
+        },
+        {
+          "path": "content/assets/fonts/c0105440a56d7851.woff",
+          "size": 10324,
+          "sha256": "b8267d6e21b005169edaab36bdff9b93275459310cf2fbf57322524c05894691"
+        },
+        {
+          "path": "content/assets/fonts/c1b1edeb5c3f5d87.woff",
+          "size": 10304,
+          "sha256": "c7648b66133419dca9d4af01b2d6931edab7c926bf0b45602cef82a3b780a19c"
+        },
+        {
+          "path": "content/assets/fonts/c48feea250478e31.woff2",
+          "size": 5196,
+          "sha256": "0d785753058cdeb47391e9c5c6c3b62f7383010961a974fecf6d18b4f37376bc"
+        },
+        {
+          "path": "content/assets/fonts/c5840ea05d17ef0e.woff",
+          "size": 6772,
+          "sha256": "56fc2edfe798db2f83b5a292ca016bdf8c741f5a8c4b3677df2fa607ae4bb7dc"
+        },
+        {
+          "path": "content/assets/fonts/c966545e657b87a2.woff2",
+          "size": 29896,
+          "sha256": "af61b969e7f999969f6af576e584ee85dca301a008a76be1251d172d56b9904c"
+        },
+        {
+          "path": "content/assets/fonts/cb887a0ec59ac4a3.woff2",
+          "size": 113088,
+          "sha256": "408e876a202f15ea6ee307a70a65cf40ceb222c589a0b17e0a3a371db96dd49f"
+        },
+        {
+          "path": "content/assets/fonts/d05f940fd54ec34b.woff2",
+          "size": 5432,
+          "sha256": "a008324eb9d38bf1be39ddc32a25d9db331755c2ca02547c89e2cdf5e4139c6b"
+        },
+        {
+          "path": "content/assets/fonts/d1f6a5a2ea521dea.woff",
+          "size": 42876,
+          "sha256": "1cdd9f707a8dbf0576733b9af9c66350dbc39873f469e84c59fb2f806955fd55"
+        },
+        {
+          "path": "content/assets/fonts/d6adbb788f82087a.woff",
+          "size": 9960,
+          "sha256": "df48329221be9a7f1cacfd2c212fa1428acc2b82c14a2536d2431bab7670172e"
+        },
+        {
+          "path": "content/assets/fonts/d8f535fc35aca193.woff2",
+          "size": 10436,
+          "sha256": "c487f99fb2aa71eff72976953e261f486e5a539b12ae34cb3868491f357929e8"
+        },
+        {
+          "path": "content/assets/fonts/d9b8ff22eba58806.woff2",
+          "size": 107788,
+          "sha256": "d778c19803c672d294663e9283c7b752cc125ab266f0ddb8e53b039da92caf67"
+        },
+        {
+          "path": "content/assets/fonts/dcdec2a3b347c841.woff2",
+          "size": 121416,
+          "sha256": "5e2a2bc3b5b9af0644f005693b10499dab18065d6aedbf46c8b74ccede27daeb"
+        },
+        {
+          "path": "content/assets/fonts/dd95b02004513179.woff2",
+          "size": 10456,
+          "sha256": "6d911a1fd360cff5f756b9707bf43225a35c7a30c3c1dd939afec979e995127a"
+        },
+        {
+          "path": "content/assets/fonts/de4fc44f89059189.woff2",
+          "size": 4972,
+          "sha256": "547ad9fdaeb0ae43487f4b8a02e47c36553c0c0cb73c8aa98f93b7b615f6b55d"
+        },
+        {
+          "path": "content/assets/fonts/df5c5b9b60ce0636.woff2",
+          "size": 119320,
+          "sha256": "38bad3a6a9ad1a7fcd8082e6423ba5e0baea16598f2cf304e527844f697e32b2"
+        },
+        {
+          "path": "content/assets/fonts/e8daf0b5e23dad16.woff2",
+          "size": 31792,
+          "sha256": "bf1b9f734ed117e7d7f12472afbe1a5df9f4decd5c421a7bcf2623df86efd58d"
+        },
+        {
+          "path": "content/assets/fonts/e98e390c18026a1a.woff2",
+          "size": 24368,
+          "sha256": "b0e7558f4710a1e255b93e3deefe3aebb19f3bb41c150f685a74d3b1a1c79e87"
+        },
+        {
+          "path": "content/assets/fonts/ea234620f9e86969.woff2",
+          "size": 114348,
+          "sha256": "0ff3e94614e1493eb556314fd247ae6c4a85a7783b4cc86be539940cf83f2a48"
+        },
+        {
+          "path": "content/assets/fonts/ee808ffe2e66b56a.woff2",
+          "size": 7956,
+          "sha256": "06309c7555e32cd346ae5e1d57321fa8a84459f073b5c35a6798e0544a9c773f"
+        },
+        {
+          "path": "content/assets/fonts/efad9519a9207922.woff2",
+          "size": 24304,
+          "sha256": "62553d159189834af73c9a6264704be5b2bee9a08da66a14768d8e5c6ffd2cdb"
+        },
+        {
+          "path": "content/assets/fonts/f196e96802cb00b9.woff",
+          "size": 7144,
+          "sha256": "e7a9b7cc21b60a0e6c129fa4a16c32497220015cbee3e47b58180693c034180c"
+        },
+        {
+          "path": "content/assets/fonts/f3d7478ab4488b6d.woff2",
+          "size": 111668,
+          "sha256": "12ed0eed6749099b46c7b2e8198dc30c2d7e0f2a4e5fb1d12f0b6ae2c4f33cc4"
+        },
+        {
+          "path": "content/assets/fonts/f89929005bf0e36b.woff2",
+          "size": 5232,
+          "sha256": "ab526cb34092970cf4290b6d3588bcbda0971493ec5abea5f5b572e0866017ec"
+        },
+        {
+          "path": "content/assets/fonts/fa338c24c5e57fa0.woff",
+          "size": 7296,
+          "sha256": "05e8570827cb0f12487f039a5b8f656030e76a9d278893e934dd60bde660048b"
+        },
+        {
+          "path": "content/engage.js",
+          "size": 70739,
+          "sha256": "ebd279980894999f26228ad45bc4bfe3fabadfbc3df584a4448aa50b8f690561"
+        },
+        {
+          "path": "content/functional-error.js",
+          "size": 60836,
+          "sha256": "f996f30825ee9716273a7879b2004555bb7b8b4b31ef902790db0b0bc4929aba"
+        },
+        {
+          "path": "content/guide-recording.js",
+          "size": 1068274,
+          "sha256": "be0b1aaa9b5db1bbb6053ec8bf694cafc0c3d19094cbf3a0ccef47e6453e444b"
+        },
+        {
+          "path": "content/sharelinks-probe.js",
+          "size": 10516,
+          "sha256": "4e9102ed10514d46cf54a399fa06dc9ef85a8c8845034badbae7991c6557d9d5"
+        },
+        {
+          "path": "content/sharelinks.js",
+          "size": 81302,
+          "sha256": "b013232e91885d41586ac8555c2a991311f06ea496ba56d82b408913058b5eb0"
+        },
+        {
+          "path": "manifest.json",
+          "size": 2195,
+          "sha256": "41642b0e2a209afbcc17899d96ec2a6d4b6f644d408adb31a57eb65bd46a2fd1"
+        },
+        {
+          "path": "popup/assets/fonts/00e401a9170c0876.woff2",
+          "size": 3888,
+          "sha256": "f7681960f1f23e0dce67fbb47fbf2ee9964d75ce773af564aa1a137a5c9c0aac"
+        },
+        {
+          "path": "popup/assets/fonts/017c512f4afbd581.woff2",
+          "size": 6724,
+          "sha256": "f6bd191e76964ffe2260614604077405e451f20afa065641093631ed75d2ee1f"
+        },
+        {
+          "path": "popup/assets/fonts/04ef07b968da2457.woff2",
+          "size": 5200,
+          "sha256": "c37a11b34af6a8b2d12f43e9c853f2e9a720c07f45da76ca4b3d4d6883cbc052"
+        },
+        {
+          "path": "popup/assets/fonts/06b6faa37c376cdb.woff2",
+          "size": 9344,
+          "sha256": "f7666a5120fe12445e5a7d931bc867aa828ad3a907a6d907f6f8dc848eb5fb0e"
+        },
+        {
+          "path": "popup/assets/fonts/07491ea25a4c0219.woff2",
+          "size": 22624,
+          "sha256": "1cc47d250b054c41f63c7b84eeecc243e40a48a50e1f1cdce499186145500656"
+        },
+        {
+          "path": "popup/assets/fonts/0a04c3cd76500585.woff2",
+          "size": 22444,
+          "sha256": "cc23fe6fe6fc300a9e2e719c7c58710fe0f0ca754bb8976085bb1f1e6c49d376"
+        },
+        {
+          "path": "popup/assets/fonts/1cce283dc5dcd0a8.woff2",
+          "size": 102384,
+          "sha256": "0e04bafb989ea46e840a581e49557b229662a00021493a5744c595d0882adf28"
+        },
+        {
+          "path": "popup/assets/fonts/1dfcfb334802097e.woff2",
+          "size": 119608,
+          "sha256": "050265b27d11860a26c66c054210852661abb5d229c4e0bb3525757a830f3790"
+        },
+        {
+          "path": "popup/assets/fonts/1ead6aeb7be9b4f3.woff2",
+          "size": 109548,
+          "sha256": "70ca998635d9fc627dede8108f04d0989e6e03346183f0ad0917723e790f6973"
+        },
+        {
+          "path": "popup/assets/fonts/2271c2a1d4cb5424.woff2",
+          "size": 4760,
+          "sha256": "d3e30cdec6a6e4b1b9ba0f166ecd92c3d1a4086fde4457fa3c000b4cc50b7245"
+        },
+        {
+          "path": "popup/assets/fonts/261aa6d45c5bd447.woff2",
+          "size": 20432,
+          "sha256": "64a98f589eb3f926e480e9f0d3803d593f950ded1c9933630d2a54f7b70af2b3"
+        },
+        {
+          "path": "popup/assets/fonts/2754fe0d543252a7.woff2",
+          "size": 118420,
+          "sha256": "308e101141e9dee3b6b121614da03969eb8179886975a9eeb5348021b04368fe"
+        },
+        {
+          "path": "popup/assets/fonts/2ae8ed376c0aeeec.woff",
+          "size": 129252,
+          "sha256": "f824029bc4bc25782f6387bd5302fec9f68f613ebb8b7ed09c11b370fe8f74aa"
+        },
+        {
+          "path": "popup/assets/fonts/34ba43c981b106ea.woff2",
+          "size": 111268,
+          "sha256": "e06f6b1bc553aaea4e4668023ed0ab0a147129c3107f511bc7d03d361b0ae085"
+        },
+        {
+          "path": "popup/assets/fonts/41e5ab752a8cad97.woff2",
+          "size": 117700,
+          "sha256": "2d078cb3bc8f934740d53b39dd23b0678f2f97477e49ec785dd9d8acd8b96bfc"
+        },
+        {
+          "path": "popup/assets/fonts/47503116e267e1d1.woff2",
+          "size": 22336,
+          "sha256": "4fba9ae689f022b28764d57f68109cc7d2ffe0a684229ad5a03b06bc6a044aa5"
+        },
+        {
+          "path": "popup/assets/fonts/47873655032f492f.woff2",
+          "size": 120784,
+          "sha256": "1b0df503de488a92082a8c5d72ddc4c0229183ceb645ae1c25c2d0d63778517c"
+        },
+        {
+          "path": "popup/assets/fonts/493934f7829ce6ee.woff2",
+          "size": 16708,
+          "sha256": "0364d368abf457d4e70dbc7a7a360f3486eaea2837b194915b23d4398bee91ac"
+        },
+        {
+          "path": "popup/assets/fonts/4eb7a897566e425a.woff2",
+          "size": 10264,
+          "sha256": "2ea11f8c5f11670a4b6cefd70410a4fe2315ae4c06212e4c2c2bacc3b001ed48"
+        },
+        {
+          "path": "popup/assets/fonts/5122dff01b2b44ad.woff2",
+          "size": 6304,
+          "sha256": "e949368374de539cb64ed87df07091a269e83a8a1d0f9da9b71aff22674ba05f"
+        },
+        {
+          "path": "popup/assets/fonts/54b722f07cafa122.woff2",
+          "size": 8436,
+          "sha256": "9e078f49c5dc8f097cba3528a9c6a2aad7e13520064e97e470b9db85999ff64a"
+        },
+        {
+          "path": "popup/assets/fonts/563e11f7a8d9cfd9.woff2",
+          "size": 10184,
+          "sha256": "8b5f699910b706ce990bd948eda03c3762a7c9ad465e1d298a55d9f551bc4263"
+        },
+        {
+          "path": "popup/assets/fonts/56c3d87b946083fb.woff",
+          "size": 138892,
+          "sha256": "94e08ad86d39c490e06fab5db5b6c6b60f70f3af4772a33308cd6ede5b94961f"
+        },
+        {
+          "path": "popup/assets/fonts/57dd1b3fbe6e5f1d.woff2",
+          "size": 112728,
+          "sha256": "ba4fc81dbb25871f1bcabc664b1e37703fca0a05f7248a923e7db497c6d211cc"
+        },
+        {
+          "path": "popup/assets/fonts/599dd974c3b7b485.woff2",
+          "size": 8400,
+          "sha256": "ddbf6a70697e39b8130997f907b8b4da344b3d367b2c9042924ef86c35a5e36e"
+        },
+        {
+          "path": "popup/assets/fonts/5fb4f9ba90645f32.woff2",
+          "size": 5212,
+          "sha256": "22174f4398927c932023a3e2e169bdf9787c9eba2e4e9d440d025ea805f55777"
+        },
+        {
+          "path": "popup/assets/fonts/647298b6baabc245.woff2",
+          "size": 121516,
+          "sha256": "53bb20ba292e2ac28a0777bf0f56f31b98be432a3cc04359e2eb608c758349c7"
+        },
+        {
+          "path": "popup/assets/fonts/6c7ae36fee7d1bbe.woff2",
+          "size": 114856,
+          "sha256": "6f75025856f8db1b2186e9cb89be9de9894932c8b7b20f4df5e65916ff714e34"
+        },
+        {
+          "path": "popup/assets/fonts/75265c7b733eeace.woff2",
+          "size": 102924,
+          "sha256": "e3aa3db06cfb19dfc0b0f1f38355add3e8d1ef45d3af39ce95d9ca7d96114e6c"
+        },
+        {
+          "path": "popup/assets/fonts/7b524ed31a5f78d9.woff2",
+          "size": 3868,
+          "sha256": "95c9ab2a0a7d896c10153bf436b89082a29f79fb0427a3468ebac66f1b242284"
+        },
+        {
+          "path": "popup/assets/fonts/7b90681b8d0f716f.woff2",
+          "size": 116880,
+          "sha256": "930d666b74e0dc0c26c2821f5643b701f8a41beaf3bb95ce146298104f29169c"
+        },
+        {
+          "path": "popup/assets/fonts/7c668daaa673af86.woff2",
+          "size": 10256,
+          "sha256": "b7bb121f3895607c9853284455a3753b46ddc9d59bcdbcca3f7db1adc227da2e"
+        },
+        {
+          "path": "popup/assets/fonts/7ddf3c11ee20d322.woff2",
+          "size": 17784,
+          "sha256": "ced2d8e02e2fbf08d2edec9b5f13648ed8348588a05f7181632f3c1dd6e1f5c3"
+        },
+        {
+          "path": "popup/assets/fonts/8b03fbd1157dc703.woff2",
+          "size": 6772,
+          "sha256": "f6c6dcaf6dfa3b804698769dce8cc1ffdb31cf41959fde0956a55e6464ca91f3"
+        },
+        {
+          "path": "popup/assets/fonts/8e9094d388cba418.woff2",
+          "size": 112592,
+          "sha256": "e111a1e2ad914ccda9179b95e83fb10234dd52a1932e0b93c480476227983fd9"
+        },
+        {
+          "path": "popup/assets/fonts/95439fb45e443721.woff2",
+          "size": 114812,
+          "sha256": "5cb7103e4e605989afebc03d989c79201e54b21b5183db33981f70db9178a301"
+        },
+        {
+          "path": "popup/assets/fonts/9ef8ce0d3c28b5c8.woff2",
+          "size": 5188,
+          "sha256": "528b79aa3cbb5094ac929215900d22f40fada272882c469c396b2b34ef3fd5d2"
+        },
+        {
+          "path": "popup/assets/fonts/9f2082d570bd985d.woff2",
+          "size": 6804,
+          "sha256": "9bc492f5a687896a6d8c64ad6a5a93fa064152ad4e3f6d72d56f87f5fddf309a"
+        },
+        {
+          "path": "popup/assets/fonts/9f916c9a4fa3d959.woff2",
+          "size": 14784,
+          "sha256": "63e27dba1a5baa700f1e279593c25ea6cfe24d2dff5badd2ecba178a35a49bb9"
+        },
+        {
+          "path": "popup/assets/fonts/9ff55a8a9670220d.woff2",
+          "size": 29400,
+          "sha256": "19f9c92546aa300c312235e3125af1b81394d8db9a4bc4a425cd5b641d2d54e1"
+        },
+        {
+          "path": "popup/assets/fonts/a1aac96ebeb85566.woff2",
+          "size": 114840,
+          "sha256": "fa888127b6da015b65569f0351f3b5c391ad928904951f1c20e9f8462a8d95ea"
+        },
+        {
+          "path": "popup/assets/fonts/a3e93aa0a5e91ba1.woff2",
+          "size": 17660,
+          "sha256": "048d136d592e66896cccc1fe4fada4feb16b7f6af671cd49a2fe6ed6b2276c6c"
+        },
+        {
+          "path": "popup/assets/fonts/a781ce35ed523309.woff2",
+          "size": 103240,
+          "sha256": "a6ce59520b90e15d7062ffef214f94c8add5a4085c0bbb1683602ef227a4d1fe"
+        },
+        {
+          "path": "popup/assets/fonts/b7be75b98668e17e.woff2",
+          "size": 17552,
+          "sha256": "d53336707c39d1ec20a2b1f7399ca9f183c45592e215a42fd596dfa2dbb8ad7a"
+        },
+        {
+          "path": "popup/assets/fonts/b8cc72bbb358cc6c.woff2",
+          "size": 121500,
+          "sha256": "4a10532d76c90c4597c0ad4bfc9284600e597d3012dd1ec16c1d44e0ad0058ab"
+        },
+        {
+          "path": "popup/assets/fonts/b921df26851c5aca.woff2",
+          "size": 16512,
+          "sha256": "824f485b5d26e2f2da3c2b236132ece1bc8e4e43373452950bb0e40548b4313f"
+        },
+        {
+          "path": "popup/assets/fonts/befb4216e42a11e2.woff2",
+          "size": 106992,
+          "sha256": "d16779aa6dfc7c4effe686ece5bdf4b1356a7352167e37fa256f596a9d428f11"
+        },
+        {
+          "path": "popup/assets/fonts/c966545e657b87a2.woff2",
+          "size": 29896,
+          "sha256": "af61b969e7f999969f6af576e584ee85dca301a008a76be1251d172d56b9904c"
+        },
+        {
+          "path": "popup/assets/fonts/cb887a0ec59ac4a3.woff2",
+          "size": 113088,
+          "sha256": "408e876a202f15ea6ee307a70a65cf40ceb222c589a0b17e0a3a371db96dd49f"
+        },
+        {
+          "path": "popup/assets/fonts/d1deb2fee4295b3e.woff2",
+          "size": 7936,
+          "sha256": "2f2d421ad620c81ecc652049b1d6f7837bf09d3fb23fc2bcacb5f36d9030c303"
+        },
+        {
+          "path": "popup/assets/fonts/d96669690d9be147.woff",
+          "size": 140048,
+          "sha256": "ba29c0573be1e0aace16480e887229f8cea0fe64f171966ff62960c94cfc1e01"
+        },
+        {
+          "path": "popup/assets/fonts/d9b8ff22eba58806.woff2",
+          "size": 107788,
+          "sha256": "d778c19803c672d294663e9283c7b752cc125ab266f0ddb8e53b039da92caf67"
+        },
+        {
+          "path": "popup/assets/fonts/dcdec2a3b347c841.woff2",
+          "size": 121416,
+          "sha256": "5e2a2bc3b5b9af0644f005693b10499dab18065d6aedbf46c8b74ccede27daeb"
+        },
+        {
+          "path": "popup/assets/fonts/df5c5b9b60ce0636.woff2",
+          "size": 119320,
+          "sha256": "38bad3a6a9ad1a7fcd8082e6423ba5e0baea16598f2cf304e527844f697e32b2"
+        },
+        {
+          "path": "popup/assets/fonts/ea234620f9e86969.woff2",
+          "size": 114348,
+          "sha256": "0ff3e94614e1493eb556314fd247ae6c4a85a7783b4cc86be539940cf83f2a48"
+        },
+        {
+          "path": "popup/assets/fonts/eb82de1d734d8955.woff2",
+          "size": 3876,
+          "sha256": "64a8dc32368b94700a249c9372e8ea270143a2829672af2a412b8a6557d76510"
+        },
+        {
+          "path": "popup/assets/fonts/ebde713aa6520790.woff2",
+          "size": 3712,
+          "sha256": "552caa390392907425e59d97d19f802060fc07053511a9c81fca374d7032d19d"
+        },
+        {
+          "path": "popup/assets/fonts/eff3b66388f0576f.woff2",
+          "size": 8476,
+          "sha256": "4591e350ff0b2cd14080fece4039eff0d6b93290fd56b37dee9526303b0be2b6"
+        },
+        {
+          "path": "popup/assets/fonts/f3163a496db66e0f.woff",
+          "size": 140344,
+          "sha256": "9d318ccb9b25832b337c9ef063cca0e7d08fa8e9c8778cbb79fa5f9573d13a2f"
+        },
+        {
+          "path": "popup/assets/fonts/f3d7478ab4488b6d.woff2",
+          "size": 111668,
+          "sha256": "12ed0eed6749099b46c7b2e8198dc30c2d7e0f2a4e5fb1d12f0b6ae2c4f33cc4"
+        },
+        {
+          "path": "popup/assets/images/0333ab5d32f34e6a.svg",
+          "size": 381,
+          "sha256": "ee025a1774610cef25f9e916064972db63555bf24ad212d6c8dbf71f096165aa"
+        },
+        {
+          "path": "popup/assets/images/12e25d9fea4ad7c6.svg",
+          "size": 638,
+          "sha256": "4493bc7f9806f072fc6196acabbe740a09bb13f1881d27a791cdb6c4b6a79ed9"
+        },
+        {
+          "path": "popup/assets/images/56e4854cf84722b0.svg",
+          "size": 471,
+          "sha256": "e48008fa91e55bf15ed646d257ba9956325eff45e056040766c022f1f7ce18d2"
+        },
+        {
+          "path": "popup/assets/images/5911daced5d1f1e8.svg",
+          "size": 854,
+          "sha256": "2c978662d60ca2233ac41d2129e0b3767fcdcd5b95e5a45747245568a267b2c5"
+        },
+        {
+          "path": "popup/assets/images/61d16c454dc1d85d.svg",
+          "size": 361,
+          "sha256": "9de87ca99f51b0149721d52b216539b0d8544ccc42825e1806e27076ce871460"
+        },
+        {
+          "path": "popup/assets/images/66c46275d25bdb16.svg",
+          "size": 2870,
+          "sha256": "adb322e2f8bf4da91adf0134fb89409b478330657a6b2d79f4c4f1d0e97ae938"
+        },
+        {
+          "path": "popup/assets/images/de0f311bbfdec3e6.svg",
+          "size": 923,
+          "sha256": "e80b312c603663fb8fed2d3033fa1c94ca57c0024497dcb4c55888cbda53bfc4"
+        },
+        {
+          "path": "popup/assets/styles/detached-monitored-popup.css",
+          "size": 39198,
+          "sha256": "4ab5a59a3add8897835816278e417177f95f6509ef7d9c55a4eb49f868eb3d91"
+        },
+        {
+          "path": "popup/assets/styles/disconnected-popup.css",
+          "size": 17508,
+          "sha256": "bcebcbe7c03fb24539985b900c28fbd7cbbf66e63fc788d64fda2b91fb545e33"
+        },
+        {
+          "path": "popup/assets/styles/eula-popup.css",
+          "size": 17500,
+          "sha256": "025a55a9779523aa414d87605b9b7e55253690f3714b8a0b41748587a4a964c3"
+        },
+        {
+          "path": "popup/assets/styles/inactive-popup.css",
+          "size": 22282,
+          "sha256": "4872430122a38bf126df2314382bf6b20df32c04eb91bc646d3304c9513112e9"
+        },
+        {
+          "path": "popup/assets/styles/monitored-popup.css",
+          "size": 22283,
+          "sha256": "97064afb7865c9daaad7ad236910b574f2aab4e5fbd3f4e8bed5c36abebe701f"
+        },
+        {
+          "path": "popup/assets/styles/tenants-configuration.css",
+          "size": 4898,
+          "sha256": "d023d98f30ed51071039aa010b7b2bed08f247443a750ba129c7748ca9aba912"
+        },
+        {
+          "path": "popup/detached-monitored-popup.html",
+          "size": 326,
+          "sha256": "30edba31364fcd8356b9ee5555f88dd3ae802822cd268844079ab6cd5ddeb7a5"
+        },
+        {
+          "path": "popup/detached-monitored-popup.js",
+          "size": 1952549,
+          "sha256": "854fd0ef387a91b596f4ac03dfc4ac5fdf43aa37067234ef864e50d7863812a1"
+        },
+        {
+          "path": "popup/disconnected-popup.html",
+          "size": 318,
+          "sha256": "437ded944ff9158e11b200b92725cc4af2355dcc86ba1392b2696e99c037bcda"
+        },
+        {
+          "path": "popup/disconnected-popup.js",
+          "size": 48573,
+          "sha256": "670f8a155a97498c07e3b02247b6bda62838b44cf939c24d808e0c9c05595d5c"
+        },
+        {
+          "path": "popup/eula-popup.html",
+          "size": 284,
+          "sha256": "675f8130ea7ba3995d4e18077fa460dc809a616b50cacf44c3c48f7df2bd6d82"
+        },
+        {
+          "path": "popup/eula-popup.js",
+          "size": 48565,
+          "sha256": "f59e936d5c7ad28572c61d6d67581db1bbf036ab6778c518038e2225242adf41"
+        },
+        {
+          "path": "popup/inactive-popup.html",
+          "size": 306,
+          "sha256": "1e0cc32314b18bc0f3e96a60ed17167a5011f75ff6167442454aba246edfaf78"
+        },
+        {
+          "path": "popup/inactive-popup.js",
+          "size": 1635356,
+          "sha256": "714c0171862aaeb2719f8fe110bf396133fe8e6bb5611a61cf8e830324ce0c34"
+        },
+        {
+          "path": "popup/monitored-popup.html",
+          "size": 308,
+          "sha256": "e569e4c5d07ac45745c5b52a0006f23abbb87379e50b677622d949ea27a315a3"
+        },
+        {
+          "path": "popup/monitored-popup.js",
+          "size": 1635359,
+          "sha256": "cae8433e575b0e2bd7a2565c86450f0caa9e52f92e67f8f6a049dadcbe4b3b2c"
+        },
+        {
+          "path": "popup/tenants-configuration.html",
+          "size": 323,
+          "sha256": "9a05ef0710cbeec0e21e6a9d26296c604db2731cc1902504289f0e42327b17d8"
+        },
+        {
+          "path": "popup/tenants-configuration.js",
+          "size": 1638485,
+          "sha256": "52d26c5428b9812428c852c9f570160db413c121bc3a5aa1d74663bc2286eb19"
+        }
+      ],
+      "manifest": "{\n\"update_url\": \"https://clients2.google.com/service/update2/crx\",\n\n\t\"manifest_version\": 3,\n\t\"version\": \"26.10.4\",\n\t\"name\": \"Nexthink\",\n\t\"short_name\": \"Nexthink Browser Extension\",\n\t\"version_name\": \"26.10.4-release\",\n\t\"description\": \"Extends Nexthink Infinity to add experience optimization for SaaS and other web applications\",\n\t\"icons\": {\n\t\t\"16\": \"assets/images/icon-active-16.png\",\n\t\t\"24\": \"assets/images/icon-active-24.png\",\n\t\t\"32\": \"assets/images/icon-active-32.png\",\n\t\t\"48\": \"assets/images/icon-active-48.png\",\n\t\t\"128\": \"assets/images/icon-128.png\"\n\t},\n\t\"action\": {\n\t\t\"default_icon\": {\n\t\t\t\"16\": \"assets/images/icon-inactive-16.png\",\n\t\t\t\"24\": \"assets/images/icon-inactive-24.png\",\n\t\t\t\"32\": \"assets/images/icon-inactive-32.png\",\n\t\t\t\"48\": \"assets/images/icon-inactive-48.png\"\n\t\t},\n\t\t\"default_title\": \"Nexthink\",\n\t\t\"default_popup\": \"/popup/inactive-popup.html\"\n\t},\n\t\"background\": {\n\t\t\"service_worker\": \"background.js\",\n\t\t\"type\": \"module\"\n\t},\n\t\"host_permissions\": [\n      \"<all_urls>\"\n\t],\n\t\"permissions\": [\n        \t\"downloads\",\n        \t\"idle\",\n        \t\"nativeMessaging\",\n        \t\"scripting\",\n        \t\"storage\",\n        \t\"tabs\",\n        \t\"webNavigation\",\n        \t\"webRequest\",\n        \t\"contextMenus\",\n        \t\"identity\",\n        \t\"unlimitedStorage\"\n\t],\n\t\"optional_permissions\": [\n\t\t\t\"downloads\"\n\t],\n\t\"content_scripts\": [\n\t\t{\n\t\t\t\"matches\": [\n\t\t\t\t\"https://nexthink.cloud/share/adopt/*\",\n\t\t\t\t\"https://*.nexthink.cloud/share/adopt/*\"\n\t\t\t],\n\t\t\t\"js\": [\n\t\t\t\t\"content/sharelinks-probe.js\"\n\t\t\t],\n\t\t\t\"run_at\": \"document_start\",\n\t\t\t\"world\": \"ISOLATED\"\n\t\t}\n\t],\n\t\"content_security_policy\": {\n\t\t\"extension_pages\": \"default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; connect-src https://*.nexthink.cloud https://*.nexthink.cloud:* https://*.nexthink.com https://*.nexthink.com:* https://*.nexthink.io https://*.nexthink.io:* wss://*.nexthink.cloud wss://*.nexthink.com wss://*.nexthink.io;\"\n\t}\n\t\t,\n    \"web_accessible_resources\": [\n        {\n            \"extension_ids\": [\n            ],\n            \"resources\": [\n                \"assets/*\",\n                \"*.map\",\n                \"content/assets/fonts/*\"\n            ],\n\t\t\t\"matches\": [\n\t\t\t\t\"<all_urls>\"\n\t\t\t]\n        }\n    ]\n}\n",
+      "review": null,
+      "addresses": [],
+      "coverage": {
+        "scripts": 15,
+        "parsed": 15,
+        "textOnly": [],
+        "addressLists": [],
+        "skipped": [],
+        "libraryDataFrom": "2026-12-22"
+      }
+    }
+  ]
+}

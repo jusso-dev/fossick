@@ -1,0 +1,2462 @@
+{
+  "$schema": "https://fossick.middler.io/schema/results-1.json",
+  "schema": "fossick.results/1",
+  "tool": "Fossick 0.2.0",
+  "exported": "2026-12-23T04:22:38.677Z",
+  "count": 1,
+  "results": [
+    {
+      "schema": "fossick.report/1",
+      "tool": "Fossick 0.2.0",
+      "analysedAt": "2026-12-23T04:22:34.020Z",
+      "identity": {
+        "id": "dhdgffkkebhmkfjojejmpbldmpobfkfo",
+        "name": "Tampermonkey",
+        "version": "5.5.1",
+        "description": "Change the web at will with userscripts",
+        "author": "",
+        "homepage": null,
+        "manifestVersion": 3,
+        "browser": "chromium",
+        "icon": "data:image/png;base64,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"
+      },
+      "level": "very high",
+      "access": {
+        "score": 85,
+        "level": "very high",
+        "raw": 193,
+        "parts": [
+          {
+            "category": "sites",
+            "severity": "critical",
+            "points": 45,
+            "share": 20
+          },
+          {
+            "category": "permissions",
+            "severity": "high",
+            "points": 88,
+            "share": 39
+          },
+          {
+            "category": "combinations",
+            "severity": "high",
+            "points": 60,
+            "share": 26
+          }
+        ]
+      },
+      "code": {
+        "score": 34,
+        "level": "moderate",
+        "raw": 42,
+        "parts": [
+          {
+            "category": "behaviour",
+            "severity": "medium",
+            "points": 28,
+            "share": 23
+          },
+          {
+            "category": "network",
+            "severity": "medium",
+            "points": 10,
+            "share": 8
+          },
+          {
+            "category": "obfuscation",
+            "severity": "low",
+            "points": 2,
+            "share": 2
+          },
+          {
+            "category": "remote-code",
+            "severity": "low",
+            "points": 2,
+            "share": 1
+          }
+        ]
+      },
+      "decision": null,
+      "signature": {
+        "status": "store",
+        "signedBy": "Chrome Web Store",
+        "summary": "Signatures verified. Published through Chrome Web Store and unchanged since."
+      },
+      "source": {
+        "name": "dhdgffkkebhmkfjojejmpbldmpobfkfo.crx",
+        "kind": "crx",
+        "size": 1718930,
+        "sha256": "b5167937817e636adeba462ed9bf9b32ff01c2888f78a9afc6aa4f8e655fe872"
+      },
+      "listing": {
+        "store": "chrome",
+        "url": "https://chromewebstore.google.com/detail/dhdgffkkebhmkfjojejmpbldmpobfkfo",
+        "name": "Tampermonkey",
+        "publisher": null,
+        "users": "12,000,000",
+        "rating": "4.8",
+        "updated": null
+      },
+      "capabilities": [
+        "Read and change the pages you visit, on every site",
+        "Run scripts supplied at run time, which store review never saw",
+        "Read and change cookies, including sign-in sessions, for the sites it can reach",
+        "Block, redirect or change requests on sites it can reach, using rules",
+        "Run code inside pages on the sites it can reach",
+        "See the address and title of every open tab",
+        "See every page visit as it happens",
+        "Watch network requests for the sites it can reach",
+        "Block, redirect or change network requests as they happen"
+      ],
+      "findings": [
+        {
+          "id": "sites-all",
+          "axis": "access",
+          "category": "sites",
+          "severity": "critical",
+          "points": 45,
+          "title": "Can reach every site you visit",
+          "detail": "This is standing access. The extension can read and change pages, and send requests with your sign-in cookies, on any matching site without asking again. A hijacked update would inherit it.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 73,
+              "column": 10,
+              "offset": 1989,
+              "length": 10,
+              "excerpt": "\"<all_urls>\""
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:userScripts",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "high",
+          "points": 20,
+          "title": "Can run scripts supplied at run time",
+          "detail": "Run scripts supplied at run time, which store review never saw.",
+          "api": "userScripts",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 69,
+              "column": 9,
+              "offset": 1912,
+              "length": 13,
+              "excerpt": "\"userScripts\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "combo-cookies",
+          "axis": "access",
+          "category": "combinations",
+          "severity": "high",
+          "points": 20,
+          "title": "Can copy signed-in sessions from any site",
+          "detail": "Cookies plus every site means session cookies can be read and reused elsewhere, which bypasses passwords and most multi-factor sign-in.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 65,
+              "column": 9,
+              "offset": 1807,
+              "length": 9,
+              "excerpt": "\"cookies\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "combo-webrequest",
+          "axis": "access",
+          "category": "combinations",
+          "severity": "high",
+          "points": 20,
+          "title": "Can watch web traffic on every site",
+          "detail": "webRequest plus every site exposes the addresses, headers and submitted form data of nearly all browsing.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 60,
+              "column": 9,
+              "offset": 1665,
+              "length": 12,
+              "excerpt": "\"webRequest\", \"webRequestBlocking\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "combo-scripting",
+          "axis": "access",
+          "category": "combinations",
+          "severity": "high",
+          "points": 20,
+          "title": "Can run code in any page on demand",
+          "detail": "The extension can inject scripts into any open page at any time, not only the scripts listed in its manifest.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 68,
+              "column": 9,
+              "offset": 1891,
+              "length": 11,
+              "excerpt": "\"scripting\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:cookies",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can read and change cookies",
+          "detail": "Read and change cookies, including sign-in sessions, for the sites it can reach.",
+          "api": "cookies",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 65,
+              "column": 9,
+              "offset": 1807,
+              "length": 9,
+              "excerpt": "\"cookies\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:declarativeNetRequestWithHostAccess",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can block, redirect or change requests on sites it can reach",
+          "detail": "Block, redirect or change requests on sites it can reach, using rules.",
+          "api": "declarativeNetRequestWithHostAccess",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 67,
+              "column": 9,
+              "offset": 1844,
+              "length": 37,
+              "excerpt": "\"declarativeNetRequestWithHostAccess\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:scripting",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can run code inside pages on the sites it can reach",
+          "detail": "Run code inside pages on the sites it can reach.",
+          "api": "scripting",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 68,
+              "column": 9,
+              "offset": 1891,
+              "length": 11,
+              "excerpt": "\"scripting\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:tabs",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can see the address and title of every open tab",
+          "detail": "See the address and title of every open tab.",
+          "api": "tabs",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 57,
+              "column": 9,
+              "offset": 1608,
+              "length": 6,
+              "excerpt": "\"tabs\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:webNavigation",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can see every page visit as it happens",
+          "detail": "See every page visit as it happens.",
+          "api": "webNavigation",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 59,
+              "column": 9,
+              "offset": 1640,
+              "length": 15,
+              "excerpt": "\"webNavigation\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:webRequest",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can watch network requests",
+          "detail": "Watch network requests for the sites it can reach.",
+          "api": "webRequest",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 60,
+              "column": 9,
+              "offset": 1665,
+              "length": 12,
+              "excerpt": "\"webRequest\", \"webRequestBlocking\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:webRequestBlocking",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can block, redirect or change network requests as they happen",
+          "detail": "Block, redirect or change network requests as they happen.",
+          "api": "webRequestBlocking",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 60,
+              "column": 23,
+              "offset": 1679,
+              "length": 20,
+              "excerpt": "\"webRequest\", \"webRequestBlocking\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "cookies-bulk",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "medium",
+          "points": 8,
+          "title": "Reads cookies in bulk",
+          "detail": "cookies.getAll can return every cookie the extension can reach, including session cookies. Check the filter it passes and where the result goes.",
+          "api": null,
+          "attack": null,
+          "count": 2,
+          "evidence": [
+            {
+              "path": "extension.js",
+              "line": 278,
+              "column": 8,
+              "offset": 132113,
+              "length": 22,
+              "excerpt": "return ke.cookies.getAll(e,t)},remove:function(e,t){return ke.cookies.remove(e,t)},set:function(e,t){return ke.cookies.set(e,t)}})}),ke&&ke.command…"
+            },
+            {
+              "path": "background.js",
+              "line": 283,
+              "column": 363,
+              "offset": 133936,
+              "length": 21,
+              "excerpt": "…escriptors({getAll:function(e,t){return C.cookies.getAll(e,t)},remove:function(e,t){return C.cookies.remove(e,t)},set:function(e,t){return C.cookies.set(e,t)}})}),Mt={"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "clipboard-read",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "medium",
+          "points": 8,
+          "title": "Reads the clipboard",
+          "detail": "Copied text often includes passwords and tokens.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "extension.js",
+              "line": 750,
+              "column": 203,
+              "offset": 444596,
+              "length": 30,
+              "excerpt": "…ync()=>{const e=s.editor.mirror,t=await navigator.clipboard.readText();e.replaceSelection(t,!1,\"paste\")}},{...Me.delete,cb:()=>{s.editor.mirror.replaceSelection(\"\",null,\"delete\")}}…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "network-paste",
+          "axis": "code",
+          "category": "network",
+          "severity": "medium",
+          "points": 8,
+          "title": "Refers to a paste or raw file host",
+          "detail": "Content on these hosts can change at any time and is sometimes used to deliver settings or code. Found: raw.githubusercontent.com.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "vendor/eslint/eslint.js",
+              "line": 1063,
+              "column": 213,
+              "offset": 574246,
+              "length": 80,
+              "excerpt": "https://raw.githubusercontent.com/ajv-validator/ajv/master/lib/refs/data.json"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:downloads",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 4,
+          "title": "Can start, watch and change downloads, if you agree later",
+          "detail": "Start, watch and change downloads. The browser asks before granting it.",
+          "api": "downloads",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 76,
+              "column": 9,
+              "offset": 2047,
+              "length": 11,
+              "excerpt": "\"downloads\""
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:clipboardWrite",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "low",
+          "points": 2,
+          "title": "Can replace what is on the clipboard",
+          "detail": "Replace what is on the clipboard.",
+          "api": "clipboardWrite",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 64,
+              "column": 9,
+              "offset": 1781,
+              "length": 16,
+              "excerpt": "\"clipboardWrite\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:idle",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "low",
+          "points": 2,
+          "title": "Can see when the computer is idle or locked",
+          "detail": "See when the computer is idle or locked.",
+          "api": "idle",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 58,
+              "column": 9,
+              "offset": 1624,
+              "length": 6,
+              "excerpt": "\"idle\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:notifications",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "low",
+          "points": 2,
+          "title": "Can show desktop notifications",
+          "detail": "Show desktop notifications.",
+          "api": "notifications",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 55,
+              "column": 9,
+              "offset": 1555,
+              "length": 15,
+              "excerpt": "\"notifications\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:offscreen",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "low",
+          "points": 2,
+          "title": "Can run hidden pages in the background",
+          "detail": "Run hidden pages in the background.",
+          "api": "offscreen",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 70,
+              "column": 9,
+              "offset": 1935,
+              "length": 11,
+              "excerpt": "\"offscreen\""
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "text-direction",
+          "axis": "code",
+          "category": "obfuscation",
+          "severity": "low",
+          "points": 2,
+          "title": "Hidden characters change how the code reads",
+          "detail": "Invisible text-direction characters can make code look different on screen from what runs. Text editors and language libraries include them for real reasons, so check where they appear.",
+          "api": null,
+          "attack": null,
+          "count": 2,
+          "evidence": [
+            {
+              "path": "extension.js",
+              "line": 283,
+              "column": 414,
+              "offset": 134863,
+              "length": 1,
+              "excerpt": "…i:e[i]},kt=[{value:\"ar\",name:\"Arabic - ‎[U+202B]العربية[U+202C]‎\"},{value:\"be\",name:\"Belarusian - беларуская\"},{value:\"cs\","
+            },
+            {
+              "path": "background.js",
+              "line": 346,
+              "column": 197,
+              "offset": 174811,
+              "length": 1,
+              "excerpt": "…r:e[r]},zr=[{value:\"ar\",name:\"Arabic - ‎[U+202B]العربية[U+202C]‎\"},{value:\"be\",name:\"Belarusian - беларуская\"},{value:\"cs\",name:\"Czech - čeština\"},{value:\"da\",name:\"Danish - dansk\"},{value:\"de\",…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "html-sink",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Writes HTML built at run time",
+          "detail": "If page or server content reaches innerHTML unfiltered, it can lead to script injection. Common in ordinary code, so treat this as a pointer for manual review.",
+          "api": null,
+          "attack": null,
+          "count": 25,
+          "evidence": [
+            {
+              "path": "extension.js",
+              "line": 298,
+              "column": 91,
+              "offset": 141774,
+              "length": 16,
+              "excerpt": "…TML)).join(\"\");e.filter(Tt).forEach((e=>e.innerHTML=t(n)))}return It(e)},closest:t=>{const n=[];for(const i of e){const e=Tt(i)&&St(i,t);e&&n.push(e)}return It(n)},parent:()=>{cons…"
+            },
+            {
+              "path": "extension.js",
+              "line": 342,
+              "column": 276,
+              "offset": 239350,
+              "length": 13,
+              "excerpt": "…ment.querySelectorAll(\".footer\")[0];e&&(e.innerHTML=s)}),0),e=r):e=\"default\";const o=\"chromium\",a=\"page_\"+location.pathname.substr(1).split(\".\")[0].replace(/[^a-z0-9]/gi,\"_\");Wt.re…"
+            },
+            {
+              "path": "extension.js",
+              "line": 585,
+              "column": 305,
+              "offset": 366233,
+              "length": 149,
+              "excerpt": "…vs(_s.get(a),\"globalhint_\"+_,\"icon\"+_)),w.innerHTML=(e=>{const t=new RegExp(`[${Object.keys(P).map((e=>z(e))).join(\"\")}]`,\"g\");return e.replace(t,(e=>P[e]||e))})(r).split(\"\\n\").joi…"
+            },
+            {
+              "path": "extension.js",
+              "line": 801,
+              "column": 1,
+              "offset": 468736,
+              "length": 13,
+              "excerpt": "M.innerHTML=j,M=null)}));const D=me(\"span\",t.uuid,\"hp\");if(t.origin){F=me(\"a\",t.uuid,\"hp_origin\"),F.setAttribute(\"href\",t.origin.url),F.setA…"
+            },
+            {
+              "path": "extension.js",
+              "line": 850,
+              "column": 58,
+              "offset": 492135,
+              "length": 13,
+              "excerpt": "…permonkey/i,\"Tampermonkey<sup>®</sup>\"),A.innerHTML=g;const b=fe(\"div\",\"social\",\"social\");b.textContent=\" \"+xt(\"by_0name0\",\"Jan Biniok\"),b.appendChild(Zs.createSocialButtons()),A.a…"
+            },
+            {
+              "path": "extension.js",
+              "line": 855,
+              "column": 443,
+              "offset": 494852,
+              "length": 37,
+              "excerpt": "…const t=document.createElement(\"style\");t.innerHTML=e.options.layout_user_css,"
+            },
+            {
+              "path": "extension.js",
+              "line": 891,
+              "column": 341,
+              "offset": 511882,
+              "length": 37,
+              "excerpt": "…const t=document.createElement(\"style\");t.innerHTML=e.options.layout_user_css,(document.head||document.body||document.documentElement||document).appendChild(t)}"
+            },
+            {
+              "path": "extension.js",
+              "line": 915,
+              "column": 310,
+              "offset": 523157,
+              "length": 13,
+              "excerpt": "…fa-'+Os.get(\"error\")+'\"></i>&nbsp;';e||(s.innerHTML=t,t=\"\"),a.innerHTML=t+Zs.safeTagsReplace(i).replace(/\\n/g,\"<br />\")}r.appendChild(s),r.appendChild(a),n.appendChild(r)})),p.appe…"
+            },
+            {
+              "path": "extension.js",
+              "line": 915,
+              "column": 330,
+              "offset": 523177,
+              "length": 59,
+              "excerpt": "…+'\"></i>&nbsp;';e||(s.innerHTML=t,t=\"\"),a.innerHTML=t+Zs.safeTagsReplace(i).replace(/\\n/g,\"<br />\")}r.appendChild(s),r.appendChild(a),n.appendChild(r)})),p.appendChild(n)}));const…"
+            },
+            {
+              "path": "extension.js",
+              "line": 915,
+              "column": 148,
+              "offset": 522995,
+              "length": 13,
+              "excerpt": "…'+Os.get(\"critical\")+'\"></i>&nbsp;';e||(s.innerHTML=t,t=\"\"),a.innerHTML=t+Zs.safeTagsReplace(i).replace(/\\n/g,\"<br />\")}else if(\"errors\"==t){let t='<i class=\"far fa-'+Os.get(\"error…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "key-listener",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Listens for key presses",
+          "detail": "Most often used for keyboard shortcuts. It matters more in a script that runs on every page.",
+          "api": null,
+          "attack": null,
+          "count": 11,
+          "evidence": [
+            {
+              "path": "extension.js",
+              "line": 311,
+              "column": 189,
+              "offset": 148163,
+              "length": 80,
+              "excerpt": "…),e.addEventListener(\"click\",(()=>t())),Ut.addEventListener(\"keydown\",(e=>{27==e.keyCode&&(t(),e.preventDefault())}),!0),Ut.setAttribute(\"tabindex\",0)}return!0},hideDialog:()=>{1==…"
+            },
+            {
+              "path": "extension.js",
+              "line": 577,
+              "column": 20,
+              "offset": 362304,
+              "length": 35,
+              "excerpt": ";r.input.inserted||r.input.addEventListener(\"keyup\",s);const o=fe(\"span\",\"color_choosed\",t.name,i,\"col\");return r.col=o,r.elem.appendChild(r.col),s.call(r.inpu…"
+            },
+            {
+              "path": "extension.js",
+              "line": 582,
+              "column": 1,
+              "offset": 364725,
+              "length": 56,
+              "excerpt": "i.addEventListener(\"keyup\",(e=>{e&&13==e.keyCode&&s()})),n.appendChild(i),n.appendChild(r),t.appendChild(n),t},createSocialButtons:()=>{cons…"
+            },
+            {
+              "path": "extension.js",
+              "line": 597,
+              "column": 233,
+              "offset": 372001,
+              "length": 75,
+              "excerpt": "…abIndex=0,d.addEventListener(\"click\",m),d.addEventListener(\"keypress\",(e=>{const{keyCode:t}=e;13!=t&&32!=t||m(e)})),s.addEventListener(\"click\",m),d.setAttribute(\"name\",\"tabview_tab…"
+            },
+            {
+              "path": "extension.js",
+              "line": 631,
+              "column": 70,
+              "offset": 388073,
+              "length": 600,
+              "excerpt": "…nt.includes(\"Mac\")?\"mac\":\"other\";let de;window.addEventListener(\"keydown\",(e=>{let t,n,i=!1;if(\"keydown\"==e.type&&!e.defaultPrevented){if(27==e.keyCode){if(t=d.getTabById(\"dashboar…"
+            },
+            {
+              "path": "extension.js",
+              "line": 632,
+              "column": 208,
+              "offset": 388682,
+              "length": 600,
+              "excerpt": "…(),e.preventDefault(),!1):void 0}}),!0),window.addEventListener(\"keydown\",(e=>{let t,n,i=!1;if(\"keydown\"==e.type&&!e.defaultPrevented){if(112==e.keyCode)t=d.getTabById(\"help\"),t&&t…"
+            },
+            {
+              "path": "extension.js",
+              "line": 793,
+              "column": 225,
+              "offset": 465359,
+              "length": 39,
+              "excerpt": "…([x,R,C,E],(e=>{e.onShow&&e.onShow()})),window.addEventListener(\"keydown\",G,!1)},onClose:e=>{let t;return V([x,R,C,E],(n=>{if(n.onClose&&n.onClose(e))return t=!0,!1})),t||window.re…"
+            },
+            {
+              "path": "extension.js",
+              "line": 825,
+              "column": 14,
+              "offset": 479982,
+              "length": 63,
+              "excerpt": ";A.inserted||A.addEventListener(\"keyup\",(()=>{h!=A.value&&(h=A.value,d())}));const p=fe(\"span\",\"filter_checkbox\",null,e.id+\"_checkbox_wrapper\"),f=It(p).h…"
+            },
+            {
+              "path": "extension.js",
+              "line": 839,
+              "column": 385,
+              "offset": 487181,
+              "length": 61,
+              "excerpt": "…\",\"false\"),nt=e.value=n,i=e,i.inserted||i.addEventListener(\"keyup\",(()=>{nt!=i.value&&(nt=i.value)}))}it&&it.init&&it.init(i),i&&l.appendChild(i,!0)"
+            },
+            {
+              "path": "extension.js",
+              "line": 892,
+              "column": 52,
+              "offset": 512054,
+              "length": 264,
+              "excerpt": "….log(\"MenuCmdKeyListeners initialized\"),document.body.addEventListener(\"keydown\",(e=>{e.altKey||e.ctrlKey||e.shiftKey||Object.keys(d).forEach((t=>{const n=d[t];n&&e.key==n.key&&(co…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "message-no-origin",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Accepts window messages without an obvious origin check",
+          "detail": "Any page or frame can post a message. The handler doesn't appear to check who sent it.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "extension.js",
+              "line": 612,
+              "column": 352,
+              "offset": 379255,
+              "length": 600,
+              "excerpt": "…ppend(r,s).appendTo(document.body),g=!0,window.addEventListener(\"message\",(e=>{let t;const r=e.data.clicked||e.data.type,s=e.data.amount,o=e.data.currency,a=e.data.redirect_url"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "external-message",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Accepts messages from other extensions or sites",
+          "detail": "Check that the handler confirms who is calling before it acts.",
+          "api": null,
+          "attack": null,
+          "count": 4,
+          "evidence": [
+            {
+              "path": "extension.js",
+              "line": 267,
+              "column": 32,
+              "offset": 126910,
+              "length": 43,
+              "excerpt": "addListener:function(e){return ke.runtime.onConnectExternal.addListener(e)}},onMessageExternal:{addListener:function(e){return ke.runtime.onMessageExternal.addListener(e)}…"
+            },
+            {
+              "path": "extension.js",
+              "line": 267,
+              "column": 128,
+              "offset": 127006,
+              "length": 43,
+              "excerpt": "…xternal:{addListener:function(e){return ke.runtime.onMessageExternal.addListener(e)}},onMessage:{...Be.onMessage,addDynamicListener:e=>{const t=(t,n,i)=>e(t,n,i);ke.runtime.onUserS…"
+            },
+            {
+              "path": "background.js",
+              "line": 252,
+              "column": 9,
+              "offset": 119149,
+              "length": 42,
+              "excerpt": ";return C.runtime.onConnectExternal.addListener(e)}},onMessageExternal:{addListener:function(e){if(!pt)throw new Error(\"extension.onMessageExternal…"
+            },
+            {
+              "path": "background.js",
+              "line": 252,
+              "column": 241,
+              "offset": 119381,
+              "length": 42,
+              "excerpt": "…n-persistent background pages!\");return C.runtime.onMessageExternal.addListener(e)}},onMessage:{...O.onMessage,addDynamicListener:e=>{const t=(t,n,r)=>e(t,n,r)"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "eval",
+          "axis": "code",
+          "category": "remote-code",
+          "severity": "low",
+          "points": 2,
+          "title": "Runs text as code",
+          "detail": "eval or the Function constructor turns a string into running code. If that string can come from a server or a page, so can the behaviour. This extension's policy blocks it on its own pages, so these are probably unused library fallbacks.",
+          "api": null,
+          "attack": null,
+          "count": 6,
+          "evidence": [
+            {
+              "path": "vendor/eslint/eslint.js",
+              "line": 221,
+              "column": 290,
+              "offset": 109357,
+              "length": 94,
+              "excerpt": "…ength),g=[],l=0;l<f;l++)g.push(\"$\"+l);e=Function(\"binder\",\"return function (\"+g.join(\",\")+\"){ return binder.apply(this,arguments); }\")(function(){if(this instanceof e){var m=h.appl…"
+            },
+            {
+              "path": "vendor/eslint/eslint.js",
+              "line": 224,
+              "column": 71,
+              "offset": 110667,
+              "length": 33,
+              "excerpt": "…ndefined\"===typeof g){a:if(e){try{var m=Function(\"return function*() {}\")();break a}catch(k){}m=void 0}else m=!1;g=m?f(m):!1}return f(l)===g}},function(q,d,a){var c=a(341),h=a(343)…"
+            },
+            {
+              "path": "vendor/eslint/eslint.js",
+              "line": 386,
+              "column": 152,
+              "offset": 193401,
+              "length": 35,
+              "excerpt": "…);q.exports=function(h){try{if(c)return Function('return require(\"'+h+'\")')()}catch(b){}}},function(q){q.exports={IndexSizeError:{s:\"INDEX_SIZE_ERR\",c:1,m:1},DOMStringSizeError:{s:…"
+            },
+            {
+              "path": "vendor/eslint/eslint.js",
+              "line": 458,
+              "column": 365,
+              "offset": 230613,
+              "length": 38,
+              "excerpt": "…balThis?globalThis.regeneratorRuntime=q:Function(\"r\",\"regeneratorRuntime = r\")(q)}},function(q,d,a){function c(Y){return!(Y!==K&&Y[T]!==K)}function h(Y){switch(Y){case 3:return da.…"
+            },
+            {
+              "path": "vendor/eslint/eslint.js",
+              "line": 872,
+              "column": 425,
+              "offset": 471487,
+              "length": 122,
+              "excerpt": "…&&(na=w.processCode(na,ja));try{var Fa=(new Function(\"self\",\"RULES\",\"formats\",\"root\",\"refVal\",\"defaults\",\"customRules\","
+            },
+            {
+              "path": "content.js",
+              "line": 68,
+              "column": 275,
+              "offset": 33345,
+              "length": 11,
+              "excerpt": "…((()=>{s()}))},Es=(e,t)=>{let n,o;try{o=(0,eval)(e)}catch(e){n=e.message||e}return t&&t(n),o},Is=({sendPrefix:e,listenPrefix:n,cloneInto:o})=>{const s=e=>o?o(e,_t.document):e,i=At(…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "strip-headers",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Mentions browser security headers",
+          "detail": "The code refers to headers that stop sites being framed or running injected scripts. Check whether it removes them.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "background.js",
+              "line": 950,
+              "column": 381,
+              "offset": 538502,
+              "length": 25,
+              "excerpt": "…ity-policy\",operation:\"remove\"},{header:\"content-security-policy\",operation:\"remove\"}]}}):s&&a.push(s),"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "request-headers",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Reads or changes request headers",
+          "detail": "Headers can carry sign-in tokens.",
+          "api": null,
+          "attack": null,
+          "count": 4,
+          "evidence": [
+            {
+              "path": "background.js",
+              "line": 264,
+              "column": 151,
+              "offset": 124774,
+              "length": 51,
+              "excerpt": "…n-persistent background pages!\");return C.webRequest.onBeforeSendHeaders.addListener(e,t,n)},addDynamicListener:(e,t,n)=>C.webRequest.onBeforeSendHeaders.addListener(e,t,n),removeL…"
+            },
+            {
+              "path": "background.js",
+              "line": 264,
+              "column": 232,
+              "offset": 124855,
+              "length": 51,
+              "excerpt": "…ner(e,t,n)},addDynamicListener:(e,t,n)=>C.webRequest.onBeforeSendHeaders.addListener(e,t,n),removeListener:e=>C.webRequest.onBeforeSendHeaders.removeListener(e),hasListener:e=>C.we…"
+            },
+            {
+              "path": "background.js",
+              "line": 265,
+              "column": 149,
+              "offset": 125230,
+              "length": 49,
+              "excerpt": "…n-persistent background pages!\");return C.webRequest.onHeadersReceived.addListener(e,t,n)},addDynamicListener:(e,t,n)=>C.webRequest.onHeadersReceived.addListener(e,t,n),removeListe…"
+            },
+            {
+              "path": "background.js",
+              "line": 265,
+              "column": 228,
+              "offset": 125309,
+              "length": 49,
+              "excerpt": "…ner(e,t,n)},addDynamicListener:(e,t,n)=>C.webRequest.onHeadersReceived.addListener(e,t,n),removeListener:e=>C.webRequest.onHeadersReceived.removeListener(e),hasListener:e=>C.webReq…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "network-insecure",
+          "axis": "code",
+          "category": "network",
+          "severity": "low",
+          "points": 2,
+          "title": "Has unencrypted web addresses",
+          "detail": "Anything loaded over http:// can be read or changed in transit. Some may be plain links. Found: a.userscript.grobilan, userscripts-mirror.org, contactbyweb.com, socialfixer.com, userscripts.com, userscripts.org and 5 more.",
+          "api": null,
+          "attack": null,
+          "count": 11,
+          "evidence": [
+            {
+              "path": "extension.js",
+              "line": 353,
+              "column": 136,
+              "offset": 254554,
+              "length": 46,
+              "excerpt": "http://a.userscript.grobilan:8081/matomo.php"
+            },
+            {
+              "path": "extension.js",
+              "line": 383,
+              "column": 131,
+              "offset": 268559,
+              "length": 45,
+              "excerpt": "http://userscripts-mirror.org/scripts/show/"
+            },
+            {
+              "path": "extension.js",
+              "line": 383,
+              "column": 254,
+              "offset": 268682,
+              "length": 44,
+              "excerpt": "http://contactbyweb.com/userscripts-mirror"
+            },
+            {
+              "path": "extension.js",
+              "line": 401,
+              "column": 138,
+              "offset": 276572,
+              "length": 24,
+              "excerpt": "http://socialfixer.com/"
+            },
+            {
+              "path": "extension.js",
+              "line": 699,
+              "column": 65,
+              "offset": 420365,
+              "length": 25,
+              "excerpt": "http://userscripts.com/"
+            },
+            {
+              "path": "extension.js",
+              "line": 699,
+              "column": 24,
+              "offset": 420324,
+              "length": 25,
+              "excerpt": "http://userscripts.org/"
+            },
+            {
+              "path": "background.js",
+              "line": 308,
+              "column": 128,
+              "offset": 145788,
+              "length": 43,
+              "excerpt": "http://tampermonkey.net/"
+            },
+            {
+              "path": "background.js",
+              "line": 311,
+              "column": 222,
+              "offset": 147051,
+              "length": 75,
+              "excerpt": "http://coffeescript.org/browser-compiler/coffeescript.js"
+            },
+            {
+              "path": "background.js",
+              "line": 317,
+              "column": 446,
+              "offset": 150015,
+              "length": 22,
+              "excerpt": "http://xkcd.com/970/"
+            },
+            {
+              "path": "background.js",
+              "line": 920,
+              "column": 88,
+              "offset": 524141,
+              "length": 33,
+              "excerpt": "http://willneverexist.tmnk.net/"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "native-message",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "info",
+          "points": 0,
+          "title": "Talks to a program on the computer",
+          "detail": "Find out which program this is and review it as well. Fossick can only see the extension's side. This extension doesn't ask for the permission this needs, so the code can't work here. It is probably part of a shared library.",
+          "api": null,
+          "attack": null,
+          "count": 3,
+          "evidence": [
+            {
+              "path": "extension.js",
+              "line": 412,
+              "column": 13,
+              "offset": 281740,
+              "length": 45,
+              "excerpt": "}),15e3)})),Re.runtime.sendNativeMessage(\"application\",e)]);return void 0!==t&&A(t),n}catch(e){throw console.error(\"sendNativeMessage\",e),e}finally{Ye.r…"
+            },
+            {
+              "path": "offscreen.js",
+              "line": 37,
+              "column": 365,
+              "offset": 28161,
+              "length": 44,
+              "excerpt": "…0,o(`timeout: ${n.method}`)}),15e3)})),V.runtime.sendNativeMessage(\"application\",n)]);return void 0!==e&&a(e),t}catch(n){throw console.error(\"sendNativeMessage\",n),n}finally{"
+            },
+            {
+              "path": "background.js",
+              "line": 454,
+              "column": 113,
+              "offset": 302512,
+              "length": 44,
+              "excerpt": "…0,r(`timeout: ${e.method}`)}),15e3)})),M.runtime.sendNativeMessage(\"application\",e)]);return void 0!==t&&J(t),n}catch(e){throw console.error(\"sendNativeMessage\",e),e}finally{st.re…"
+            }
+          ],
+          "links": []
+        }
+      ],
+      "permissions": [
+        {
+          "name": "userScripts",
+          "severity": "high",
+          "summary": "Run scripts supplied at run time, which store review never saw.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "cookies",
+          "severity": "medium",
+          "summary": "Read and change cookies, including sign-in sessions, for the sites it can reach.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "declarativeNetRequestWithHostAccess",
+          "severity": "medium",
+          "summary": "Block, redirect or change requests on sites it can reach, using rules.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "downloads",
+          "severity": "medium",
+          "summary": "Start, watch and change downloads.",
+          "optional": true,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "scripting",
+          "severity": "medium",
+          "summary": "Run code inside pages on the sites it can reach.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "tabs",
+          "severity": "medium",
+          "summary": "See the address and title of every open tab.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        },
+        {
+          "name": "webNavigation",
+          "severity": "medium",
+          "summary": "See every page visit as it happens.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "webRequest",
+          "severity": "medium",
+          "summary": "Watch network requests for the sites it can reach.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "webRequestBlocking",
+          "severity": "medium",
+          "summary": "Block, redirect or change network requests as they happen.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "clipboardWrite",
+          "severity": "low",
+          "summary": "Replace what is on the clipboard.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        },
+        {
+          "name": "idle",
+          "severity": "low",
+          "summary": "See when the computer is idle or locked.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "notifications",
+          "severity": "low",
+          "summary": "Show desktop notifications.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "offscreen",
+          "severity": "low",
+          "summary": "Run hidden pages in the background.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "alarms",
+          "severity": "info",
+          "summary": "Run code on a timer.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "contextMenus",
+          "severity": "info",
+          "summary": "Add items to the right-click menu.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "storage",
+          "severity": "info",
+          "summary": "Save its own settings.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        },
+        {
+          "name": "unlimitedStorage",
+          "severity": "info",
+          "summary": "Save more of its own data than the usual limit.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        }
+      ],
+      "hosts": [
+        {
+          "pattern": "<all_urls>",
+          "scope": "all",
+          "host": "every site",
+          "sensitive": null,
+          "from": "host permission"
+        },
+        {
+          "pattern": "chrome://favicon/",
+          "scope": "site",
+          "host": "favicon",
+          "sensitive": null,
+          "from": "host permission"
+        }
+      ],
+      "contentScripts": [],
+      "csp": [
+        {
+          "scope": "extension pages",
+          "declared": false,
+          "raw": "script-src 'self'; object-src 'self'",
+          "directives": [
+            {
+              "name": "script-src",
+              "values": [
+                "'self'"
+              ]
+            },
+            {
+              "name": "object-src",
+              "values": [
+                "'self'"
+              ]
+            }
+          ]
+        }
+      ],
+      "endpoints": [
+        {
+          "host": "a.tampermonkey.net",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://a.tampermonkey.net/matomo.php"
+          ],
+          "files": [
+            "extension.js",
+            "offscreen.js",
+            "background.js"
+          ]
+        },
+        {
+          "host": "a.userscript.grobilan",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "insecure"
+          ],
+          "urls": [
+            "http://a.userscript.grobilan:8081/matomo.php"
+          ],
+          "files": [
+            "extension.js",
+            "offscreen.js",
+            "background.js"
+          ]
+        },
+        {
+          "host": "accounts.google.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://accounts.google.com/o/oauth2/v2/auth"
+          ],
+          "files": [
+            "extension.js",
+            "background.js"
+          ]
+        },
+        {
+          "host": "accounts.tampermonkey.net",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://accounts.tampermonkey.net/e/oauth2/v1"
+          ],
+          "files": [
+            "extension.js",
+            "background.js"
+          ]
+        },
+        {
+          "host": "api.dropboxapi.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://api.dropboxapi.com/2/files/list_folder",
+            "https://api.dropboxapi.com/2/files/delete",
+            "https://api.dropboxapi.com/2/auth/token/revoke"
+          ],
+          "files": [
+            "extension.js",
+            "background.js"
+          ]
+        },
+        {
+          "host": "api.onedrive.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://api.onedrive.com/v1.0/drive/special",
+            "https://api.onedrive.com/v1.0/drive/special/approot::/content",
+            "https://api.onedrive.com/v1.0/drive/special/approot",
+            "https://api.onedrive.com/v1.0/drive/items/"
+          ],
+          "files": [
+            "extension.js",
+            "background.js"
+          ]
+        },
+        {
+          "host": "bitbucket.org",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://bitbucket.org/",
+            "https://bitbucket.org//issues"
+          ],
+          "files": [
+            "extension.js",
+            "background.js"
+          ]
+        },
+        {
+          "host": "blacklist.tampermonkey.net",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://blacklist.tampermonkey.net/get.php"
+          ],
+          "files": [
+            "background.js"
+          ]
+        },
+        {
+          "host": "cdnjs.cloudflare.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://cdnjs.cloudflare.com/ajax/libs/babel-standalone/6.18.2/babel.js",
+            "https://cdnjs.cloudflare.com/ajax/libs/babel-polyfill/6.16.0/polyfill.js"
+          ],
+          "files": [
+            "background.js"
+          ]
+        },
+        {
+          "host": "cloud-api.yandex.net",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://cloud-api.yandex.net/v1/disk/"
+          ],
+          "files": [
+            "extension.js",
+            "background.js"
+          ]
+        },
+        {
+          "host": "coffeescript.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "insecure"
+          ],
+          "urls": [
+            "http://coffeescript.org/browser-compiler/coffeescript.js"
+          ],
+          "files": [
+            "background.js"
+          ]
+        },
+        {
+          "host": "contactbyweb.com",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "insecure"
+          ],
+          "urls": [
+            "http://contactbyweb.com/userscripts-mirror"
+          ],
+          "files": [
+            "extension.js",
+            "background.js"
+          ]
+        },
+        {
+          "host": "content.dropboxapi.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://content.dropboxapi.com/2/files/download",
+            "https://content.dropboxapi.com/2/files/upload"
+          ],
+          "files": [
+            "extension.js",
+            "background.js"
+          ]
+        },
+        {
+          "host": "eslint.org",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://eslint.org/",
+            "https://eslint.org/docs/rules/accessor-pairs",
+            "https://eslint.org/docs/rules/array-bracket-newline",
+            "https://eslint.org/docs/rules/array-bracket-spacing",
+            "https://eslint.org/docs/rules/array-callback-return"
+          ],
+          "files": [
+            "vendor/eslint/eslint.js",
+            "background.js"
+          ]
+        },
+        {
+          "host": "forum.userstyles.org",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://forum.userstyles.org/post/discussion?Discussion/StyleID="
+          ],
+          "files": [
+            "extension.js",
+            "background.js"
+          ]
+        },
+        {
+          "host": "gist.github.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://gist.github.com/"
+          ],
+          "files": [
+            "extension.js",
+            "background.js"
+          ]
+        },
+        {
+          "host": "github.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://github.com/narcolepticinsomniac",
+            "https://github.com/openstyles/stylus",
+            "https://github.com/",
+            "https://github.com//issues",
+            "https://github.com/derjanb"
+          ],
+          "files": [
+            "extension.js",
+            "vendor/eslint/eslint.js",
+            "background.js"
+          ]
+        },
+        {
+          "host": "gitlab.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://gitlab.com/",
+            "https://gitlab.com//issues"
+          ],
+          "files": [
+            "extension.js",
+            "background.js"
+          ]
+        },
+        {
+          "host": "greasyfork.org",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://greasyfork.org/scripts/",
+            "https://greasyfork.org/scripts//feedback",
+            "https://greasyfork.org/scripts//code"
+          ],
+          "files": [
+            "extension.js",
+            "background.js"
+          ]
+        },
+        {
+          "host": "icons.duckduckgo.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://icons.duckduckgo.com/ip2/.ico",
+            "https://icons.duckduckgo.com/ip2/"
+          ],
+          "files": [
+            "extension.js",
+            "cache.js"
+          ]
+        },
+        {
+          "host": "login.live.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://login.live.com/oauth20_authorize.srf"
+          ],
+          "files": [
+            "extension.js",
+            "background.js"
+          ]
+        },
+        {
+          "host": "notify.dropboxapi.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://notify.dropboxapi.com/2/files/list_folder/longpoll"
+          ],
+          "files": [
+            "extension.js",
+            "background.js"
+          ]
+        },
+        {
+          "host": "oauth.yandex.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://oauth.yandex.com/authorize"
+          ],
+          "files": [
+            "extension.js",
+            "background.js"
+          ]
+        },
+        {
+          "host": "opencollective.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://opencollective.com/eslint"
+          ],
+          "files": [
+            "vendor/eslint/eslint.js"
+          ]
+        },
+        {
+          "host": "openuserjs.org",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://openuserjs.org/scripts//",
+            "https://openuserjs.org/scripts/",
+            "https://openuserjs.org/scripts///issues",
+            "https://openuserjs.org/scripts///source"
+          ],
+          "files": [
+            "extension.js",
+            "background.js"
+          ]
+        },
+        {
+          "host": "raw.githubusercontent.com",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "paste"
+          ],
+          "urls": [
+            "https://raw.githubusercontent.com/ajv-validator/ajv/master/lib/refs/data.json"
+          ],
+          "files": [
+            "vendor/eslint/eslint.js"
+          ]
+        },
+        {
+          "host": "sleazyfork.org",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://sleazyfork.org/scripts/",
+            "https://sleazyfork.org/scripts//feedback",
+            "https://sleazyfork.org/scripts//code"
+          ],
+          "files": [
+            "extension.js",
+            "background.js"
+          ]
+        },
+        {
+          "host": "socialfixer.com",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "insecure"
+          ],
+          "urls": [
+            "http://socialfixer.com/"
+          ],
+          "files": [
+            "extension.js",
+            "background.js"
+          ]
+        },
+        {
+          "host": "stuk.github.io",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://stuk.github.io/jszip/documentation/howto/read_zip.html"
+          ],
+          "files": [
+            "extension.js",
+            "background.js"
+          ]
+        },
+        {
+          "host": "tampermonkey.net",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "insecure"
+          ],
+          "urls": [
+            "http://tampermonkey.net/"
+          ],
+          "files": [
+            "background.js"
+          ]
+        },
+        {
+          "host": "tmnk.net",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "insecure"
+          ],
+          "urls": [
+            "http://tmnk.net/faq"
+          ],
+          "files": [
+            "content.js"
+          ]
+        },
+        {
+          "host": "userscripts-mirror.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "insecure"
+          ],
+          "urls": [
+            "http://userscripts-mirror.org/scripts/show/",
+            "http://userscripts-mirror.org/scripts/review/"
+          ],
+          "files": [
+            "extension.js",
+            "background.js"
+          ]
+        },
+        {
+          "host": "userscripts.com",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "insecure"
+          ],
+          "urls": [
+            "http://userscripts.com/"
+          ],
+          "files": [
+            "extension.js"
+          ]
+        },
+        {
+          "host": "userscripts.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "insecure"
+          ],
+          "urls": [
+            "http://userscripts.org/"
+          ],
+          "files": [
+            "extension.js"
+          ]
+        },
+        {
+          "host": "userstyles.org",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://userstyles.org/styles/"
+          ],
+          "files": [
+            "extension.js",
+            "background.js"
+          ]
+        },
+        {
+          "host": "webdav.yandex.ru",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://webdav.yandex.ru/"
+          ],
+          "files": [
+            "extension.js",
+            "background.js"
+          ]
+        },
+        {
+          "host": "willneverexist.tmnk.net",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "insecure"
+          ],
+          "urls": [
+            "http://willneverexist.tmnk.net/"
+          ],
+          "files": [
+            "background.js"
+          ]
+        },
+        {
+          "host": "www.dropbox.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.dropbox.com/oauth2/authorize"
+          ],
+          "files": [
+            "extension.js",
+            "background.js"
+          ]
+        },
+        {
+          "host": "www.facebook.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.facebook.com/fluffbustingpurity",
+            "https://www.facebook.com/groups/SocialFixerUsersSupport/",
+            "https://www.facebook.com/tampermonkey"
+          ],
+          "files": [
+            "extension.js",
+            "background.js"
+          ]
+        },
+        {
+          "host": "www.fbpurity.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.fbpurity.com/"
+          ],
+          "files": [
+            "extension.js",
+            "background.js"
+          ]
+        },
+        {
+          "host": "www.google.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.google.com/s2/favicons?sz=64&domain=",
+            "https://www.google.com/s2/favicons"
+          ],
+          "files": [
+            "extension.js",
+            "cache.js"
+          ]
+        },
+        {
+          "host": "www.googleapis.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.googleapis.com/auth/drive.appdata",
+            "https://www.googleapis.com/drive/v3/files",
+            "https://www.googleapis.com/drive/v3/files/",
+            "https://www.googleapis.com/",
+            "https://www.googleapis.com/drive/v3/changes/"
+          ],
+          "files": [
+            "extension.js",
+            "background.js"
+          ]
+        },
+        {
+          "host": "www.instagram.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.instagram.com/der_jan_b/"
+          ],
+          "files": [
+            "extension.js"
+          ]
+        },
+        {
+          "host": "www.nczonline.net",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.nczonline.net/"
+          ],
+          "files": [
+            "vendor/eslint/eslint.js"
+          ]
+        },
+        {
+          "host": "www.tampermonkey.net",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.tampermonkey.net/faq.php",
+            "https://www.tampermonkey.net/contrib.php?embedded=2",
+            "https://www.tampermonkey.net/bug",
+            "https://www.tampermonkey.net/",
+            "https://www.tampermonkey.net/changelog.php"
+          ],
+          "files": [
+            "extension.js",
+            "background.js"
+          ]
+        },
+        {
+          "host": "xkcd.com",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "insecure"
+          ],
+          "urls": [
+            "http://xkcd.com/970/"
+          ],
+          "files": [
+            "background.js"
+          ]
+        },
+        {
+          "host": "bugs.chromium.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "https://bugs.chromium.org/p/chromium/issues/detail?id=777076",
+            "https://bugs.chromium.org/p/chromium/issues/detail?id=159303"
+          ],
+          "files": [
+            "extension.js"
+          ]
+        },
+        {
+          "host": "json-schema.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "http://json-schema.org/draft-04/schema",
+            "http://json-schema.org/schema",
+            "http://json-schema.org/draft-07/schema"
+          ],
+          "files": [
+            "vendor/eslint/eslint.js"
+          ]
+        },
+        {
+          "host": "www.w3.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "http://www.w3.org/2000/svg",
+            "http://www.w3.org/1999/xlink",
+            "http://www.w3.org/1999/xhtml"
+          ],
+          "files": [
+            "extension.js",
+            "background.js",
+            "content.js"
+          ]
+        }
+      ],
+      "libraries": [],
+      "files": [
+        {
+          "path": "_locales/ar/messages.json",
+          "size": 47596,
+          "sha256": "9e261aaf0860ee36a1cb4cf556d88459ba701f33db0d5ceb5470bed358981980"
+        },
+        {
+          "path": "_locales/be/messages.json",
+          "size": 70281,
+          "sha256": "15eac4a5bd6272281acc6e11ceac61940f141a7f5fb348f499b95d79772f0998"
+        },
+        {
+          "path": "_locales/cs/messages.json",
+          "size": 26976,
+          "sha256": "ad77552aaf02eb1b7972015cff176f56c73304e90b4d8b3ca0e864dbf08d0117"
+        },
+        {
+          "path": "_locales/da/messages.json",
+          "size": 46484,
+          "sha256": "9c0f7507a0b7a9deacb4d645c4837f6f4d33fb7915d98445d03e21922e9f3a84"
+        },
+        {
+          "path": "_locales/de/messages.json",
+          "size": 47410,
+          "sha256": "a949c1c15339810df6e065bf2ba6b45fa77bac3118ce7655b47cdcf13d0c53de"
+        },
+        {
+          "path": "_locales/el/messages.json",
+          "size": 60964,
+          "sha256": "c5a8f99d949491b0e355397e909600a217383fef6a775fd98343b8c49e99a98b"
+        },
+        {
+          "path": "_locales/en/messages.json",
+          "size": 50222,
+          "sha256": "990c2548e0252dbf8ea1f246e90252fd5fb8e78828570d00e5c4d31dd406654f"
+        },
+        {
+          "path": "_locales/es/messages.json",
+          "size": 55062,
+          "sha256": "222c4fb35b196c9ca00bb780ac7094c2a7458e75778019c5108fc6bc5153a3d2"
+        },
+        {
+          "path": "_locales/fr/messages.json",
+          "size": 53011,
+          "sha256": "5eccc22f1acc143e2f2b79bbe2ad33b82881b4b559e693c6498b074f6d3c3a06"
+        },
+        {
+          "path": "_locales/he/messages.json",
+          "size": 57895,
+          "sha256": "124b95fde027a9244d8ece07ddf8805e9870bbd6ffde6798de1caf1a213ffba1"
+        },
+        {
+          "path": "_locales/hi/messages.json",
+          "size": 55639,
+          "sha256": "e6f86ef5f4743c5d8a3671c3acc67a34b3d56b15a6946b9df5da158ae2b14f85"
+        },
+        {
+          "path": "_locales/hr/messages.json",
+          "size": 36053,
+          "sha256": "75612b0507a2a549c95c4c667b43166e3c665ec1059bd3baa7aab4d60a74bba1"
+        },
+        {
+          "path": "_locales/hu/messages.json",
+          "size": 23738,
+          "sha256": "e93885b25d52f2cbf9c16376d528e612ecdd1779038d4df5e332639e6416ad96"
+        },
+        {
+          "path": "_locales/id/messages.json",
+          "size": 19411,
+          "sha256": "74e454e1d18baca16d632a21cfaaa43a85484b1674cf47cac301a54f4ddbe747"
+        },
+        {
+          "path": "_locales/it/messages.json",
+          "size": 53691,
+          "sha256": "f4a1b3daf8ff95e9135048f13175c401128dffb12cc90c75085fb5cd59500737"
+        },
+        {
+          "path": "_locales/ja/messages.json",
+          "size": 60142,
+          "sha256": "882d08b7a32e8466049b7024425c288fefaf108a0b0d71c3db4af48ce07be906"
+        },
+        {
+          "path": "_locales/ko/messages.json",
+          "size": 30071,
+          "sha256": "7d482c17200796c9aea247e956dcde4a5c4bac160bfe4973c70044d001325641"
+        },
+        {
+          "path": "_locales/mk/messages.json",
+          "size": 61022,
+          "sha256": "6f394355ec59f73ad1617a4e81f3f8fcd454763b85403b2c9508a6a7d5aea361"
+        },
+        {
+          "path": "_locales/nb/messages.json",
+          "size": 29297,
+          "sha256": "bc02016086dd6d147c5cbc98005aab169921c86e2362a03163069871fed8876e"
+        },
+        {
+          "path": "_locales/nl/messages.json",
+          "size": 37460,
+          "sha256": "c3f37df63f28f77a7c1b9d8ce8df9cb50ce9aa17a5c8c9bb98e0a116df24b1ca"
+        },
+        {
+          "path": "_locales/pl/messages.json",
+          "size": 31428,
+          "sha256": "13bff32eb4a590f724e99732eacb7e71e498abfe687590dc87fb6efc0a7e284c"
+        },
+        {
+          "path": "_locales/pt_BR/messages.json",
+          "size": 54191,
+          "sha256": "27fbed6a33574e94072fe5b788960d9ce2990c339f0d42aff3b02b7d1a9a6104"
+        },
+        {
+          "path": "_locales/pt_PT/messages.json",
+          "size": 54686,
+          "sha256": "e0ad0d8de3827a8e433e35d618ccbce8947dad635aca5b6245c21c8fd6d9bc6a"
+        },
+        {
+          "path": "_locales/ru/messages.json",
+          "size": 69864,
+          "sha256": "ccd388569b0730939369d410e5566b149dae88a1b1fc3afc7001b99ada2df26f"
+        },
+        {
+          "path": "_locales/sk/messages.json",
+          "size": 27368,
+          "sha256": "0b04c4373e52cbe758b9703c003f880e1abbeb52b65bec6e58484426b4a73b38"
+        },
+        {
+          "path": "_locales/sr/messages.json",
+          "size": 36061,
+          "sha256": "08a10816059812d60978f7d09e8ce72b369c10ec19c1d14053045ec1f621f4b5"
+        },
+        {
+          "path": "_locales/tr/messages.json",
+          "size": 44274,
+          "sha256": "6b0ab64675c5aca9446fd4e38f653e17fb6c95c0d22f6d1376f11b4a869e437f"
+        },
+        {
+          "path": "_locales/uk/messages.json",
+          "size": 68749,
+          "sha256": "997e98c178123fe1a53e413e73ae5f55592041f9efb99ab13b03dc95d9207cfe"
+        },
+        {
+          "path": "_locales/vi/messages.json",
+          "size": 57457,
+          "sha256": "d5d7912b71c367d89ab47de49edfb6df2d2f8d1b2b4e66d97c1be94232f30e29"
+        },
+        {
+          "path": "_locales/zh_CN/messages.json",
+          "size": 40576,
+          "sha256": "1543bd976619219d8bbb55511220573e2608270fad29fbb0f2c65f0993b9cf03"
+        },
+        {
+          "path": "_locales/zh_TW/messages.json",
+          "size": 47727,
+          "sha256": "8d45c5502040d1617087e004c3f94ae4b3f82da25cfebe718dc5acf1eb9e8f3c"
+        },
+        {
+          "path": "_metadata/verified_contents.json",
+          "size": 11293,
+          "sha256": "279b2f207f8ccadbf041eaf8dbfec402b9263d9ff67ff0056cb509b645ef8bab"
+        },
+        {
+          "path": "action.html",
+          "size": 267,
+          "sha256": "d43bd3ecd3c78aaf04e0cf9159300cb232d48692941de453472bb56016325f33"
+        },
+        {
+          "path": "ask.html",
+          "size": 370,
+          "sha256": "5e4a8f6c4cd658ecf912aa6a55221ee09b5b0f4f466c3d7b233ccb5a5b1e3dd6"
+        },
+        {
+          "path": "background.html",
+          "size": 166,
+          "sha256": "b6a5511547a70657e07b3c569d0ab21f5120a1983b32fc3958d56edc55427143"
+        },
+        {
+          "path": "background.js",
+          "size": 615157,
+          "sha256": "7377109daee3340f6f1f89d06f8099e92583229231b25d0f950653a63fb7dd32"
+        },
+        {
+          "path": "cache.js",
+          "size": 2026,
+          "sha256": "c565388fd2da1abd41587726fff14de15ba7d83ce3bda91f7b8200cf68c61bf5"
+        },
+        {
+          "path": "content.js",
+          "size": 44967,
+          "sha256": "714e145673e5cc504d140f226e87852fa76eb77231675765aaec872f979b52ce"
+        },
+        {
+          "path": "editor.css",
+          "size": 30648,
+          "sha256": "7d52a0e50e895abc66285b5c3ec3600f632acd286e5f31b1d4c07b1ed0998db2"
+        },
+        {
+          "path": "editor.js",
+          "size": 409588,
+          "sha256": "f4bf2b2686275f9ccf10e680a76ccdd7eece4b4f2c7aa1d4422abb45486e4921"
+        },
+        {
+          "path": "extension.js",
+          "size": 535366,
+          "sha256": "4de33a82e08870c32719de1a578320f50d52760fb219de9b6093fd4d3b4bc9aa"
+        },
+        {
+          "path": "images/icon_blocker16.png",
+          "size": 672,
+          "sha256": "e1a0f3c4c11de3e3764aa4df43169f3f59c2bc23ae0b3735360c0138ba781c6c"
+        },
+        {
+          "path": "images/icon_blocker19.png",
+          "size": 800,
+          "sha256": "1ea5d6a2a057571d0d78f253ba34ab96965cfb8fa923d6b15c3f6e0842157516"
+        },
+        {
+          "path": "images/icon_blocker24.png",
+          "size": 1069,
+          "sha256": "f3001d1b72feda0e2d7624292889c1da0cabeff114c2892f182d78ec0cbde526"
+        },
+        {
+          "path": "images/icon_blocker32.png",
+          "size": 1656,
+          "sha256": "9a199bb1bd52275dab340e8535b2eacba94eef80a8aab5c2828732e607d12dab"
+        },
+        {
+          "path": "images/icon_blocker38.png",
+          "size": 2133,
+          "sha256": "cc68939a18d51a1f66fe273db5a39442a4cc2582281355a23965e60773e30def"
+        },
+        {
+          "path": "images/icon_forbidden16.png",
+          "size": 654,
+          "sha256": "5fe2a69d985ce7a2fbb9263c1a0a90ce398b39c5d0929128ea194f57a3ca1a5c"
+        },
+        {
+          "path": "images/icon_forbidden19.png",
+          "size": 766,
+          "sha256": "74dab02bf95c7e2b097465dcc4b631e18519c7e029cc2eaecaa113a12049efc6"
+        },
+        {
+          "path": "images/icon_forbidden24.png",
+          "size": 1017,
+          "sha256": "af0823e1ad0fcc924705ceebed7941a393a0cee534e3d24e49b16b59acb3e03d"
+        },
+        {
+          "path": "images/icon_forbidden32.png",
+          "size": 1578,
+          "sha256": "e1852a1373576f043d946b58ff06097bc0eb18f5a9a2aba81708ddb01a818847"
+        },
+        {
+          "path": "images/icon_forbidden38.png",
+          "size": 2086,
+          "sha256": "679663f2425261604dc74192931c0b224358cdbc0f9edca6bd82a52ba0b4f5d3"
+        },
+        {
+          "path": "images/icon_grey16.png",
+          "size": 490,
+          "sha256": "bb1757fcaf2103def9247dba4295b3904eaff11a2cac8c1dbfb1421522ccc3ec"
+        },
+        {
+          "path": "images/icon_grey19.png",
+          "size": 539,
+          "sha256": "0554cdab1bee9409c7b77e0cce6b3bf5f1af6d1067da9152ce41034bab1943b4"
+        },
+        {
+          "path": "images/icon_grey24.png",
+          "size": 706,
+          "sha256": "c3b12fd569366e62947d2a506db3f750aee5013056f7a4dcf34cd3825341a424"
+        },
+        {
+          "path": "images/icon_grey32.png",
+          "size": 898,
+          "sha256": "33b5f6e493dd19d8bfaa8557ef221df5a4be5610e3f1c5756ada155f92989133"
+        },
+        {
+          "path": "images/icon_grey38.png",
+          "size": 1068,
+          "sha256": "3f0fb7954fd8519fbb67c18bcbd30fffc2a405ee2b684b9b106ef9c267ae84b2"
+        },
+        {
+          "path": "images/icon_paused16.png",
+          "size": 640,
+          "sha256": "9443df2753a45b2ee838c7de94d464b7ba730354fa63c1b690a388205feda703"
+        },
+        {
+          "path": "images/icon_paused19.png",
+          "size": 759,
+          "sha256": "72818c1de0f5e29c06996adbce313363be7d599683d74c17a890dbd32cffaaf2"
+        },
+        {
+          "path": "images/icon_paused24.png",
+          "size": 970,
+          "sha256": "54db2402c7842ea00d0c75af45f6ec851642a52446f157fd60c85d13846e1ed3"
+        },
+        {
+          "path": "images/icon_paused32.png",
+          "size": 1366,
+          "sha256": "9e21e53627124be3dac9e5e3ea55fb0a84502c9551dd526be0e0a3f93f4eba90"
+        },
+        {
+          "path": "images/icon_paused38.png",
+          "size": 1733,
+          "sha256": "530c0fd358ebe2ff9903785198df0dbb59197c1c96d59d25cca4c693a8d5a46b"
+        },
+        {
+          "path": "images/icon.png",
+          "size": 689,
+          "sha256": "117f9d3ce67e59c23ea3dc3a62c4b65c3fceeee927c7164e9e7c716d89c380e1"
+        },
+        {
+          "path": "images/icon128.png",
+          "size": 2760,
+          "sha256": "c64642eb122c9bf53d63d0af5922588faedb25c7cfc7216aee88397a6acc873d"
+        },
+        {
+          "path": "images/icon16.png",
+          "size": 454,
+          "sha256": "e2f222aafeb3dfac3fbaed29c46f60f14dd7ae4fc5200126dd7ac6528feb8f26"
+        },
+        {
+          "path": "images/icon19.png",
+          "size": 474,
+          "sha256": "41153c28fb82ec722986391582259d7623252f719202bd03263e8de1e32af374"
+        },
+        {
+          "path": "images/icon24.png",
+          "size": 632,
+          "sha256": "0a9e023f3966585112ebfb2e2c48174971320b6237bd5ea195bade753d882873"
+        },
+        {
+          "path": "images/icon32.png",
+          "size": 800,
+          "sha256": "8ec2f6a1fde0acd92422f43d25613b887bf8988d465344a4caf78ac5bd89d635"
+        },
+        {
+          "path": "images/icon38.png",
+          "size": 972,
+          "sha256": "f4093179f81b6ce974b79bd01d0d0ceb77a023f667f9125358d9d4f2a39f3c57"
+        },
+        {
+          "path": "images/icon48.png",
+          "size": 971,
+          "sha256": "d43d7779795ae4e2c6a5c5307204efe19b7e7de1bf3a2a8ae503b14f25f6d0fd"
+        },
+        {
+          "path": "images/txt.png",
+          "size": 16941,
+          "sha256": "a485dc4fc00b770549a272f72b984b0724e0456db6fad3527ab4eb879326e456"
+        },
+        {
+          "path": "LICENSE",
+          "size": 49,
+          "sha256": "192a5be81b3801227a22fc6a9b7ca0ec668117090f15411d0750a597f211aca9"
+        },
+        {
+          "path": "lint.js",
+          "size": 13927,
+          "sha256": "94affe1847372cda07d0542ba4260918063b8572729942793173782e953b65a3"
+        },
+        {
+          "path": "manifest.json",
+          "size": 2067,
+          "sha256": "45d35759075762214a2af3cfc88fa84a4ea964aabfcc64baa8811dcc2906c6e5"
+        },
+        {
+          "path": "offscreen.html",
+          "size": 129,
+          "sha256": "c2940fe95b185a86e96cba9721c70ed347a9c546ac49c3610b32147c5f1dbf5f"
+        },
+        {
+          "path": "offscreen.js",
+          "size": 54868,
+          "sha256": "f9852a84671832b2ba02ca392385f14f95449e50c819abf14c98223aec7f4ce6"
+        },
+        {
+          "path": "options.html",
+          "size": 370,
+          "sha256": "5e4a8f6c4cd658ecf912aa6a55221ee09b5b0f4f466c3d7b233ccb5a5b1e3dd6"
+        },
+        {
+          "path": "page.js",
+          "size": 50028,
+          "sha256": "9d895948ddc0a285e12289dc9001b6903d5984641245c4243286747923989d4e"
+        },
+        {
+          "path": "schema.json",
+          "size": 1488,
+          "sha256": "345ad6641be9a6bb12ce87f339113d2943b5495628244928d3242f808e7e0792"
+        },
+        {
+          "path": "style.css",
+          "size": 434711,
+          "sha256": "e87bdfa0c802dc9459c63bf1bab053482db7b9e81950a98d70e8fbc802c2cff7"
+        },
+        {
+          "path": "test.js",
+          "size": 1,
+          "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+        },
+        {
+          "path": "userscript.html",
+          "size": 129,
+          "sha256": "2df98eabc3fbd47a50db52694901560f37bbcea4737655e987d2e2a6fdf71cfb"
+        },
+        {
+          "path": "vendor/eslint/eslint.js",
+          "size": 1492251,
+          "sha256": "a64f2b3ed2b74468b6b72cffd6ffd49b6b3c7eba3e8d502ca3e0aaed01348476"
+        },
+        {
+          "path": "vendor/eslint/LICENSE",
+          "size": 1094,
+          "sha256": "db83f2ede67f36cfab1ea0721ea2ee97515863e9a65346881f305e430451cc91"
+        },
+        {
+          "path": "vendor/jsdiff/diff.js",
+          "size": 11179,
+          "sha256": "cc75a52390dafbac0b582aefd268ecb6d0b697021ed984bcf0f8c8c75d583f2a"
+        },
+        {
+          "path": "vendor/saveas/filesaver.js",
+          "size": 2583,
+          "sha256": "8261fe859bb2e18ad24237d1677b346b5b52e7603f5c0ab134c915d12d54b01e"
+        },
+        {
+          "path": "vendor/saveas/LICENSE.md",
+          "size": 1084,
+          "sha256": "acdfd24a8e5a933055326b235b08611f759ba4e200d42a455a5b8dfd3676b1e7"
+        }
+      ],
+      "manifest": "{\n\"update_url\": \"https://clients2.google.com/service/update2/crx\",\n\n    \"manifest_version\": 3,\n    \"minimum_chrome_version\": \"120\",\n    \"offline_enabled\": true,\n    \"action\": {\n        \"default_icon\": {\n            \"19\": \"images/icon_grey19.png\",\n            \"38\": \"images/icon_grey38.png\",\n            \"16\": \"images/icon_grey16.png\",\n            \"24\": \"images/icon_grey24.png\",\n            \"32\": \"images/icon_grey32.png\"\n        },\n        \"default_title\": \"Tampermonkey\",\n        \"default_popup\": \"action.html\"\n    },\n    \"icons\": {\n        \"32\": \"images/icon.png\",\n        \"48\": \"images/icon48.png\",\n        \"128\": \"images/icon128.png\"\n    },\n    \"incognito\": \"split\",\n    \"name\": \"__MSG_extName__\",\n    \"short_name\": \"__MSG_extShortName__\",\n    \"description\": \"__MSG_extDescription__\",\n    \"version\": \"5.5.1\",\n    \"default_locale\": \"en\",\n    \"background\": {\n       \"service_worker\": \"background.js\"\n    },\n    \"options_page\": \"options.html\",\n    \"options_ui\": {\n        \"page\": \"options.html\",\n        \"open_in_tab\": true\n    },\n    \"commands\": {\n        \"toggle-enable\": {\n            \"description\": \"Toggle enable state\"\n        },\n        \"open-dashboard\": {\n            \"description\": \"Open dashboard\"\n        },\n        \"open-dashboard-with-running-scripts\": {\n            \"description\": \"Open dashboard with the current tab's URL used as filter\"\n        },\n        \"open-new-script\": {\n            \"description\": \"Open new script tab\"\n        }\n    },\n    \"storage\": {\n        \"managed_schema\": \"schema.json\"\n    },\n    \"permissions\": [\n        \"notifications\",\n        \"unlimitedStorage\",\n        \"tabs\",\n        \"idle\",\n        \"webNavigation\",\n        \"webRequest\", \"webRequestBlocking\",\n        \"storage\",\n        \"contextMenus\",\n        \"chrome://favicon/\",\n        \"clipboardWrite\",\n        \"cookies\",\n        \"alarms\",\n        \"declarativeNetRequestWithHostAccess\",\n        \"scripting\",\n        \"userScripts\",\n        \"offscreen\"\n    ],\n    \"host_permissions\": [\n        \"<all_urls>\"\n    ],\n    \"optional_permissions\" : [\n        \"downloads\"\n    ]\n}\n",
+      "review": null,
+      "addresses": [],
+      "coverage": {
+        "scripts": 12,
+        "parsed": 12,
+        "textOnly": [],
+        "addressLists": [],
+        "skipped": [],
+        "libraryDataFrom": "2026-12-22"
+      }
+    }
+  ]
+}

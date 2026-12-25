@@ -1,0 +1,1991 @@
+{
+  "$schema": "https://fossick.middler.io/schema/results-1.json",
+  "schema": "fossick.results/1",
+  "tool": "Fossick 0.2.0",
+  "exported": "2026-12-23T04:24:17.596Z",
+  "count": 1,
+  "results": [
+    {
+      "schema": "fossick.report/1",
+      "tool": "Fossick 0.2.0",
+      "analysedAt": "2026-12-23T04:24:16.718Z",
+      "identity": {
+        "id": "ddojnmkongaimkdddgmcccldlfhokcfb",
+        "name": "Microsoft Bing Homepage & Search for Chrome",
+        "version": "1.0.0.27",
+        "description": "Set Microsoft Bing as your default homepage and default search engine",
+        "author": "",
+        "homepage": null,
+        "manifestVersion": 3,
+        "browser": "chromium",
+        "icon": "data:image/png;base64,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"
+      },
+      "level": "very high",
+      "access": {
+        "score": 76,
+        "level": "very high",
+        "raw": 141,
+        "parts": [
+          {
+            "category": "sites",
+            "severity": "critical",
+            "points": 45,
+            "share": 24
+          },
+          {
+            "category": "combinations",
+            "severity": "high",
+            "points": 40,
+            "share": 22
+          },
+          {
+            "category": "surface",
+            "severity": "high",
+            "points": 22,
+            "share": 12
+          },
+          {
+            "category": "permissions",
+            "severity": "medium",
+            "points": 34,
+            "share": 18
+          }
+        ]
+      },
+      "code": {
+        "score": 30,
+        "level": "moderate",
+        "raw": 36,
+        "parts": [
+          {
+            "category": "libraries",
+            "severity": "high",
+            "points": 28,
+            "share": 23
+          },
+          {
+            "category": "behaviour",
+            "severity": "low",
+            "points": 8,
+            "share": 7
+          }
+        ]
+      },
+      "decision": null,
+      "signature": {
+        "status": "store",
+        "signedBy": "Chrome Web Store",
+        "summary": "Signatures verified. Published through Chrome Web Store and unchanged since."
+      },
+      "source": {
+        "name": "ddojnmkongaimkdddgmcccldlfhokcfb.crx",
+        "kind": "crx",
+        "size": 1393299,
+        "sha256": "182dd0c0d61457add5d40575ffe60c634551aa303ce4a57b5c43ab711339c639"
+      },
+      "listing": {
+        "store": "chrome",
+        "url": "https://chromewebstore.google.com/detail/ddojnmkongaimkdddgmcccldlfhokcfb",
+        "name": "Microsoft Bing Homepage & Search for Chrome",
+        "publisher": null,
+        "users": "7,000,000",
+        "rating": "3.9",
+        "updated": null
+      },
+      "capabilities": [
+        "Read and change the pages you visit, on every site",
+        "Read and change cookies, including sign-in sessions, for the sites it can reach",
+        "Block or redirect requests, and change headers on sites it can reach, using rules",
+        "Run code inside pages on the sites it can reach",
+        "See the address and title of every open tab"
+      ],
+      "findings": [
+        {
+          "id": "sites-all",
+          "axis": "access",
+          "category": "sites",
+          "severity": "critical",
+          "points": 45,
+          "title": "Can reach every site you visit",
+          "detail": "This is standing access. The extension can read and change pages, and send requests with your sign-in cookies, on any matching site without asking again. A hijacked update would inherit it.",
+          "api": null,
+          "attack": null,
+          "count": 2,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 27,
+              "column": 27,
+              "offset": 1043,
+              "length": 11,
+              "excerpt": "\"host_permissions\": [ \"https://*/*\", \"http://*/*\" ],"
+            },
+            {
+              "path": "manifest.json",
+              "line": 27,
+              "column": 42,
+              "offset": 1058,
+              "length": 10,
+              "excerpt": "…\"host_permissions\": [ \"https://*/*\", \"http://*/*\" ],"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "combo-cookies",
+          "axis": "access",
+          "category": "combinations",
+          "severity": "high",
+          "points": 20,
+          "title": "Can copy signed-in sessions from any site",
+          "detail": "Cookies plus every site means session cookies can be read and reused elsewhere, which bypasses passwords and most multi-factor sign-in.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 35,
+              "column": 21,
+              "offset": 1284,
+              "length": 9,
+              "excerpt": "\"permissions\": [ \"cookies\", \"declarativeNetRequest\", \"tabs\", \"alarms\", \"storage\", \"contextMenus\", \"notifications\", \"scripting\" ],"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "combo-scripting",
+          "axis": "access",
+          "category": "combinations",
+          "severity": "high",
+          "points": 20,
+          "title": "Can run code in any page on demand",
+          "detail": "The extension can inject scripts into any open page at any time, not only the scripts listed in its manifest.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 35,
+              "column": 119,
+              "offset": 1382,
+              "length": 11,
+              "excerpt": "…rage\", \"contextMenus\", \"notifications\", \"scripting\" ],"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "settings-override",
+          "axis": "access",
+          "category": "surface",
+          "severity": "high",
+          "points": 20,
+          "title": "Replaces the search engine, home page and startup pages",
+          "detail": "Search and home page changes are a common way for unwanted extensions to make money, and they expose every search typed in the address bar.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 8,
+              "column": 4,
+              "offset": 160,
+              "length": 27,
+              "excerpt": "\"chrome_settings_overrides\": {"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "library:axios@1.6.1",
+          "axis": "code",
+          "category": "libraries",
+          "severity": "high",
+          "points": 20,
+          "title": "axios 1.6.1 has 32 known vulnerabilities",
+          "detail": "Axios does not correctly normalize hostnames when checking NO_PROXY rules, causing requests to loopback addresses with a trailing dot (localhost.) or IPv6 literals ([::1]) to bypass NO_PROXY matching and be routed through the configured proxy. Attackers controlling request URLs can exploit this to bypass SSRF mitigations and reach sensitive loopback or internal services.. Whether it can be exploited here depends on how the library is used.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "background.bundle.js",
+              "line": null,
+              "column": null,
+              "offset": null,
+              "length": null,
+              "excerpt": "Found by file content"
+            }
+          ],
+          "links": [
+            "https://github.com/axios/axios/security/advisories/GHSA-3p68-rc4w-qgx5",
+            "https://github.com/axios/axios/pull/10661",
+            "https://github.com/axios/axios/commit/fb3befb6daac6cad26b2e54094d0f2d9e47f24df",
+            "https://github.com/axios/axios/security/advisories/GHSA-fvcv-3m26-pcqx",
+            "https://github.com/axios/axios/pull/10660"
+          ]
+        },
+        {
+          "id": "permission:cookies",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can read and change cookies",
+          "detail": "Read and change cookies, including sign-in sessions, for the sites it can reach.",
+          "api": "cookies",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 35,
+              "column": 21,
+              "offset": 1284,
+              "length": 9,
+              "excerpt": "\"permissions\": [ \"cookies\", \"declarativeNetRequest\", \"tabs\", \"alarms\", \"storage\", \"contextMenus\", \"notifications\", \"scripting\" ],"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:declarativeNetRequest",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can block or redirect requests, and change headers on sites it can reach",
+          "detail": "Block or redirect requests, and change headers on sites it can reach, using rules.",
+          "api": "declarativeNetRequest",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 35,
+              "column": 32,
+              "offset": 1295,
+              "length": 23,
+              "excerpt": "\"permissions\": [ \"cookies\", \"declarativeNetRequest\", \"tabs\", \"alarms\", \"storage\", \"contextMenus\", \"notifications\", \"scripting\" ],"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:scripting",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can run code inside pages on the sites it can reach",
+          "detail": "Run code inside pages on the sites it can reach.",
+          "api": "scripting",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 35,
+              "column": 119,
+              "offset": 1382,
+              "length": 11,
+              "excerpt": "…rage\", \"contextMenus\", \"notifications\", \"scripting\" ],"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:tabs",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can see the address and title of every open tab",
+          "detail": "See the address and title of every open tab.",
+          "api": "tabs",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 35,
+              "column": 57,
+              "offset": 1320,
+              "length": 6,
+              "excerpt": "…: [ \"cookies\", \"declarativeNetRequest\", \"tabs\", \"alarms\", \"storage\", \"contextMenus\", \"notifications\", \"scripting\" ],"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "library:jquery@3.4.1",
+          "axis": "code",
+          "category": "libraries",
+          "severity": "medium",
+          "points": 8,
+          "title": "jquery 3.4.1 has 2 known vulnerabilities",
+          "detail": "passing HTML containing <option> elements from untrusted sources - even after sanitizing it - to one of jQuery's DOM manipulation methods (i.e. .html(), .append(), and others) may execute untrusted code.. Whether it can be exploited here depends on how the library is used.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "Welcomepage/scripts/jquery.min.js",
+              "line": null,
+              "column": null,
+              "offset": null,
+              "length": null,
+              "excerpt": "Found by file content"
+            }
+          ],
+          "links": [
+            "https://blog.jquery.com/2020/04/10/jquery-3-5-0-released/"
+          ]
+        },
+        {
+          "id": "permission:notifications",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "low",
+          "points": 2,
+          "title": "Can show desktop notifications",
+          "detail": "Show desktop notifications.",
+          "api": "notifications",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 35,
+              "column": 102,
+              "offset": 1365,
+              "length": 15,
+              "excerpt": "…\", \"alarms\", \"storage\", \"contextMenus\", \"notifications\", \"scripting\" ],"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "external-connect",
+          "axis": "access",
+          "category": "surface",
+          "severity": "low",
+          "points": 2,
+          "title": "2 website patterns can send it messages",
+          "detail": "Pages on https://www.bing.com/* and https://browserdefaults.microsoft.com/* can message the extension directly. A flaw on one of those sites could reach the extension's permissions.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 24,
+              "column": 4,
+              "offset": 891,
+              "length": 24,
+              "excerpt": "\"externally_connectable\": {"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "html-sink",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Writes HTML built at run time",
+          "detail": "If page or server content reaches innerHTML unfiltered, it can lead to script injection. Common in ordinary code, so treat this as a pointer for manual review.",
+          "api": null,
+          "attack": null,
+          "count": 9,
+          "evidence": [
+            {
+              "path": "background.bundle.js",
+              "line": 1,
+              "column": 83244,
+              "offset": 83243,
+              "length": 56,
+              "excerpt": "…e.zIndex=\"10000\",t.style.display=\"none\",t.innerHTML=(0,i.getElementsByTagNameFromHtml)(e,\"body\"),c(e),document.body.appendChild(t),(0,s.bindQuickSearchEvents)(),(0,o.bindMouseEvent…"
+            },
+            {
+              "path": "background.bundle.js",
+              "line": 1,
+              "column": 102195,
+              "offset": 102194,
+              "length": 13,
+              "excerpt": "…n=document.createElement(\"html\");return n.innerHTML=e,n.getElementsByTagName(t)[0].innerHTML},t.fireEvent=function(e,t){var n=new Event(t);e?e.dispatchEvent(n):document.dispatchEve…"
+            },
+            {
+              "path": "content.bundle.js",
+              "line": 1,
+              "column": 68913,
+              "offset": 68912,
+              "length": 56,
+              "excerpt": "…e.zIndex=\"10000\",t.style.display=\"none\",t.innerHTML=(0,i.getElementsByTagNameFromHtml)(e,\"body\"),c(e),document.body.appendChild(t),(0,a.bindQuickSearchEvents)(),(0,o.bindMouseEvent…"
+            },
+            {
+              "path": "content.bundle.js",
+              "line": 1,
+              "column": 87864,
+              "offset": 87863,
+              "length": 13,
+              "excerpt": "…n=document.createElement(\"html\");return n.innerHTML=e,n.getElementsByTagName(t)[0].innerHTML},t.fireEvent=function(e,t){var n=new Event(t);e?e.dispatchEvent(n):document.dispatchEve…"
+            },
+            {
+              "path": "Welcomepage/scripts/jquery.min.js",
+              "line": 2,
+              "column": 9997,
+              "offset": 10064,
+              "length": 127,
+              "excerpt": "…(d.querySelectorAll))&&(ce((function(e){h.appendChild(e).innerHTML=\"<a id='\"+b+\"'></a><select id='\"+b+\"-\\r\\\\' msallowcapture=''><option selected=''></option></select>\",e.querySelec…"
+            },
+            {
+              "path": "Welcomepage/scripts/jquery.min.js",
+              "line": 2,
+              "column": 38260,
+              "offset": 38327,
+              "length": 40,
+              "excerpt": "…)[1].toLowerCase(),u=ge[s]||ge._default,a.innerHTML=u[1]+w.htmlPrefilter(o)+u[2],c=u[0];c--;)a=a.lastChild;w.merge(p,a.childNodes),(a=f.firstChild).textContent=\"\"}else p.push(t.cre…"
+            },
+            {
+              "path": "Welcomepage/scripts/jquery.min.js",
+              "line": 2,
+              "column": 50514,
+              "offset": 50581,
+              "length": 13,
+              "excerpt": "…]||{}).nodeType&&(w.cleanData(ve(t,!1)),t.innerHTML=e);t=0}catch(e){}}t&&this.empty().append(e)}),null,e,arguments.length)},replaceWith:function(){var e=[];return Ie(this,arguments…"
+            },
+            {
+              "path": "Welcomepage/scripts/json.js",
+              "line": 1,
+              "column": 1201,
+              "offset": 1200,
+              "length": 53,
+              "excerpt": "…ource=e[strBrowserName][strExtnID].logo,document.getElementById(\"Step2a\").innerHTML=pageText1,document.getElementById(\"Step1a\").innerHTML=pageText2+\" \"+strExtnName+\".\",\"\"!=bannerIm…"
+            },
+            {
+              "path": "Welcomepage/scripts/json.js",
+              "line": 1,
+              "column": 1255,
+              "offset": 1254,
+              "length": 73,
+              "excerpt": "…ementById(\"Step2a\").innerHTML=pageText1,document.getElementById(\"Step1a\").innerHTML=pageText2+\" \"+strExtnName+\".\",\"\"!=bannerImgSource&&null!=bannerImgSource&&null!=bannerImgSource?…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "key-listener",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Listens for key presses",
+          "detail": "Most often used for keyboard shortcuts. It matters more in a script that runs on every page.",
+          "api": null,
+          "attack": null,
+          "count": 2,
+          "evidence": [
+            {
+              "path": "background.bundle.js",
+              "line": 1,
+              "column": 98086,
+              "offset": 98085,
+              "length": 97,
+              "excerpt": "…reEvent(null,s.hideQuickSearchEvent)})),document.addEventListener(\"keypress\",(function(){l()&&i.fireEvent(null,s.hideQuickSearchEvent)})),document.addEventListener(\"contextmenu\",(f…"
+            },
+            {
+              "path": "content.bundle.js",
+              "line": 1,
+              "column": 83755,
+              "offset": 83754,
+              "length": 97,
+              "excerpt": "…reEvent(null,a.hideQuickSearchEvent)})),document.addEventListener(\"keypress\",(function(){l()&&i.fireEvent(null,a.hideQuickSearchEvent)})),document.addEventListener(\"contextmenu\",(f…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "external-message",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Accepts messages from other extensions or sites",
+          "detail": "Check that the handler confirms who is calling before it acts.",
+          "api": null,
+          "attack": null,
+          "count": 4,
+          "evidence": [
+            {
+              "path": "background.bundle.js",
+              "line": 1,
+              "column": 88417,
+              "offset": 88416,
+              "length": 415,
+              "excerpt": "…(0,u.initializeQuickSearchConstants)(t),chrome.runtime.onMessageExternal.addListener((function(e,t,n){return e&&e.message===r.QuickSearchPollMessage&&(t&&(0,c.consoleLog)(\"QuickSea…"
+            },
+            {
+              "path": "content.bundle.js",
+              "line": 1,
+              "column": 74086,
+              "offset": 74085,
+              "length": 415,
+              "excerpt": "…(0,u.initializeQuickSearchConstants)(t),chrome.runtime.onMessageExternal.addListener((function(e,t,n){return e&&e.message===r.QuickSearchPollMessage&&(t&&(0,c.consoleLog)(\"QuickSea…"
+            },
+            {
+              "path": "scripts/firstSearchNotificationBackground.js",
+              "line": 1,
+              "column": 934,
+              "offset": 933,
+              "length": 331,
+              "excerpt": "…ed.addListener(firstSearchNotification),chrome.runtime.onMessageExternal.addListener((function(e,t,i){return t&&t.url&&t.url.toLocaleLowerCase().includes(\"https://browserdefaults.m…"
+            },
+            {
+              "path": "scripts/firstSearchNotificationBackground.js",
+              "line": 1,
+              "column": 1477,
+              "offset": 1476,
+              "length": 376,
+              "excerpt": "…rnalCallback({isEnabled:\"true\"})),!0})),chrome.runtime.onConnectExternal.addListener((e=>{\"extensionStatusCheck\"==e.name&&e.sender&&e.sender.url&&e.sender.url.toLocaleLowerCase().i…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "dynamic-rules",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Changes network rules while running",
+          "detail": "Rules added at run time are not visible in the package. They can block, redirect or change requests.",
+          "api": null,
+          "attack": null,
+          "count": 2,
+          "evidence": [
+            {
+              "path": "scripts/ping.js",
+              "line": 1,
+              "column": 6545,
+              "offset": 6544,
+              "length": 79,
+              "excerpt": "…esourceTypes:[\"main_frame\"]}};a.push(o),chrome.declarativeNetRequest.updateDynamicRules({addRules:a,removeRuleIds:[e]})}}function addBingHomepageRedirectRule(e,t,n,r){if(t||n){var…"
+            },
+            {
+              "path": "scripts/ping.js",
+              "line": 1,
+              "column": 6881,
+              "offset": 6880,
+              "length": 79,
+              "excerpt": "…esourceTypes:[\"main_frame\"]}};a.push(o),chrome.declarativeNetRequest.updateDynamicRules({addRules:a,removeRuleIds:[e]})}}function getLoadData_InstrumentationTracking(e,t,n,r,a,o,i,…"
+            }
+          ],
+          "links": []
+        }
+      ],
+      "permissions": [
+        {
+          "name": "cookies",
+          "severity": "medium",
+          "summary": "Read and change cookies, including sign-in sessions, for the sites it can reach.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "declarativeNetRequest",
+          "severity": "medium",
+          "summary": "Block or redirect requests, and change headers on sites it can reach, using rules.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "scripting",
+          "severity": "medium",
+          "summary": "Run code inside pages on the sites it can reach.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "tabs",
+          "severity": "medium",
+          "summary": "See the address and title of every open tab.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        },
+        {
+          "name": "notifications",
+          "severity": "low",
+          "summary": "Show desktop notifications.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "alarms",
+          "severity": "info",
+          "summary": "Run code on a timer.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "contextMenus",
+          "severity": "info",
+          "summary": "Add items to the right-click menu.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "storage",
+          "severity": "info",
+          "summary": "Save its own settings.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        }
+      ],
+      "hosts": [
+        {
+          "pattern": "https://*/*",
+          "scope": "all",
+          "host": "every site",
+          "sensitive": null,
+          "from": "host permission"
+        },
+        {
+          "pattern": "http://*/*",
+          "scope": "all",
+          "host": "every site",
+          "sensitive": null,
+          "from": "host permission"
+        }
+      ],
+      "contentScripts": [],
+      "csp": [
+        {
+          "scope": "extension pages",
+          "declared": true,
+          "raw": "script-src 'self'; object-src 'self'",
+          "directives": [
+            {
+              "name": "script-src",
+              "values": [
+                "'self'"
+              ]
+            },
+            {
+              "name": "object-src",
+              "values": [
+                "'self'"
+              ]
+            }
+          ]
+        }
+      ],
+      "endpoints": [
+        {
+          "host": "browserdefaults.microsoft.com",
+          "called": true,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://browserdefaults.microsoft.com/",
+            "https://browserdefaults.microsoft.com/api/hpinst/InstrumentationTracking"
+          ],
+          "files": [
+            "scripts/firstSearchNotificationBackground.js",
+            "scripts/ping.js"
+          ]
+        },
+        {
+          "host": "au.pipe.aria.microsoft.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://au.pipe.aria.microsoft.com/Collector/3.0/"
+          ],
+          "files": [
+            "background.bundle.js",
+            "content.bundle.js"
+          ]
+        },
+        {
+          "host": "browser.pipe.aria.microsoft.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://browser.pipe.aria.microsoft.com/Collector/3.0/"
+          ],
+          "files": [
+            "background.bundle.js",
+            "content.bundle.js"
+          ]
+        },
+        {
+          "host": "chrome.google.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://chrome.google.com/"
+          ],
+          "files": [
+            "scripts/ping.js"
+          ]
+        },
+        {
+          "host": "de.pipe.aria.microsoft.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://de.pipe.aria.microsoft.com/Collector/3.0/"
+          ],
+          "files": [
+            "background.bundle.js",
+            "content.bundle.js"
+          ]
+        },
+        {
+          "host": "eu.pipe.aria.microsoft.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://eu.pipe.aria.microsoft.com/Collector/3.0/"
+          ],
+          "files": [
+            "background.bundle.js",
+            "content.bundle.js"
+          ]
+        },
+        {
+          "host": "go.microsoft.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://go.microsoft.com/fwlink/?linkid=2247613&br={0",
+            "https://go.microsoft.com/fwlink/?linkid=2128904&trackingid={0",
+            "https://go.microsoft.com/fwlink/?linkid=2138838&extnID={0",
+            "https://go.microsoft.com/fwlink/?linkid=2179704&xid=111&version=&bmkt=",
+            "https://go.microsoft.com/fwlink/?linkid=2179704&xid=111&version="
+          ],
+          "files": [
+            "background.bundle.js",
+            "content.bundle.js",
+            "scripts/firstSearchNotificationContent.js"
+          ]
+        },
+        {
+          "host": "jp.pipe.aria.microsoft.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://jp.pipe.aria.microsoft.com/Collector/3.0/"
+          ],
+          "files": [
+            "background.bundle.js",
+            "content.bundle.js"
+          ]
+        },
+        {
+          "host": "pf.pipe.aria.microsoft.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://pf.pipe.aria.microsoft.com/Collector/3.0"
+          ],
+          "files": [
+            "background.bundle.js",
+            "content.bundle.js"
+          ]
+        },
+        {
+          "host": "tb.pipe.aria.microsoft.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://tb.pipe.aria.microsoft.com/Collector/3.0"
+          ],
+          "files": [
+            "background.bundle.js",
+            "content.bundle.js"
+          ]
+        },
+        {
+          "host": "us.pipe.aria.microsoft.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://us.pipe.aria.microsoft.com/Collector/3.0/"
+          ],
+          "files": [
+            "background.bundle.js",
+            "content.bundle.js"
+          ]
+        },
+        {
+          "host": "www.bing.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.bing.com/",
+            "https://www.bing.com/notifications/extension/handle?xid={0",
+            "https://www.bing.com/notifications/trigger?bnptrigger=%7B%22PartnerId%22%3A%22browserextension%22%7D&ExtensionId=",
+            "https://www.bing.com/search/?q={0",
+            "https://www.bing.com/images/search?view=detailv2&iss=sbi&FORM={0"
+          ],
+          "files": [
+            "background.bundle.js",
+            "content.bundle.js",
+            "scripts/firstSearchNotificationBackground.js"
+          ]
+        },
+        {
+          "host": "www.w3.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "http://www.w3.org/1999/xhtml"
+          ],
+          "files": [
+            "Welcomepage/index.html"
+          ]
+        }
+      ],
+      "libraries": [
+        {
+          "name": "axios",
+          "version": "1.6.1",
+          "path": "background.bundle.js",
+          "detectedBy": "file content",
+          "vulnerabilities": [
+            {
+              "severity": "critical",
+              "summary": "Axios does not correctly normalize hostnames when checking NO_PROXY rules, causing requests to loopback addresses with a trailing dot (localhost.) or IPv6 literals ([::1]) to bypass NO_PROXY matching and be routed through the configured proxy. Attackers controlling request URLs can exploit this to bypass SSRF mitigations and reach sensitive loopback or internal services.",
+              "ids": [
+                "CVE-2025-62718",
+                "GHSA-3p68-rc4w-qgx5"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-3p68-rc4w-qgx5",
+                "https://github.com/axios/axios/pull/10661",
+                "https://github.com/axios/axios/commit/fb3befb6daac6cad26b2e54094d0f2d9e47f24df"
+              ],
+              "below": "1.15.0"
+            },
+            {
+              "severity": "critical",
+              "summary": "Axios is vulnerable to being used as a gadget in a prototype pollution attack chain: when Object.prototype is polluted with CRLF-containing header values via another dependency, Axios merges the polluted properties into request headers without sanitization. This allows HTTP request smuggling attacks including bypassing AWS IMDSv2 session token requirements to steal cloud credentials.",
+              "ids": [
+                "CVE-2026-40175",
+                "GHSA-fvcv-3m26-pcqx"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-fvcv-3m26-pcqx",
+                "https://github.com/axios/axios/pull/10660",
+                "https://github.com/axios/axios/commit/363185461b90b1b78845dc8a99a1f103d9b122a1"
+              ],
+              "below": "1.15.0"
+            },
+            {
+              "severity": "high",
+              "summary": "Server-Side Request Forgery in axios",
+              "ids": [
+                "CVE-2024-39338",
+                "GHSA-8hc4-vh64-cxmj"
+              ],
+              "links": [
+                "https://github.com/advisories/GHSA-8hc4-vh64-cxmj",
+                "https://nvd.nist.gov/vuln/detail/CVE-2024-39338",
+                "https://github.com/axios/axios/issues/6463"
+              ],
+              "below": "1.7.4"
+            },
+            {
+              "severity": "high",
+              "summary": "axios Requests Vulnerable To Possible SSRF and Credential Leakage via Absolute URL",
+              "ids": [
+                "CVE-2025-27152",
+                "GHSA-jr5f-v2jv-69x6"
+              ],
+              "links": [
+                "https://github.com/advisories/GHSA-jr5f-v2jv-69x6",
+                "https://github.com/axios/axios/security/advisories/GHSA-jr5f-v2jv-69x6",
+                "https://nvd.nist.gov/vuln/detail/CVE-2025-27152"
+              ],
+              "below": "1.8.2"
+            },
+            {
+              "severity": "high",
+              "summary": "When Axios runs on Node.js and is given a data: scheme URL, it decodes the entire payload into memory and returns a synthetic 200 response, ignoring maxContentLength and maxBodyLength limits. An attacker can supply a very large data: URI to cause unbounded memory allocation and crash the process, constituting a Denial of Service.",
+              "ids": [
+                "CVE-2025-58754",
+                "GHSA-4hjh-wcwx-xvwj"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-4hjh-wcwx-xvwj",
+                "https://github.com/axios/axios/pull/7011",
+                "https://github.com/axios/axios/commit/945435fc51467303768202250debb8d4ae892593"
+              ],
+              "below": "1.12.0"
+            },
+            {
+              "severity": "high",
+              "summary": "The mergeConfig function in axios crashes with a TypeError when processing configuration objects containing __proto__ as an own property, such as those created via JSON.parse. An attacker who can pass a JSON payload with __proto__ as a config key can trigger a complete Denial of Service.",
+              "ids": [
+                "CVE-2026-25639",
+                "GHSA-43fc-jf86-j433"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-43fc-jf86-j433",
+                "https://github.com/axios/axios/pull/7369",
+                "https://github.com/axios/axios/pull/7388"
+              ],
+              "below": "1.13.5"
+            },
+            {
+              "severity": "high",
+              "summary": "Axios is vulnerable to a prototype pollution gadget that allows header injection in the Node.js HTTP adapter. When Object.prototype is polluted with duck-typed FormData properties including getHeaders, Axios treats any plain object payload as a FormData instance and calls the attacker-controlled getHeaders() function, merging arbitrary headers into the outgoing request.",
+              "ids": [
+                "CVE-2026-42035",
+                "GHSA-6chq-wfr3-2hj9"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-6chq-wfr3-2hj9"
+              ],
+              "below": "1.15.1"
+            },
+            {
+              "severity": "high",
+              "summary": "Axios has multiple prototype pollution gadgets where config properties are read without hasOwnProperty guards. When Object.prototype is polluted by a co-dependency, an attacker can silently intercept and modify every JSON response (parseReviver gadget) or fully hijack the underlying HTTP transport to intercept credentials and headers (transport gadget).",
+              "ids": [
+                "CVE-2026-42033",
+                "GHSA-pf86-5x62-jrwf"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-pf86-5x62-jrwf"
+              ],
+              "below": "1.15.1"
+            },
+            {
+              "severity": "high",
+              "summary": "The Axios 1.15.0 patch for NO_PROXY hostname normalization is incomplete: the isLoopback() function only recognizes three specific addresses (localhost, 127.0.0.1, ::1) but not the full RFC 1122 loopback subnet 127.0.0.0/8. Requests to any 127.x.x.x address other than 127.0.0.1 bypass NO_PROXY matching and are routed through the configured proxy, enabling SSRF.",
+              "ids": [
+                "CVE-2026-42043",
+                "GHSA-pmwg-cvhr-8vh7"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-pmwg-cvhr-8vh7"
+              ],
+              "below": "1.15.1"
+            },
+            {
+              "severity": "high",
+              "summary": "Axios contains prototype pollution gadgets in request config processing; a polluted Object.prototype.transformResponse can be executed with access to request credentials and response data, enabling credential theft and response hijacking across all requests.",
+              "ids": [
+                "CVE-2026-44495",
+                "GHSA-3g43-6gmg-66jw"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-3g43-6gmg-66jw"
+              ],
+              "below": "1.15.2"
+            },
+            {
+              "severity": "high",
+              "summary": "Axios has five config properties (auth, baseURL, socketPath, beforeRedirect, insecureHTTPParser) that are read from the merged config object without hasOwnProperty guards, making them exploitable as prototype pollution gadgets. When Object.prototype is polluted, these properties enable credential injection, request hijacking to attacker-controlled servers, SSRF via Unix sockets, and arbitrary code execution via redirect callbacks.",
+              "ids": [
+                "CVE-2026-42264",
+                "GHSA-q8qp-cvcw-x6jj"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-q8qp-cvcw-x6jj"
+              ],
+              "below": "1.15.2"
+            },
+            {
+              "severity": "high",
+              "summary": "Axios is vulnerable to a prototype pollution gadget attack where a polluted Object.prototype.proxy causes all HTTP requests to be routed through an attacker-controlled proxy, enabling full man-in-the-middle attacks including credential interception.",
+              "ids": [
+                "CVE-2026-44494",
+                "GHSA-35jp-ww65-95wh"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-35jp-ww65-95wh"
+              ],
+              "below": "1.16.0"
+            },
+            {
+              "severity": "high",
+              "summary": "Axios: Regular Expression Denial of Service (ReDoS) via Cookie Name Injection",
+              "ids": [
+                "CVE-2026-44496",
+                "GHSA-hfxv-24rg-xrqf"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-hfxv-24rg-xrqf",
+                "https://github.com/axios/axios/releases/tag/v0.32.0",
+                "https://github.com/axios/axios/releases/tag/v1.16.0"
+              ],
+              "below": "1.16.0"
+            },
+            {
+              "severity": "high",
+              "summary": "Axios: Proxy-Authorization header leaks to redirect target when proxy is re-evaluated to direct connection",
+              "ids": [
+                "CVE-2026-44486",
+                "GHSA-j5f8-grm9-p9fc"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-j5f8-grm9-p9fc",
+                "https://github.com/axios/axios/pull/10794",
+                "https://github.com/axios/axios/commit/afca61a070728e717203c2bc21e7b589b59b858b"
+              ],
+              "below": "1.16.0"
+            },
+            {
+              "severity": "high",
+              "summary": "Axios: Proxy-Authorization Credential Leak to Origin Server Across HTTP-to-HTTPS Redirect in Axios Node.js HTTP Adapter",
+              "ids": [
+                "CVE-2026-44487",
+                "GHSA-p92q-9vqr-4j8v"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-p92q-9vqr-4j8v",
+                "https://github.com/axios/axios/releases/tag/v0.32.0",
+                "https://github.com/axios/axios/releases/tag/v1.16.0"
+              ],
+              "below": "1.16.0"
+            },
+            {
+              "severity": "medium",
+              "summary": "Versions before 1.6.8 depends on follow-redirects before 1.15.6 which could leak the proxy authentication credentials",
+              "ids": [],
+              "links": [
+                "https://github.com/axios/axios/pull/6300"
+              ],
+              "below": "1.6.8"
+            },
+            {
+              "severity": "medium",
+              "summary": "Axios is vulnerable to CRLF injection via the Content-Type header in multipart form-data requests. When constructing per-part headers for binary or Blob-like values, value.type is interpolated without sanitizing CRLF sequences, allowing an attacker who controls the MIME type of an uploaded file to inject arbitrary headers into the multipart body.",
+              "ids": [
+                "CVE-2026-42037",
+                "GHSA-445q-vr5w-6q77"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-445q-vr5w-6q77"
+              ],
+              "below": "1.15.1"
+            },
+            {
+              "severity": "medium",
+              "summary": "Axios does not enforce maxBodyLength for stream request bodies when maxRedirects is set to 0, because the native HTTP transport path used in that configuration does not perform byte counting. Oversized streamed uploads are sent in full despite the configured body size limit, enabling uncontrolled upstream data transfer and potential resource exhaustion.",
+              "ids": [
+                "CVE-2026-42034",
+                "GHSA-5c9x-8gcm-mpgx"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-5c9x-8gcm-mpgx"
+              ],
+              "below": "1.15.1"
+            },
+            {
+              "severity": "medium",
+              "summary": "The toFormData helper in Axios recursively walks nested objects without a depth limit or try/catch protection. An attacker who can provide a deeply nested object as request data or params can trigger a stack overflow, crashing the Node.js request handler or process.",
+              "ids": [
+                "CVE-2026-42039",
+                "GHSA-62hf-57xw-28j9"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-62hf-57xw-28j9"
+              ],
+              "below": "1.15.1"
+            },
+            {
+              "severity": "medium",
+              "summary": "The fix for the NO_PROXY hostname normalization bypass (GHSA-3p68-rc4w-qgx5) is incomplete: shouldBypassProxy() does not resolve loopback address equivalents. When NO_PROXY=localhost is set, requests to 127.0.0.1 and [::1] are still routed through the configured proxy, enabling SSRF bypasses against internal services.",
+              "ids": [
+                "CVE-2026-42038",
+                "GHSA-m7pr-hjqh-92cm"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-m7pr-hjqh-92cm"
+              ],
+              "below": "1.15.1"
+            },
+            {
+              "severity": "medium",
+              "summary": "Axios does not enforce maxContentLength when responseType is set to 'stream'. The response stream is returned directly without byte-counting, allowing unbounded downstream consumption of arbitrarily large server responses despite the configured limit.",
+              "ids": [
+                "CVE-2026-42036",
+                "GHSA-vf2m-468p-8v99"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-vf2m-468p-8v99"
+              ],
+              "below": "1.15.1"
+            },
+            {
+              "severity": "medium",
+              "summary": "Axios is vulnerable to a prototype pollution gadget via the validateStatus config property, which uniquely uses the JavaScript in operator (which traverses the prototype chain) during config merging. When Object.prototype.validateStatus is polluted with () => true, all HTTP error responses (401, 403, 500, etc.) are silently treated as successes, bypassing authentication and error handling.",
+              "ids": [
+                "CVE-2026-42041",
+                "GHSA-w9j2-pvgh-6h63"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-w9j2-pvgh-6h63"
+              ],
+              "below": "1.15.1"
+            },
+            {
+              "severity": "medium",
+              "summary": "Axios's XSRF token protection uses truthy/falsy semantics rather than strict boolean comparison for the withXSRFToken config property. When Object.prototype is polluted with any truthy non-boolean value for withXSRFToken, the same-origin check is bypassed and the XSRF token is sent to all cross-origin destinations, enabling CSRF attacks after token theft.",
+              "ids": [
+                "CVE-2026-42042",
+                "GHSA-xx6v-rp6x-q39c"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-xx6v-rp6x-q39c"
+              ],
+              "below": "1.15.1"
+            },
+            {
+              "severity": "medium",
+              "summary": "Axios is vulnerable to a prototype pollution gadget via the parseReviver configuration property. When Object.prototype.parseReviver is polluted, Axios uses the attacker-controlled function as a JSON.parse reviver on every response, enabling silent selective modification of JSON values (e.g. privilege escalation) and exfiltration of all response data including API keys.",
+              "ids": [
+                "CVE-2026-42044",
+                "GHSA-3w6x-2g7m-8v23"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-3w6x-2g7m-8v23"
+              ],
+              "below": "1.15.2"
+            },
+            {
+              "severity": "medium",
+              "summary": "Axios 1.15.2 exposes two prototype pollution gadgets: HTTP header injection via utils.merge() building plain objects that walk the prototype chain, and a crash DoS where a polluted Object.prototype.get or .set causes TypeError on every axios request.",
+              "ids": [
+                "CVE-2026-44490",
+                "GHSA-898c-q2cr-xwhg"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-898c-q2cr-xwhg"
+              ],
+              "below": "1.16.0"
+            },
+            {
+              "severity": "medium",
+              "summary": "Axios: Excessive recursion in formDataToJSON can cause denial of service",
+              "ids": [
+                "CVE-2026-67313",
+                "GHSA-42h9-826w-cgv3"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-42h9-826w-cgv3",
+                "https://github.com/axios/axios/pull/11000",
+                "https://github.com/axios/axios/pull/11001"
+              ],
+              "below": "1.18.0"
+            },
+            {
+              "severity": "medium",
+              "summary": "Axios: Nested axios option objects can consume polluted prototype values",
+              "ids": [
+                "CVE-2026-67319",
+                "GHSA-7q8q-rj6j-mhjq"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-7q8q-rj6j-mhjq",
+                "https://github.com/axios/axios/pull/11000",
+                "https://github.com/axios/axios/pull/11001"
+              ],
+              "below": "1.18.0"
+            },
+            {
+              "severity": "medium",
+              "summary": "Axios: Prototype pollution gadgets can alter axios request construction",
+              "ids": [
+                "CVE-2026-67316",
+                "GHSA-mmx7-hfxf-jppx"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-mmx7-hfxf-jppx",
+                "https://github.com/axios/axios/pull/11000",
+                "https://github.com/axios/axios/pull/11001"
+              ],
+              "below": "1.18.0"
+            },
+            {
+              "severity": "medium",
+              "summary": "Axios: Deep formToJSON Key Recursion Can Cause Denial of Service",
+              "ids": [
+                "CVE-2026-67312",
+                "GHSA-pmv8-rq9r-6j72"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-pmv8-rq9r-6j72",
+                "https://github.com/axios/axios/pull/11000",
+                "https://github.com/axios/axios/pull/11001"
+              ],
+              "below": "1.18.0"
+            },
+            {
+              "severity": "medium",
+              "summary": "Axios: Prototype-Pollution Gadget in the Default Instance Allows Inherited Object.prototype.method to Override HTTP Method",
+              "ids": [
+                "CVE-2026-101902",
+                "GHSA-9fr6-4gfg-395g"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-9fr6-4gfg-395g",
+                "https://github.com/axios/axios/pull/11141",
+                "https://github.com/axios/axios/commit/d19040bda7a8be2f82c3c6e1a5bc03917daee39a"
+              ],
+              "below": "1.20.0"
+            },
+            {
+              "severity": "medium",
+              "summary": "Axios: Header Injection via Inherited headers After Minimal Interceptor",
+              "ids": [
+                "CVE-2026-101904",
+                "GHSA-j8rh-479h-cp32"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-j8rh-479h-cp32",
+                "https://github.com/axios/axios/pull/11141",
+                "https://github.com/axios/axios/commit/d19040bda7a8be2f82c3c6e1a5bc03917daee39a"
+              ],
+              "below": "1.20.0"
+            },
+            {
+              "severity": "low",
+              "summary": "The encode() function in Axios's AxiosURLSearchParams helper contains a character map entry that reverses the safe percent-encoding of null bytes: '%00' is mapped back to a raw null byte '\\x00' after encodeURIComponent has correctly encoded it. Applications using AxiosURLSearchParams directly without an external encoder will produce URLs containing raw null bytes, which can cause truncation or WAF bypass in downstream C-based parsers.",
+              "ids": [
+                "CVE-2026-42040",
+                "GHSA-xhjh-pmcv-23jw"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-xhjh-pmcv-23jw"
+              ],
+              "below": "1.15.1"
+            }
+          ]
+        },
+        {
+          "name": "jquery",
+          "version": "3.4.1",
+          "path": "Welcomepage/scripts/jquery.min.js",
+          "detectedBy": "file content",
+          "vulnerabilities": [
+            {
+              "severity": "medium",
+              "summary": "passing HTML containing <option> elements from untrusted sources - even after sanitizing it - to one of jQuery's DOM manipulation methods (i.e. .html(), .append(), and others) may execute untrusted code.",
+              "ids": [
+                "CVE-2020-11023",
+                "GHSA-jpcq-cgw6-v4j6"
+              ],
+              "links": [
+                "https://blog.jquery.com/2020/04/10/jquery-3-5-0-released/"
+              ],
+              "below": "3.5.0"
+            },
+            {
+              "severity": "medium",
+              "summary": "Regex in its jQuery.htmlPrefilter sometimes may introduce XSS",
+              "ids": [
+                "CVE-2020-11022",
+                "GHSA-gxr4-xjj5-5px2"
+              ],
+              "links": [
+                "https://blog.jquery.com/2020/04/10/jquery-3-5-0-released/"
+              ],
+              "below": "3.5.0"
+            }
+          ]
+        }
+      ],
+      "files": [
+        {
+          "path": "_locales/am/messages.json",
+          "size": 496,
+          "sha256": "303572c452a7ce37cd87115b58c0a0787c0f266a2f4709bb90f121e2d0c0a091"
+        },
+        {
+          "path": "_locales/ar/messages.json",
+          "size": 504,
+          "sha256": "9b68e4a92e70a4da585ca7ac5dd7c760c139a192fbf190b5b7782e1ca4946a9d"
+        },
+        {
+          "path": "_locales/bg/messages.json",
+          "size": 562,
+          "sha256": "ff4b7e4a8e67aa422431ee9820a60f3e5ae9b7e5e3261b80ecc775a2ff3e60e9"
+        },
+        {
+          "path": "_locales/bn/messages.json",
+          "size": 651,
+          "sha256": "b8963f54cdc8fa703d71280c2ba43e2cfb8b90c7480c3f8ff02a81dc9f712cc5"
+        },
+        {
+          "path": "_locales/ca/messages.json",
+          "size": 498,
+          "sha256": "67d910cb63e3e1779549b361b0ff3087c3a5d1a757c51efc8ad12062ef65e62f"
+        },
+        {
+          "path": "_locales/cs/messages.json",
+          "size": 482,
+          "sha256": "62f50340f88744db70cdd9e42c55e85033be8cccd267a1fe52d7c8354f82097d"
+        },
+        {
+          "path": "_locales/da/messages.json",
+          "size": 490,
+          "sha256": "dce17ddd54389a7a9d273d5955944b3b1074db66f21c46c2e73562f5dfff89bd"
+        },
+        {
+          "path": "_locales/de/messages.json",
+          "size": 495,
+          "sha256": "15b3ec902380c50cd876389ed4d33d5f05ba4f39b5a4a4910d051efc305d3daf"
+        },
+        {
+          "path": "_locales/el/messages.json",
+          "size": 610,
+          "sha256": "46a7af4ef4496090e7b4d102434e12b2156b95afa07506c94f1b3ec40af5fa1d"
+        },
+        {
+          "path": "_locales/en_GB/messages.json",
+          "size": 479,
+          "sha256": "5753dc02ad3d054b3912710d7650fb39a74d2d0651cd6cb53958a9da9167dd4c"
+        },
+        {
+          "path": "_locales/en_US/messages.json",
+          "size": 479,
+          "sha256": "5a78d8cbdfac0a530e9357c53832d2e7a499c6d42e60b916e7d102512b49c29e"
+        },
+        {
+          "path": "_locales/en/messages.json",
+          "size": 476,
+          "sha256": "3b1a2096dcbf3ec5e3e1040822ac7f275e49d0024072f7a889a94c2b7558640e"
+        },
+        {
+          "path": "_locales/es/messages.json",
+          "size": 502,
+          "sha256": "5d4219481901886026fd925d633398d9aff19b7bd3c8a940bd86c8c64eabd708"
+        },
+        {
+          "path": "_locales/et/messages.json",
+          "size": 465,
+          "sha256": "f68db3a44b1dd59dd542ead855a8aba2dd435a6316c3f09a2c56098f1377f858"
+        },
+        {
+          "path": "_locales/fa/messages.json",
+          "size": 538,
+          "sha256": "48af022bbb9f2694cb009cb35802a4c5467cdeef50ee71688855f5a679cb5eaa"
+        },
+        {
+          "path": "_locales/fi/messages.json",
+          "size": 461,
+          "sha256": "6c61c3c18684b4e33968e45fbe806bf928595c7a79bc9bd1a659faee3aa9bc12"
+        },
+        {
+          "path": "_locales/fil/messages.json",
+          "size": 491,
+          "sha256": "b026dc194afaab3eca89a2023f97ca1d6d3ddbb752c70de1156e214047c76a5e"
+        },
+        {
+          "path": "_locales/fr/messages.json",
+          "size": 511,
+          "sha256": "172e616d2e3eb82ce0544fa6c6b6465af2b8e0b383a03c57fab5b157aa66f4e0"
+        },
+        {
+          "path": "_locales/gu/messages.json",
+          "size": 608,
+          "sha256": "07f9a2f767e717f3639178d866d64e9caf7825e42de8a9647392978238084e8a"
+        },
+        {
+          "path": "_locales/he/messages.json",
+          "size": 522,
+          "sha256": "76dafb3f652120b081ac044a0c5970d147504356923c889cad9dfaaed621a950"
+        },
+        {
+          "path": "_locales/hi/messages.json",
+          "size": 630,
+          "sha256": "62157b026b910a9cfe50070115d8f5b4630fef18d26a4017d611cf2176d89875"
+        },
+        {
+          "path": "_locales/hr/messages.json",
+          "size": 482,
+          "sha256": "995a88b7621bf2e3dba7b7e032614964e8fcc69ecc047325d850177ede533d78"
+        },
+        {
+          "path": "_locales/hu/messages.json",
+          "size": 500,
+          "sha256": "7b54d2f62f29474546eb0c4d301d36021e64a8ec776b833dabaa3ba38622b9a8"
+        },
+        {
+          "path": "_locales/id/messages.json",
+          "size": 477,
+          "sha256": "65f8e36855de8f510744b8437c0f09c84aa93a240e16ee5c933538696b419fda"
+        },
+        {
+          "path": "_locales/it/messages.json",
+          "size": 471,
+          "sha256": "36365cee8dd0fa64bf729fc8b608c0489c451af5bd6732d7de7a1d3f049f9a88"
+        },
+        {
+          "path": "_locales/ja/messages.json",
+          "size": 502,
+          "sha256": "83e0d71404c6287852cb14e887a1350a52281d010d48cdef24768b9a2733bcb5"
+        },
+        {
+          "path": "_locales/kn/messages.json",
+          "size": 596,
+          "sha256": "c72ab78e80d629d1cb82e607aa1eb2d36e83f79b429c8ee3e549d21311a57c82"
+        },
+        {
+          "path": "_locales/ko/messages.json",
+          "size": 475,
+          "sha256": "884862639d7b8085131b7528da808f5f8a529096f212882c1b88b1531e2936f3"
+        },
+        {
+          "path": "_locales/lt/messages.json",
+          "size": 525,
+          "sha256": "7e16e8c4f5f2108695af246f346d5ac1080d895e8284a398508c6987d2a85f81"
+        },
+        {
+          "path": "_locales/lv/messages.json",
+          "size": 494,
+          "sha256": "0b672512ac7cada674ae4a19ac75064d4a7662deb4b6fc2015eceb3e344abc9b"
+        },
+        {
+          "path": "_locales/ml/messages.json",
+          "size": 676,
+          "sha256": "721b995094520563ed859f73f14e656dd64a32c3cfaa50eebefdba5273e6ed38"
+        },
+        {
+          "path": "_locales/mr/messages.json",
+          "size": 611,
+          "sha256": "cb402dd2e480fbcdb0f65863235849660428264a91ba595513b50fd2fae59c50"
+        },
+        {
+          "path": "_locales/ms/messages.json",
+          "size": 480,
+          "sha256": "d5eb2d16c0e765b359d429bb1c90677640ef50ca865f2ca40862486d3201b593"
+        },
+        {
+          "path": "_locales/nb/messages.json",
+          "size": 462,
+          "sha256": "fa3f36f965e170207b35ad57bb073c73b3fafb0087b403b1432d44c62085597b"
+        },
+        {
+          "path": "_locales/nl/messages.json",
+          "size": 490,
+          "sha256": "ccbe41851214e272bc726d57b9a542ab01d45a7d73cffbba243fa22200634c8a"
+        },
+        {
+          "path": "_locales/pl/messages.json",
+          "size": 493,
+          "sha256": "2e16de5d986766ef5e7892ad99a507b9cab9446ecd1071f61d805610e8486fa7"
+        },
+        {
+          "path": "_locales/pt_BR/messages.json",
+          "size": 495,
+          "sha256": "0a5bb226a9357ee828ca1093dee218875a9eb09da24707d4b1b9267906ba4ddf"
+        },
+        {
+          "path": "_locales/pt_PT/messages.json",
+          "size": 490,
+          "sha256": "ffa7338c8ff0dc7f678d71b231f81283f04a176b7081ada5a01894fa0fdb783c"
+        },
+        {
+          "path": "_locales/ro/messages.json",
+          "size": 490,
+          "sha256": "705fcaf5ff4a87fbaa2229d8f616c19fae3ecd9cd8219e6af86f401c84686665"
+        },
+        {
+          "path": "_locales/ru/messages.json",
+          "size": 556,
+          "sha256": "7d8294cf07f591b3b6ab403afa416934d5a5078e25257ebe6233df50450d6374"
+        },
+        {
+          "path": "_locales/sk/messages.json",
+          "size": 494,
+          "sha256": "ca2fa6f73d46c0be50fd2ca0675a5d1df57667971eac4ac07e0817f8ff64623b"
+        },
+        {
+          "path": "_locales/sl/messages.json",
+          "size": 470,
+          "sha256": "412f22c9c72fbf562d124d478f95bf372745e5c6f3ba39b32345df3106bf6d1f"
+        },
+        {
+          "path": "_locales/sr/messages.json",
+          "size": 584,
+          "sha256": "016f348311b041ae7b33067863b3fc38a74a6858f27448b6b396d0e7963f65a7"
+        },
+        {
+          "path": "_locales/sv/messages.json",
+          "size": 447,
+          "sha256": "80932672b80d804bacf6c5e5f30523ed24733e69b0c75b7c90b51a06ec402bae"
+        },
+        {
+          "path": "_locales/ta/messages.json",
+          "size": 701,
+          "sha256": "aa8e961dc022ebc1f0961e727c7614602d4a1024f36c13fb3783b99e90204618"
+        },
+        {
+          "path": "_locales/te/messages.json",
+          "size": 633,
+          "sha256": "f1e18a9d7f443f83fbba513d609e7d1356e9c3d724cb44ebfc1d24cbed35b8d7"
+        },
+        {
+          "path": "_locales/th/messages.json",
+          "size": 625,
+          "sha256": "a53880768b7cf1a7d3d23d39d8b6aa1bfb63d6ddd45a7a6b1597b91879974078"
+        },
+        {
+          "path": "_locales/tr/messages.json",
+          "size": 506,
+          "sha256": "98213d48b6056e09f520005c90e4519f11d80bf7dc2b02083f06d6b4c1333d52"
+        },
+        {
+          "path": "_locales/uk/messages.json",
+          "size": 569,
+          "sha256": "e385d9dbbde503dd27cba17693b38a65aaac00f441ce8775876263064431aedd"
+        },
+        {
+          "path": "_locales/vi/messages.json",
+          "size": 514,
+          "sha256": "6c0f78729daf473ef090afac1caf641ddd11469f6cfeb6e009b537bcfc41cda8"
+        },
+        {
+          "path": "_locales/zh_CN/messages.json",
+          "size": 439,
+          "sha256": "de01443053a1ba3d5a31e871eb29681cc8bae94fdd67c615fb48917f5cacd8c6"
+        },
+        {
+          "path": "_locales/zh_TW/messages.json",
+          "size": 461,
+          "sha256": "7f64feae7b98738c67eeff3aab82d9c21bd3ff42bc39c97600248f72c1da0527"
+        },
+        {
+          "path": "_metadata/verified_contents.json",
+          "size": 19409,
+          "sha256": "33c89d84f58e741c6c28cd8351bc88817a126fbfa71a3fa93d4b747472cc72e8"
+        },
+        {
+          "path": "assets/Logo_128.png",
+          "size": 5905,
+          "sha256": "20372bbd1afbd84133b438cc9ef8212e03094c95b5b72033e5f091fef8640edc"
+        },
+        {
+          "path": "assets/Logo_48.png",
+          "size": 1801,
+          "sha256": "7cc56ec74d9a7203f0f35ee83bc78d512f8cdcb4b4505ff64067c0ba6aec1bc1"
+        },
+        {
+          "path": "assets/Logo.png",
+          "size": 489,
+          "sha256": "e3cfc47c586a86d2f33ab883a3fa6bc6ce9c3377ee05a76e315bd426f63bbed0"
+        },
+        {
+          "path": "background.bundle.js",
+          "size": 148881,
+          "sha256": "091206d7c1edc95ed6c579e5f884fd8aec00cf38b0b1e09524eeef41cad44bf3"
+        },
+        {
+          "path": "content.bundle.js",
+          "size": 104917,
+          "sha256": "176da3fff480bc1d460df37f70839bed486532ac6ead14c6a2a24b448b4c7509"
+        },
+        {
+          "path": "images/bgextn.png",
+          "size": 120,
+          "sha256": "0bad716f5b0b2710213bd229a9756850798e3734623a73229f08e9ab291281fc"
+        },
+        {
+          "path": "manifest.json",
+          "size": 1647,
+          "sha256": "7153458c1246c01818d53be67c234a239f7717831ae7b38c299c8d814bad8c23"
+        },
+        {
+          "path": "scripts/firstSearchNotificationBackground.js",
+          "size": 1854,
+          "sha256": "c734f9757c30e03fee79fe22d00a4db880cc8ed4ef20ca6482f4a4e69745cdef"
+        },
+        {
+          "path": "scripts/firstSearchNotificationContent.js",
+          "size": 1827,
+          "sha256": "cfe84d35b7c477335b692a47228e95d193275f5edaf9ff21a0f9f93cc93e2f46"
+        },
+        {
+          "path": "scripts/ping.js",
+          "size": 11240,
+          "sha256": "cd464397ceafa4fef934c020b94e0137ea3ab3c8e45f8fe9d8f45ceb534b5578"
+        },
+        {
+          "path": "scripts/rootServiceWorker.js",
+          "size": 205,
+          "sha256": "4f63f8cd12252af7d32707d5c66243f6fb60e63fcf7e332cbdce72d64c91bf9b"
+        },
+        {
+          "path": "Welcomepage/assets/images/banner/BingBanner.png",
+          "size": 1178070,
+          "sha256": "523251f7c72d5836d38b0d50d6e18dd6240c3c40365e248e76e2a0226a5a0db3"
+        },
+        {
+          "path": "Welcomepage/assets/images/logo/bing-logo-white.png",
+          "size": 26745,
+          "sha256": "c999a8be86e9024d44bfe1f84f03083d6e5c879e6571c99223d3ded8f8090a2b"
+        },
+        {
+          "path": "Welcomepage/assets/images/logo/Microsoft_favicon.ico",
+          "size": 17174,
+          "sha256": "90cdaf487716184e4034000935c605d1633926d348116d198f355a98b8c6cd21"
+        },
+        {
+          "path": "Welcomepage/assets/images/title_icon.ico",
+          "size": 1150,
+          "sha256": "c56bbbeed2a04e956eddd78b2a810fa8c2cd01e83124354986c5a1513f8e6e7e"
+        },
+        {
+          "path": "Welcomepage/assets/json/Common/am-et/messages.json",
+          "size": 189,
+          "sha256": "4494c54e6c65fcb14a57ec929da909ffc89268ddd10ec3b38456658cb82038a5"
+        },
+        {
+          "path": "Welcomepage/assets/json/Common/ar-sa/messages.json",
+          "size": 177,
+          "sha256": "8024c9a394e0d772eae31da80276484958296d3d0fa89401265202a440fff638"
+        },
+        {
+          "path": "Welcomepage/assets/json/Common/bg-bg/messages.json",
+          "size": 250,
+          "sha256": "d261931490a70f9b771e30efe2195bb3c34020ca613fdbd0a9c10948fd5b81e2"
+        },
+        {
+          "path": "Welcomepage/assets/json/Common/bn-in/messages.json",
+          "size": 350,
+          "sha256": "74d3258f0d873ee45bc08adc587ed1c666c8d7c5d4a94cdae9386d92848f9863"
+        },
+        {
+          "path": "Welcomepage/assets/json/Common/ca-es/messages.json",
+          "size": 164,
+          "sha256": "dd3cf5d3b3e1a8fba5e0c1f3b2469050156ed7af05187531e97ff8f9d2205790"
+        },
+        {
+          "path": "Welcomepage/assets/json/Common/cs-cz/messages.json",
+          "size": 170,
+          "sha256": "e32f002816047e730add204819a8f09cf0a94bf96d53e5d721dc493ba8083d40"
+        },
+        {
+          "path": "Welcomepage/assets/json/Common/da-dk/messages.json",
+          "size": 147,
+          "sha256": "c80d37e1d3d4391edac84374b74559a185c510a2fc3d8f6d912f7939bcba0d01"
+        },
+        {
+          "path": "Welcomepage/assets/json/Common/de-de/messages.json",
+          "size": 162,
+          "sha256": "d5598d24a2f50e234232f8c54579dbbd5e928102aad12f2ff105deef46732733"
+        },
+        {
+          "path": "Welcomepage/assets/json/Common/el-gr/messages.json",
+          "size": 247,
+          "sha256": "f14a305debbaceaf7002d7f4fb9a75d5db71928209c59c918e34def83e93be06"
+        },
+        {
+          "path": "Welcomepage/assets/json/Common/en-gb/messages.json",
+          "size": 142,
+          "sha256": "93b7305cd86de31923010cb1f22bac1e8d16c55ee3d82b5aa90c93e7d2291b66"
+        },
+        {
+          "path": "Welcomepage/assets/json/Common/en-us/messages.json",
+          "size": 142,
+          "sha256": "93b7305cd86de31923010cb1f22bac1e8d16c55ee3d82b5aa90c93e7d2291b66"
+        },
+        {
+          "path": "Welcomepage/assets/json/Common/es-419/messages.json",
+          "size": 183,
+          "sha256": "3e621a8107d24cb3fd1a1eab25f75ecad4608e1b61ad680cad502125ebe9d985"
+        },
+        {
+          "path": "Welcomepage/assets/json/Common/es-es/messages.json",
+          "size": 163,
+          "sha256": "0170e5094025b05fb5f7b5b4721f058e055f7177a8a78363c3173ab55e12123d"
+        },
+        {
+          "path": "Welcomepage/assets/json/Common/et-ee/messages.json",
+          "size": 155,
+          "sha256": "43d6aca547d5f4047c3d45cc19645dbf274a2f712a0e5691feaa6a665e5032a9"
+        },
+        {
+          "path": "Welcomepage/assets/json/Common/eu-es/messages.json",
+          "size": 161,
+          "sha256": "c4bec7214b22d27a077beffef6a08245ebfb759268a9c34ca31f5faaae48bc0b"
+        },
+        {
+          "path": "Welcomepage/assets/json/Common/fa-ir/messages.json",
+          "size": 260,
+          "sha256": "44470c54ab026543c6c4e99d7e0e2f5d3fdb68eb69a1cc2dd93cb9261957d975"
+        },
+        {
+          "path": "Welcomepage/assets/json/Common/fi-fi/messages.json",
+          "size": 152,
+          "sha256": "387603315b63a75ea5a41318b5fd8084cb9ede29b9d3cacc16e23b78133203a8"
+        },
+        {
+          "path": "Welcomepage/assets/json/Common/fil-ph/messages.json",
+          "size": 156,
+          "sha256": "4c9faf3c57e4269f5d11730db9c13a414a73f046e8d024eed49b760c59fb92cf"
+        },
+        {
+          "path": "Welcomepage/assets/json/Common/fr-fr/messages.json",
+          "size": 185,
+          "sha256": "73025adf7977cecb39f7e18adcdb5fe101e10c253d4d9357e24924071fefcd48"
+        },
+        {
+          "path": "Welcomepage/assets/json/Common/gl-es/messages.json",
+          "size": 160,
+          "sha256": "deaa1098db6f3e2e3c55746832e50387716b3aae97d94c28ee9524111d2d1818"
+        },
+        {
+          "path": "Welcomepage/assets/json/Common/gu-in/messages.json",
+          "size": 311,
+          "sha256": "75999dbdd765423525c81b373de0d3a6fc5c39974653a915dbeff380bb3f0a10"
+        },
+        {
+          "path": "Welcomepage/assets/json/Common/he-il/messages.json",
+          "size": 168,
+          "sha256": "54a5a2dbebd0162da2822c2aab9a138ae47ca3665de8f86af8d5e69ebd8e860f"
+        },
+        {
+          "path": "Welcomepage/assets/json/Common/hi-in/messages.json",
+          "size": 299,
+          "sha256": "6230fee5b883a916f1b210137776500c347bfbc73bdbb5bec307bba65998cead"
+        },
+        {
+          "path": "Welcomepage/assets/json/Common/hr-hr/messages.json",
+          "size": 152,
+          "sha256": "39d3761fcb52ed2231e938622c358e98c7db15d091cb559950cb8767944796e1"
+        },
+        {
+          "path": "Welcomepage/assets/json/Common/hu-hu/messages.json",
+          "size": 157,
+          "sha256": "3505e6cf7c2e245ac11679aa25573f69b7cbfadb2602a03cb87c79481428effa"
+        },
+        {
+          "path": "Welcomepage/assets/json/Common/id-id/messages.json",
+          "size": 158,
+          "sha256": "5ef36b5960b5356595eff51c8589f7f80a80a64abdb4d3b1c8a8b13834612b08"
+        },
+        {
+          "path": "Welcomepage/assets/json/Common/it-it/messages.json",
+          "size": 164,
+          "sha256": "a1d1be4308e2ec24f5dac55ced9e8b22000dac872b744aa2c3a99f07829994b6"
+        },
+        {
+          "path": "Welcomepage/assets/json/Common/ja-jp/messages.json",
+          "size": 214,
+          "sha256": "08a8c56c78656dbf466e473c28e5abb8b443554762d36b66ffe8d6f98a0ca556"
+        },
+        {
+          "path": "Welcomepage/assets/json/Common/kn-in/messages.json",
+          "size": 312,
+          "sha256": "4da0b783b46b378df40b7bdcf4569689590a07185e6f5abc7f45876ff565153c"
+        },
+        {
+          "path": "Welcomepage/assets/json/Common/ko-kr/messages.json",
+          "size": 180,
+          "sha256": "5a033c98ec50a69fac748bb045d8bd44aeaaa11b4b57698df6a7d41c90986e76"
+        },
+        {
+          "path": "Welcomepage/assets/json/Common/lt-lt/messages.json",
+          "size": 154,
+          "sha256": "a2f39f71f30b0f7a71e0f5faf7b70a21879c57ed63b80768026a2c62a2755c90"
+        },
+        {
+          "path": "Welcomepage/assets/json/Common/lv-lv/messages.json",
+          "size": 167,
+          "sha256": "9c5f2cb6fdb0bdce503a4bb25c05ea28b64200e4fbb20200846a70407945f3a8"
+        },
+        {
+          "path": "Welcomepage/assets/json/Common/ml-in/messages.json",
+          "size": 362,
+          "sha256": "b361c8da5de43787a0ed80d19e586823d69ddee911d7ce8d2beb966383fc4d49"
+        },
+        {
+          "path": "Welcomepage/assets/json/Common/mr-in/messages.json",
+          "size": 310,
+          "sha256": "846d41da94b5a046fe1d0887ec57c5386f2ca6a535396085d54f4deb131e4bdb"
+        },
+        {
+          "path": "Welcomepage/assets/json/Common/ms-my/messages.json",
+          "size": 168,
+          "sha256": "bdd559a10c31c59fccbf07652276e5563cbdac1a623d55999ebaafedf593c0cb"
+        },
+        {
+          "path": "Welcomepage/assets/json/Common/nb-no/messages.json",
+          "size": 156,
+          "sha256": "58c9fa6f83a7445f1c2be2f205e4bdb041eb7450368633a9d6b6089e61426a05"
+        },
+        {
+          "path": "Welcomepage/assets/json/Common/nl-nl/messages.json",
+          "size": 157,
+          "sha256": "db9b9df7bcc33f816f1f1ba69df6a1984211dafd60f28e75ecb040e409eb847a"
+        },
+        {
+          "path": "Welcomepage/assets/json/Common/pl-pl/messages.json",
+          "size": 162,
+          "sha256": "0a57db6f80c77eb1739c06d0a5c3bfddd3e403edd72cdc1d3aebe662d57bf40f"
+        },
+        {
+          "path": "Welcomepage/assets/json/Common/pt-br/messages.json",
+          "size": 166,
+          "sha256": "9847fd96624c1f8d99f17f8203dbf62d4ca3af4d01504969b41e5582b87c90ee"
+        },
+        {
+          "path": "Welcomepage/assets/json/Common/pt-pt/messages.json",
+          "size": 168,
+          "sha256": "22470383faa45d63c421c5a892963144190cc9a96b001a120eeaf72ed0c94dca"
+        },
+        {
+          "path": "Welcomepage/assets/json/Common/ro-ro/messages.json",
+          "size": 162,
+          "sha256": "0d4fe4f19aae10e948e1a236354cbfb343123ba7230f1476f856f775728cfaf5"
+        },
+        {
+          "path": "Welcomepage/assets/json/Common/ru-ru/messages.json",
+          "size": 238,
+          "sha256": "43839380f329019a90563e26e32ad44418f4201f8631284d0feb96c666be8e96"
+        },
+        {
+          "path": "Welcomepage/assets/json/Common/sk-sk/messages.json",
+          "size": 161,
+          "sha256": "4305c74d656e1395db261126209f916ad9457b42d8daab9d03f902f8dd7c6b94"
+        },
+        {
+          "path": "Welcomepage/assets/json/Common/sl-si/messages.json",
+          "size": 157,
+          "sha256": "37e73ec702843078825ac9d53b623c09a4beebaeb029285b4a8b383858e480b1"
+        },
+        {
+          "path": "Welcomepage/assets/json/Common/sr-cyrl/messages.json",
+          "size": 220,
+          "sha256": "6fa417c93c2eabe50e9082b6aae9bd0ed33bdfe877d4b1fbbbb9fe58ebd66e40"
+        },
+        {
+          "path": "Welcomepage/assets/json/Common/sv-se/messages.json",
+          "size": 157,
+          "sha256": "aefda611d3712796e7141bccae00e22d22bef905ad426521687772f628cdd453"
+        },
+        {
+          "path": "Welcomepage/assets/json/Common/ta-in/messages.json",
+          "size": 372,
+          "sha256": "0d846bc2772c5752dab4a5392a0f1b51a199ed3c040f67fae2e8a6b69a751a5f"
+        },
+        {
+          "path": "Welcomepage/assets/json/Common/te-in/messages.json",
+          "size": 345,
+          "sha256": "f01a4ce357e72023ee9f47129ab94522de4dc5722197b56f056533b407ab39da"
+        },
+        {
+          "path": "Welcomepage/assets/json/Common/th-th/messages.json",
+          "size": 317,
+          "sha256": "67c3c3d1821bc3bd7658eb743b2636529f5fe8b9ca8d922d8b98693763c6c70d"
+        },
+        {
+          "path": "Welcomepage/assets/json/Common/tr-tr/messages.json",
+          "size": 176,
+          "sha256": "9addef5e4819e64550b013a8f3aea65ef8810a45f835021ec249ca3d7df57f54"
+        },
+        {
+          "path": "Welcomepage/assets/json/Common/uk-ua/messages.json",
+          "size": 212,
+          "sha256": "73cad2f1ed98d10f35ec6bc5166eb0f9913461f5e5f881f33f61caf6902d04ce"
+        },
+        {
+          "path": "Welcomepage/assets/json/Common/vi-vn/messages.json",
+          "size": 209,
+          "sha256": "1b659bb973669e3ac6a05608d2359c1060149da0cc8305effb8841be4c473e98"
+        },
+        {
+          "path": "Welcomepage/assets/json/Common/zh-cn/messages.json",
+          "size": 119,
+          "sha256": "cd53722c2fc1fa7893271fbf4a46e4355ab36bf79f86bbba95c91ddc46444b5c"
+        },
+        {
+          "path": "Welcomepage/assets/json/Common/zh-tw/messages.json",
+          "size": 139,
+          "sha256": "117a66a857a204533d8041c893bd3c7ef81c723106f78fb3f7ebf01760f332c1"
+        },
+        {
+          "path": "Welcomepage/assets/json/ExtnName/111/messages.json",
+          "size": 3772,
+          "sha256": "8bdbeb0a590308fadb3afa36ba6d5f8490731c5aa2eec89eb19dbe2cff30a95c"
+        },
+        {
+          "path": "Welcomepage/css/style.css",
+          "size": 3368,
+          "sha256": "1a42d0b8a9608d79bdd9d4cddf00aa44b129c36c78b8b0ed045a6cda4ff6fed7"
+        },
+        {
+          "path": "Welcomepage/index.html",
+          "size": 1065,
+          "sha256": "c38274c613677406aad137ec31f1f5bc4b8208d8e89574692cb5279bed350761"
+        },
+        {
+          "path": "Welcomepage/scripts/extnDetails.json",
+          "size": 258,
+          "sha256": "b38ed27e6b8d86c6b8fa20c07194ef1a995715cad80f6cfdb0b7778dc08cf8c6"
+        },
+        {
+          "path": "Welcomepage/scripts/jquery.min.js",
+          "size": 88175,
+          "sha256": "72051eeada9b55afe9b30e06ceac37324e2303074e4225edee2cf0355b605341"
+        },
+        {
+          "path": "Welcomepage/scripts/jquery.min.js.LICENSE.txt",
+          "size": 85,
+          "sha256": "44c78c56e406bbcfbc8fbe7d9d7a6c04c38db35d3c8ff1352ef490c9bfd5b4f8"
+        },
+        {
+          "path": "Welcomepage/scripts/json.js",
+          "size": 2762,
+          "sha256": "0c9d180e775034fcfa0e24dc55d37941066a7d0720676f49f07855574832ef1b"
+        }
+      ],
+      "manifest": "{\r\n   \"action\": {\r\n      \"default_icon\": \"./assets/Logo_48.png\"\r\n   },\r\n   \"background\": {\r\n      \"service_worker\": \"./scripts/rootServiceWorker.js\"\r\n   },\r\n   \"chrome_settings_overrides\": {\r\n      \"homepage\": \"https://www.bing.com/?pc=__PARAM__BG00\",\r\n      \"search_provider\": {\r\n         \"favicon_url\": \"https://www.bing.com/favicon.ico\",\r\n         \"is_default\": true,\r\n         \"prepopulated_id\": 3,\r\n         \"search_url\": \"https://www.bing.com/search?EID=MBHSC&form=BGGCMF&pc=__PARAM__BG00&q={searchTerms}\",\r\n         \"suggest_url\": \"https://www.bing.com/osjson.aspx?form=BGGCSS&pc=__PARAM__BG00&query={searchTerms}\"\r\n      },\r\n      \"startup_pages\": [ \"https://www.bing.com/?pc=__PARAM__BG00\" ]\r\n   },\r\n   \"content_security_policy\": {\r\n      \"extension_pages\": \"script-src 'self'; object-src 'self'\"\r\n   },\r\n   \"default_locale\": \"en\",\r\n   \"description\": \"__MSG_ExtnDescription__\",\r\n   \"externally_connectable\": {\r\n      \"matches\": [ \"https://www.bing.com/*\", \"https://browserdefaults.microsoft.com/*\" ]\r\n   },\r\n   \"host_permissions\": [ \"https://*/*\", \"http://*/*\" ],\r\n   \"icons\": {\r\n      \"128\": \"./assets/Logo_128.png\",\r\n      \"16\": \"./assets/Logo.png\",\r\n      \"48\": \"./assets/Logo_48.png\"\r\n   },\r\n   \"manifest_version\": 3,\r\n   \"name\": \"__MSG_ExtnName__\",\r\n   \"permissions\": [ \"cookies\", \"declarativeNetRequest\", \"tabs\", \"alarms\", \"storage\", \"contextMenus\", \"notifications\", \"scripting\" ],\r\n   \"short_name\": \"__MSG_ExtnName__\",\r\n   \"update_url\": \"https://clients2.google.com/service/update2/crx\",\r\n   \"version\": \"1.0.0.27\",\r\n   \"web_accessible_resources\": [ {\r\n      \"matches\": [  ],\r\n      \"resources\": [ \"images/bgextn.png\" ]\r\n   } ]\r\n}\r\n",
+      "review": null,
+      "addresses": [],
+      "coverage": {
+        "scripts": 8,
+        "parsed": 8,
+        "textOnly": [],
+        "addressLists": [],
+        "skipped": [],
+        "libraryDataFrom": "2026-12-22"
+      }
+    }
+  ]
+}

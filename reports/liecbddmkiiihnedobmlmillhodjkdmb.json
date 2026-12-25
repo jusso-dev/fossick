@@ -1,0 +1,3697 @@
+{
+  "$schema": "https://fossick.middler.io/schema/results-1.json",
+  "schema": "fossick.results/1",
+  "tool": "Fossick 0.2.0",
+  "exported": "2026-12-23T04:23:52.011Z",
+  "count": 1,
+  "results": [
+    {
+      "schema": "fossick.report/1",
+      "tool": "Fossick 0.2.0",
+      "analysedAt": "2026-12-23T04:23:21.971Z",
+      "identity": {
+        "id": "liecbddmkiiihnedobmlmillhodjkdmb",
+        "name": "Loom – Screen Recorder & Screen Capture",
+        "version": "5.5.222",
+        "description": "Record your screen and camera with one click. Share that content in an instant with a link.",
+        "author": "",
+        "homepage": null,
+        "manifestVersion": 3,
+        "browser": "chromium",
+        "icon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAACACAYAAADDPmHLAAAACXBIWXMAABYlAAAWJQFJUiTwAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAA4TSURBVHgB7Z1dbFTHFcfPXBtsQzEWpMQUiJYqELVExVVLlfCCSfNAmkihInHeAlSCmpdCa56aBjBp+0SCkSLhhip8vDUkKpXSlLRNcV5I1bwYqagKRPIKwlcgxKAEMNh7O/+7vtb6ej/m3J2Znb3cn+TYMde7d+85c86Zc87MCNJMZttQ2507ox0iRx2+J5YL4Xf4vt9GJDKUwsDPymeWFYKGaYw+9D0avNy/ZIA0I0gDEPrdkbHOnO9vFb4UvKA2StGOfLbD5NGAHFB/udy/9BBpoCoFGB/tEPq2VOi2EVn5nwGiht7L/YuzFJNYCpAK3jl2ETUejqMIbAX41pZP1ub8hr3SR2UoxSFgEXK9XNegrAAY9SMjozt9OeopxVmkVe5ramnszfYtHla6XuWi9u6hjBCjf5bC76CUOgDWoGG1ikuoqAAQPtHYidTk1xtqSlBWAVLh1zuVlaCkAqTCTwrllcAr9ksEfKnwk4IfxG95mU6lqAIg2k+FnxwQvI/chkynMsUFtHef2SB/fZBSEocncj+9uP+RY4W/m6QAqd9PNigsNTU1Li7MEURcwOj6VPjJRboCpPAnJfImLEB+9I8OUUqiiVqBAgswtpNSEk/UChRYgE+Hkm7+F81tVLru/BejlGQKrUDwRPKRf/KF/5/fZpSu/dFvsolWAliBu7fudsofjwUuQAjvWUq5r8h53lZ8z8cAOb+TUu4rpBvoQHbQa+8+21lPXT2tMzxaubSFXAMuRjXGcIHxYLCjMd+9S3XBC4+10u7nHwhC1xXST9+8lSMXgFK+88uFwc973r1Ob/37JtUDsAIeNYhV5Dgrl7TIB7yA+tbPCx52a4tHm1a7Y7Q2PdE2YQH2yXtEsPnowiZyHd8Xy718z76bQNh9L86jd361YIrZ3/7MHCdMLu5h+9NzpvzuHy8tCu7dZbcg/Jy0AA5O/yD4HvlQP34lQy883lryur4XH6Ra0xMRfiG4d1iDctfUEl94bZ5rK3YwYv7564eCEQ5FKAesAtxDrcD7l1PQEHwWKIJ7waufcS78uyEDu9kt6rfVt752VoBrgc5/cY9cwzkFuHk7R3veu658PSwGgjDbYEbC8e+v/vW6k9lFJyeABz4YppNnbitfr+IudALB9zyj7tch+D995ObU0NkMAEaMKpgWbv+JvUArnPapwvkstnFWAWABjg9+rXz9ph+3WZl7c10ORr6rox84nQPc8fZVVravF1lCw3CndC6PfuC0AsB3vnFCaYlbgOlpIQI/lWlfyIF/DTtfVna+CoCAkPMQMS00FRByAz8ogOs4rwCYFnLMaOCjDdQJ4gR+9dBUYk0BYJ7j5sURRHGmhZtlQKjTCnADv2qmfbhvm4UkawqArBlKpl2PqfvQQrjTwt3P6QsIEfhxlPdn/ZcoDlAy1D/e7J5vLa9h5V16xit3heXSNd+byXoNWADOqEKwpiMgxD1zAj/c438/GyEOYbkbvQ4QvCk3VgzjCoAPsznyYfC7g1vms8ulO45eY00LOUFbKTAaOXDjlYM/n1+03A03ZqOUbFwBYD5LmbPCcqnKh0VAyJ0WxnU5wf3Jv+X441ffVQv8wnI3qp5rOopbwsCNPf9NMo1RBVA1n8jlq8YH3GnhK10PxPan3GnfHoXRD6VSLXevWT7TeLnbqAKEfXIqqLZTwQpsO3KFVInbPtbD7DiqZPoL29o4r6vDjZXDmAJwy6UhKu1UCAi508JFc6cpX49rtzNSvgj6SgWo5draVMDfmCx3i/busz5pBh8aZk5HEIMu22KjC1YCiqIKTLTq/UC5OMIqtpIIzwCWZ/MT1eckYPVMdUEbsQCcjp5KhO1U0fgAo46TauUoI0f4GPlR4cPcq/p5JXwylhwyYgEAfC9Mr86GyNPnR2jjHy5NPHC8x8dSOWw2gxSC+1i397OJ+4GQUJHU2fsH6/eGVHRTayAavvHDX+wiA4yM+oEpxSIJCOrRRdVr8LzZjRM5+dPSAly9OUYjYz6t/u4MqgV/lII5furrQAFfWjs3KERxYo1y4Nmt23sheP2Re0bGaIAxCxAFUxrMa3UlN8JqG77gImz33+P94fuhkNuf1teShtfFLIcT5FaDNQUIQV6Am1svBx7YyTO3WOlaHcD3r1w6Q9vngIlHHsF2Cdm6AoCgqVIqgW2hYVS9L00qvp+7fm+SX4X/XibdFGoUpbJzpoDQIfxarHWsiQKEQBF6pVt4arnZB84NpGwpKBQR92bL3BejpgoQotsthGCqiNJs3MYM3A+ymbrvy7afL4cTChCCeXNXzAxilLekj3757WtazOo+mcnr0mANcC8HZDHL5LSOi1MKAHSYXwh/65HPSSfVKgGCxh2aFFInzilACBQBtXhuBgzm9cnfn9P+oJHLQD6fez8u+PlyOKsAIdz4wOQOX5ydxqCAGPEuLwoBzncF4wFCqCqdNsXy8jpRqflD8LjXFS9nnRc+0GYBbGTiFs6ZFgSKpXLtNvb3gyv45LVvF/23ILo/fIXOXze/DFzX59QiNY5pNAV8rI0+fJRmS5WLg2mjjBNsoEvZ62R/sMqgaJLE9zJNYhQApWJbnDzrZkQfh8QogA2/O/Fe19zb6iUuyVEAi+vwEAckhcQoQEo8EqMANhtCWluSM26SowBz9LRiqaCjvc0VEqMAyywKZVkd7AOsSmIUYM1ye108Nt/LNFocZ9ggaRp03KIwVCwLF+4PZHqOjlijVCo6rPzZ2BHUqVQwMDkNU11l0/X4LOMKUG6dQ6CESxeUXM3kIs6Xg7nt5Oteu2BMCTg1j6ByWAeHRzirADDnPWUqf6Uw1hASc71jdPWQazinAHjQWGhRzYpYNINiVY1OJcDS7mqWfKE3wMWdw5xSAPhXHatpQbUdwSG4F2zjomO9X7DDyQfDTsUHTigAzH1+XZ2B9uvDV2LHBCbvy5X4oOYLQ7B9nOmTNLjmF4LHjML0whD0Few4erWmbqEmCqDDz8cBbgE7kH8k5+swx+fGS8jYzwDZPXzlp3J2j3apZXxgXQFMrKY9fuor68qke3FordyCsf0BosCsvrllfmBWm6YJqhZE+K///UvaeuRKkCeYbXmTiNkzGoLs5807OXr4welVvz/+/qmOmcHzQcPJp1fsNJ0YV4BgM8Tu+UE377xWPaMFq2mxU8iJ07do7Q/gq2eRbUKBv/7+l4EF0rUJBl537YpZE5tgmG4+MbdFjMZNkkKiq2xMLd5UJbp5k4mgNnQLpuIDIwqA5VNInOj08zg9JHqEDLZfs73HQBRsXIkVQIWY2ATDVDbRiOM8p6kaFq6yQWo3KnzuJs6ctXmca3FWUXQ3z8LVTK4tBo1iRAFgGqOjggsEDsHDBBZ7iLuf4+2jy8m+cQVXajdP3Ds+Q7VLxExOEY2FztxDHkLC3bEKt4OLgl1IOdu45DdxVrdKuJa7KXWpJpH8ZhCfx17JY/rMQaNzJ86oC1bTHr0WCL+S4nA3ceYIM4S7KTWmouVinrBpBsrAed24h0+oYlQBVA95CFfTquyQFWcT5zh+OHBjMk2riuohD3geT/7unPJqZ+7hE1yMZ0/KHfIABcGoKOXnoxQ7fKIc1ZrP4+M7iqmieshDcD6y/Mz47OXuz0bV0LgCFDvkIT+tuRB8ccxhDzOFjKlTtbDPKmIc8hDGBxuLlK1VD5+oFiv509Cfhn4ems8NEOOc3aPjAeI+OZs3xjnkAZamMD5QPXxCB1ZSaLACGI035Pe482LO4RNh/kAXMNeYeahaH8QpJ6V145KfOd3Stt+wCtYqKKEFiAP38AndR7bGOasobnUyv/WtveXndbEwxMTZPVy4PlnbWQGGcf4OdZ/dUw02ziqyjdMKAMFzzu7hHi7JJd5ZRbWpVKritAJwTxvhjNC4cK0AysMu46wCIJCqxbSvEtxj4cM1i67irAJwRg6EYrPXXjVzGdLbpe8ga904qQC1nvZVIkjlvqeucGiQsd20qopzChDsFs6c9tk+ZgUgu8kp1Lg6LXTujma3NLCur+Uyq51H1ZtebkiX8ZDFbWxUkQrgZ8khMKpU26kQ+NVyQ2aVaWFhW5vp0i4fkfWEEPbtpwIq7VQuLLLEtLCUolZqa6s9ftbzff8UOUq5dirbgV8pinUcqbS1uYCg3A1P5MQgOU60napWgV8pEBBihHPa2pxAeAONvkfOK0AI3MHfBr8KVs+4NLLy5e4LU84idB3fp8HG5ubGwZHbo8O+IPcrF5R/2C7u1etegFceIWj40v4lA162bzGEXzdWIEUTfu5DfAvyAHIqsI9S7it8EsfwPVinndk21CbdwFC9uIG4qKaXXY7c9eBnL/cvXYyfgicCN9DefRZWYCclmOQLVhVvYOKn8AcZDPYJn5xMCqXo5l5v+NOEAowHg2kskHx6L/d/Jxv+z6RiUGoFkg7qPqOHCn8zSQFgBYQnNlJKUpk0+sGUcvDF/Q8fE5ROC5OGIH+fjPwPRX9ftB+gqblhl0iTQwnCzzY1T9tV7F9K7tfW3v2/DFHDCXlJhlLqGPj9sdVR0x9SdsO+VAnqnfLCBxV3bEyVoF6pLHxQsScw/wJjq11rHUspTT5+qyx8oNQUihdqbp72/XR24D6I9puaGpWEn7+eSXv3mQ0U1AxEhlKcAQk84eU2Xtz/yDHW31EM8nFB4wZKePGoHoDgkcJHFheJPGJS1bbd4wHiLvnjqtQi2KVawU+8DmkCrkH43rMyWOxMel9BrRgX+qAncvumN00fqEbwE69JBmjvPtspctQhw9FVvvClMviZ1EJw8bNYs+H7YlDk/FNo3kX/pg6hF/J/gwGeZUF+ZdcAAAAASUVORK5CYII="
+      },
+      "level": "very high",
+      "access": {
+        "score": 86,
+        "level": "very high",
+        "raw": 199,
+        "parts": [
+          {
+            "category": "sites",
+            "severity": "critical",
+            "points": 45,
+            "share": 19
+          },
+          {
+            "category": "permissions",
+            "severity": "high",
+            "points": 82,
+            "share": 35
+          },
+          {
+            "category": "combinations",
+            "severity": "high",
+            "points": 60,
+            "share": 26
+          },
+          {
+            "category": "content-scripts",
+            "severity": "medium",
+            "points": 8,
+            "share": 4
+          },
+          {
+            "category": "surface",
+            "severity": "low",
+            "points": 4,
+            "share": 2
+          }
+        ]
+      },
+      "code": {
+        "score": 32,
+        "level": "moderate",
+        "raw": 38,
+        "parts": [
+          {
+            "category": "behaviour",
+            "severity": "medium",
+            "points": 32,
+            "share": 27
+          },
+          {
+            "category": "network",
+            "severity": "low",
+            "points": 4,
+            "share": 3
+          },
+          {
+            "category": "remote-code",
+            "severity": "low",
+            "points": 2,
+            "share": 2
+          }
+        ]
+      },
+      "decision": null,
+      "signature": {
+        "status": "store",
+        "signedBy": "Chrome Web Store",
+        "summary": "Signatures verified. Published through Chrome Web Store and unchanged since."
+      },
+      "source": {
+        "name": "liecbddmkiiihnedobmlmillhodjkdmb.crx",
+        "kind": "crx",
+        "size": 13042854,
+        "sha256": "4502230ed10d61dfb8685cc5bc79becf55ee92e9c6a93851c4d3ab0af9b76450"
+      },
+      "listing": {
+        "store": "chrome",
+        "url": "https://chromewebstore.google.com/detail/liecbddmkiiihnedobmlmillhodjkdmb",
+        "name": "Loom – Screen Recorder & Screen Capture",
+        "publisher": null,
+        "users": "8,000,000",
+        "rating": "2.7",
+        "updated": null
+      },
+      "capabilities": [
+        "Read and change the pages you visit, on every site",
+        "Capture the screen, a window or a tab",
+        "Record the video and audio of a tab",
+        "Read and change cookies, including sign-in sessions, for the sites it can reach",
+        "Run code inside pages on the sites it can reach",
+        "See every page visit as it happens",
+        "Watch network requests for the sites it can reach"
+      ],
+      "findings": [
+        {
+          "id": "sites-all",
+          "axis": "access",
+          "category": "sites",
+          "severity": "critical",
+          "points": 45,
+          "title": "Can reach every site you visit",
+          "detail": "This is standing access. The extension can read and change pages, and send requests with your sign-in cookies, on any matching site without asking again. A hijacked update would inherit it.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 31,
+              "column": 25,
+              "offset": 1004,
+              "length": 10,
+              "excerpt": "\"host_permissions\": [\"<all_urls>\", \"*://.loom.com/\"],"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:desktopCapture",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "high",
+          "points": 20,
+          "title": "Can capture the screen, a window or a tab",
+          "detail": "Capture the screen, a window or a tab.",
+          "api": "desktopCapture",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 18,
+              "column": 5,
+              "offset": 477,
+              "length": 16,
+              "excerpt": "\"desktopCapture\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:tabCapture",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "high",
+          "points": 20,
+          "title": "Can record the video and audio of a tab",
+          "detail": "Record the video and audio of a tab.",
+          "api": "tabCapture",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 24,
+              "column": 5,
+              "offset": 588,
+              "length": 12,
+              "excerpt": "\"tabCapture\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "combo-cookies",
+          "axis": "access",
+          "category": "combinations",
+          "severity": "high",
+          "points": 20,
+          "title": "Can copy signed-in sessions from any site",
+          "detail": "Cookies plus every site means session cookies can be read and reused elsewhere, which bypasses passwords and most multi-factor sign-in.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 17,
+              "column": 5,
+              "offset": 462,
+              "length": 9,
+              "excerpt": "\"cookies\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "combo-webrequest",
+          "axis": "access",
+          "category": "combinations",
+          "severity": "high",
+          "points": 20,
+          "title": "Can watch web traffic on every site",
+          "detail": "webRequest plus every site exposes the addresses, headers and submitted form data of nearly all browsing.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 26,
+              "column": 5,
+              "offset": 627,
+              "length": 12,
+              "excerpt": "\"webRequest\""
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "combo-scripting",
+          "axis": "access",
+          "category": "combinations",
+          "severity": "high",
+          "points": 20,
+          "title": "Can run code in any page on demand",
+          "detail": "The extension can inject scripts into any open page at any time, not only the scripts listed in its manifest.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 19,
+              "column": 5,
+              "offset": 499,
+              "length": 11,
+              "excerpt": "\"scripting\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:cookies",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can read and change cookies",
+          "detail": "Read and change cookies, including sign-in sessions, for the sites it can reach.",
+          "api": "cookies",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 17,
+              "column": 5,
+              "offset": 462,
+              "length": 9,
+              "excerpt": "\"cookies\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:scripting",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can run code inside pages on the sites it can reach",
+          "detail": "Run code inside pages on the sites it can reach.",
+          "api": "scripting",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 19,
+              "column": 5,
+              "offset": 499,
+              "length": 11,
+              "excerpt": "\"scripting\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:webNavigation",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can see every page visit as it happens",
+          "detail": "See every page visit as it happens.",
+          "api": "webNavigation",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 25,
+              "column": 5,
+              "offset": 606,
+              "length": 15,
+              "excerpt": "\"webNavigation\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:webRequest",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can watch network requests",
+          "detail": "Watch network requests for the sites it can reach.",
+          "api": "webRequest",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 26,
+              "column": 5,
+              "offset": 627,
+              "length": 12,
+              "excerpt": "\"webRequest\""
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "content-all",
+          "axis": "access",
+          "category": "content-scripts",
+          "severity": "medium",
+          "points": 8,
+          "title": "Runs its own code on every page",
+          "detail": "Content scripts load automatically on each matching page and can read what is shown and typed there.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 120,
+              "column": 3,
+              "offset": 4275,
+              "length": 17,
+              "excerpt": "\"content_scripts\": ["
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "cookies-bulk",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "medium",
+          "points": 8,
+          "title": "Reads cookies in bulk",
+          "detail": "cookies.getAll can return every cookie the extension can reach, including session cookies. Check the filter it passes and where the result goes.",
+          "api": null,
+          "attack": null,
+          "count": 9,
+          "evidence": [
+            {
+              "path": "js/8637.js",
+              "line": 24,
+              "column": 54010,
+              "offset": 157883,
+              "length": 203,
+              "excerpt": "…ous_id\";r.d(t,{},{O:()=>new Promise(e=>{chrome.cookies.getAll({domain:(0,n.k8)(),name:a},t=>{(t=t.filter(e=>!e.domain.includes(\"stage\"))).length?e(decodeURIComponent(t[0].value).re…"
+            },
+            {
+              "path": "js/pinExtension.js",
+              "line": 2346,
+              "column": 7401,
+              "offset": 3534976,
+              "length": 198,
+              "excerpt": "…ync()=>{try{let t=await new Promise(e=>{chrome.cookies.getAll({domain:To(),name:Tp},t=>{(t=t.filter(e=>!e.domain.includes(\"stage\"))).length?e(decodeURIComponent(t[0].value).replace…"
+            },
+            {
+              "path": "js/sw.js",
+              "line": 2492,
+              "column": 10639,
+              "offset": 2903936,
+              "length": 199,
+              "excerpt": "…s_anonymous_id\",eel=()=>new Promise(e=>{chrome.cookies.getAll({domain:JL(),name:eeu},t=>{(t=t.filter(e=>!e.domain.includes(\"stage\"))).length?e(decodeURIComponent(t[0].value).replac…"
+            },
+            {
+              "path": "js/1778.js",
+              "line": 3,
+              "column": 40918,
+              "offset": 41225,
+              "length": 203,
+              "excerpt": "…ous_id\";r.d(t,{},{O:()=>new Promise(e=>{chrome.cookies.getAll({domain:(0,n.k8)(),name:i},t=>{(t=t.filter(e=>!e.domain.includes(\"stage\"))).length?e(decodeURIComponent(t[0].value).re…"
+            },
+            {
+              "path": "js/currentToastMsg.js",
+              "line": 2986,
+              "column": 8841,
+              "offset": 3550170,
+              "length": 198,
+              "excerpt": "…ync()=>{try{let t=await new Promise(e=>{chrome.cookies.getAll({domain:Th(),name:TA},t=>{(t=t.filter(e=>!e.domain.includes(\"stage\"))).length?e(decodeURIComponent(t[0].value).replace…"
+            },
+            {
+              "path": "js/linkExpand.js",
+              "line": 2237,
+              "column": 8772,
+              "offset": 3493792,
+              "length": 198,
+              "excerpt": "…ync()=>{try{let t=await new Promise(e=>{chrome.cookies.getAll({domain:$X(),name:XE},t=>{(t=t.filter(e=>!e.domain.includes(\"stage\"))).length?e(decodeURIComponent(t[0].value).replace…"
+            },
+            {
+              "path": "js/content.js",
+              "line": 2833,
+              "column": 8043,
+              "offset": 3683021,
+              "length": 198,
+              "excerpt": "…ync()=>{try{let t=await new Promise(e=>{chrome.cookies.getAll({domain:AH(),name:CJ},t=>{(t=t.filter(e=>!e.domain.includes(\"stage\"))).length?e(decodeURIComponent(t[0].value).replace…"
+            },
+            {
+              "path": "js/companionBubble.js",
+              "line": 2346,
+              "column": 7401,
+              "offset": 2959547,
+              "length": 198,
+              "excerpt": "…ync()=>{try{let t=await new Promise(e=>{chrome.cookies.getAll({domain:KF(),name:Z8},t=>{(t=t.filter(e=>!e.domain.includes(\"stage\"))).length?e(decodeURIComponent(t[0].value).replace…"
+            },
+            {
+              "path": "js/gmail.js",
+              "line": 2230,
+              "column": 7401,
+              "offset": 2873234,
+              "length": 198,
+              "excerpt": "…ync()=>{try{let t=await new Promise(e=>{chrome.cookies.getAll({domain:fu(),name:S7},t=>{(t=t.filter(e=>!e.domain.includes(\"stage\"))).length?e(decodeURIComponent(t[0].value).replace…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "screen-capture",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "medium",
+          "points": 8,
+          "title": "Captures what is on screen",
+          "detail": "Screenshots or recordings of tabs can include anything visible. Check when it happens and where the image goes.",
+          "api": null,
+          "attack": null,
+          "count": 11,
+          "evidence": [
+            {
+              "path": "js/sw.js",
+              "line": 2504,
+              "column": 4533,
+              "offset": 2956409,
+              "length": 32,
+              "excerpt": "….length]);try{l=Date.now(),s.push(await chrome.tabs.captureVisibleTab(t)),o.push(r)}finally{await etj(e,etH)}};for(await etF(150),await p(0);;){let t=Math.min(u,r),a=o[o.length-1];…"
+            },
+            {
+              "path": "js/sw.js",
+              "line": 2697,
+              "column": 26526,
+              "offset": 3057913,
+              "length": 169,
+              "excerpt": "…b\",streamId:await i(new Promise((t,r)=>{chrome.tabCapture.getMediaStreamId({targetTabId:e},e=>{let a=chrome.runtime.lastError?.message;a||!e?r(Error(a??\"Chrome did not provide a ta…"
+            },
+            {
+              "path": "js/sw.js",
+              "line": 2697,
+              "column": 43196,
+              "offset": 3074583,
+              "length": 32,
+              "excerpt": "…:null})),e.dispatch(hY(null))})}})(a,i):chrome.tabs.captureVisibleTab(i).then(t=>{e.dispatch(vn({screenshotImg:t}))}).catch(r=>{YD(\"[Screenshots] Unable to capture current screensh…"
+            },
+            {
+              "path": "js/offscreenRecorder.js",
+              "line": 3,
+              "column": 16042,
+              "offset": 16349,
+              "length": 197,
+              "excerpt": "…,failureReason:t}),F=e=>new Promise(t=>{chrome.desktopCapture.chooseDesktopMedia((e=>{switch(e){case\"tab\":return[\"tab\",\"audio\"];case\"window\":return[\"window\",\"screen\",\"tab\",\"audio\"]…"
+            },
+            {
+              "path": "js/offscreenRecorder.js",
+              "line": 3,
+              "column": 17156,
+              "offset": 17463,
+              "length": 53,
+              "excerpt": "…return null;let o=await new Promise(e=>{chrome.tabCapture.getMediaStreamId({targetTabId:n},e)});if(!o)return null;t();let i=await q(o,e);if(t(i??void 0),i){X(i);let e=i?.getAudioTr…"
+            },
+            {
+              "path": "js/offscreenRecorder.js",
+              "line": 3,
+              "column": 16707,
+              "offset": 17014,
+              "length": 128,
+              "excerpt": "…dth:n,height:o}=(0,s.$G)(r);try{e=await navigator.mediaDevices.getDisplayMedia({audio:!0,video:{displaySurface:p.kind,width:{max:n},height:{max:o},frameRate:{max:30}}})}catch(e){if…"
+            },
+            {
+              "path": "js/offscreenRecorder.js",
+              "line": 3,
+              "column": 20117,
+              "offset": 20424,
+              "length": 250,
+              "excerpt": "…e,t)=>new Promise(n=>{let o=(0,s.$G)(t);chrome.tabCapture.capture({audio:!0,video:!0,videoConstraints:{mandatory:{chromeMediaSource:\"tab\",chromeMediaSourceId:e,minFrameRate:20,maxF…"
+            },
+            {
+              "path": "js/pinnedTab.js",
+              "line": 1819,
+              "column": 16649,
+              "offset": 150879,
+              "length": 197,
+              "excerpt": "…,failureReason:t}),I=e=>new Promise(t=>{chrome.desktopCapture.chooseDesktopMedia((e=>{switch(e){case\"tab\":return[\"tab\",\"audio\"];case\"window\":return[\"window\",\"screen\",\"tab\",\"audio\"]…"
+            },
+            {
+              "path": "js/pinnedTab.js",
+              "line": 1819,
+              "column": 17763,
+              "offset": 151993,
+              "length": 53,
+              "excerpt": "…return null;let a=await new Promise(e=>{chrome.tabCapture.getMediaStreamId({targetTabId:r},e)});if(!a)return null;t();let n=await W(a,e);if(t(n??void 0),n){G(n);let e=n?.getAudioTr…"
+            },
+            {
+              "path": "js/pinnedTab.js",
+              "line": 1819,
+              "column": 17314,
+              "offset": 151544,
+              "length": 128,
+              "excerpt": "…dth:r,height:a}=(0,d.$G)(o);try{e=await navigator.mediaDevices.getDisplayMedia({audio:!0,video:{displaySurface:p.kind,width:{max:r},height:{max:a},frameRate:{max:30}}})}catch(e){if…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "request-body",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "medium",
+          "points": 8,
+          "title": "Reads data submitted to websites",
+          "detail": "The requestBody option exposes form contents, which can include passwords and card numbers.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "js/sw.js",
+              "line": 2697,
+              "column": 443,
+              "offset": 3031830,
+              "length": 404,
+              "excerpt": "…rls:[\"<all_urls>\"]},[\"requestHeaders\"]),chrome?.webRequest?.onBeforeRequest?.addListener(e=>{Zz().then(t=>{let r=t.getState().recording,{paused:a}=r;r.recorderPhase===hq.active&&er…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:activeTab",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "low",
+          "points": 2,
+          "title": "Can reach the current tab when you click the extension",
+          "detail": "Reach the current tab when you click the extension.",
+          "api": "activeTab",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 14,
+              "column": 5,
+              "offset": 411,
+              "length": 11,
+              "excerpt": "\"activeTab\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:offscreen",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "low",
+          "points": 2,
+          "title": "Can run hidden pages in the background",
+          "detail": "Run hidden pages in the background.",
+          "api": "offscreen",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 20,
+              "column": 5,
+              "offset": 516,
+              "length": 11,
+              "excerpt": "\"offscreen\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:system.cpu",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "low",
+          "points": 2,
+          "title": "Can read processor details",
+          "detail": "Read processor details, which help identify a device.",
+          "api": "system.cpu",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 22,
+              "column": 5,
+              "offset": 548,
+              "length": 12,
+              "excerpt": "\"system.cpu\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:system.display",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "low",
+          "points": 2,
+          "title": "Can read display details",
+          "detail": "Read display details, which help identify a device.",
+          "api": "system.display",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 23,
+              "column": 5,
+              "offset": 566,
+              "length": 16,
+              "excerpt": "\"system.display\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:system.memory",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "low",
+          "points": 2,
+          "title": "Can read memory details",
+          "detail": "Read memory details, which help identify a device.",
+          "api": "system.memory",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 13,
+              "column": 5,
+              "offset": 390,
+              "length": 15,
+              "excerpt": "\"system.memory\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "external-connect",
+          "axis": "access",
+          "category": "surface",
+          "severity": "low",
+          "points": 2,
+          "title": "9 website patterns can send it messages",
+          "detail": "Pages on https://www.loom.com/*, https://*.atlassian.net/*, https://*.jira.com/*, https://bitbucket.org/* and 5 more can message the extension directly. A flaw on one of those sites could reach the extension's permissions.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 28,
+              "column": 3,
+              "offset": 647,
+              "length": 24,
+              "excerpt": "\"externally_connectable\": {"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "exposed-files",
+          "axis": "access",
+          "category": "surface",
+          "severity": "low",
+          "points": 2,
+          "title": "Any website can load some of its files",
+          "detail": "Pages can open html/bubble.html, html/pinnedTab.html, html/permissionsCheck.html, html/embedView.html and 5 more. That reveals the extension is installed, and framing an exposed page can trick users into clicking in it.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 50,
+              "column": 3,
+              "offset": 1526,
+              "length": 26,
+              "excerpt": "\"web_accessible_resources\": ["
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "key-listener",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Listens for key presses",
+          "detail": "Most often used for keyboard shortcuts. It matters more in a script that runs on every page.",
+          "api": null,
+          "attack": null,
+          "count": 61,
+          "evidence": [
+            {
+              "path": "js/bubble.js",
+              "line": 793,
+              "column": 542,
+              "offset": 59148,
+              "length": 36,
+              "excerpt": "…(),p||r(e))};return(0,l.useEffect)(()=>(window.addEventListener(\"keydown\",b),()=>{window.removeEventListener(\"keydown\",b)}),[a,r]),t1(\"html\",a),l.createElement(v(),{active:a,focusT…"
+            },
+            {
+              "path": "js/bubble.js",
+              "line": 1210,
+              "column": 952,
+              "offset": 84837,
+              "length": 39,
+              "excerpt": "…ault(),e.stopPropagation(),F())};return window.addEventListener(\"keydown\",e,!0),()=>{window.removeEventListener(\"keydown\",e,!0)}},[I,M]);let{layerProps:L,triggerProps:H,renderLayer…"
+            },
+            {
+              "path": "js/pinExtension.js",
+              "line": 28,
+              "column": 16653,
+              "offset": 1423224,
+              "length": 45,
+              "excerpt": "…document.addEventListener(\"click\",t,!1),aF.document.addEventListener(\"keypress\",t,!1),[\"EventTarget\",\"Node\"].forEach(t=>{let a=aF[t]&&aF[t].prototype;a&&a.hasOwnProperty&&a.hasOwnP…"
+            },
+            {
+              "path": "js/pinExtension.js",
+              "line": 31,
+              "column": 99534,
+              "offset": 1541141,
+              "length": 56,
+              "excerpt": "…stener(\"focus\",this._handleWindowFocus),ir.addEventListener(\"keydown\",this._handleKeyboardEvent),this.clickDetector&&this.clickDetector.addListeners(),this._hasInitializedCoreListe…"
+            },
+            {
+              "path": "js/pinExtension.js",
+              "line": 1228,
+              "column": 545,
+              "offset": 2234867,
+              "length": 36,
+              "excerpt": "…),p||a(e))};return(0,e9.useEffect)(()=>(window.addEventListener(\"keydown\",b),()=>{window.removeEventListener(\"keydown\",b)}),[r,a]),yq(\"html\",r),e9.createElement(cB(),{active:r,focu…"
+            },
+            {
+              "path": "js/pinExtension.js",
+              "line": 1645,
+              "column": 2062,
+              "offset": 2261739,
+              "length": 39,
+              "excerpt": "…ault(),e.stopPropagation(),_())};return window.addEventListener(\"keydown\",e,!0),()=>{window.removeEventListener(\"keydown\",e,!0)}},[P,N]);let{layerProps:x,triggerProps:I,renderLayer…"
+            },
+            {
+              "path": "js/pinExtension.js",
+              "line": 2446,
+              "column": 27176,
+              "offset": 3571829,
+              "length": 55,
+              "excerpt": "…ener(\"click\",E,{capture:!0,passive:!1}),n.addEventListener(\"keydown\",x,{capture:!0,passive:!1}),n.addEventListener(\"keydown\",I),a},O=function(){if(f.active)return n.removeEventList…"
+            },
+            {
+              "path": "js/pinExtension.js",
+              "line": 2446,
+              "column": 27232,
+              "offset": 3571885,
+              "length": 31,
+              "excerpt": "…er(\"keydown\",x,{capture:!0,passive:!1}),n.addEventListener(\"keydown\",I),a},O=function(){if(f.active)return n.removeEventListener(\"focusin\",R,!0),n.removeEventListener(\"mousedown\",w…"
+            },
+            {
+              "path": "js/sw.js",
+              "line": 28,
+              "column": 16653,
+              "offset": 1382490,
+              "length": 45,
+              "excerpt": "…document.addEventListener(\"click\",t,!1),rL.document.addEventListener(\"keypress\",t,!1),[\"EventTarget\",\"Node\"].forEach(t=>{let r=rL[t]&&rL[t].prototype;r&&r.hasOwnProperty&&r.hasOwnP…"
+            },
+            {
+              "path": "js/sw.js",
+              "line": 31,
+              "column": 99534,
+              "offset": 1500407,
+              "length": 56,
+              "excerpt": "…stener(\"focus\",this._handleWindowFocus),ia.addEventListener(\"keydown\",this._handleKeyboardEvent),this.clickDetector&&this.clickDetector.addListeners(),this._hasInitializedCoreListe…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "eval",
+          "axis": "code",
+          "category": "remote-code",
+          "severity": "low",
+          "points": 2,
+          "title": "Runs text as code",
+          "detail": "eval or the Function constructor turns a string into running code. If that string can come from a server or a page, so can the behaviour. This extension's policy blocks it on its own pages, so these are probably unused library fallbacks.",
+          "api": null,
+          "attack": null,
+          "count": 26,
+          "evidence": [
+            {
+              "path": "js/recordConsoleEvents.js",
+              "line": 4,
+              "column": 33831,
+              "offset": 34189,
+              "length": 91,
+              "excerpt": "…ength),u=[],p=0;p<c;p++)u[p]=\"$\"+p;if(a=Function(\"binder\",\"return function (\"+i(u,\",\")+\"){ return binder.apply(this,arguments); }\")(function(){if(this instanceof a){var t=s.apply(t…"
+            },
+            {
+              "path": "js/recordConsoleEvents.js",
+              "line": 4,
+              "column": 46715,
+              "offset": 47073,
+              "length": 33,
+              "excerpt": "…,c=function(){if(!s)return!1;try{return Function(\"return function*() {}\")()}catch(e){}};e.exports=function(e){if(\"function\"!=typeof e)return!1;if(a.test(i.call(e)))return!0;if(!s)r…"
+            },
+            {
+              "path": "js/pinExtension.js",
+              "line": 2446,
+              "column": 30767,
+              "offset": 3575420,
+              "length": 91,
+              "excerpt": "…ength),c=[],p=0;p<l;p++)c[p]=\"$\"+p;if(s=Function(\"binder\",\"return function (\"+n(c,\",\")+\"){ return binder.apply(this,arguments); }\")(function(){if(this instanceof s){var t=o.apply(t…"
+            },
+            {
+              "path": "js/pinExtension.js",
+              "line": 2446,
+              "column": 63002,
+              "offset": 3607655,
+              "length": 33,
+              "excerpt": "…,l=function(){if(!o)return!1;try{return Function(\"return function*() {}\")()}catch(e){}};e.exports=function(e){if(\"function\"!=typeof e)return!1;if(s.test(n.call(e)))return!0;if(!o)r…"
+            },
+            {
+              "path": "js/pinExtension.js",
+              "line": 2446,
+              "column": 510796,
+              "offset": 4055449,
+              "length": 38,
+              "excerpt": "…balThis?globalThis.regeneratorRuntime=r:Function(\"r\",\"regeneratorRuntime = r\")(r)}},78904(e,t,a){\"use strict\";var r,i,n;Object.defineProperty(t,\"__esModule\",{value:!0}),t._getInsta…"
+            },
+            {
+              "path": "js/sw.js",
+              "line": 2697,
+              "column": 86791,
+              "offset": 3118178,
+              "length": 91,
+              "excerpt": "…ength),p=[],c=0;c<l;c++)p[c]=\"$\"+c;if(s=Function(\"binder\",\"return function (\"+n(p,\",\")+\"){ return binder.apply(this,arguments); }\")(function(){if(this instanceof s){var t=o.apply(t…"
+            },
+            {
+              "path": "js/sw.js",
+              "line": 2697,
+              "column": 119026,
+              "offset": 3150413,
+              "length": 33,
+              "excerpt": "…,l=function(){if(!o)return!1;try{return Function(\"return function*() {}\")()}catch(e){}};e.exports=function(e){if(\"function\"!=typeof e)return!1;if(s.test(n.call(e)))return!0;if(!o)r…"
+            },
+            {
+              "path": "js/sw.js",
+              "line": 2697,
+              "column": 585093,
+              "offset": 3616480,
+              "length": 38,
+              "excerpt": "…balThis?globalThis.regeneratorRuntime=a:Function(\"r\",\"regeneratorRuntime = r\")(a)}},78904(e,t,r){\"use strict\";var a,i,n;Object.defineProperty(t,\"__esModule\",{value:!0}),t._getInsta…"
+            },
+            {
+              "path": "js/currentToastMsg.js",
+              "line": 3076,
+              "column": 29734,
+              "offset": 3587751,
+              "length": 91,
+              "excerpt": "…ength),c=[],p=0;p<l;p++)c[p]=\"$\"+p;if(s=Function(\"binder\",\"return function (\"+n(c,\",\")+\"){ return binder.apply(this,arguments); }\")(function(){if(this instanceof s){var t=o.apply(t…"
+            },
+            {
+              "path": "js/currentToastMsg.js",
+              "line": 3076,
+              "column": 61969,
+              "offset": 3619986,
+              "length": 33,
+              "excerpt": "…,l=function(){if(!o)return!1;try{return Function(\"return function*() {}\")()}catch(e){}};e.exports=function(e){if(\"function\"!=typeof e)return!1;if(s.test(n.call(e)))return!0;if(!o)r…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "html-sink",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Writes HTML built at run time",
+          "detail": "If page or server content reaches innerHTML unfiltered, it can lead to script injection. Common in ordinary code, so treat this as a pointer for manual review.",
+          "api": null,
+          "attack": null,
+          "count": 26,
+          "evidence": [
+            {
+              "path": "js/pinExtension.js",
+              "line": 2446,
+              "column": 292697,
+              "offset": 3837350,
+              "length": 88,
+              "excerpt": "…|\"innerHTML\"in e)e.innerHTML=t;else{for((ey=ey||document.createElement(\"div\")).innerHTML=\"<svg>\"+t.valueOf().toString()+\"</svg>\",t=ey.firstChild;e.firstChild;)e.removeChild(e.first…"
+            },
+            {
+              "path": "js/pinExtension.js",
+              "line": 2446,
+              "column": 292674,
+              "offset": 3837327,
+              "length": 13,
+              "excerpt": "…/svg\"!==e.namespaceURI||\"innerHTML\"in e)e.innerHTML=t;else{for((ey=ey||document.createElement(\"div\")).innerHTML=\"<svg>\"+t.valueOf().toString()+\"</svg>\",t=ey.firstChild;e.firstChild…"
+            },
+            {
+              "path": "js/sw.js",
+              "line": 2697,
+              "column": 131302,
+              "offset": 3162689,
+              "length": 127,
+              "excerpt": "…erySelectorAll))&&(ep(function(e){var t;m.appendChild(e).innerHTML=\"<a id='\"+T+\"'></a><select id='\"+T+\"-\\r\\\\' msallowcapture=''><option selected=''></option></select>\",e.querySelec…"
+            },
+            {
+              "path": "js/sw.js",
+              "line": 2697,
+              "column": 160104,
+              "offset": 3191491,
+              "length": 40,
+              "excerpt": "…[\"\",\"\"])[1].toLowerCase()]||em._default,s.innerHTML=o[1]+S.htmlPrefilter(n)+o[2],l=o[0];l--;)s=s.lastChild;S.merge(c,s.childNodes),(s=p.firstChild).textContent=\"\"}else c.push(t.cre…"
+            },
+            {
+              "path": "js/sw.js",
+              "line": 2697,
+              "column": 171688,
+              "offset": 3203075,
+              "length": 13,
+              "excerpt": "…,1===t.nodeType&&(S.cleanData(eg(t,!1)),t.innerHTML=e);t=0}catch(e){}}t&&this.empty().append(e)},null,e,arguments.length)},replaceWith:function(){var e=[];return eE(this,arguments,…"
+            },
+            {
+              "path": "js/sw.js",
+              "line": 2697,
+              "column": 369035,
+              "offset": 3400422,
+              "length": 88,
+              "excerpt": "…|\"innerHTML\"in e)e.innerHTML=t;else{for((em=em||document.createElement(\"div\")).innerHTML=\"<svg>\"+t.valueOf().toString()+\"</svg>\",t=em.firstChild;e.firstChild;)e.removeChild(e.first…"
+            },
+            {
+              "path": "js/sw.js",
+              "line": 2697,
+              "column": 369012,
+              "offset": 3400399,
+              "length": 13,
+              "excerpt": "…/svg\"!==e.namespaceURI||\"innerHTML\"in e)e.innerHTML=t;else{for((em=em||document.createElement(\"div\")).innerHTML=\"<svg>\"+t.valueOf().toString()+\"</svg>\",t=em.firstChild;e.firstChild…"
+            },
+            {
+              "path": "js/currentToastMsg.js",
+              "line": 3076,
+              "column": 291664,
+              "offset": 3849681,
+              "length": 88,
+              "excerpt": "…|\"innerHTML\"in e)e.innerHTML=t;else{for((ey=ey||document.createElement(\"div\")).innerHTML=\"<svg>\"+t.valueOf().toString()+\"</svg>\",t=ey.firstChild;e.firstChild;)e.removeChild(e.first…"
+            },
+            {
+              "path": "js/currentToastMsg.js",
+              "line": 3076,
+              "column": 291641,
+              "offset": 3849658,
+              "length": 13,
+              "excerpt": "…/svg\"!==e.namespaceURI||\"innerHTML\"in e)e.innerHTML=t;else{for((ey=ey||document.createElement(\"div\")).innerHTML=\"<svg>\"+t.valueOf().toString()+\"</svg>\",t=ey.firstChild;e.firstChild…"
+            },
+            {
+              "path": "js/8686.js",
+              "line": 4,
+              "column": 11267,
+              "offset": 11623,
+              "length": 88,
+              "excerpt": "…|\"innerHTML\"in e)e.innerHTML=n;else{for((em=em||document.createElement(\"div\")).innerHTML=\"<svg>\"+n.valueOf().toString()+\"</svg>\",n=em.firstChild;e.firstChild;)e.removeChild(e.first…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "request-headers",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Reads or changes request headers",
+          "detail": "Headers can carry sign-in tokens.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "js/sw.js",
+              "line": 2697,
+              "column": 25,
+              "offset": 3031412,
+              "length": 417,
+              "excerpt": "`,ea9=chrome.runtime.id;chrome?.webRequest?.onBeforeSendHeaders?.addListener(e=>{Zz().then(t=>{let r=t.getState().recording,{paused:a}=r;r.recorderPhase===hq.active…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "external-message",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Accepts messages from other extensions or sites",
+          "detail": "Check that the handler confirms who is calling before it acts.",
+          "api": null,
+          "attack": null,
+          "count": 2,
+          "evidence": [
+            {
+              "path": "js/sw.js",
+              "line": 2697,
+              "column": 21641,
+              "offset": 3053028,
+              "length": 151,
+              "excerpt": "…tup\"},{team:Jn.datadogTeam})})}),B=null,chrome.runtime.onConnectExternal.addListener(e=>{eio.connect(e)||\"canvas_port\"===e.name&&(B?.disconnect(),B=e,e.onDisconnect.addListener(()=…"
+            },
+            {
+              "path": "js/sw.js",
+              "line": 2697,
+              "column": 21793,
+              "offset": 3053180,
+              "length": 600,
+              "excerpt": "…onDisconnect.addListener(()=>B=null))}),chrome.runtime.onMessageExternal.addListener((e,t,r)=>{var a;let i;return e?.type===aA.ping?(Zz().then(e=>eat(e,{flag:Aw.LOOM_AGENT_RECORDIN…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "network-insecure",
+          "axis": "code",
+          "category": "network",
+          "severity": "low",
+          "points": 2,
+          "title": "Has unencrypted web addresses",
+          "detail": "Anything loaded over http:// can be read or changed in transit. Some may be plain links. Found: s3.amazonaws.com, dashif.org and www.smpte-ra.org.",
+          "api": null,
+          "attack": null,
+          "count": 3,
+          "evidence": [
+            {
+              "path": "js/7108.js",
+              "line": 3,
+              "column": 108562,
+              "offset": 108869,
+              "length": 41,
+              "excerpt": "http://s3.amazonaws.com/doc/2006-03-01/"
+            },
+            {
+              "path": "js/7499.js",
+              "line": 4,
+              "column": 501035,
+              "offset": 501378,
+              "length": 39,
+              "excerpt": "http://dashif.org/guidelines/clearKey"
+            },
+            {
+              "path": "js/7499.js",
+              "line": 4,
+              "column": 728312,
+              "offset": 728655,
+              "length": 54,
+              "excerpt": "http://www.smpte-ra.org/schemas/2052-1/2010/smpte-tt"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "network-analytics",
+          "axis": "code",
+          "category": "network",
+          "severity": "low",
+          "points": 2,
+          "title": "Includes analytics or error reporting",
+          "detail": "Usage data is likely sent to a third party. Found: docs.datadoghq.com, api.segment.io, sentry.io, o398470.ingest.sentry.io and statsigapi.net.",
+          "api": null,
+          "attack": null,
+          "count": 5,
+          "evidence": [
+            {
+              "path": "js/pinExtension.js",
+              "line": 5,
+              "column": 19608,
+              "offset": 68074,
+              "length": 154,
+              "excerpt": "https://docs.datadoghq.com/real_user_monitoring/browser/troubleshooting/"
+            },
+            {
+              "path": "js/pinExtension.js",
+              "line": 13,
+              "column": 1219756,
+              "offset": 1341332,
+              "length": 24,
+              "excerpt": "https://api.segment.io/"
+            },
+            {
+              "path": "js/pinExtension.js",
+              "line": 69,
+              "column": 7087,
+              "offset": 1586822,
+              "length": 28,
+              "excerpt": "https://sentry.io/welcome/"
+            },
+            {
+              "path": "js/pinExtension.js",
+              "line": 2270,
+              "column": 711360,
+              "offset": 3033089,
+              "length": 84,
+              "excerpt": "https://o398470.ingest.sentry.io/4504323419602944"
+            },
+            {
+              "path": "js/pinExtension.js",
+              "line": 2446,
+              "column": 520053,
+              "offset": 4064706,
+              "length": 41,
+              "excerpt": "https://statsigapi.net/v1/sdk_exception"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "wasm",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "info",
+          "points": 0,
+          "title": "Runs WebAssembly",
+          "detail": "Compiled code is much harder to review than JavaScript, and Fossick does not analyse it.",
+          "api": null,
+          "attack": null,
+          "count": 46,
+          "evidence": [
+            {
+              "path": "3rd/libvirtualbg-worker.js",
+              "line": 1,
+              "column": 8105,
+              "offset": 8104,
+              "length": 28,
+              "excerpt": "…{return G(D)})).then(function(t){return WebAssembly.instantiate(t,e)}).then(t,function(e){b(\"failed to asynchronously prepare wasm: \"+e),O(e)})}if(I++,p.monitorRunDependencies&&p.m…"
+            },
+            {
+              "path": "3rd/libvirtualbg-worker.js",
+              "line": 1,
+              "column": 8551,
+              "offset": 8550,
+              "length": 37,
+              "excerpt": "…\"same-origin\"}).then(function(t){return WebAssembly.instantiateStreaming(t,e).then(r,function(e){return b(\"wasm streaming compile failed: \"+e),b(\"falling back to ArrayBuffer instan…"
+            },
+            {
+              "path": "3rd/libvirtualbg-worker.js",
+              "line": 1,
+              "column": 17481,
+              "offset": 17480,
+              "length": 28,
+              "excerpt": "…{return G(D)})).then(function(t){return WebAssembly.instantiate(t,e)}).then(t,function(e){b(\"failed to asynchronously prepare wasm: \"+e),O(e)})}if(I++,p.monitorRunDependencies&&p.m…"
+            },
+            {
+              "path": "3rd/libvirtualbg-worker.js",
+              "line": 1,
+              "column": 17927,
+              "offset": 17926,
+              "length": 37,
+              "excerpt": "…\"same-origin\"}).then(function(t){return WebAssembly.instantiateStreaming(t,e).then(r,function(e){return b(\"wasm streaming compile failed: \"+e),b(\"falling back to ArrayBuffer instan…"
+            },
+            {
+              "path": "js/bubble.js",
+              "line": 1769,
+              "column": 17876,
+              "offset": 119107,
+              "length": 28,
+              "excerpt": "…{return D(H)})).then(function(t){return WebAssembly.instantiate(t,e)}).then(t,function(e){S(\"failed to asynchronously prepare wasm: \"+e),F(e)})}if(P++,f.monitorRunDependencies&&f.m…"
+            },
+            {
+              "path": "js/bubble.js",
+              "line": 1769,
+              "column": 18322,
+              "offset": 119553,
+              "length": 37,
+              "excerpt": "…\"same-origin\"}).then(function(t){return WebAssembly.instantiateStreaming(t,e).then(r,function(e){return S(\"wasm streaming compile failed: \"+e),S(\"falling back to ArrayBuffer instan…"
+            },
+            {
+              "path": "js/bubble.js",
+              "line": 1769,
+              "column": 27188,
+              "offset": 128419,
+              "length": 28,
+              "excerpt": "…{return D(H)})).then(function(t){return WebAssembly.instantiate(t,e)}).then(t,function(e){S(\"failed to asynchronously prepare wasm: \"+e),F(e)})}if(P++,f.monitorRunDependencies&&f.m…"
+            },
+            {
+              "path": "js/bubble.js",
+              "line": 1769,
+              "column": 27634,
+              "offset": 128865,
+              "length": 37,
+              "excerpt": "…\"same-origin\"}).then(function(t){return WebAssembly.instantiateStreaming(t,e).then(r,function(e){return S(\"wasm streaming compile failed: \"+e),S(\"falling back to ArrayBuffer instan…"
+            },
+            {
+              "path": "js/7108.js",
+              "line": 17,
+              "column": 127887,
+              "offset": 473337,
+              "length": 37,
+              "excerpt": "…redentials:\"same-origin\"});return await WebAssembly.instantiateStreaming(a,i)}catch(e){f(`wasm streaming compile failed: ${e}`),f(\"falling back to ArrayBuffer instantiation\")}retur…"
+            },
+            {
+              "path": "js/7108.js",
+              "line": 17,
+              "column": 128392,
+              "offset": 473842,
+              "length": 28,
+              "excerpt": "…ng of the wasm failed\"}(e);return await WebAssembly.instantiate(i,n)}catch(e){f(`failed to asynchronously prepare wasm: ${e}`),b(e)}}(n,i)}(r,l,a)).instance))}(),e.preRun)for(\"func…"
+            }
+          ],
+          "links": []
+        }
+      ],
+      "permissions": [
+        {
+          "name": "desktopCapture",
+          "severity": "high",
+          "summary": "Capture the screen, a window or a tab.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "tabCapture",
+          "severity": "high",
+          "summary": "Record the video and audio of a tab.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "cookies",
+          "severity": "medium",
+          "summary": "Read and change cookies, including sign-in sessions, for the sites it can reach.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "scripting",
+          "severity": "medium",
+          "summary": "Run code inside pages on the sites it can reach.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "webNavigation",
+          "severity": "medium",
+          "summary": "See every page visit as it happens.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "webRequest",
+          "severity": "medium",
+          "summary": "Watch network requests for the sites it can reach.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "activeTab",
+          "severity": "low",
+          "summary": "Reach the current tab when you click the extension.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        },
+        {
+          "name": "offscreen",
+          "severity": "low",
+          "summary": "Run hidden pages in the background.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "system.cpu",
+          "severity": "low",
+          "summary": "Read processor details, which help identify a device.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        },
+        {
+          "name": "system.display",
+          "severity": "low",
+          "summary": "Read display details, which help identify a device.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        },
+        {
+          "name": "system.memory",
+          "severity": "low",
+          "summary": "Read memory details, which help identify a device.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        },
+        {
+          "name": "alarms",
+          "severity": "info",
+          "summary": "Run code on a timer.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "contextMenus",
+          "severity": "info",
+          "summary": "Add items to the right-click menu.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "storage",
+          "severity": "info",
+          "summary": "Save its own settings.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        }
+      ],
+      "hosts": [
+        {
+          "pattern": "<all_urls>",
+          "scope": "all",
+          "host": "every site",
+          "sensitive": null,
+          "from": "host permission"
+        },
+        {
+          "pattern": "*://.loom.com/",
+          "scope": "site",
+          "host": ".loom.com",
+          "sensitive": null,
+          "from": "host permission"
+        },
+        {
+          "pattern": "https://www.figma.com/*",
+          "scope": "site",
+          "host": "www.figma.com",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "https://docs.google.com/spreadsheets/*",
+          "scope": "site",
+          "host": "docs.google.com",
+          "sensitive": "Google Docs",
+          "from": "content script"
+        },
+        {
+          "pattern": "https://snowflake.com/*",
+          "scope": "site",
+          "host": "snowflake.com",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "https://*.github.com/*",
+          "scope": "site",
+          "host": "*.github.com",
+          "sensitive": "GitHub",
+          "from": "content script"
+        },
+        {
+          "pattern": "https://*.airtable.com/*",
+          "scope": "site",
+          "host": "*.airtable.com",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "https://*.atlassian.net/*",
+          "scope": "site",
+          "host": "*.atlassian.net",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "https://trello.com/",
+          "scope": "site",
+          "host": "trello.com",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "https://app.hubspot.com/*",
+          "scope": "site",
+          "host": "app.hubspot.com",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "https://www.notion.so/*",
+          "scope": "site",
+          "host": "www.notion.so",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "https://*.snowflakecomputing.com/console#/*",
+          "scope": "site",
+          "host": "*.snowflakecomputing.com",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "https://app.slack.com/client/*",
+          "scope": "site",
+          "host": "app.slack.com",
+          "sensitive": "Slack",
+          "from": "content script"
+        },
+        {
+          "pattern": "https://mail.google.com/*",
+          "scope": "site",
+          "host": "mail.google.com",
+          "sensitive": "Gmail",
+          "from": "content script"
+        },
+        {
+          "pattern": "https://*.monday.com/*",
+          "scope": "site",
+          "host": "*.monday.com",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "https://www.linkedin.com/*",
+          "scope": "site",
+          "host": "www.linkedin.com",
+          "sensitive": "LinkedIn",
+          "from": "content script"
+        },
+        {
+          "pattern": "https://business.facebook.com/*",
+          "scope": "site",
+          "host": "business.facebook.com",
+          "sensitive": "Facebook",
+          "from": "content script"
+        },
+        {
+          "pattern": "https://docs.google.com/presentation/*",
+          "scope": "site",
+          "host": "docs.google.com",
+          "sensitive": "Google Docs",
+          "from": "content script"
+        },
+        {
+          "pattern": "https://app.asana.com/*",
+          "scope": "site",
+          "host": "app.asana.com",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "https://docs.google.com/document/*",
+          "scope": "site",
+          "host": "docs.google.com",
+          "sensitive": "Google Docs",
+          "from": "content script"
+        },
+        {
+          "pattern": "https://drive.google.com/drive/*",
+          "scope": "site",
+          "host": "drive.google.com",
+          "sensitive": "Google Drive",
+          "from": "content script"
+        },
+        {
+          "pattern": "https://app.clickup.com/*",
+          "scope": "site",
+          "host": "app.clickup.com",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "https://*.canva.com/*",
+          "scope": "site",
+          "host": "*.canva.com",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "https://*.outreach.io/*",
+          "scope": "site",
+          "host": "*.outreach.io",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "https://*.salesloft.com/*",
+          "scope": "site",
+          "host": "*.salesloft.com",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "https://meet.google.com/*",
+          "scope": "site",
+          "host": "meet.google.com",
+          "sensitive": "Google",
+          "from": "content script"
+        },
+        {
+          "pattern": "<all_urls>",
+          "scope": "all",
+          "host": "every site",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "https://github.com/*",
+          "scope": "site",
+          "host": "github.com",
+          "sensitive": "GitHub",
+          "from": "content script"
+        },
+        {
+          "pattern": "https://gitlab.com/*",
+          "scope": "site",
+          "host": "gitlab.com",
+          "sensitive": "GitLab",
+          "from": "content script"
+        },
+        {
+          "pattern": "https://app.intercom.io/*",
+          "scope": "site",
+          "host": "app.intercom.io",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "https://*.intercom.help/*",
+          "scope": "site",
+          "host": "*.intercom.help",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "https://support.loom.com/*",
+          "scope": "site",
+          "host": "support.loom.com",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "https://www.producthunt.com/*",
+          "scope": "site",
+          "host": "www.producthunt.com",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "https://www.dropbox.com/*",
+          "scope": "site",
+          "host": "www.dropbox.com",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "https://news.ycombinator.com/*",
+          "scope": "site",
+          "host": "news.ycombinator.com",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "https://*.force.com/*",
+          "scope": "site",
+          "host": "*.force.com",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "https://app.salesforceiq.com/*",
+          "scope": "site",
+          "host": "app.salesforceiq.com",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "https://app.outreach.io/*",
+          "scope": "site",
+          "host": "app.outreach.io",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "https://app.salesloft.com/*",
+          "scope": "site",
+          "host": "app.salesloft.com",
+          "sensitive": null,
+          "from": "content script"
+        }
+      ],
+      "contentScripts": [
+        {
+          "matches": [
+            "https://www.figma.com/*",
+            "https://docs.google.com/spreadsheets/*",
+            "https://snowflake.com/*",
+            "https://*.github.com/*",
+            "https://*.airtable.com/*",
+            "https://*.atlassian.net/*",
+            "https://trello.com/",
+            "https://app.hubspot.com/*",
+            "https://www.notion.so/*",
+            "https://*.snowflakecomputing.com/console#/*",
+            "https://app.slack.com/client/*",
+            "https://mail.google.com/*",
+            "https://*.monday.com/*",
+            "https://www.linkedin.com/*",
+            "https://business.facebook.com/*",
+            "https://docs.google.com/presentation/*",
+            "https://app.asana.com/*",
+            "https://docs.google.com/document/*",
+            "https://drive.google.com/drive/*",
+            "https://app.clickup.com/*",
+            "https://*.canva.com/*",
+            "https://*.outreach.io/*",
+            "https://*.salesloft.com/*",
+            "https://meet.google.com/*",
+            "https://*.snowflakecomputing.com/console#/*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "js/companionBubble.js"
+          ],
+          "css": [],
+          "runAt": "document_idle",
+          "allFrames": false,
+          "world": "ISOLATED",
+          "scope": "site"
+        },
+        {
+          "matches": [
+            "https://mail.google.com/*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "js/gmail.js"
+          ],
+          "css": [],
+          "runAt": "document_idle",
+          "allFrames": false,
+          "world": "ISOLATED",
+          "scope": "site"
+        },
+        {
+          "matches": [
+            "<all_urls>"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "js/recordConsoleEventsInjector.js"
+          ],
+          "css": [],
+          "runAt": "document_idle",
+          "allFrames": false,
+          "world": "ISOLATED",
+          "scope": "all"
+        },
+        {
+          "matches": [
+            "<all_urls>"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "js/recordNetworkEventsInjector.js"
+          ],
+          "css": [],
+          "runAt": "document_idle",
+          "allFrames": false,
+          "world": "ISOLATED",
+          "scope": "all"
+        },
+        {
+          "matches": [
+            "https://github.com/*",
+            "https://gitlab.com/*",
+            "https://app.intercom.io/*",
+            "https://*.intercom.help/*",
+            "https://support.loom.com/*",
+            "https://support.loom.com/*",
+            "https://www.producthunt.com/*",
+            "https://www.dropbox.com/*",
+            "https://news.ycombinator.com/*",
+            "https://docs.google.com/document/*",
+            "https://*.force.com/*",
+            "https://app.salesforceiq.com/*",
+            "https://app.outreach.io/*",
+            "https://app.hubspot.com/*",
+            "https://app.salesloft.com/*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "js/linkExpand.js"
+          ],
+          "css": [],
+          "runAt": "document_idle",
+          "allFrames": false,
+          "world": "ISOLATED",
+          "scope": "site"
+        }
+      ],
+      "csp": [
+        {
+          "scope": "extension pages",
+          "declared": true,
+          "raw": "script-src 'self' 'wasm-unsafe-eval'; object-src 'self'",
+          "directives": [
+            {
+              "name": "script-src",
+              "values": [
+                "'self'",
+                "'wasm-unsafe-eval'"
+              ]
+            },
+            {
+              "name": "object-src",
+              "values": [
+                "'self'"
+              ]
+            }
+          ]
+        }
+      ],
+      "endpoints": [
+        {
+          "host": "cdn.loom.com",
+          "called": true,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://cdn.loom.com/tflite/v2/",
+            "https://cdn.loom.com/tflite/",
+            "https://cdn.loom.com/assets/lens",
+            "https://cdn.loom.com/assets/camfort/windows_xp.jpeg",
+            "https://cdn.loom.com/"
+          ],
+          "files": [
+            "3rd/libvirtualbg-worker.js",
+            "js/bubble.js",
+            "js/7108.js"
+          ]
+        },
+        {
+          "host": "nominatim.openstreetmap.org",
+          "called": true,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://nominatim.openstreetmap.org/reverse?format=json&lat="
+          ],
+          "files": [
+            "js/content.js"
+          ]
+        },
+        {
+          "host": "aomedia.org",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://aomedia.org/emsg/ID3"
+          ],
+          "files": [
+            "js/7499.js"
+          ]
+        },
+        {
+          "host": "api.atlassian-us-gov-mod.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://api.atlassian-us-gov-mod.com/flags"
+          ],
+          "files": [
+            "js/pinExtension.js",
+            "js/sw.js",
+            "js/currentToastMsg.js"
+          ]
+        },
+        {
+          "host": "api.atlassian.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://api.atlassian.com/flags"
+          ],
+          "files": [
+            "js/pinExtension.js",
+            "js/sw.js",
+            "js/currentToastMsg.js"
+          ]
+        },
+        {
+          "host": "api.dev.atlassian.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://api.dev.atlassian.com/flags"
+          ],
+          "files": [
+            "js/pinExtension.js",
+            "js/sw.js",
+            "js/currentToastMsg.js"
+          ]
+        },
+        {
+          "host": "api.segment.io",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "analytics"
+          ],
+          "urls": [
+            "https://api.segment.io/"
+          ],
+          "files": [
+            "js/pinExtension.js",
+            "js/sw.js",
+            "js/2008.js"
+          ]
+        },
+        {
+          "host": "api.statsigcdn.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://api.statsigcdn.com/v1"
+          ],
+          "files": [
+            "js/pinExtension.js",
+            "js/sw.js",
+            "js/currentToastMsg.js"
+          ]
+        },
+        {
+          "host": "api.stg.atlassian-us-gov-mod.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://api.stg.atlassian-us-gov-mod.com/flags"
+          ],
+          "files": [
+            "js/pinExtension.js",
+            "js/sw.js",
+            "js/currentToastMsg.js"
+          ]
+        },
+        {
+          "host": "api.stg.atlassian.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://api.stg.atlassian.com/flags"
+          ],
+          "files": [
+            "js/pinExtension.js",
+            "js/sw.js",
+            "js/currentToastMsg.js"
+          ]
+        },
+        {
+          "host": "app.asana.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://app.asana.com/*"
+          ],
+          "files": [
+            "js/companionBubble.js"
+          ]
+        },
+        {
+          "host": "app.clickup.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://app.clickup.com/*"
+          ],
+          "files": [
+            "js/companionBubble.js"
+          ]
+        },
+        {
+          "host": "app.hubspot.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://app.hubspot.com/*"
+          ],
+          "files": [
+            "js/companionBubble.js"
+          ]
+        },
+        {
+          "host": "app.slack.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://app.slack.com/client/*"
+          ],
+          "files": [
+            "js/companionBubble.js"
+          ]
+        },
+        {
+          "host": "app.snowflake.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://app.snowflake.com/*"
+          ],
+          "files": [
+            "js/companionBubble.js"
+          ]
+        },
+        {
+          "host": "as.atlassian-us-gov-mod.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://as.atlassian-us-gov-mod.com/api"
+          ],
+          "files": [
+            "js/pinExtension.js",
+            "js/sw.js",
+            "js/2008.js"
+          ]
+        },
+        {
+          "host": "as.atlassian.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://as.atlassian.com/api"
+          ],
+          "files": [
+            "js/pinExtension.js",
+            "js/sw.js",
+            "js/2008.js"
+          ]
+        },
+        {
+          "host": "as.staging.atl-paas-us-gov-mod.net",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://as.staging.atl-paas-us-gov-mod.net/api"
+          ],
+          "files": [
+            "js/pinExtension.js",
+            "js/sw.js",
+            "js/2008.js"
+          ]
+        },
+        {
+          "host": "as.staging.atl-paas.net",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://as.staging.atl-paas.net/api"
+          ],
+          "files": [
+            "js/pinExtension.js",
+            "js/sw.js",
+            "js/2008.js"
+          ]
+        },
+        {
+          "host": "bit.ly",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://bit.ly/3cXEKWf",
+            "https://bit.ly/3clctcj"
+          ],
+          "files": [
+            "js/pinExtension.js",
+            "js/sw.js",
+            "js/currentToastMsg.js"
+          ]
+        },
+        {
+          "host": "business.facebook.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://business.facebook.com/*"
+          ],
+          "files": [
+            "js/companionBubble.js"
+          ]
+        },
+        {
+          "host": "chrome.google.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://chrome.google.com/webstore/detail/loom-video-recorder-scree/liecbddmkiiihnedobmlmillhodjkdmb"
+          ],
+          "files": [
+            "js/7108.js",
+            "js/pinExtension.js",
+            "js/sw.js"
+          ]
+        },
+        {
+          "host": "cloudflare-dns.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://cloudflare-dns.com/dns-query"
+          ],
+          "files": [
+            "js/pinExtension.js",
+            "js/sw.js",
+            "js/currentToastMsg.js"
+          ]
+        },
+        {
+          "host": "compiledcssinjs.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://compiledcssinjs.com/docs/installation"
+          ],
+          "files": [
+            "js/content.js"
+          ]
+        },
+        {
+          "host": "d20xtzwzcl0ceb.cloudfront.net",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://d20xtzwzcl0ceb.cloudfront.net/"
+          ],
+          "files": [
+            "js/pinExtension.js",
+            "js/sw.js",
+            "js/7365.js"
+          ]
+        },
+        {
+          "host": "d3uc069fcn7uxw.cloudfront.net",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://d3uc069fcn7uxw.cloudfront.net/"
+          ],
+          "files": [
+            "js/pinExtension.js",
+            "js/sw.js",
+            "js/7365.js"
+          ]
+        },
+        {
+          "host": "dashif.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "insecure"
+          ],
+          "urls": [
+            "https://dashif.org/CPS",
+            "http://dashif.org/guidelines/clearKey",
+            "http://dashif.org/guidelines/trickmode",
+            "http://dashif.org/guidelines/last-segment-number",
+            "http://dashif.org/thumbnail_tile"
+          ],
+          "files": [
+            "js/7499.js"
+          ]
+        },
+        {
+          "host": "developer.apple.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://developer.apple.com/streaming/emsg-id3"
+          ],
+          "files": [
+            "js/7499.js"
+          ]
+        },
+        {
+          "host": "docs.datadoghq.com",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "analytics"
+          ],
+          "urls": [
+            "https://docs.datadoghq.com/real_user_monitoring/browser/troubleshooting/"
+          ],
+          "files": [
+            "js/pinExtension.js",
+            "js/sw.js",
+            "js/7365.js"
+          ]
+        },
+        {
+          "host": "docs.google.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://docs.google.com/presentation",
+            "https://docs.google.com/document/*",
+            "https://docs.google.com/presentation/*",
+            "https://docs.google.com/spreadsheets/*"
+          ],
+          "files": [
+            "js/content.js",
+            "js/companionBubble.js"
+          ]
+        },
+        {
+          "host": "docs.statsig.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://docs.statsig.com/client/javascript-sdk/"
+          ],
+          "files": [
+            "js/pinExtension.js",
+            "js/sw.js",
+            "js/currentToastMsg.js"
+          ]
+        },
+        {
+          "host": "drive.google.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://drive.google.com/drive/*"
+          ],
+          "files": [
+            "js/companionBubble.js"
+          ]
+        },
+        {
+          "host": "featureassets.org",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://featureassets.org/v1"
+          ],
+          "files": [
+            "js/pinExtension.js",
+            "js/sw.js",
+            "js/currentToastMsg.js"
+          ]
+        },
+        {
+          "host": "github.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://github.com/emscripten-core/emscripten/wiki/Linking",
+            "https://github.com/aws/aws-sdk-js-v3",
+            "https://github.com/aws/aws-sdk-js-v3/blob/main/supplemental-docs/CLIENTS.md",
+            "https://github.com/date-fns/date-fns/blob/master/docs/upgradeGuide.md",
+            "https://github.com/date-fns/date-fns/blob/master/docs/unicodeTokens.md"
+          ],
+          "files": [
+            "3rd/libvirtualbg-worker.js",
+            "js/bubble.js",
+            "js/7108.js"
+          ]
+        },
+        {
+          "host": "loom.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://loom.com/",
+            "https://loom.com/contact"
+          ],
+          "files": [
+            "js/7108.js",
+            "js/pinExtension.js",
+            "js/sw.js"
+          ]
+        },
+        {
+          "host": "loomlocal.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://loomlocal.com:4444/"
+          ],
+          "files": [
+            "js/7108.js",
+            "js/pinExtension.js",
+            "js/sw.js"
+          ]
+        },
+        {
+          "host": "mail.google.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://mail.google.com/*"
+          ],
+          "files": [
+            "js/companionBubble.js"
+          ]
+        },
+        {
+          "host": "meet.google.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://meet.google.com/*"
+          ],
+          "files": [
+            "js/companionBubble.js"
+          ]
+        },
+        {
+          "host": "o398470.ingest.sentry.io",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "analytics"
+          ],
+          "urls": [
+            "https://o398470.ingest.sentry.io/4504323419602944"
+          ],
+          "files": [
+            "js/pinExtension.js",
+            "js/sw.js",
+            "js/7365.js"
+          ]
+        },
+        {
+          "host": "prodregistryv2.org",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://prodregistryv2.org/v1"
+          ],
+          "files": [
+            "js/pinExtension.js",
+            "js/sw.js",
+            "js/currentToastMsg.js"
+          ]
+        },
+        {
+          "host": "react-native.canny.io",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://react-native.canny.io/feature-requests/p/fetch-streaming-body"
+          ],
+          "files": [
+            "js/7108.js",
+            "js/pinExtension.js",
+            "js/sw.js"
+          ]
+        },
+        {
+          "host": "s3.amazonaws.com",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "insecure"
+          ],
+          "urls": [
+            "http://s3.amazonaws.com/doc/2006-03-01/"
+          ],
+          "files": [
+            "js/7108.js",
+            "js/pinExtension.js",
+            "js/sw.js"
+          ]
+        },
+        {
+          "host": "sentry.io",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "analytics"
+          ],
+          "urls": [
+            "https://sentry.io/welcome/"
+          ],
+          "files": [
+            "js/pinExtension.js",
+            "js/sw.js",
+            "js/7365.js"
+          ]
+        },
+        {
+          "host": "stage.loom.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://stage.loom.com/"
+          ],
+          "files": [
+            "js/7108.js",
+            "js/pinExtension.js",
+            "js/sw.js"
+          ]
+        },
+        {
+          "host": "statsigapi.net",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "analytics"
+          ],
+          "urls": [
+            "https://statsigapi.net/v1/sdk_exception"
+          ],
+          "files": [
+            "js/pinExtension.js",
+            "js/sw.js",
+            "js/currentToastMsg.js"
+          ]
+        },
+        {
+          "host": "support.atlassian.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://support.atlassian.com/loom/docs/capture-internal-audio-system-audio/",
+            "https://support.atlassian.com/loom/docs/the-loom-recording-platforms/",
+            "https://support.atlassian.com/loom/docs/record-video-prompts-for-ai-agents/",
+            "https://support.atlassian.com/loom/docs/capture-console-and-network-logs/"
+          ],
+          "files": [
+            "js/content.js"
+          ]
+        },
+        {
+          "host": "support.loom.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://support.loom.com/hc/en-us/articles/360002187698-Getting-started-with-the-Chrome-Extension",
+            "https://support.loom.com/hc/en-us/articles/360002207917-Getting-started-with-the-Desktop-App",
+            "https://support.loom.com/"
+          ],
+          "files": [
+            "js/7108.js",
+            "js/pinExtension.js",
+            "js/sw.js"
+          ]
+        },
+        {
+          "host": "trello.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://trello.com/"
+          ],
+          "files": [
+            "js/companionBubble.js"
+          ]
+        },
+        {
+          "host": "useloom.slack.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://useloom.slack.com/archives/C05DCQ1KQ3D"
+          ],
+          "files": [
+            "js/content.js"
+          ]
+        },
+        {
+          "host": "www.datad0g-browser-agent.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.datad0g-browser-agent.com/"
+          ],
+          "files": [
+            "js/pinExtension.js",
+            "js/sw.js",
+            "js/7365.js"
+          ]
+        },
+        {
+          "host": "www.datadoghq-browser-agent.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.datadoghq-browser-agent.com/"
+          ],
+          "files": [
+            "js/pinExtension.js",
+            "js/sw.js",
+            "js/7365.js"
+          ]
+        },
+        {
+          "host": "www.figma.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.figma.com/*"
+          ],
+          "files": [
+            "js/companionBubble.js"
+          ]
+        },
+        {
+          "host": "www.linkedin.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.linkedin.com/*"
+          ],
+          "files": [
+            "js/companionBubble.js"
+          ]
+        },
+        {
+          "host": "www.loom.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.loom.com/",
+            "https://www.loom.com/metrics/graphql",
+            "https://www.loom.com/signup",
+            "https://www.loom.com/desktop",
+            "https://www.loom.com/download"
+          ],
+          "files": [
+            "js/7108.js",
+            "js/8637.js",
+            "js/pinExtension.js"
+          ]
+        },
+        {
+          "host": "www.loomstatus.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.loomstatus.com/"
+          ],
+          "files": [
+            "js/content.js"
+          ]
+        },
+        {
+          "host": "www.notion.so",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.notion.so/*"
+          ],
+          "files": [
+            "js/companionBubble.js"
+          ]
+        },
+        {
+          "host": "www.smpte-ra.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "insecure"
+          ],
+          "urls": [
+            "http://www.smpte-ra.org/schemas/2052-1/2010/smpte-tt",
+            "http://www.smpte-ra.org/schemas/2052-1/2013/smpte-tt"
+          ],
+          "files": [
+            "js/7499.js"
+          ]
+        },
+        {
+          "host": "xp.atlassian.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://xp.atlassian.com/ft/v1/logs",
+            "https://xp.atlassian.com/v1/rgstr"
+          ],
+          "files": [
+            "js/pinExtension.js",
+            "js/sw.js",
+            "js/currentToastMsg.js"
+          ]
+        },
+        {
+          "host": "www.example.com",
+          "called": true,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "http://www.example.com/"
+          ],
+          "files": [
+            "js/pinExtension.js",
+            "js/sw.js",
+            "js/7365.js"
+          ]
+        },
+        {
+          "host": "fb.me",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "http://fb.me/use-check-prop-types"
+          ],
+          "files": [
+            "js/pinExtension.js",
+            "js/sw.js",
+            "js/currentToastMsg.js"
+          ]
+        },
+        {
+          "host": "npms.io",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "https://npms.io/search?q=ponyfill"
+          ],
+          "files": [
+            "js/pinExtension.js",
+            "js/sw.js",
+            "js/2008.js"
+          ]
+        },
+        {
+          "host": "reactjs.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "https://reactjs.org/docs/error-decoder.html?invariant="
+          ],
+          "files": [
+            "js/pinExtension.js",
+            "js/sw.js",
+            "js/currentToastMsg.js"
+          ]
+        },
+        {
+          "host": "redux.js.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "https://redux.js.org/Errors?code="
+          ],
+          "files": [
+            "js/7108.js",
+            "js/pinExtension.js",
+            "js/sw.js"
+          ]
+        },
+        {
+          "host": "www.w3.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "http://www.w3.org/2000/svg",
+            "http://www.w3.org/1999/xlink",
+            "http://www.w3.org/2001/XMLSchema-instance",
+            "http://www.w3.org/1999/xhtml",
+            "http://www.w3.org/XML/1998/namespace"
+          ],
+          "files": [
+            "images/loom-logo-cursor.svg",
+            "images/gmail/bullets-salmon.svg",
+            "images/gmail/bullets.svg"
+          ]
+        }
+      ],
+      "libraries": [
+        {
+          "name": "jquery",
+          "version": "3.6.0",
+          "path": "js/sw.js",
+          "detectedBy": "file content",
+          "vulnerabilities": []
+        },
+        {
+          "name": "jquery",
+          "version": "3.6.0",
+          "path": "js/gmail.js",
+          "detectedBy": "file content",
+          "vulnerabilities": []
+        },
+        {
+          "name": "react-dom",
+          "version": "18.3.1",
+          "path": "js/pinExtension.js",
+          "detectedBy": "file content",
+          "vulnerabilities": []
+        },
+        {
+          "name": "react-dom",
+          "version": "18.3.1",
+          "path": "js/sw.js",
+          "detectedBy": "file content",
+          "vulnerabilities": []
+        },
+        {
+          "name": "react-dom",
+          "version": "18.3.1",
+          "path": "js/currentToastMsg.js",
+          "detectedBy": "file content",
+          "vulnerabilities": []
+        },
+        {
+          "name": "react-dom",
+          "version": "18.3.1",
+          "path": "js/8686.js",
+          "detectedBy": "file content",
+          "vulnerabilities": []
+        },
+        {
+          "name": "react-dom",
+          "version": "18.3.1",
+          "path": "js/linkExpand.js",
+          "detectedBy": "file content",
+          "vulnerabilities": []
+        },
+        {
+          "name": "react-dom",
+          "version": "18.3.1",
+          "path": "js/content.js",
+          "detectedBy": "file content",
+          "vulnerabilities": []
+        },
+        {
+          "name": "react-dom",
+          "version": "18.3.1",
+          "path": "js/companionBubble.js",
+          "detectedBy": "file content",
+          "vulnerabilities": []
+        },
+        {
+          "name": "react-dom",
+          "version": "18.3.1",
+          "path": "js/gmail.js",
+          "detectedBy": "file content",
+          "vulnerabilities": []
+        },
+        {
+          "name": "ua-parser-js",
+          "version": "0.7.39",
+          "path": "js/7108.js",
+          "detectedBy": "file content",
+          "vulnerabilities": []
+        },
+        {
+          "name": "ua-parser-js",
+          "version": "0.7.39",
+          "path": "js/pinExtension.js",
+          "detectedBy": "file content",
+          "vulnerabilities": []
+        },
+        {
+          "name": "ua-parser-js",
+          "version": "0.7.39",
+          "path": "js/sw.js",
+          "detectedBy": "file content",
+          "vulnerabilities": []
+        },
+        {
+          "name": "ua-parser-js",
+          "version": "0.7.39",
+          "path": "js/currentToastMsg.js",
+          "detectedBy": "file content",
+          "vulnerabilities": []
+        },
+        {
+          "name": "ua-parser-js",
+          "version": "0.7.39",
+          "path": "js/linkExpand.js",
+          "detectedBy": "file content",
+          "vulnerabilities": []
+        },
+        {
+          "name": "ua-parser-js",
+          "version": "0.7.39",
+          "path": "js/content.js",
+          "detectedBy": "file content",
+          "vulnerabilities": []
+        },
+        {
+          "name": "ua-parser-js",
+          "version": "0.7.39",
+          "path": "js/companionBubble.js",
+          "detectedBy": "file content",
+          "vulnerabilities": []
+        },
+        {
+          "name": "ua-parser-js",
+          "version": "0.7.39",
+          "path": "js/gmail.js",
+          "detectedBy": "file content",
+          "vulnerabilities": []
+        }
+      ],
+      "files": [
+        {
+          "path": "_metadata/verified_contents.json",
+          "size": 23309,
+          "sha256": "66f6b841121cc5bfd0e1dcd1df9d93a41a200364566370124c318aab52925819"
+        },
+        {
+          "path": "3rd/libvirtualbg-worker.js",
+          "size": 62404,
+          "sha256": "569a7b90b6a374cd0f2b325dec0fac1bc4021780dc3824a72924275c4b3a1b43"
+        },
+        {
+          "path": "audio/loom_complete.mp3",
+          "size": 40764,
+          "sha256": "92289cfe144e6379e6828b3482f2f0f6a606d2ff85e127f4945e791a2982b284"
+        },
+        {
+          "path": "audio/loom_countdown.mp3",
+          "size": 68973,
+          "sha256": "05a2f8bfb6c039b88b628416e98a04c876a01d520647fa76887bc49a5540e647"
+        },
+        {
+          "path": "audio/loom_pause.mp3",
+          "size": 18876,
+          "sha256": "46930640333184f1a74dc3d640f605851827ad3d298ee1455e8ba81a0191eed0"
+        },
+        {
+          "path": "audio/loom_start.mp3",
+          "size": 26172,
+          "sha256": "d2907eeadecac43d17048e138cf22af008b5a401b5cd829e785a91696607e1ad"
+        },
+        {
+          "path": "audio/screenshot-shutter.mp3",
+          "size": 8403,
+          "sha256": "dae01f907f609c2d14e426d7ef8c383e3a6d73637fae586aa2d2219443926844"
+        },
+        {
+          "path": "fonts/AtlassianSans-cyrillic-ext.woff2",
+          "size": 41152,
+          "sha256": "25c05da00dad3783ad508037a40d0eaa91dc44bb94875a0db6c4414dae40d0ec"
+        },
+        {
+          "path": "fonts/AtlassianSans-cyrillic.woff2",
+          "size": 29216,
+          "sha256": "19a16a978387047d91aabe85479b6cab68ecf25265704f5c8b37858736299155"
+        },
+        {
+          "path": "fonts/AtlassianSans-greek-ext.woff2",
+          "size": 16996,
+          "sha256": "d0ead911edb8e5715cbefbc6b531d4d074b71e010c2b5fc21eb6e428a352bd79"
+        },
+        {
+          "path": "fonts/AtlassianSans-greek.woff2",
+          "size": 29692,
+          "sha256": "629aedd21928a46ff3142278d4e42684753f5b72ef358e3367a5a23723ef4b6f"
+        },
+        {
+          "path": "fonts/AtlassianSans-latin-ext.woff2",
+          "size": 129524,
+          "sha256": "ac6eeba57cf42033f59941df0a874ecf15934d7d5c8321b69384132b88017dbf"
+        },
+        {
+          "path": "fonts/AtlassianSans-latin.woff2",
+          "size": 72212,
+          "sha256": "bc3232bfe6fa003ed8537db7f1a0bc8d399a3e9767ecdd73030b73a3b0842b72"
+        },
+        {
+          "path": "fonts/AtlassianSans-vietnamese.woff2",
+          "size": 14068,
+          "sha256": "8358d2282c830fa4f0734fffde621208e757e728e820a9b95b083c093aa8211e"
+        },
+        {
+          "path": "html/agentPromptHandoff.html",
+          "size": 273,
+          "sha256": "cdb038da6e126b8f549768492d5c076a5765323eb757389c55bc2f4103688476"
+        },
+        {
+          "path": "html/audioVisualizer.html",
+          "size": 598,
+          "sha256": "163a0854ae8523cdced2b385b329316f2177422c0b8f680711cf6eb8c804a1a8"
+        },
+        {
+          "path": "html/bubble.html",
+          "size": 589,
+          "sha256": "710788c50c0e92937ad978281bd10b5b5ba104db27d1e9d351052c6f10c06c18"
+        },
+        {
+          "path": "html/embedView.html",
+          "size": 182,
+          "sha256": "a74538ed8bce18cabcc2ab505c5d3035e677904a33d1389818b6ce737f78be8e"
+        },
+        {
+          "path": "html/logs.html",
+          "size": 177,
+          "sha256": "4f6e97a2941d561cb6d7acabeb68a958a41db1faefd43fe8863d26e14f83207d"
+        },
+        {
+          "path": "html/offscreenRecorder.html",
+          "size": 600,
+          "sha256": "3d0fde413cfde5b3dc3a9e3e0307f4e4bd5bed5e2f071e6706c98516572cefbd"
+        },
+        {
+          "path": "html/permissionsCheck.html",
+          "size": 517,
+          "sha256": "74cb5625f549252acfdfe88842bea3146616f65607cff16db090c7fd3ba5ac67"
+        },
+        {
+          "path": "html/pinExtension.html",
+          "size": 185,
+          "sha256": "daf37f471c1f0bd1f84bfdd416b0fb3ccf83014bc281bf6edce075b63926f393"
+        },
+        {
+          "path": "html/pinnedTab.html",
+          "size": 592,
+          "sha256": "a8be4ca6fd11b1f8f6317730c08dd117f01f176dc7a676c872e57541287832db"
+        },
+        {
+          "path": "html/popup.html",
+          "size": 342,
+          "sha256": "9c3d75fb9facee73beb0ce9c5c5a076fb72581766dbaf0699db9fd892476ba19"
+        },
+        {
+          "path": "html/videoPreview.html",
+          "size": 636,
+          "sha256": "792da03a4e883532ebb9a5d183ae93660d7d4fb8f3df393ac5dc850fa2e9a5f9"
+        },
+        {
+          "path": "html/videoPreviewThumbnail.html",
+          "size": 481,
+          "sha256": "b46e9ed86923b7529ebba3f7cc5f02735f7683ecf766aa04cefb816064c59a27"
+        },
+        {
+          "path": "images/ai-avatars-preview.png",
+          "size": 34506,
+          "sha256": "184e29cc2c5b6daeee7e7e7d5fbb7ea6749de74232a69e7fbcacc185518fa72b"
+        },
+        {
+          "path": "images/allow_site_access.png",
+          "size": 16752,
+          "sha256": "0978e44c65996b703ad99ee74ead7dd012c0a4277d8b5a92dff1196c49e80ef5"
+        },
+        {
+          "path": "images/avatar-placeholder.svg",
+          "size": 2029,
+          "sha256": "2a42a2def26ff5cac0445e71a45a3f28c156a5f2b5dae7ba444b52cd1a3aa389"
+        },
+        {
+          "path": "images/blur_hover_preview.png",
+          "size": 13344,
+          "sha256": "99b909b9e09bbb10440d10bfcce4769bb20ee9e46601a4dd14b69fdf8ac36c98"
+        },
+        {
+          "path": "images/blur-ftux.webp",
+          "size": 1766952,
+          "sha256": "143c06566d56c34144408480e4a65e48fb662de1af41195e6e02f8ae65c019fe"
+        },
+        {
+          "path": "images/blurred-ellipse.png",
+          "size": 49646,
+          "sha256": "4ed11c2eeaf5119efac66f50c647a7ab0394f60536b34f2d84aa29a12f528b73"
+        },
+        {
+          "path": "images/camfort/templates/bubbleGoesHereThumbnail.png",
+          "size": 65035,
+          "sha256": "3a2b9ddbd2d8b8514cd713c3e1fecb6752c974fb742f8dece6b770bd552dd299"
+        },
+        {
+          "path": "images/camfort/templates/celebration.png",
+          "size": 84174,
+          "sha256": "cda1f77f62978e62f636f3452881369a22937cea336f92fd4849a73232831345"
+        },
+        {
+          "path": "images/camfort/templates/centered.png",
+          "size": 4312,
+          "sha256": "e8d3f2178045aba44ecb4c1926e706326f2b45f9ff8a34610f981dbd222ee87f"
+        },
+        {
+          "path": "images/camfort/templates/empty.png",
+          "size": 29331,
+          "sha256": "f79c01b343ada28252e154bad41bf469cb110f6cfb901f30fc1cac7d41a94b7f"
+        },
+        {
+          "path": "images/camfort/templates/flowers.png",
+          "size": 210400,
+          "sha256": "d03f88aab4ce275fd715896e6a15df5305c9cddd33da3533cc522b3c0b3ca297"
+        },
+        {
+          "path": "images/camfort/templates/geometric.png",
+          "size": 61756,
+          "sha256": "caa1d8065125b4e22a9d78484f071bbec3180b61582549fb4c12cfcc01078fe8"
+        },
+        {
+          "path": "images/camfort/templates/gradient.png",
+          "size": 146424,
+          "sha256": "a1ee40c2e1f610d2a33a8f38ea858801565cd521fdca8bfb7709febd9fd84d61"
+        },
+        {
+          "path": "images/camfort/templates/intro.png",
+          "size": 214659,
+          "sha256": "5c1977e2443f3b54c39a087bd6223e6e848053fbe658189936e5abe3ddaf0562"
+        },
+        {
+          "path": "images/camfort/templates/long_list.png",
+          "size": 6887,
+          "sha256": "fa2b0142006b887249b9a280a1a4be3359226bebae34ee6d68067a27eaae0227"
+        },
+        {
+          "path": "images/camfort/templates/meeting.png",
+          "size": 54745,
+          "sha256": "318ded3b33f8b4cdd84531734fc91703628bd2194296c69c69cdfb388200279d"
+        },
+        {
+          "path": "images/camfort/templates/news.png",
+          "size": 75430,
+          "sha256": "099dac3e938f8e19d8b848d9abd1794eb5cd18058ea67bd11f8625aabd789dfa"
+        },
+        {
+          "path": "images/camfort/templates/paint.png",
+          "size": 138779,
+          "sha256": "8ea80530e6ba644915b983d7d38dce5750cf67d47ea23a5ea03d6d93ecd15f1f"
+        },
+        {
+          "path": "images/camfort/templates/rainbow.png",
+          "size": 49444,
+          "sha256": "1208d106b211210467d3328f0b4e5cda8d0d49db93f88bf8c7633d4a6fbb5634"
+        },
+        {
+          "path": "images/camfort/templates/short_list.png",
+          "size": 5561,
+          "sha256": "e954b3b782474924c1c57b102a91c33ae3ce8b955c4ee4defd0e5331ffa775ee"
+        },
+        {
+          "path": "images/camfort/templates/slide_one.png",
+          "size": 6127,
+          "sha256": "355e414227475a46b4e2598a8ab3de0709bcd9898146c72ae04b64564e96304f"
+        },
+        {
+          "path": "images/camfort/templates/slide_two.png",
+          "size": 6360,
+          "sha256": "d9cfa21841b9f49bb72d129a1aa1904824f744302fc979a4d7595d107631377a"
+        },
+        {
+          "path": "images/camfort/templates/splash.png",
+          "size": 148813,
+          "sha256": "23ba53181b5147d166af76e0399defa3f8aee6fcf2e490a4f0fc7b01d9eb31ba"
+        },
+        {
+          "path": "images/camfort/templates/standup.png",
+          "size": 208900,
+          "sha256": "b5a57e8d34357e2daa42908ff97ba5bacb159cb8ed32b02996d18a2faf1ea2dd"
+        },
+        {
+          "path": "images/canvas_hover_preview.png",
+          "size": 5496,
+          "sha256": "45d1205ce7554290dc0d2b34dc547b2ac74d422b9a6e2435b8ddd246cdeef049"
+        },
+        {
+          "path": "images/dark-loading-ring.svg",
+          "size": 560,
+          "sha256": "dba91701c15ab8accf90b034669e6a1d369faf90d3c448afd02bdb517aa81dd8"
+        },
+        {
+          "path": "images/dev_icon.png",
+          "size": 1918,
+          "sha256": "5653578e5095613737249deab895e62e9e5c414fcfba5b6e1aa965d34af42eff"
+        },
+        {
+          "path": "images/dragbar_arrow.png",
+          "size": 1577,
+          "sha256": "be8cd80709c205a2583447ac096afb4aee58f69382b8ae5b307f57764e266cf7"
+        },
+        {
+          "path": "images/facepile-theme-dark.png",
+          "size": 20291,
+          "sha256": "1d2e69afd5f04ca7d42e7bf6d71325cbce4a5b5e63c999f16fdf89f912e96bc0"
+        },
+        {
+          "path": "images/facepile-theme-light.png",
+          "size": 20113,
+          "sha256": "65420c2a079f1b53790b95d035a00df1a0717a03b6b6f8ac59d8394839021063"
+        },
+        {
+          "path": "images/filter_reference.png",
+          "size": 394639,
+          "sha256": "b4ac3d1a91393e4b15bb419c4b0dec0cc0a93871dbb5a47a6bb747ea8b4c9a80"
+        },
+        {
+          "path": "images/gmail/bullets-salmon.svg",
+          "size": 870,
+          "sha256": "52a80aa0e9891e1876e8ce4d7ff7fed6154c372828a8531443ce24ebc2c3e6dc"
+        },
+        {
+          "path": "images/gmail/bullets.svg",
+          "size": 870,
+          "sha256": "098b7b31f5e46dbfcdbf915129cdb49da63b022553e09afba836b1effaaad506"
+        },
+        {
+          "path": "images/gmail/gmail-integration-button-gray.svg",
+          "size": 421,
+          "sha256": "455e6154cc43c76681b087ad87af32dd5dbc5801e62b9a9713dc07e0ec0b6ec0"
+        },
+        {
+          "path": "images/gmail/gmail-integration-button.svg",
+          "size": 955,
+          "sha256": "ccdd68629f9f6b1278f692aa6bc4987ad6a41b7c9cbc76331174e39250d32a2d"
+        },
+        {
+          "path": "images/gmail/gmail-tooltip.png",
+          "size": 10216,
+          "sha256": "65cdc50e822a8951216b7599427eea55b8e3e1e1f8773258c28801d63cf17607"
+        },
+        {
+          "path": "images/icon_128.png",
+          "size": 3710,
+          "sha256": "b14316b51cbee2a61ee03fce777bf71e603e3fa1c9de582d81c362b7867a0f94"
+        },
+        {
+          "path": "images/icon_16.png",
+          "size": 568,
+          "sha256": "7d0b3a4a095817825ff5006bd197e8398c2a693fc82a6837c317f16bd5ea6719"
+        },
+        {
+          "path": "images/icon_32.png",
+          "size": 1113,
+          "sha256": "b5c18d5fdb1a7ef6067a4c4f7bf6a1f051e8869e072950411e390ab80a02bf1b"
+        },
+        {
+          "path": "images/icon_64.png",
+          "size": 1943,
+          "sha256": "226f22ab50ea1dd41fe0d4d8b10e95a45dae848701a4e8f85cf0dade4343bc02"
+        },
+        {
+          "path": "images/icon_beta_128.png",
+          "size": 4273,
+          "sha256": "9c7048fc96bfd55e64986484c7da2f895a02b6c67bc026e770b0d5476ce18557"
+        },
+        {
+          "path": "images/icon_beta_16.png",
+          "size": 534,
+          "sha256": "ea9bbfdd14f8063f9631bead2c2f7a090099384acf593e6529ad6c0b52350df0"
+        },
+        {
+          "path": "images/icon_beta_32.png",
+          "size": 1128,
+          "sha256": "4176924d8f0245d5f8c497e684ac7d774e42e216cb823b9172e4ac394d69acb3"
+        },
+        {
+          "path": "images/icon_beta_64.png",
+          "size": 2224,
+          "sha256": "ee786b193d96381480eb3175e85de2c9523fab77ddbb661f52dd08719e21722c"
+        },
+        {
+          "path": "images/icon_beta_recording_128.png",
+          "size": 4706,
+          "sha256": "6a744ee6ab19c655aac4a0149ef4d55ac77cd96a4effa7c7db77da7c42af3385"
+        },
+        {
+          "path": "images/icon_beta_recording_16.png",
+          "size": 629,
+          "sha256": "d7569cacee84148874ede54c2d505e1206b922fe74cb3c187a2ce3a970f54e4a"
+        },
+        {
+          "path": "images/icon_beta_recording_32.png",
+          "size": 1283,
+          "sha256": "b292fb696c64f70d6eb7e7b5e60a2eb8b94fe4e817de36ba7aa1e38e560e0d19"
+        },
+        {
+          "path": "images/icon_beta_recording_64.png",
+          "size": 2487,
+          "sha256": "42c72e82a7b4bf4e5998c3669f5c748fd036ecfc86486401b4b157e51cdc8f28"
+        },
+        {
+          "path": "images/icon_recording_128.png",
+          "size": 4288,
+          "sha256": "7a656168164d838025fd808c3dab6febb55c34a894c5941f178867cac3a80964"
+        },
+        {
+          "path": "images/icon_recording_16.png",
+          "size": 643,
+          "sha256": "d5a2271b8d0d1feeb7f8a44006c38aeada75703c809b1654dd87e441a9aa5abf"
+        },
+        {
+          "path": "images/icon_recording_32.png",
+          "size": 1228,
+          "sha256": "ea7e9bfa60291bc4370d938caf52f3748b46d333ca69c643e7aab8772f30b772"
+        },
+        {
+          "path": "images/icon_recording_64.png",
+          "size": 2182,
+          "sha256": "e5b8f9e7c2a9b5770751a61c0f5f17046ec39b649a9a0d51e8f7a5faca58cbd0"
+        },
+        {
+          "path": "images/live-rewind-popup.png",
+          "size": 44067,
+          "sha256": "a6c3b58a5cae42587ad8b05fa373a2c5b987e4bd6fe965ebb071cc598b438911"
+        },
+        {
+          "path": "images/loading-video-thumbnail.svg",
+          "size": 1192,
+          "sha256": "49096f832ffb03ec7c91a508121c4303a4731bcbcd902e31865494ff111e3190"
+        },
+        {
+          "path": "images/loom-logo-cursor.svg",
+          "size": 1247,
+          "sha256": "f46bf77ed92aa2c70c45fbb74a0ae40056f8cc33b63ffe5070908955310eaa89"
+        },
+        {
+          "path": "images/os-permission-tutorial.png",
+          "size": 147761,
+          "sha256": "26d27f011d8bdd314c1f14d6b1fff25cb9a1fc006e5114aacd1207006278a800"
+        },
+        {
+          "path": "images/pinned-tab-preview.png",
+          "size": 308229,
+          "sha256": "fa907b5e3b877a99cecd7223714283c9d7d422c4d19a89946e33193c601a0997"
+        },
+        {
+          "path": "images/pinned-tab.png",
+          "size": 103776,
+          "sha256": "bf6b92c017dfc26799bb0e96281a9da3466b56704a6ebb0f0eb4893f1a2b79f9"
+        },
+        {
+          "path": "images/updated-extension.png",
+          "size": 81541,
+          "sha256": "4b18ff05bb92f78eebbdfb5921459b091a658cbbc9454edb7c86632b06ff5416"
+        },
+        {
+          "path": "images/video-limit.png",
+          "size": 8697,
+          "sha256": "f071626e67045cd579e79ac8d14c83fed453d1bf1b4d0583fdc3e5fab1d30a53"
+        },
+        {
+          "path": "img/installed.jpg",
+          "size": 309,
+          "sha256": "a61d8687f980bf5ef71b178b270a9713c0bb745b73dd56fed208c103d99af846"
+        },
+        {
+          "path": "js/@atlaskit-internal_atlassian-custom-theme.js",
+          "size": 68242,
+          "sha256": "84106444cf76dadee8ee738be9c79ddf57781d9fa84492a1c1f1511930ba13fa"
+        },
+        {
+          "path": "js/@atlaskit-internal_atlassian-custom-theme.js.LICENSE.txt",
+          "size": 1216,
+          "sha256": "cc4272e4000826515ef9499e47ba4786500f0e0a87c31bf1f79cfc13a22d5bf3"
+        },
+        {
+          "path": "js/@atlaskit-internal_atlassian-dark-finesse.js",
+          "size": 1401,
+          "sha256": "0218b6df1d10a87c5291878eb60baccd55a1f8337e3bda7128e7d1a39ebaf911"
+        },
+        {
+          "path": "js/@atlaskit-internal_atlassian-dark-future.js",
+          "size": 918,
+          "sha256": "41dd164fd03eac175533e059cf42135c7faecdab96f9a5bf9f4bb59fb489caf7"
+        },
+        {
+          "path": "js/@atlaskit-internal_atlassian-dark-increased-contrast-finesse.js",
+          "size": 1664,
+          "sha256": "bbc0f5253e2d3da41163738a664f93628de7be5d8522bb42ae62000df687cf93"
+        },
+        {
+          "path": "js/@atlaskit-internal_atlassian-dark-increased-contrast.js",
+          "size": 22037,
+          "sha256": "19fa7e23fc7f283f952a68f11496a7f95c86fa870c496c78168c331f37a5c413"
+        },
+        {
+          "path": "js/@atlaskit-internal_atlassian-dark.js",
+          "size": 21882,
+          "sha256": "2a8d4f486e4d16b2f94654bd69a96287147dd014aa8892158c661c729466f0fb"
+        },
+        {
+          "path": "js/@atlaskit-internal_atlassian-light-finesse.js",
+          "size": 1407,
+          "sha256": "862ca5d1daa731262feda5ab92c496c63884241caac5642a84dc47ccab0273fd"
+        },
+        {
+          "path": "js/@atlaskit-internal_atlassian-light-future.js",
+          "size": 920,
+          "sha256": "fe4a0c8ebf79bc4cf9ae8c034963112ead6c144d51afd51be27d79b172df3b44"
+        },
+        {
+          "path": "js/@atlaskit-internal_atlassian-light-increased-contrast-finesse.js",
+          "size": 1671,
+          "sha256": "3cf79fff64d330688e76eb8d459fedfe938a3c4fe80decc6f44cfcbe09d52acd"
+        },
+        {
+          "path": "js/@atlaskit-internal_atlassian-light-increased-contrast.js",
+          "size": 22044,
+          "sha256": "9242b76cba9311af9e3be2706646e03bb793e72c8448935a0dca9c568ec7d6b6"
+        },
+        {
+          "path": "js/@atlaskit-internal_atlassian-light.js",
+          "size": 21828,
+          "sha256": "61a347e25844a69b423b619e0a50d0eac8127d871250e1a752c06f650c13faf8"
+        },
+        {
+          "path": "js/@atlaskit-internal_atlassian-motion.js",
+          "size": 15350,
+          "sha256": "671d7fe63ab71be83177c48258396a9cab99d9c9ea150248299aa5607870f399"
+        },
+        {
+          "path": "js/@atlaskit-internal_atlassian-shape.js",
+          "size": 1035,
+          "sha256": "48dbbc3c478af3b085d5af09e8690e61cbf630fd3d81d3d74216a2b204a6db52"
+        },
+        {
+          "path": "js/@atlaskit-internal_atlassian-spacing.js",
+          "size": 1995,
+          "sha256": "35bee3e95cf4a3a1a42f9df2a00e7c3215e3ba27bc9dbe45d45bda50731271a1"
+        },
+        {
+          "path": "js/@atlaskit-internal_atlassian-typography-finesse.js",
+          "size": 1909,
+          "sha256": "43127b3e2749ac1026149c6e924dd0c653b365cbacfd3bc5ea581cac9e416593"
+        },
+        {
+          "path": "js/@atlaskit-internal_atlassian-typography.js",
+          "size": 3866,
+          "sha256": "606d5da1ac0d9aabdc3fd54736d28d48bea9d4e48dad04e0bba1d2014d7b13de"
+        },
+        {
+          "path": "js/@atlaskit-internal_UNSAFE-dynamic-dark.js",
+          "size": 29445,
+          "sha256": "a377fd787216e702f28bcb053bf6ded70904a45e4fb7f10995fcd78513a81af5"
+        },
+        {
+          "path": "js/@atlaskit-internal_UNSAFE-dynamic.js",
+          "size": 29363,
+          "sha256": "d93835b17427e76224203dc29cbac9625e7c3cd5790e966349527d134f5a9bfb"
+        },
+        {
+          "path": "js/@atlaskit-internal_UNSAFE-spacing.js",
+          "size": 10575,
+          "sha256": "f6e01922c6ed1d46261a049246739989eceba16c10c187433e58c6211f9e3234"
+        },
+        {
+          "path": "js/@atlaskit-internal_UNSAFE-test-dark.js",
+          "size": 21932,
+          "sha256": "b686fd8b02f2046918b05889df3f1776d7fba480ab140195ba8ad09a08333861"
+        },
+        {
+          "path": "js/@atlaskit-internal_UNSAFE-test-light.js",
+          "size": 21879,
+          "sha256": "d7aaa4606b6dd8e1852834c7e66690ba228bb465ebb1539e554f5411643fa392"
+        },
+        {
+          "path": "js/@atlaskit-internal_UNSAFE-typography.js",
+          "size": 7281,
+          "sha256": "1f453314d7a4717174a6b39dc1f48458a7935364dc96aa5454737539e5d4b31d"
+        },
+        {
+          "path": "js/1191.js",
+          "size": 984,
+          "sha256": "c34d48313716b9399f8a45bcf01702e1389221840774939c66910d7511391bcb"
+        },
+        {
+          "path": "js/1224.js",
+          "size": 101560,
+          "sha256": "a2ebc31b98ba3af05e5b9783072cca0592c78cef03e4e597c5941354e5dbf728"
+        },
+        {
+          "path": "js/1778.js",
+          "size": 137631,
+          "sha256": "81978c4d45d2544c0ceeb465c991012669418f6897911dd50989dadbd93be63f"
+        },
+        {
+          "path": "js/2008.js",
+          "size": 136888,
+          "sha256": "0b39edd98fde7009d272a44a43447266503006bd34d7efadeed34091bcd401f4"
+        },
+        {
+          "path": "js/2008.js.LICENSE.txt",
+          "size": 335,
+          "sha256": "3ff504710db2a990ae4d10449337a4a40692ccc523bb06ce247b831ff3946b92"
+        },
+        {
+          "path": "js/3022.js",
+          "size": 67143,
+          "sha256": "24ee423491ba45f8d9c3f1ccbfb5ba2e40ecc8d7704a6fce6416ca4393b1395c"
+        },
+        {
+          "path": "js/3022.js.LICENSE.txt",
+          "size": 152,
+          "sha256": "a90eb09e88f12a03fd83f915b9e8b3f4f91dea57c6736c5a93cb8c838cf3bc9e"
+        },
+        {
+          "path": "js/3308.js",
+          "size": 11359,
+          "sha256": "f3ac2db2225994012465a64e914f3f88dbcea1c26d4f4b0a857d9556ffd28d41"
+        },
+        {
+          "path": "js/4776.js",
+          "size": 3779,
+          "sha256": "70e33838fe5db2747da37b359477c70bd4eaacf600cf3614a53d7b4388918c9e"
+        },
+        {
+          "path": "js/5050.js",
+          "size": 14030,
+          "sha256": "917fe94d5137263a0892d4fcb0c1cbede49967e4920c624f57d0cfbf9de155bf"
+        },
+        {
+          "path": "js/5121.js",
+          "size": 45070,
+          "sha256": "c7e34744625ccd12c92d8da4cf40c1d543ecb0990176278d75733d9d09f81c70"
+        },
+        {
+          "path": "js/5121.js.LICENSE.txt",
+          "size": 491,
+          "sha256": "ef51aa72f219cd15a45be59122272535684801749307987caeb54b18a2af2cac"
+        },
+        {
+          "path": "js/5143.js",
+          "size": 505132,
+          "sha256": "e60e7cecc7946159cb8eaa3bb3ca517ebe878d26d77bd3f83d5e4bc005cd0efa"
+        },
+        {
+          "path": "js/5143.js.LICENSE.txt",
+          "size": 976,
+          "sha256": "401f88b982968fe65e07979a13a25f1f8c24265f3ba2ad767ed8b296990aea3a"
+        },
+        {
+          "path": "js/5694.js",
+          "size": 801,
+          "sha256": "3e6972ccb31a7bc1be5ce3302c5bec19dfe0e92131f4461409861770caa324a0"
+        },
+        {
+          "path": "js/5750.js",
+          "size": 17407,
+          "sha256": "746e270f9c059b5a2ecaef34a7a8488bd30310e1557038d5a72b9db94449f222"
+        },
+        {
+          "path": "js/5776.js",
+          "size": 21695,
+          "sha256": "e794fc24a0a997e229362a01ec3923bcb3159e3e9a9a24167f929f0e55a58ecf"
+        },
+        {
+          "path": "js/6955.js",
+          "size": 4786,
+          "sha256": "eaf752485b9afdb94bc4d926f3d3dbdbb76268a5eca5044c3ae6b85a52e2b4b4"
+        },
+        {
+          "path": "js/7108.js",
+          "size": 611971,
+          "sha256": "7572901b3c819312193f19ec30a931c1987f53672d9e6a2d375e95e3f5a98a15"
+        },
+        {
+          "path": "js/7365.js",
+          "size": 1734136,
+          "sha256": "a9cda3114d09fcd4a02d0a7f7d39cb16ae004a174a72fdc28a55b593fd7a0c4c"
+        },
+        {
+          "path": "js/7365.js.LICENSE.txt",
+          "size": 224,
+          "sha256": "d20ae20a2876b1fb96368e67d914315e372c6c2de86ddd8f261753d87687bede"
+        },
+        {
+          "path": "js/7499.js",
+          "size": 772401,
+          "sha256": "2fbd789a32f330db66a3af4f1b959a3002dd54b031fad5f45d1c2682b07d16d8"
+        },
+        {
+          "path": "js/7499.js.LICENSE.txt",
+          "size": 1872,
+          "sha256": "25fc1fbf505252f632ab6ea50eb45038028d8c49908515b5be847b2829a58ae2"
+        },
+        {
+          "path": "js/8637.js",
+          "size": 518383,
+          "sha256": "b4043dc50f0cc9733996e251ca5af2fce05993118005428cabed230fa2c751fd"
+        },
+        {
+          "path": "js/8637.js.LICENSE.txt",
+          "size": 530,
+          "sha256": "18da93e2caeff5b4506decf4ba17236977b57740b6a4df1509b4c42f0a9610c0"
+        },
+        {
+          "path": "js/8686.js",
+          "size": 139225,
+          "sha256": "01bf28161b527587dee661d7855028abe993f6465b0de104a9e420ec1d0593f4"
+        },
+        {
+          "path": "js/8686.js.LICENSE.txt",
+          "size": 720,
+          "sha256": "5a404fe7d03ef5163490d97838bb005de874aae22f71b53dd0b2fd6f2025984f"
+        },
+        {
+          "path": "js/agentPromptHandoff.js",
+          "size": 3783,
+          "sha256": "035b3a9bab897deaaea2e35732facc418313da72f9b4045b7fec004c750d180a"
+        },
+        {
+          "path": "js/audio-data-processor.js",
+          "size": 1791,
+          "sha256": "0a420695ef40a29a9b614b3ae52ed25e4dbd7dbcb724a608b4d777d7b74608d5"
+        },
+        {
+          "path": "js/audioVisualizer.js",
+          "size": 39579,
+          "sha256": "276924a4eafdbb446ed60bf077f00bd5c7c03e0a7cac924f0a0bbf9453eed6cf"
+        },
+        {
+          "path": "js/bubble.js",
+          "size": 167284,
+          "sha256": "f4aee94bf3ae653670f90e16fbb0faa4925de5d70ba1da765bb0c3a7eb0d0bb7"
+        },
+        {
+          "path": "js/companionBubble.js",
+          "size": 4225679,
+          "sha256": "7087e3fbd32bbeed6c88fc738ee26a74609684a35c6720c0426b1a7383477250"
+        },
+        {
+          "path": "js/companionBubble.js.LICENSE.txt",
+          "size": 3551,
+          "sha256": "4cd3fb25eea66ec4e3928d5f0d532f78b5c6668c5ecae2c3d4243fcd88c234af"
+        },
+        {
+          "path": "js/content.js",
+          "size": 5059370,
+          "sha256": "d7cc19c9ff39c98b2339d244746619768487ff6cd5364505a8b199bac9629896"
+        },
+        {
+          "path": "js/content.js.LICENSE.txt",
+          "size": 3961,
+          "sha256": "38f0a63b40aa2e613c3be984285076e33a6c1a03c6e92bfb9636e1304c8e2540"
+        },
+        {
+          "path": "js/currentToastMsg.js",
+          "size": 4200680,
+          "sha256": "5058d47215a48bd9a6e624e4e55fc3bfdb9ddc38a917aad7e70f33c2499cb24c"
+        },
+        {
+          "path": "js/currentToastMsg.js.LICENSE.txt",
+          "size": 3429,
+          "sha256": "ed9e566e33833e99f5ac341ecee55b6360ef174391b8391144d12460938d6f62"
+        },
+        {
+          "path": "js/embedView.js",
+          "size": 2347,
+          "sha256": "76d502a911ef7e7812b82ccfa0c1c83303655a255920773f99a7ef48652da18f"
+        },
+        {
+          "path": "js/gmail.js",
+          "size": 3627165,
+          "sha256": "f7be93e7d7021482f9b5226bb0c0f4f34cc42909d25f36e428a06034e8699e6d"
+        },
+        {
+          "path": "js/gmail.js.LICENSE.txt",
+          "size": 3905,
+          "sha256": "513b6d1f85414af2ec34c9985f3ca16dafdb85be1833e8ddf2007d8b467d8ff5"
+        },
+        {
+          "path": "js/linkExpand.js",
+          "size": 4140390,
+          "sha256": "2bf91331a249ee458d0ed94e8986e7dbf26aebb9df5363e1e2315ec434f818e1"
+        },
+        {
+          "path": "js/linkExpand.js.LICENSE.txt",
+          "size": 3429,
+          "sha256": "ed9e566e33833e99f5ac341ecee55b6360ef174391b8391144d12460938d6f62"
+        },
+        {
+          "path": "js/logs.js",
+          "size": 5340,
+          "sha256": "ec4b511d3f68312090721ec72e4aaf391ce56782fd94e94396eca9747729017a"
+        },
+        {
+          "path": "js/offscreenRecorder.js",
+          "size": 37960,
+          "sha256": "fd685fba03d9caada77535adbcc74cec9c0f6003ad38ae97ab19d90e0332a2b1"
+        },
+        {
+          "path": "js/permissionsCheck.js",
+          "size": 137334,
+          "sha256": "9f9aadd964ab95cbecf0cd77a31435c342a1c433501a36be3e955514c992fbfc"
+        },
+        {
+          "path": "js/pinExtension.js",
+          "size": 4187723,
+          "sha256": "9290c0ceb6dc88b3ca0896b37f6554a3746aa5999d8a5f5ab910b63dc0cc0b8d"
+        },
+        {
+          "path": "js/pinExtension.js.LICENSE.txt",
+          "size": 3429,
+          "sha256": "ed9e566e33833e99f5ac341ecee55b6360ef174391b8391144d12460938d6f62"
+        },
+        {
+          "path": "js/pinnedTab.js",
+          "size": 201933,
+          "sha256": "b2cde6eef594ffeb0792c319cc2b0c2f5d1bd787d3d257308798eb5e6dfaf199"
+        },
+        {
+          "path": "js/popup.js",
+          "size": 20639,
+          "sha256": "3bdefe18520dc1a971b9ab8242086a3b73ddf87041b47f4aae8578a6c6b8b365"
+        },
+        {
+          "path": "js/recordConsoleEvents.js",
+          "size": 142205,
+          "sha256": "6dd6e7998806e3dcbbcbc77290ca3ce1f978642ee9d77ecff1a5854fb33a0246"
+        },
+        {
+          "path": "js/recordConsoleEvents.js.LICENSE.txt",
+          "size": 974,
+          "sha256": "d1e73193daf52c9961bb0fa9ae6ee4eaa61645818fd90ff0d195dc502e60df20"
+        },
+        {
+          "path": "js/recordConsoleEventsInjector.js",
+          "size": 7080,
+          "sha256": "72621996cc5b177208e2ed55c2b99dc9318d20818a5bf40a867f3f17677c10c7"
+        },
+        {
+          "path": "js/recordNetworkEvents.js",
+          "size": 11205,
+          "sha256": "a7e94c164ca0916872197091b4b196de2e7ff4cb619a2e7a03a1ea031d243276"
+        },
+        {
+          "path": "js/recordNetworkEventsInjector.js",
+          "size": 7099,
+          "sha256": "e4c3adc620987294375a182d569592379e2121b30841792bd29f7807e97646c1"
+        },
+        {
+          "path": "js/sw.js",
+          "size": 3744282,
+          "sha256": "caffe7800defc0ff7dc6b2e893b7af23fd8cb1a985a444f2faf5b9e85bbcf86b"
+        },
+        {
+          "path": "js/sw.js.LICENSE.txt",
+          "size": 3384,
+          "sha256": "0576488367d7305ac23f658fc746a84da8f9b5f807d44ba973386152d41d8b52"
+        },
+        {
+          "path": "js/tsmuxer.wasm",
+          "size": 22332,
+          "sha256": "8c685dfb231791a9ca65c325bea20b1793f66c2d8580c88a25fa619fc8444b42"
+        },
+        {
+          "path": "js/videoPreview.js",
+          "size": 319060,
+          "sha256": "72b99e9204125a2e28e6c345a6c5e1b296b4f47013960f2525c7c05e1f84e12a"
+        },
+        {
+          "path": "js/videoPreview.js.LICENSE.txt",
+          "size": 586,
+          "sha256": "dfb9dd645a5a21c71833a304246d30f47b852c6c88f353fd678832547d9ed73f"
+        },
+        {
+          "path": "js/videoPreviewThumbnail.js",
+          "size": 22508,
+          "sha256": "4ce98f48a9d825d1c1dcf80dcca4bc8553238029df0f48cc06e30726bedea26f"
+        },
+        {
+          "path": "manifest.json",
+          "size": 7238,
+          "sha256": "a69143763145b0024f5c12676c7a05ee21378a77260901fc5db3b8ba432969ab"
+        }
+      ],
+      "manifest": "{\n\"update_url\": \"https://clients2.google.com/service/update2/crx\",\n\n  \"name\": \"Loom – Screen Recorder & Screen Capture\",\n  \"description\": \"Record your screen and camera with one click. Share that content in an instant with a link.\",\n  \"version\": \"5.5.222\",\n  \"version_name\": \"5.5.222\",\n  \"manifest_version\": 3,\n  \"background\": {\n    \"service_worker\": \"js/sw.js\"\n  },\n  \"permissions\": [\n    \"system.memory\",\n    \"activeTab\",\n    \"alarms\",\n    \"contextMenus\",\n    \"cookies\",\n    \"desktopCapture\",\n    \"scripting\",\n    \"offscreen\",\n    \"storage\",\n    \"system.cpu\",\n    \"system.display\",\n    \"tabCapture\",\n    \"webNavigation\",\n    \"webRequest\"\n  ],\n  \"externally_connectable\": {\n    \"matches\": [\"https://www.loom.com/*\", \"https://*.atlassian.net/*\", \"https://*.jira.com/*\", \"https://bitbucket.org/*\", \"https://home.atlassian.com/*\", \"https://teams.atlassian.com/*\", \"https://admin.atlassian.com/*\", \"https://studio.atlassian.com/*\", \"https://rovo-extension-web.atlassian.com/*\"]\n  },\n  \"host_permissions\": [\"<all_urls>\", \"*://.loom.com/\"],\n  \"action\": {\n    \"default_popup\": \"html/popup.html\",\n    \"default_icon\": {\n      \"16\": \"images/icon_16.png\",\n      \"32\": \"images/icon_32.png\",\n      \"48\": \"images/icon_64.png\",\n      \"128\": \"images/icon_128.png\"\n    }\n  },\n  \"icons\": {\n    \"16\": \"images/icon_16.png\",\n    \"32\": \"images/icon_32.png\",\n    \"48\": \"images/icon_64.png\",\n    \"128\": \"images/icon_128.png\"\n  },\n  \"content_security_policy\": {\n    \"extension_pages\": \"script-src 'self' 'wasm-unsafe-eval'; object-src 'self'\"\n  },\n  \"web_accessible_resources\": [\n    {\n      \"resources\": [\n        \"html/bubble.html\",\n        \"html/pinnedTab.html\",\n        \"html/permissionsCheck.html\",\n        \"html/embedView.html\",\n        \"html/audioVisualizer.html\",\n        \"html/videoPreview.html\",\n        \"html/videoPreviewThumbnail.html\",\n        \"images/allow_site_access.png\",\n        \"images/ai-avatars-preview.png\",\n        \"images/avatar-placeholder.svg\",\n        \"images/blur-ftux.webp\",\n        \"images/dark-loading-ring.svg\",\n        \"images/loom-logo-cursor.svg\",\n        \"images/pinned-tab.png\",\n        \"images/pinned-tab-preview.png\",\n        \"images/updated-extension.png\",\n        \"images/video-limit.png\",\n        \"images/dragbar_arrow.png\",\n        \"images/live-rewind-popup.png\",\n        \"images/os-permission-tutorial.png\",\n        \"images/camfort/templates/meeting.png\",\n        \"images/camfort/templates/standup.png\",\n        \"images/camfort/templates/celebration.png\",\n        \"images/camfort/templates/news.png\",\n        \"images/camfort/templates/intro.png\",\n        \"images/camfort/templates/gradient.png\",\n        \"images/camfort/templates/rainbow.png\",\n        \"images/camfort/templates/paint.png\",\n        \"images/camfort/templates/splash.png\",\n        \"images/camfort/templates/geometric.png\",\n        \"images/camfort/templates/flowers.png\",\n        \"images/camfort/templates/empty.png\",\n        \"images/camfort/templates/centered.png\",\n        \"images/camfort/templates/slide_one.png\",\n        \"images/camfort/templates/slide_two.png\",\n        \"images/camfort/templates/short_list.png\",\n        \"images/camfort/templates/long_list.png\",\n        \"images/camfort/templates/bubbleGoesHereThumbnail.png\",\n        \"images/gmail/bullets.svg\",\n        \"images/gmail/bullets-salmon.svg\",\n        \"images/gmail/gmail-integration-button.svg\",\n        \"images/blur_hover_preview.png\",\n        \"images/canvas_hover_preview.png\",\n        \"images/filter_reference.png\",\n        \"img/installed.jpg\",\n        \"fonts/AtlassianSans-cyrillic-ext.woff2\",\n        \"fonts/AtlassianSans-cyrillic.woff2\",\n        \"fonts/AtlassianSans-greek-ext.woff2\",\n        \"fonts/AtlassianSans-greek.woff2\",\n        \"fonts/AtlassianSans-latin-ext.woff2\",\n        \"fonts/AtlassianSans-latin.woff2\",\n        \"fonts/AtlassianSans-vietnamese.woff2\",\n        \"audio/loom_complete.mp3\",\n        \"audio/loom_countdown.mp3\",\n        \"audio/loom_pause.mp3\",\n        \"audio/loom_start.mp3\",\n        \"audio/screenshot-shutter.mp3\",\n        \"images/blurred-ellipse.png\",\n        \"images/facepile-theme-dark.png\",\n        \"images/facepile-theme-light.png\",\n        \"js/tsmuxer.wasm\",\n        \"js/recordConsoleEvents.js\",\n        \"js/recordNetworkEvents.js\"\n      ],\n      \"matches\": [\"<all_urls>\"]\n    }\n  ],\n  \"content_scripts\": [\n    {\n      \"matches\": [\n        \"https://www.figma.com/*\",\n        \"https://docs.google.com/spreadsheets/*\",\n        \"https://snowflake.com/*\",\n        \"https://*.github.com/*\",\n        \"https://*.airtable.com/*\",\n        \"https://*.atlassian.net/*\",\n        \"https://trello.com/\",\n        \"https://app.hubspot.com/*\",\n        \"https://www.notion.so/*\",\n        \"https://*.snowflakecomputing.com/console#/*\",\n        \"https://app.slack.com/client/*\",\n        \"https://mail.google.com/*\",\n        \"https://*.monday.com/*\",\n        \"https://www.linkedin.com/*\",\n        \"https://business.facebook.com/*\",\n        \"https://docs.google.com/presentation/*\",\n        \"https://app.asana.com/*\",\n        \"https://docs.google.com/document/*\",\n        \"https://drive.google.com/drive/*\",\n        \"https://app.clickup.com/*\",\n        \"https://*.canva.com/*\",\n        \"https://*.outreach.io/*\",\n        \"https://*.salesloft.com/*\",\n        \"https://meet.google.com/*\",\n        \"https://*.snowflakecomputing.com/console#/*\"\n      ],\n      \"js\": [\"js/companionBubble.js\"]\n    },\n    {\n      \"matches\": [\"https://mail.google.com/*\"],\n      \"js\": [\"js/gmail.js\"]\n    },\n    {\n      \"matches\": [\"<all_urls>\"],\n      \"js\": [\"js/recordConsoleEventsInjector.js\"]\n    },\n    {\n      \"matches\": [\"<all_urls>\"],\n      \"js\": [\"js/recordNetworkEventsInjector.js\"]\n    },\n\n    {\n      \"matches\": [\n        \"https://github.com/*\",\n        \"https://gitlab.com/*\",\n        \"https://app.intercom.io/*\",\n        \"https://*.intercom.help/*\",\n        \"https://support.loom.com/*\",\n        \"https://support.loom.com/*\",\n        \"https://www.producthunt.com/*\",\n        \"https://www.dropbox.com/*\",\n        \"https://news.ycombinator.com/*\",\n        \"https://docs.google.com/document/*\",\n        \"https://*.force.com/*\",\n        \"https://app.salesforceiq.com/*\",\n        \"https://app.outreach.io/*\",\n        \"https://app.hubspot.com/*\",\n        \"https://app.salesloft.com/*\"\n      ],\n      \"js\": [\"js/linkExpand.js\"]\n    }\n  ],\n  \"commands\": {\n    \"_execute_action\": {\n      \"suggested_key\": {\n        \"chromeos\": \"Alt+Shift+L\",\n        \"linux\": \"Alt+Shift+L\",\n        \"mac\": \"Alt+Shift+L\",\n        \"windows\": \"Alt+Shift+L\"\n      }\n    },\n    \"cancel-recording\": {\n      \"suggested_key\": {\n        \"chromeos\": \"Alt+Shift+C\",\n        \"linux\": \"Alt+Shift+C\",\n        \"mac\": \"Alt+Shift+C\",\n        \"windows\": \"Alt+Shift+C\"\n      },\n      \"description\": \"Cancel a Recording\"\n    },\n    \"restart-recording\": {\n      \"suggested_key\": {\n        \"chromeos\": \"Alt+Shift+R\",\n        \"linux\": \"Alt+Shift+R\",\n        \"mac\": \"Alt+Shift+R\",\n        \"windows\": \"Alt+Shift+R\"\n      },\n      \"description\": \"Restart a Recording\"\n    },\n    \"toggle-pause-recording\": {\n      \"suggested_key\": {\n        \"chromeos\": \"Alt+Shift+P\",\n        \"linux\": \"Alt+Shift+P\",\n        \"mac\": \"Alt+Shift+P\",\n        \"windows\": \"Alt+Shift+S\"\n      },\n      \"description\": \"Pause/Resume a Recording\"\n    }\n  }\n}\n",
+      "review": null,
+      "addresses": [],
+      "coverage": {
+        "scripts": 65,
+        "parsed": 65,
+        "textOnly": [],
+        "addressLists": [],
+        "skipped": [],
+        "libraryDataFrom": "2026-12-22"
+      }
+    }
+  ]
+}

@@ -1,0 +1,1632 @@
+{
+  "$schema": "https://fossick.middler.io/schema/results-1.json",
+  "schema": "fossick.results/1",
+  "tool": "Fossick 0.2.0",
+  "exported": "2026-12-23T04:22:55.531Z",
+  "count": 1,
+  "results": [
+    {
+      "schema": "fossick.report/1",
+      "tool": "Fossick 0.2.0",
+      "analysedAt": "2026-12-23T04:22:53.475Z",
+      "identity": {
+        "id": "fdpohaocaechififmbbbbbknoalclacl",
+        "name": "GoFullPage - Full Page Screen Capture",
+        "version": "8.13",
+        "description": "Capture a screenshot of your current page in entirety and reliably—without requesting any extra permissions!",
+        "author": "",
+        "homepage": null,
+        "manifestVersion": 3,
+        "browser": "chromium",
+        "icon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAACACAYAAADDPmHLAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAA2ZpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuNi1jMDE0IDc5LjE1Njc5NywgMjAxNC8wOC8yMC0wOTo1MzowMiAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wTU09Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9tbS8iIHhtbG5zOnN0UmVmPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvc1R5cGUvUmVzb3VyY2VSZWYjIiB4bWxuczp4bXA9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC8iIHhtcE1NOk9yaWdpbmFsRG9jdW1lbnRJRD0ieG1wLmRpZDowMTgwMTE3NDA3MjA2ODExOTJCMEJFMTlEQkU5MjFDQyIgeG1wTU06RG9jdW1lbnRJRD0ieG1wLmRpZDpDQkQ1NEE3NDBEREYxMUU2OEQ3ODk3RkYyQjc1N0M3RCIgeG1wTU06SW5zdGFuY2VJRD0ieG1wLmlpZDpDQkQ1NEE3MzBEREYxMUU2OEQ3ODk3RkYyQjc1N0M3RCIgeG1wOkNyZWF0b3JUb29sPSJBZG9iZSBQaG90b3Nob3AgQ1M1IE1hY2ludG9zaCI+IDx4bXBNTTpEZXJpdmVkRnJvbSBzdFJlZjppbnN0YW5jZUlEPSJ4bXAuaWlkOjAxODAxMTc0MDcyMDY4MTE4NzFGQTAwMjk5MzJCQ0JEIiBzdFJlZjpkb2N1bWVudElEPSJ4bXAuZGlkOjAxODAxMTc0MDcyMDY4MTE5MkIwQkUxOURCRTkyMUNDIi8+IDwvcmRmOkRlc2NyaXB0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"
+      },
+      "level": "moderate",
+      "access": {
+        "score": 39,
+        "level": "moderate",
+        "raw": 50,
+        "parts": [
+          {
+            "category": "sites",
+            "severity": "high",
+            "points": 28,
+            "share": 22
+          },
+          {
+            "category": "permissions",
+            "severity": "medium",
+            "points": 22,
+            "share": 17
+          }
+        ]
+      },
+      "code": {
+        "score": 16,
+        "level": "low",
+        "raw": 18,
+        "parts": [
+          {
+            "category": "behaviour",
+            "severity": "medium",
+            "points": 12,
+            "share": 11
+          },
+          {
+            "category": "network",
+            "severity": "low",
+            "points": 4,
+            "share": 3
+          },
+          {
+            "category": "obfuscation",
+            "severity": "low",
+            "points": 2,
+            "share": 2
+          }
+        ]
+      },
+      "decision": null,
+      "signature": {
+        "status": "store",
+        "signedBy": "Chrome Web Store",
+        "summary": "Signatures verified. Published through Chrome Web Store and unchanged since."
+      },
+      "source": {
+        "name": "fdpohaocaechififmbbbbbknoalclacl.crx",
+        "kind": "crx",
+        "size": 917839,
+        "sha256": "427ebfb52e130331dbab922375d3f5765ec33a5d30f1398929e4bdeb0d59a9dc"
+      },
+      "listing": {
+        "store": "chrome",
+        "url": "https://chromewebstore.google.com/detail/fdpohaocaechififmbbbbbknoalclacl",
+        "name": "GoFullPage - Full Page Screen Capture",
+        "publisher": null,
+        "users": "11,000,000",
+        "rating": "4.9",
+        "updated": null
+      },
+      "capabilities": [
+        "Run code inside pages on the sites it can reach"
+      ],
+      "findings": [
+        {
+          "id": "sites-optional-all",
+          "axis": "access",
+          "category": "sites",
+          "severity": "high",
+          "points": 20,
+          "title": "Can ask for access to every site later",
+          "detail": "Access to every site is optional, so the browser prompts before granting it. Check what the extension does once a user accepts.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 37,
+              "column": 6,
+              "offset": 796,
+              "length": 10,
+              "excerpt": "\"<all_urls>\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "sites-file",
+          "axis": "access",
+          "category": "sites",
+          "severity": "medium",
+          "points": 8,
+          "title": "Asks for access to local files",
+          "detail": "File access also needs a switch on the extension's settings page, which is off unless the user turns it on.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 38,
+              "column": 6,
+              "offset": 814,
+              "length": 7,
+              "excerpt": "\"file://*/*\""
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:scripting",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can run code inside pages on the sites it can reach",
+          "detail": "Run code inside pages on the sites it can reach.",
+          "api": "scripting",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 27,
+              "column": 5,
+              "offset": 620,
+              "length": 11,
+              "excerpt": "\"scripting\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "screen-capture",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "medium",
+          "points": 8,
+          "title": "Captures what is on screen",
+          "detail": "Screenshots or recordings of tabs can include anything visible. Check when it happens and where the image goes.",
+          "api": null,
+          "attack": null,
+          "count": 2,
+          "evidence": [
+            {
+              "path": "assets/chrome.tabs-Br8s_ltg.js",
+              "line": 1,
+              "column": 186,
+              "offset": 185,
+              "length": 32,
+              "excerpt": "…>a(t?chrome.tabs.captureVisibleTab(e,t):chrome.tabs.captureVisibleTab(e),`captureVisibleTab`),c=e=>l(e)&&e.name===`ChromeTabsError`&&e.via===`captureVisibleTab`&&e.message&&e.messa…"
+            },
+            {
+              "path": "assets/chrome.tabs-Br8s_ltg.js",
+              "line": 1,
+              "column": 151,
+              "offset": 150,
+              "length": 34,
+              "excerpt": "…tabs.getZoom(e),`getZoom`),s=(e,t)=>a(t?chrome.tabs.captureVisibleTab(e,t):chrome.tabs.captureVisibleTab(e),`captureVisibleTab`),c=e=>l(e)&&e.name===`ChromeTabsError`&&e.via===`cap…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:downloads",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 4,
+          "title": "Can start, watch and change downloads, if you agree later",
+          "detail": "Start, watch and change downloads. The browser asks before granting it.",
+          "api": "downloads",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 32,
+              "column": 5,
+              "offset": 708,
+              "length": 11,
+              "excerpt": "\"downloads\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:tabs",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 4,
+          "title": "Can see the address and title of every open tab, if you agree later",
+          "detail": "See the address and title of every open tab. The browser asks before granting it.",
+          "api": "tabs",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 33,
+              "column": 5,
+              "offset": 725,
+              "length": 6,
+              "excerpt": "\"tabs\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:webNavigation",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 4,
+          "title": "Can see every page visit as it happens, if you agree later",
+          "detail": "See every page visit as it happens. The browser asks before granting it.",
+          "api": "webNavigation",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 34,
+              "column": 5,
+              "offset": 737,
+              "length": 15,
+              "excerpt": "\"webNavigation\""
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:activeTab",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "low",
+          "points": 2,
+          "title": "Can reach the current tab when you click the extension",
+          "detail": "Reach the current tab when you click the extension.",
+          "api": "activeTab",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 26,
+              "column": 5,
+              "offset": 603,
+              "length": 11,
+              "excerpt": "\"activeTab\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "html-sink",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Writes HTML built at run time",
+          "detail": "If page or server content reaches innerHTML unfiltered, it can lead to script injection. Common in ordinary code, so treat this as a pointer for manual review.",
+          "api": null,
+          "attack": null,
+          "count": 5,
+          "evidence": [
+            {
+              "path": "assets/capture-JOC6okkQ.js",
+              "line": 8,
+              "column": 480,
+              "offset": 6953,
+              "length": 13,
+              "excerpt": "…et t=document.createElement(`template`);t.innerHTML=e;let n=t.content.firstElementChild;return n.classList.add(`btn-icon`),n}function H(e){let t=A.findClass(`file-checkbox`,A(`hist…"
+            },
+            {
+              "path": "assets/react-dom-B7NWXIar.js",
+              "line": 3,
+              "column": 5330,
+              "offset": 11311,
+              "length": 13,
+              "excerpt": "…e.tr)(s,i,void 0,void 0,o);c&&c!==s&&(o?t.innerHTML=c:t.textContent=c)};var a=function(e,n){return n?o(e).map(function(e){var n=e.type,r=e.content;return n===`html`?r:(0,t.localize…"
+            },
+            {
+              "path": "assets/react-dom-B7NWXIar.js",
+              "line": 7,
+              "column": 5630,
+              "offset": 100771,
+              "length": 52,
+              "excerpt": "…{for(Be||=document.createElement(`div`),Be.innerHTML=`<svg>`+t.valueOf().toString()+`</svg>`,t=Be.firstChild;e.firstChild;)e.removeChild(e.firstChild);for(;t.firstChild;)e.appendCh…"
+            },
+            {
+              "path": "assets/react-dom-B7NWXIar.js",
+              "line": 7,
+              "column": 5572,
+              "offset": 100713,
+              "length": 13,
+              "excerpt": "….namespaceURI!==Le.svg||`innerHTML`in e)e.innerHTML=t;else{for(Be||=document.createElement(`div`),Be.innerHTML=`<svg>`+t.valueOf().toString()+`</svg>`,t=Be.firstChild;e.firstChild;…"
+            },
+            {
+              "path": "assets/pdf-CJ6swaDr.js",
+              "line": 43,
+              "column": 62640,
+              "offset": 247789,
+              "length": 45,
+              "excerpt": "…t.className),t.innerHTML&&t.dompurify&&(n.innerHTML=t.dompurify.sanitize(t.innerHTML)),t.style)n.style[r]=t.style[r];return n},a=function e(t,n){for(var r=t.nodeType===3?document.c…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "text-direction",
+          "axis": "code",
+          "category": "obfuscation",
+          "severity": "low",
+          "points": 2,
+          "title": "Hidden characters change how the code reads",
+          "detail": "Invisible text-direction characters can make code look different on screen from what runs. Text editors and language libraries include them for real reasons, so check where they appear.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "assets/react-dom-B7NWXIar.js",
+              "line": 2,
+              "column": 1056,
+              "offset": 4634,
+              "length": 1,
+              "excerpt": "…z:`ẑ`,Z:`Ẑ`},elongate:!0},bidi:{prefix:`[U+202E]`,postfix:`[U+202C]`,map:{a:`ɐ`,A:`∀`,b:`q`,B:`Ԑ`,c:`ɔ`,C:`Ↄ`,d:`p`,D:`ᗡ`,e:`ǝ`,E:`Ǝ`,f:`ɟ`,F:`Ⅎ`,g:`ƃ`,G:`⅁`,h:`ɥ`,H:`H`,i:`ı`,I:`I`,j:`ɾ`,J:`ſ`,…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "key-listener",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Listens for key presses",
+          "detail": "Most often used for keyboard shortcuts. It matters more in a script that runs on every page.",
+          "api": null,
+          "attack": null,
+          "count": 4,
+          "evidence": [
+            {
+              "path": "assets/pdf-CJ6swaDr.js",
+              "line": 1,
+              "column": 2952,
+              "offset": 2951,
+              "length": 41,
+              "excerpt": "…usedown`,e,!0);function t(e){n()}return document.addEventListener(`keydown`,t,!0),()=>{document.removeEventListener(`mousedown`,e,!0),document.removeEventListener(`keydown`,t,!0)}}…"
+            },
+            {
+              "path": "assets/options-KFh-Er7j.js",
+              "line": 1,
+              "column": 21729,
+              "offset": 21728,
+              "length": 36,
+              "excerpt": "…entListener(`touchmove`,o,{passive:!0}),window.addEventListener(`keydown`,o),()=>{window.cancelAnimationFrame(t),window.removeEventListener(`scroll`,a),window.removeEventListener(`…"
+            },
+            {
+              "path": "assets/editor-CWjv7qov.js",
+              "line": 3,
+              "column": 11401,
+              "offset": 29679,
+              "length": 58,
+              "excerpt": "…Listener(`mousedown`,t.handleKeyEnd,!0),t.listenerNode.addEventListener(`keydown`,t.handleKeyDown)):(ur.move.forEach(function(e){return t.listenerNode.addEventListener(e,t.handleSo…"
+            },
+            {
+              "path": "assets/editor-CWjv7qov.js",
+              "line": 3,
+              "column": 16961,
+              "offset": 35239,
+              "length": 55,
+              "excerpt": "….addEventListener(n,e.events[t],!1)})}),e.container.addEventListener(`keydown`,e.handleKeyDown)})}},{key:`componentWillUnmount`,value:function(){var e=this;this.helper&&this.helper…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "network-insecure",
+          "axis": "code",
+          "category": "network",
+          "severity": "low",
+          "points": 2,
+          "title": "Has unencrypted web addresses",
+          "detail": "Anything loaded over http:// can be read or changed in transit. Some may be plain links. Found: jspdf.default.namespaceuri and bit.ly.",
+          "api": null,
+          "attack": null,
+          "count": 2,
+          "evidence": [
+            {
+              "path": "assets/pdf-CJ6swaDr.js",
+              "line": 55,
+              "column": 1246,
+              "offset": 382159,
+              "length": 34,
+              "excerpt": "http://jspdf.default.namespaceuri/"
+            },
+            {
+              "path": "assets/editor-CWjv7qov.js",
+              "line": 3,
+              "column": 40181,
+              "offset": 58459,
+              "length": 475,
+              "excerpt": "http://bit.ly/redux-logger-options"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "network-analytics",
+          "axis": "code",
+          "category": "network",
+          "severity": "low",
+          "points": 2,
+          "title": "Includes analytics or error reporting",
+          "detail": "Usage data is likely sent to a third party. Found: www.google-analytics.com.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "assets/events-NgjbXS3Y.js",
+              "line": 5,
+              "column": 101397,
+              "offset": 139323,
+              "length": 43,
+              "excerpt": "https://www.google-analytics.com/mp/collect"
+            }
+          ],
+          "links": []
+        }
+      ],
+      "permissions": [
+        {
+          "name": "downloads",
+          "severity": "medium",
+          "summary": "Start, watch and change downloads.",
+          "optional": true,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "scripting",
+          "severity": "medium",
+          "summary": "Run code inside pages on the sites it can reach.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "tabs",
+          "severity": "medium",
+          "summary": "See the address and title of every open tab.",
+          "optional": true,
+          "known": true,
+          "referenced": null
+        },
+        {
+          "name": "webNavigation",
+          "severity": "medium",
+          "summary": "See every page visit as it happens.",
+          "optional": true,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "activeTab",
+          "severity": "low",
+          "summary": "Reach the current tab when you click the extension.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        },
+        {
+          "name": "storage",
+          "severity": "info",
+          "summary": "Save its own settings.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        },
+        {
+          "name": "unlimitedStorage",
+          "severity": "info",
+          "summary": "Save more of its own data than the usual limit.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        }
+      ],
+      "hosts": [
+        {
+          "pattern": "<all_urls>",
+          "scope": "all",
+          "host": "every site",
+          "sensitive": null,
+          "from": "optional host permission"
+        },
+        {
+          "pattern": "file://*/*",
+          "scope": "file",
+          "host": "local files",
+          "sensitive": null,
+          "from": "optional host permission"
+        }
+      ],
+      "contentScripts": [],
+      "csp": [
+        {
+          "scope": "extension pages",
+          "declared": false,
+          "raw": "script-src 'self'; object-src 'self'",
+          "directives": [
+            {
+              "name": "script-src",
+              "values": [
+                "'self'"
+              ]
+            },
+            {
+              "name": "object-src",
+              "values": [
+                "'self'"
+              ]
+            }
+          ]
+        }
+      ],
+      "endpoints": [
+        {
+          "host": "addons.mozilla.org",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://addons.mozilla.org/en-US/firefox/addon/gofullpage-screenshot/",
+            "https://addons.mozilla.org/"
+          ],
+          "files": [
+            "js/background/index.js",
+            "assets/react-dom-B7NWXIar.js",
+            "assets/popup-Bicu-HD1.js"
+          ]
+        },
+        {
+          "host": "bit.ly",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "insecure"
+          ],
+          "urls": [
+            "http://bit.ly/redux-logger-options",
+            "http://bit.ly/2kdckMn"
+          ],
+          "files": [
+            "assets/editor-CWjv7qov.js",
+            "assets/events-NgjbXS3Y.js"
+          ]
+        },
+        {
+          "host": "blog.gofullpage.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://blog.gofullpage.com/2020/07/20/introducing-gofullpage-2/"
+          ],
+          "files": [
+            "assets/react-dom-B7NWXIar.js"
+          ]
+        },
+        {
+          "host": "chrome.google.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://chrome.google.com/webstore/",
+            "https://chrome.google.com/webstore/detail/full-page-screen-capture/fdpohaocaechififmbbbbbknoalclacl?hl=en-US"
+          ],
+          "files": [
+            "assets/popup-Bicu-HD1.js"
+          ]
+        },
+        {
+          "host": "chromewebstore.google.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://chromewebstore.google.com/detail/gofullpage-full-page-scre/fdpohaocaechififmbbbbbknoalclacl/reviews",
+            "https://chromewebstore.google.com/detail/gofullpage-full-page-scre/fdpohaocaechififmbbbbbknoalclacl",
+            "https://chromewebstore.google.com/"
+          ],
+          "files": [
+            "capture.html",
+            "js/background/index.js",
+            "assets/react-dom-B7NWXIar.js"
+          ]
+        },
+        {
+          "host": "gen2-dev.d32cgdvim65k7p.amplifyapp.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://gen2-dev.d32cgdvim65k7p.amplifyapp.com/"
+          ],
+          "files": [
+            "p/assets/_api-B23ypFOX.js"
+          ]
+        },
+        {
+          "host": "github.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://github.com/omnidan/redux-undo"
+          ],
+          "files": [
+            "assets/editor-CWjv7qov.js"
+          ]
+        },
+        {
+          "host": "gofullpage.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://gofullpage.com/",
+            "https://gofullpage.com/demos",
+            "https://gofullpage.com/faq",
+            "https://gofullpage.com/formatting-tokens"
+          ],
+          "files": [
+            "assets/react-dom-B7NWXIar.js",
+            "assets/welcome-CGdMx-U_.js",
+            "assets/editor-CWjv7qov.js"
+          ]
+        },
+        {
+          "host": "jspdf.default.namespaceuri",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "insecure"
+          ],
+          "urls": [
+            "http://jspdf.default.namespaceuri/"
+          ],
+          "files": [
+            "assets/pdf-CJ6swaDr.js"
+          ]
+        },
+        {
+          "host": "master.d32cgdvim65k7p.amplifyapp.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://master.d32cgdvim65k7p.amplifyapp.com/"
+          ],
+          "files": [
+            "p/assets/_api-B23ypFOX.js"
+          ]
+        },
+        {
+          "host": "microsoftedge.microsoft.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://microsoftedge.microsoft.com/addons/detail/gofullpage/hfaciehifhdcgoolaejkoncjciicbemc",
+            "https://microsoftedge.microsoft.com/",
+            "https://microsoftedge.microsoft.com/addons/detail/grammarly-for-microsoft-e/cnlefmmeadmemmdciolhbnfeacpdfbkd"
+          ],
+          "files": [
+            "js/background/index.js",
+            "assets/react-dom-B7NWXIar.js",
+            "assets/popup-Bicu-HD1.js"
+          ]
+        },
+        {
+          "host": "screencapture.mrcoles.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://screencapture.mrcoles.com/"
+          ],
+          "files": [
+            "capture.html",
+            "assets/popup-Bicu-HD1.js",
+            "assets/events-NgjbXS3Y.js"
+          ]
+        },
+        {
+          "host": "tinyurl.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://tinyurl.com/y2uuvskb"
+          ],
+          "files": [
+            "assets/events-NgjbXS3Y.js"
+          ]
+        },
+        {
+          "host": "www.gofullpage.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.gofullpage.com/"
+          ],
+          "files": [
+            "p/assets/_api-B23ypFOX.js"
+          ]
+        },
+        {
+          "host": "www.google-analytics.com",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "analytics"
+          ],
+          "urls": [
+            "https://www.google-analytics.com/mp/collect",
+            "https://www.google-analytics.com/debug/mp/collect"
+          ],
+          "files": [
+            "assets/events-NgjbXS3Y.js"
+          ]
+        },
+        {
+          "host": "www.google.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.google.com/search?q=cute+puppies"
+          ],
+          "files": [
+            "assets/popup-Bicu-HD1.js"
+          ]
+        },
+        {
+          "host": "developer.mozilla.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/frameset",
+            "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/iframe"
+          ],
+          "files": [
+            "assets/popup-Bicu-HD1.js",
+            "assets/options-KFh-Er7j.js"
+          ]
+        },
+        {
+          "host": "example.com",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "https://example.com/test"
+          ],
+          "files": [
+            "assets/options-KFh-Er7j.js"
+          ]
+        },
+        {
+          "host": "fb.me",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "http://fb.me/use-check-prop-types"
+          ],
+          "files": [
+            "assets/prop-types-BHouqhq1.js"
+          ]
+        },
+        {
+          "host": "reactjs.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "https://reactjs.org/docs/error-decoder.html?invariant=",
+            "https://reactjs.org/link/react-polyfills"
+          ],
+          "files": [
+            "assets/react-dom-B7NWXIar.js"
+          ]
+        },
+        {
+          "host": "redux.js.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "https://redux.js.org/Errors?code="
+          ],
+          "files": [
+            "assets/editor-CWjv7qov.js"
+          ]
+        },
+        {
+          "host": "www.w3.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "http://www.w3.org/2000/svg",
+            "http://www.w3.org/1999/xlink",
+            "http://www.w3.org/XML/1998/namespace",
+            "http://www.w3.org/1999/xhtml",
+            "http://www.w3.org/1998/Math/MathML"
+          ],
+          "files": [
+            "images/icons/icon-account.svg",
+            "images/icons/icon-camera-fm.svg",
+            "images/icons/icon-settings-hover.svg"
+          ]
+        }
+      ],
+      "libraries": [],
+      "files": [
+        {
+          "path": "_locales/en/messages.json",
+          "size": 42910,
+          "sha256": "3c62321bbe1908e582a34551e9eac2c1050d8dcf29eaf135d5f20fc9265ec455"
+        },
+        {
+          "path": "_locales/es/messages.json",
+          "size": 51855,
+          "sha256": "9f701ec00b2c5db2d02d24104770b085d63319c182edba9c0b326bf063492baa"
+        },
+        {
+          "path": "_locales/fr/messages.json",
+          "size": 53255,
+          "sha256": "66c2a9113b89205d155245ca760e9839d9fd6bb27c8fccbd6c131ae140838bf7"
+        },
+        {
+          "path": "_locales/ja/messages.json",
+          "size": 55038,
+          "sha256": "e245c05ccbb62660011c1b91056f8f627cd1b72c87ac95d232bcc44ed786b01f"
+        },
+        {
+          "path": "_locales/ko/messages.json",
+          "size": 52892,
+          "sha256": "2e5a4688728eee7da5b011c421cefcf610cb5c7d542be4ddda2b1b4e12ab4f2e"
+        },
+        {
+          "path": "_locales/pt/messages.json",
+          "size": 51605,
+          "sha256": "97d53573794686a42acb069943e048fdce7eb94f0eed5e79b666c041c74fa539"
+        },
+        {
+          "path": "_locales/zh-TW/messages.json",
+          "size": 49252,
+          "sha256": "11e0fdc2c8e69b20241558a4042a4c764531d11f4d3e3fcfb4f96cde779395c5"
+        },
+        {
+          "path": "_locales/zh/messages.json",
+          "size": 48898,
+          "sha256": "efaaeae718640140960b7f94e48ccecad533c34a2f8b78eb6cceb71859e16db4"
+        },
+        {
+          "path": "_metadata/verified_contents.json",
+          "size": 20844,
+          "sha256": "17340012e3d61e9389099a8965f7f4bf68f9feaaeb292282170e9cc8f46d80bf"
+        },
+        {
+          "path": "assets/_gfp-empty_canvg-DOwCrGXH.js",
+          "size": 30,
+          "sha256": "166bef96efabe34f525979a1a47af58cbbc09c2c412d335839c2bb85513d2d0e"
+        },
+        {
+          "path": "assets/_gfp-empty_dompurify-DOwCrGXH.js",
+          "size": 30,
+          "sha256": "166bef96efabe34f525979a1a47af58cbbc09c2c412d335839c2bb85513d2d0e"
+        },
+        {
+          "path": "assets/_gfp-empty_html2canvas-DOwCrGXH.js",
+          "size": 30,
+          "sha256": "166bef96efabe34f525979a1a47af58cbbc09c2c412d335839c2bb85513d2d0e"
+        },
+        {
+          "path": "assets/ajax-loader--Ivd2fut.gif",
+          "size": 3208,
+          "sha256": "f0885f4c19a2d54e47ec62bf8c11fa8e0c30f638f7de668c03430184894e3280"
+        },
+        {
+          "path": "assets/announce-emojis-Dq3WTcRC.png",
+          "size": 15276,
+          "sha256": "56d198289e06bb35504d7c02800fbba5fa58d391949f881b93911f7eefaa4f0f"
+        },
+        {
+          "path": "assets/announce-emojis@2x-BJqo9nSo.png",
+          "size": 45251,
+          "sha256": "7832e5f578b0c4563ee7a45b852b9773c1e7859d19ee58d73a11a95e62bd9027"
+        },
+        {
+          "path": "assets/api-CXvw9-xX.js",
+          "size": 13610,
+          "sha256": "fccce405e8752f43635e6d486ef8e8e486ef7f3452d6f2707690357cf1501348"
+        },
+        {
+          "path": "assets/BigModal-BYS3-q87.js",
+          "size": 4315,
+          "sha256": "10d066abdd34277efb739b63694fc904c7e9b9040dc36d7e68fe62336a9a6f78"
+        },
+        {
+          "path": "assets/BigModal-CegMVtdZ.css",
+          "size": 1449,
+          "sha256": "03018fe8e0f2c850a8baa97eda991843abc9735edb153155444d7e2796ae80df"
+        },
+        {
+          "path": "assets/capture-B2CJQt7P.css",
+          "size": 756,
+          "sha256": "452f2e50c1d7db8b3f2297c1444b9fcad5049cf6b810441d9be044ae3253d47d"
+        },
+        {
+          "path": "assets/capture-JOC6okkQ.js",
+          "size": 38464,
+          "sha256": "a7c07c81b3162ac5e135e64e63c0d962d700314a0b6e6f1ba65ed843a6b24720"
+        },
+        {
+          "path": "assets/chrome.tabs-Br8s_ltg.js",
+          "size": 1169,
+          "sha256": "a3df8286f8bc14c07bdfcbb45c578855ad789bdebf4c9c5bb1ae1d02882aae0f"
+        },
+        {
+          "path": "assets/editor-B5QCe-ig.css",
+          "size": 1065,
+          "sha256": "c2227e5080ad90461096b4dbda20fb32caa3d8764d7026a704ca12cd72de4af7"
+        },
+        {
+          "path": "assets/editor-CWjv7qov.js",
+          "size": 227553,
+          "sha256": "d3381f69d678d1eb806451020e4773757b3ffbf5e819735decee1e9ae0c86d0b"
+        },
+        {
+          "path": "assets/editor-hl2SFnnu.css",
+          "size": 18563,
+          "sha256": "5969dd73c5b9034d24e54ef8475b18e44122bd5d41f5304b9cc9bd8897c37de4"
+        },
+        {
+          "path": "assets/editor-Pq8IJw3Y.js",
+          "size": 73459,
+          "sha256": "434166140438409a3adbf2f120da1ac8278a238d5cae2807b1ff1c582b4a382a"
+        },
+        {
+          "path": "assets/emoji-smiling-face-16-20-DAznXehR.png",
+          "size": 865,
+          "sha256": "43174f8b5443c8d17fc638fd20afb0083344763cd04d2db2e97e85561936fbcf"
+        },
+        {
+          "path": "assets/emoji-smiling-face-16-20@2x-1R_dVmSt.png",
+          "size": 2320,
+          "sha256": "f491591d0e2f9f274840abb54c53a4b4214ee2dac794faa40f8237d97f0e07ba"
+        },
+        {
+          "path": "assets/enterprise-emojis-DOI6iON7.png",
+          "size": 11715,
+          "sha256": "c1cc4aab3eceaed98c4f48534600bd37a8ac012406d6e753a623c9847a0fe9ae"
+        },
+        {
+          "path": "assets/enterprise-emojis@2x-TBm31ucB.png",
+          "size": 36620,
+          "sha256": "ccb0d1ffe50c1504541e92f257127a92cd46c60a307be98d901216a1a32e4b30"
+        },
+        {
+          "path": "assets/errors-D-5_Eu--.js",
+          "size": 1039,
+          "sha256": "7114d45a16161e37900524e44d89590b0dcdd60ebead2fb1d54a088588d055c0"
+        },
+        {
+          "path": "assets/events-NgjbXS3Y.js",
+          "size": 146428,
+          "sha256": "04a13bd6f4d4bf12e9528ab5a148f6ff99f51438b0da5a83d46e4987642b0b1f"
+        },
+        {
+          "path": "assets/ff-puzzle-CmU9Meou.png",
+          "size": 713,
+          "sha256": "6b776d002db472de4c68bb9e09eac325d16fd874198b4173b8e7822a317e191a"
+        },
+        {
+          "path": "assets/ff-puzzle@2x-x9N75gYB.png",
+          "size": 1396,
+          "sha256": "e163fc008285527f677f90c86b54f72bab01017e0a2243a7810879cfb07f9df8"
+        },
+        {
+          "path": "assets/hand2-Df_lXqRn.png",
+          "size": 482,
+          "sha256": "65dc92e4e22589b2ccfbf08282c6d12a0303ef6dc5815dbb637b3ecce43e687a"
+        },
+        {
+          "path": "assets/hand2@2x-DVe8-Iaa.png",
+          "size": 999,
+          "sha256": "b19e1ffeeeb1674e9d100aaf267fefd0142ec187a43559ec5527d33ada662f93"
+        },
+        {
+          "path": "assets/HowIsBeta-DEWTlPmi.css",
+          "size": 32263,
+          "sha256": "ddd1ad3489e513d193a290ff5e28b4c27a16222f8f6afa7cad5bfd67c6e252d8"
+        },
+        {
+          "path": "assets/HowIsBeta-DGTA8tuu.js",
+          "size": 2235,
+          "sha256": "9076941472a9bcad0b99d0ef1f08894746ce8811480f3719ea51db3aec33edae"
+        },
+        {
+          "path": "assets/icon-999-Dwm8eDUp.png",
+          "size": 1593,
+          "sha256": "998b9fc1c28fcada901809660a1a5c30afe44d21b0580aa6c184b990d445d2a4"
+        },
+        {
+          "path": "assets/icon-back-arrow-C4_ulhMg.svg",
+          "size": 196,
+          "sha256": "9049212548decbb7c3b7718dc10506a8496a1d86e92db68630859b5e64f930fd"
+        },
+        {
+          "path": "assets/icon-camera-fm-C-5LL6DP.svg",
+          "size": 599,
+          "sha256": "c013e338f0866bc04c4d392df2fe825be078f10112bed6af41a23449af31c2af"
+        },
+        {
+          "path": "assets/icon-delete-C_JHKjuH.svg",
+          "size": 262,
+          "sha256": "1ec5c9646eae8d23839726d3b3fce3847877d91834cbed8f9bbab1bcd39dc8bb"
+        },
+        {
+          "path": "assets/icon-delete-hover-BDXG-wpe.svg",
+          "size": 261,
+          "sha256": "994dc559e4e65105571fa2b40bbc730771b3f2574c5787c0ddb3147322f0f132"
+        },
+        {
+          "path": "assets/icon-download-hover-BwZ9YHb7.svg",
+          "size": 212,
+          "sha256": "57d7b863166079ff149df98bf74b20dd016e58c0f7cbdfef9f0f26e642b46809"
+        },
+        {
+          "path": "assets/icon-download-lsYnUXIl.svg",
+          "size": 213,
+          "sha256": "28ddc2057c175be52f1fef307b15e5bf74690eab55ff515ae8c5bd9336e30447"
+        },
+        {
+          "path": "assets/icon-download-pdf-Dluy_Xah.svg",
+          "size": 604,
+          "sha256": "3d0c77d38836fcaab5b2ddf42d8c82e2a97e5e86f2d849339611bd6283aa4581"
+        },
+        {
+          "path": "assets/icon-download-pdf-hover-Dybibkw2.svg",
+          "size": 600,
+          "sha256": "2b337094a8ef244198981702db08ddadd0e3d7bc6362fab39cec985607171888"
+        },
+        {
+          "path": "assets/icon-extensions-pin-example-Dms20b_D.png",
+          "size": 591,
+          "sha256": "e730d5063cbcf07e60dbe49dbc726f9c6dae34646db95097477702d7fd7ba9bd"
+        },
+        {
+          "path": "assets/icon-extensions-pin-example@2x-Cx9yuYBR.png",
+          "size": 841,
+          "sha256": "a0e147274c0c76f34d754ecad84ebae4824bd1f7771bd8c700d6bb51bc008dbf"
+        },
+        {
+          "path": "assets/icon-extensions-puzzle-piece-KjmDT32F.png",
+          "size": 452,
+          "sha256": "f547deb003cf67681b0549a342d08d6f6b43822b7b365bca9e52865c88db5401"
+        },
+        {
+          "path": "assets/icon-extensions-puzzle-piece@2x-Cn-dVftz.png",
+          "size": 587,
+          "sha256": "28b1cdc3bb465e2b1df64573d719beb6dc2a2c8907328d91b16f253932b8a088"
+        },
+        {
+          "path": "assets/icon-files-Dirk3KyF.svg",
+          "size": 311,
+          "sha256": "a1b1419cac9e7bd0e4bf5e55345a1b4541f88f009712579b2c5acf498e52bfce"
+        },
+        {
+          "path": "assets/icon-files-hover-C5xUMMVO.svg",
+          "size": 310,
+          "sha256": "10f93d3fee2efb2794f908f2a5f016f51282f81b1f51b7314504642d55c72a76"
+        },
+        {
+          "path": "assets/icon-issue-CIML3PbW.svg",
+          "size": 208,
+          "sha256": "da7c7c5332a6f065c7db8f3b1fe80f44110769ae8eafdf1953da01d138c6fab6"
+        },
+        {
+          "path": "assets/icon-issue-hover-C439AWO5.svg",
+          "size": 207,
+          "sha256": "7f3932e0d834c216fa626f14fb7c6750961dccbcbbe1063502aa1646b68000e8"
+        },
+        {
+          "path": "assets/icon-settings-hover-o36Tz9uS.svg",
+          "size": 1470,
+          "sha256": "1d9c9af17aed8fdb544a16bf72b2070e29104fa151667a4e337e32264cc98017"
+        },
+        {
+          "path": "assets/icon-settings-MlQ850eP.svg",
+          "size": 1471,
+          "sha256": "0a8c5670eb4548feaa4906a177b304a7fafb8a14f94ec3ec22fcdcdd7267153f"
+        },
+        {
+          "path": "assets/icon128-999-x-NdLuwh.png",
+          "size": 3383,
+          "sha256": "518a297b3265f3e8332c6ea41a3078ccdfc60d1e732cd2a25e514c32b3e5a2c5"
+        },
+        {
+          "path": "assets/left_ptr-2UYv1ZMV.png",
+          "size": 399,
+          "sha256": "5c8ca5919d90ac4084cee5308ab179471b8dbae9d190abd797f16a6d9fc283e6"
+        },
+        {
+          "path": "assets/left_ptr@2x-evjMtuXD.png",
+          "size": 874,
+          "sha256": "1265bc76bc5c7536621be26cc07f1b0c5431c196eae5f7ad1db7da0ee2e1d6ae"
+        },
+        {
+          "path": "assets/mac1x-header-center-VT9LhH9n.png",
+          "size": 191,
+          "sha256": "560bbae8a0510b669114a0a3e0674bf8aeb91df0ddbd48bea7e02aa72a53f849"
+        },
+        {
+          "path": "assets/mac1x-header-left-DE0IYYat.png",
+          "size": 4196,
+          "sha256": "14854375271500268d754441ca4ad0933f9c385bb95abdd92d6d3388954d9170"
+        },
+        {
+          "path": "assets/mac1x-header-left-secure-DsWsROtZ.png",
+          "size": 3898,
+          "sha256": "56f52deca44cf6cbcaf21bdaef7f834cec834ee289a934b42024c0a26c5f83a4"
+        },
+        {
+          "path": "assets/mac1x-header-right-D2qe77Fx.png",
+          "size": 1990,
+          "sha256": "de8459cf1e177c9b7348b4a831f4965319e505c9339b348dabcaac0708e34d41"
+        },
+        {
+          "path": "assets/mac2x-header-center-CSNhkpYQ.png",
+          "size": 241,
+          "sha256": "0118b2cb3e649620b45823e67f7e50f8789641c5c760bd53b318f4d8d272a994"
+        },
+        {
+          "path": "assets/mac2x-header-left-CMjqskys.png",
+          "size": 11015,
+          "sha256": "31e2146ad24f4255df8211a1f2e8dccaf3f090a2f0c695824dc53aaf15daf59c"
+        },
+        {
+          "path": "assets/mac2x-header-left-secure-C9JqowLT.png",
+          "size": 10265,
+          "sha256": "e3387c7c8f4e3abe035e87c178ec337cfc57f778ab5bf461b5de208189701af0"
+        },
+        {
+          "path": "assets/mac2x-header-right-D5L4TJ9p.png",
+          "size": 4737,
+          "sha256": "7d6e63efd0b2c6cf415921b60c0ded4e6b4887626db8f117c7458d6015a13a22"
+        },
+        {
+          "path": "assets/options-KFh-Er7j.js",
+          "size": 26537,
+          "sha256": "b211bec9268222ebc0061eb27f1f4e88dda5c40fe9a778bd59065dc422c0cb8d"
+        },
+        {
+          "path": "assets/pdf-Bff3ijJy.css",
+          "size": 1463,
+          "sha256": "afb1bbaa5295a204cde24cc27b6ea95841bce10210bbe8544b996f028b1b3cd8"
+        },
+        {
+          "path": "assets/pdf-CJ6swaDr.js",
+          "size": 421781,
+          "sha256": "05dd682d2cf81a8c583a998ca6015ac8d6ef5ce640ec28add7bc496c8daf4a4e"
+        },
+        {
+          "path": "assets/popup-Bicu-HD1.js",
+          "size": 20180,
+          "sha256": "b671b3a1529b6274f75366bf3ecd5257003bc0838be0f53a0a173acc03759703"
+        },
+        {
+          "path": "assets/popup-CTuIKcVw.css",
+          "size": 3416,
+          "sha256": "676946e97f73f2fdf9292c74064ae5f29c543ad8db298b1b63bd1a23d66762a0"
+        },
+        {
+          "path": "assets/prem-emojis-ELSTjkln.png",
+          "size": 12280,
+          "sha256": "c0df2eca8c6226a8d73328ae6d582f9f0bbf3cec9ce5a686669be92360a34db0"
+        },
+        {
+          "path": "assets/prem-emojis@2x-DYSBMKvR.png",
+          "size": 36549,
+          "sha256": "a534804ec1e11706b0fe5a5a1cf8594658f649b8aa064eaf9cc7461cdd346939"
+        },
+        {
+          "path": "assets/prop-types-BHouqhq1.js",
+          "size": 1064,
+          "sha256": "6afbb0cd7e582464fae0fa57277ba1bbcfb0a70703590c01a2b664c36ed5567f"
+        },
+        {
+          "path": "assets/react-dom-B7NWXIar.js",
+          "size": 206453,
+          "sha256": "cddec3c87f70d22403a073550870ae215c6e55cb9f97731b306fd224c88f25ce"
+        },
+        {
+          "path": "assets/rolldown-runtime-WkwZ5CU-.js",
+          "size": 599,
+          "sha256": "2629f2ad3cb75a57d98de697127f5af7d777ef572bbcdfa6e3ce8f438cd4527e"
+        },
+        {
+          "path": "assets/wave-emoji-20-27-Su3z_Xd8.png",
+          "size": 1346,
+          "sha256": "42f113505608f18310f0e3eb469df2aedc593cca06f6c5fa2d5a357474312675"
+        },
+        {
+          "path": "assets/wave-emoji-20-27@2x-BVlaDy3n.png",
+          "size": 3879,
+          "sha256": "d437e9f1bf165c0a1d71ed1bb9fd73c96a80c977c4def687c3289561effb5e36"
+        },
+        {
+          "path": "assets/website-access-CCfORqNF.js",
+          "size": 3918,
+          "sha256": "734c6d797f4882ab2ac3d1f31baeb8cef0e1d285c7813e0d2f3462623f5dcca8"
+        },
+        {
+          "path": "assets/website-access-DTb8hC-y.css",
+          "size": 80,
+          "sha256": "9d38fad06d4c736b4e73579509a7d2d3acabcbce55a03d5ab4915f797a0bfde6"
+        },
+        {
+          "path": "assets/welcome-CGdMx-U_.js",
+          "size": 2310,
+          "sha256": "a8a30ced31a8ad520258342de9a8620b528f30b3482a7577a1fe98a1d41496da"
+        },
+        {
+          "path": "assets/welcome-Cx4gYU8E.css",
+          "size": 1132,
+          "sha256": "094e20a76b524217759d30fbd4af654e5c97d9bea79bcfdd7c866ebb5262a17d"
+        },
+        {
+          "path": "assets/windows1x-header-center-Br8Q5VGl.png",
+          "size": 195,
+          "sha256": "ba07921a7708c8dca247c5179bf6edb0986b0225db4d0c9ab89497b8959599d3"
+        },
+        {
+          "path": "assets/windows1x-header-left-cp74EaIN.png",
+          "size": 3114,
+          "sha256": "bfee271fa27685acd67f574038da1d1175cf310f95abb13ef1d82f1534ba9240"
+        },
+        {
+          "path": "assets/windows1x-header-left-secure-BqrbKc2k.png",
+          "size": 2745,
+          "sha256": "4ac568a2929b24a649980bfddc56e71305a9062ed77c5f0644c164147a6f38ef"
+        },
+        {
+          "path": "assets/windows1x-header-right-Cnrjg-mC.png",
+          "size": 2390,
+          "sha256": "87ace353e2a29d6a67089c64d95ef4f2e8c2b3dbdd8153b4640b03e256ad96db"
+        },
+        {
+          "path": "capture.html",
+          "size": 12612,
+          "sha256": "b25063acd4834aa8dc00376c453584249580dae4f68633ad9ebbbec03097797b"
+        },
+        {
+          "path": "capture/index.html",
+          "size": 197,
+          "sha256": "6d001db44949053020a89e243ff1433ca35f62b226ab4d7d4f5ef3083c29a94f"
+        },
+        {
+          "path": "capture/redir.js",
+          "size": 85,
+          "sha256": "b575b565dac5338d03f6ffb3797f40f46f90c7a2e79e2f990ed0a732015bf214"
+        },
+        {
+          "path": "editor.html",
+          "size": 1416,
+          "sha256": "05e1021fb2f26b0e6ebf94d6fb921fa9682e36ec5bda8bcd649f6116c2a4bf5d"
+        },
+        {
+          "path": "images/ajax-loader.gif",
+          "size": 3208,
+          "sha256": "f0885f4c19a2d54e47ec62bf8c11fa8e0c30f638f7de668c03430184894e3280"
+        },
+        {
+          "path": "images/chrome-beta/icon-999.png",
+          "size": 663,
+          "sha256": "526a73a215e8773963668c8754304b99715304e8c1a95d6548ea064475b35035"
+        },
+        {
+          "path": "images/chrome-beta/icon128-999.png",
+          "size": 3383,
+          "sha256": "518a297b3265f3e8332c6ea41a3078ccdfc60d1e732cd2a25e514c32b3e5a2c5"
+        },
+        {
+          "path": "images/chrome-beta/icon128-beta-flag-999.png",
+          "size": 3685,
+          "sha256": "abe6c86dd93008a9aa7425d957e31de05c68da95530a98c3dbe30678c7b18815"
+        },
+        {
+          "path": "images/chrome-beta/icon16-999.png",
+          "size": 566,
+          "sha256": "a888dfd941b67c8f9706204e94d377d7d1cb2694c8081702b5255519ec3dbdf0"
+        },
+        {
+          "path": "images/chrome-beta/icon48-999.png",
+          "size": 1445,
+          "sha256": "7b6faa862dd308f889716595df21892f50100b1a0647c477d0af1ac79766f37d"
+        },
+        {
+          "path": "images/chrome/icon-extensions-gofullpage-pinned.png",
+          "size": 3709,
+          "sha256": "bcde7d06c5373b63ef3742770be3823f5eab2ef48c92675529116806ef486533"
+        },
+        {
+          "path": "images/chrome/icon-extensions-gofullpage-pinned@2x.png",
+          "size": 7594,
+          "sha256": "e1464a30f88b1852d17ffa1dc4fd49b187c874cb4f7c4243cb72c9aead91e674"
+        },
+        {
+          "path": "images/chrome/icon-extensions-pin-example.png",
+          "size": 591,
+          "sha256": "e730d5063cbcf07e60dbe49dbc726f9c6dae34646db95097477702d7fd7ba9bd"
+        },
+        {
+          "path": "images/chrome/icon-extensions-pin-example@2x.png",
+          "size": 841,
+          "sha256": "a0e147274c0c76f34d754ecad84ebae4824bd1f7771bd8c700d6bb51bc008dbf"
+        },
+        {
+          "path": "images/chrome/icon-extensions-pinned.png",
+          "size": 305,
+          "sha256": "e0649696c1c16985fecc425e4cc8e1120d1e6fc4eb6ee57e42b8decf9a0020e8"
+        },
+        {
+          "path": "images/chrome/icon-extensions-pinned@2x.png",
+          "size": 384,
+          "sha256": "47f97e7ef7781bacf82678f8370c49b7fca17a408b98aec6169722a9109825d3"
+        },
+        {
+          "path": "images/chrome/icon-extensions-puzzle-piece.png",
+          "size": 452,
+          "sha256": "f547deb003cf67681b0549a342d08d6f6b43822b7b365bca9e52865c88db5401"
+        },
+        {
+          "path": "images/chrome/icon-extensions-puzzle-piece@2x.png",
+          "size": 587,
+          "sha256": "28b1cdc3bb465e2b1df64573d719beb6dc2a2c8907328d91b16f253932b8a088"
+        },
+        {
+          "path": "images/chrome/icon-extensions-unpinned.png",
+          "size": 330,
+          "sha256": "f4c14bb8333deecdde80a29238914e61ffbfb92721b863625a127af44e9c42e9"
+        },
+        {
+          "path": "images/chrome/icon-extensions-unpinned@2x.png",
+          "size": 436,
+          "sha256": "741e15673aa590f8a5c26a856bb0f9bc7ee5e5224f57bf3b108c60e4b938b67c"
+        },
+        {
+          "path": "images/firefox/ff-puzzle.png",
+          "size": 713,
+          "sha256": "6b776d002db472de4c68bb9e09eac325d16fd874198b4173b8e7822a317e191a"
+        },
+        {
+          "path": "images/firefox/ff-puzzle@2x.png",
+          "size": 1396,
+          "sha256": "e163fc008285527f677f90c86b54f72bab01017e0a2243a7810879cfb07f9df8"
+        },
+        {
+          "path": "images/icon-999.png",
+          "size": 1593,
+          "sha256": "998b9fc1c28fcada901809660a1a5c30afe44d21b0580aa6c184b990d445d2a4"
+        },
+        {
+          "path": "images/icon.png",
+          "size": 1448,
+          "sha256": "b67fb6851a941977858f09a7c1463a937d46d7daa273457fd4b8c8c04adf5679"
+        },
+        {
+          "path": "images/icon128-999.png",
+          "size": 3587,
+          "sha256": "42143a6a8fc65d4ce45a4e44b8c43e6d068152862e9251fe9c205f51d19c3497"
+        },
+        {
+          "path": "images/icon128.png",
+          "size": 3677,
+          "sha256": "27e6836f22d225fc4ac5c9cc77de4c976714761a9fcba045b6a6cbd168aecf15"
+        },
+        {
+          "path": "images/icon16-999.png",
+          "size": 1496,
+          "sha256": "618c5aa19b49847a8813502f1c6701dbdb62754fd2d12d747f5d4266b74747c0"
+        },
+        {
+          "path": "images/icon16.png",
+          "size": 1555,
+          "sha256": "794a474c94ac14c58c71dd147c9164c7389080ae03ec9dd838289d411f3bb649"
+        },
+        {
+          "path": "images/icon48-999.png",
+          "size": 2383,
+          "sha256": "7dc0a47fac641e36dc301a60e920aea1eab4c67a6297528237c67c175b487aa5"
+        },
+        {
+          "path": "images/icon48.png",
+          "size": 2553,
+          "sha256": "99512dcfc861dc73c8a4c7694cc63a8b4b390ad16f6a0944efad912a0c734b2e"
+        },
+        {
+          "path": "images/icons/icon-account.svg",
+          "size": 388,
+          "sha256": "792b3120b3694d0520cd26f9b6cf50993a1ff7e6285ecc3598812b615fefc0d2"
+        },
+        {
+          "path": "images/icons/icon-back-arrow.svg",
+          "size": 196,
+          "sha256": "9049212548decbb7c3b7718dc10506a8496a1d86e92db68630859b5e64f930fd"
+        },
+        {
+          "path": "images/icons/icon-btn-delete.svg",
+          "size": 386,
+          "sha256": "0e4e0ca33942f05c4c31389d1bb7d6c0c60cde39e190c69246cfed615030e45a"
+        },
+        {
+          "path": "images/icons/icon-btn-download.svg",
+          "size": 280,
+          "sha256": "d85d704565967a798f67c2f0840c6a8fdae95593584b0ee532ac3307ed74f209"
+        },
+        {
+          "path": "images/icons/icon-camera-fm.svg",
+          "size": 599,
+          "sha256": "c013e338f0866bc04c4d392df2fe825be078f10112bed6af41a23449af31c2af"
+        },
+        {
+          "path": "images/icons/icon-camera.svg",
+          "size": 464,
+          "sha256": "125687dce2bf372c9d9e12b09abe77aba65a9d499c1380379fa3e87672c89535"
+        },
+        {
+          "path": "images/icons/icon-delete-hover.svg",
+          "size": 261,
+          "sha256": "994dc559e4e65105571fa2b40bbc730771b3f2574c5787c0ddb3147322f0f132"
+        },
+        {
+          "path": "images/icons/icon-delete.svg",
+          "size": 262,
+          "sha256": "1ec5c9646eae8d23839726d3b3fce3847877d91834cbed8f9bbab1bcd39dc8bb"
+        },
+        {
+          "path": "images/icons/icon-download-hover.svg",
+          "size": 212,
+          "sha256": "57d7b863166079ff149df98bf74b20dd016e58c0f7cbdfef9f0f26e642b46809"
+        },
+        {
+          "path": "images/icons/icon-download-pdf-hover.svg",
+          "size": 600,
+          "sha256": "2b337094a8ef244198981702db08ddadd0e3d7bc6362fab39cec985607171888"
+        },
+        {
+          "path": "images/icons/icon-download-pdf.svg",
+          "size": 604,
+          "sha256": "3d0c77d38836fcaab5b2ddf42d8c82e2a97e5e86f2d849339611bd6283aa4581"
+        },
+        {
+          "path": "images/icons/icon-download.svg",
+          "size": 213,
+          "sha256": "28ddc2057c175be52f1fef307b15e5bf74690eab55ff515ae8c5bd9336e30447"
+        },
+        {
+          "path": "images/icons/icon-files-hover.svg",
+          "size": 310,
+          "sha256": "10f93d3fee2efb2794f908f2a5f016f51282f81b1f51b7314504642d55c72a76"
+        },
+        {
+          "path": "images/icons/icon-files.svg",
+          "size": 311,
+          "sha256": "a1b1419cac9e7bd0e4bf5e55345a1b4541f88f009712579b2c5acf498e52bfce"
+        },
+        {
+          "path": "images/icons/icon-issue-hover.svg",
+          "size": 207,
+          "sha256": "7f3932e0d834c216fa626f14fb7c6750961dccbcbbe1063502aa1646b68000e8"
+        },
+        {
+          "path": "images/icons/icon-issue.svg",
+          "size": 208,
+          "sha256": "da7c7c5332a6f065c7db8f3b1fe80f44110769ae8eafdf1953da01d138c6fab6"
+        },
+        {
+          "path": "images/icons/icon-settings-hover.svg",
+          "size": 1470,
+          "sha256": "1d9c9af17aed8fdb544a16bf72b2070e29104fa151667a4e337e32264cc98017"
+        },
+        {
+          "path": "images/icons/icon-settings.svg",
+          "size": 1471,
+          "sha256": "0a8c5670eb4548feaa4906a177b304a7fafb8a14f94ec3ec22fcdcdd7267153f"
+        },
+        {
+          "path": "images/loader.gif",
+          "size": 1928,
+          "sha256": "900a900a821c7677d061ad4189d4a6a6416042e0c9bfda88d452fe0f2c5b943a"
+        },
+        {
+          "path": "images/promo-440-280.png",
+          "size": 46608,
+          "sha256": "4d3db3db9c2ea1f6576a73a7385b14b8e65d98ee4c2773673e4902aa32fea07e"
+        },
+        {
+          "path": "js/background/index.js",
+          "size": 1484,
+          "sha256": "3cb6741d09eaf78df04970aef85f21aab83a21bf3111a0b73fd5c1db662f2f5a"
+        },
+        {
+          "path": "js/page/index.js",
+          "size": 45311,
+          "sha256": "5a1558c4f1755405fbc2cb027415c4e9bfe58d2cc30bbd5d61765a6f1401561b"
+        },
+        {
+          "path": "manifest.json",
+          "size": 1109,
+          "sha256": "d93e24abe5fb647ddfbcb3a87b8caad9d781823bfed663b24f55b91a8984d223"
+        },
+        {
+          "path": "options.html",
+          "size": 2458,
+          "sha256": "5255f3ad3cb69a4430218098426cdc0a0f88bd6e3ae503a96ccffdf8bcdb225d"
+        },
+        {
+          "path": "p/_api.html",
+          "size": 268,
+          "sha256": "7847ba7fc92e73169d5bff3c075f5cb3a96941c5d5a9b25193d46c5712ad659a"
+        },
+        {
+          "path": "p/assets/_api-B23ypFOX.js",
+          "size": 79752,
+          "sha256": "3fc23dfb3a65faad31469d4c5b5133908ee324be1abe7d952bcb1335dfe13c6c"
+        },
+        {
+          "path": "p/assets/iframe-check-DN9DPFmY.js",
+          "size": 856,
+          "sha256": "a0e5bccf8fb6674e3dc970de35cc2b0af5e4f923a11d99e605261e3192640185"
+        },
+        {
+          "path": "p/assets/index-BsCFNUMw.js",
+          "size": 790,
+          "sha256": "88077c0fdfd509e6436594a72aa961b79b689c336b886c5430f5270fb8782ead"
+        },
+        {
+          "path": "p/index.html",
+          "size": 838,
+          "sha256": "298a8093951abe2bc58bc21ebc846d522438ceb2d85182dca813f9bdcc0f64c1"
+        },
+        {
+          "path": "popup.html",
+          "size": 1051,
+          "sha256": "045af2b4d922b73f4320f028f3cb1c4ab832188ac238dba3ba3ab268750eb741"
+        },
+        {
+          "path": "welcome.html",
+          "size": 729,
+          "sha256": "a38b684c882669e68907d3d8bb77c323fb8addb4a3b0d437daba15ce1bdbf3c4"
+        }
+      ],
+      "manifest": "{\n\"update_url\": \"https://clients2.google.com/service/update2/crx\",\n\n  \"name\": \"GoFullPage - Full Page Screen Capture\",\n  \"version\": \"8.13\",\n  \"manifest_version\": 3,\n  \"default_locale\": \"en\",\n  \"description\": \"__MSG_appDesc__\",\n  \"action\": {\n    \"default_icon\": \"images/icon-999.png\",\n    \"default_popup\": \"popup.html\"\n  },\n  \"options_page\": \"options.html\",\n  \"commands\": {\n    \"_execute_action\": {\n      \"suggested_key\": {\n        \"default\": \"Alt+Shift+P\"\n      }\n    }\n  },\n  \"background\": {\n    \"service_worker\": \"js/background/index.js\"\n  },\n  \"minimum_chrome_version\": \"102\",\n  \"permissions\": [\n    \"activeTab\",\n    \"scripting\",\n    \"storage\",\n    \"unlimitedStorage\"\n  ],\n  \"optional_permissions\": [\n    \"downloads\",\n    \"tabs\",\n    \"webNavigation\"\n  ],\n  \"optional_host_permissions\": [\n    \"<all_urls>\",\n    \"file://*/*\"\n  ],\n  \"web_accessible_resources\": [\n    {\n      \"resources\": [\n        \"p/*\"\n      ],\n      \"matches\": [\n        \"*://*.gofullpage.com/*\"\n      ]\n    }\n  ],\n  \"icons\": {\n    \"16\": \"images/icon16-999.png\",\n    \"48\": \"images/icon48-999.png\",\n    \"128\": \"images/icon128-999.png\"\n  }\n}\n",
+      "review": null,
+      "addresses": [],
+      "coverage": {
+        "scripts": 26,
+        "parsed": 26,
+        "textOnly": [],
+        "addressLists": [],
+        "skipped": [],
+        "libraryDataFrom": "2026-12-22"
+      }
+    }
+  ]
+}

@@ -1,0 +1,782 @@
+{
+  "$schema": "https://fossick.middler.io/schema/results-1.json",
+  "schema": "fossick.results/1",
+  "tool": "Fossick 0.2.0",
+  "exported": "2026-12-23T04:24:18.341Z",
+  "count": 1,
+  "results": [
+    {
+      "schema": "fossick.report/1",
+      "tool": "Fossick 0.2.0",
+      "analysedAt": "2026-12-23T04:24:17.976Z",
+      "identity": {
+        "id": "iiipkionnkhdcficbbpionjlfmnjgnlg",
+        "name": "TrendAI Vision One Toolbar for Enterprise",
+        "version": "0.0.0.27",
+        "description": "Enhance web browser security with TrendAI Vision One security software.",
+        "author": "",
+        "homepage": null,
+        "manifestVersion": 3,
+        "browser": "chromium",
+        "icon": "data:image/png;base64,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"
+      },
+      "level": "high",
+      "access": {
+        "score": 71,
+        "level": "high",
+        "raw": 123,
+        "parts": [
+          {
+            "category": "sites",
+            "severity": "critical",
+            "points": 45,
+            "share": 26
+          },
+          {
+            "category": "permissions",
+            "severity": "high",
+            "points": 46,
+            "share": 27
+          },
+          {
+            "category": "combinations",
+            "severity": "high",
+            "points": 20,
+            "share": 11
+          },
+          {
+            "category": "content-scripts",
+            "severity": "medium",
+            "points": 10,
+            "share": 6
+          },
+          {
+            "category": "surface",
+            "severity": "low",
+            "points": 2,
+            "share": 1
+          }
+        ]
+      },
+      "code": {
+        "score": 11,
+        "level": "low",
+        "raw": 12,
+        "parts": [
+          {
+            "category": "behaviour",
+            "severity": "medium",
+            "points": 10,
+            "share": 9
+          },
+          {
+            "category": "network",
+            "severity": "low",
+            "points": 2,
+            "share": 2
+          }
+        ]
+      },
+      "decision": null,
+      "signature": {
+        "status": "store",
+        "signedBy": "Chrome Web Store",
+        "summary": "Signatures verified. Published through Chrome Web Store and unchanged since."
+      },
+      "source": {
+        "name": "iiipkionnkhdcficbbpionjlfmnjgnlg.crx",
+        "kind": "crx",
+        "size": 57802,
+        "sha256": "1ab996e9ec30a293cea2427bb9f90e7dba1dd6ec8dc6a0d0bc5855bc9491ad8b"
+      },
+      "listing": {
+        "store": "chrome",
+        "url": "https://chromewebstore.google.com/detail/iiipkionnkhdcficbbpionjlfmnjgnlg",
+        "name": "TrendAI Vision One Toolbar for Enterprise",
+        "publisher": null,
+        "users": "7,000,000",
+        "rating": "1.3",
+        "updated": null
+      },
+      "capabilities": [
+        "Read and change the pages you visit, on every site",
+        "Exchange messages with a program installed on the computer, outside the browser sandbox",
+        "Start, watch and change downloads",
+        "Request OAuth tokens for the signed-in account",
+        "Read the signed-in account's email address"
+      ],
+      "findings": [
+        {
+          "id": "sites-all",
+          "axis": "access",
+          "category": "sites",
+          "severity": "critical",
+          "points": 45,
+          "title": "Can reach every site you visit",
+          "detail": "This is standing access. The extension can read and change pages, and send requests with your sign-in cookies, on any matching site without asking again. A hijacked update would inherit it.",
+          "api": null,
+          "attack": null,
+          "count": 2,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 15,
+              "column": 10,
+              "offset": 362,
+              "length": 10,
+              "excerpt": "\"http://*/*\""
+            },
+            {
+              "path": "manifest.json",
+              "line": 14,
+              "column": 10,
+              "offset": 339,
+              "length": 11,
+              "excerpt": "\"https://*/*\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:nativeMessaging",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "high",
+          "points": 20,
+          "title": "Can exchange messages with a program installed on the computer",
+          "detail": "Exchange messages with a program installed on the computer, outside the browser sandbox.",
+          "api": "nativeMessaging",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 41,
+              "column": 5,
+              "offset": 804,
+              "length": 17,
+              "excerpt": "\"nativeMessaging\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "combo-native",
+          "axis": "access",
+          "category": "combinations",
+          "severity": "high",
+          "points": 20,
+          "title": "Links web pages to a program on the computer",
+          "detail": "Reaching every site and a local program gives web content a path out of the browser sandbox. Review the native program as well.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 41,
+              "column": 5,
+              "offset": 804,
+              "length": 17,
+              "excerpt": "\"nativeMessaging\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:downloads",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can start, watch and change downloads",
+          "detail": "Start, watch and change downloads.",
+          "api": "downloads",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 44,
+              "column": 5,
+              "offset": 856,
+              "length": 11,
+              "excerpt": "\"downloads\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:identity",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can request OAuth tokens for the signed-in account",
+          "detail": "Request OAuth tokens for the signed-in account.",
+          "api": "identity",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 46,
+              "column": 5,
+              "offset": 890,
+              "length": 10,
+              "excerpt": "\"identity\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:identity.email",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can read the signed-in account's email address",
+          "detail": "Read the signed-in account's email address.",
+          "api": "identity.email",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 47,
+              "column": 5,
+              "offset": 906,
+              "length": 16,
+              "excerpt": "\"identity.email\""
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "content-all",
+          "axis": "access",
+          "category": "content-scripts",
+          "severity": "medium",
+          "points": 8,
+          "title": "Runs its own code on every page",
+          "detail": "Content scripts load automatically on each matching page and can read what is shown and typed there.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 10,
+              "column": 3,
+              "offset": 258,
+              "length": 17,
+              "excerpt": "\"content_scripts\": ["
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "native-message",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "medium",
+          "points": 8,
+          "title": "Talks to a program on the computer",
+          "detail": "Find out which program this is and review it as well. Fossick can only see the extension's side.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "utils.js",
+              "line": 13,
+              "column": 32,
+              "offset": 432,
+              "length": 38,
+              "excerpt": "const nativePort = chrome.runtime.connectNative(hostName);"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:activeTab",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "low",
+          "points": 2,
+          "title": "Can reach the current tab when you click the extension",
+          "detail": "Reach the current tab when you click the extension.",
+          "api": "activeTab",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 45,
+              "column": 5,
+              "offset": 873,
+              "length": 11,
+              "excerpt": "\"activeTab\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "content-early",
+          "axis": "access",
+          "category": "content-scripts",
+          "severity": "low",
+          "points": 2,
+          "title": "Runs before the page loads, in every frame",
+          "detail": "The scripts start first and also run inside embedded frames, such as payment and sign-in forms.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 20,
+              "column": 17,
+              "offset": 439,
+              "length": 16,
+              "excerpt": "\"run_at\": \"document_start\""
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "exposed-files",
+          "axis": "access",
+          "category": "surface",
+          "severity": "low",
+          "points": 2,
+          "title": "Any website can load some of its files",
+          "detail": "Pages can open *. That reveals the extension is installed, and framing an exposed page can trick users into clicking in it.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 56,
+              "column": 3,
+              "offset": 1093,
+              "length": 26,
+              "excerpt": "\"web_accessible_resources\": ["
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "html-sink",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Writes HTML built at run time",
+          "detail": "If page or server content reaches innerHTML unfiltered, it can lead to script injection. Common in ordinary code, so treat this as a pointer for manual review.",
+          "api": null,
+          "attack": null,
+          "count": 3,
+          "evidence": [
+            {
+              "path": "block.html",
+              "line": 72,
+              "column": 5,
+              "offset": 1899,
+              "length": 74,
+              "excerpt": "document.getElementById(\"urlf_wtp_rating\").innerHTML=v_wtp_rating_first[0];"
+            },
+            {
+              "path": "wtp.js",
+              "line": 63,
+              "column": 7,
+              "offset": 2162,
+              "length": 34,
+              "excerpt": "htmlObj.innerHTML = message.databc;"
+            },
+            {
+              "path": "wtp_end.js",
+              "line": 6,
+              "column": 5,
+              "offset": 197,
+              "length": 29,
+              "excerpt": "htmlObj.innerHTML = codePrama;"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "network-insecure",
+          "axis": "code",
+          "category": "network",
+          "severity": "low",
+          "points": 2,
+          "title": "Has unencrypted web addresses",
+          "detail": "Anything loaded over http:// can be read or changed in transit. Some may be plain links. Found: reclassify.wrs.trendmicro.com.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "block.html",
+              "line": 232,
+              "column": 1,
+              "offset": 20044,
+              "length": null,
+              "excerpt": "http://reclassify.wrs.trendmicro.com/WRSUserSubmit.cgi"
+            }
+          ],
+          "links": []
+        }
+      ],
+      "permissions": [
+        {
+          "name": "nativeMessaging",
+          "severity": "high",
+          "summary": "Exchange messages with a program installed on the computer, outside the browser sandbox.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "downloads",
+          "severity": "medium",
+          "summary": "Start, watch and change downloads.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "identity",
+          "severity": "medium",
+          "summary": "Request OAuth tokens for the signed-in account.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "identity.email",
+          "severity": "medium",
+          "summary": "Read the signed-in account's email address.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "activeTab",
+          "severity": "low",
+          "summary": "Reach the current tab when you click the extension.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        },
+        {
+          "name": "alarms",
+          "severity": "info",
+          "summary": "Run code on a timer.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "storage",
+          "severity": "info",
+          "summary": "Save its own settings.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        }
+      ],
+      "hosts": [
+        {
+          "pattern": "http://*/*",
+          "scope": "all",
+          "host": "every site",
+          "sensitive": null,
+          "from": "host permission"
+        },
+        {
+          "pattern": "https://*/*",
+          "scope": "all",
+          "host": "every site",
+          "sensitive": null,
+          "from": "host permission"
+        },
+        {
+          "pattern": "https://*/*",
+          "scope": "all",
+          "host": "every site",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "http://*/*",
+          "scope": "all",
+          "host": "every site",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "*://*/*",
+          "scope": "all",
+          "host": "every site",
+          "sensitive": null,
+          "from": "content script"
+        }
+      ],
+      "contentScripts": [
+        {
+          "matches": [
+            "https://*/*",
+            "http://*/*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "wtp.js"
+          ],
+          "css": [],
+          "runAt": "document_start",
+          "allFrames": true,
+          "world": "ISOLATED",
+          "scope": "all"
+        },
+        {
+          "matches": [
+            "*://*/*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "ddr.js"
+          ],
+          "css": [],
+          "runAt": "document_idle",
+          "allFrames": false,
+          "world": "ISOLATED",
+          "scope": "all"
+        }
+      ],
+      "csp": [
+        {
+          "scope": "extension pages",
+          "declared": true,
+          "raw": "script-src 'self'; object-src 'self'",
+          "directives": [
+            {
+              "name": "script-src",
+              "values": [
+                "'self'"
+              ]
+            },
+            {
+              "name": "object-src",
+              "values": [
+                "'self'"
+              ]
+            }
+          ]
+        }
+      ],
+      "endpoints": [
+        {
+          "host": "reclassify.wrs.trendmicro.com",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "insecure"
+          ],
+          "urls": [
+            "http://reclassify.wrs.trendmicro.com/WRSUserSubmit.cgi"
+          ],
+          "files": [
+            "block.html"
+          ]
+        },
+        {
+          "host": "www.w3.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "http://www.w3.org/1999/xhtml"
+          ],
+          "files": [
+            "block.html",
+            "block_page.html"
+          ]
+        }
+      ],
+      "libraries": [],
+      "files": [
+        {
+          "path": "_locales/cs/messages.json",
+          "size": 228,
+          "sha256": "66000c9cdeae6fa0333ea96f5105032d717fe0bdce10046c816a1f23c57e3305"
+        },
+        {
+          "path": "_locales/de/messages.json",
+          "size": 222,
+          "sha256": "1f5daa19de4616c4b534ee0c50163b43c98b504db04d1e851d23b6e3be8f111c"
+        },
+        {
+          "path": "_locales/el/messages.json",
+          "size": 358,
+          "sha256": "f03defa0247cbe4c75189b563c9745773fb64aecc8d992604d71e2e6b48ee362"
+        },
+        {
+          "path": "_locales/en/messages.json",
+          "size": 224,
+          "sha256": "9f94699d85e5f9db99460ef167629321ddcda75c1f18c5a9eed66f71aa6bb089"
+        },
+        {
+          "path": "_locales/es/messages.json",
+          "size": 224,
+          "sha256": "27b7c394b47fb7be53e49b29147588245dfc6f1a5a9856b236e77e4eda425322"
+        },
+        {
+          "path": "_locales/fr/messages.json",
+          "size": 225,
+          "sha256": "1522977325ce473298813f6407ad952b79323476710023c0f6ccf22db90b7a66"
+        },
+        {
+          "path": "_locales/hu/messages.json",
+          "size": 247,
+          "sha256": "a5244e16d1d390152fe7984e8070794dabad4e6011874bae85d739d80050eb9d"
+        },
+        {
+          "path": "_locales/it/messages.json",
+          "size": 223,
+          "sha256": "f2f0ea196ca5db18a656a45c28fedd76e07f4e7c29dc0e3c72ad27b8262926a4"
+        },
+        {
+          "path": "_locales/ja/messages.json",
+          "size": 277,
+          "sha256": "c281d7ccc504bbfe99248af3ffcfcb16435111fb812d82aeebffd4a583de3b4d"
+        },
+        {
+          "path": "_locales/ko/messages.json",
+          "size": 248,
+          "sha256": "e41422d854ba0f583e1f08158b7148ea8a23412e43f72936a4fa26adc6772108"
+        },
+        {
+          "path": "_locales/pl/messages.json",
+          "size": 225,
+          "sha256": "2c3cd8578030954bff4d12defbe46cd1580788e597a931cedb62ca4211e05c42"
+        },
+        {
+          "path": "_locales/ro/messages.json",
+          "size": 254,
+          "sha256": "5b6a91c304eb301f3901f14250712957d0dae21f9ecf4b90fafd8e27b4160ee7"
+        },
+        {
+          "path": "_locales/ru/messages.json",
+          "size": 346,
+          "sha256": "cadab51fe93a2d3b97b5309034974234fb8f2572c2de7557ef5424646753aaa4"
+        },
+        {
+          "path": "_locales/sq/messages.json",
+          "size": 246,
+          "sha256": "a97e862b22a6b19b8911b111e6b17cb799b7c185e1aa94ec00289efe5d28cdcd"
+        },
+        {
+          "path": "_locales/zh_TW/messages.json",
+          "size": 225,
+          "sha256": "450689de45dfb74586be7d8cbff9d1061b3158a6a441e479c9cab8cf072b2526"
+        },
+        {
+          "path": "_metadata/verified_contents.json",
+          "size": 4759,
+          "sha256": "8ddd027f46edea566cdd76b8e23bb0f11b2c92e2ba5a388f901091edeb92f545"
+        },
+        {
+          "path": "assets/icons/icon-128.png",
+          "size": 16234,
+          "sha256": "11b271b8832ae7a3cdb7c47cb665f9879034bbd7e7e35f1ab378cdaf62a5a6ea"
+        },
+        {
+          "path": "assets/icons/icon-16.png",
+          "size": 724,
+          "sha256": "f3d3c526c74d53382e7630206b64ae9470ab4a5353ea8897ac71804948513843"
+        },
+        {
+          "path": "assets/icons/icon-48.png",
+          "size": 3363,
+          "sha256": "57d33e1a354524fcb7fb280cd4fdadf9f9243c44fb98a8c756b9aabc984bb2d5"
+        },
+        {
+          "path": "background.js",
+          "size": 4743,
+          "sha256": "e62ba1660f64a4aeaf5e7d09d6f0d9f49b22061f2850f38ed1993fca443d24ad"
+        },
+        {
+          "path": "block_page.html",
+          "size": 1267,
+          "sha256": "9ab4ac5f5efab4d3d65156f5fcc9cfc68a6ee472d7fdfdb405cb9dd36c836982"
+        },
+        {
+          "path": "block.html",
+          "size": 20512,
+          "sha256": "ff546b1d22f03304399eb81142c050b9fd4136e164eacb5027e5961db17c3894"
+        },
+        {
+          "path": "content.js",
+          "size": 1470,
+          "sha256": "28ce3203e7e38869a7af0299afc830145f6c933777f20e9fbbfbaf0d1dd59252"
+        },
+        {
+          "path": "ddr_bg.js",
+          "size": 5090,
+          "sha256": "f911791514335181fbe77f92a28e025fedc30d2f40f549dea1b3fd3f6b41f496"
+        },
+        {
+          "path": "ddr.js",
+          "size": 9109,
+          "sha256": "6269698ce3874f66ea0101ff71a7b8b822cb01ddb769d1fa6bafa5be1b945f25"
+        },
+        {
+          "path": "inject.js",
+          "size": 16340,
+          "sha256": "c6191b94625465ddf924a45b882f52bf88b2b3ea4b26e06a9678f42f718c5909"
+        },
+        {
+          "path": "manifest.json",
+          "size": 1254,
+          "sha256": "9694990307707287f3de722b1f369e3e47e794c6a6dbd05f79ced4711dbd0156"
+        },
+        {
+          "path": "utils.js",
+          "size": 4843,
+          "sha256": "14c9c8847ba3ef2a1f3e9566ad5da60e6cfdab9a2542818ec849c6f509e456df"
+        },
+        {
+          "path": "wtp_bg.js",
+          "size": 1494,
+          "sha256": "3a7b3dc909434189ce927f3a7d9cab219216af35a699bf9ce8f37e1e6041a3ba"
+        },
+        {
+          "path": "wtp_end.js",
+          "size": 233,
+          "sha256": "93fcc7f89a5de19b89170521ef868437750708813f4409e0d4163b79d4f7cb41"
+        },
+        {
+          "path": "wtp.js",
+          "size": 2597,
+          "sha256": "c1c9d7e76bafc8f5b55d4b8772c36cb38e510cb7c021037db4ec9a6d30286e39"
+        }
+      ],
+      "manifest": "{\n\"update_url\": \"https://clients2.google.com/service/update2/crx\",\n\n  \"name\": \"__MSG_toolbar_name__\",\n  \"description\": \"__MSG_toolbar_description__\",\n  \"default_locale\": \"en\",\n  \"version\": \"0.0.0.27\",\n  \"version_name\": \"0.0.0.27\",\n  \"manifest_version\": 3,\n  \"content_scripts\": [\n    {\n      \"all_frames\": true,\n      \"matches\": [\n        \"https://*/*\",\n        \"http://*/*\"\n      ],\n      \"js\": [\n        \"wtp.js\"\n      ],\n      \"run_at\": \"document_start\"\n    },\n    {\n      \"matches\": [\n        \"*://*/*\"\n      ],\n      \"js\": [\n        \"ddr.js\"\n      ]\n    }\n  ],\n  \"background\": {\n    \"service_worker\": \"background.js\",\n    \"type\": \"module\"\n  },\n  \"icons\": {\n    \"128\": \"assets/icons/icon-128.png\",\n    \"16\": \"assets/icons/icon-16.png\",\n    \"48\": \"assets/icons/icon-48.png\"\n  },\n  \"permissions\": [\n    \"nativeMessaging\",\n    \"alarms\",\n    \"storage\",\n    \"downloads\",\n    \"activeTab\",\n    \"identity\",\n    \"identity.email\"\n  ],\n  \"host_permissions\": [\n    \"http://*/*\",\n    \"https://*/*\"\n  ],\n  \"content_security_policy\": {\n    \"extension_pages\": \"script-src 'self'; object-src 'self'\"\n  },\n  \"web_accessible_resources\": [\n    {\n      \"resources\": [\n        \"*\"\n      ],\n      \"matches\": [\n        \"https://*/*\",\n        \"http://*/*\"\n      ]\n    }\n  ]\n}\n",
+      "review": null,
+      "addresses": [],
+      "coverage": {
+        "scripts": 9,
+        "parsed": 9,
+        "textOnly": [],
+        "addressLists": [],
+        "skipped": [],
+        "libraryDataFrom": "2026-12-22"
+      }
+    }
+  ]
+}

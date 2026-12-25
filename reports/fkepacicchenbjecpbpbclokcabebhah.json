@@ -1,0 +1,501 @@
+{
+  "$schema": "https://fossick.middler.io/schema/results-1.json",
+  "schema": "fossick.results/1",
+  "tool": "Fossick 0.2.0",
+  "exported": "2026-12-23T04:24:10.639Z",
+  "count": 1,
+  "results": [
+    {
+      "schema": "fossick.report/1",
+      "tool": "Fossick 0.2.0",
+      "analysedAt": "2026-12-23T04:24:10.424Z",
+      "identity": {
+        "id": "fkepacicchenbjecpbpbclokcabebhah",
+        "name": "iCloud Bookmarks",
+        "version": "2.3.40",
+        "description": "Keep your Chrome bookmarks on Windows up to date with the Safari bookmarks on your iPhone, iPad, and Mac.",
+        "author": "",
+        "homepage": null,
+        "manifestVersion": 3,
+        "browser": "chromium",
+        "icon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAACACAYAAADDPmHLAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAAyRpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuNS1jMDIxIDc5LjE1NTc3MiwgMjAxNC8wMS8xMy0xOTo0NDowMCAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wTU09Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9tbS8iIHhtbG5zOnN0UmVmPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvc1R5cGUvUmVzb3VyY2VSZWYjIiB4bWxuczp4bXA9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC8iIHhtcE1NOkRvY3VtZW50SUQ9InhtcC5kaWQ6MjVGMDdFMkUwRjc3MTFFNEJEMUVFMUY0OTUyOTQ1NEMiIHhtcE1NOkluc3RhbmNlSUQ9InhtcC5paWQ6MjVGMDdFMkQwRjc3MTFFNEJEMUVFMUY0OTUyOTQ1NEMiIHhtcDpDcmVhdG9yVG9vbD0iQWRvYmUgUGhvdG9zaG9wIENTNiAoTWFjaW50b3NoKSI+IDx4bXBNTTpEZXJpdmVkRnJvbSBzdFJlZjppbnN0YW5jZUlEPSJ4bXAuaWlkOjQzNzA3REFCQ0ZCRTExRTI4QTIxOTNFMzYzRDEyQjA1IiBzdFJlZjpkb2N1bWVudElEPSJ4bXAuZGlkOjQzNzA3REFDQ0ZCRTExRTI4QTIxOTNFMzYzRDEyQjA1Ii8+IDwvcmRmOkRlc2NyaXB0aW9uPiA8L3JkZjpSREY+IDwveDp4bXBtZXRhPiA8P3hwYWNrZXQgZW5kPSJyIj8+EecdaAAAGShJREFUeNrsXXuMXNV5/74zj12vH7sLtjc2TkwSAsYkLRhLVS0RTFSKkHGTIgEJaiNBhB2aSriVaNU6ditcq2r5o1CpNJhn0gQItCbBPOtW2EWYBAyYQtcPwsM2fqyfu2t7HzNz7+n57j3n3nPOnDue3Z31zszeT7o7szN3ZmfO7/e9v3MXOeeQyuQVli5BSoBUUgKkMlklaz+wePHi8fg7GXG0iiMvjpz8u/QYyltmndvM4mn3ffk7l7clcRTFURDHkHVuTWT79u2VCVAjIWCnyqNt6dKl591www0Xz507d357e/v81tbWrlwuN5MxNi2TybSL2zZEbAlMEmMzmpgEnu/7/XRHBN/D4v6A53l94vZ0sVg8NjQ01NPf37/v4MGDezdt2rR7y5YtJ8SpA+I4I4+aR+xoZwFjtACk4Z0dHR3ta9asWbxw4cKlAvCr8/n8xamxHbkUCoU9fX19W7u7u7esW7due29vb594+KS0EDWxALUiAJn1Wddff/0Fd9555y1dXV3fEZo9N4WwhqbD8w729PQ8+cADDzz98ssvfyYeOjYaItSaAGTqZy5ZsmTe6tWrvzd79uzvCVPemsI1fiLwGjpy5Mgj69evf2Tbtm2KCHwiCEA+e86GDRuuu/zyy9cJ3z0rhefciYgbju7YsWPNihUrXhG/HhLH8GgIMNo0cLrw71/ZvHnzPyxatOhHKfgTkL+LNae1JwwIC8LkXNUBOm688cavPvTQQz/r7Oy8OYViYoUwICwIE8JmvAnQcdttt/323Xff/WRLS8tvpctfH0JYECaEzUhJMBICTL/pppsWCp/zY5HDz0+Xvb6EMCFsCKORuINqCdAi/Mz8VatW/WsKfn2TQGD0I8JKBuk1IQClenPuv//+NanZbwh38DXCijCT2I2ZADMp1UsDvsYKDAVmvy/unj9WAuSpyEN5frqsjSUCs78T2H0ewvL8qAkwc/Xq1beneX5j1gkIO8JwtATIL1u2bB6Vd9PlbEwh7AjDSlagEgE6V65ceTMiTkmXsjGFsCMMCcuREgCppdvV1XVruoyNLdSZJSyTMoIkAkxdu3bt4kwmMyddwsYWassTlhAO51RPgAULFlydLl9ziMDy6yMlQJswG9ekS9ccIrD8BmFaLQGyNMOXz+cvSpeuOURg+RXCFBwzoC4CtNAAJ1RRRkylcWT58uWXgKM/4CJA/oILLrgwXbLmEprIdtUDXATIzZgx4wvpkjWXSExzVcUAU6ZMSdO/JpPW1tbPVRsDZLLZ7PnpkjWX0EYccGy4ce0MYplMZvpkXKT+YQ4HTvlwqgBwusCBBqanCa85JYswZzqDWW2NGxcLTKe5FN5JANqy1exg0zD8zuM+vHmoBG8f9mC3uN875IdP+NpJlAz54S9tWQZf6mSweC4dWVg0NwPZBtleKzCdXi0BULKlKeXoIIfnPirCS5+UYL/Qdu5zDWS1AkQClAzgERkGhFX4oKcEHxwGePydAnS2Ilz75Rx8a2EOLjqf1TsBplZtASDcydtU0jPA4Sc7C/DiJ0UYLgl8JbYocOaejjyAsdGGa09Zm2hOCjI9/X4BnhHHVRdm4bYr83BZV33ua5VdXayGAE0lRaHZT+0pwE8F+IMe7aixXAFX4Cq05Rohj8FXrqDssfju/wiL8po4/uDSHPxgSQt0tDZGvOCyW9gsMcCnwsT/yZZBeFyAP+yb2owKZIU+MYFjjKh+oHyQQ/kuPDTJ9MvuItzyszPw+t5SvVmANpcFcBIAmmB//qsHSrDqtQHYe8oTXwiDL4WayoYKj9pXxhhF1FiCyYAbZNGeI9fw55sG4YE3hoHXDwFy1RKg4WXjx0X4p/eGoOiFCHIIQeUuq4xcu+Vl5r1M6xOsADrcwuNvF2Dtf9LnaCwX0NDy1G+Evxc+HwPgdSXGcvqjMvuKBC6Vh+S2GLcsiuO8V/YU4a9fHgyDzpQA4yubPyvBs5+WQhwVnlL7UYDN6QEWsyLCW/cNKFODyDIkOEnuJoJLtorg8G//awh4SoDxk/dPePCTPcNxqiaBRobk/8TiSzsgNJ5BeNBJAdbIgnMQJSsiZjDtQI0QWnxwFvCVvLy7CI9vL6QEGA85WeDw4K5CgBsjIJnEJ/oB8rkQNK7IobRdnYAyWOSWdUAZGDKNCDohEKqannjw18Pw7sH6Cgjqtg4w4HE4MOjD8WEuUjgO4lfIifXvFD9mixx7dkvM3R9/WICBUmjiA433wghAJwHKPB8xTu14+MOsAwRA86ASiKgrN2oZguYLuFYkwsrWgOKAv9k8BE/d2gZtOUwJYIvAEP6vvwTdfR4cHPKjRQMNH3qUjulZhMumZ6BFAL6z1w+1nquIX1qBqNqn4oDYGtB5dL4CL8wQWFwZUkUflOEj54YL4MAt8mB5ZuEgwuFTPjz6VgH+dElLSgBd9pz2YOuRIpzyeLTW3HKzei2nv8jhtWMl+OlehHl5hAtblbdW8X8c6IX+XQX8GBJC3nJQpj9kCyc/4UsfoLOPGBUB6kcYR3UktKqGdjVRkyd2FOBbl+VgXvvEe2BWD1r/0uECvHCoAKc9blhYhPLcnfP42HUaYUCw4sNBgLdOIQxxPWbDKLALg7swBkDGI2IEYEc+HKNUEZn8o0z381w7tGBRWpHwT3Ark4yeML+z+MyP1klAOKEEKIiFePbgMOw65RkZlQ68uh+ArkVcBFJ3P0A+A9Ai7Bh5jA/OoIgXwggfDdDABE3FCiAJwrSgX3MTmgnRDqs2oL0meq32kEEEqz5wfIBPXgLQV990aBgOCBWOSjQ8Bhylvw+A9zWrykLFPCoyPhEfAvVc6GiRQHw8HF5wF+XJKFMCPbsLAFd/TAKNOsDKGiCPsj49UwjNiRX5I5YBXab82i9UHXxpV3HyEuBXx4uwf9CXuIeawBGNplzkQmUez+S6Z8SdfQMSfAZBINhKRyb094eLCD5DDZNYQ6OuAMOy3B9RS/kZxmzTfXq0amiaeOMwLYVejdRZ8OLuSUqAYyJvf6u35CisxT91k08YZIIDg4M+9DGh6S2B+cdA+/MsTBNzjFJGEQ/4aFT7kHJ41EihIYMacGi7D2l1VEEJmeUGdHtfpu5YXjLQTMpvjvuwv9effFnAG0L7yayrdVMW3jfyax4uOldmGCO29pfCc0j7A0vOtBdLKzIgTGw+h+U4EJiCHFwGbcFPtAJOXyMl48aYQPic2f3hRk3A8uscy/LBIHaUj/9qnwef72CTxwL0ifTtE5HyKefqW2un6iksAJwH5p6OLIaFOLIAvYXQ9IfmPwwE88JE0JETz+dYaDFKHE0lZUqdJWlQsxIsrvKG5l+Rh5lBYFLmgFaZ2PD75ZmAeuX/HvYmlwXYHYCPMqXjsiijMVKaaaZ175i2iPRcwSd/z2UXLqzyUXmXrIoa5fPFiZRi5pUVoVtfVQcxJJqKPYOiEQ9v5RtwrQDEy1I7u8oTvgY1ref6EIke2VoGYt/JSeYC9gvb7ItFpQHLIYEQgVnyo5Kb1HrxwcQP8usU2E0RKq0rXgBsRloLVReQkNBb+X6Y2kXZgwTc8NVYDl/sBrRuIEPTBdAvgctBM6fhZqCIXKsYOqIddXd/H588BDghQH/nSCmYuw8DcS6trardK8uAUPR9kSoxGBD+Hgs+tAofMF349KlZOtMP0z4u63d+CDxpMN2SUaXZP4/JVWYoywE8Ts8UQWyJ0k2MnkeI6/xcIZc4I2A+H3wzzh25YPjYmUKoDG15bF4C9AuVff1YCT4U5r9/OPTlIfgYlWoDk6+qdGrhopwdYMgTFkMg2ys0f7gY+nxVEfTpvkA+AF+uvYcSQI7R9C8od6Ew0sq4oa5iNENglvdji4AKZARNu+0uEJoTxFRyDkyTLHPz2D1QfLP10xJc8+VcYO2ajgDv9XlB1F+S4GQzoaYzpnrwfrD4KsePLDWqnr1cQGmGi2IR9/d7MEOs1sw2FrlZmvzz5aYOprICRv9pQwvQ9KFfFXsw5Zp1U6+Thke1iLhUySPtBqOSoc0VBlbIB170o5lTw1fx8DuJM+Cf3yjAj94qwsJZDH7vS1lYKo4Ma3AC0PfefKQIH5/xjBIvkz17JvvxLCrG8Lg0i7oi8ahPr4BoEa5gSGQTR0U8MbstE0T8gdYr0P3YdfsM4zwT42IyVw0g6UaiqSHQAjZXFQ/dZc04SxTvQazzVQyiBlHkRJIWE+hvSS/ZccCDt/d78PBbBfjjK/Jw/YLsuF+kYVx4RjX+XxwqROBHf4yCO5miMQax/2cxKRjqxTQu4wMZyCELNJX26uVz4Tknh/1gSUljMszM1uz6e1nVD+1iEGrZBlrl3bipFJeEtdoDSo0v+UbGEjGOodGZjG/DjCckEWUqAEf7Ofzjq0Pwg38fhAN9fmMRgEz9LwX4PUO+UfdXkhcMYBlZ0QtA4+E/DpTjW8xo4ZpAqSWnQHBKNswE6H0okOIQj33R+VHr2J7YcTRzdIuj0n7Qp8LAUea1iMA9P/ZfqqrI0ABaL03rJMhIf8TVsAORgZpbhzy4/YlBeP1jr3EI8N/C7CeBT0Kl24zU2KxgQEaNcclKX1xrkS5BM4Iq02rNUckX5RGeP+yF5jvqJ6AaCTc7eXp7GFVvAOPegNHFiRpFcbHKLvJw4SpI83XLUna+ZkHslgGlu0GG4mPcaYZwuIXIMDDE4a9+MQgvdZfqPwboFsEZRfpJ3T/60ZqlfniU8AU1esMzYqxufhxPGbOXlAFQMBj4VB+TUzKMI/3IkhiFGSNQlwUfe+aPxyTQgVfBnq+9LcblILTJIiNcpiJdeWQzGJfALStAp1LgTPHB+heHhNVrhaUXZ+vTAtAM3+vHS07QQSuKkdZmpdYyafIB4mAQtQ4bWoVTtW45sYpkPbLivGyGLAkGB0hrwuOZIKNDi3YTzzUeju5zXAfn8awBKivCdAvjqCIraycPconog9adxniPCscoFvUFCdZtGoZPj/v1SYA3T5SC4U2XFtoj9K2ZsNfOpL5kGBrjW3YdXaby8sAw4MvIgJJ6BYpMLHwO0EIewBwGAT0YtNDWpoPLfb4eT3BzjLyMPFg2laSARy0TIpcYKYhqQNLoOjcHkej3IRHrrN04FGY79USAMyLy23nKK9f+BCHwclJTmOytM4yLP9F7yJo6j4ZD4uJPTrWGMQQ+asHL1nFMPJTpFzjauObvZrAWZwRlqmxZl7ixhIkWhhmWQJKAYpgMxoEfj2+51H693E3PfXTEh5//ulhfBPhA+H4vAXGt6GVsqyPfl2Fa/11V/jSfr9dO1Huo6F629415DV/2ApAl5+86rgb4rpIwgnPun0M5KWL8NY1nsalXRGWS9BjUM5j5pprJR63toBaDyy//b68XgvJx3RBgz+kK2u8YjI0277B48fWevL07O2r0WMRQ78W57AUElsLK2ctIEKulOTSabM5tUqBrW5lVQzC0XiOrXghrJQJIqwaapqPmCgDMvSl0Xv8Ah2e3l+qDANTfp6Nq4WhXzY3xL27f2tbA7v5FxMAAfEUGtfGD22M/STt5yka6LBtuEMrl3yEy6+gI9pTWqykzMv1ZZppFO+NhmlVAMM99aUexPghwYDA5IuHWdmnbDRharFsO+3EH6OGtzAw4ahbAvNxP+XBGuflPMvflXMAKr7GKPsy6jSqd4Xmh9mtroV2YirICwxrYiyie/0TEAnuP+RNPgOOWL6psC7DsPO7w9zZJyt0BRgGhz9FtKSqRAMt3grvmOssiewCnmzA9iNR40P2/bvoxSoU52F/WdJnxTAk6jdabH429QjjmqkJ/yU8O/ozvh5Dwfcte5z5UBoBxVqBbBBUHJLzeUW0yijXcRRZe3hCKmoVcq1FivA/RqOZBnNsziOcRgtTPYrberIyifrCvb2COl+w+5E88AYY8Cz1MzgY4d1sKrhV5XI/F99ENsMM9cO5o32HC50wyW3ZNQvsCRjbB0TIMHOx2grqfk8Uv7stxM5WqyvYwd5dSTBLL233H6oAABa34w/Hspj8pNTStAmpmHI0YwNB81+OGW0D39n17UBcTP6p1njX2paeW+qyBZrIZVx2/0A0Eyu9rGs61bnVCTMoTPnjf4NhTwTHHADlWQeUdv5cBol2Zy/bfdvDHHdak3BKg07WMWpxZQ3kAYWwqMpuChvbbwW40DW1ZvrLA1bHMQzWoBYzZArSws/l/hxbyZH8PtvZboLtIEcUGFWKImpEBzNzfGBCWSBoNKHk69Sq4vBQdAjczAJfCWPOrHOKilzK6uSxOvAVoz6Gz+FPJILi03y4aJQWL/Cxaz7W6+rmYt7W7mHa8jhBWPA3iapep47y8aYJakMot7dfDl6k1uMTAmC3AefmgaVn9gnF3BqCshTNF5O5ysgt8zmus9aOxEhyi3j+zIveKH8yRkdiXKdDnTefUYEfRmN/hgils5NqSkBa6YoQkU66Dr3fT4ByCz6GSK3O7LpDuyrimIHf5+vKt5nYo8sVZdUCATuECpjt8Ea+wYjyB/i7wXcFjvHHULBbBBGg+r5A9JpW0y74jJmefelHIDjSv/GJm4glActG0zFkXiZturqKPB4fZhwo+f6LAd9U4bF/vn5UE7lo12rvPmWkCpk9BuPzCOiHA19rD0ewK2d9ZS8JQwQ24CkmudHAipaxzabWxgVcmgqsXgoCJ3+3qBbX5ZxU1IcAM4QJcVqA6MjgArWDS3VXD+pCKncwqXAi6ipdYHgPQ1NOtS/I1+cw1Gwn73c4s5LCKbwnJ9f+zEYMnLHi9iH41s9ESQu83uMpORIarLsnC/FmsvghAGzd/57zcqCJnmxXJzSI0cv16FOWSfJ7szioGkGZZIc4G5BO0ifSu62p3jcGa7gu4oiMDF7Zlxrx4kJDyjcRqTGgswB1ZAK/4vybM722nfdrY+cpv5GHWDKxPApBc/7kcnOeoD/OzmAReqWJYVkGEupckU1/W23BcetjlEui47qtZ+OaVuZp+zpoTgOKAP5yTg848q6omMNqFrXfwAdwNK+d3Rwfg1qDqYpHy/cUNtb+87LhsDqW9ezdfkIc5rawqtCplCw2g7CN3bRV2Mtm3dPfrF2fh729udXYE65IAJHSxg1vm5WFRZwYYjpAB1nMcsFYG5NynhCMM/gxrKtbw9qty8MNvtowL+CTjfoGIq2dmYcH0DGzuKcLBIV5xMc7m/7meGzeDabAGU/SBpUvnMPiza/Mwr3N8rxCQTSAotfdqdsGSrhaEP/pCHvYO+PDGCQ/2DfK4UjYCU0XAe3WY/ycZNXQEhFhB+6myt6CLwc2Ls7BofqbGFokXXcbHSQDf908zxtprvSjz21hw0Bxh92kPPjrN4WjBhz7x0ej/+nn6f3uRmzzJDBLotB+ukDAzV88Kri54EXwn7RK4NBVOVzo9vxVg7nQGV8xjcM0lWZg2Tv9GQBBgoFoCjLtQfLCoPSOORoGxmscaU1xBIFUyhyCVphJhAQZdFsBFAO553ul0yZpLhFs/A9amqUQLQDFAumRNR4BTVRNAWIBT6ZI1l0irXhUBvFKpdDxdsuYSialXDQFKg4ODh9Ilay6RmJaqIUCxv79/X7pkzSUS02I1BCgcOHDg03TJmksOHjy4l7CthgDDzz///J50yZpLNm3atJuwrSoG2LJly4lCofBhumzNIYQlYVptDEAy0Nvb+2q6dM0hEssB13NJBDiza9eurenSNYdILEdGgHvuuWe753lpOtjgIjA8SFiKu6dHQgAuzEZfT0/PE+kSNrYIDJ8kLCFhhKLSSNjJhx9++BnZRUqlAYWwe/DBB58mLJPOqUSAwnPPPbf/yJEjj6VL2ZgisHvkhRde+MyV/1dDAJJj69evf9j3/WPpcjaWCMyOCuweJQwrnXc2AhS2bdv22Y4dO36YLmljicBsjcBufyXtr4YAgRVYsWLFKydPnnw6XdbGEMKKMBN3z9rVrYYAFD0euuuuu9YNDw+/ny5vfQthRFgRZlDF8HS1G0OGu7u79953333fL5VKaaewTqVYLO4jjAgrcNT9x0IAklPPPPNMt0grvkt/KF3uugN/74YNG75LGBFW1b5upFvDeh977LH37r333m+n7qC+zL7A5DuEDWE0kteOZm9g78aNGz+44447bk0Dw/oI+AgLwmSk4I+WAIE7EH7mw2uvvfYv33nnne9TzplCce7z/HffffdOwoCwGInZrwUBQAYZe0W6sXHVqlXX9fT0/AvnPN1QMs5Ca0xrTWsuNP8/CINqAz6XILc22y1evHg070OXrJq5bNmyeStXrrylq6vr25lMZm4KV+2EunoC+KdEEP5zWd6lCl9hpO+zffv2cSGAToTOjo6O9rVr1y6+9NJLl7a3t1+dz+cvTiEcuRQKhT19fX1bd+7cuYVaurKrd3I0wJ8rAkTvK46p6li6dGnn8uXLL5k7d+58QYj5LS0tXblc7nzG2DRhKTrE0SbJw8ZjV3Kd+W4CkTZoFIRWD4ijl3ZiiTTuuIjmewTge2mAk2b4tmzZQmCf0Y4x740+VwSwhXYht0iQc/L3jIxBGJj/pJ01uWL7YF5SUB20aYNm9opSw4fBMcM37gRIZXIJS5cgJUAqKQFSmazy/wIMAAq6O4HoFv9oAAAAAElFTkSuQmCC"
+      },
+      "level": "low",
+      "access": {
+        "score": 24,
+        "level": "low",
+        "raw": 28,
+        "parts": [
+          {
+            "category": "permissions",
+            "severity": "high",
+            "points": 28,
+            "share": 24
+          }
+        ]
+      },
+      "code": {
+        "score": 10,
+        "level": "low",
+        "raw": 10,
+        "parts": [
+          {
+            "category": "behaviour",
+            "severity": "medium",
+            "points": 8,
+            "share": 8
+          },
+          {
+            "category": "network",
+            "severity": "low",
+            "points": 2,
+            "share": 2
+          }
+        ]
+      },
+      "decision": null,
+      "signature": {
+        "status": "store",
+        "signedBy": "Chrome Web Store",
+        "summary": "Signatures verified. Published through Chrome Web Store and unchanged since."
+      },
+      "source": {
+        "name": "fkepacicchenbjecpbpbclokcabebhah.crx",
+        "kind": "crx",
+        "size": 42764,
+        "sha256": "d8aa059c22f896a137a9a0fac2fb00f30ff4cbe4fa6e098f17dd8bd73e8b7458"
+      },
+      "listing": {
+        "store": "chrome",
+        "url": "https://chromewebstore.google.com/detail/fkepacicchenbjecpbpbclokcabebhah",
+        "name": "iCloud Bookmarks",
+        "publisher": null,
+        "users": "7,000,000",
+        "rating": "1.7",
+        "updated": null
+      },
+      "capabilities": [
+        "Exchange messages with a program installed on the computer, outside the browser sandbox",
+        "Read and change bookmarks"
+      ],
+      "findings": [
+        {
+          "id": "permission:nativeMessaging",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "high",
+          "points": 20,
+          "title": "Can exchange messages with a program installed on the computer",
+          "detail": "Exchange messages with a program installed on the computer, outside the browser sandbox.",
+          "api": "nativeMessaging",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 25,
+              "column": 9,
+              "offset": 647,
+              "length": 17,
+              "excerpt": "\"nativeMessaging\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:bookmarks",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can read and change bookmarks",
+          "detail": "Read and change bookmarks.",
+          "api": "bookmarks",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 24,
+              "column": 9,
+              "offset": 626,
+              "length": 11,
+              "excerpt": "\"bookmarks\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "native-message",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "medium",
+          "points": 8,
+          "title": "Talks to a program on the computer",
+          "detail": "Find out which program this is and review it as well. Fossick can only see the extension's side.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "background.js",
+              "line": 1,
+              "column": 3267,
+              "offset": 3266,
+              "length": 51,
+              "excerpt": "…rtedOS})})),checkForValidOS()){try{port=chrome.runtime.connectNative(\"com.apple.bookmarks\"),iCPState=1,port.onMessage.addListener((function(e){if(e.cmd)switch(e.cmd){case CmdiCPSta…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "network-insecure",
+          "axis": "code",
+          "category": "network",
+          "severity": "low",
+          "points": 2,
+          "title": "Has unencrypted web addresses",
+          "detail": "Anything loaded over http:// can be read or changed in transit. Some may be plain links. Found: support.apple.com.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "popup.html",
+              "line": 11,
+              "column": 7,
+              "offset": 304,
+              "length": null,
+              "excerpt": "http://support.apple.com/kb/DL1455"
+            }
+          ],
+          "links": []
+        }
+      ],
+      "permissions": [
+        {
+          "name": "nativeMessaging",
+          "severity": "high",
+          "summary": "Exchange messages with a program installed on the computer, outside the browser sandbox.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "bookmarks",
+          "severity": "medium",
+          "summary": "Read and change bookmarks.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "storage",
+          "severity": "info",
+          "summary": "Save its own settings.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        }
+      ],
+      "hosts": [],
+      "contentScripts": [],
+      "csp": [
+        {
+          "scope": "extension pages",
+          "declared": false,
+          "raw": "script-src 'self'; object-src 'self'",
+          "directives": [
+            {
+              "name": "script-src",
+              "values": [
+                "'self'"
+              ]
+            },
+            {
+              "name": "object-src",
+              "values": [
+                "'self'"
+              ]
+            }
+          ]
+        }
+      ],
+      "endpoints": [
+        {
+          "host": "support.apple.com",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "insecure"
+          ],
+          "urls": [
+            "http://support.apple.com/kb/DL1455"
+          ],
+          "files": [
+            "popup.html"
+          ]
+        }
+      ],
+      "libraries": [],
+      "files": [
+        {
+          "path": "_locales/ar/messages.json",
+          "size": 1364,
+          "sha256": "22171c6f6bc4255f22ced76d933307e49a3c7315b07bfc8fcc2298cb077f896f"
+        },
+        {
+          "path": "_locales/ca/messages.json",
+          "size": 1160,
+          "sha256": "e8a6aefad00eb56b9073f0a7dddeea71123ad4cfd46a09b382b573860d5888d0"
+        },
+        {
+          "path": "_locales/cs/messages.json",
+          "size": 1172,
+          "sha256": "97ddaa03c2ae1c44a63facb2694daef8721f231989af52a50509308548a0bf98"
+        },
+        {
+          "path": "_locales/da/messages.json",
+          "size": 1024,
+          "sha256": "840cee312871e7067b8dd8d791c052bad14b543fee9faf1a56242475f3fd56ca"
+        },
+        {
+          "path": "_locales/de/messages.json",
+          "size": 1125,
+          "sha256": "10ede3a654457f01f5bc7e304633870427e595db5b308c868c0a7af4f9c712f7"
+        },
+        {
+          "path": "_locales/el/messages.json",
+          "size": 1626,
+          "sha256": "40057ed66b04c635d02b5b19c7f898b793b5ba849b8b2725ec8db0215fd918d7"
+        },
+        {
+          "path": "_locales/en_AU/messages.json",
+          "size": 1017,
+          "sha256": "69c6a7416df09708ae68ced07009c48e4a6190aae00d5f9d7c53ef1c36ccccab"
+        },
+        {
+          "path": "_locales/en_GB/messages.json",
+          "size": 1017,
+          "sha256": "6e1c6eae3586cd8daea776b9d91121ee2124853538d83e221fe1eb8b6af1c122"
+        },
+        {
+          "path": "_locales/en/messages.json",
+          "size": 1016,
+          "sha256": "5975e7fb74711fab8092e8b5285218ac9f3a8a65c62db1d857d7b97436568c3f"
+        },
+        {
+          "path": "_locales/es_419/messages.json",
+          "size": 1119,
+          "sha256": "50913d98f69c21c6a7125cad75b31b6606796097e9d5413a0347650cecdd8546"
+        },
+        {
+          "path": "_locales/es/messages.json",
+          "size": 1108,
+          "sha256": "9b7dbd57b6aab29488f2acfa2a727f1ec40c459406ee14bcfb3779be63ea24fd"
+        },
+        {
+          "path": "_locales/fi/messages.json",
+          "size": 1077,
+          "sha256": "18e7f34a54814b6d069bb0cc3938d98c610bb2b0c392aa3021301570f37456c2"
+        },
+        {
+          "path": "_locales/fr_CA/messages.json",
+          "size": 1122,
+          "sha256": "6c1f862bbbe9509c6f2229f5a1d791f2a78842ea4baa961ce3c426d97c5fdd06"
+        },
+        {
+          "path": "_locales/fr/messages.json",
+          "size": 1114,
+          "sha256": "a585b576b2fdeb1ec32711619f9b2afd122005e2eb119bca481da589da26cf9e"
+        },
+        {
+          "path": "_locales/he/messages.json",
+          "size": 1289,
+          "sha256": "b18fd74261d32a36ca3bef38ad305288e960fbbb77b943074554daddb884c59d"
+        },
+        {
+          "path": "_locales/hi/messages.json",
+          "size": 1905,
+          "sha256": "aef1e67a838d662a5528174d24f0519eae5f1ad807e5067b368f13f806729014"
+        },
+        {
+          "path": "_locales/hr/messages.json",
+          "size": 1119,
+          "sha256": "9bbde90fb4348bf8c16056b2351e8027b60d13cafc6762e6314017db86d69435"
+        },
+        {
+          "path": "_locales/hu/messages.json",
+          "size": 1188,
+          "sha256": "2c35f2de853f48ea144b5715dd9cbb5f7dddfc26feaa513858a329bebe024b0c"
+        },
+        {
+          "path": "_locales/id/messages.json",
+          "size": 1046,
+          "sha256": "6eae321e8e7fd7f6c28ab893c64fc70a12f4b0cf46eda77fe8675548c14e847a"
+        },
+        {
+          "path": "_locales/it/messages.json",
+          "size": 1089,
+          "sha256": "012febc533529aad9391db5ff65340f509ab1b6f0c915a0f1b889a46f04275ff"
+        },
+        {
+          "path": "_locales/ja/messages.json",
+          "size": 1259,
+          "sha256": "ae0069f465f8ad5b162d690997d1edaf0df5c809fe9714e58ff6bcea7863d2d6"
+        },
+        {
+          "path": "_locales/ko/messages.json",
+          "size": 1152,
+          "sha256": "f3d419365048af71948da32e9fed1ad5910fc47371999a199164ea3171461392"
+        },
+        {
+          "path": "_locales/ms/messages.json",
+          "size": 1131,
+          "sha256": "e7ee874c56087f266f05710eca422ac86bbfcc0b003605ed46c62315db49e6d3"
+        },
+        {
+          "path": "_locales/nb/messages.json",
+          "size": 1024,
+          "sha256": "49bb3f9588d6d79b4ed8dd72f8fe430b408d2a4df0dda821d4b0d1394baee7b8"
+        },
+        {
+          "path": "_locales/nl/messages.json",
+          "size": 1082,
+          "sha256": "72adcdfadb3eeb3490da5b0bb976d4ae44703b76a313a9e79138183dad97fd1f"
+        },
+        {
+          "path": "_locales/pl/messages.json",
+          "size": 1090,
+          "sha256": "9eeb9d20c21e77cc4604a274bca4ae73ea89d94bdf3cb6a6b321afaa5b5e183c"
+        },
+        {
+          "path": "_locales/pt_PT/messages.json",
+          "size": 1123,
+          "sha256": "6bbbbbb1b6895a843aac5d1a008cb2a9e50e5d1bb6e25d73ddf6137c92dec81c"
+        },
+        {
+          "path": "_locales/pt/messages.json",
+          "size": 1091,
+          "sha256": "ec94a812fff5f7b0b91fb07f7b3458b19b070fe72cc01c2076763171676ad879"
+        },
+        {
+          "path": "_locales/ro/messages.json",
+          "size": 1113,
+          "sha256": "4327082e7f9259a5ae1dc2d06adab2e753406160f7121c3a1d8350d5362c2481"
+        },
+        {
+          "path": "_locales/ru/messages.json",
+          "size": 1443,
+          "sha256": "8203a4358959871d3d13571a36450f756fcca2df6f2573ebd13e2b4a3cd56c22"
+        },
+        {
+          "path": "_locales/sk/messages.json",
+          "size": 1155,
+          "sha256": "4170dacbc4d62ea9a298213b98de6ab224f812d2d47c18a68ed59586742be1b7"
+        },
+        {
+          "path": "_locales/sv/messages.json",
+          "size": 1041,
+          "sha256": "6f9f512534a55319a4e4240b3a3727155486de6d9bdb473cedae454187745a8c"
+        },
+        {
+          "path": "_locales/th/messages.json",
+          "size": 1819,
+          "sha256": "ae0daccd376751ee22dab405388771ac12403b40087b597cb16e8edd387621d9"
+        },
+        {
+          "path": "_locales/tr/messages.json",
+          "size": 1194,
+          "sha256": "8cb0fdfbdaf6c3eca16c3501c66f3f9217c22a528646e00b3f4a2e61b35eff6e"
+        },
+        {
+          "path": "_locales/uk/messages.json",
+          "size": 1380,
+          "sha256": "603ed728aec8394af97543ab6f4ef9afd52668ee11fe4d8adba4eb6ed62681c3"
+        },
+        {
+          "path": "_locales/vi/messages.json",
+          "size": 1285,
+          "sha256": "20377afed67cda4e17b51eb6c9e609e172f2aa7e37b95fc1e044e915c2fd25e4"
+        },
+        {
+          "path": "_locales/zh_CN/messages.json",
+          "size": 990,
+          "sha256": "8c5c281e7c92562afeb8ee3072255c3a67fbda19cb110b1e9c837bfcda7cc7cf"
+        },
+        {
+          "path": "_locales/zh_HK/messages.json",
+          "size": 998,
+          "sha256": "0cbdf2caa9b66ad47e356021ff19ba3353c4bb926c6a456776e218edbc748892"
+        },
+        {
+          "path": "_locales/zh_TW/messages.json",
+          "size": 1002,
+          "sha256": "2b6da3524832c78a4b296098b63fecc7abe69ac9dbe749c473c617ef68d7d9f6"
+        },
+        {
+          "path": "_metadata/verified_contents.json",
+          "size": 7045,
+          "sha256": "c64f2ec9ee42e030153d652a1de9b3cc8c4c05344cff4310ae7c63bf93df0423"
+        },
+        {
+          "path": "background.html",
+          "size": 134,
+          "sha256": "da7dc720efe2b0b33e6738c24725b6938b72daae5f351b78ce48e54facbb8c27"
+        },
+        {
+          "path": "background.js",
+          "size": 5328,
+          "sha256": "52c394cf0b040869b9668b2cb664a4fc51fd6bbab6caa81f2a99a084b4574788"
+        },
+        {
+          "path": "images/icloud-icon-128x128.png",
+          "size": 7350,
+          "sha256": "42bd20abe256e9b9510f84a52a148bae7d59ed18c437cba81b7a0c7cee6cdb28"
+        },
+        {
+          "path": "images/icloud-icon-19x19.png",
+          "size": 1523,
+          "sha256": "dcfe9fe5899a83ccbc520355ce4a18aad78a09e8e2a639de91509d2ebe102e43"
+        },
+        {
+          "path": "images/icloud-icon-38x38.png",
+          "size": 2298,
+          "sha256": "ee3e0553b2df4f6e0a5afa72486ba66349d8bcb6b602b393272012d03a695952"
+        },
+        {
+          "path": "manifest.json",
+          "size": 922,
+          "sha256": "65fd00e8996e743bda73a87f88ab0aaf305a4e94530a0a7f42acecb4d8db2967"
+        },
+        {
+          "path": "popup.css",
+          "size": 1309,
+          "sha256": "2f3c882dfeb6d753a2c7ba265cd5b687d2a915bd4ef2335c4a4fc9b2dfd44092"
+        },
+        {
+          "path": "popup.html",
+          "size": 624,
+          "sha256": "cdbc29ff70840ebc17c5f441fccc9fa60bf589b823369489c3846c4977a1b392"
+        },
+        {
+          "path": "popup.js",
+          "size": 1991,
+          "sha256": "047a933992acff175b1314c1ae8d497dc08f0d12130b2ce5147b88fb3e6f9738"
+        }
+      ],
+      "manifest": "{\n\"update_url\": \"https://clients2.google.com/service/update2/crx\",\n\n    \"manifest_version\": 3,\n    \"name\": \"__MSG_extName__\",\n    \"version\": \"2.3.40\",\n    \"default_locale\": \"en\",\n    \"description\": \"__MSG_extDescription__\",\n    \"icons\": {\n        \"128\": \"images/icloud-icon-128x128.png\"\n    },\n    \"minimum_chrome_version\": \"100\",\n    \"background\": {\n        \"service_worker\": \"background.js\"\n    },\n    \"action\": {\n        \"default_icon\": {\n            \"19\": \"images/icloud-icon-19x19.png\",\n            \"38\": \"images/icloud-icon-38x38.png\"\n        },\n        \"default_popup\": \"popup.html\"\n    },\n    \"permissions\": [\n        \"bookmarks\",\n        \"nativeMessaging\",\n        \"storage\"\n    ],\n    \"key\": \"MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDyQUF4xZsYYoYJUPaRe2dPOo7YIqzMluJ78ac/Smq6KtEWqvNYXz1wvy17JsjsZ+FBwvHqU5M2VW9zeYz6s+V1jk9LXnPofNQa/0MBVUHQd8QyPiLF+HboCVVJ/q+1GmQct/pUDfAfUrGVvZP5NFmcdwu8LxDTbrgywzpBpDePaQIDAQAB\"\n}",
+      "review": null,
+      "addresses": [],
+      "coverage": {
+        "scripts": 2,
+        "parsed": 2,
+        "textOnly": [],
+        "addressLists": [],
+        "skipped": [],
+        "libraryDataFrom": "2026-12-22"
+      }
+    }
+  ]
+}

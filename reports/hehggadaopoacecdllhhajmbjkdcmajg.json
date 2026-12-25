@@ -1,0 +1,1881 @@
+{
+  "$schema": "https://fossick.middler.io/schema/results-1.json",
+  "schema": "fossick.results/1",
+  "tool": "Fossick 0.2.0",
+  "exported": "2026-12-23T04:22:52.992Z",
+  "count": 1,
+  "results": [
+    {
+      "schema": "fossick.report/1",
+      "tool": "Fossick 0.2.0",
+      "analysedAt": "2026-12-23T04:22:49.267Z",
+      "identity": {
+        "id": "hehggadaopoacecdllhhajmbjkdcmajg",
+        "name": "ChatGPT",
+        "version": "1.26.1217.11231",
+        "description": "Control your browser with ChatGPT.",
+        "author": "",
+        "homepage": null,
+        "manifestVersion": 3,
+        "browser": "chromium",
+        "icon": "data:image/png;base64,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"
+      },
+      "level": "very high",
+      "access": {
+        "score": 91,
+        "level": "very high",
+        "raw": 244,
+        "parts": [
+          {
+            "category": "permissions",
+            "severity": "critical",
+            "points": 159,
+            "share": 59
+          },
+          {
+            "category": "sites",
+            "severity": "critical",
+            "points": 45,
+            "share": 17
+          },
+          {
+            "category": "combinations",
+            "severity": "high",
+            "points": 40,
+            "share": 15
+          }
+        ]
+      },
+      "code": {
+        "score": 38,
+        "level": "moderate",
+        "raw": 48,
+        "parts": [
+          {
+            "category": "behaviour",
+            "severity": "high",
+            "points": 42,
+            "share": 33
+          },
+          {
+            "category": "network",
+            "severity": "low",
+            "points": 4,
+            "share": 3
+          },
+          {
+            "category": "obfuscation",
+            "severity": "low",
+            "points": 2,
+            "share": 2
+          }
+        ]
+      },
+      "decision": null,
+      "signature": {
+        "status": "store",
+        "signedBy": "Chrome Web Store",
+        "summary": "Signatures verified. Published through Chrome Web Store and unchanged since."
+      },
+      "source": {
+        "name": "hehggadaopoacecdllhhajmbjkdcmajg.crx",
+        "kind": "crx",
+        "size": 6275119,
+        "sha256": "dc4b04ab07a77b81452b6886cc532e811e93e8de6b908a8eaa31e4aea54e48ea"
+      },
+      "listing": {
+        "store": "chrome",
+        "url": "https://chromewebstore.google.com/detail/hehggadaopoacecdllhhajmbjkdcmajg",
+        "name": "ChatGPT",
+        "publisher": null,
+        "users": "12,000,000",
+        "rating": "3.7",
+        "updated": null
+      },
+      "capabilities": [
+        "Read and change the pages you visit, on every site",
+        "Attach to any tab as a debugger",
+        "Read and delete the full browsing history",
+        "Exchange messages with a program installed on the computer, outside the browser sandbox",
+        "Read and change bookmarks",
+        "Block, redirect or change requests on sites it can reach, using rules",
+        "Start, watch and change downloads",
+        "Run code inside pages on the sites it can reach",
+        "Read and restore recently closed tabs, including those from synced devices",
+        "See the address and title of every open tab",
+        "Read the list of most visited sites",
+        "See every page visit as it happens"
+      ],
+      "findings": [
+        {
+          "id": "sites-all",
+          "axis": "access",
+          "category": "sites",
+          "severity": "critical",
+          "points": 45,
+          "title": "Can reach every site you visit",
+          "detail": "This is standing access. The extension can read and change pages, and send requests with your sign-in cookies, on any matching site without asking again. A hijacked update would inherit it.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 18,
+              "column": 6,
+              "offset": 1442,
+              "length": 10,
+              "excerpt": "\"<all_urls>\""
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:debugger",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "critical",
+          "points": 45,
+          "title": "Can attach to any tab as a debugger",
+          "detail": "Attach to any tab as a debugger: read and change everything on it, including typed passwords.",
+          "api": "debugger",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 24,
+              "column": 5,
+              "offset": 1548,
+              "length": 10,
+              "excerpt": "\"debugger\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:history",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "high",
+          "points": 20,
+          "title": "Can read and delete the full browsing history",
+          "detail": "Read and delete the full browsing history.",
+          "api": "history",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 28,
+              "column": 5,
+              "offset": 1639,
+              "length": 9,
+              "excerpt": "\"history\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:nativeMessaging",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "high",
+          "points": 20,
+          "title": "Can exchange messages with a program installed on the computer",
+          "detail": "Exchange messages with a program installed on the computer, outside the browser sandbox.",
+          "api": "nativeMessaging",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 29,
+              "column": 5,
+              "offset": 1654,
+              "length": 17,
+              "excerpt": "\"nativeMessaging\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "combo-scripting",
+          "axis": "access",
+          "category": "combinations",
+          "severity": "high",
+          "points": 20,
+          "title": "Can run code in any page on demand",
+          "detail": "The extension can inject scripts into any open page at any time, not only the scripts listed in its manifest.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 32,
+              "column": 5,
+              "offset": 1715,
+              "length": 11,
+              "excerpt": "\"scripting\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "combo-native",
+          "axis": "access",
+          "category": "combinations",
+          "severity": "high",
+          "points": 20,
+          "title": "Links web pages to a program on the computer",
+          "detail": "Reaching every site and a local program gives web content a path out of the browser sandbox. Review the native program as well.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 29,
+              "column": 5,
+              "offset": 1654,
+              "length": 17,
+              "excerpt": "\"nativeMessaging\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "debugger-attach",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "high",
+          "points": 20,
+          "title": "Attaches the debugger to tabs",
+          "detail": "The debugger protocol can read and change anything in a tab, including password fields and network responses.",
+          "api": null,
+          "attack": null,
+          "count": 7,
+          "evidence": [
+            {
+              "path": "background.js",
+              "line": 39,
+              "column": 63010,
+              "offset": 744263,
+              "length": 109,
+              "excerpt": "…(Sr)}}};async function PU(e){const t=i=>chrome.debugger.sendCommand({tabId:i},\"Network.deleteCookies\",{name:$0,domain:new URL(xa).hostname,path:\"/\"});try{await t(e);return}catch{}c…"
+            },
+            {
+              "path": "background.js",
+              "line": 39,
+              "column": 63389,
+              "offset": 744642,
+              "length": 42,
+              "excerpt": "….id==null)throw new Error(Sr);try{await chrome.debugger.attach({tabId:n.id},\"1.3\"),await t(n.id)}finally{await chrome.tabs.remove(n.id)}}async function eb(e,t,r){const n=await e.ge…"
+            },
+            {
+              "path": "background.js",
+              "line": 39,
+              "column": 118609,
+              "offset": 799862,
+              "length": 45,
+              "excerpt": "…,t,r){if(Date.now()>=t)throw $i();await chrome.debugger.attach({tabId:e.tabId},\"1.3\"),e.attached=!0;try{for(;Date.now()<t;){e.changed=!1;try{await mj(e);const n=await yj(e);if(n!==…"
+            },
+            {
+              "path": "background.js",
+              "line": 39,
+              "column": 121793,
+              "offset": 803046,
+              "length": 34,
+              "excerpt": "…frame inspection was detached\");return chrome.debugger.sendCommand(t,r,n)}function Nb(e){return e.attached?(e.attached=!1,chrome.debugger.detach({tabId:e.tabId})):Promise.resolve(…"
+            },
+            {
+              "path": "background.js",
+              "line": 39,
+              "column": 154574,
+              "offset": 835827,
+              "length": 31,
+              "excerpt": "…nction Gi(e,t){if(await Te(t===\"attach\"?chrome.debugger.attach(e,\"1.3\"):chrome.debugger.detach(e),Ub)===null)throw t===\"attach\"&&chrome.debugger.detach(e).catch(()=>{}),new Error(`…"
+            },
+            {
+              "path": "background.js",
+              "line": 39,
+              "column": 155686,
+              "offset": 836939,
+              "length": 57,
+              "excerpt": "…viewport setup\");er.add(e),nn.delete(e),chrome.debugger.sendCommand({tabId:e},\"Inspector.enable\").catch(()=>{})})}async function Lj(e,t,r){await Hb(t,async()=>{if(qi.has(t))return;…"
+            },
+            {
+              "path": "background.js",
+              "line": 39,
+              "column": 164959,
+              "offset": 846212,
+              "length": 55,
+              "excerpt": "…etId:e.target.targetId}:e.target;return chrome.debugger.sendCommand(t,e.method,e.commandParams)}function nB(e){const t=Pa(e);if(t?.protocol===\"http:\"||t?.protocol===\"https:\")return…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:bookmarks",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can read and change bookmarks",
+          "detail": "Read and change bookmarks.",
+          "api": "bookmarks",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 23,
+              "column": 5,
+              "offset": 1531,
+              "length": 11,
+              "excerpt": "\"bookmarks\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:declarativeNetRequestWithHostAccess",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can block, redirect or change requests on sites it can reach",
+          "detail": "Block, redirect or change requests on sites it can reach, using rules.",
+          "api": "declarativeNetRequestWithHostAccess",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 25,
+              "column": 5,
+              "offset": 1564,
+              "length": 37,
+              "excerpt": "\"declarativeNetRequestWithHostAccess\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:downloads",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can start, watch and change downloads",
+          "detail": "Start, watch and change downloads.",
+          "api": "downloads",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 26,
+              "column": 5,
+              "offset": 1607,
+              "length": 11,
+              "excerpt": "\"downloads\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:scripting",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can run code inside pages on the sites it can reach",
+          "detail": "Run code inside pages on the sites it can reach.",
+          "api": "scripting",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 32,
+              "column": 5,
+              "offset": 1715,
+              "length": 11,
+              "excerpt": "\"scripting\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:sessions",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can read and restore recently closed tabs",
+          "detail": "Read and restore recently closed tabs, including those from synced devices.",
+          "api": "sessions",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 33,
+              "column": 5,
+              "offset": 1732,
+              "length": 10,
+              "excerpt": "\"sessions\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:tabs",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can see the address and title of every open tab",
+          "detail": "See the address and title of every open tab.",
+          "api": "tabs",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 36,
+              "column": 5,
+              "offset": 1780,
+              "length": 6,
+              "excerpt": "\"tabs\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:topSites",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can read the list of most visited sites",
+          "detail": "Read the list of most visited sites.",
+          "api": "topSites",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 37,
+              "column": 5,
+              "offset": 1792,
+              "length": 10,
+              "excerpt": "\"topSites\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:webNavigation",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can see every page visit as it happens",
+          "detail": "See every page visit as it happens.",
+          "api": "webNavigation",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 38,
+              "column": 5,
+              "offset": 1808,
+              "length": 15,
+              "excerpt": "\"webNavigation\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "history-read",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "medium",
+          "points": 8,
+          "title": "Reads browsing history",
+          "detail": "Check whether the results stay on the device.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "background.js",
+              "line": 39,
+              "column": 160445,
+              "offset": 841698,
+              "length": 36,
+              "excerpt": "…it Promise.all(qj(e).map(async s=>await chrome.history.search({...r,text:s}))),t)}function qj(e){if(e.queries==null)return[\"\"];if(!Array.isArray(e.queries)||e.queries.length===0)th…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "native-message",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "medium",
+          "points": 8,
+          "title": "Talks to a program on the computer",
+          "detail": "Find out which program this is and review it as well. Fossick can only see the extension's side.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "background.js",
+              "line": 39,
+              "column": 169183,
+              "offset": 850436,
+              "length": 46,
+              "excerpt": "…f(this.port)return!0;let t;for(;;)try{t=chrome.runtime.connectNative(this.application);break}catch(r){const n=r instanceof Error?r.message:String(r),i=e.failureState??\"disconnected…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:downloads.open",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 4,
+          "title": "Can open downloaded files, if you agree later",
+          "detail": "Open downloaded files. The browser asks before granting it.",
+          "api": "downloads.open",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 62,
+              "column": 5,
+              "offset": 2323,
+              "length": 16,
+              "excerpt": "\"downloads.open\""
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:notifications",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "low",
+          "points": 2,
+          "title": "Can show desktop notifications",
+          "detail": "Show desktop notifications.",
+          "api": "notifications",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 30,
+              "column": 5,
+              "offset": 1677,
+              "length": 15,
+              "excerpt": "\"notifications\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:offscreen",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "low",
+          "points": 2,
+          "title": "Can run hidden pages in the background",
+          "detail": "Run hidden pages in the background.",
+          "api": "offscreen",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 31,
+              "column": 5,
+              "offset": 1698,
+              "length": 11,
+              "excerpt": "\"offscreen\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:tabGroups",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "low",
+          "points": 2,
+          "title": "Can read and change tab groups",
+          "detail": "Read and change tab groups.",
+          "api": "tabGroups",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 35,
+              "column": 5,
+              "offset": 1763,
+              "length": 11,
+              "excerpt": "\"tabGroups\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "key-listener",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Listens for key presses",
+          "detail": "Most often used for keyboard shortcuts. It matters more in a script that runs on every page.",
+          "api": null,
+          "attack": null,
+          "count": 3,
+          "evidence": [
+            {
+              "path": "background.js",
+              "line": 39,
+              "column": 10490,
+              "offset": 691743,
+              "length": 45,
+              "excerpt": "…document.addEventListener(\"click\",t,!1),ze.document.addEventListener(\"keypress\",t,!1),[\"EventTarget\",\"Node\"].forEach(r=>{const n=ze[r]?.prototype;n?.hasOwnProperty?.(\"addEventListe…"
+            },
+            {
+              "path": "background.js",
+              "line": 39,
+              "column": 66763,
+              "offset": 748016,
+              "length": 41,
+              "excerpt": "…document.addEventListener(\"click\",s,!0),document.addEventListener(\"keydown\",s,!0),document.addEventListener(t,a),n[e]={listener:a,requestEvent:t,resetPopupAllowance:s}}function GU(…"
+            },
+            {
+              "path": "chunks/sentry-zHLkCY7S.js",
+              "line": 15,
+              "column": 10423,
+              "offset": 64951,
+              "length": 44,
+              "excerpt": "…document.addEventListener(\"click\",e,!1),S.document.addEventListener(\"keypress\",e,!1),[\"EventTarget\",\"Node\"].forEach(n=>{const r=S[n]?.prototype;r?.hasOwnProperty?.(\"addEventListene…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "dynamic-rules",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Changes network rules while running",
+          "detail": "Rules added at run time are not visible in the package. They can block, redirect or change requests.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "background.js",
+              "line": 39,
+              "column": 115954,
+              "offset": 797207,
+              "length": 90,
+              "excerpt": "…access.\")}async function kd(e,t){await chrome.declarativeNetRequest.updateSessionRules({removeRuleIds:e.map(r=>r.id),addRules:t})}async function Rd(){return(await chrome.declarati…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "text-direction",
+          "axis": "code",
+          "category": "obfuscation",
+          "severity": "low",
+          "points": 2,
+          "title": "Hidden characters change how the code reads",
+          "detail": "Invisible text-direction characters can make code look different on screen from what runs. Text editors and language libraries include them for real reasons, so check where they appear.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "chunks/js-kernel-host-n_MIl2mM.js",
+              "line": 53,
+              "column": 15602,
+              "offset": 318086,
+              "length": 1,
+              "excerpt": "…ῷĀ;vῼ´拔;櫙artint;樍Āao‌⁕Ācs‑⁒α‚‰‸⁅⁈\\0⁐β•‥‧[U+202A][U+202C]\\0[U+202E]耻½䂽;慓耻¼䂼;慕;慙;慛Ƴ‴\\0‶;慔;慖ʴ‾⁁\\0\\0⁃耻¾䂾;慗;慜5;慘ƶ⁌\\0⁎;慚;慝8;慞l;恄wn;挢cr;쀀𝒻ࢀEabcdefgijlnorstv₂₉₟₥₰₴⃰⃵⃺⃿℃ℒℸ̗ℾ⅒↞Ā;lٍ₇;檌ƀcmpₐₕ₝ute;䇵maĀ;dₜ᳚䎳;檆reve;…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "html-sink",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Writes HTML built at run time",
+          "detail": "If page or server content reaches innerHTML unfiltered, it can lead to script injection. Common in ordinary code, so treat this as a pointer for manual review.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "chunks/js-kernel-host-n_MIl2mM.js",
+              "line": 30,
+              "column": 11359,
+              "offset": 294879,
+              "length": 18,
+              "excerpt": "…L=se.document.createElement(\"template\");L.innerHTML=V.text,c(L.content,N)&&(V.text=L.innerHTML)}return{items:B}}if(J==null||J.items.length===0)return{};if(e.action===\"cut\"){if(e.cu…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "network-insecure",
+          "axis": "code",
+          "category": "network",
+          "severity": "low",
+          "points": 2,
+          "title": "Has unencrypted web addresses",
+          "detail": "Anything loaded over http:// can be read or changed in transit. Some may be plain links. Found: client-events-service-analytics.openai.internal.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "background.js",
+              "line": 6,
+              "column": 161620,
+              "offset": 204889,
+              "length": 69,
+              "excerpt": "http://client-events-service-analytics.openai.internal/v1/log_event"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "network-analytics",
+          "axis": "code",
+          "category": "network",
+          "severity": "low",
+          "points": 2,
+          "title": "Includes analytics or error reporting",
+          "detail": "Usage data is likely sent to a third party. Found: cdn.segment.com, statsigapi.net, docs.sentry.io and o33249.ingest.us.sentry.io.",
+          "api": null,
+          "attack": null,
+          "count": 4,
+          "evidence": [
+            {
+              "path": "background.js",
+              "line": 6,
+              "column": 103061,
+              "offset": 146330,
+              "length": 25,
+              "excerpt": "https://cdn.segment.com/"
+            },
+            {
+              "path": "background.js",
+              "line": 6,
+              "column": 240123,
+              "offset": 283392,
+              "length": 41,
+              "excerpt": "https://statsigapi.net/v1/sdk_exception"
+            },
+            {
+              "path": "background.js",
+              "line": 39,
+              "column": 24028,
+              "offset": 705281,
+              "length": 147,
+              "excerpt": "https://docs.sentry.io/platforms/javascript/best-practices/browser-extensions/"
+            },
+            {
+              "path": "background.js",
+              "line": 39,
+              "column": 24981,
+              "offset": 706234,
+              "length": 86,
+              "excerpt": "https://o33249.ingest.us.sentry.io/4512228274601984"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "wasm",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "info",
+          "points": 0,
+          "title": "Runs WebAssembly",
+          "detail": "Compiled code is much harder to review than JavaScript, and Fossick does not analyse it.",
+          "api": null,
+          "attack": null,
+          "count": 5,
+          "evidence": [
+            {
+              "path": "chunks/browser-accessibility-DEXi81Vt.js",
+              "line": 1,
+              "column": 2340,
+              "offset": 2339,
+              "length": 46,
+              "excerpt": "…stdout:2,stderr:2});({instance:u}=await WebAssembly.instantiate(t,r.getImportObject())),r.initialize(u)}const n={exports:u.exports};for(const i of[\"memory\",\"computer_use_browser_wa…"
+            },
+            {
+              "path": "chunks/browser-accessibility-DEXi81Vt.js",
+              "line": 1,
+              "column": 4119,
+              "offset": 4118,
+              "length": 22,
+              "excerpt": "…reduce((t,r)=>t+r.byteLength,0),n=await WebAssembly.compile(a);let i;const o=()=>new DataView(i.exports.memory.buffer),l=()=>52,m=Object.fromEntries(WebAssembly.Module.imports(n).m…"
+            },
+            {
+              "path": "chunks/browser-accessibility-DEXi81Vt.js",
+              "line": 1,
+              "column": 6069,
+              "offset": 6068,
+              "length": 53,
+              "excerpt": "…mory.buffer,t+_,c))}return 0}}),i=await WebAssembly.instantiate(n,{wasi_snapshot_preview1:m}),i.exports._initialize(),i}function y(a,e){if(!Number.isSafeInteger(e)||e<=0||e>2147483…"
+            },
+            {
+              "path": "chunks/js-kernel-host-n_MIl2mM.js",
+              "line": 67,
+              "column": 120109,
+              "offset": 470574,
+              "length": 28,
+              "excerpt": "…(y,_){try{var T=await H(y);return await WebAssembly.instantiate(T,_)}catch(I){f(`failed to asynchronously prepare wasm: ${I}`),O(I)}}async function P(y,_,T){if(!y&&WebAssembly.inst…"
+            },
+            {
+              "path": "chunks/js-kernel-host-n_MIl2mM.js",
+              "line": 67,
+              "column": 120326,
+              "offset": 470791,
+              "length": 37,
+              "excerpt": "…redentials:\"same-origin\"});return await WebAssembly.instantiateStreaming(I,T)}catch(D){f(`wasm streaming compile failed: ${D}`),f(\"falling back to ArrayBuffer instantiation\")}retur…"
+            }
+          ],
+          "links": []
+        }
+      ],
+      "permissions": [
+        {
+          "name": "debugger",
+          "severity": "critical",
+          "summary": "Attach to any tab as a debugger: read and change everything on it, including typed passwords.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "history",
+          "severity": "high",
+          "summary": "Read and delete the full browsing history.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "nativeMessaging",
+          "severity": "high",
+          "summary": "Exchange messages with a program installed on the computer, outside the browser sandbox.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "bookmarks",
+          "severity": "medium",
+          "summary": "Read and change bookmarks.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "declarativeNetRequestWithHostAccess",
+          "severity": "medium",
+          "summary": "Block, redirect or change requests on sites it can reach, using rules.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "downloads",
+          "severity": "medium",
+          "summary": "Start, watch and change downloads.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "downloads.open",
+          "severity": "medium",
+          "summary": "Open downloaded files.",
+          "optional": true,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "scripting",
+          "severity": "medium",
+          "summary": "Run code inside pages on the sites it can reach.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "sessions",
+          "severity": "medium",
+          "summary": "Read and restore recently closed tabs, including those from synced devices.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "tabs",
+          "severity": "medium",
+          "summary": "See the address and title of every open tab.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        },
+        {
+          "name": "topSites",
+          "severity": "medium",
+          "summary": "Read the list of most visited sites.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "webNavigation",
+          "severity": "medium",
+          "summary": "See every page visit as it happens.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "notifications",
+          "severity": "low",
+          "summary": "Show desktop notifications.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "offscreen",
+          "severity": "low",
+          "summary": "Run hidden pages in the background.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "tabGroups",
+          "severity": "low",
+          "summary": "Read and change tab groups.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        },
+        {
+          "name": "alarms",
+          "severity": "info",
+          "summary": "Run code on a timer.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "contextMenus",
+          "severity": "info",
+          "summary": "Add items to the right-click menu.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "favicon",
+          "severity": "info",
+          "summary": "Read site icons, which can hint at visited sites.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        },
+        {
+          "name": "sidePanel",
+          "severity": "info",
+          "summary": "Show a side panel.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        },
+        {
+          "name": "storage",
+          "severity": "info",
+          "summary": "Save its own settings.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        }
+      ],
+      "hosts": [
+        {
+          "pattern": "<all_urls>",
+          "scope": "all",
+          "host": "every site",
+          "sensitive": null,
+          "from": "host permission"
+        },
+        {
+          "pattern": "https://chatgpt.com/*",
+          "scope": "site",
+          "host": "chatgpt.com",
+          "sensitive": "ChatGPT",
+          "from": "content script"
+        }
+      ],
+      "contentScripts": [
+        {
+          "matches": [
+            "https://chatgpt.com/*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "content-scripts/chatgpt-website.js"
+          ],
+          "css": [],
+          "runAt": "document_start",
+          "allFrames": false,
+          "world": "ISOLATED",
+          "scope": "site"
+        },
+        {
+          "matches": [
+            "https://chatgpt.com/*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "content-scripts/codex-work-preload.js"
+          ],
+          "css": [],
+          "runAt": "document_start",
+          "allFrames": true,
+          "world": "MAIN",
+          "scope": "site"
+        },
+        {
+          "matches": [
+            "https://chatgpt.com/*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "content-scripts/side-chat-tab-mentions.js"
+          ],
+          "css": [],
+          "runAt": "document_start",
+          "allFrames": true,
+          "world": "ISOLATED",
+          "scope": "site"
+        }
+      ],
+      "csp": [
+        {
+          "scope": "extension pages",
+          "declared": true,
+          "raw": "script-src 'self' 'wasm-unsafe-eval'; object-src 'none'; connect-src 'self' http://127.0.0.1:* http://localhost:* ws://127.0.0.1:* ws://localhost:* https://ab.chatgpt.com https://chatgpt.com https://auth.openai.com https://api.openai.com https://api.openai.org https://o33249.ingest.us.sentry.io https://*.blob.core.windows.net https://*.oaiusercontent.com https://*.s3.ap-northeast-1.amazonaws.com https://*.s3.ap-northeast-2.amazonaws.com https://*.s3.ap-south-1.amazonaws.com https://*.s3.ap-southeast-1.amazonaws.com https://*.s3.ap-southeast-2.amazonaws.com https://*.s3.ca-central-1.amazonaws.com https://*.s3.eu-central-1.amazonaws.com https://*.s3.eu-south-2.amazonaws.com https://*.s3.eu-west-1.amazonaws.com https://*.s3.eu-west-2.amazonaws.com https://*.s3.us-east-1.amazonaws.com https://*.s3.us-east-2.amazonaws.com https://*.s3.us-west-1.amazonaws.com; font-src 'self' https://cdn.openai.com;",
+          "directives": [
+            {
+              "name": "script-src",
+              "values": [
+                "'self'",
+                "'wasm-unsafe-eval'"
+              ]
+            },
+            {
+              "name": "object-src",
+              "values": [
+                "'none'"
+              ]
+            },
+            {
+              "name": "connect-src",
+              "values": [
+                "'self'",
+                "http://127.0.0.1:*",
+                "http://localhost:*",
+                "ws://127.0.0.1:*",
+                "ws://localhost:*",
+                "https://ab.chatgpt.com",
+                "https://chatgpt.com",
+                "https://auth.openai.com",
+                "https://api.openai.com",
+                "https://api.openai.org",
+                "https://o33249.ingest.us.sentry.io",
+                "https://*.blob.core.windows.net",
+                "https://*.oaiusercontent.com",
+                "https://*.s3.ap-northeast-1.amazonaws.com",
+                "https://*.s3.ap-northeast-2.amazonaws.com",
+                "https://*.s3.ap-south-1.amazonaws.com",
+                "https://*.s3.ap-southeast-1.amazonaws.com",
+                "https://*.s3.ap-southeast-2.amazonaws.com",
+                "https://*.s3.ca-central-1.amazonaws.com",
+                "https://*.s3.eu-central-1.amazonaws.com",
+                "https://*.s3.eu-south-2.amazonaws.com",
+                "https://*.s3.eu-west-1.amazonaws.com",
+                "https://*.s3.eu-west-2.amazonaws.com",
+                "https://*.s3.us-east-1.amazonaws.com",
+                "https://*.s3.us-east-2.amazonaws.com",
+                "https://*.s3.us-west-1.amazonaws.com"
+              ]
+            },
+            {
+              "name": "font-src",
+              "values": [
+                "'self'",
+                "https://cdn.openai.com"
+              ]
+            }
+          ]
+        },
+        {
+          "scope": "sandboxed pages",
+          "declared": true,
+          "raw": "sandbox allow-scripts; default-src 'none'; script-src 'self' 'unsafe-eval'; worker-src blob:; connect-src 'none';",
+          "directives": [
+            {
+              "name": "sandbox",
+              "values": [
+                "allow-scripts"
+              ]
+            },
+            {
+              "name": "default-src",
+              "values": [
+                "'none'"
+              ]
+            },
+            {
+              "name": "script-src",
+              "values": [
+                "'self'",
+                "'unsafe-eval'"
+              ]
+            },
+            {
+              "name": "worker-src",
+              "values": [
+                "blob:"
+              ]
+            },
+            {
+              "name": "connect-src",
+              "values": [
+                "'none'"
+              ]
+            }
+          ]
+        }
+      ],
+      "endpoints": [
+        {
+          "host": "chatgpt.com",
+          "called": true,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://chatgpt.com/",
+            "https://chatgpt.com/backend-api",
+            "https://chatgpt.com/?surface=browser_side_chat",
+            "https://chatgpt.com/ces/v1/rgstr",
+            "https://chatgpt.com/ces/statsc/flush"
+          ],
+          "files": [
+            "codex-work-sidepanel.html",
+            "background.js",
+            "chunks/chatgpt-website-CjhySAAc.js"
+          ]
+        },
+        {
+          "host": "ab.chatgpt.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://ab.chatgpt.com/v1",
+            "https://ab.chatgpt.com/"
+          ],
+          "files": [
+            "background.js",
+            "chunks/js-kernel-host-n_MIl2mM.js",
+            "chunks/src-B-QKhYZ9.js"
+          ]
+        },
+        {
+          "host": "api.oaistatsig.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://api.oaistatsig.com/v1"
+          ],
+          "files": [
+            "background.js",
+            "chunks/js-kernel-host-n_MIl2mM.js"
+          ]
+        },
+        {
+          "host": "api.openai.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://api.openai.com/"
+          ],
+          "files": [
+            "background.js"
+          ]
+        },
+        {
+          "host": "api.openai.org",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://api.openai.org/"
+          ],
+          "files": [
+            "background.js"
+          ]
+        },
+        {
+          "host": "api.vimeo.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://api.vimeo.com/videos/"
+          ],
+          "files": [
+            "background.js",
+            "chunks/index.umd-C7qtB6YU.js"
+          ]
+        },
+        {
+          "host": "auth.openai.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://auth.openai.com/"
+          ],
+          "files": [
+            "background.js"
+          ]
+        },
+        {
+          "host": "cdn.openai.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://cdn.openai.com/"
+          ],
+          "files": [
+            "background.js"
+          ]
+        },
+        {
+          "host": "cdn.segment.com",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "analytics"
+          ],
+          "urls": [
+            "https://cdn.segment.com/"
+          ],
+          "files": [
+            "background.js",
+            "chunks/load-script-BDsaKem_.js"
+          ]
+        },
+        {
+          "host": "chatgpt-staging.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://chatgpt-staging.com/",
+            "https://chatgpt-staging.com/backend-api"
+          ],
+          "files": [
+            "background.js",
+            "chunks/js-kernel-host-n_MIl2mM.js",
+            "content-scripts/chatgpt-website.js"
+          ]
+        },
+        {
+          "host": "chromewebstore.google.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://chromewebstore.google.com/detail/codex/lfkehkpjohcoelkpembgemeipeppanef",
+            "https://chromewebstore.google.com/detail/chatgpt/hehggadaopoacecdllhhajmbjkdcmajg"
+          ],
+          "files": [
+            "background.js",
+            "chunks/js-kernel-Bz8fq7u2.js",
+            "chunks/src-B-QKhYZ9.js"
+          ]
+        },
+        {
+          "host": "client-events-service-analytics.openai.internal",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "insecure"
+          ],
+          "urls": [
+            "http://client-events-service-analytics.openai.internal/v1/log_event"
+          ],
+          "files": [
+            "background.js",
+            "chunks/js-kernel-host-n_MIl2mM.js"
+          ]
+        },
+        {
+          "host": "cloudflare-dns.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://cloudflare-dns.com/dns-query"
+          ],
+          "files": [
+            "background.js",
+            "chunks/js-kernel-host-n_MIl2mM.js"
+          ]
+        },
+        {
+          "host": "developers.openai.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://developers.openai.com/codex/app/chrome-extension"
+          ],
+          "files": [
+            "chunks/js-kernel-host-n_MIl2mM.js"
+          ]
+        },
+        {
+          "host": "docs.example.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://docs.example.com/*"
+          ],
+          "files": [
+            "chunks/js-kernel-host-n_MIl2mM.js"
+          ]
+        },
+        {
+          "host": "docs.google.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://docs.google.com/"
+          ],
+          "files": [
+            "background.js",
+            "chunks/chatgpt-website-CjhySAAc.js"
+          ]
+        },
+        {
+          "host": "docs.sentry.io",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "analytics"
+          ],
+          "urls": [
+            "https://docs.sentry.io/platforms/javascript/best-practices/browser-extensions/"
+          ],
+          "files": [
+            "background.js",
+            "chunks/sentry-zHLkCY7S.js"
+          ]
+        },
+        {
+          "host": "docs.statsig.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://docs.statsig.com/client/javascript-sdk/"
+          ],
+          "files": [
+            "background.js",
+            "chunks/js-kernel-host-n_MIl2mM.js"
+          ]
+        },
+        {
+          "host": "fastly.jsdelivr.net",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://fastly.jsdelivr.net/npm/zxing-wasm@3.1.2/dist/"
+          ],
+          "files": [
+            "chunks/js-kernel-host-n_MIl2mM.js"
+          ]
+        },
+        {
+          "host": "formatjs.github.io",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://formatjs.github.io/docs/tooling/babel-plugin",
+            "https://formatjs.github.io/docs/tooling/ts-transformer",
+            "https://formatjs.github.io/docs/tooling/linter",
+            "https://formatjs.github.io/docs/getting-started/message-distribution",
+            "https://formatjs.github.io/docs/react-intl/api"
+          ],
+          "files": [
+            "chunks/js-kernel-host-n_MIl2mM.js"
+          ]
+        },
+        {
+          "host": "github.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://github.com/uuidjs/uuid"
+          ],
+          "files": [
+            "background.js",
+            "chunks/js-kernel-host-n_MIl2mM.js"
+          ]
+        },
+        {
+          "host": "microsoftedge.microsoft.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://microsoftedge.microsoft.com/addons/detail/odlomjlbamekndcpllcnffbgeohgkmjh"
+          ],
+          "files": [
+            "background.js",
+            "chunks/js-kernel-Bz8fq7u2.js",
+            "chunks/src-B-QKhYZ9.js"
+          ]
+        },
+        {
+          "host": "o33249.ingest.us.sentry.io",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "analytics"
+          ],
+          "urls": [
+            "https://o33249.ingest.us.sentry.io/4512228274601984",
+            "https://o33249.ingest.us.sentry.io/"
+          ],
+          "files": [
+            "background.js",
+            "chunks/sentry-zHLkCY7S.js"
+          ]
+        },
+        {
+          "host": "statsigapi.net",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "analytics"
+          ],
+          "urls": [
+            "https://statsigapi.net/v1/sdk_exception"
+          ],
+          "files": [
+            "background.js",
+            "chunks/js-kernel-host-n_MIl2mM.js"
+          ]
+        },
+        {
+          "host": "statsigcdn.openai.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://statsigcdn.openai.com/v1"
+          ],
+          "files": [
+            "background.js",
+            "chunks/js-kernel-host-n_MIl2mM.js"
+          ]
+        },
+        {
+          "host": "www.googleapis.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.googleapis.com/youtube/v3/videos?id=&part=snippet",
+            "https://www.googleapis.com/youtube/v3/videos?id="
+          ],
+          "files": [
+            "background.js",
+            "chunks/index.umd-C7qtB6YU.js"
+          ]
+        },
+        {
+          "host": "developer.chrome.com",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "https://developer.chrome.com/docs/extensions/reference/api/windows",
+            "https://developer.chrome.com/docs/extensions/reference/api/tabs",
+            "https://developer.chrome.com/docs/extensions/reference/api/tabGroups",
+            "https://developer.chrome.com/docs/extensions/reference/api/bookmarks"
+          ],
+          "files": [
+            "chunks/js-kernel-host-n_MIl2mM.js"
+          ]
+        },
+        {
+          "host": "json-schema.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "https://json-schema.org/draft/2019-09/schema",
+            "http://json-schema.org/draft-07/schema"
+          ],
+          "files": [
+            "chunks/js-kernel-host-n_MIl2mM.js"
+          ]
+        },
+        {
+          "host": "www.w3.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "http://www.w3.org/1999/xlink",
+            "http://www.w3.org/2000/svg",
+            "http://www.w3.org/1999/xhtml"
+          ],
+          "files": [
+            "background.js",
+            "chunks/auto-track-2wqYD5IC.js",
+            "chunks/js-kernel-host-n_MIl2mM.js"
+          ]
+        }
+      ],
+      "libraries": [],
+      "files": [
+        {
+          "path": "_metadata/verified_contents.json",
+          "size": 7925,
+          "sha256": "5a77d0bfb6cefc027c1bb521834c46e9731dfd1f41e10e43a520894f9f81db53"
+        },
+        {
+          "path": "assets/codex-work-sidepanel-5HNvaIW9.css",
+          "size": 1102,
+          "sha256": "c3f7a41da3b4b4fd559e5450b999044b1b86fe6e0df58c9e0441a36943b8fb77"
+        },
+        {
+          "path": "assets/microphone-permission-Cmi0FMJc.css",
+          "size": 51183,
+          "sha256": "0a97973e4a6c36ef79721668bbeb708ebce510fe6e614eb1d9934c30359930c7"
+        },
+        {
+          "path": "assets/zxing_reader-vui-RP1A.wasm",
+          "size": 1065866,
+          "sha256": "0e8d688d71932ebb6b8b33f700d43d3cb997f59ed9cab3c05102d7f10288a392"
+        },
+        {
+          "path": "background.js",
+          "size": 891788,
+          "sha256": "a49d483545390464e14979eb6e1b1d03258dfbcb30215507d67fe4c4d0e6fb28"
+        },
+        {
+          "path": "browser-accessibility.wasm",
+          "size": 13238421,
+          "sha256": "b5077ac28135eb313e0bf43a52d2203ca1b9e701df0f47ea117dfb900fdcbe7c"
+        },
+        {
+          "path": "chunks/ajs-destination-CUvxrzCs.js",
+          "size": 8531,
+          "sha256": "b9b346e9f04fdf6195cf5f6531b3a5be942203a900919bc4b2d502acc31a0743"
+        },
+        {
+          "path": "chunks/auto-track-2wqYD5IC.js",
+          "size": 1471,
+          "sha256": "4c7b408bead4f17db31483c494757fd9aa71a5ec03629f163c0a32a0c27471b9"
+        },
+        {
+          "path": "chunks/browser-accessibility-DEXi81Vt.js",
+          "size": 6799,
+          "sha256": "19a20a4f08529ef37fa52b11e22f9e4333cb56401c84f84ef53b73d5a5b6528d"
+        },
+        {
+          "path": "chunks/callback-D7XGjBLh.js",
+          "size": 542,
+          "sha256": "79090a74f23e0510beb6ab3385931b4c7a9301f6617474661f0d8d60560a9ed9"
+        },
+        {
+          "path": "chunks/chatgpt-website-CjhySAAc.js",
+          "size": 1735,
+          "sha256": "0d0e079d55291284aa64510d43e784e1940365293edf9e5281b105cbe4f18043"
+        },
+        {
+          "path": "chunks/chunk-BHfsBFxk.js",
+          "size": 695,
+          "sha256": "0cfbc4b1a2bf3c216ddaf489f0d6da6e8716057f32cfabe552a7cb194f5974a8"
+        },
+        {
+          "path": "chunks/codex-work-sidepanel-LprcNUEH.js",
+          "size": 16357,
+          "sha256": "fce41650e66bc1bbb887042a935c071f6a2c7222983c20db63a4f2fd4ab0438c"
+        },
+        {
+          "path": "chunks/gracefulDecodeURIComponent-psHVoy59.js",
+          "size": 93,
+          "sha256": "d90797d34d180d005369a5c54cf07a238b40fc48110aa3661c35bd94078c5608"
+        },
+        {
+          "path": "chunks/helpers-BFnO0zO_.js",
+          "size": 287,
+          "sha256": "0c9cfec82afdcec0f25a7936bdbfc781a55cd5c5b8a655b229ba7e7bca544c81"
+        },
+        {
+          "path": "chunks/index.umd-C7qtB6YU.js",
+          "size": 12475,
+          "sha256": "b4e95f7c9d35b50dda3db102f696de076342e40b74661ce41058d2d5d07c679a"
+        },
+        {
+          "path": "chunks/is-plan-event-enabled-DPXMCrVe.js",
+          "size": 167,
+          "sha256": "654af65e3037c1357f8723b9f0bdf44cd392134ded819b55ebd2f5c06fec344f"
+        },
+        {
+          "path": "chunks/js-kernel-Bz8fq7u2.js",
+          "size": 227494,
+          "sha256": "41285925806631e2141b967c888bd314e4ce0f450902a9ec7a98e3cd36d892d1"
+        },
+        {
+          "path": "chunks/js-kernel-host-n_MIl2mM.js",
+          "size": 1681069,
+          "sha256": "c5cd8b5eb77e9b3df3665c8972e7628472be8e9900e3e344ffb12f093271a04e"
+        },
+        {
+          "path": "chunks/js-kernel-offscreen-CaDxUi-P.js",
+          "size": 3086,
+          "sha256": "78f8b20ab79f2eccaa73c348c972440596449e692c03d153d27ff3f75fe77cf4"
+        },
+        {
+          "path": "chunks/legacy-video-plugins-odAH725b.js",
+          "size": 522,
+          "sha256": "e0f903a9a49e073b2a329747fd3aac7847e8a8dc04039a17c43d7be2404b9cdd"
+        },
+        {
+          "path": "chunks/load-script-BDsaKem_.js",
+          "size": 1861,
+          "sha256": "eca34871292cd43cb7398f1011b238f471a7b94e1a350d3a66f7cd37bac29242"
+        },
+        {
+          "path": "chunks/metric-helpers-eIWnkb4V.js",
+          "size": 6966,
+          "sha256": "8bafde4d975c1de8bab44cd1854207dc721cc28b774638e82b44d086bb0cd9cd"
+        },
+        {
+          "path": "chunks/microphone-permission-33ptJgQZ.js",
+          "size": 3600,
+          "sha256": "bb6e7624beca564865b65ca5a104b5e1021b4dbd7f8b4eb05594ff212e5d0546"
+        },
+        {
+          "path": "chunks/middleware-BCeCLF9r.js",
+          "size": 27594,
+          "sha256": "5a1f879ca189cb6c7a2d1059acd1e1797d8e93041ec6cac1017ad0f3da4c6829"
+        },
+        {
+          "path": "chunks/pkg-CJcYb0Ko.js",
+          "size": 63378,
+          "sha256": "3c1ff569ee9f0c912b1e17e14ebcf495b94031d57cf5e9716b1d3bcf84d884d1"
+        },
+        {
+          "path": "chunks/protocol-B1wJl0-9.js",
+          "size": 678,
+          "sha256": "2e7dec0df5363ad10b2b525b24211a7c02f58c3ab6641255b7e3fc4874a8edf7"
+        },
+        {
+          "path": "chunks/query-string-mR1rMepQ.js",
+          "size": 928,
+          "sha256": "66c5634a68aa6e41a25e8ce0677611cb0d4add58558bbd61998f3c0f9064d2a5"
+        },
+        {
+          "path": "chunks/remote-middleware-BVgwbu6U.js",
+          "size": 1005,
+          "sha256": "1fbd1f6ee9378043c3764d7edecb8df34536ec647e433d1f172ad0e6b4f88260"
+        },
+        {
+          "path": "chunks/routing-middleware-Cc8vxXqm.js",
+          "size": 19270,
+          "sha256": "ad14235457198a0a2344c7cb56ae5641d4d96029d82b5f0fff2f93726cd305b7"
+        },
+        {
+          "path": "chunks/schema-filter-zr9itpAB.js",
+          "size": 1121,
+          "sha256": "ac4de7310cc89d2368470fbde78171639c12036b4a171a718b8473bfc7219109"
+        },
+        {
+          "path": "chunks/sentry-zHLkCY7S.js",
+          "size": 80230,
+          "sha256": "665faed788057f5fa9f1fb24296f7aa08e9b7c543867e67f15d5729c67b014cb"
+        },
+        {
+          "path": "chunks/src-B-QKhYZ9.js",
+          "size": 48114,
+          "sha256": "240fa17e5c42ace627263471003c946990834077f40dc8da172b3465046c0a92"
+        },
+        {
+          "path": "codex-work-sidepanel.html",
+          "size": 847,
+          "sha256": "d7c981870d3efdc272ead87f3ba43af46b5ef3de06c6902f6292b06b5429657b"
+        },
+        {
+          "path": "codex/build-info.json",
+          "size": 284,
+          "sha256": "c374ca1dd2da0c8c653b8ae332d4fbf879cecbe29fe2be6ffb9f7e2eb77d18d1"
+        },
+        {
+          "path": "content-scripts/chatgpt-website.js",
+          "size": 19852,
+          "sha256": "c9248613f0363af24f3e739f9e881e2d85c3acc4a5b9daf5c74cf1d85e0921ac"
+        },
+        {
+          "path": "content-scripts/codex-work-preload.js",
+          "size": 1954,
+          "sha256": "720f0c29a8fc78564f98f33562d377cad9d4046e64d547205121da1913170462"
+        },
+        {
+          "path": "content-scripts/codex.js",
+          "size": 36032,
+          "sha256": "fde52e0ea0177a2d27258ccbe6385cfa5b33a1f70c90bec046197e0079f8b646"
+        },
+        {
+          "path": "content-scripts/foreign-frame-monitor.js",
+          "size": 5373,
+          "sha256": "9c2b2b6a48ad87ec3d95f2fd112458517765e3aaf41ff6d6cb827edd4e86105a"
+        },
+        {
+          "path": "content-scripts/side-chat-tab-mentions.js",
+          "size": 18514,
+          "sha256": "0c7ca938fee48ed0a33cddbae33e20377936d0de75d3023996b6284f81cc2f66"
+        },
+        {
+          "path": "images/app-icon.png",
+          "size": 76511,
+          "sha256": "979e5947e37e579b00b07f5e0e5f12c66d9dfe3b17238652432d0ba8219a091b"
+        },
+        {
+          "path": "images/cursor-chat.png",
+          "size": 1843,
+          "sha256": "c575bc277bab1b09518433aa465be98a8c04b305fe78ed674bf016bfa350e491"
+        },
+        {
+          "path": "images/icon128.png",
+          "size": 4345,
+          "sha256": "f5074a78799a2b2675499c4ab7ab87c75e3910e36b4f452a9df0b94b653d4de8"
+        },
+        {
+          "path": "images/icon16.png",
+          "size": 587,
+          "sha256": "cd60f5c4014396c2290dbd51233223d6d60094d0e7f5be02ee58829c0017deee"
+        },
+        {
+          "path": "images/icon32.png",
+          "size": 1086,
+          "sha256": "68bfa160cafc7e0a6ef8cc56e46690fc26eea51a9a441c6a1b627496a0b4b2bd"
+        },
+        {
+          "path": "images/icon48.png",
+          "size": 1591,
+          "sha256": "781538311d7210375603fc2abcce352f9328efced33cc27589bc9903b9088bc0"
+        },
+        {
+          "path": "js-kernel-host.html",
+          "size": 615,
+          "sha256": "eb1d76839df0629cda5c73ea2077f8c77f7c28d61f085ce24ace68279970f14c"
+        },
+        {
+          "path": "js-kernel-offscreen.html",
+          "size": 390,
+          "sha256": "3c543fc561595a07ba2557f41f4426ee5b7fcffc363b42ff5203d6f671ba20eb"
+        },
+        {
+          "path": "js-kernel.html",
+          "size": 234,
+          "sha256": "3caae70a96193138621d56643e3ac50b1163b14710381539be9f386c6de84118"
+        },
+        {
+          "path": "manifest.json",
+          "size": 3462,
+          "sha256": "726bfa6938f96113039fa5e1469b0c5005a54f991037ba32c65861b512285370"
+        },
+        {
+          "path": "microphone-permission.html",
+          "size": 1086,
+          "sha256": "070e2beddc0b488004a345cd3a22abebb7f5911469d4838637f562db8780a0a7"
+        },
+        {
+          "path": "restore-favicon.js",
+          "size": 4064,
+          "sha256": "34acb6c0358c632c1921ac05b9ef990915d1fdbc736c1bee0b2b5778eac810ec"
+        }
+      ],
+      "manifest": "{\n\"update_url\": \"https://clients2.google.com/service/update2/crx\",\n\n  \"manifest_version\": 3,\n  \"name\": \"ChatGPT\",\n  \"description\": \"Control your browser with ChatGPT.\",\n  \"version\": \"1.26.1217.11231\",\n  \"icons\": {\n    \"16\": \"images/icon16.png\",\n    \"32\": \"images/icon32.png\",\n    \"128\": \"images/icon128.png\"\n  },\n  \"content_security_policy\": {\n    \"extension_pages\": \"script-src 'self' 'wasm-unsafe-eval'; object-src 'none'; connect-src 'self' http://127.0.0.1:* http://localhost:* ws://127.0.0.1:* ws://localhost:* https://ab.chatgpt.com https://chatgpt.com https://auth.openai.com https://api.openai.com https://api.openai.org https://o33249.ingest.us.sentry.io https://*.blob.core.windows.net https://*.oaiusercontent.com https://*.s3.ap-northeast-1.amazonaws.com https://*.s3.ap-northeast-2.amazonaws.com https://*.s3.ap-south-1.amazonaws.com https://*.s3.ap-southeast-1.amazonaws.com https://*.s3.ap-southeast-2.amazonaws.com https://*.s3.ca-central-1.amazonaws.com https://*.s3.eu-central-1.amazonaws.com https://*.s3.eu-south-2.amazonaws.com https://*.s3.eu-west-1.amazonaws.com https://*.s3.eu-west-2.amazonaws.com https://*.s3.us-east-1.amazonaws.com https://*.s3.us-east-2.amazonaws.com https://*.s3.us-west-1.amazonaws.com; font-src 'self' https://cdn.openai.com;\",\n    \"sandbox\": \"sandbox allow-scripts; default-src 'none'; script-src 'self' 'unsafe-eval'; worker-src blob:; connect-src 'none';\"\n  },\n  \"host_permissions\": [\n    \"<all_urls>\"\n  ],\n  \"minimum_chrome_version\": \"116\",\n  \"permissions\": [\n    \"alarms\",\n    \"bookmarks\",\n    \"debugger\",\n    \"declarativeNetRequestWithHostAccess\",\n    \"downloads\",\n    \"favicon\",\n    \"history\",\n    \"nativeMessaging\",\n    \"notifications\",\n    \"offscreen\",\n    \"scripting\",\n    \"sessions\",\n    \"storage\",\n    \"tabGroups\",\n    \"tabs\",\n    \"topSites\",\n    \"webNavigation\",\n    \"contextMenus\",\n    \"sidePanel\"\n  ],\n  \"action\": {\n    \"default_icon\": {\n      \"16\": \"images/icon16.png\",\n      \"32\": \"images/icon32.png\",\n      \"48\": \"images/icon48.png\"\n    },\n    \"default_title\": \"ChatGPT\"\n  },\n  \"commands\": {\n    \"_execute_action\": {\n      \"suggested_key\": {\n        \"default\": \"Ctrl+Shift+Period\",\n        \"mac\": \"Command+Shift+Period\"\n      }\n    },\n    \"open-codex-side-panel\": {\n      \"description\": \"Open ChatGPT side panel\"\n    }\n  },\n  \"optional_permissions\": [\n    \"downloads.open\"\n  ],\n  \"side_panel\": {\n    \"default_path\": \"codex-work-sidepanel.html\"\n  },\n  \"web_accessible_resources\": [\n    {\n      \"matches\": [\n        \"<all_urls>\"\n      ],\n      \"resources\": [\n        \"images/cursor-chat.png\"\n      ]\n    }\n  ],\n  \"background\": {\n    \"service_worker\": \"background.js\"\n  },\n  \"sandbox\": {\n    \"pages\": [\n      \"js-kernel.html\"\n    ]\n  },\n  \"content_scripts\": [\n    {\n      \"matches\": [\n        \"https://chatgpt.com/*\"\n      ],\n      \"all_frames\": false,\n      \"run_at\": \"document_start\",\n      \"js\": [\n        \"content-scripts/chatgpt-website.js\"\n      ]\n    },\n    {\n      \"matches\": [\n        \"https://chatgpt.com/*\"\n      ],\n      \"all_frames\": true,\n      \"run_at\": \"document_start\",\n      \"js\": [\n        \"content-scripts/codex-work-preload.js\"\n      ],\n      \"world\": \"MAIN\"\n    },\n    {\n      \"matches\": [\n        \"https://chatgpt.com/*\"\n      ],\n      \"all_frames\": true,\n      \"include_globs\": [\n        \"*surface=browser_side_chat*\"\n      ],\n      \"run_at\": \"document_start\",\n      \"js\": [\n        \"content-scripts/side-chat-tab-mentions.js\"\n      ],\n      \"world\": \"ISOLATED\"\n    }\n  ]\n}\n",
+      "review": null,
+      "addresses": [],
+      "coverage": {
+        "scripts": 34,
+        "parsed": 34,
+        "textOnly": [],
+        "addressLists": [],
+        "skipped": [],
+        "libraryDataFrom": "2026-12-22"
+      }
+    }
+  ]
+}

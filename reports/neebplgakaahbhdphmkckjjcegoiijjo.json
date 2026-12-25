@@ -1,0 +1,1023 @@
+{
+  "$schema": "https://fossick.middler.io/schema/results-1.json",
+  "schema": "fossick.results/1",
+  "tool": "Fossick 0.2.0",
+  "exported": "2026-12-23T04:24:44.979Z",
+  "count": 1,
+  "results": [
+    {
+      "schema": "fossick.report/1",
+      "tool": "Fossick 0.2.0",
+      "analysedAt": "2026-12-23T04:24:44.278Z",
+      "identity": {
+        "id": "neebplgakaahbhdphmkckjjcegoiijjo",
+        "name": "Keepa - Amazon Price Tracker",
+        "version": "5.81",
+        "description": "Adds price history charts and the option to be alerted on price drops to all supported Amazon sites.",
+        "author": "Keepa GmbH",
+        "homepage": "https://keepa.com",
+        "manifestVersion": 3,
+        "browser": "chromium",
+        "icon": "data:image/png;base64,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"
+      },
+      "level": "moderate",
+      "access": {
+        "score": 38,
+        "level": "moderate",
+        "raw": 48,
+        "parts": [
+          {
+            "category": "sites",
+            "severity": "high",
+            "points": 22,
+            "share": 17
+          },
+          {
+            "category": "permissions",
+            "severity": "medium",
+            "points": 26,
+            "share": 21
+          }
+        ]
+      },
+      "code": {
+        "score": 16,
+        "level": "low",
+        "raw": 18,
+        "parts": [
+          {
+            "category": "behaviour",
+            "severity": "medium",
+            "points": 18,
+            "share": 16
+          }
+        ]
+      },
+      "decision": null,
+      "signature": {
+        "status": "store",
+        "signedBy": "Chrome Web Store",
+        "summary": "Signatures verified. Published through Chrome Web Store and unchanged since."
+      },
+      "source": {
+        "name": "neebplgakaahbhdphmkckjjcegoiijjo.crx",
+        "kind": "crx",
+        "size": 89193,
+        "sha256": "a18feeb2af04147063b97ae6ab497d23074e638bf07e9ec3d28c35ecb6b780be"
+      },
+      "listing": {
+        "store": "chrome",
+        "url": "https://chromewebstore.google.com/detail/neebplgakaahbhdphmkckjjcegoiijjo",
+        "name": "Keepa - Amazon Price Tracker",
+        "publisher": null,
+        "users": "5,000,000",
+        "rating": "3.7",
+        "updated": null
+      },
+      "capabilities": [
+        "Read and change pages on keepa.com, amazon.com, amzn.com and 12 more",
+        "Read and change cookies, including sign-in sessions, for the sites it can reach",
+        "Block, redirect or change requests on sites it can reach, using rules",
+        "Watch network requests for the sites it can reach"
+      ],
+      "findings": [
+        {
+          "id": "sites-sensitive",
+          "axis": "access",
+          "category": "sites",
+          "severity": "high",
+          "points": 20,
+          "title": "Has access to AWS",
+          "detail": "These sites hold mail, files, money, code or sign-in details. Confirm the extension needs them for what it says it does.",
+          "api": null,
+          "attack": null,
+          "count": 2,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 15,
+              "column": 48,
+              "offset": 531,
+              "length": 18,
+              "excerpt": "…st_permissions\": [\"*://*.keepa.com/*\", \"*://*.amazon.com/*\", \"*://*.amzn.com/*\", \"*://*.amazon.co.uk/*\", \"*://*.amazon.de/*\", \"*://*.amazon.fr/*\", \"*://*.amazon.it/*\", \"*://*.amazo…"
+            },
+            {
+              "path": "manifest.json",
+              "line": 15,
+              "column": 48,
+              "offset": 531,
+              "length": 18,
+              "excerpt": "…st_permissions\": [\"*://*.keepa.com/*\", \"*://*.amazon.com/*\", \"*://*.amzn.com/*\", \"*://*.amazon.co.uk/*\", \"*://*.amazon.de/*\", \"*://*.amazon.fr/*\", \"*://*.amazon.it/*\", \"*://*.amazo…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:cookies",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can read and change cookies",
+          "detail": "Read and change cookies, including sign-in sessions, for the sites it can reach.",
+          "api": "cookies",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 7,
+              "column": 81,
+              "offset": 242,
+              "length": 9,
+              "excerpt": "…\"declarativeNetRequestWithHostAccess\", \"cookies\", \"contextMenus\", \"offscreen\", \"webRequest\"],"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:declarativeNetRequestWithHostAccess",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can block, redirect or change requests on sites it can reach",
+          "detail": "Block, redirect or change requests on sites it can reach, using rules.",
+          "api": "declarativeNetRequestWithHostAccess",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 7,
+              "column": 42,
+              "offset": 203,
+              "length": 37,
+              "excerpt": "…\"permissions\": [\"alarms\", \"storage\", \"declarativeNetRequestWithHostAccess\", \"cookies\", \"contextMenus\", \"offscreen\", \"webRequest\"],"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:webRequest",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can watch network requests",
+          "detail": "Watch network requests for the sites it can reach.",
+          "api": "webRequest",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 7,
+              "column": 121,
+              "offset": 282,
+              "length": 12,
+              "excerpt": "…\"cookies\", \"contextMenus\", \"offscreen\", \"webRequest\"],"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "cookies-bulk",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "medium",
+          "points": 8,
+          "title": "Reads cookies in bulk",
+          "detail": "cookies.getAll can return every cookie the extension can reach, including session cookies. Check the filter it passes and where the result goes.",
+          "api": null,
+          "attack": null,
+          "count": 2,
+          "evidence": [
+            {
+              "path": "keepa.js",
+              "line": 1272,
+              "column": 77,
+              "offset": 61510,
+              "length": 34,
+              "excerpt": "…ions = sessionIdsOf$$module$keepa(await chrome.cookies.getAll({url:a.url})), a.userSession = [...a.userSessions][0] ?? \"\", a.userSessions.has(cloud$$module$keepa.getSessionId(a.coo…"
+            },
+            {
+              "path": "keepa.js",
+              "line": 1542,
+              "column": 52,
+              "offset": 77094,
+              "length": 34,
+              "excerpt": "…et L = sessionIdsOf$$module$keepa(await chrome.cookies.getAll({url:a.url})), Q = [], O = [];"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "sites-named",
+          "axis": "access",
+          "category": "sites",
+          "severity": "low",
+          "points": 2,
+          "title": "Has access to 14 named sites",
+          "detail": "Access is limited to keepa.com, amzn.com, amazon.co.uk, amazon.de, amazon.fr, amazon.it, amazon.ca, amazon.com.mx and 6 more.",
+          "api": null,
+          "attack": null,
+          "count": 8,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 15,
+              "column": 27,
+              "offset": 510,
+              "length": 17,
+              "excerpt": "\"host_permissions\": [\"*://*.keepa.com/*\", \"*://*.amazon.com/*\", \"*://*.amzn.com/*\", \"*://*.amazon.co.uk/*\", \"*://*.amazon.de/*\", \"*://*.amazon.fr/*\", \"*://*.amazo…"
+            },
+            {
+              "path": "manifest.json",
+              "line": 15,
+              "column": 48,
+              "offset": 531,
+              "length": 18,
+              "excerpt": "…st_permissions\": [\"*://*.keepa.com/*\", \"*://*.amazon.com/*\", \"*://*.amzn.com/*\", \"*://*.amazon.co.uk/*\", \"*://*.amazon.de/*\", \"*://*.amazon.fr/*\", \"*://*.amazon.it/*\", \"*://*.amazo…"
+            },
+            {
+              "path": "manifest.json",
+              "line": 15,
+              "column": 70,
+              "offset": 553,
+              "length": 16,
+              "excerpt": "…/*.keepa.com/*\", \"*://*.amazon.com/*\", \"*://*.amzn.com/*\", \"*://*.amazon.co.uk/*\", \"*://*.amazon.de/*\", \"*://*.amazon.fr/*\", \"*://*.amazon.it/*\", \"*://*.amazon.ca/*\", \"*://*.amazon…"
+            },
+            {
+              "path": "manifest.json",
+              "line": 15,
+              "column": 90,
+              "offset": 573,
+              "length": 20,
+              "excerpt": "…//*.amazon.com/*\", \"*://*.amzn.com/*\", \"*://*.amazon.co.uk/*\", \"*://*.amazon.de/*\", \"*://*.amazon.fr/*\", \"*://*.amazon.it/*\", \"*://*.amazon.ca/*\", \"*://*.amazon.com.mx/*\", \"*://*.a…"
+            },
+            {
+              "path": "manifest.json",
+              "line": 15,
+              "column": 114,
+              "offset": 597,
+              "length": 17,
+              "excerpt": "…*.amzn.com/*\", \"*://*.amazon.co.uk/*\", \"*://*.amazon.de/*\", \"*://*.amazon.fr/*\", \"*://*.amazon.it/*\", \"*://*.amazon.ca/*\", \"*://*.amazon.com.mx/*\", \"*://*.amazon.es/*\", \"*://*.amaz…"
+            },
+            {
+              "path": "manifest.json",
+              "line": 15,
+              "column": 135,
+              "offset": 618,
+              "length": 17,
+              "excerpt": "….amazon.co.uk/*\", \"*://*.amazon.de/*\", \"*://*.amazon.fr/*\", \"*://*.amazon.it/*\", \"*://*.amazon.ca/*\", \"*://*.amazon.com.mx/*\", \"*://*.amazon.es/*\", \"*://*.amazon.co.jp/*\", \"*://*.a…"
+            },
+            {
+              "path": "manifest.json",
+              "line": 15,
+              "column": 156,
+              "offset": 639,
+              "length": 17,
+              "excerpt": "…//*.amazon.de/*\", \"*://*.amazon.fr/*\", \"*://*.amazon.it/*\", \"*://*.amazon.ca/*\", \"*://*.amazon.com.mx/*\", \"*://*.amazon.es/*\", \"*://*.amazon.co.jp/*\", \"*://*.amazon.in/*\", \"*://*.a…"
+            },
+            {
+              "path": "manifest.json",
+              "line": 15,
+              "column": 177,
+              "offset": 660,
+              "length": 17,
+              "excerpt": "…//*.amazon.fr/*\", \"*://*.amazon.it/*\", \"*://*.amazon.ca/*\", \"*://*.amazon.com.mx/*\", \"*://*.amazon.es/*\", \"*://*.amazon.co.jp/*\", \"*://*.amazon.in/*\", \"*://*.amazon.com.br/*\", \"*:/…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:offscreen",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "low",
+          "points": 2,
+          "title": "Can run hidden pages in the background",
+          "detail": "Run hidden pages in the background.",
+          "api": "offscreen",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 7,
+              "column": 108,
+              "offset": 269,
+              "length": 11,
+              "excerpt": "…HostAccess\", \"cookies\", \"contextMenus\", \"offscreen\", \"webRequest\"],"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "message-no-origin",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Accepts window messages without an obvious origin check",
+          "detail": "Any page or frame can post a message. The handler doesn't appear to check who sent it.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "keepa.js",
+              "line": 624,
+              "column": 1,
+              "offset": 23637,
+              "length": 179,
+              "excerpt": "self.addEventListener(\"message\", ({data:a}) => {"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "strip-headers",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Mentions browser security headers",
+          "detail": "The code refers to headers that stop sites being framed or running injected scripts. Check whether it removes them.",
+          "api": null,
+          "attack": null,
+          "count": 2,
+          "evidence": [
+            {
+              "path": "keepa.js",
+              "line": 1256,
+              "column": 275,
+              "offset": 60132,
+              "length": 25,
+              "excerpt": "…eader:n, operation:\"remove\"})), {header:\"Content-Security-Policy\", operation:\"set\", value:\"default-src 'none'; form-action 'none'; sandbox allow-same-origin\"}, {header:\"Content-Typ…"
+            },
+            {
+              "path": "keepa.js",
+              "line": 1400,
+              "column": 389,
+              "offset": 69082,
+              "length": 25,
+              "excerpt": "…ader:qa, operation:\"remove\"})), {header:\"Content-Security-Policy\", operation:\"set\", value:\"default-src 'none'; form-action 'none'; sandbox allow-same-origin\"},"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "request-headers",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Reads or changes request headers",
+          "detail": "Headers can carry sign-in tokens.",
+          "api": null,
+          "attack": null,
+          "count": 4,
+          "evidence": [
+            {
+              "path": "keepa.js",
+              "line": 833,
+              "column": 43,
+              "offset": 33409,
+              "length": 174,
+              "excerpt": "…sWebRequestPermission$$module$keepa && (chrome.webRequest.onHeadersReceived.addListener(a => onResponseHeaders$$module$keepa(a), {urls:[\"<all_urls>\"], types:[\"xmlhttprequest\"]}, [\"…"
+            },
+            {
+              "path": "keepa.js",
+              "line": 833,
+              "column": 219,
+              "offset": 33585,
+              "length": 190,
+              "excerpt": "…, [\"responseHeaders\", \"extraHeaders\"]), chrome.webRequest.onSendHeaders.addListener(a => onRequestHeaders$$module$keepa(a), {urls:getAmazonUrlPatterns$$module$keepa(), types:[\"xmlh…"
+            },
+            {
+              "path": "keepa.js",
+              "line": 837,
+              "column": 3,
+              "offset": 34022,
+              "length": 90,
+              "excerpt": "chrome.webRequest.onHeadersReceived.addListener(d, a, [\"responseHeaders\", \"extraHeaders\"]);"
+            },
+            {
+              "path": "keepa.js",
+              "line": 839,
+              "column": 5,
+              "offset": 34126,
+              "length": 85,
+              "excerpt": "chrome.webRequest.onSendHeaders.addListener(h, a, [\"requestHeaders\", \"extraHeaders\"]);"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "dynamic-rules",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Changes network rules while running",
+          "detail": "Rules added at run time are not visible in the package. They can block, redirect or change requests.",
+          "api": null,
+          "attack": null,
+          "count": 2,
+          "evidence": [
+            {
+              "path": "keepa.js",
+              "line": 1086,
+              "column": 62,
+              "offset": 48448,
+              "length": 66,
+              "excerpt": "…=> h.length === 0 ? Promise.resolve() : chrome.declarativeNetRequest.updateSessionRules({removeRuleIds:h}), c = async(h = []) => {"
+            },
+            {
+              "path": "keepa.js",
+              "line": 1098,
+              "column": 13,
+              "offset": 48953,
+              "length": 61,
+              "excerpt": "return [chrome.declarativeNetRequest.updateSessionRules({addRules:h}), k];"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "html-sink",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Writes HTML built at run time",
+          "detail": "If page or server content reaches innerHTML unfiltered, it can lead to script injection. Common in ordinary code, so treat this as a pointer for manual review.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "welcome.js",
+              "line": 159,
+              "column": 13,
+              "offset": 7578,
+              "length": 153,
+              "excerpt": "li.innerHTML = '<svg class=\"check\" viewBox=\"0 0 24 24\"><path fill=\"#9be061\" d=\"M9 16.2l-3.5-3.5-1.4 1.4L9 19 20.3 7.7l-1.4-1.4z\"/></svg><div…"
+            }
+          ],
+          "links": []
+        }
+      ],
+      "permissions": [
+        {
+          "name": "cookies",
+          "severity": "medium",
+          "summary": "Read and change cookies, including sign-in sessions, for the sites it can reach.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "declarativeNetRequestWithHostAccess",
+          "severity": "medium",
+          "summary": "Block, redirect or change requests on sites it can reach, using rules.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "webRequest",
+          "severity": "medium",
+          "summary": "Watch network requests for the sites it can reach.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "offscreen",
+          "severity": "low",
+          "summary": "Run hidden pages in the background.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "alarms",
+          "severity": "info",
+          "summary": "Run code on a timer.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "contextMenus",
+          "severity": "info",
+          "summary": "Add items to the right-click menu.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "storage",
+          "severity": "info",
+          "summary": "Save its own settings.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        }
+      ],
+      "hosts": [
+        {
+          "pattern": "*://*.keepa.com/*",
+          "scope": "site",
+          "host": "*.keepa.com",
+          "sensitive": null,
+          "from": "host permission"
+        },
+        {
+          "pattern": "*://*.amazon.com/*",
+          "scope": "site",
+          "host": "*.amazon.com",
+          "sensitive": "AWS",
+          "from": "host permission"
+        },
+        {
+          "pattern": "*://*.amzn.com/*",
+          "scope": "site",
+          "host": "*.amzn.com",
+          "sensitive": null,
+          "from": "host permission"
+        },
+        {
+          "pattern": "*://*.amazon.co.uk/*",
+          "scope": "site",
+          "host": "*.amazon.co.uk",
+          "sensitive": null,
+          "from": "host permission"
+        },
+        {
+          "pattern": "*://*.amazon.de/*",
+          "scope": "site",
+          "host": "*.amazon.de",
+          "sensitive": null,
+          "from": "host permission"
+        },
+        {
+          "pattern": "*://*.amazon.fr/*",
+          "scope": "site",
+          "host": "*.amazon.fr",
+          "sensitive": null,
+          "from": "host permission"
+        },
+        {
+          "pattern": "*://*.amazon.it/*",
+          "scope": "site",
+          "host": "*.amazon.it",
+          "sensitive": null,
+          "from": "host permission"
+        },
+        {
+          "pattern": "*://*.amazon.ca/*",
+          "scope": "site",
+          "host": "*.amazon.ca",
+          "sensitive": null,
+          "from": "host permission"
+        },
+        {
+          "pattern": "*://*.amazon.com.mx/*",
+          "scope": "site",
+          "host": "*.amazon.com.mx",
+          "sensitive": null,
+          "from": "host permission"
+        },
+        {
+          "pattern": "*://*.amazon.es/*",
+          "scope": "site",
+          "host": "*.amazon.es",
+          "sensitive": null,
+          "from": "host permission"
+        },
+        {
+          "pattern": "*://*.amazon.co.jp/*",
+          "scope": "site",
+          "host": "*.amazon.co.jp",
+          "sensitive": null,
+          "from": "host permission"
+        },
+        {
+          "pattern": "*://*.amazon.in/*",
+          "scope": "site",
+          "host": "*.amazon.in",
+          "sensitive": null,
+          "from": "host permission"
+        },
+        {
+          "pattern": "*://*.amazon.com.br/*",
+          "scope": "site",
+          "host": "*.amazon.com.br",
+          "sensitive": null,
+          "from": "host permission"
+        },
+        {
+          "pattern": "*://*.amazon.nl/*",
+          "scope": "site",
+          "host": "*.amazon.nl",
+          "sensitive": null,
+          "from": "host permission"
+        },
+        {
+          "pattern": "*://*.amazon.com.au/*",
+          "scope": "site",
+          "host": "*.amazon.com.au",
+          "sensitive": null,
+          "from": "host permission"
+        },
+        {
+          "pattern": "*://*.keepa.com/*",
+          "scope": "site",
+          "host": "*.keepa.com",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "*://*.amzn.com/*",
+          "scope": "site",
+          "host": "*.amzn.com",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "*://*.amazon.com/*",
+          "scope": "site",
+          "host": "*.amazon.com",
+          "sensitive": "AWS",
+          "from": "content script"
+        },
+        {
+          "pattern": "*://*.amazon.ca/*",
+          "scope": "site",
+          "host": "*.amazon.ca",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "*://*.amazon.com.mx/*",
+          "scope": "site",
+          "host": "*.amazon.com.mx",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "*://*.amazon.co.uk/*",
+          "scope": "site",
+          "host": "*.amazon.co.uk",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "*://*.amazon.de/*",
+          "scope": "site",
+          "host": "*.amazon.de",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "*://*.amazon.fr/*",
+          "scope": "site",
+          "host": "*.amazon.fr",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "*://*.amazon.it/*",
+          "scope": "site",
+          "host": "*.amazon.it",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "*://*.amazon.es/*",
+          "scope": "site",
+          "host": "*.amazon.es",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "*://*.amazon.co.jp/*",
+          "scope": "site",
+          "host": "*.amazon.co.jp",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "*://*.amazon.in/*",
+          "scope": "site",
+          "host": "*.amazon.in",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "*://*.amazon.com.br/*",
+          "scope": "site",
+          "host": "*.amazon.com.br",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "*://*.amazon.nl/*",
+          "scope": "site",
+          "host": "*.amazon.nl",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "*://*.amazon.com.au/*",
+          "scope": "site",
+          "host": "*.amazon.com.au",
+          "sensitive": null,
+          "from": "content script"
+        }
+      ],
+      "contentScripts": [
+        {
+          "matches": [
+            "*://*.keepa.com/*",
+            "*://*.amzn.com/*",
+            "*://*.amazon.com/*",
+            "*://*.amazon.ca/*",
+            "*://*.amazon.com.mx/*",
+            "*://*.amazon.co.uk/*",
+            "*://*.amazon.de/*",
+            "*://*.amazon.fr/*",
+            "*://*.amazon.it/*",
+            "*://*.amazon.es/*",
+            "*://*.amazon.co.jp/*",
+            "*://*.amazon.in/*",
+            "*://*.amazon.com.br/*",
+            "*://*.amazon.nl/*",
+            "*://*.amazon.com.au/*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "content.js"
+          ],
+          "css": [],
+          "runAt": "document_start",
+          "allFrames": true,
+          "world": "ISOLATED",
+          "scope": "site"
+        }
+      ],
+      "csp": [
+        {
+          "scope": "extension pages",
+          "declared": false,
+          "raw": "script-src 'self'; object-src 'self'",
+          "directives": [
+            {
+              "name": "script-src",
+              "values": [
+                "'self'"
+              ]
+            },
+            {
+              "name": "object-src",
+              "values": [
+                "'self'"
+              ]
+            }
+          ]
+        }
+      ],
+      "endpoints": [
+        {
+          "host": "dyn-2.keepa.com",
+          "called": true,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://dyn-2.keepa.com/app/stats/?type=uninstall&version=",
+            "https://dyn-2.keepa.com/service/bugreport/?user=&type=&version=&delayed=&timeout=",
+            "https://dyn-2.keepa.com/service/bugreport/?user=&type=&version=&delayed=",
+            "https://dyn-2.keepa.com/service/bugreport/?user=&type=&version=",
+            "https://dyn-2.keepa.com/service/bugreport/?user=&type="
+          ],
+          "files": [
+            "keepa.js"
+          ]
+        },
+        {
+          "host": "dyn.keepa.com",
+          "called": true,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://dyn.keepa.com/service/bugreport/?user=&type=",
+            "https://dyn.keepa.com/service/bugreport/?user=",
+            "https://dyn.keepa.com/",
+            "wss://dyn.keepa.com/apps/cloud/?app=&version=&dict=&cfg=&i=&tr=1&optOut=&time=&id=&wr=&offscreen=&mobile=",
+            "wss://dyn.keepa.com/apps/cloud/?app=&version=&dict=&cfg=&i=&tr=1&optOut=&time=&id=&wr=&offscreen="
+          ],
+          "files": [
+            "content.js",
+            "keepa.js"
+          ]
+        },
+        {
+          "host": "graph.keepa.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://graph.keepa.com/pricehistory.png?type=",
+            "https://graph.keepa.com/pass",
+            "https://graph.keepa.com/"
+          ],
+          "files": [
+            "content.js",
+            "keepa.js"
+          ]
+        },
+        {
+          "host": "keepa.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://keepa.com/",
+            "https://keepa.com/keepaBox.html",
+            "https://keepa.com/cdn/img/logo_circled_w.svg",
+            "https://keepa.com/settings/extension/offersPanel",
+            "https://keepa.com/cdn/dict/.bin"
+          ],
+          "files": [
+            "content.js",
+            "keepa.js",
+            "selectionHook.js"
+          ]
+        },
+        {
+          "host": "m.media-amazon.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://m.media-amazon.com/images/G/01/Merch"
+          ],
+          "files": [
+            "selectionHook.js"
+          ]
+        },
+        {
+          "host": "smile.amazon",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://smile.amazon/"
+          ],
+          "files": [
+            "keepa.js"
+          ]
+        },
+        {
+          "host": "test.keepa.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://test.keepa.com/"
+          ],
+          "files": [
+            "content.js",
+            "selectionHook.js"
+          ]
+        },
+        {
+          "host": "www.amazon",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.amazon/"
+          ],
+          "files": [
+            "keepa.js"
+          ]
+        },
+        {
+          "host": "www.amazon.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.amazon.com/"
+          ],
+          "files": [
+            "welcome.html"
+          ]
+        },
+        {
+          "host": "www.w3.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "http://www.w3.org/2000/svg"
+          ],
+          "files": [
+            "content.js"
+          ]
+        }
+      ],
+      "libraries": [],
+      "files": [
+        {
+          "path": "_metadata/verified_contents.json",
+          "size": 2450,
+          "sha256": "fb6884668b662257e6e5bf59f22a40283c282797183907b1aadd6d8000669750"
+        },
+        {
+          "path": "content.js",
+          "size": 92794,
+          "sha256": "2aa1d39a2a6972539ee8c70ebe19ae6d6745300a661f7ead1529002169c28f98"
+        },
+        {
+          "path": "icons/i128.png",
+          "size": 3413,
+          "sha256": "429745ce12fe0455831b200751e3c2ef7c90051aaa384913102d28878f871849"
+        },
+        {
+          "path": "icons/i16.png",
+          "size": 419,
+          "sha256": "eb423509f1e9ff8f6434670c99d35cdbee965c30b6058b54739dcaa899ff4edc"
+        },
+        {
+          "path": "icons/i32.png",
+          "size": 617,
+          "sha256": "b9097cf09bb5ae7550987c9bf421325c69b7a6a534218186a7a49f3f93c21155"
+        },
+        {
+          "path": "icons/i48.png",
+          "size": 2500,
+          "sha256": "e9c9215ffa1727063c169f4531d870b22989c6c8a2c5834f73a108c392f69143"
+        },
+        {
+          "path": "keepa.js",
+          "size": 135512,
+          "sha256": "2c844c16aa91ac68e878ec18a8bbb1eb2b97cb7ee80ea9f56b4b3aa92810457e"
+        },
+        {
+          "path": "manifest.json",
+          "size": 2323,
+          "sha256": "cd416f070cc9d8c5e605a0374a519edf3ef687414170c33fb1d417a01a91b7e9"
+        },
+        {
+          "path": "offscreen.html",
+          "size": 535,
+          "sha256": "7e2e98c7c296f89960f8540a98b6c2fd592653b125d5d146d6f31f04b33b1361"
+        },
+        {
+          "path": "offscreen.js",
+          "size": 22505,
+          "sha256": "0fd2cd9c9914a08a0a50dacbf9dcc209ec2d0d08597bbea56b956982762d988e"
+        },
+        {
+          "path": "options.html",
+          "size": 1829,
+          "sha256": "e52c7f35f6728b076c242cc16662b8a2206e4771a2466312c264e591e4be5b2e"
+        },
+        {
+          "path": "selectionHook.js",
+          "size": 2860,
+          "sha256": "38bb7ffcec21bf926b57e4e15c2c2cd161465cd01e292cb8cc4b6caeb90ed095"
+        },
+        {
+          "path": "welcome.html",
+          "size": 6932,
+          "sha256": "cbe08778ef7790656a7feba15a470cbac7370c39b46c2966936e06cfae1ca36e"
+        },
+        {
+          "path": "welcome.js",
+          "size": 11504,
+          "sha256": "09b67e83356c88ca619bed4aa75f2fe3c18378e73f2967644ce0ce4d72724270"
+        }
+      ],
+      "manifest": "{\n\"update_url\": \"https://clients2.google.com/service/update2/crx\",\n\n    \"name\": \"Keepa - Amazon Price Tracker\",\n    \"short_name\": \"Keepa\",\n    \"version\": \"5.81\",\n    \"permissions\": [\"alarms\", \"storage\", \"declarativeNetRequestWithHostAccess\", \"cookies\", \"contextMenus\", \"offscreen\", \"webRequest\"],\n    \"optional_permissions\": [],\n    \"author\": \"Keepa GmbH\",\n    \"background\": {\n        \"service_worker\": \"keepa.js\",\n        \"type\": \"module\"\n    },\n    \"minimum_chrome_version\": \"120\",\n    \"host_permissions\": [\"*://*.keepa.com/*\", \"*://*.amazon.com/*\", \"*://*.amzn.com/*\", \"*://*.amazon.co.uk/*\", \"*://*.amazon.de/*\", \"*://*.amazon.fr/*\", \"*://*.amazon.it/*\", \"*://*.amazon.ca/*\", \"*://*.amazon.com.mx/*\", \"*://*.amazon.es/*\", \"*://*.amazon.co.jp/*\", \"*://*.amazon.in/*\", \"*://*.amazon.com.br/*\", \"*://*.amazon.nl/*\", \"*://*.amazon.com.au/*\"],\n    \"web_accessible_resources\": [{\n            \"resources\": [\"selectionHook.js\"],\n            \"matches\": [\"*://*.amzn.com/*\", \"*://*.amazon.com/*\", \"*://*.amazon.ca/*\", \"*://*.amazon.com.mx/*\", \"*://*.amazon.co.uk/*\", \"*://*.amazon.de/*\", \"*://*.amazon.fr/*\", \"*://*.amazon.it/*\", \"*://*.amazon.es/*\", \"*://*.amazon.co.jp/*\", \"*://*.amazon.in/*\", \"*://*.amazon.com.br/*\", \"*://*.amazon.nl/*\", \"*://*.amazon.com.au/*\"]\n        }\n    ],\n    \"manifest_version\": 3,\n    \"options_page\": \"options.html\",\n    \"homepage_url\": \"https://keepa.com\",\n    \"content_scripts\": [{\n            \"all_frames\": true,\n            \"js\": [\"content.js\"],\n            \"matches\": [\"*://*.keepa.com/*\", \"*://*.amzn.com/*\", \"*://*.amazon.com/*\", \"*://*.amazon.ca/*\", \"*://*.amazon.com.mx/*\", \"*://*.amazon.co.uk/*\", \"*://*.amazon.de/*\", \"*://*.amazon.fr/*\", \"*://*.amazon.it/*\", \"*://*.amazon.es/*\", \"*://*.amazon.co.jp/*\", \"*://*.amazon.in/*\", \"*://*.amazon.com.br/*\", \"*://*.amazon.nl/*\", \"*://*.amazon.com.au/*\"],\n            \"run_at\": \"document_start\"\n        }\n    ],\n\t\"action\": {\n\t\t\"default_icon\": {\n\t\t\t\"32\": \"icons/i32.png\",\n\t\t\t\"48\": \"icons/i48.png\"\n\t\t},\n\t\t\"default_title\": \"Keepa automatically loads on Amazon product pages.\"\n\t},\n    \"description\": \"Adds price history charts and the option to be alerted on price drops to all supported Amazon sites.\",\n    \"icons\": {\n        \"128\": \"icons/i128.png\",\n        \"16\": \"icons/i16.png\",\n        \"32\": \"icons/i32.png\",\n        \"48\": \"icons/i48.png\"\n    }\n}",
+      "review": null,
+      "addresses": [],
+      "coverage": {
+        "scripts": 5,
+        "parsed": 5,
+        "textOnly": [],
+        "addressLists": [],
+        "skipped": [],
+        "libraryDataFrom": "2026-12-22"
+      }
+    }
+  ]
+}

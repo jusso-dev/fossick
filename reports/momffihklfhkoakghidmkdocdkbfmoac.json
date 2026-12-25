@@ -1,0 +1,555 @@
+{
+  "$schema": "https://fossick.middler.io/schema/results-1.json",
+  "schema": "fossick.results/1",
+  "tool": "Fossick 0.2.0",
+  "exported": "2026-12-25T21:59:19.958Z",
+  "count": 1,
+  "results": [
+    {
+      "schema": "fossick.report/1",
+      "tool": "Fossick 0.2.0",
+      "analysedAt": "2026-12-25T21:59:19.800Z",
+      "identity": {
+        "id": "momffihklfhkoakghidmkdocdkbfmoac",
+        "name": "Контур.Расширение",
+        "version": "3.2.13",
+        "description": "Расширение для сервиса Диагностики и выполнения криптографических операций в сервисах Контура",
+        "author": "",
+        "homepage": null,
+        "manifestVersion": 3,
+        "browser": "chromium",
+        "icon": "data:image/png;base64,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"
+      },
+      "level": "very high",
+      "access": {
+        "score": 78,
+        "level": "very high",
+        "raw": 151,
+        "parts": [
+          {
+            "category": "sites",
+            "severity": "critical",
+            "points": 45,
+            "share": 23
+          },
+          {
+            "category": "permissions",
+            "severity": "high",
+            "points": 56,
+            "share": 29
+          },
+          {
+            "category": "combinations",
+            "severity": "high",
+            "points": 40,
+            "share": 21
+          },
+          {
+            "category": "content-scripts",
+            "severity": "medium",
+            "points": 10,
+            "share": 5
+          }
+        ]
+      },
+      "code": {
+        "score": 24,
+        "level": "low",
+        "raw": 28,
+        "parts": [
+          {
+            "category": "behaviour",
+            "severity": "high",
+            "points": 28,
+            "share": 24
+          }
+        ]
+      },
+      "decision": null,
+      "signature": {
+        "status": "store",
+        "signedBy": "Chrome Web Store",
+        "summary": "Signatures verified. Published through Chrome Web Store and unchanged since."
+      },
+      "source": {
+        "name": "momffihklfhkoakghidmkdocdkbfmoac.crx",
+        "kind": "crx",
+        "size": 13860,
+        "sha256": "255ed818e19749d860a0f6b0e3c287610c657c297093c767070a45792aba3906"
+      },
+      "listing": {
+        "store": "chrome",
+        "url": "https://chromewebstore.google.com/detail/momffihklfhkoakghidmkdocdkbfmoac",
+        "name": "Контур.Расширение",
+        "publisher": null,
+        "users": "4,000,000",
+        "rating": "3.7",
+        "updated": null
+      },
+      "capabilities": [
+        "Read and change the pages you visit, on every site",
+        "List, disable or remove other extensions, including security tools",
+        "Exchange messages with a program installed on the computer, outside the browser sandbox",
+        "Run code inside pages on the sites it can reach",
+        "See the address and title of every open tab"
+      ],
+      "findings": [
+        {
+          "id": "sites-all",
+          "axis": "access",
+          "category": "sites",
+          "severity": "critical",
+          "points": 45,
+          "title": "Can reach every site you visit",
+          "detail": "This is standing access. The extension can read and change pages, and send requests with your sign-in cookies, on any matching site without asking again. A hijacked update would inherit it.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 16,
+              "column": 18,
+              "offset": 337,
+              "length": 10,
+              "excerpt": "\"matches\": [ \"<all_urls>\" ],"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:management",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "high",
+          "points": 20,
+          "title": "Can list, disable or remove other extensions",
+          "detail": "List, disable or remove other extensions, including security tools.",
+          "api": "management",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 25,
+              "column": 18,
+              "offset": 540,
+              "length": 12,
+              "excerpt": "\"permissions\": [\"management\", \"nativeMessaging\", \"tabs\", \"scripting\"],"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:nativeMessaging",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "high",
+          "points": 20,
+          "title": "Can exchange messages with a program installed on the computer",
+          "detail": "Exchange messages with a program installed on the computer, outside the browser sandbox.",
+          "api": "nativeMessaging",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 25,
+              "column": 32,
+              "offset": 554,
+              "length": 17,
+              "excerpt": "\"permissions\": [\"management\", \"nativeMessaging\", \"tabs\", \"scripting\"],"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "combo-scripting",
+          "axis": "access",
+          "category": "combinations",
+          "severity": "high",
+          "points": 20,
+          "title": "Can run code in any page on demand",
+          "detail": "The extension can inject scripts into any open page at any time, not only the scripts listed in its manifest.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 25,
+              "column": 59,
+              "offset": 581,
+              "length": 11,
+              "excerpt": "…management\", \"nativeMessaging\", \"tabs\", \"scripting\"],"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "combo-native",
+          "axis": "access",
+          "category": "combinations",
+          "severity": "high",
+          "points": 20,
+          "title": "Links web pages to a program on the computer",
+          "detail": "Reaching every site and a local program gives web content a path out of the browser sandbox. Review the native program as well.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 25,
+              "column": 32,
+              "offset": 554,
+              "length": 17,
+              "excerpt": "\"permissions\": [\"management\", \"nativeMessaging\", \"tabs\", \"scripting\"],"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "manage-extensions",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "high",
+          "points": 20,
+          "title": "Can switch off or remove other extensions",
+          "detail": "Malicious extensions use this to disable security tools.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "background.js",
+              "line": 94,
+              "column": 4,
+              "offset": 2191,
+              "length": 50,
+              "excerpt": "chrome.management.setEnabled(id, enable, callback);"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:scripting",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can run code inside pages on the sites it can reach",
+          "detail": "Run code inside pages on the sites it can reach.",
+          "api": "scripting",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 25,
+              "column": 59,
+              "offset": 581,
+              "length": 11,
+              "excerpt": "…management\", \"nativeMessaging\", \"tabs\", \"scripting\"],"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:tabs",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can see the address and title of every open tab",
+          "detail": "See the address and title of every open tab.",
+          "api": "tabs",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 25,
+              "column": 51,
+              "offset": 573,
+              "length": 6,
+              "excerpt": "…ons\": [\"management\", \"nativeMessaging\", \"tabs\", \"scripting\"],"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "content-all",
+          "axis": "access",
+          "category": "content-scripts",
+          "severity": "medium",
+          "points": 8,
+          "title": "Runs its own code on every page",
+          "detail": "Content scripts load automatically on each matching page and can read what is shown and typed there.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 12,
+              "column": 2,
+              "offset": 241,
+              "length": 17,
+              "excerpt": "\"content_scripts\": ["
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "native-message",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "medium",
+          "points": 8,
+          "title": "Talks to a program on the computer",
+          "detail": "Find out which program this is and review it as well. Fossick can only see the extension's side.",
+          "api": null,
+          "attack": null,
+          "count": 2,
+          "evidence": [
+            {
+              "path": "background.js",
+              "line": 250,
+              "column": 12,
+              "offset": 5945,
+              "length": 37,
+              "excerpt": "port = chrome.runtime.connectNative(\"kd.nc\");"
+            },
+            {
+              "path": "background.js",
+              "line": 332,
+              "column": 12,
+              "offset": 7893,
+              "length": 45,
+              "excerpt": "port = chrome.runtime.connectNative(\"kontur.plugin\");"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "content-early",
+          "axis": "access",
+          "category": "content-scripts",
+          "severity": "low",
+          "points": 2,
+          "title": "Runs before the page loads, in every frame",
+          "detail": "The scripts start first and also run inside embedded frames, such as payment and sign-in forms.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 19,
+              "column": 14,
+              "offset": 435,
+              "length": 16,
+              "excerpt": "\"run_at\": \"document_start\""
+            }
+          ],
+          "links": []
+        }
+      ],
+      "permissions": [
+        {
+          "name": "management",
+          "severity": "high",
+          "summary": "List, disable or remove other extensions, including security tools.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "nativeMessaging",
+          "severity": "high",
+          "summary": "Exchange messages with a program installed on the computer, outside the browser sandbox.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "scripting",
+          "severity": "medium",
+          "summary": "Run code inside pages on the sites it can reach.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "tabs",
+          "severity": "medium",
+          "summary": "See the address and title of every open tab.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        }
+      ],
+      "hosts": [
+        {
+          "pattern": "<all_urls>",
+          "scope": "all",
+          "host": "every site",
+          "sensitive": null,
+          "from": "host permission"
+        },
+        {
+          "pattern": "<all_urls>",
+          "scope": "all",
+          "host": "every site",
+          "sensitive": null,
+          "from": "content script"
+        }
+      ],
+      "contentScripts": [
+        {
+          "matches": [
+            "<all_urls>"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "content.js"
+          ],
+          "css": [],
+          "runAt": "document_start",
+          "allFrames": true,
+          "world": "ISOLATED",
+          "scope": "all"
+        }
+      ],
+      "csp": [
+        {
+          "scope": "extension pages",
+          "declared": false,
+          "raw": "script-src 'self'; object-src 'self'",
+          "directives": [
+            {
+              "name": "script-src",
+              "values": [
+                "'self'"
+              ]
+            },
+            {
+              "name": "object-src",
+              "values": [
+                "'self'"
+              ]
+            }
+          ]
+        }
+      ],
+      "endpoints": [
+        {
+          "host": "addons.opera.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://addons.opera.com/*/extensions/details/kontur.extension"
+          ],
+          "files": [
+            "background.js"
+          ]
+        },
+        {
+          "host": "chrome.google.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://chrome.google.com/webstore/detail/**",
+            "https://chrome.google.com/webstore/detail/*"
+          ],
+          "files": [
+            "background.js"
+          ]
+        },
+        {
+          "host": "chromewebstore.google.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://chromewebstore.google.com/detail/**",
+            "https://chromewebstore.google.com/detail/*"
+          ],
+          "files": [
+            "background.js"
+          ]
+        },
+        {
+          "host": "microsoftedge.microsoft.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://microsoftedge.microsoft.com/addons/detail/**",
+            "https://microsoftedge.microsoft.com/addons/detail/*"
+          ],
+          "files": [
+            "background.js"
+          ]
+        }
+      ],
+      "libraries": [],
+      "files": [
+        {
+          "path": "_locales/ru/messages.json",
+          "size": 287,
+          "sha256": "99aa20eb2cf9e357b8e3098368325c5878b696cddf5b7d467f76124674599b2b"
+        },
+        {
+          "path": "_metadata/verified_contents.json",
+          "size": 1985,
+          "sha256": "ea756784ca8674d20917dfbe913f651bc959e2495eb00a0f4b9aa7015588e64d"
+        },
+        {
+          "path": "background.js",
+          "size": 12140,
+          "sha256": "8004c0d6a38d34f89ce2c1bc6c898b42966fe58e7843ba01d237e82eebabee23"
+        },
+        {
+          "path": "content.js",
+          "size": 5814,
+          "sha256": "ab8fc4159a9a0385e063fc7718945053e49ab2feef50bfa77ff2ca64d1c8ae93"
+        },
+        {
+          "path": "kontur-128.png",
+          "size": 2593,
+          "sha256": "98fc7e984eacfbd910cd818b7b1b798dbabaae70dc5f337215e4233708663e86"
+        },
+        {
+          "path": "kontur-16.png",
+          "size": 413,
+          "sha256": "cf48ab0212182136111aafd28571d87150bb4c6f07e6779f0417f03e072bb60c"
+        },
+        {
+          "path": "kontur-48.png",
+          "size": 987,
+          "sha256": "a5725e5b837f3b2ba8afa4b37581e6381daa89b460c96dc8ef86e308f5732de9"
+        },
+        {
+          "path": "manifest.json",
+          "size": 1106,
+          "sha256": "79910332cf4f192a17e086ae6970083e8614d08748bd6a7d6ecb7e0c23ea0579"
+        }
+      ],
+      "manifest": "{\r\n\t\"name\": \"__MSG_name__\",\r\n\t\"description\": \"__MSG_description__\",\r\n\t\"manifest_version\": 3,\r\n\t\"version\": \"3.2.13\",\r\n\t\"icons\": {\r\n\t\t\"16\": \"kontur-16.png\",\r\n\t\t\"48\": \"kontur-48.png\",\r\n\t\t\"128\": \"kontur-128.png\"\r\n\t},\r\n\t\"default_locale\": \"ru\",\r\n\t\"content_scripts\": [\r\n\t\t{\r\n\t\t\t\"all_frames\": true,\r\n\t\t\t\"js\": [ \"content.js\" ],\r\n\t\t\t\"matches\": [ \"<all_urls>\" ],\r\n\t\t\t\"match_origin_as_fallback\": true,\r\n\t\t\t\"match_about_blank\": true,\r\n\t\t\t\"run_at\": \"document_start\"\r\n\t\t}\r\n\t],\r\n\t\"background\": {\r\n\t\t\"service_worker\": \"background.js\"\r\n\t},\r\n\t\"permissions\": [\"management\", \"nativeMessaging\", \"tabs\", \"scripting\"],\r\n\t\"host_permissions\": [\"<all_urls>\"],\r\n\t\"update_url\": \"https://clients2.google.com/service/update2/crx\",\r\n\t\"key\": \"MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAqXswJeY+RqA6UoDzBLsFx+UEtE1O0+l1HeJLNWFeQyv7ejyzFCfducNzsM5tx3EVP7W1azdnXqs68pJixaehfHi6tROlxF+RdXOiEfPPttdxKwcMprNIjSM0ceqtb8ZMa2FhnNnpdesP3DuDB/DFr5ulHcP4Gti6mRRbhhxDwbqmiD6J7JyZQjcB0LsEMmepPbU1zom81Cv/4sDDGTmZT7eVBWVYm1VvdtDlw/aExiImFgfqdnRKn5vY82Xmwz3CoM9X9OdU2K+WyefogESFaEH5+n8+FauYFtHoG5/vwSYSiQu1e0+nxOspCasI+Gia7ctr4SIdMNtyg0h2MHN8YwIDAQAB\"\r\n}",
+      "review": null,
+      "addresses": [],
+      "coverage": {
+        "scripts": 2,
+        "parsed": 2,
+        "textOnly": [],
+        "addressLists": [],
+        "skipped": [],
+        "libraryDataFrom": "2026-12-22"
+      }
+    }
+  ]
+}

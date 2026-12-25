@@ -1,0 +1,5138 @@
+{
+  "$schema": "https://fossick.middler.io/schema/results-1.json",
+  "schema": "fossick.results/1",
+  "tool": "Fossick 0.2.0",
+  "exported": "2026-12-25T21:59:27.648Z",
+  "count": 1,
+  "results": [
+    {
+      "schema": "fossick.report/1",
+      "tool": "Fossick 0.2.0",
+      "analysedAt": "2026-12-25T21:59:14.601Z",
+      "identity": {
+        "id": "oocalimimngaihdkbihfgmpkcpnmlaoa",
+        "name": "Netflix Party is now Teleparty",
+        "version": "5.9.4",
+        "description": "Watch Netflix, Youtube, Disney Plus, Max and more in sync with friends",
+        "author": "",
+        "homepage": null,
+        "manifestVersion": 3,
+        "browser": "chromium",
+        "icon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAQQAAAEECAYAAADOCEoKAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAACHJJREFUeNrs3d1xE0cAwHGRcQHnClAJ4pUHEBXEqQC5gqAKbFdgXAF2BZgKLPvBr7gDlApQCdmNV8QwkOjjpNvd+/1mbpSZYH2srL/39qTTYAAAAAAAAAAAAAAAAAAAAACQl2er/sOvr15OwsVbQ8aGHg7v7qeGIW8Ha/zbYdjGhgzq9ZshAAQBEARAEABBAAQBEARAEABBAAQBEARAEABBAAQBEARAEABBAAQBEARAEABBAAQBEARAEABBAAQBEARAEABBABAEQBAAQQAEARAEQBAAQQAEARAEQBAAQQAEARAEQBAAQQAEARAEIGMHa/zbWeGP9XXYxgXf/3nYrgq//2TuWV8e6NdXL0/DxUnBD2F2eHf/xq8sdhkAQQAEARAEQBAAQQAEARAEQBAAQQDKdGAIKNHXVy+bcDEK2/Iyeh624Qo/Pg/bX+m/H8K2iJeHd/cLQYD8X/zD9KKP2+snIWj7dhYpEHG7TZGYCwJ0/9f/aPDvJ1SHe7rpJt1e3N6l+xKDMEuBuK59FiEI5DQLiBF4+2QXIAfxfk3S9iHczzh7uEpxmAsCtBuC+EL7PcWgBMtdl/Nw36/D5acQhktBgO1mA3+mv7pNwQ8lRuwoPJ7zcBmjcFH6rMFhR/YagrB9CP/5Je2jN5U8tCY9ni/x8aXgCQKsEIJJ5Q93UnIYBIFdhqDpUQj+KwyNIND3GJz2NAS/CsNpCXfWoiJth2AcLuIi28hofLfGcBLGJh5NmR7e3c/MEOhDDGIIbsTgl+K43MRxynU3QhBoIwSjsH0epHf38b/epTCMBIHaYjAxK9h4tvA5jZ81BIoPQZPWCiZGYyvxKMTrtLbQ+eckzBDYNAY3YtCaSdqFaASB4tYLBo+HE+0itL8L8aXrdQVBYN0YxJlBYzR2ohl0vNgoCKwagyMx2GsUjgSBXGMQ93E/isFeo/CxiyMQgsD/xWAcLj4YiU58SOMvCGSzZvDRSHTq4z7XFASB/4qBNYN81hRGgkBXMWisGWS5ptAIAl2IM4OhYcjKMD0vgsBeZwdxAdGbjvI0Ss+PILCXGEwG3o6cu8kuD0cKAssYxCnpuZEowvmuztcoCCxZRCzHctFXENjJ7ODUukFxRrs4T6MgiEEMwYmRKNJJ2+9PEASsG3j+BIFvRxXGRqJo4zaPOghCf2PQmB3UM0to612MgtBfNX23Yt8tv1tSENhodjAcPH77MvX4s433JghCP52YHVQ5S9j6aJEg9HN2MDESVZpsO0sQhB5OLQ2B51cQWB5ZMDuof5bQCAIr/bIMrB3UbqvoC4LpJJ5nQejh7sJ44CxIfTHc9GzNgtAfbw2B51sQWDoyBJ5vQWD5NWwWE/ul2eTr4AShH343BJ53QcDugud9LQfGrPrdhVHPdhcWYXsI2+1P/t/rweOp4voyHnG3YXR4d/8gCPRpdjAP23XYrlb55U+RfJvGZtiD518Q+O6vYs0hOAsRuFznh1I04jZNZxs6qTgMaz3/1hDqN670cb0P24t1Y/CTOMSff5Gur/fPvyDUv35Q4xrBH+GFPA3boo0rjNcTry9eb7r+2n4PxoJAjbOD+GJ9E16817u48nS9byqMwkgQiJ5XGIOHXd5Iuv7aovBcEFjrL0MBpruOwQ9RODZDQBDydL3t4uGGuw/vBYGa1PAGnEWHf63PKtl1aASh5zb9PHyGLto6mrDBLCHe7kWffh8EgdxnB11P298PKjwUKQj9M6xk7aDTF2O6/esKxnIkCIJQuk/ux37XEQSBnM3cD7sMEM273l34YbdhLgjQYRDcH0EAdmOlty8LAqym9EOPQ0GA9pT+rs9bQQDWIgjkauT+CAJ8m6J/ffVymMMdSfejEQTo1pH7IQiwlMsX1NbwzVcrnVxGEMjZqOvdhnT74wrGciEI1OCk57cvCPDEpKuTvaTbndQwiKuej1IQKMF5eHE2e45BvL3zSsZvvuo/FARKMOrgxXk+qOe9B4JAlbsOp3uaHbyrZVchuRUEanSy6yik6z+vbNx8+zNVRyF+lHfa5glUnqwZTCocs5WDYIZAkbsPYfvc1tGHdD2fK41BPPOUNQSqNwzbTXgx32wahvhz8efj9QzqOCntVrMDuwzUIMYgvrDjX8F4uvR4huSHn+1OpN2CeOQgvhX5qOIIPPVJEOjrjOFd2uKLP17MfghHH80EAfodgW+7C+usH1hDALMDQYCeuBIEIJqv+oEmQQCzA0GAHrkUBCC6XvfogiBAvS42/UFBgLrExcSZIADR2TY/LAhQ1+zgUhCArWcHggBmB4IAFZq2cSWCAOWbhdnBtSAArc0OBAHK936TDzEJAtRnPmjhyIIgQB2O2zwVvSBA2bsKs7avVBCgPPFcidNdXLEgQFniLsIfu7pyQYCyHG96rgNBgLqctfUGJEGAsl2GGJzu+kYEAfIXFxGP93FDggCZxyBsb/Z1Y4IAmceg7TcfCQKIgSCAGAgClGzWVQwiXwcP+bjc19EEMwTI27TrGJghQPf++WzCLj65aIYAZYmLhy9yiUHfZgizwu//3OunKmf7eCuyIPxCqvDM7yEZzAqO2zwPoiBAmWsFFznOCgQB9it+ZHm6y/MYCALkb5bWCorZVRUEEAJBACEQBGjbIq0RXOR65EAQYPdiBD7Fy64+iCQIIAKCAB2uCdwOHr9ufdaHBywI8PjuwUV68c8Hjyc1fejjQAgCuYovzKuWr3ORXvzfQlDr1F8QqC4Iub/Nt0Y+/gwIAiAIgCAAggAIAiAIgCAAggAIAiAIgCAAggAIAiAIgCAAggAIAiAIgCAAggAIAiAIgCAAggAIAiAIgCAAggAgCIAgAIIACAIgCMC6DgxBtWaF3/+5pxAAAAAAAAAAAAAAAAAAAKC3/hZgAF9BReJGCGpNAAAAAElFTkSuQmCC"
+      },
+      "level": "moderate",
+      "access": {
+        "score": 27,
+        "level": "moderate",
+        "raw": 32,
+        "parts": [
+          {
+            "category": "sites",
+            "severity": "high",
+            "points": 20,
+            "share": 17
+          },
+          {
+            "category": "permissions",
+            "severity": "medium",
+            "points": 10,
+            "share": 8
+          },
+          {
+            "category": "surface",
+            "severity": "low",
+            "points": 2,
+            "share": 2
+          }
+        ]
+      },
+      "code": {
+        "score": 16,
+        "level": "low",
+        "raw": 18,
+        "parts": [
+          {
+            "category": "remote-code",
+            "severity": "medium",
+            "points": 8,
+            "share": 7
+          },
+          {
+            "category": "behaviour",
+            "severity": "low",
+            "points": 6,
+            "share": 5
+          },
+          {
+            "category": "network",
+            "severity": "low",
+            "points": 4,
+            "share": 4
+          }
+        ]
+      },
+      "decision": null,
+      "signature": {
+        "status": "store",
+        "signedBy": "Chrome Web Store",
+        "summary": "Signatures verified. Published through Chrome Web Store and unchanged since."
+      },
+      "source": {
+        "name": "oocalimimngaihdkbihfgmpkcpnmlaoa.crx",
+        "kind": "crx",
+        "size": 15943996,
+        "sha256": "e7438fa5298fa17e8d7d683a9cce5ee201e62fa91c6057c5ad83df544b340d8b"
+      },
+      "listing": {
+        "store": "chrome",
+        "url": "https://chromewebstore.google.com/detail/oocalimimngaihdkbihfgmpkcpnmlaoa",
+        "name": "Netflix Party is now Teleparty",
+        "publisher": null,
+        "users": "9,000,000",
+        "rating": "4.0",
+        "updated": null
+      },
+      "capabilities": [
+        "Run code inside pages on the sites it can reach"
+      ],
+      "findings": [
+        {
+          "id": "sites-optional-all",
+          "axis": "access",
+          "category": "sites",
+          "severity": "high",
+          "points": 20,
+          "title": "Can ask for access to every site later",
+          "detail": "Access to every site is optional, so the browser prompts before granting it. Check what the extension does once a user accepts.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 40,
+              "column": 10,
+              "offset": 989,
+              "length": 7,
+              "excerpt": "\"*://*/*\""
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:scripting",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can run code inside pages on the sites it can reach",
+          "detail": "Run code inside pages on the sites it can reach.",
+          "api": "scripting",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 75,
+              "column": 5,
+              "offset": 1606,
+              "length": 11,
+              "excerpt": "\"scripting\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "remote-script",
+          "axis": "code",
+          "category": "remote-code",
+          "severity": "medium",
+          "points": 8,
+          "title": "Loads code from another server",
+          "detail": "It asks for a script from another server with importScripts or import(). Manifest V3 refuses to run that, so this is probably left over from a website version, but it doesn't belong in a reviewed package.",
+          "api": null,
+          "attack": null,
+          "count": 2,
+          "evidence": [
+            {
+              "path": "firebase-messaging-sw.js",
+              "line": 6,
+              "column": 337,
+              "offset": 631,
+              "length": 74,
+              "excerpt": "…(r,a)}c((n=n.apply(e,t||[])).next())})};importScripts(\"https://www.gstatic.com/firebasejs/8.10.0/firebase-app.js\"),importScripts(\"https://www.gstatic.com/firebasejs/8.10.0/firebase…"
+            },
+            {
+              "path": "firebase-messaging-sw.js",
+              "line": 6,
+              "column": 412,
+              "offset": 706,
+              "length": 80,
+              "excerpt": "…com/firebasejs/8.10.0/firebase-app.js\"),importScripts(\"https://www.gstatic.com/firebasejs/8.10.0/firebase-messaging.js\"),firebase.initializeApp({apiKey:\"AIzaSyDmxz7HsfNuhW52Mti-Q9l…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:activeTab",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "low",
+          "points": 2,
+          "title": "Can reach the current tab when you click the extension",
+          "detail": "Reach the current tab when you click the extension.",
+          "api": "activeTab",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 73,
+              "column": 5,
+              "offset": 1574,
+              "length": 11,
+              "excerpt": "\"activeTab\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "exposed-files",
+          "axis": "access",
+          "category": "surface",
+          "severity": "low",
+          "points": 2,
+          "title": "Any website can load some of its files",
+          "detail": "Pages can open img/*, html/*.html, css/*, web/* and 4 more. That reveals the extension is installed, and framing an exposed page can trick users into clicking in it.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 23,
+              "column": 3,
+              "offset": 711,
+              "length": 26,
+              "excerpt": "\"web_accessible_resources\": ["
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "html-sink",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Writes HTML built at run time",
+          "detail": "If page or server content reaches innerHTML unfiltered, it can lead to script injection. Common in ordinary code, so treat this as a pointer for manual review.",
+          "api": null,
+          "attack": null,
+          "count": 1197,
+          "evidence": [
+            {
+              "path": "browse_scripts/amazon/amazon_browse_injected_bundled.js",
+              "line": 381,
+              "column": 13,
+              "offset": 16936,
+              "length": 73,
+              "excerpt": "nativePartyButton.innerHTML = `<span>${getNativePartyLabelHTML()}</span>`;"
+            },
+            {
+              "path": "browse_scripts/amazon/amazon_browse_injected_bundled.js",
+              "line": 410,
+              "column": 13,
+              "offset": 18508,
+              "length": 73,
+              "excerpt": "nativePartyButton.innerHTML = `<span>${getNativePartyLabelHTML()}</span>`;"
+            },
+            {
+              "path": "browse_scripts/appletv/appletv_browse_injected_bundled.js",
+              "line": 413,
+              "column": 5,
+              "offset": 17575,
+              "length": 58,
+              "excerpt": "tp.innerHTML = `<span>${getNativePartyLabelHTML()}</span>`;"
+            },
+            {
+              "path": "browse_scripts/crave/crave_browse_injected_bundled.js",
+              "line": 375,
+              "column": 5,
+              "offset": 16251,
+              "length": 73,
+              "excerpt": "nativePartyButton.innerHTML = `<span>${getNativePartyLabelHTML()}</span>`;"
+            },
+            {
+              "path": "browse_scripts/crunchyroll/crunchyroll_browse_injected_bundled.js",
+              "line": 540,
+              "column": 13,
+              "offset": 23128,
+              "length": 73,
+              "excerpt": "nativePartyButton.innerHTML = `<span>${getNativePartyLabelHTML()}</span>`;"
+            },
+            {
+              "path": "browse_scripts/crunchyroll/crunchyroll_browse_injected_bundled.js",
+              "line": 553,
+              "column": 13,
+              "offset": 24047,
+              "length": 73,
+              "excerpt": "nativePartyButton.innerHTML = `<span>${getNativePartyLabelHTML()}</span>`;"
+            },
+            {
+              "path": "browse_scripts/disney/disney_browse_injected_bundled.js",
+              "line": 376,
+              "column": 5,
+              "offset": 16308,
+              "length": 135,
+              "excerpt": "nativePartyButton.innerHTML = `<span style=\"width: unset; text-wrap: nowrap; text-align: center; \">${getNativePartyLabelHTML()}</span>`;"
+            },
+            {
+              "path": "browse_scripts/espn/espn_browse_injected_bundled.js",
+              "line": 659,
+              "column": 9,
+              "offset": 27919,
+              "length": 31,
+              "excerpt": "overlay.innerHTML = TP_MARK_SVG;"
+            },
+            {
+              "path": "browse_scripts/f1_tv/f1_tv_browse_injected_bundled.js",
+              "line": 404,
+              "column": 5,
+              "offset": 17135,
+              "length": 73,
+              "excerpt": "nativePartyButton.innerHTML = `<span>${getNativePartyLabelHTML()}</span>`;"
+            },
+            {
+              "path": "browse_scripts/foxone/foxone_browse_injected_bundled.js",
+              "line": 376,
+              "column": 5,
+              "offset": 16338,
+              "length": 134,
+              "excerpt": "nativePartyButton.innerHTML = `<span style=\"width: unset; text-wrap: nowrap; text-align: center;\">${getNativePartyLabelHTML()}</span>`;"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "message-no-origin",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Accepts window messages without an obvious origin check",
+          "detail": "Any page or frame can post a message. The handler doesn't appear to check who sent it.",
+          "api": null,
+          "attack": null,
+          "count": 6,
+          "evidence": [
+            {
+              "path": "browse_scripts/netflix/netflix_browse_bundled.js",
+              "line": 6,
+              "column": 81783,
+              "offset": 82077,
+              "length": 600,
+              "excerpt": "…\"tpLoadNetflixData\",lastFetch:e},\"*\")});window.addEventListener(\"message\",t=>{if(\"tpNetflixBrowseReady\"===t.data.type&&i(),\"tpSetNetflixData\"===t.data.type){const i=t.data.data,r=i…"
+            },
+            {
+              "path": "browse_scripts/netflix/netflix_browse_injected_bundled.js",
+              "line": 6,
+              "column": 17156,
+              "offset": 17450,
+              "length": 108,
+              "excerpt": "…eviceList:n,watchHistoryList:o}},\"*\")});window.addEventListener(\"message\",n=>{if(\"tpLoadNetflixData\"===n.data.type){const o=n.data.lastFetch;t(o)}})}}})();"
+            },
+            {
+              "path": "bug_report/bug_report_injector_bundled.js",
+              "line": 6,
+              "column": 1365,
+              "offset": 1659,
+              "length": 327,
+              "excerpt": "…_OPEN\"===(null==t?void 0:t.type)&&c()}),window.addEventListener(\"message\",t=>{var o,e,c;\"TP_BUG_REPORT_CLOSE\"===(null===(o=t.data)||void 0===o?void 0:o.type)?n():\"TP_BUG_REPORT_ISS…"
+            },
+            {
+              "path": "content_scripts/crunchyroll/crunchyroll_injected_bundled.js",
+              "line": 130,
+              "column": 9,
+              "offset": 4818,
+              "length": 600,
+              "excerpt": "window.addEventListener(\"message\", (evt) => {"
+            },
+            {
+              "path": "content_scripts/espn/espn_injected_bundled.js",
+              "line": 25,
+              "column": 5,
+              "offset": 710,
+              "length": 600,
+              "excerpt": "window.addEventListener(\"message\", function (evt) {"
+            },
+            {
+              "path": "content_scripts/espn/espn_injected_bundled.js",
+              "line": 140,
+              "column": 5,
+              "offset": 4972,
+              "length": 600,
+              "excerpt": "window.addEventListener(\"message\", function (evt) {"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "key-listener",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Listens for key presses",
+          "detail": "Most often used for keyboard shortcuts. It matters more in a script that runs on every page.",
+          "api": null,
+          "attack": null,
+          "count": 464,
+          "evidence": [
+            {
+              "path": "bug_report/bug_report_injector_bundled.js",
+              "line": 6,
+              "column": 1044,
+              "offset": 1338,
+              "length": 39,
+              "excerpt": "…},0);const u=t=>{\"Escape\"===t.key&&n()};window.addEventListener(\"keydown\",u,!0);const i=new MutationObserver(()=>{document.getElementById(t)||(window.removeEventListener(\"keydown\",…"
+            },
+            {
+              "path": "content_scripts/adn/adn_content_bundled.js",
+              "line": 6,
+              "column": 123985,
+              "offset": 124279,
+              "length": 46,
+              "excerpt": "…fullscreenchange\",this.tt.onFullScreen),document.addEventListener(\"keydown\",this.J,!0),document.addEventListener(\"emoji-click\",this.K),document.addEventListener(\"click\",this.X)}it(…"
+            },
+            {
+              "path": "content_scripts/adn/adn_content_bundled.js",
+              "line": 6,
+              "column": 126419,
+              "offset": 126713,
+              "length": 57,
+              "excerpt": "…ScrollToBottom.bind(this.tt)),this.ht(),document.addEventListener(\"keydown\",this.J.bind(this),!0),this.tt.initCustomListeners()}ht(){this.q(\"#tp-heart-button\").on(\"click\",()=>{this…"
+            },
+            {
+              "path": "content_scripts/adn/adn_content_bundled.js",
+              "line": 6,
+              "column": 291487,
+              "offset": 291781,
+              "length": 54,
+              "excerpt": "…tener(\"click\",t=>{t.stopPropagation()}),e.addEventListener(\"keydown\",t=>{t.stopPropagation()}),e.addEventListener(\"input\",n=>{let i=n.target.value;i.length>Ou&&(i=i.substring(0,Ou)…"
+            },
+            {
+              "path": "content_scripts/adn/adn_content_bundled.js",
+              "line": 6,
+              "column": 293365,
+              "offset": 293659,
+              "length": 52,
+              "excerpt": "…key||(t.preventDefault(),this.close())},window.addEventListener(\"keydown\",this.onKeyDownRef);const t=this.getCloseSelector();if(t){const n=document.querySelector(t);n&&n.addEventLi…"
+            },
+            {
+              "path": "content_scripts/adn/adn_content_bundled.js",
+              "line": 6,
+              "column": 302839,
+              "offset": 303133,
+              "length": 134,
+              "excerpt": "…istener(\"click\",t=>t.stopPropagation()),i.addEventListener(\"keydown\",t=>{t.stopPropagation(),\"Enter\"===t.key&&(t.preventDefault(),e&&!this.isSubmitting&&this.onSubmit(e,i))}),i.add…"
+            },
+            {
+              "path": "content_scripts/adn/adn_content_bundled.js",
+              "line": 6,
+              "column": 321384,
+              "offset": 321678,
+              "length": 134,
+              "excerpt": "…istener(\"click\",t=>t.stopPropagation()),e.addEventListener(\"keydown\",t=>{t.stopPropagation(),\"Enter\"===t.key&&(t.preventDefault(),n&&!this.isSubmitting&&this.onSubmit(n,e))}),e.add…"
+            },
+            {
+              "path": "content_scripts/adn/adn_content_bundled.js",
+              "line": 6,
+              "column": 358525,
+              "offset": 358819,
+              "length": 98,
+              "excerpt": "…istener(\"click\",t=>t.stopPropagation()),n.addEventListener(\"keydown\",n=>{n.stopPropagation(),\"Enter\"===n.key&&(n.preventDefault(),zl(t))}),n.addEventListener(\"input\",e=>{let i=e.ta…"
+            },
+            {
+              "path": "content_scripts/adn/adn_content_bundled.js",
+              "line": 6,
+              "column": 363104,
+              "offset": 363398,
+              "length": 52,
+              "excerpt": "…istener(\"click\",t=>t.stopPropagation()),a.addEventListener(\"keydown\",t=>t.stopPropagation()))}function eh(t){t&&(t.innerHTML=\"\")}var ih=function(t,n,e,i){return new(e||(e=Promise))…"
+            },
+            {
+              "path": "content_scripts/adn/adn_content_bundled.js",
+              "line": 6,
+              "column": 387037,
+              "offset": 387331,
+              "length": 94,
+              "excerpt": "…actionType:\"click\",element:t.target})}),document.addEventListener(\"keydown\",t=>{this.Ma={interactionType:\"keydown\",keyPressed:t.key}})}logInteraction(t,n=!1){n?this.ba.push({intera…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "network-insecure",
+          "axis": "code",
+          "category": "network",
+          "severity": "low",
+          "points": 2,
+          "title": "Has unencrypted web addresses",
+          "detail": "Anything loaded over http:// can be read or changed in transit. Some may be plain links. Found: web.resource.org.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "img/service_logos/canalplus.svg",
+              "line": 3,
+              "column": 1,
+              "offset": 115,
+              "length": null,
+              "excerpt": "http://web.resource.org/cc/"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "network-analytics",
+          "axis": "code",
+          "category": "network",
+          "severity": "low",
+          "points": 2,
+          "title": "Includes analytics or error reporting",
+          "detail": "Usage data is likely sent to a third party. Found: us.i.posthog.com and www3.doubleclick.net.",
+          "api": null,
+          "attack": null,
+          "count": 2,
+          "evidence": [
+            {
+              "path": "background_service_bundled.js",
+              "line": 6,
+              "column": 12922,
+              "offset": 13216,
+              "length": 26,
+              "excerpt": "https://us.i.posthog.com/"
+            },
+            {
+              "path": "content_scripts/adn/adn_content_bundled.js",
+              "line": 6,
+              "column": 233722,
+              "offset": 234016,
+              "length": 85,
+              "excerpt": "https://www3.doubleclick.net/"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "missing",
+          "axis": "code",
+          "category": "integrity",
+          "severity": "info",
+          "points": 0,
+          "title": "Refers to scripts that aren't in the package",
+          "detail": "Either the package is incomplete, or something about it is being read differently here than in a browser.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "web/emojiPicker.html",
+              "line": null,
+              "column": null,
+              "offset": null,
+              "length": null,
+              "excerpt": "Asks for lib/tp_emoji/picker_bundled.js"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "strip-headers",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "info",
+          "points": 0,
+          "title": "Mentions browser security headers",
+          "detail": "The code refers to headers that stop sites being framed or running injected scripts. Check whether it removes them.",
+          "api": null,
+          "attack": null,
+          "count": 2,
+          "evidence": [
+            {
+              "path": "background_service_bundled.js",
+              "line": 6,
+              "column": 344254,
+              "offset": 344548,
+              "length": 25,
+              "excerpt": "…(let i=0;i<t.responseHeaders.length;i++)\"content-security-policy\"===t.responseHeaders[i].name.toLowerCase()&&(e=!0,t.responseHeaders[i].value=\"\");return e||t.responseHeaders.push({…"
+            },
+            {
+              "path": "background_service_bundled.js",
+              "line": 6,
+              "column": 344399,
+              "offset": 344693,
+              "length": 25,
+              "excerpt": "…;return e||t.responseHeaders.push({name:\"Content-Security-Policy\",value:\"frame-src *.teleparty.com\"}),{responseHeaders:t.responseHeaders}}Uo(){let t=\"\";return navigator.userAgent.i…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "native-message",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "info",
+          "points": 0,
+          "title": "Talks to a program on the computer",
+          "detail": "Find out which program this is and review it as well. Fossick can only see the extension's side. This extension doesn't ask for the permission this needs, so the code can't work here. It is probably part of a shared library.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "background_service_bundled.js",
+              "line": 6,
+              "column": 381955,
+              "offset": 382249,
+              "length": 102,
+              "excerpt": "…s Permissions: \"+String(t),!!t&&\"true\"),browser.runtime.sendNativeMessage(\"\",JSON.stringify({type:\"hasPermissions\",hasPermissions:String(t)}))})}Au(t){console.log(\"blockCSP for tab…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "request-headers",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "info",
+          "points": 0,
+          "title": "Reads or changes request headers",
+          "detail": "Headers can carry sign-in tokens. This extension doesn't ask for the permission this needs, so the code can't work here. It is probably part of a shared library.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "background_service_bundled.js",
+              "line": 6,
+              "column": 382169,
+              "offset": 382463,
+              "length": 100,
+              "excerpt": "…bId:t,types:[\"main_frame\",\"sub_frame\"]};chrome.webRequest.onHeadersReceived.addListener(this.Ro.bind(this),e,[\"blocking\",\"responseHeaders\"])}Fu(t){var e,i;return Yf(this,void 0,voi…"
+            }
+          ],
+          "links": []
+        }
+      ],
+      "permissions": [
+        {
+          "name": "scripting",
+          "severity": "medium",
+          "summary": "Run code inside pages on the sites it can reach.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "activeTab",
+          "severity": "low",
+          "summary": "Reach the current tab when you click the extension.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        },
+        {
+          "name": "alarms",
+          "severity": "info",
+          "summary": "Run code on a timer.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "storage",
+          "severity": "info",
+          "summary": "Save its own settings.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        }
+      ],
+      "hosts": [
+        {
+          "pattern": "*://*/*",
+          "scope": "all",
+          "host": "every site",
+          "sensitive": null,
+          "from": "optional host permission"
+        }
+      ],
+      "contentScripts": [],
+      "csp": [
+        {
+          "scope": "extension pages",
+          "declared": true,
+          "raw": "frame-src http://localhost:3000/ https://redirect.teleparty.com/ https://teleparty-auth---test.firebaseapp.com/ https://teleparty-mobile.firebaseapp.com/; script-src 'self'; object-src 'self';",
+          "directives": [
+            {
+              "name": "frame-src",
+              "values": [
+                "http://localhost:3000/",
+                "https://redirect.teleparty.com/",
+                "https://teleparty-auth---test.firebaseapp.com/",
+                "https://teleparty-mobile.firebaseapp.com/"
+              ]
+            },
+            {
+              "name": "script-src",
+              "values": [
+                "'self'"
+              ]
+            },
+            {
+              "name": "object-src",
+              "values": [
+                "'self'"
+              ]
+            }
+          ]
+        }
+      ],
+      "endpoints": [
+        {
+          "host": "d33et77evd9bgg.cloudfront.net",
+          "called": true,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://d33et77evd9bgg.cloudfront.net/data/v1/episodes/"
+          ],
+          "files": [
+            "content_scripts/funimation/funimation_content_bundled.js"
+          ]
+        },
+        {
+          "host": "data3.netflixparty.com",
+          "called": true,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://data3.netflixparty.com/create-userId",
+            "https://data3.netflixparty.com/log-event"
+          ],
+          "files": [
+            "background_service_bundled.js"
+          ]
+        },
+        {
+          "host": "www.gstatic.com",
+          "called": true,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.gstatic.com/firebasejs/8.10.0/firebase-app.js",
+            "https://www.gstatic.com/firebasejs/8.10.0/firebase-messaging.js"
+          ],
+          "files": [
+            "firebase-messaging-sw.js"
+          ]
+        },
+        {
+          "host": "www.netflix.com",
+          "called": true,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.netflix.com/manageaccountaccess",
+            "https://www.netflix.com/YourAccount",
+            "https://www.netflix.com/api/shakti/mre/viewingactivity?pg=",
+            "https://www.netflix.com/watch/",
+            "https://www.netflix.com/watch/*"
+          ],
+          "files": [
+            "browse_scripts/netflix/netflix_browse_injected_bundled.js",
+            "content_scripts/adn/adn_content_bundled.js",
+            "content_scripts/amazon/amazon_content_bundled.js"
+          ]
+        },
+        {
+          "host": "www3.doubleclick.net",
+          "called": true,
+          "listed": false,
+          "flags": [
+            "analytics"
+          ],
+          "urls": [
+            "https://www3.doubleclick.net/"
+          ],
+          "files": [
+            "content_scripts/adn/adn_content_bundled.js",
+            "content_scripts/amazon/amazon_content_bundled.js",
+            "content_scripts/appletv/appletv_content_bundled.js"
+          ]
+        },
+        {
+          "host": "animationdigitalnetwork.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://animationdigitalnetwork.com/"
+          ],
+          "files": [
+            "background_service_bundled.js",
+            "browse_scripts/adn/adn_browse_bundled.js",
+            "browse_scripts/amazon/amazon_browse_bundled.js"
+          ]
+        },
+        {
+          "host": "api.teleparty.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://api.teleparty.com/",
+            "https://api.teleparty.com/get-sleek-url?retailerId=d964d391-75e9-4156-8caa-99d51e28f372",
+            "https://api.teleparty.com/get-sleek-url?retailerId=24db721a-c071-4d6c-9f35-020caab9e45a",
+            "https://api.teleparty.com/get-sleek-url?retailerId=01f87005-3fc6-42d9-8ce1-ede7bbed26d6",
+            "https://api.teleparty.com/get-sleek-url?retailerId=6f5906d8-1243-4a9c-b062-4a17df2818f2"
+          ],
+          "files": [
+            "background_service_bundled.js",
+            "browse_scripts/amazon/amazon_browse_injected_bundled.js",
+            "browse_scripts/appletv/appletv_browse_injected_bundled.js"
+          ]
+        },
+        {
+          "host": "apps.disneyplus.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://apps.disneyplus.com/"
+          ],
+          "files": [
+            "content_scripts/adn/adn_content_bundled.js",
+            "content_scripts/amazon/amazon_content_bundled.js",
+            "content_scripts/appletv/appletv_content_bundled.js"
+          ]
+        },
+        {
+          "host": "beta.crunchyroll.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://beta.crunchyroll.com/"
+          ],
+          "files": [
+            "background_service_bundled.js",
+            "browse_scripts/adn/adn_browse_bundled.js",
+            "browse_scripts/amazon/amazon_browse_bundled.js"
+          ]
+        },
+        {
+          "host": "chromewebstore.google.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://chromewebstore.google.com/detail/netflix-party-is-now-tele/oocalimimngaihdkbihfgmpkcpnmlaoa/reviews"
+          ],
+          "files": [
+            "content_scripts/adn/adn_content_bundled.js",
+            "content_scripts/amazon/amazon_content_bundled.js",
+            "content_scripts/appletv/appletv_content_bundled.js"
+          ]
+        },
+        {
+          "host": "crave.ca",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://crave.ca/"
+          ],
+          "files": [
+            "background_service_bundled.js",
+            "browse_scripts/adn/adn_browse_bundled.js",
+            "browse_scripts/amazon/amazon_browse_bundled.js"
+          ]
+        },
+        {
+          "host": "d1491j4uhxdasz.cloudfront.net",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://d1491j4uhxdasz.cloudfront.net/"
+          ],
+          "files": [
+            "browse_scripts/amazon/amazon_browse_injected_bundled.js",
+            "browse_scripts/appletv/appletv_browse_injected_bundled.js",
+            "browse_scripts/canalplus/canalplus_browse_injected_bundled.js"
+          ]
+        },
+        {
+          "host": "dazn.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://dazn.com/"
+          ],
+          "files": [
+            "background_service_bundled.js",
+            "browse_scripts/adn/adn_browse_bundled.js",
+            "browse_scripts/amazon/amazon_browse_bundled.js"
+          ]
+        },
+        {
+          "host": "disneyplus.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://disneyplus.com/"
+          ],
+          "files": [
+            "background_service_bundled.js",
+            "browse_scripts/adn/adn_browse_bundled.js",
+            "browse_scripts/amazon/amazon_browse_bundled.js"
+          ]
+        },
+        {
+          "host": "docs.google.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://docs.google.com/forms/d/e/1FAIpQLSdkFbtU1o-vw9LXVG4STZiryRbrcF0j445c3b1EfwNoJYUT7w/viewform?usp=dialog",
+            "https://docs.google.com/forms/d/e/1FAIpQLSeJORvFwSNAYhsCLd94YLUOn5s7y_aGezl89slmbM6LZFPPvw/viewform?usp=publish-editor"
+          ],
+          "files": [
+            "content_scripts/adn/adn_content_bundled.js",
+            "content_scripts/amazon/amazon_content_bundled.js",
+            "content_scripts/appletv/appletv_content_bundled.js"
+          ]
+        },
+        {
+          "host": "f1tv.formula1.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://f1tv.formula1.com/"
+          ],
+          "files": [
+            "background_service_bundled.js",
+            "browse_scripts/adn/adn_browse_bundled.js",
+            "browse_scripts/amazon/amazon_browse_bundled.js"
+          ]
+        },
+        {
+          "host": "files.teleparty.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://files.teleparty.com/"
+          ],
+          "files": [
+            "browse_scripts/amazon/amazon_browse_injected_bundled.js",
+            "browse_scripts/appletv/appletv_browse_injected_bundled.js",
+            "browse_scripts/canalplus/canalplus_browse_injected_bundled.js"
+          ]
+        },
+        {
+          "host": "fonts.googleapis.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://fonts.googleapis.com/",
+            "https://fonts.googleapis.com/css2?family=Mona+Sans:ital",
+            "https://fonts.googleapis.com/css2?family=Poppins:ital",
+            "https://fonts.googleapis.com/css2?family=Poppins:wght@300",
+            "https://fonts.googleapis.com/css2?family=Poppins:wght@400"
+          ],
+          "files": [
+            "html/bug_report_react.html",
+            "bug_report/bug_report_injector_bundled.js",
+            "content_scripts/adn/adn_content_bundled.js"
+          ]
+        },
+        {
+          "host": "fonts.gstatic.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://fonts.gstatic.com/"
+          ],
+          "files": [
+            "html/bug_report_react.html"
+          ]
+        },
+        {
+          "host": "github.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://github.com/uuidjs/uuid",
+            "https://github.com/syntax-tree/hast-util-to-jsx-runtime"
+          ],
+          "files": [
+            "background_service_bundled.js",
+            "content_scripts/adn/adn_content_bundled.js",
+            "content_scripts/amazon/amazon_content_bundled.js"
+          ]
+        },
+        {
+          "host": "hd.kinopoisk.ru",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://hd.kinopoisk.ru/",
+            "https://hd.kinopoisk.ru/film/"
+          ],
+          "files": [
+            "background_service_bundled.js",
+            "browse_scripts/adn/adn_browse_bundled.js",
+            "browse_scripts/amazon/amazon_browse_bundled.js"
+          ]
+        },
+        {
+          "host": "hulu.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://hulu.com/"
+          ],
+          "files": [
+            "background_service_bundled.js",
+            "browse_scripts/adn/adn_browse_bundled.js",
+            "browse_scripts/amazon/amazon_browse_bundled.js"
+          ]
+        },
+        {
+          "host": "live.vkvideo.ru",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://live.vkvideo.ru/"
+          ],
+          "files": [
+            "browse_scripts/vk_video/vk_video_browse_injected_bundled.js",
+            "content_scripts/adn/adn_content_bundled.js",
+            "content_scripts/amazon/amazon_content_bundled.js"
+          ]
+        },
+        {
+          "host": "media.tenor.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://media.tenor.com/videos/166d7d5a1be3b0755e7f9e29ebefe2c3/mp4"
+          ],
+          "files": [
+            "content_scripts/adn/adn_content_bundled.js",
+            "content_scripts/amazon/amazon_content_bundled.js",
+            "content_scripts/appletv/appletv_content_bundled.js"
+          ]
+        },
+        {
+          "host": "metis.teleparty.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://metis.teleparty.com/v1/record"
+          ],
+          "files": [
+            "background_service_bundled.js"
+          ]
+        },
+        {
+          "host": "miguvideo.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://miguvideo.com/"
+          ],
+          "files": [
+            "background_service_bundled.js",
+            "browse_scripts/adn/adn_browse_bundled.js",
+            "browse_scripts/amazon/amazon_browse_bundled.js"
+          ]
+        },
+        {
+          "host": "mubi.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://mubi.com/"
+          ],
+          "files": [
+            "background_service_bundled.js",
+            "browse_scripts/adn/adn_browse_bundled.js",
+            "browse_scripts/amazon/amazon_browse_bundled.js"
+          ]
+        },
+        {
+          "host": "nba.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://nba.com/"
+          ],
+          "files": [
+            "background_service_bundled.js",
+            "browse_scripts/adn/adn_browse_bundled.js",
+            "browse_scripts/amazon/amazon_browse_bundled.js"
+          ]
+        },
+        {
+          "host": "netflix.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://netflix.com/"
+          ],
+          "files": [
+            "background_service_bundled.js",
+            "browse_scripts/adn/adn_browse_bundled.js",
+            "browse_scripts/amazon/amazon_browse_bundled.js"
+          ]
+        },
+        {
+          "host": "open.spotify.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://open.spotify.com/"
+          ],
+          "files": [
+            "background_service_bundled.js",
+            "browse_scripts/adn/adn_browse_bundled.js",
+            "browse_scripts/amazon/amazon_browse_bundled.js"
+          ]
+        },
+        {
+          "host": "play.hbomax.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://play.hbomax.com/video/watch/"
+          ],
+          "files": [
+            "content_scripts/adn/adn_content_bundled.js",
+            "content_scripts/amazon/amazon_content_bundled.js",
+            "content_scripts/appletv/appletv_content_bundled.js"
+          ]
+        },
+        {
+          "host": "play.max.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://play.max.com/",
+            "https://play.max.com/video/watch/"
+          ],
+          "files": [
+            "background_service_bundled.js",
+            "browse_scripts/adn/adn_browse_bundled.js",
+            "browse_scripts/amazon/amazon_browse_bundled.js"
+          ]
+        },
+        {
+          "host": "play.stan.com.au",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://play.stan.com.au/",
+            "https://play.stan.com.au/programs/"
+          ],
+          "files": [
+            "background_service_bundled.js",
+            "browse_scripts/adn/adn_browse_bundled.js",
+            "browse_scripts/amazon/amazon_browse_bundled.js"
+          ]
+        },
+        {
+          "host": "plus.espn.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://plus.espn.com/"
+          ],
+          "files": [
+            "background_service_bundled.js",
+            "browse_scripts/adn/adn_browse_bundled.js",
+            "browse_scripts/amazon/amazon_browse_bundled.js"
+          ]
+        },
+        {
+          "host": "plus.rtl.de",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://plus.rtl.de/"
+          ],
+          "files": [
+            "background_service_bundled.js",
+            "browse_scripts/adn/adn_browse_bundled.js",
+            "browse_scripts/amazon/amazon_browse_bundled.js"
+          ]
+        },
+        {
+          "host": "redirect.teleparty.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://redirect.teleparty.com/event-logger"
+          ],
+          "files": [
+            "background_service_bundled.js"
+          ]
+        },
+        {
+          "host": "sessions.teleparty.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://sessions.teleparty.com/"
+          ],
+          "files": [
+            "content_scripts/adn/adn_content_bundled.js",
+            "content_scripts/amazon/amazon_content_bundled.js",
+            "content_scripts/appletv/appletv_content_bundled.js"
+          ]
+        },
+        {
+          "host": "shahid.mbc.net",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://shahid.mbc.net/"
+          ],
+          "files": [
+            "background_service_bundled.js",
+            "browse_scripts/adn/adn_browse_bundled.js",
+            "browse_scripts/amazon/amazon_browse_bundled.js"
+          ]
+        },
+        {
+          "host": "socket.io",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://socket.io/docs/v3/migrating-from-2-x-to-3-0/"
+          ],
+          "files": [
+            "background_service_bundled.js"
+          ]
+        },
+        {
+          "host": "socketio.teleparty.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://socketio.teleparty.com/"
+          ],
+          "files": [
+            "background_service_bundled.js"
+          ]
+        },
+        {
+          "host": "teleparty.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://teleparty.com/premium?ref=start-",
+            "https://teleparty.com/youtube"
+          ],
+          "files": [
+            "browse_scripts/amazon/amazon_browse_injected_bundled.js",
+            "browse_scripts/appletv/appletv_browse_injected_bundled.js",
+            "browse_scripts/canalplus/canalplus_browse_injected_bundled.js"
+          ]
+        },
+        {
+          "host": "tubitv.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://tubitv.com/"
+          ],
+          "files": [
+            "background_service_bundled.js",
+            "browse_scripts/adn/adn_browse_bundled.js",
+            "browse_scripts/amazon/amazon_browse_bundled.js"
+          ]
+        },
+        {
+          "host": "tv.apple.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://tv.apple.com/"
+          ],
+          "files": [
+            "background_service_bundled.js",
+            "browse_scripts/adn/adn_browse_bundled.js",
+            "browse_scripts/amazon/amazon_browse_bundled.js"
+          ]
+        },
+        {
+          "host": "us.i.posthog.com",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "analytics"
+          ],
+          "urls": [
+            "https://us.i.posthog.com/"
+          ],
+          "files": [
+            "background_service_bundled.js",
+            "browse_scripts/amazon/amazon_browse_injected_bundled.js",
+            "browse_scripts/appletv/appletv_browse_injected_bundled.js"
+          ]
+        },
+        {
+          "host": "video.unext.jp",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://video.unext.jp/"
+          ],
+          "files": [
+            "background_service_bundled.js",
+            "browse_scripts/adn/adn_browse_bundled.js",
+            "browse_scripts/amazon/amazon_browse_bundled.js"
+          ]
+        },
+        {
+          "host": "vix.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://vix.com/"
+          ],
+          "files": [
+            "background_service_bundled.js",
+            "browse_scripts/adn/adn_browse_bundled.js",
+            "browse_scripts/amazon/amazon_browse_bundled.js"
+          ]
+        },
+        {
+          "host": "vkvideo.ru",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://vkvideo.ru/"
+          ],
+          "files": [
+            "background_service_bundled.js",
+            "browse_scripts/adn/adn_browse_bundled.js",
+            "browse_scripts/amazon/amazon_browse_bundled.js"
+          ]
+        },
+        {
+          "host": "watch.shudder.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://watch.shudder.com/"
+          ],
+          "files": [
+            "background_service_bundled.js",
+            "browse_scripts/adn/adn_browse_bundled.js",
+            "browse_scripts/amazon/amazon_browse_bundled.js"
+          ]
+        },
+        {
+          "host": "watch.sling.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://watch.sling.com/"
+          ],
+          "files": [
+            "background_service_bundled.js",
+            "browse_scripts/adn/adn_browse_bundled.js",
+            "browse_scripts/amazon/amazon_browse_bundled.js"
+          ]
+        },
+        {
+          "host": "web.resource.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "insecure"
+          ],
+          "urls": [
+            "http://web.resource.org/cc/"
+          ],
+          "files": [
+            "img/service_logos/canalplus.svg"
+          ]
+        },
+        {
+          "host": "wptony1.netflixparty.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://wptony1.netflixparty.com/"
+          ],
+          "files": [
+            "background_service_bundled.js"
+          ]
+        },
+        {
+          "host": "ws.teleparty.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "wss://ws.teleparty.com/"
+          ],
+          "files": [
+            "background_service_bundled.js",
+            "browse_scripts/amazon/amazon_browse_injected_bundled.js",
+            "browse_scripts/appletv/appletv_browse_injected_bundled.js"
+          ]
+        },
+        {
+          "host": "www.amazon.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.amazon.com/Amazon-Video/b?ie=UTF8&node=2858778011"
+          ],
+          "files": [
+            "background_service_bundled.js",
+            "browse_scripts/adn/adn_browse_bundled.js",
+            "browse_scripts/amazon/amazon_browse_bundled.js"
+          ]
+        },
+        {
+          "host": "www.canalplus.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.canalplus.com/"
+          ],
+          "files": [
+            "background_service_bundled.js",
+            "browse_scripts/adn/adn_browse_bundled.js",
+            "browse_scripts/amazon/amazon_browse_bundled.js"
+          ]
+        },
+        {
+          "host": "www.crave.ca",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.crave.ca/en/live?channel=",
+            "https://www.crave.ca/"
+          ],
+          "files": [
+            "content_scripts/adn/adn_content_bundled.js",
+            "content_scripts/amazon/amazon_content_bundled.js",
+            "content_scripts/appletv/appletv_content_bundled.js"
+          ]
+        },
+        {
+          "host": "www.crunchyroll.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.crunchyroll.com/watch/"
+          ],
+          "files": [
+            "content_scripts/adn/adn_content_bundled.js",
+            "content_scripts/amazon/amazon_content_bundled.js",
+            "content_scripts/appletv/appletv_content_bundled.js"
+          ]
+        },
+        {
+          "host": "www.dazn.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.dazn.com/"
+          ],
+          "files": [
+            "content_scripts/adn/adn_content_bundled.js",
+            "content_scripts/amazon/amazon_content_bundled.js",
+            "content_scripts/appletv/appletv_content_bundled.js"
+          ]
+        },
+        {
+          "host": "www.disneyplus.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.disneyplus.com/"
+          ],
+          "files": [
+            "content_scripts/adn/adn_content_bundled.js",
+            "content_scripts/amazon/amazon_content_bundled.js",
+            "content_scripts/appletv/appletv_content_bundled.js"
+          ]
+        },
+        {
+          "host": "www.espn.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.espn.com/watch/player/_/id/"
+          ],
+          "files": [
+            "content_scripts/adn/adn_content_bundled.js",
+            "content_scripts/amazon/amazon_content_bundled.js",
+            "content_scripts/appletv/appletv_content_bundled.js"
+          ]
+        },
+        {
+          "host": "www.fancode.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.fancode.com/"
+          ],
+          "files": [
+            "background_service_bundled.js",
+            "browse_scripts/adn/adn_browse_bundled.js",
+            "browse_scripts/amazon/amazon_browse_bundled.js"
+          ]
+        },
+        {
+          "host": "www.fox.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.fox.com/",
+            "https://www.fox.com/watch/"
+          ],
+          "files": [
+            "background_service_bundled.js",
+            "browse_scripts/adn/adn_browse_bundled.js",
+            "browse_scripts/amazon/amazon_browse_bundled.js"
+          ]
+        },
+        {
+          "host": "www.fubo.tv",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.fubo.tv/",
+            "https://www.fubo.tv/p/watch"
+          ],
+          "files": [
+            "background_service_bundled.js",
+            "browse_scripts/adn/adn_browse_bundled.js",
+            "browse_scripts/amazon/amazon_browse_bundled.js"
+          ]
+        },
+        {
+          "host": "www.funimation.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.funimation.com/v/"
+          ],
+          "files": [
+            "content_scripts/adn/adn_content_bundled.js",
+            "content_scripts/amazon/amazon_content_bundled.js",
+            "content_scripts/appletv/appletv_content_bundled.js"
+          ]
+        },
+        {
+          "host": "www.hotstar.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.hotstar.com/"
+          ],
+          "files": [
+            "background_service_bundled.js",
+            "browse_scripts/adn/adn_browse_bundled.js",
+            "browse_scripts/amazon/amazon_browse_bundled.js"
+          ]
+        },
+        {
+          "host": "www.hulu.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.hulu.com/watch/"
+          ],
+          "files": [
+            "content_scripts/adn/adn_content_bundled.js",
+            "content_scripts/amazon/amazon_content_bundled.js",
+            "content_scripts/appletv/appletv_content_bundled.js"
+          ]
+        },
+        {
+          "host": "www.hulu.jp",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.hulu.jp/",
+            "https://www.hulu.jp/watch/"
+          ],
+          "files": [
+            "background_service_bundled.js",
+            "browse_scripts/adn/adn_browse_bundled.js",
+            "browse_scripts/amazon/amazon_browse_bundled.js"
+          ]
+        },
+        {
+          "host": "www.instagram.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.instagram.com/"
+          ],
+          "files": [
+            "background_service_bundled.js",
+            "browse_scripts/adn/adn_browse_bundled.js",
+            "browse_scripts/amazon/amazon_browse_bundled.js"
+          ]
+        },
+        {
+          "host": "www.jiocinema.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.jiocinema.com/"
+          ],
+          "files": [
+            "background_service_bundled.js",
+            "browse_scripts/adn/adn_browse_bundled.js",
+            "browse_scripts/amazon/amazon_browse_bundled.js"
+          ]
+        },
+        {
+          "host": "www.miguvideo.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.miguvideo.com/p/"
+          ],
+          "files": [
+            "content_scripts/adn/adn_content_bundled.js",
+            "content_scripts/amazon/amazon_content_bundled.js",
+            "content_scripts/appletv/appletv_content_bundled.js"
+          ]
+        },
+        {
+          "host": "www.nba.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.nba.com/"
+          ],
+          "files": [
+            "content_scripts/adn/adn_content_bundled.js",
+            "content_scripts/amazon/amazon_content_bundled.js",
+            "content_scripts/appletv/appletv_content_bundled.js"
+          ]
+        },
+        {
+          "host": "www.paramountplus.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.paramountplus.com/"
+          ],
+          "files": [
+            "background_service_bundled.js",
+            "browse_scripts/adn/adn_browse_bundled.js",
+            "browse_scripts/amazon/amazon_browse_bundled.js"
+          ]
+        },
+        {
+          "host": "www.peacocktv.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.peacocktv.com/",
+            "https://www.peacocktv.com/watch/playback/"
+          ],
+          "files": [
+            "background_service_bundled.js",
+            "browse_scripts/adn/adn_browse_bundled.js",
+            "browse_scripts/amazon/amazon_browse_bundled.js"
+          ]
+        },
+        {
+          "host": "www.pluto.tv",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.pluto.tv/"
+          ],
+          "files": [
+            "background_service_bundled.js",
+            "browse_scripts/adn/adn_browse_bundled.js",
+            "browse_scripts/amazon/amazon_browse_bundled.js"
+          ]
+        },
+        {
+          "host": "www.sonyliv.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.sonyliv.com/"
+          ],
+          "files": [
+            "background_service_bundled.js",
+            "browse_scripts/adn/adn_browse_bundled.js",
+            "browse_scripts/amazon/amazon_browse_bundled.js"
+          ]
+        },
+        {
+          "host": "www.starplus.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.starplus.com/",
+            "https://www.starplus.com/video/"
+          ],
+          "files": [
+            "background_service_bundled.js",
+            "browse_scripts/adn/adn_browse_bundled.js",
+            "browse_scripts/amazon/amazon_browse_bundled.js"
+          ]
+        },
+        {
+          "host": "www.tele.pe",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.tele.pe/"
+          ],
+          "files": [
+            "web/connect_bundled.js",
+            "web/detect_bundled.js"
+          ]
+        },
+        {
+          "host": "www.teleparty.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.teleparty.com/",
+            "https://www.teleparty.com/uninstall?userId=&browser=chrome&version=",
+            "https://www.teleparty.com/uninstall?userId="
+          ],
+          "files": [
+            "background_service_bundled.js",
+            "browse_scripts/adn/adn_browse_bundled.js",
+            "browse_scripts/amazon/amazon_browse_bundled.js"
+          ]
+        },
+        {
+          "host": "www.tiktok.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.tiktok.com/"
+          ],
+          "files": [
+            "background_service_bundled.js",
+            "browse_scripts/adn/adn_browse_bundled.js",
+            "browse_scripts/amazon/amazon_browse_bundled.js"
+          ]
+        },
+        {
+          "host": "www.tsn.ca",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.tsn.ca/video/",
+            "https://www.tsn.ca/",
+            "https://www.tsn.ca/live/?axisId="
+          ],
+          "files": [
+            "background_service_bundled.js",
+            "browse_scripts/adn/adn_browse_bundled.js",
+            "browse_scripts/amazon/amazon_browse_bundled.js"
+          ]
+        },
+        {
+          "host": "www.vidio.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.vidio.com/"
+          ],
+          "files": [
+            "background_service_bundled.js",
+            "browse_scripts/adn/adn_browse_bundled.js",
+            "browse_scripts/amazon/amazon_browse_bundled.js"
+          ]
+        },
+        {
+          "host": "www.viki.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.viki.com/",
+            "https://www.viki.com/videos/"
+          ],
+          "files": [
+            "background_service_bundled.js",
+            "browse_scripts/adn/adn_browse_bundled.js",
+            "browse_scripts/amazon/amazon_browse_bundled.js"
+          ]
+        },
+        {
+          "host": "www.viu.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.viu.com/"
+          ],
+          "files": [
+            "background_service_bundled.js",
+            "browse_scripts/adn/adn_browse_bundled.js",
+            "browse_scripts/amazon/amazon_browse_bundled.js"
+          ]
+        },
+        {
+          "host": "www.willow.tv",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.willow.tv/"
+          ],
+          "files": [
+            "background_service_bundled.js",
+            "browse_scripts/adn/adn_browse_bundled.js",
+            "browse_scripts/amazon/amazon_browse_bundled.js"
+          ]
+        },
+        {
+          "host": "www.youtube.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.youtube.com/watch?v=",
+            "https://www.youtube.com/shorts/"
+          ],
+          "files": [
+            "content_scripts/youtube/youtube_content_bundled.js"
+          ]
+        },
+        {
+          "host": "www.zee5.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.zee5.com/"
+          ],
+          "files": [
+            "background_service_bundled.js",
+            "browse_scripts/adn/adn_browse_bundled.js",
+            "browse_scripts/amazon/amazon_browse_bundled.js"
+          ]
+        },
+        {
+          "host": "youtube.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://youtube.com/"
+          ],
+          "files": [
+            "background_service_bundled.js",
+            "browse_scripts/adn/adn_browse_bundled.js",
+            "browse_scripts/amazon/amazon_browse_bundled.js"
+          ]
+        },
+        {
+          "host": "ns.adobe.com",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "http://ns.adobe.com/AdobeSVGViewerExtensions/3.0/"
+          ],
+          "files": [
+            "img/reactions/angry_static.svg",
+            "img/reactions/angry/angry_static.svg",
+            "img/reactions/beaming_face_with_smiling_eyes/beaming_face_with_smiling_eyes_static.svg"
+          ]
+        },
+        {
+          "host": "purl.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "http://purl.org/dc/elements/1.1/"
+          ],
+          "files": [
+            "img/service_logos/canalplus.svg"
+          ]
+        },
+        {
+          "host": "reactjs.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "https://reactjs.org/docs/error-decoder.html?invariant="
+          ],
+          "files": [
+            "bug_report/bug_report_react_bundled.js",
+            "popup_react_bundled.js"
+          ]
+        },
+        {
+          "host": "sodipodi.sourceforge.net",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+          ],
+          "files": [
+            "img/service_logos/canalplus.svg"
+          ]
+        },
+        {
+          "host": "www.inkscape.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "http://www.inkscape.org/namespaces/inkscape"
+          ],
+          "files": [
+            "img/service_logos/canalplus.svg"
+          ]
+        },
+        {
+          "host": "www.w3.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "http://www.w3.org/2000/svg",
+            "http://www.w3.org/1999/xlink",
+            "http://www.w3.org/1999/02/22-rdf-syntax-ns",
+            "http://www.w3.org/XML/1998/namespace",
+            "http://www.w3.org/1998/Math/MathML"
+          ],
+          "files": [
+            "img/add_friend.svg",
+            "img/arrow_down.svg",
+            "img/arrow-right.svg"
+          ]
+        }
+      ],
+      "libraries": [
+        {
+          "name": "jquery",
+          "version": "3.6.0",
+          "path": "lib/tp_libraries_min.js",
+          "detectedBy": "file content",
+          "vulnerabilities": []
+        },
+        {
+          "name": "react-dom",
+          "version": "18.3.1",
+          "path": "bug_report/bug_report_react_bundled.js",
+          "detectedBy": "file content",
+          "vulnerabilities": []
+        },
+        {
+          "name": "react-dom",
+          "version": "18.3.1",
+          "path": "popup_react_bundled.js",
+          "detectedBy": "file content",
+          "vulnerabilities": []
+        }
+      ],
+      "files": [
+        {
+          "path": "_locales/en/messages.json",
+          "size": 36529,
+          "sha256": "71f9cd193d85307e5112fd26480c519c0205bdcbebca78882a32d5d475c144b4"
+        },
+        {
+          "path": "_locales/es/messages.json",
+          "size": 38028,
+          "sha256": "bd2f219519c66c581f5338957c83c5de3f562a4d503097ed5934c969bef8dc20"
+        },
+        {
+          "path": "_locales/ru/messages.json",
+          "size": 34050,
+          "sha256": "3bf1ed7caaae1b9a747455707add79c9cbddd3c3c57171bce3a68214f376772c"
+        },
+        {
+          "path": "_metadata/verified_contents.json",
+          "size": 89528,
+          "sha256": "11aedb424c8f0e111fe51b1e14e24d6a269d3a570697d990caf3e61fded7e2e9"
+        },
+        {
+          "path": "background_service_bundled.js",
+          "size": 384647,
+          "sha256": "cc41f9205018e98fbe61e9c7689367d43666eb4680ed8d4bb44a45a632f4d69b"
+        },
+        {
+          "path": "browse_scripts/adn/adn_browse_bundled.js",
+          "size": 80891,
+          "sha256": "26c447de8a1ba75f0d904f8d0fb05bedc8698d494782084f6bd5f0d3e8b78802"
+        },
+        {
+          "path": "browse_scripts/adn/adn_browse_injected_bundled.js",
+          "size": 79,
+          "sha256": "339f316245b0d097577878f80c270d8bb3bc15d93cfa7f918be74d8fdef3e110"
+        },
+        {
+          "path": "browse_scripts/amazon/amazon_browse_bundled.js",
+          "size": 81152,
+          "sha256": "e0bcf0092aeee07fc59dd64e4757f8e6cc7ba533d8df307c09fdd2f8310e8895"
+        },
+        {
+          "path": "browse_scripts/amazon/amazon_browse_injected_bundled.js",
+          "size": 19734,
+          "sha256": "8e55acdb812aefbd01164ea1b0123de96ac3e7649dddbeaccdaf5ac7205ecb96"
+        },
+        {
+          "path": "browse_scripts/appletv/appletv_browse_bundled.js",
+          "size": 81742,
+          "sha256": "f8865d6b78c9c86db4a4b2b0b83652b43e44ea5f91abc35690f5da048eaedfb4"
+        },
+        {
+          "path": "browse_scripts/appletv/appletv_browse_injected_bundled.js",
+          "size": 18992,
+          "sha256": "c10fc6396eea88241eb7eec17e49575ea39e3fe54f5632b704bfeeeec6a8acfb"
+        },
+        {
+          "path": "browse_scripts/canalplus/canalplus_browse_bundled.js",
+          "size": 80903,
+          "sha256": "fc143c9e74574d8edc6c6e97da67154b5b87c6c04c4481b1e2664b2c447de4bf"
+        },
+        {
+          "path": "browse_scripts/canalplus/canalplus_browse_injected_bundled.js",
+          "size": 20176,
+          "sha256": "de4717e515d9cb62ab56364afb9e8ab154efbe377dcd901b7e8efdf222c3f66f"
+        },
+        {
+          "path": "browse_scripts/crave/crave_browse_bundled.js",
+          "size": 80895,
+          "sha256": "73df9f4609170f3e30298b35b56115ac5cc30aaa42f4b62a4cfe5317b9084b51"
+        },
+        {
+          "path": "browse_scripts/crave/crave_browse_injected_bundled.js",
+          "size": 16632,
+          "sha256": "bd3ed30c078acb583e6789c3cab2636a2065ddcb4c67ce76af65d30eb38fe649"
+        },
+        {
+          "path": "browse_scripts/crunchyroll/crunchyroll_browse_bundled.js",
+          "size": 81227,
+          "sha256": "0c01384bc91c98541b4fc15b2e04e8337fe3169ab0fda64f9ba8b674c1a1a7ae"
+        },
+        {
+          "path": "browse_scripts/crunchyroll/crunchyroll_browse_injected_bundled.js",
+          "size": 29249,
+          "sha256": "4b76fbee5ae45833f739ee96e5d7dea7b97e175e0ff0872fc7f60a499e8a71c3"
+        },
+        {
+          "path": "browse_scripts/dazn/dazn_browse_bundled.js",
+          "size": 80893,
+          "sha256": "741bd3dfd16faaeef17e42bba3aa656a97798a32c054b3ed455524c0d85e8afa"
+        },
+        {
+          "path": "browse_scripts/dazn/dazn_browse_injected_bundled.js",
+          "size": 79,
+          "sha256": "339f316245b0d097577878f80c270d8bb3bc15d93cfa7f918be74d8fdef3e110"
+        },
+        {
+          "path": "browse_scripts/disney/disney_browse_bundled.js",
+          "size": 81398,
+          "sha256": "cf692ef259a7321569a0b71ab412cb533241f00cc70c0f49b509ef2e114a60e2"
+        },
+        {
+          "path": "browse_scripts/disney/disney_browse_injected_bundled.js",
+          "size": 17440,
+          "sha256": "81b9ae1d8ba0ca3c033d9f82eed0c9ee82cc794ac6fbf6d880ff0ef730d0ce2f"
+        },
+        {
+          "path": "browse_scripts/espn/espn_browse_bundled.js",
+          "size": 81164,
+          "sha256": "59567112b1b2b96e833a30b68e5037da89fe2bc1953e220dba2db5d38383e085"
+        },
+        {
+          "path": "browse_scripts/espn/espn_browse_injected_bundled.js",
+          "size": 29370,
+          "sha256": "3a204e60381a84788597205460aec6758026aaf6c45e8632389e779404172636"
+        },
+        {
+          "path": "browse_scripts/f1_tv/f1_tv_browse_bundled.js",
+          "size": 80895,
+          "sha256": "36dd69cc1abd3cabd3ff3d36a72c3b26b1c3352a914b4d0fd419845d8708ffa0"
+        },
+        {
+          "path": "browse_scripts/f1_tv/f1_tv_browse_injected_bundled.js",
+          "size": 23088,
+          "sha256": "016e913bf3ead3015f732f22235d0f81a101737f7e385f9b8da7196d2e7fee90"
+        },
+        {
+          "path": "browse_scripts/fancode/fancode_browse_bundled.js",
+          "size": 80899,
+          "sha256": "fa2ae31ae90372a37d0e05b988614fb3c4a1e4fc2ba4ea17db19825c6506b488"
+        },
+        {
+          "path": "browse_scripts/fancode/fancode_browse_injected_bundled.js",
+          "size": 34076,
+          "sha256": "d3b1649c3c74b4520e0f9601f3eeca8f7b6f9757645302ba6233afbcc40e636e"
+        },
+        {
+          "path": "browse_scripts/foxone/foxone_browse_bundled.js",
+          "size": 81053,
+          "sha256": "e3eb95fb05f6ce0dda501c12ec65bc52aa02ea7c987aed451acac6fda3bb49ae"
+        },
+        {
+          "path": "browse_scripts/foxone/foxone_browse_injected_bundled.js",
+          "size": 16725,
+          "sha256": "442b8e00355f09603479be01bcee0ceebd66e9adfc5b8b0909dd0e10ef1802b4"
+        },
+        {
+          "path": "browse_scripts/fubo/fubo_browse_bundled.js",
+          "size": 80893,
+          "sha256": "25a7724a420ffdcc8e01e5a6503dbcaf4b0d1e510b8fce1ef227a0a6681474df"
+        },
+        {
+          "path": "browse_scripts/fubo/fubo_browse_injected_bundled.js",
+          "size": 16530,
+          "sha256": "9005d5f117c62a6fc875f98707f833b3c41e866cc78e403faa6f5b378f9e5830"
+        },
+        {
+          "path": "browse_scripts/funimation/funimation_browse_bundled.js",
+          "size": 80905,
+          "sha256": "f844b0e6b00bc16a4905f472d98ec30fc953fa05049c69ccd978d7365173fb6a"
+        },
+        {
+          "path": "browse_scripts/funimation/funimation_browse_injected_bundled.js",
+          "size": 16492,
+          "sha256": "85ced7ba705dd5ea87cc947812b6f19683eae8339171e4b7782415a09886588e"
+        },
+        {
+          "path": "browse_scripts/hbo_max/hbo_max_browse_bundled.js",
+          "size": 81152,
+          "sha256": "f807520ab11ffbf72908789486e818ee9a7605a0a6dbab033b7ebd549a349994"
+        },
+        {
+          "path": "browse_scripts/hbo_max/hbo_max_browse_injected_bundled.js",
+          "size": 16758,
+          "sha256": "046f5667959dd8bbe2b0417f1bc2f91f399ca32d4df006d5e2f1e143b26e7be1"
+        },
+        {
+          "path": "browse_scripts/hotstar/hotstar_browse_bundled.js",
+          "size": 80899,
+          "sha256": "357ec6dee1465c491020e371a2cf55ad358ea164d22bead81e69ac27e16c7a81"
+        },
+        {
+          "path": "browse_scripts/hotstar/hotstar_browse_injected_bundled.js",
+          "size": 19415,
+          "sha256": "3ee45d9614a11756ce7b61056be5da63447fde908bf589656b825659a788edfb"
+        },
+        {
+          "path": "browse_scripts/hulu/hulu_browse_bundled.js",
+          "size": 81300,
+          "sha256": "2b07370ad175759471e419717f8908425456f5a9fe5815b3c0f61a35a107e82f"
+        },
+        {
+          "path": "browse_scripts/hulu/hulu_browse_injected_bundled.js",
+          "size": 18907,
+          "sha256": "ea7856551dda9ee228311c5837cb700b99011240c1ec2f8966589652d7d6f0e2"
+        },
+        {
+          "path": "browse_scripts/hulujp/hulujp_browse_bundled.js",
+          "size": 80988,
+          "sha256": "78b31f2eecdb8be5e0eb255e815d11f4b8496f09e7f907e8e365328fe66317c3"
+        },
+        {
+          "path": "browse_scripts/hulujp/hulujp_browse_injected_bundled.js",
+          "size": 16800,
+          "sha256": "fe871af8b0e01db8c86b893b2342d48920a38d295b6bb6e800d2ae74c9c2e52b"
+        },
+        {
+          "path": "browse_scripts/jio_cinema/jio_cinema_browse_bundled.js",
+          "size": 80905,
+          "sha256": "853f62dad8b300705c60aa15328d1ed8776a02dd034c0be163da8c14955f2480"
+        },
+        {
+          "path": "browse_scripts/jio_cinema/jio_cinema_browse_injected_bundled.js",
+          "size": 16735,
+          "sha256": "476d950227a266a93fb1393b9695efeee01205c96671accb889f94c921bebd21"
+        },
+        {
+          "path": "browse_scripts/kinopoisk/kinopoisk_browse_bundled.js",
+          "size": 84544,
+          "sha256": "ec1c2c4b68d3ffda51bdadd0833f019cec854a136312f31d1c643d26d3b52e74"
+        },
+        {
+          "path": "browse_scripts/kinopoisk/kinopoisk_browse_injected_bundled.js",
+          "size": 16373,
+          "sha256": "f993c24c25d5b50e16af15e6361092fee0780ed10f946a618571f4e548831871"
+        },
+        {
+          "path": "browse_scripts/leaguepass/leaguepass_browse_bundled.js",
+          "size": 80906,
+          "sha256": "73a8aedee2acd8fbc0efe34d46f49b3d1345b6b1281c8aedc9dd4047e0d966d6"
+        },
+        {
+          "path": "browse_scripts/leaguepass/leaguepass_browse_injected_bundled.js",
+          "size": 79,
+          "sha256": "339f316245b0d097577878f80c270d8bb3bc15d93cfa7f918be74d8fdef3e110"
+        },
+        {
+          "path": "browse_scripts/max/max_browse_bundled.js",
+          "size": 81144,
+          "sha256": "d68b3a21dfed2d02a6d898c1a32c58424e978d4b215ac1a8de4e54f8e0b3cd3f"
+        },
+        {
+          "path": "browse_scripts/max/max_browse_injected_bundled.js",
+          "size": 16774,
+          "sha256": "65789dccb7cf38fab58d8f22a0b519efcae775c5acb49137b99f96149b73835f"
+        },
+        {
+          "path": "browse_scripts/migu/migu_browse_bundled.js",
+          "size": 80893,
+          "sha256": "cc96621a8a23b063e4c59b68d7a89aa38f0fe5874427f6c1d05cb9c694e83c59"
+        },
+        {
+          "path": "browse_scripts/migu/migu_browse_injected_bundled.js",
+          "size": 39167,
+          "sha256": "c2369ee5361ce8859907ec3d1906ebe8a4ffa78e9163c0fdcfda88a556aa59c5"
+        },
+        {
+          "path": "browse_scripts/mubi/mubi_browse_bundled.js",
+          "size": 80893,
+          "sha256": "7feb26df9c14d789cf1f5d848ef13c30ec727396f83722432c9a8fb31c3332b0"
+        },
+        {
+          "path": "browse_scripts/mubi/mubi_browse_injected_bundled.js",
+          "size": 21662,
+          "sha256": "f1bef8ff6550c91e18f4c82efd21f96a24b785e011de30feddc19448eeb3423b"
+        },
+        {
+          "path": "browse_scripts/netflix/netflix_browse_bundled.js",
+          "size": 83101,
+          "sha256": "3358db958f5dec001808a826abd9eb5fb130625831e39aad05a2825226a9cef6"
+        },
+        {
+          "path": "browse_scripts/netflix/netflix_browse_injected_bundled.js",
+          "size": 17565,
+          "sha256": "a2535ea3e0de08fd49557b9dbca5fa336d0ccb313bc78033f688d687892cecd8"
+        },
+        {
+          "path": "browse_scripts/paramount/paramount_browse_bundled.js",
+          "size": 81667,
+          "sha256": "9af38cb9be1ae7e6e0efce7e8a3bda3fd555e09b26ea79a5df7d34c50a2fe374"
+        },
+        {
+          "path": "browse_scripts/paramount/paramount_browse_injected_bundled.js",
+          "size": 21610,
+          "sha256": "7cb76f26de72a8cacef90557071979f8a29a8dde2bd830a41ba024f6438be734"
+        },
+        {
+          "path": "browse_scripts/peacock/peacock_browse_bundled.js",
+          "size": 81164,
+          "sha256": "9e4b053cf73d2604ed75282136ecea1f39da34dd3d904171d0da7269edd91ddc"
+        },
+        {
+          "path": "browse_scripts/peacock/peacock_browse_injected_bundled.js",
+          "size": 18352,
+          "sha256": "ddcebb11eb51a67c28a7ce86d94978fe084673c5ad2c3b43101274be1ba92f1a"
+        },
+        {
+          "path": "browse_scripts/plutotv/plutotv_browse_bundled.js",
+          "size": 113774,
+          "sha256": "e099c331d75f9e72fc48579f54e2f76c4794162ae23fa647ce34eddf3b1bbf5a"
+        },
+        {
+          "path": "browse_scripts/plutotv/plutotv_browse_injected_bundled.js",
+          "size": 19168,
+          "sha256": "e2b1f6b71e3a303e9ef733fb6d8b06ee5a909a9e4e1b6b42863a6a426953d500"
+        },
+        {
+          "path": "browse_scripts/rtl/rtl_browse_bundled.js",
+          "size": 112968,
+          "sha256": "6fcc649a52a171d2552042c4fe19fa8b8faf323ec07fcb547af4ba8d8b52c734"
+        },
+        {
+          "path": "browse_scripts/rtl/rtl_browse_injected_bundled.js",
+          "size": 30598,
+          "sha256": "fa983b66899a8798290231dc74f44dfe4627ddafcf8f7948ea8f69da65de1ff0"
+        },
+        {
+          "path": "browse_scripts/shahid/shahid_browse_bundled.js",
+          "size": 80897,
+          "sha256": "962d3f251d2441d11417528ec30234b9507de859e9f1135a88aac6fb8dbcffdd"
+        },
+        {
+          "path": "browse_scripts/shahid/shahid_browse_injected_bundled.js",
+          "size": 23152,
+          "sha256": "3baa520a2a980e6a8dca92afd5326511f8639baad444bf18ca98355dade302b1"
+        },
+        {
+          "path": "browse_scripts/shudder/shudder_browse_bundled.js",
+          "size": 81047,
+          "sha256": "0248ec73479b626ddbe75e459d30c4cc0585a61661612de30908c10a5638eef0"
+        },
+        {
+          "path": "browse_scripts/shudder/shudder_browse_injected_bundled.js",
+          "size": 19574,
+          "sha256": "2e9a95731c8d2f4efffc88493fcb1ff87e4b80afb7d7b356b6aa9846a17059e1"
+        },
+        {
+          "path": "browse_scripts/sling/sling_browse_bundled.js",
+          "size": 80895,
+          "sha256": "9bd35a207e825c33bb9410fda67285441e6cc79c512d27df7e70c844c0a1a433"
+        },
+        {
+          "path": "browse_scripts/sling/sling_browse_injected_bundled.js",
+          "size": 17770,
+          "sha256": "af3f796d879822b69ddadca3a9d17d5a8be9d510e902dfea3d7292645ad81346"
+        },
+        {
+          "path": "browse_scripts/sonyliv/sonyliv_browse_bundled.js",
+          "size": 80900,
+          "sha256": "d763e2f8fbebfa1e8c42acc8bf063e36ebb6bd09fd8543b3951df17c6b486586"
+        },
+        {
+          "path": "browse_scripts/sonyliv/sonyliv_browse_injected_bundled.js",
+          "size": 18872,
+          "sha256": "2e785c9a7896fb281e533fc72082f752b229a8fd3854be718c5ec99005979ce0"
+        },
+        {
+          "path": "browse_scripts/stan/stan_browse_bundled.js",
+          "size": 80893,
+          "sha256": "602ce334546216b93e67a2ec8da6483a4863b1f002bd062969cf80adb89c4765"
+        },
+        {
+          "path": "browse_scripts/stan/stan_browse_injected_bundled.js",
+          "size": 23532,
+          "sha256": "15373c9fb2eeea95e4fe29d2ceaf9a0415dbe01f4219b4f1694fc1a0dc705f3f"
+        },
+        {
+          "path": "browse_scripts/tiktok/tiktok_browse_bundled.js",
+          "size": 80897,
+          "sha256": "cd59d3cfc1616d6e063894cfc1adc76fdc25894562a2b6300577214fede19f60"
+        },
+        {
+          "path": "browse_scripts/tiktok/tiktok_browse_injected_bundled.js",
+          "size": 79,
+          "sha256": "339f316245b0d097577878f80c270d8bb3bc15d93cfa7f918be74d8fdef3e110"
+        },
+        {
+          "path": "browse_scripts/tsnplus/tsnplus_browse_bundled.js",
+          "size": 81011,
+          "sha256": "9d156a6ab35021af8f7ec451ce04309dbad4c2e00a9020866078a84cc2af1c7a"
+        },
+        {
+          "path": "browse_scripts/tsnplus/tsnplus_browse_injected_bundled.js",
+          "size": 17267,
+          "sha256": "700f4533e75ff2e4cc0b34191fe9c7a85020bdd333aaf107cd99ab93d37e7626"
+        },
+        {
+          "path": "browse_scripts/tubitv/tubitv_browse_bundled.js",
+          "size": 80898,
+          "sha256": "0fc6130dbe7c1693435f72730970eacd90869bc6cb3eae058cfb61d5b9fde098"
+        },
+        {
+          "path": "browse_scripts/tubitv/tubitv_browse_injected_bundled.js",
+          "size": 17771,
+          "sha256": "799d007ad118f029fbd72511ed63286da8110282f9ccdcc192c8eb16db398e16"
+        },
+        {
+          "path": "browse_scripts/unext/unext_browse_bundled.js",
+          "size": 80985,
+          "sha256": "420fb5e88a2ce22e7e57f123d42a06a1afc841865666aa179a650b10c6cdd1d7"
+        },
+        {
+          "path": "browse_scripts/unext/unext_browse_injected_bundled.js",
+          "size": 16808,
+          "sha256": "3b4ec6055f95db4fdef55eac7da149b5838c418d847e74aeb0e7e736e3ecc84b"
+        },
+        {
+          "path": "browse_scripts/vidio/vidio_browse_bundled.js",
+          "size": 80895,
+          "sha256": "f7acceb43e1d8726d3e3b38881d862c1b7f7659052b740c556207efb5cbcb6d7"
+        },
+        {
+          "path": "browse_scripts/vidio/vidio_browse_injected_bundled.js",
+          "size": 19852,
+          "sha256": "0227b242522c2ed701ac45e1b21557880d8514bd943c8df23c8522456b389c0f"
+        },
+        {
+          "path": "browse_scripts/viki/viki_browse_bundled.js",
+          "size": 80893,
+          "sha256": "62843d0de58f30a34ecd94129b530ac9337b5a8fc2949db2d871920d48e52e4b"
+        },
+        {
+          "path": "browse_scripts/viki/viki_browse_injected_bundled.js",
+          "size": 20256,
+          "sha256": "636af84945581df83a75732f5a3b6292f5d13b253a37658dcb24d797982c8fa3"
+        },
+        {
+          "path": "browse_scripts/viu/viu_browse_bundled.js",
+          "size": 80891,
+          "sha256": "1cc2501546affa1de7514694a16c5538f388b31946678b6b9cb038fbd048609e"
+        },
+        {
+          "path": "browse_scripts/viu/viu_browse_injected_bundled.js",
+          "size": 24413,
+          "sha256": "babcd1bf4dd8082490946242598807eff4ee4fc35491e9d09c08d37854501afe"
+        },
+        {
+          "path": "browse_scripts/vix/vix_browse_bundled.js",
+          "size": 80891,
+          "sha256": "99b3b96bf4a6744e3b737faa336f85e7fe86d56a729c9e49fb9b20791bf04360"
+        },
+        {
+          "path": "browse_scripts/vix/vix_browse_injected_bundled.js",
+          "size": 18187,
+          "sha256": "85077d4dfbd7afa2c4fe32b51bbe7ff07bef19f3d8bfc864149cfafc5b91033f"
+        },
+        {
+          "path": "browse_scripts/vk_video/vk_video_browse_bundled.js",
+          "size": 80901,
+          "sha256": "9a6d03ce47ff6a72fd609f7528a2ebf6f8541c3bef12b49dd58641741f6b7427"
+        },
+        {
+          "path": "browse_scripts/vk_video/vk_video_browse_injected_bundled.js",
+          "size": 18645,
+          "sha256": "c66fd00ba37e62f18efb412dcc43651dc7ab2d2655193ec9a32eaacdef7d6fd1"
+        },
+        {
+          "path": "browse_scripts/willow/willow_browse_bundled.js",
+          "size": 80897,
+          "sha256": "fecc971c0fb1bcc6a3a0e6c8db73ac1d406a949912564082875f11a44637cd52"
+        },
+        {
+          "path": "browse_scripts/willow/willow_browse_injected_bundled.js",
+          "size": 25360,
+          "sha256": "72028a83a41e36cc654a2fc1c8f0e877123684c6220211983a250e8c371aa877"
+        },
+        {
+          "path": "browse_scripts/zee5/zee5_browse_bundled.js",
+          "size": 80893,
+          "sha256": "812e97fa0acb4b95d05893ad0d9bf55ebd0a6ee05a6442eee118983e7e457a3d"
+        },
+        {
+          "path": "browse_scripts/zee5/zee5_browse_injected_bundled.js",
+          "size": 19604,
+          "sha256": "f2a1eec858d106ce8dca2a7f46be94bc988502ebaf1b88193a070406a4edc003"
+        },
+        {
+          "path": "bug_report/bug_report_injector_bundled.js",
+          "size": 1995,
+          "sha256": "83091b68c1906d4814ed33d0ba489d709630aa136ffb475667f308f909fe841b"
+        },
+        {
+          "path": "bug_report/bug_report_react_bundled.js",
+          "size": 149565,
+          "sha256": "6292c56aa11436d2e2fd47ec34faa2429f13b4b66ba7f025246c6507b97ca21c"
+        },
+        {
+          "path": "ci_bundled.js",
+          "size": 44857,
+          "sha256": "0caea94f758b01873694115f6594ea636cfef90cadf11e5eeb8fd1dd85e6def9"
+        },
+        {
+          "path": "content_scripts/adn/adn_content_bundled.js",
+          "size": 438770,
+          "sha256": "c5e4e4b8dbbacd6087da404b85bcd989340ab55f5563fa1df287ef657c3781da"
+        },
+        {
+          "path": "content_scripts/adn/adn_injected_bundled.js",
+          "size": 19055,
+          "sha256": "c666b9f5220201cbc64e3e25969e725d3a789b8debde38c80bc09152710c375f"
+        },
+        {
+          "path": "content_scripts/amazon/amazon_content_bundled.js",
+          "size": 455907,
+          "sha256": "7c8da7ea53547da8dbcbde3e5641a3ccf8e735b65bfa5732faa2eb0571583e98"
+        },
+        {
+          "path": "content_scripts/amazon/amazon_injected_bundled.js",
+          "size": 29249,
+          "sha256": "89283282122041b920f6412cf7a04acdf52425eefc263e0b8bbac6bf28613a7d"
+        },
+        {
+          "path": "content_scripts/appletv/appletv_content_bundled.js",
+          "size": 434637,
+          "sha256": "b3b81bdb3b2a828c845e273db1c756eecb4480416775ab5bb250fdd221c72f47"
+        },
+        {
+          "path": "content_scripts/appletv/appletv_injected_bundled.js",
+          "size": 30583,
+          "sha256": "64f6ac6924347112ab401b9fb8c48e236d741ca33886346e55c594a67c164376"
+        },
+        {
+          "path": "content_scripts/canalplus/canalplus_content_bundled.js",
+          "size": 435290,
+          "sha256": "248672adbf7f1a1ad48f62adf3abe611ec539714baf9b8d80f785eda57974cb0"
+        },
+        {
+          "path": "content_scripts/canalplus/canalplus_injected_bundled.js",
+          "size": 18834,
+          "sha256": "1e5b7cf0d99bd6b6d188e1a13a79c9a3c7f5ed86e33b2255912b33a9d03cd9e2"
+        },
+        {
+          "path": "content_scripts/crave/crave_content_bundled.js",
+          "size": 432015,
+          "sha256": "7d0d7dff15fb1bcdc18d24eb9e95d6247ae4e042a2df8454c42a88e25a4ee4fb"
+        },
+        {
+          "path": "content_scripts/crave/crave_injected_bundled.js",
+          "size": 6355,
+          "sha256": "20179cfdd581923ac32a1cab7433bcc826e99debbae41e02bef9580a7d15187c"
+        },
+        {
+          "path": "content_scripts/crunchyroll/crunchyroll_content_bundled.js",
+          "size": 440447,
+          "sha256": "5b50a2d2ee9c5b3869768009efb878556b666b125300aa98266138e97335b48a"
+        },
+        {
+          "path": "content_scripts/crunchyroll/crunchyroll_injected_bundled.js",
+          "size": 20542,
+          "sha256": "e149a889dc0e9b91d6bcae92a14872c980c0ba5cbfada01840564f069e82fac7"
+        },
+        {
+          "path": "content_scripts/dazn/dazn_content_bundled.js",
+          "size": 425510,
+          "sha256": "df2bd3094e109b24a47d21aa1f597c60d5f33f6cfaef7227c9e806ee4d76e58f"
+        },
+        {
+          "path": "content_scripts/dazn/dazn_injected_bundled.js",
+          "size": 79,
+          "sha256": "339f316245b0d097577878f80c270d8bb3bc15d93cfa7f918be74d8fdef3e110"
+        },
+        {
+          "path": "content_scripts/disney/disney_content_bundled.js",
+          "size": 450618,
+          "sha256": "c2e2bf7bf6a8985a116499e8e6c82bd56b085300acc2613404411d5712819edb"
+        },
+        {
+          "path": "content_scripts/disney/disney_injected_bundled.js",
+          "size": 32028,
+          "sha256": "49c6f03d973294e83364a4b8254924cddeefc395e5f33f1c49d272d397b275e0"
+        },
+        {
+          "path": "content_scripts/disneymena/disneymena_content_bundled.js",
+          "size": 427647,
+          "sha256": "224217312bdad1ec1dcf80bc101e028db470e23e032891868aed83fca29c8c56"
+        },
+        {
+          "path": "content_scripts/disneymena/disneymena_injected_bundled.js",
+          "size": 133,
+          "sha256": "2c1f5927a030e3bb9dfe745b3c32393daf67e3f9569553769d4cab9dd4a56c24"
+        },
+        {
+          "path": "content_scripts/espn/espn_content_bundled.js",
+          "size": 434159,
+          "sha256": "10aa83af36733f3fc595a4933fdf07eb9e1fadaed3609749305029127b2c15d2"
+        },
+        {
+          "path": "content_scripts/espn/espn_injected_bundled.js",
+          "size": 10363,
+          "sha256": "599255cdda596fdd71899ac36008475f6b9ecc80abbc797e036eb7f36c91e8d6"
+        },
+        {
+          "path": "content_scripts/f1_tv/f1_tv_content_bundled.js",
+          "size": 440848,
+          "sha256": "ff0bd74e06a09cdfc0759f4739a5297ac95c0d343a25af9aa70965ee75c845f6"
+        },
+        {
+          "path": "content_scripts/f1_tv/f1_tv_injected_bundled.js",
+          "size": 33014,
+          "sha256": "64a3385f5eb8deac9edef186ae5d113cb5c209dd458cf0d007be8fc8aa3065d7"
+        },
+        {
+          "path": "content_scripts/f1_tv/f1_tv_webpackhook_bundled.js",
+          "size": 4704,
+          "sha256": "d5364578e0fb7cb2ad8c99c56efc18ab46e8619cc66c377b16f3701db10708e9"
+        },
+        {
+          "path": "content_scripts/fancode/fancode_content_bundled.js",
+          "size": 439278,
+          "sha256": "d6668efefd18441bb8a38133ae894ca7b680b202253e47a4df829a86f07e0e82"
+        },
+        {
+          "path": "content_scripts/fancode/fancode_injected_bundled.js",
+          "size": 12780,
+          "sha256": "94e5de7f33604cbb897fab1fa4b7bbfba5b3c6ac93bc7167e275b8dd2c0acdfb"
+        },
+        {
+          "path": "content_scripts/foxone/foxone_content_bundled.js",
+          "size": 447908,
+          "sha256": "9876733e1ad1463e44f260559c2175e1dbe6d2b1ff093db25d187c2b3bb6451b"
+        },
+        {
+          "path": "content_scripts/foxone/foxone_injected_bundled.js",
+          "size": 16339,
+          "sha256": "032d3ba551f034a24e1ff81bc17b452df7f675468dcb8f2a815626699eaf4837"
+        },
+        {
+          "path": "content_scripts/fubo/fubo_content_bundled.js",
+          "size": 430646,
+          "sha256": "bb637590a09c787365e5acb372957033319d84ec26ef4b1d1f24fe680598601e"
+        },
+        {
+          "path": "content_scripts/fubo/fubo_injected_bundled.js",
+          "size": 23840,
+          "sha256": "28d029742d427d0cf56c572d38cff5d12426b0c47f6a3c3ca8b40ea5d7325048"
+        },
+        {
+          "path": "content_scripts/funimation/funimation_content_bundled.js",
+          "size": 427956,
+          "sha256": "2bcbd0b8f42947069059452d3cfa2a018f407e3b8f649ffc7d71bbf2feb1dbc5"
+        },
+        {
+          "path": "content_scripts/funimation/funimation_injected_bundled.js",
+          "size": 79,
+          "sha256": "339f316245b0d097577878f80c270d8bb3bc15d93cfa7f918be74d8fdef3e110"
+        },
+        {
+          "path": "content_scripts/hbo_max/hbo_max_content_bundled.js",
+          "size": 433963,
+          "sha256": "2196ccf8779cf1768b9446da3e0726a51bdbf125362f67a46ce141be5e568b62"
+        },
+        {
+          "path": "content_scripts/hbo_max/hbo_max_injected_bundled.js",
+          "size": 17956,
+          "sha256": "84c4161759d31e85d3d3d5bc8c1afd9f2456d505e5c4b31d0a668115e6c99a4b"
+        },
+        {
+          "path": "content_scripts/hotstar/hotstar_content_bundled.js",
+          "size": 438827,
+          "sha256": "dee90594efbb473fc09c9b9429cb851abe2526ebba4d4893e36cbdd2b173d357"
+        },
+        {
+          "path": "content_scripts/hotstar/hotstar_injected_bundled.js",
+          "size": 26891,
+          "sha256": "3e8db61350b0cc70aae945283c0582f8e2c54d8793861b37005256ee0248627c"
+        },
+        {
+          "path": "content_scripts/hulu/hulu_content_bundled.js",
+          "size": 437230,
+          "sha256": "8c6316620aaf058740cad5499789591615fd2d0f893725fa66d7292c234674ea"
+        },
+        {
+          "path": "content_scripts/hulu/hulu_injected_bundled.js",
+          "size": 25268,
+          "sha256": "c63924b5813f0755f5d902fc1d35156afea0b229fde4be379c625bac73871bf0"
+        },
+        {
+          "path": "content_scripts/hulujp/hulujp_content_bundled.js",
+          "size": 426038,
+          "sha256": "d088f26b53ed2d64f4046a6a543f6d1f0e47580ed63b6a8ff35d6a063c2a8056"
+        },
+        {
+          "path": "content_scripts/hulujp/hulujp_injected_bundled.js",
+          "size": 79,
+          "sha256": "339f316245b0d097577878f80c270d8bb3bc15d93cfa7f918be74d8fdef3e110"
+        },
+        {
+          "path": "content_scripts/instagram/instagram_content_bundled.js",
+          "size": 447366,
+          "sha256": "6168256220b84795233dee67286a8ee0953b2926ee553550f3326f4ee02d7c64"
+        },
+        {
+          "path": "content_scripts/instagram/instagram_injected_bundled.js",
+          "size": 3908,
+          "sha256": "a5bfeb4736a2fe34c7ae73c26e21d5086e2cc1b380540a5f47b3fb891909a41b"
+        },
+        {
+          "path": "content_scripts/jio_cinema/jio_cinema_content_bundled.js",
+          "size": 429589,
+          "sha256": "dbc6b9e5bee0eb0f57fc84e9a6b9827a26b171e63e4c193517a6ec5048f2e4b9"
+        },
+        {
+          "path": "content_scripts/jio_cinema/jio_cinema_injected_bundled.js",
+          "size": 79,
+          "sha256": "339f316245b0d097577878f80c270d8bb3bc15d93cfa7f918be74d8fdef3e110"
+        },
+        {
+          "path": "content_scripts/kinopoisk/kinopoisk_content_bundled.js",
+          "size": 435574,
+          "sha256": "9383288d544eca485673445d4d1f6555cb3596ae80ee2579ae6f17b1366d2406"
+        },
+        {
+          "path": "content_scripts/kinopoisk/kinopoisk_injected_bundled.js",
+          "size": 12936,
+          "sha256": "8842a14f6cbee3517fb674127933972e08c8140e3628f35471caa92a84d26459"
+        },
+        {
+          "path": "content_scripts/leaguepass/leaguepass_content_bundled.js",
+          "size": 452364,
+          "sha256": "3b4f7a7160a44ec99086bdf0e5e67d566a73f9af4ce93c49687d611fca4f09fb"
+        },
+        {
+          "path": "content_scripts/leaguepass/leaguepass_injected_bundled.js",
+          "size": 1533,
+          "sha256": "f68d29476d6540d977a13ae7ad18128ecfca0dcfa052409ba97eb8d8ed6e9642"
+        },
+        {
+          "path": "content_scripts/max/max_content_bundled.js",
+          "size": 431585,
+          "sha256": "d276bc58f956ccb5c872793cd3f83ce5396ecab027ded5c0284b0b968da6600e"
+        },
+        {
+          "path": "content_scripts/max/max_injected_bundled.js",
+          "size": 10762,
+          "sha256": "e07d77ce6f23bb85a617f3d364d0134376c153019d2ccf19ed721e3625d12a91"
+        },
+        {
+          "path": "content_scripts/migu/migu_content_bundled.js",
+          "size": 438528,
+          "sha256": "a27ef67439e86b80166b6ec83a4e5ea5d8a57f7283e23da83527565a849323bf"
+        },
+        {
+          "path": "content_scripts/migu/migu_injected_bundled.js",
+          "size": 2909,
+          "sha256": "6956307ee9717129ca30223e16d42079a09b2397a5f4c3a100f473d7a63bcd1e"
+        },
+        {
+          "path": "content_scripts/mubi/mubi_content_bundled.js",
+          "size": 429948,
+          "sha256": "301384e32d91a1722c271c132b53810d5e31230b9fe770311c12997d98d2d318"
+        },
+        {
+          "path": "content_scripts/mubi/mubi_injected_bundled.js",
+          "size": 79,
+          "sha256": "339f316245b0d097577878f80c270d8bb3bc15d93cfa7f918be74d8fdef3e110"
+        },
+        {
+          "path": "content_scripts/netflix/netflix_content_bundled.js",
+          "size": 440340,
+          "sha256": "5f72abc2899522366fa8a6e29c306ff7ea6f35699cb7ead122c06cb4b8e16386"
+        },
+        {
+          "path": "content_scripts/netflix/netflix_injected_bundled.js",
+          "size": 20048,
+          "sha256": "7b4140ac3a8373097555d32ed6cca1414d6b460fe7018e150246d7cc56cec7e8"
+        },
+        {
+          "path": "content_scripts/paramount/paramount_content_bundled.js",
+          "size": 447085,
+          "sha256": "ffa441e7ea0093b96607db4e69cb0fd2c084d9b1695caa6a14040b0ba3c9783c"
+        },
+        {
+          "path": "content_scripts/paramount/paramount_injected_bundled.js",
+          "size": 10682,
+          "sha256": "68d0b57fa83736287c71cb52526fcd2bcc5ff81a11ad394363fd138350a67f6e"
+        },
+        {
+          "path": "content_scripts/peacock/peacock_content_bundled.js",
+          "size": 443694,
+          "sha256": "342a2785f4578685f077af4b9e0a14aa0719826050c1952329763bfee30c1737"
+        },
+        {
+          "path": "content_scripts/peacock/peacock_injected_bundled.js",
+          "size": 35055,
+          "sha256": "890165cbcdbadf31ced269c36858774e59df03a2e7a7f835c8f753fcd2a68af3"
+        },
+        {
+          "path": "content_scripts/plutotv/plutotv_content_bundled.js",
+          "size": 448025,
+          "sha256": "c1cc815b7e676fa42745303ed32fac5cf941005a8d908712df54f67edee8ed3c"
+        },
+        {
+          "path": "content_scripts/plutotv/plutotv_injected_bundled.js",
+          "size": 32396,
+          "sha256": "d2d319e46013edce4bf20fb2aeeaa1ab38eeb58d78b141a9d31dc1b4c37f1190"
+        },
+        {
+          "path": "content_scripts/rtl/rtl_content_bundled.js",
+          "size": 437454,
+          "sha256": "02c26bb746b421cb338057de9b7d979c1913f178a8b969c549992bec8b1e613e"
+        },
+        {
+          "path": "content_scripts/rtl/rtl_injected_bundled.js",
+          "size": 23645,
+          "sha256": "4bc4e0f38333d36c30366a7492c55813e9ff095ef1f0abdfb326491bc93a9106"
+        },
+        {
+          "path": "content_scripts/shahid/shahid_content_bundled.js",
+          "size": 434707,
+          "sha256": "2d9bbc8993c5d9b0330d400d83f24acf9191266efeea6dff11e0fea841a13c04"
+        },
+        {
+          "path": "content_scripts/shahid/shahid_injected_bundled.js",
+          "size": 79,
+          "sha256": "339f316245b0d097577878f80c270d8bb3bc15d93cfa7f918be74d8fdef3e110"
+        },
+        {
+          "path": "content_scripts/shudder/shudder_content_bundled.js",
+          "size": 426707,
+          "sha256": "ddddeea3f25e368a74bedb00f079ac9800eecd4e0dfbd89cad57086945e7fde8"
+        },
+        {
+          "path": "content_scripts/shudder/shudder_injected_bundled.js",
+          "size": 79,
+          "sha256": "339f316245b0d097577878f80c270d8bb3bc15d93cfa7f918be74d8fdef3e110"
+        },
+        {
+          "path": "content_scripts/sling/sling_content_bundled.js",
+          "size": 440580,
+          "sha256": "c4fd730770df2f3af0cb43f977da6527d3bb1140a9abbbddee4a42b6998e1564"
+        },
+        {
+          "path": "content_scripts/sling/sling_injected_bundled.js",
+          "size": 47739,
+          "sha256": "771443f997600519c0ae798226c39a507b782d2077ff1fe5feac30f1ceaf0ba3"
+        },
+        {
+          "path": "content_scripts/sonyliv/sonyliv_content_bundled.js",
+          "size": 428320,
+          "sha256": "14c7e291aba81025f62df1e04945590ee2d8a566807ae91d592add756e41d55f"
+        },
+        {
+          "path": "content_scripts/sonyliv/sonyliv_injected_bundled.js",
+          "size": 79,
+          "sha256": "339f316245b0d097577878f80c270d8bb3bc15d93cfa7f918be74d8fdef3e110"
+        },
+        {
+          "path": "content_scripts/spotify/spotify_content_bundled.js",
+          "size": 442975,
+          "sha256": "be084e114dd2b1a18780ace851968df919eab0caa7ec2b7423e47a788d8816e7"
+        },
+        {
+          "path": "content_scripts/spotify/spotify_injected_bundled.js",
+          "size": 27052,
+          "sha256": "f3baffc45f5859b06424f111da2838a419b4717b6288d5ab0efc3174ffa8cfa1"
+        },
+        {
+          "path": "content_scripts/stan/stan_content_bundled.js",
+          "size": 428442,
+          "sha256": "01afa1478a1a9416a05c89996d56a0443135d407350f44e89c5c17add838a920"
+        },
+        {
+          "path": "content_scripts/stan/stan_injected_bundled.js",
+          "size": 79,
+          "sha256": "339f316245b0d097577878f80c270d8bb3bc15d93cfa7f918be74d8fdef3e110"
+        },
+        {
+          "path": "content_scripts/starplus/starplus_content_bundled.js",
+          "size": 428304,
+          "sha256": "f849380cdd79d7658d76ac8f9373d3c012261d4175aeedf8483bbd4a79f41076"
+        },
+        {
+          "path": "content_scripts/starplus/starplus_injected_bundled.js",
+          "size": 1508,
+          "sha256": "9b615935918ab1923fd61671c256d91182523c7a5dda28bd0fce11c2a390b9a1"
+        },
+        {
+          "path": "content_scripts/tiktok/tiktok_content_bundled.js",
+          "size": 459522,
+          "sha256": "442c9d929b93de65aa9a88c398979bbc9461b151b8768c8dd5edf1d62b16b196"
+        },
+        {
+          "path": "content_scripts/tiktok/tiktok_injected_bundled.js",
+          "size": 18981,
+          "sha256": "c60ad8009715738a6d8a7ac11a2b23fb307b492316726f0c2e6f13f63ac3deb4"
+        },
+        {
+          "path": "content_scripts/tsnplus/tsnplus_content_bundled.js",
+          "size": 458893,
+          "sha256": "e890aaefde29f9cb4132c61e19c55313242ded3d9ca2cd51eb7ec35d44cbc985"
+        },
+        {
+          "path": "content_scripts/tsnplus/tsnplus_injected_bundled.js",
+          "size": 7753,
+          "sha256": "0eb5f83c4feed487ee682eccd5f147a0d1b005881f27da772dc2369aee1408aa"
+        },
+        {
+          "path": "content_scripts/tubitv/tubitv_content_bundled.js",
+          "size": 444543,
+          "sha256": "342db23d8b28639ce6bb7dfde5347a3b11d4b116c62e503d7276ac4f9785b7d5"
+        },
+        {
+          "path": "content_scripts/tubitv/tubitv_injected_bundled.js",
+          "size": 1208,
+          "sha256": "0c74eefcf80d2b91e7173f21cc90114ef7f19614996c0b3937113b473d064ad7"
+        },
+        {
+          "path": "content_scripts/unext/unext_content_bundled.js",
+          "size": 425238,
+          "sha256": "500aa7adbbd0e1807471bf23b1ba85b10758470377ce95b0d4d1a2d298d12276"
+        },
+        {
+          "path": "content_scripts/unext/unext_injected_bundled.js",
+          "size": 79,
+          "sha256": "339f316245b0d097577878f80c270d8bb3bc15d93cfa7f918be74d8fdef3e110"
+        },
+        {
+          "path": "content_scripts/vidio/vidio_content_bundled.js",
+          "size": 431895,
+          "sha256": "66fb3a0992070cccf34763b11783e57de4e460eed56b6f33be81c4a1494552e8"
+        },
+        {
+          "path": "content_scripts/vidio/vidio_injected_bundled.js",
+          "size": 1419,
+          "sha256": "b9e39ffe3ada1ebbd65d0bfafd481a53d38b0d7fb8c0b7a835bf455b140e64ee"
+        },
+        {
+          "path": "content_scripts/viki/viki_content_bundled.js",
+          "size": 427100,
+          "sha256": "9158960a84151bb8e31909eff3c685921a7a4439e04947b73d9bf390d9ee893d"
+        },
+        {
+          "path": "content_scripts/viki/viki_injected_bundled.js",
+          "size": 79,
+          "sha256": "339f316245b0d097577878f80c270d8bb3bc15d93cfa7f918be74d8fdef3e110"
+        },
+        {
+          "path": "content_scripts/viu/viu_content_bundled.js",
+          "size": 429197,
+          "sha256": "6f6d7d076a3b749be17211bd1402bb32831c27f7d00ea82ca31a7d87c657595b"
+        },
+        {
+          "path": "content_scripts/viu/viu_injected_bundled.js",
+          "size": 79,
+          "sha256": "339f316245b0d097577878f80c270d8bb3bc15d93cfa7f918be74d8fdef3e110"
+        },
+        {
+          "path": "content_scripts/vix/vix_content_bundled.js",
+          "size": 427277,
+          "sha256": "f0d5183254ecce43136c8e5579ad413e395fc3af1c6ef6e03f900b985faf5bda"
+        },
+        {
+          "path": "content_scripts/vix/vix_injected_bundled.js",
+          "size": 79,
+          "sha256": "339f316245b0d097577878f80c270d8bb3bc15d93cfa7f918be74d8fdef3e110"
+        },
+        {
+          "path": "content_scripts/vk_video/vk_video_content_bundled.js",
+          "size": 434227,
+          "sha256": "22333e9b3e6faee22fa5a1ae0f7a3e26168c52c72fc5b1d9d178e0233741f7bc"
+        },
+        {
+          "path": "content_scripts/vk_video/vk_video_injected_bundled.js",
+          "size": 20038,
+          "sha256": "590919edfec223a1a60cfffaee6740805994228095bab7462ea8aae7601c65d4"
+        },
+        {
+          "path": "content_scripts/willow/willow_content_bundled.js",
+          "size": 430044,
+          "sha256": "0fc9e299dcf9b0f2e81ebb523556b922d5f181f7d69552768cae6a5bcf6a0875"
+        },
+        {
+          "path": "content_scripts/willow/willow_injected_bundled.js",
+          "size": 641,
+          "sha256": "659f24cc6449cacd333972ee097ef705e255a6f82e4a9b2115914ed3bf5aa10f"
+        },
+        {
+          "path": "content_scripts/youtube/youtube_content_bundled.js",
+          "size": 468052,
+          "sha256": "64b3cb3539932cb4293a7c65515439b6d5c2e20dad602325020fbf67c6ce229a"
+        },
+        {
+          "path": "content_scripts/youtube/youtube_injected_bundled.js",
+          "size": 10959,
+          "sha256": "74e30083c27b45347b4f7a448ff9eeab64b4a5c7ef4858018379f8f9b622e95f"
+        },
+        {
+          "path": "content_scripts/zee5/zee5_content_bundled.js",
+          "size": 432921,
+          "sha256": "1ca4c2a8cd17b2da2d34ed0a541d1ac81a4c5a36445bac0fc59f93759eedced2"
+        },
+        {
+          "path": "content_scripts/zee5/zee5_injected_bundled.js",
+          "size": 20678,
+          "sha256": "150540687d0b1a121deea07ebb663a14290574d86a818c7e2b44f65c29624806"
+        },
+        {
+          "path": "css/alert.css",
+          "size": 4018,
+          "sha256": "fa4b17db9827c7a3f737988ef80a2759def0f04d4e58061e5d597637edafa792"
+        },
+        {
+          "path": "css/all-chat.css",
+          "size": 7884,
+          "sha256": "9909ab96647caec80ae25a171a1e88e96a30738dff4b708f1407f9f2650e5390"
+        },
+        {
+          "path": "css/bug-report.css",
+          "size": 4782,
+          "sha256": "5a2d458c7736914288d6a92fbf0c3109ab4ee685f9407649e17b356f81195e45"
+        },
+        {
+          "path": "css/chat.css",
+          "size": 23872,
+          "sha256": "68d5ae1a613752f3e7b82cda558a421ae33566405b7be5ba7e1dcab460eb28af"
+        },
+        {
+          "path": "css/floating-chat.css",
+          "size": 16477,
+          "sha256": "f538a69eab2bb0997a3d2a7ff334e3e0f923e11a08f7b32a9daac4422bdafedc"
+        },
+        {
+          "path": "css/overlay.css",
+          "size": 13357,
+          "sha256": "74bb7320b27acf35f90077ea52a9fe359d32dc75d1a24f15e21bc6b40984797d"
+        },
+        {
+          "path": "firebase-messaging-sw.js",
+          "size": 2426,
+          "sha256": "c90058c343ff971d4d32445a20cd48780814f79f5a6f0f5a982006aa18b69f0d"
+        },
+        {
+          "path": "html/bug_report_react.html",
+          "size": 963,
+          "sha256": "252b09557c7c48e87cc3d5f15086d701db919328fb92dfd4180bc78342d21ed6"
+        },
+        {
+          "path": "html/chat.html",
+          "size": 9751,
+          "sha256": "1c957ed02c6ec7e4b22f2d17a3017bfc83a6a6e46c9060fab78606e09d421d7d"
+        },
+        {
+          "path": "img/add_friend.svg",
+          "size": 2670,
+          "sha256": "90ef12fa0081b0575dfddd407c45fd365fad45138710fb64a2e81e8bcf60b8e7"
+        },
+        {
+          "path": "img/Affiliate/300x250_discovery.webp",
+          "size": 36274,
+          "sha256": "0e5e27752b2a00b7f116105b0cbda811936a3f302f194632db500855ad3b2c0d"
+        },
+        {
+          "path": "img/Affiliate/300x250_Disney.webp",
+          "size": 32922,
+          "sha256": "ef4c4b84556e286380cce7a60c630096c9c3cc3a3e5828f3c5f04b2b971961d9"
+        },
+        {
+          "path": "img/Affiliate/300x250_fubo.webp",
+          "size": 45776,
+          "sha256": "2b1eedf7b1860263ecb61da73b44d5c713fe57675b8c0b43e6ff91a84582aae7"
+        },
+        {
+          "path": "img/Affiliate/300x250_Gamepass.webp",
+          "size": 40356,
+          "sha256": "4360851165e33c1efaefa0be5e00be864b7c56dc7fc2d497ed73b85f70ace0a0"
+        },
+        {
+          "path": "img/Affiliate/300x250_paramount.webp",
+          "size": 42282,
+          "sha256": "4cca9382516175662563edf8e0cd1972ceadedd1290c63d674675ec4adf1f90d"
+        },
+        {
+          "path": "img/Affiliate/300x250_Peacock.webp",
+          "size": 31808,
+          "sha256": "0a9fb169b3058d5afa61a23d54c5e19ac8612eda23f0f85e68fbec765cd1202d"
+        },
+        {
+          "path": "img/Affiliate/300x250_Sling.webp",
+          "size": 35558,
+          "sha256": "ba8d6359972fa74a08f0666340bc18fc7cb52f810c67b25ebce3f7f4a30d0cb8"
+        },
+        {
+          "path": "img/allchat_comment.png",
+          "size": 68105,
+          "sha256": "6a2415d074a1821b1ef3103f36c719cf75e738a76e55d04cbdec1bb31eb5811b"
+        },
+        {
+          "path": "img/arrow_down.svg",
+          "size": 985,
+          "sha256": "89c9dc26fa18e62cb16f5b3a6f39dbbc24b4cbd8bcd6bdc0db828b90a51016ab"
+        },
+        {
+          "path": "img/arrow-right.svg",
+          "size": 345,
+          "sha256": "17d40d2e3239925644fe63a98d45567ff8b8e95444ec3269837bee511e9d069c"
+        },
+        {
+          "path": "img/btn_google_signin_dark_normal_web.png",
+          "size": 3983,
+          "sha256": "3b9345d6fb67292893c7a7a6119e46fef357c68093732ceacc45f6b700f243b8"
+        },
+        {
+          "path": "img/calendar.svg",
+          "size": 410,
+          "sha256": "bbbcdcd7899b110d246b8d8473eaebe140e6f5cba266a36d936f5aba6a402bec"
+        },
+        {
+          "path": "img/check.svg",
+          "size": 262,
+          "sha256": "2365fb3bc9fa566945a647f69580bd92d7fd25920b0e14114d8593edff66363a"
+        },
+        {
+          "path": "img/chevron_left.svg",
+          "size": 1154,
+          "sha256": "d876f72aacacdce7c2677e7becaec4f7149441865c09e55e458d37c96523af49"
+        },
+        {
+          "path": "img/chevron-down.svg",
+          "size": 269,
+          "sha256": "152ec8d72f48d669ce1d71b0f0a1e78d3c24346a2c5240a8761945841b94dc15"
+        },
+        {
+          "path": "img/chevron-left.svg",
+          "size": 270,
+          "sha256": "35728fc982141aa8d017eb1d59f90f989e56467bc5b960525e5820eda39f640c"
+        },
+        {
+          "path": "img/chevron-right.svg",
+          "size": 270,
+          "sha256": "80459c677f0bbf72b394c9985b2be27266bb561c4a610f5408e7aaa1492effc1"
+        },
+        {
+          "path": "img/chevron-up.svg",
+          "size": 268,
+          "sha256": "dabdada1c7093baf247d4003dc37bdeccf42a843e5a5ab04cd8c5efe1d42e314"
+        },
+        {
+          "path": "img/clipboard.svg",
+          "size": 371,
+          "sha256": "ff09b0274ce89b600aec67fb1dc2d285267fa5a4295979169be54c0dca585436"
+        },
+        {
+          "path": "img/corner-left-up.svg",
+          "size": 312,
+          "sha256": "ac2ff19e32754646d378c16864a44baff4a33c01deda8beae242dbd8d20e6749"
+        },
+        {
+          "path": "img/edit.svg",
+          "size": 12210,
+          "sha256": "7cfe90e5cd3699bbbe18b6251f4a47cc5b122403ef7b9da16252c4ab71e3e696"
+        },
+        {
+          "path": "img/emoji_categories/icon_emoji_activities.svg",
+          "size": 3768,
+          "sha256": "22adf533954aba205fed8174a25239bbdbf6597daca8390ef1a22f3e97ad90a9"
+        },
+        {
+          "path": "img/emoji_categories/icon_emoji_flag.svg",
+          "size": 1920,
+          "sha256": "11fc1d7a6fa33183e92f0bfd0bd61fe2de20fb549fc0ff94f5e1334d64258bab"
+        },
+        {
+          "path": "img/emoji_categories/icon_emoji_food.svg",
+          "size": 2333,
+          "sha256": "4c0fc5d886ff68a30bac962894616769e2ace6e74bd02e35c76485292af1001d"
+        },
+        {
+          "path": "img/emoji_categories/icon_emoji_leaf.svg",
+          "size": 1742,
+          "sha256": "818a5974884c7c2dbfbc553f1037a70cad5e4e0fa06f5d404aceb7d468e6709a"
+        },
+        {
+          "path": "img/emoji_categories/icon_emoji_objects.svg",
+          "size": 2590,
+          "sha256": "81fd312905648ff17a0cd2034a38a86873109dd131a89c65e8245677735da37d"
+        },
+        {
+          "path": "img/emoji_categories/icon_emoji_places.svg",
+          "size": 3116,
+          "sha256": "8d3d6b52a853952de019ced6ecda6c5973ce81a1358c9353aea37c378917a509"
+        },
+        {
+          "path": "img/emoji_categories/icon_emoji_recents.svg",
+          "size": 2409,
+          "sha256": "bb928debf9f07d07d1d2ab1667615194f0d48158a27b9df16b74f08bacfc4836"
+        },
+        {
+          "path": "img/emoji_categories/icon_emoji_smileys.svg",
+          "size": 3095,
+          "sha256": "4c0a15b991110ca9e58a861b4191af68aea5f864775325a3708091c8c54dbcfc"
+        },
+        {
+          "path": "img/emoji_categories/icon_emoji_symbols.svg",
+          "size": 1646,
+          "sha256": "e4ba8220b180489a828682db977c171d1a9dccc408f9826355cf995bea58c3aa"
+        },
+        {
+          "path": "img/emoji_close.svg",
+          "size": 994,
+          "sha256": "79e91c052ba2b52cdac5f0cd9f5f4fa4b4305c116d0b7b880cba5a6971eadbcc"
+        },
+        {
+          "path": "img/emoji_picker.svg",
+          "size": 3077,
+          "sha256": "868b4f5b7e327c433c5c893ccbd5a1c06938b099246f401c094e38d4051b3ad6"
+        },
+        {
+          "path": "img/Exit-Unhover.svg",
+          "size": 5748,
+          "sha256": "ed28fbce48ff4ef710657610e0508fdd102c338dbd42140b9ce2cc8e9ec3d48f"
+        },
+        {
+          "path": "img/Friends.svg",
+          "size": 3627,
+          "sha256": "96ab440731d86f1f0f7216c2510c4dace9551d54a9552420438138d17703383d"
+        },
+        {
+          "path": "img/gif_icon.svg",
+          "size": 1302,
+          "sha256": "276d0870b07ee28ad5cbd0062998a07832976f7af3ec55d1959c378035d83efd"
+        },
+        {
+          "path": "img/google_g.svg",
+          "size": 1226,
+          "sha256": "f5703f6183dd47179962a6b89f6fa097a001bcf30bb1241e1cb1944f6eceef92"
+        },
+        {
+          "path": "img/hide.svg",
+          "size": 416,
+          "sha256": "d62bc39ec4edc61d4f37333bf57726bee6849618285a3e54d61ee05e1d499915"
+        },
+        {
+          "path": "img/hidebtn.svg",
+          "size": 21602,
+          "sha256": "449b0ef050ad503fdcb01fa7ccb09de74d72273abb68ebe8fc31a96749b2b20f"
+        },
+        {
+          "path": "img/HideChat.svg",
+          "size": 1533,
+          "sha256": "816d2b638be9b7a9da663f0cac17afa9a38a2f9f71e0894bfb11af6c35841903"
+        },
+        {
+          "path": "img/home.svg",
+          "size": 332,
+          "sha256": "79ddbe9a0464b5948844b4361512c4ada4afc0a8066e94f42a9f9445c3779146"
+        },
+        {
+          "path": "img/icon_calendar_active.svg",
+          "size": 1516,
+          "sha256": "43683a817c3e1887a061d77b217adf77ca1865dcb8308af6bb5f829554faa9a8"
+        },
+        {
+          "path": "img/icon_calendar_inactive.svg",
+          "size": 1516,
+          "sha256": "3385b488923f65db9217952a54ff20c730e3d51b04ea60d167090ee1e08e8bf2"
+        },
+        {
+          "path": "img/icon_chat_active.svg",
+          "size": 2330,
+          "sha256": "2fbd38ffd2a4bbf7febd6cb225465597cc2df822d570b5e107f012ea3e2786e9"
+        },
+        {
+          "path": "img/icon_chat_inactive.svg",
+          "size": 4195,
+          "sha256": "3906a3dd1357937f1c9056ec0590093e4ab246157569613a624ef2a6b677e113"
+        },
+        {
+          "path": "img/icon_chatgray_active.svg",
+          "size": 2330,
+          "sha256": "245dccf8a6e58a6f9523edd01cd8f5ef70a90c52ec5d33cd1cdd728104201714"
+        },
+        {
+          "path": "img/icon_chevron.svg",
+          "size": 974,
+          "sha256": "2ca979e8b97b3e86c77dd7aa7643ccd0e44702d4235b14ae5dfdf047ec23d0ca"
+        },
+        {
+          "path": "img/icon_clipboard_active.svg",
+          "size": 1182,
+          "sha256": "95a070a3c1c4d640d28b1c6af8a7a32e346a6ee939f5378ee0a6e4132cf7e518"
+        },
+        {
+          "path": "img/icon_clipboard_inactive.svg",
+          "size": 1182,
+          "sha256": "5237765331733763909e30ea803abad6f47f1910c6ead0edafe709ec85e0d59f"
+        },
+        {
+          "path": "img/icon_contact_active.svg",
+          "size": 3303,
+          "sha256": "e6bc13d2aaac256ed19dd4da53ab9f11430cc5620e5d1943e4ac1eba711f4e28"
+        },
+        {
+          "path": "img/icon_friend_active.svg",
+          "size": 2045,
+          "sha256": "95d37f973ef9ad7b29aed2f6977c38216e070691f9a24fd5814b5331926cf343"
+        },
+        {
+          "path": "img/icon_gradient.svg",
+          "size": 1096,
+          "sha256": "99f9bc03810ba502ccb8b79411b0b4f0d7064e10503c46917e3d4a5071ccb838"
+        },
+        {
+          "path": "img/icon_home_active.svg",
+          "size": 1127,
+          "sha256": "7eb0e59b1881547768e85beddb2a2956c73986753de361238c575d9740b52dbc"
+        },
+        {
+          "path": "img/icon_home_inactive.svg",
+          "size": 1127,
+          "sha256": "b1a2ec21911e271d093d51f2555423e9e3aee1039e3fee8185db69c372923cea"
+        },
+        {
+          "path": "img/icon_link_active_2.svg",
+          "size": 2500,
+          "sha256": "02773231b4fc74efd460a42bc37da8a1a1ce786ef898ed7bfad5d9e6810492c1"
+        },
+        {
+          "path": "img/icon_link_active.svg",
+          "size": 2500,
+          "sha256": "02773231b4fc74efd460a42bc37da8a1a1ce786ef898ed7bfad5d9e6810492c1"
+        },
+        {
+          "path": "img/icon_link_inactive.svg",
+          "size": 1690,
+          "sha256": "1642ca12f8a3c2b3ec54eb1a9be51ebd9fe298b7ca455f055b81d04008f9f5f5"
+        },
+        {
+          "path": "img/icon_logout_active.svg",
+          "size": 655,
+          "sha256": "8a3eef8d028c7011d0045aa3b488b00cf99a2bbfbd9961db57279ad3d7223775"
+        },
+        {
+          "path": "img/icon_remote_active.svg",
+          "size": 2563,
+          "sha256": "0ccc403ca2c4c4e0debdb9b5f90d31c47a0100e2cef942ed0d9f88215d8e42ce"
+        },
+        {
+          "path": "img/icon_remote_inactive.svg",
+          "size": 2563,
+          "sha256": "c8f09c340390deae3e43a9b5486c53dca4267f98670ef2aa460f333860125e87"
+        },
+        {
+          "path": "img/icon_setting_active.svg",
+          "size": 4549,
+          "sha256": "b69943ab7957e3d972c7874087f9f085d68d56651a9243011bcf561953d0d9d1"
+        },
+        {
+          "path": "img/icon_setting_inactive.svg",
+          "size": 4549,
+          "sha256": "e0977c70f20410a615237ff84e10832006b75228ecd3b1a3c8cc919d5abfa553"
+        },
+        {
+          "path": "img/icon_white.svg",
+          "size": 794,
+          "sha256": "d64a48191c9276d30fa66a0e642529759323987a9af0797a34a1735b4135d942"
+        },
+        {
+          "path": "img/icon.png",
+          "size": 2256,
+          "sha256": "ef44fd29dc7d118bf3fae7639cf6c2cec22b24fe3336c9e155f3c8918dd89a98"
+        },
+        {
+          "path": "img/icons/Christmas/angel.svg",
+          "size": 6390,
+          "sha256": "aefeb6ec99c370d507e59cf04eadd8623c3efcbb293df96bffc5bde2b7b49f6f"
+        },
+        {
+          "path": "img/icons/Christmas/bell.svg",
+          "size": 5724,
+          "sha256": "622ad3649923267a0ddbd92a0317c142e288c51a75abc5761b53fb3c2e36ac2a"
+        },
+        {
+          "path": "img/icons/Christmas/box.svg",
+          "size": 4325,
+          "sha256": "ec173cbb4a496a312ffff895c3fa8b672f0f9891395612062e864c326f6cb8dc"
+        },
+        {
+          "path": "img/icons/Christmas/cane.svg",
+          "size": 2819,
+          "sha256": "dcd852b5381e043ffeaabd1565b74d66672ca4de3947021aafc86f610dff8c0a"
+        },
+        {
+          "path": "img/icons/Christmas/flake.svg",
+          "size": 17323,
+          "sha256": "29a1fbfbab774b765c21a3cb137005eed5f06c6a68162f847e783a8805b85321"
+        },
+        {
+          "path": "img/icons/Christmas/gingerbread_F.svg",
+          "size": 7566,
+          "sha256": "0f5b6ea94935bfe62035e0957653c82b4af33e0b2c5a8b266bd1abf3fa0c4819"
+        },
+        {
+          "path": "img/icons/Christmas/gingerbread_M.svg",
+          "size": 5157,
+          "sha256": "27ca1505d59266185dca9345d36ef6960461a67965806e5aa225123046dd6243"
+        },
+        {
+          "path": "img/icons/Christmas/gingerbread.svg",
+          "size": 1731,
+          "sha256": "ccb3fdcd2e951bf2d2c69253649f0506e20d6ba24b5b43c8a41ec04be7570841"
+        },
+        {
+          "path": "img/icons/Christmas/gloves_blue.svg",
+          "size": 2345,
+          "sha256": "39768f1e92ad6e8ccbda74c85f62ae2ee2bd6d5b3871777ed8ca755d1c8e85b2"
+        },
+        {
+          "path": "img/icons/Christmas/gloves_red.svg",
+          "size": 2347,
+          "sha256": "f0741c0107b625b09d15edd45f7e5fa34fade69174b01afff1aae39719c2e283"
+        },
+        {
+          "path": "img/icons/Christmas/hat.svg",
+          "size": 2550,
+          "sha256": "ece801f338f157a421b96cf3016d46b7ef9270d4ff809c73fa175da9785c88f4"
+        },
+        {
+          "path": "img/icons/Christmas/ornament.svg",
+          "size": 4850,
+          "sha256": "d2bcd5428c71d9184ea6bb3f0906744b5049465e577ce171efacf92da27ea7bb"
+        },
+        {
+          "path": "img/icons/Christmas/raindeer.svg",
+          "size": 7619,
+          "sha256": "5cdbf1a3b7e0dc2624f7d9b4ffefc3b87b398961578644ded08cb4d23e3c6fd5"
+        },
+        {
+          "path": "img/icons/Christmas/reef.svg",
+          "size": 11272,
+          "sha256": "43faa7fd4c36568da1d26bbcb10f7cb8b7d115b31ae3f201e23b50b77fb1ee83"
+        },
+        {
+          "path": "img/icons/Christmas/santa_F.svg",
+          "size": 3550,
+          "sha256": "aaac9ec47ca0c7dbf9b9b3bcf331194dff050ece7779ca3c7420753db2fbc39b"
+        },
+        {
+          "path": "img/icons/Christmas/santa_M.svg",
+          "size": 3358,
+          "sha256": "1c4c3f364252ba3d9b279c0f7650569aef7889f080bf66b4a8a6e1581f2617dc"
+        },
+        {
+          "path": "img/icons/Christmas/snowglobe.svg",
+          "size": 29694,
+          "sha256": "b9935ffc11691c22ce766ba0e3bd05c5ddc9d9b99d8c2fb7f4d45bc6e0b93f94"
+        },
+        {
+          "path": "img/icons/Christmas/snowman.svg",
+          "size": 5169,
+          "sha256": "eec6a84f93dbb96608dd1845aaa945dcde082117bfd60150434658b64565d83a"
+        },
+        {
+          "path": "img/icons/Christmas/sock.svg",
+          "size": 3122,
+          "sha256": "650dcd4f8718b1df8255e6989d29246d4387767c650b24cf44860d9f40e1a79a"
+        },
+        {
+          "path": "img/icons/Christmas/tree.svg",
+          "size": 5582,
+          "sha256": "b0815f60f08a98e9bb6bc58847116fb832e4607efd550a7e82d4b0cfbdeb9227"
+        },
+        {
+          "path": "img/icons/General/Alien.svg",
+          "size": 3764,
+          "sha256": "638e99e5746d266b234c24f69faed12d91f72c2be07b0553c3d8a9aff7f1f5d4"
+        },
+        {
+          "path": "img/icons/General/Batman.svg",
+          "size": 7634,
+          "sha256": "123fde698df41ba31ec5d08ef641976c804475efe5a1d80a4b260b06369a2300"
+        },
+        {
+          "path": "img/icons/General/ChickenLeg.svg",
+          "size": 9143,
+          "sha256": "aed54969cae5e85485bbd134ded341040687e29532097e47632b38b2f1f53fcf"
+        },
+        {
+          "path": "img/icons/General/Chocobar.svg",
+          "size": 5309,
+          "sha256": "a724cfc4e0a114dfb9a057fbd364b01dd6d31afb9ddd341b9e79f15bc41074ba"
+        },
+        {
+          "path": "img/icons/General/Cookie.svg",
+          "size": 3296,
+          "sha256": "92049a36f48f0aa4a9803206efb1be117cfd3d96600b8cf29d0bab346b875361"
+        },
+        {
+          "path": "img/icons/General/CptAmerica.svg",
+          "size": 7656,
+          "sha256": "9d001d674fdeac284c9292047dcaa1d7c105110f01ac39ccd6b4563ab85034ba"
+        },
+        {
+          "path": "img/icons/General/DeadPool.svg",
+          "size": 7513,
+          "sha256": "4b71bc72af3c2e2cef08c73945d63f653d543099d23c9d3b9804bfe2cede3bef"
+        },
+        {
+          "path": "img/icons/General/Goofy.svg",
+          "size": 7208,
+          "sha256": "aac9f10b6376786396af25526b1963725cb81b1bd8737b73703990fbcb3ed2ce"
+        },
+        {
+          "path": "img/icons/General/Hamburger.svg",
+          "size": 10383,
+          "sha256": "4fb57f0e2fc375ffe9e3a4cf285ed4b2403da235e1b64b16bae83d4a8ac66f34"
+        },
+        {
+          "path": "img/icons/General/hotdog.svg",
+          "size": 3378,
+          "sha256": "0f917d6f24572686935a1fb9e0521eb20d5622ba7e0f41e84310eadaf0aee766"
+        },
+        {
+          "path": "img/icons/General/IceCream.svg",
+          "size": 8820,
+          "sha256": "582e83b71c1b8958b717be0f553eeda548f58a44ca1cd5f50595ea3e9a49a919"
+        },
+        {
+          "path": "img/icons/General/IronMan.svg",
+          "size": 9789,
+          "sha256": "15c7fab824335a5ed7aecb84b221c242d6584f70df33ca0b921be4153848789c"
+        },
+        {
+          "path": "img/icons/General/Mulan.svg",
+          "size": 5656,
+          "sha256": "5a3e5c3d05860c8d76efaa79452a3985e820c5d4a667a52699cce948a70a5c5b"
+        },
+        {
+          "path": "img/icons/General/Pizza.svg",
+          "size": 8498,
+          "sha256": "76b8f0d5d33b724fdc0fbc551a51d68e5290e1b47e608ca011e06f6a27eb394d"
+        },
+        {
+          "path": "img/icons/General/Poohbear.svg",
+          "size": 4803,
+          "sha256": "3eb1c30a475db6d00e3d18afccb4cd9fc43762968b3f925636a381e0cf2ac6c4"
+        },
+        {
+          "path": "img/icons/General/Popcorn.svg",
+          "size": 10206,
+          "sha256": "73d1cac656ff6ec50d4ab28eb7fcbf436d823d5ba93cabef43d2ce9acc5ea9eb"
+        },
+        {
+          "path": "img/icons/General/Sailor Cat.svg",
+          "size": 7339,
+          "sha256": "530a11471bc95dee8e6f4317c5e7cf56429f1672fa7ec6c4b34da1ebef0a26af"
+        },
+        {
+          "path": "img/icons/General/Sailormoon.svg",
+          "size": 7752,
+          "sha256": "0b908787b5e797241177763a30e8fa672fc9f4e7d8e51ca5856e53fc61809865"
+        },
+        {
+          "path": "img/icons/General/Snow-White.svg",
+          "size": 10634,
+          "sha256": "6cf9c47e3f70cf5ba0f0c7668fb0ae72dc0b2ed0397aa58ba73b543c0a04f613"
+        },
+        {
+          "path": "img/icons/General/Wolverine.svg",
+          "size": 7804,
+          "sha256": "388e85d8f5b9badb95de6569e08eaa1c14414b670f075df7cca8ecfd785115d4"
+        },
+        {
+          "path": "img/icons/Halloween/bats.svg",
+          "size": 4288,
+          "sha256": "e31c4158edd89e94b1df64bc8e2f162dff158a9bd36de52e00c66ab6d60f836d"
+        },
+        {
+          "path": "img/icons/Halloween/candy_corn.svg",
+          "size": 1955,
+          "sha256": "e959ab8e6ea120e35900cd49c2c2929df3b6a9dac7aad3d8d343b153c26c4fcd"
+        },
+        {
+          "path": "img/icons/Halloween/cat_black.svg",
+          "size": 4299,
+          "sha256": "69cf5570a6dc5f829de84fb8d77bd12a407b1ef61d871fb1e79edb6f951150f2"
+        },
+        {
+          "path": "img/icons/Halloween/cat_white.svg",
+          "size": 4336,
+          "sha256": "0eebfc5cd040360319202f6b6a88fc0cc317817312b6ff58177a6c09d4383199"
+        },
+        {
+          "path": "img/icons/Halloween/coffin.svg",
+          "size": 2125,
+          "sha256": "ca7798d4dee46ef7dc59ca00a7c498bd301f1fd0720027e7ca29a058b2365e3f"
+        },
+        {
+          "path": "img/icons/Halloween/eye_ball.svg",
+          "size": 1173,
+          "sha256": "0ea69b8615d6d5e15cc6dfe8ff5cb136c4c250ef326a56630f37222dcd094b23"
+        },
+        {
+          "path": "img/icons/Halloween/face_angry.svg",
+          "size": 847,
+          "sha256": "2761afce2ead98cb422a6978b4ebd9c3996503016073e5a23f9968d6b6b9faae"
+        },
+        {
+          "path": "img/icons/Halloween/face_evil.svg",
+          "size": 941,
+          "sha256": "bb38ccbaa5b898e0fe869ab53e04a3067609a2b141e21b9a52dda25f2b8af316"
+        },
+        {
+          "path": "img/icons/Halloween/face_silly.svg",
+          "size": 786,
+          "sha256": "d77dafa3ec1d66183a3c4b1124e6a70a074055eb9d71ce1418c25ffcfe06123d"
+        },
+        {
+          "path": "img/icons/Halloween/face_smile.svg",
+          "size": 2575,
+          "sha256": "4a70f2dbad95b496dbd4425fa5477ba01b3a155207e12d5def9b957b4d7dd799"
+        },
+        {
+          "path": "img/icons/Halloween/frankenstein.svg",
+          "size": 7036,
+          "sha256": "7e16398594a36020f89fb52c6f6a051aa647afb66b2e443b5f04d3a2ca0ef8ae"
+        },
+        {
+          "path": "img/icons/Halloween/ghost_F.svg",
+          "size": 5230,
+          "sha256": "341e85f66f1fa77b19a9b3515ed1c050e7914de35165044d1fcb6a213945f022"
+        },
+        {
+          "path": "img/icons/Halloween/ghost_M.svg",
+          "size": 2678,
+          "sha256": "cd7fa679b39d4de2bf83859c6c1c06b182b537ce65942d196909016ccf38c2aa"
+        },
+        {
+          "path": "img/icons/Halloween/gravestone.svg",
+          "size": 2625,
+          "sha256": "d631df8d74f4afdafc7a26a82091b33a86690ad60e07e33e14313e501394391b"
+        },
+        {
+          "path": "img/icons/Halloween/lollipop.svg",
+          "size": 3614,
+          "sha256": "c03aa929b5918b1c1c47ca2e6eb3e102b49260c3a74ad413685aebca32a17f25"
+        },
+        {
+          "path": "img/icons/Halloween/moon.svg",
+          "size": 1926,
+          "sha256": "4b5c3e97a0150fb874451057463db3e9283a70d109b22bb3fcfdb89f5ba22d66"
+        },
+        {
+          "path": "img/icons/Halloween/mummy.svg",
+          "size": 4462,
+          "sha256": "a3c344042ee48927b4115b713a58ae7611e3523570bc1198450f44e281797381"
+        },
+        {
+          "path": "img/icons/Halloween/potion.svg",
+          "size": 6098,
+          "sha256": "85df6a22fe6af73743cd8e7a6e135a5918b8bdc862f5a7ce3e8f26dec8c62ba5"
+        },
+        {
+          "path": "img/icons/Halloween/pumpkin_witch.svg",
+          "size": 6492,
+          "sha256": "659c54347862e6ec09bf7ae14cf1ba9147b0466cd71115642b5124d37d2b383c"
+        },
+        {
+          "path": "img/icons/Halloween/pumpkin.svg",
+          "size": 2986,
+          "sha256": "6d1ac627e974655a0037f07866b88013276756b597267821889ed194f21a4c1b"
+        },
+        {
+          "path": "img/icons/Halloween/skull_brain.svg",
+          "size": 3331,
+          "sha256": "5b4c7925552bd462165b599691a5b9cc4754b0c3a437a415c20903c455c0501d"
+        },
+        {
+          "path": "img/icons/Halloween/skull_candy.svg",
+          "size": 8415,
+          "sha256": "5934ec352ffd59d73aad31d773ab85cc4e9d4c0cdbac41a5f7bf6f711fb3430f"
+        },
+        {
+          "path": "img/icons/Halloween/skull_girl.svg",
+          "size": 4440,
+          "sha256": "f4f4104bc7ea271d263c557a19bb8d3d6296ebdf3c2ca8b4512f1daf4c5b8b3a"
+        },
+        {
+          "path": "img/icons/Halloween/witch_hat.svg",
+          "size": 4164,
+          "sha256": "9867891726f904f90720915ee36c6c84742b31dc8c01115dff734465243d00de"
+        },
+        {
+          "path": "img/icons/Thanksgiving/acorn.svg",
+          "size": 8474,
+          "sha256": "4e0e26a375926c8e467c7de8ccbfcdd31815fa5bf4f46646a694881951a81a08"
+        },
+        {
+          "path": "img/icons/Thanksgiving/bread.svg",
+          "size": 2570,
+          "sha256": "bcaef6c0174f23599cc1291fc6cb1df3895f5f4a67eed89ce7704e1840e1f37e"
+        },
+        {
+          "path": "img/icons/Thanksgiving/candles.svg",
+          "size": 5943,
+          "sha256": "7003421830c0ff314ce714672408653114f5354bcff4ca214ba3eb3fd99aac3b"
+        },
+        {
+          "path": "img/icons/Thanksgiving/corn.svg",
+          "size": 13003,
+          "sha256": "8e6a7f84599167b021eca5d2cf6672658f1a051648f40e6b52bc5fd72dad13f2"
+        },
+        {
+          "path": "img/icons/Thanksgiving/drinks.svg",
+          "size": 3772,
+          "sha256": "0631b8710db1a15343bbe7ef0ce99420b56b7d13aec07835c91cd26a03b5308e"
+        },
+        {
+          "path": "img/icons/Thanksgiving/maple_leaf.svg",
+          "size": 3535,
+          "sha256": "1859c1070a0484ad077493f7816b1c770577ba635e5f9a7a453b98f8c9731005"
+        },
+        {
+          "path": "img/icons/Thanksgiving/plate_chicken.svg",
+          "size": 7681,
+          "sha256": "808f616f890139215df34ca4233bec52a13b85bb8d5b4022ed1ccac124e7b211"
+        },
+        {
+          "path": "img/icons/Thanksgiving/pumpkin_pie.svg",
+          "size": 19001,
+          "sha256": "453118f98ba1aa522378c179bca369954bdf5bb37f57701b801f3e888ee09c94"
+        },
+        {
+          "path": "img/icons/Thanksgiving/pumpkin.svg",
+          "size": 5375,
+          "sha256": "761f9285e1e262e22bd8e973b3cec54e01514797c72951750056241206e80015"
+        },
+        {
+          "path": "img/icons/Thanksgiving/slice_pie.svg",
+          "size": 3155,
+          "sha256": "00119709dd07d6a27e125c1c90e5e4e4e5b82f755dcead702256bc0c76160f39"
+        },
+        {
+          "path": "img/icons/Thanksgiving/sun_flower.svg",
+          "size": 11337,
+          "sha256": "0e503ad6dc2d9d8b7de3c8b678896507295e7861611556843193c1bbc3d3bcb1"
+        },
+        {
+          "path": "img/icons/Thanksgiving/turkey_face.svg",
+          "size": 2862,
+          "sha256": "053c816fefc69114bd65e85e86308d02195308b77de6a7aa6c67b7192a745d92"
+        },
+        {
+          "path": "img/icons/Tp Icons/Lock.svg",
+          "size": 2993,
+          "sha256": "8df9860c14c592f7986f508f02b58048a920a8a367e90d2dc367f6d954b16e3c"
+        },
+        {
+          "path": "img/link_gray.svg",
+          "size": 2153,
+          "sha256": "954d31aa4eb240d7b1119b06319681cb11bc1afbf2a28390799d07f08d06c9c2"
+        },
+        {
+          "path": "img/Link.svg",
+          "size": 1872,
+          "sha256": "5772bbacd929e50fa96e57c9d0e13b92b9f923d8e1618e9b739c68abe8a5b6be"
+        },
+        {
+          "path": "img/lock.svg",
+          "size": 577,
+          "sha256": "c2338451d26a0d5083528b27ae7a9ee9d13466ee4b576b0178e2054c7d7a5c1d"
+        },
+        {
+          "path": "img/locked.svg",
+          "size": 2251,
+          "sha256": "07e09a8813af5919fbb83e3dc16aef7c857bec9cb71e7738399cd66d9efa64e7"
+        },
+        {
+          "path": "img/message-circle.svg",
+          "size": 728,
+          "sha256": "98af4329b47aefb372d605fa702b1a0bf8ec7074c5755dcadc64b7c2b53c877a"
+        },
+        {
+          "path": "img/more-vertical.svg",
+          "size": 341,
+          "sha256": "49e732eff51ad9da1271641070c0d18969ee49402f07333d4a9d4b3455eeb452"
+        },
+        {
+          "path": "img/PartyPopper.svg",
+          "size": 3879,
+          "sha256": "65b34f5c272b49df7b79fd2af5a393a6557cd17aef479f8cc49b04930578d903"
+        },
+        {
+          "path": "img/play.svg",
+          "size": 245,
+          "sha256": "c53faef4bed2d2317759364852811e6b34a0de096eb76ca5183ec14f03f27d71"
+        },
+        {
+          "path": "img/PlayChat.svg",
+          "size": 3271,
+          "sha256": "7947fb2e567b851e9a4e8210a54b5131f4949f2e4c6a0181c7bd81edcdefea85"
+        },
+        {
+          "path": "img/reaction-popup.svg",
+          "size": 3997,
+          "sha256": "37346ff5f678b65af498645e9067a7195843da1a42fd9c189e9590ddb08e0b62"
+        },
+        {
+          "path": "img/reactions/angry_static.svg",
+          "size": 2192,
+          "sha256": "da8170ec05b3a336612dcb39ede79d4d53fd7f9a718b6d3ec0c1b5bc38c76ba5"
+        },
+        {
+          "path": "img/reactions/angry.gif",
+          "size": 104835,
+          "sha256": "9ae55e74d6a2838faf20a5619b1a48deedc50120ad99f9108bf2667466998aee"
+        },
+        {
+          "path": "img/reactions/angry/angry_static.svg",
+          "size": 1873,
+          "sha256": "efc403eba809980507a0202c0ad608dc14d0f807f04bf7138a6ada669a3472ed"
+        },
+        {
+          "path": "img/reactions/angry/angry.gif",
+          "size": 101477,
+          "sha256": "3535fcfa27c932d186c93485b834a60220e486ab70bab6ba8550807ca770207b"
+        },
+        {
+          "path": "img/reactions/beaming_face_with_smiling_eyes/beaming_face_with_smiling_eyes_static.svg",
+          "size": 4768,
+          "sha256": "5d14024e99b4193af845ede765a5b8c207117b6cf0e157c92d1baf5752bf487b"
+        },
+        {
+          "path": "img/reactions/beaming_face_with_smiling_eyes/beaming_face_with_smiling_eyes.gif",
+          "size": 111622,
+          "sha256": "70b219e686e67b5da8eb31c5ab0a4ff0193a069aa25727db5bbe940c2bca4d07"
+        },
+        {
+          "path": "img/reactions/broken_heart/broken_heart_static.svg",
+          "size": 2088,
+          "sha256": "06254490d4a4787187db4ad3a3ddeb0a3f99cd0e131c0af572e7d55120b49b50"
+        },
+        {
+          "path": "img/reactions/broken_heart/broken_heart.gif",
+          "size": 60875,
+          "sha256": "3288ce84954acb9da227a456a939e34bfd0f3f8f06b8e0e4852ae1b0bf528a09"
+        },
+        {
+          "path": "img/reactions/cold_face/cold_face_static.svg",
+          "size": 17046,
+          "sha256": "27dfb47642f89ac63e85e50040f6dd186216ee0ba18dc0e0d45bb729aecc85d5"
+        },
+        {
+          "path": "img/reactions/cold_face/cold_face.gif",
+          "size": 80611,
+          "sha256": "ee35a94e1789b4a187a594e7cd0c19a6189430ac7a0ee4c1d291d11b15d7749c"
+        },
+        {
+          "path": "img/reactions/cry_static.svg",
+          "size": 13945,
+          "sha256": "ba7b32b905a1e10a0b980ec33792d259426dc14cf67d5817823d4594f9497028"
+        },
+        {
+          "path": "img/reactions/cry/cry_static.svg",
+          "size": 13764,
+          "sha256": "ed27d4eb36755384fa2cbb5badf2dd1dd083f91cf376976efce85cdf9e3b84ca"
+        },
+        {
+          "path": "img/reactions/cry/cry.gif",
+          "size": 161912,
+          "sha256": "05654a298cdb4901f585356fb720b6b029ab9f4749f223a88b9858b4ac4d2778"
+        },
+        {
+          "path": "img/reactions/crying_face/crying_face_static.svg",
+          "size": 4217,
+          "sha256": "5d1c178e86261c99e7b5e9aa928c4f032f2185422b1ac8fc11d6f96c9660bcdb"
+        },
+        {
+          "path": "img/reactions/crying_face/crying_face.gif",
+          "size": 107418,
+          "sha256": "3899fae44349493e7d34311d94b928370b4d3418d004d096fce28b6ac7b6c6ce"
+        },
+        {
+          "path": "img/reactions/crying.gif",
+          "size": 175889,
+          "sha256": "a8bdeff7a6b2330feed1712882b7430ed21b553b93a9c325dcc7eb6f3c011e0c"
+        },
+        {
+          "path": "img/reactions/direct_hit/direct_hit_static.svg",
+          "size": 4180,
+          "sha256": "7aa1eb1f9b472dc7edb4d5280b80de37243c667618369aff557e42866b8a1f50"
+        },
+        {
+          "path": "img/reactions/direct_hit/direct_hit.gif",
+          "size": 100173,
+          "sha256": "08489f39b68cfbeb6c0a36907b037c3420a5b6019f8e37d2839d4cb3173fca6b"
+        },
+        {
+          "path": "img/reactions/dizzy_face/dizzy_face_static.svg",
+          "size": 4338,
+          "sha256": "f96b0511e90f223a8453debcda2ac3c8bb0d0f6e7527954d17d1ef453cab9366"
+        },
+        {
+          "path": "img/reactions/dizzy_face/dizzy_face.gif",
+          "size": 66462,
+          "sha256": "0a4e8b08967c617e5e35f468021726609c7e914b10c4576503a9f42eeda9d2e3"
+        },
+        {
+          "path": "img/reactions/drooling_face/drooling_face_static.svg",
+          "size": 3352,
+          "sha256": "e26da7a9cb8cdd140c0a8b42388d4894c8b58c4e824b1b256775ec5f1031d8ee"
+        },
+        {
+          "path": "img/reactions/drooling_face/drooling_face.gif",
+          "size": 107015,
+          "sha256": "5c7e8499f4938d08b40fd8a62a0af9ea518f9172584ac9b5f43558e0867fa86f"
+        },
+        {
+          "path": "img/reactions/eyes/eyes_static.svg",
+          "size": 3049,
+          "sha256": "1faa1877520b596cf6699da7152740b6a637eeb46ef9c54e817554eddf5f283f"
+        },
+        {
+          "path": "img/reactions/eyes/eyes.gif",
+          "size": 40314,
+          "sha256": "70db7490c00f23ee75ace51562436094a33caa91d12bb227f3e1180165496f5e"
+        },
+        {
+          "path": "img/reactions/face_blowing_a_kiss/face_blowing_a_kiss_static.svg",
+          "size": 3437,
+          "sha256": "1c7290823cfbca49ba15ded55df1921d5e36ca27f5e985f71cd5e53862ffc7ac"
+        },
+        {
+          "path": "img/reactions/face_blowing_a_kiss/face_blowing_a_kiss.gif",
+          "size": 85558,
+          "sha256": "723e44c74e157e7bdf1e3bee9d5a02e695813c78c73c0f04330aa0230a51bf05"
+        },
+        {
+          "path": "img/reactions/face_screaming_in_fear/face_screaming_in_fear_static.svg",
+          "size": 4382,
+          "sha256": "68e58651db472b842a25c23396c267e78eeff3e08f6754869002cbefc9467e5a"
+        },
+        {
+          "path": "img/reactions/face_screaming_in_fear/face_screaming_in_fear.gif",
+          "size": 91612,
+          "sha256": "f58fa247279de2746a011c8bda31505dbef84fcf37ecaed5f5c75899b0905497"
+        },
+        {
+          "path": "img/reactions/face_vomiting/face_vomiting_static.svg",
+          "size": 8973,
+          "sha256": "91d8a2718e0f960dc1d194659dc5b28db1b85a022da3cae0f3c6e20899705f88"
+        },
+        {
+          "path": "img/reactions/face_vomiting/face_vomiting.gif",
+          "size": 101478,
+          "sha256": "127d26d6074b8bdbd72666165cc70deb0463c9750ca4db8ee6c665132a691c76"
+        },
+        {
+          "path": "img/reactions/face_with_head_bandage/face_with_head_bandage_static.svg",
+          "size": 5058,
+          "sha256": "5572222d5f62c5ea960475d70f283ebef7d7e4f12f9f5bb4b0a2b7dd9fd99aeb"
+        },
+        {
+          "path": "img/reactions/face_with_head_bandage/face_with_head_bandage.gif",
+          "size": 154554,
+          "sha256": "354f28a5062abee590ea32714fd26a107e44b79fa167adc8695b212fe56813ba"
+        },
+        {
+          "path": "img/reactions/face_with_monocle/face_with_monocle_static.svg",
+          "size": 4346,
+          "sha256": "e2f3510a3c2f25329c85b91ab80a3bf9a11990cd36f3b00797fc0c6538b325b5"
+        },
+        {
+          "path": "img/reactions/face_with_monocle/face_with_monocle.gif",
+          "size": 133394,
+          "sha256": "455be90a838985cf43d0769a96da1cf13a994f2a67eb8edcb452ab35a3d82f9d"
+        },
+        {
+          "path": "img/reactions/face_with_rolling_eyes/face_with_rolling_eyes_static.svg",
+          "size": 2427,
+          "sha256": "6842b94a4b4a2f9d030d99c8d583da8cc4361f69c36958c91592c48961aa5123"
+        },
+        {
+          "path": "img/reactions/face_with_rolling_eyes/face_with_rolling_eyes.gif",
+          "size": 101299,
+          "sha256": "6970d8e2bd106c5d8620a5005c914b3a2d197fb86f8abc93b2359c845ce64e87"
+        },
+        {
+          "path": "img/reactions/face_with_steam_from_nose/face_with_steam_from_nose_static.svg",
+          "size": 9365,
+          "sha256": "c51180a4a54509214b45804aa6566538545d67db25f126028923f35414a9c8d6"
+        },
+        {
+          "path": "img/reactions/face_with_steam_from_nose/face_with_steam_from_nose.gif",
+          "size": 120404,
+          "sha256": "b68c916975036bc9f36958d9ab5d0c72faf48e66741bee71a72318e3c5d26042"
+        },
+        {
+          "path": "img/reactions/face_with_symbols_on_mouth/face_with_symbols_on_mouth_static.svg",
+          "size": 4853,
+          "sha256": "6d642ad0b55dd774d82b8a94a659b1b00b8110d9d6b259c9f7979556b5efec4b"
+        },
+        {
+          "path": "img/reactions/face_with_symbols_on_mouth/face_with_symbols_on_mouth.gif",
+          "size": 119683,
+          "sha256": "757682cc6c85dcfbfd083c8a7fc1d818955c9d5bb3741b8c30a5e4291f39d35a"
+        },
+        {
+          "path": "img/reactions/fire_static.svg",
+          "size": 4236,
+          "sha256": "9a6c6fb5e5ba78429e325805fd6030a79d92a95a69c8ba9eccaa3f7d359572a4"
+        },
+        {
+          "path": "img/reactions/fire.gif",
+          "size": 85062,
+          "sha256": "9e72e12e32b4231793a35d72d54df58b87f4d98bc0f36671ae8fbde458f98730"
+        },
+        {
+          "path": "img/reactions/fire/fire_static.svg",
+          "size": 4236,
+          "sha256": "9a6c6fb5e5ba78429e325805fd6030a79d92a95a69c8ba9eccaa3f7d359572a4"
+        },
+        {
+          "path": "img/reactions/fire/fire.gif",
+          "size": 82903,
+          "sha256": "9f677bd5b06949e64cf9d6032214706cd1e258ed8a4a3a6242b2a0662363040c"
+        },
+        {
+          "path": "img/reactions/flushed_face/flushed_face_static.svg",
+          "size": 4279,
+          "sha256": "305254e35edb89ad07c5d799a761b7130c93753c920fd4a24ff00b5ab875ab33"
+        },
+        {
+          "path": "img/reactions/flushed_face/flushed_face.gif",
+          "size": 76709,
+          "sha256": "47452c628f827bcc07a6b4ebd4940a625d31089f5edf72cccce91ef472e3abdd"
+        },
+        {
+          "path": "img/reactions/frowning_face/frowning_face_static.svg",
+          "size": 1752,
+          "sha256": "997ae8fea41861be57b090a502caf94453b88204a497ae1d7043ebf23b56e32f"
+        },
+        {
+          "path": "img/reactions/frowning_face/frowning_face.gif",
+          "size": 100294,
+          "sha256": "4b49928bd9e7d32cd9f53dcc36e81d49f0d8907ab9ab3136b759c36b012b4ce3"
+        },
+        {
+          "path": "img/reactions/grinning_squinting_face/grinning_squinting_face_static.svg",
+          "size": 3808,
+          "sha256": "d0f8bcb3b3a7bf49606948790375d10ee024f8554d88780ead97f23d5f56a13f"
+        },
+        {
+          "path": "img/reactions/grinning_squinting_face/grinning_squinting_face.gif",
+          "size": 74548,
+          "sha256": "197d8836521cc12421ad24323fb1fff0599e57ee391061c692ba7921527ba640"
+        },
+        {
+          "path": "img/reactions/heart_static.svg",
+          "size": 6084,
+          "sha256": "e22a0ba00b7693ebd78aa5d4ae34c53bcabf7f4bc6b1abf64291ad8a3b67105d"
+        },
+        {
+          "path": "img/reactions/heart.gif",
+          "size": 137165,
+          "sha256": "073fbf347f2f165b542c788a5a230fb8d1a3b038af000b2ed127d7de8d24e356"
+        },
+        {
+          "path": "img/reactions/heart/heart_static.svg",
+          "size": 6631,
+          "sha256": "909408a20ce892297f283a2ac35e1c52956277e6f5d610f7c300b2594a3f60f2"
+        },
+        {
+          "path": "img/reactions/heart/heart.gif",
+          "size": 115917,
+          "sha256": "08e92bc52a42479a67a39f781a542116e89b9387c35765db970ebff0a8b30488"
+        },
+        {
+          "path": "img/reactions/hot_face/hot_face_static.svg",
+          "size": 8746,
+          "sha256": "13f55fba7b9bdcc0c766512b9b10a887638cbaae578228062c3719b43f3cf435"
+        },
+        {
+          "path": "img/reactions/hot_face/hot_face.gif",
+          "size": 120070,
+          "sha256": "ca4d226086b357f81f43e843d359585f3db004921c19eeaf42ae227e1222ccd8"
+        },
+        {
+          "path": "img/reactions/hugging_face/hugging_face_static.svg",
+          "size": 6526,
+          "sha256": "137d60e48edd30d9928cb13c0949cf3a6610067b73fc7871787af531aa7ac27b"
+        },
+        {
+          "path": "img/reactions/hugging_face/hugging_face.gif",
+          "size": 175929,
+          "sha256": "eeb59aef57cc318bf423f24cf7e9def28cae914f02e56043dc28cda66cb3fc8a"
+        },
+        {
+          "path": "img/reactions/hundred_points/hundred_points_static.svg",
+          "size": 3752,
+          "sha256": "bf298b4080c63ac8267731b56bb9b8b36a2e76f154b837fad9509e1aedbaef30"
+        },
+        {
+          "path": "img/reactions/hundred_points/hundred_points.gif",
+          "size": 80475,
+          "sha256": "fb4b413304ae91ce6a0e33ad3227b26cf5467af56f251425c78bbbd0815e0667"
+        },
+        {
+          "path": "img/reactions/hushed_face/hushed_face_static.svg",
+          "size": 1922,
+          "sha256": "622fafec95f91e552b1ab649ffb8ae2aaaa85303d3aa15a456e2319939ad690e"
+        },
+        {
+          "path": "img/reactions/hushed_face/hushed_face.gif",
+          "size": 102902,
+          "sha256": "3a78a634f323be93316ccf757d3064d360c9c253d7a7e2f96204eac61fc97966"
+        },
+        {
+          "path": "img/reactions/laugh_static.svg",
+          "size": 5285,
+          "sha256": "7616e2b3d2c683534de545027de071d51a26fded1e0c09d16f3b0d5f53b42538"
+        },
+        {
+          "path": "img/reactions/laugh.gif",
+          "size": 129460,
+          "sha256": "6cf73ca12a6595e0c288364fa8d1e71ae74aed1a316400c686e3eb429e71920a"
+        },
+        {
+          "path": "img/reactions/laugh/laugh_static.svg",
+          "size": 6888,
+          "sha256": "34d2706feab8f772b4621bcb4090922c15efe8fff5751f8c5e9e8305f40064a8"
+        },
+        {
+          "path": "img/reactions/laugh/laugh.gif",
+          "size": 112622,
+          "sha256": "ee92830f5e9ef0a11bebaba03d5c276f1c16354f66abd1a96e65c53fa5c3d31c"
+        },
+        {
+          "path": "img/reactions/lying_face/lying_face_static.svg",
+          "size": 6013,
+          "sha256": "c891abd865b9dbc2b214280bdd26047db55c2bc25860cbde2b1978200dafd34a"
+        },
+        {
+          "path": "img/reactions/lying_face/lying_face.gif",
+          "size": 110315,
+          "sha256": "8bc5f037a115f40010d40a1537cccdb54297aef79ace9bd29ea45870ed91a37e"
+        },
+        {
+          "path": "img/reactions/man_facepalming/man_facepalming_static.svg",
+          "size": 6617,
+          "sha256": "8732159f3c9ad34cc9bd306efda3f9c75c3ea5c08f854ce2ccc25271fad83bf4"
+        },
+        {
+          "path": "img/reactions/man_facepalming/man_facepalming.gif",
+          "size": 87178,
+          "sha256": "ce16dc3627aa437070053f0dad85119f7cd162bb298be638db9989139e433dc0"
+        },
+        {
+          "path": "img/reactions/nerd_face/nerd_face_static.svg",
+          "size": 7345,
+          "sha256": "42388ae9dc36e8dc0849b35b308a4d5975df59bdbf3e580de3e2a617e60dc31e"
+        },
+        {
+          "path": "img/reactions/nerd_face/nerd_face.gif",
+          "size": 151246,
+          "sha256": "9394b5ecdbff7136023b11842e1476b81ffdb15a6ff1ce9942fd8e88fa8ef262"
+        },
+        {
+          "path": "img/reactions/partying_face/partying_face_static.svg",
+          "size": 9762,
+          "sha256": "a35b9b7938507f7fb7b85bbc37df15e8688c31ad720e14ad3598169136e2281a"
+        },
+        {
+          "path": "img/reactions/partying_face/partying_face.gif",
+          "size": 152646,
+          "sha256": "a31bbff1be0050a18d561154d14f06cff73b88f15f073ace9b9fd585d1f672a4"
+        },
+        {
+          "path": "img/reactions/person_facepalming/person_facepalming_static.svg",
+          "size": 7233,
+          "sha256": "6073dba7ef76c58544b8ec66654db84d6045768595634758ff30ae7808cbe6b2"
+        },
+        {
+          "path": "img/reactions/person_facepalming/person_facepalming.gif",
+          "size": 81901,
+          "sha256": "2507249f3247c1855e045754e1ddec8c0450ecd8cce1314f1bec624d7d80807e"
+        },
+        {
+          "path": "img/reactions/pleading_face/pleading_face_static.svg",
+          "size": 4676,
+          "sha256": "782095f170337e20b3f15aa745acbdc48e466d27fd90b54acdc79403ef31ae46"
+        },
+        {
+          "path": "img/reactions/pleading_face/pleading_face.gif",
+          "size": 45107,
+          "sha256": "0e1a5fb5ec3e38145389898c1af443808f647c57b52929cb602a1689a3b7177e"
+        },
+        {
+          "path": "img/reactions/relieved_face/relieved_face_static.svg",
+          "size": 2356,
+          "sha256": "0082b4a249ad428bd8ade88f13c9545c04d815dbe6ac2f33cd59887c85853179"
+        },
+        {
+          "path": "img/reactions/relieved_face/relieved_face.gif",
+          "size": 106216,
+          "sha256": "a203c9a7447d71d8b29a133e80d615d06018d50f7b542a1d733a183eedfdb562"
+        },
+        {
+          "path": "img/reactions/see_no_evil_monkey/see_no_evil_monkey_static.svg",
+          "size": 11189,
+          "sha256": "95efac771184a8bc2facc0a0037f491ee5caaaddc106566e3e4094c938ec106c"
+        },
+        {
+          "path": "img/reactions/see_no_evil_monkey/see_no_evil_monkey.gif",
+          "size": 88382,
+          "sha256": "1c84ffae2ec56bcf4ff9e2d8b26d667d44a638f9adad2b6eaa750fcfc45226d2"
+        },
+        {
+          "path": "img/reactions/shushing_face/shushing_face_static.svg",
+          "size": 3133,
+          "sha256": "470300f3b824def4be3362c1a9a8ce979978433e81f79503cd8db4a7c442ce30"
+        },
+        {
+          "path": "img/reactions/shushing_face/shushing_face.gif",
+          "size": 113513,
+          "sha256": "f4e44eed9ccd9abe54f53c07287826a9ddfcc620ca2bc9155b206baecfaae901"
+        },
+        {
+          "path": "img/reactions/sleeping_face/sleeping_face_static.svg",
+          "size": 4979,
+          "sha256": "afd9bfda3b173d5b44af1cf462509c1d96a8a26e1054a541a2abb2b46cb3f973"
+        },
+        {
+          "path": "img/reactions/sleeping_face/sleeping_face.gif",
+          "size": 103977,
+          "sha256": "8799f174d4bdecd87095bbf67246efb7f525056c856123d5fd4a32525a5ee549"
+        },
+        {
+          "path": "img/reactions/smiling_face_with_heart_eyes/smiling_face_with_heart_eyes_static.svg",
+          "size": 4978,
+          "sha256": "830204ade1005c5f2661c5bb1f902040e67c6e04c6318f3b5d5d5545bb1b2d65"
+        },
+        {
+          "path": "img/reactions/smiling_face_with_heart_eyes/smiling_face_with_heart_eyes.gif",
+          "size": 78058,
+          "sha256": "b48db437645de8b4c20086be3d7546b56a2823c0f27b8ef826ad32ce0387d987"
+        },
+        {
+          "path": "img/reactions/smiling_face_with_sunglasses/smiling_face_with_sunglasses_static.svg",
+          "size": 4247,
+          "sha256": "87809427b51a0cc4bd3905d310a37de7d9692816d11e81b99724ccdb98eee749"
+        },
+        {
+          "path": "img/reactions/smiling_face_with_sunglasses/smiling_face_with_sunglasses.gif",
+          "size": 86656,
+          "sha256": "4c09df7890b8de29891f5a59a9270fdf5a5a4b4b0e11e98fff1cf02b42e0554c"
+        },
+        {
+          "path": "img/reactions/smiling_face/smiling_face_static.svg",
+          "size": 4198,
+          "sha256": "56de69bcc05beb161022589acdd434cc3fcd94256553e51b0d7d0a6cec8f96f2"
+        },
+        {
+          "path": "img/reactions/smiling_face/smiling_face.gif",
+          "size": 108445,
+          "sha256": "7b274121a41f7ff250494944e5abd418c24f42e62c6d405e0f195ecd9d753ceb"
+        },
+        {
+          "path": "img/reactions/smirking_face/smirking_face_static.svg",
+          "size": 2444,
+          "sha256": "100aecabbbcd8a826f5e14b13ed464b22cbf248ba45128f60cd1e18b0aab0947"
+        },
+        {
+          "path": "img/reactions/smirking_face/smirking_face.gif",
+          "size": 101982,
+          "sha256": "5863f7709d2e1e013ce7b140c42ead071111903a01fb50d2b55348641442f86a"
+        },
+        {
+          "path": "img/reactions/sneezing_face/sneezing_face_static.svg",
+          "size": 6517,
+          "sha256": "a43c8965954a309c952440e7a2f0d954833c3a558739916fb39e5dc832e334ee"
+        },
+        {
+          "path": "img/reactions/sneezing_face/sneezing_face.gif",
+          "size": 112876,
+          "sha256": "e8ad3f1bf8ff68d45548f583bd4edbe65daa54dbcdd7556a6d48d96a185bbffa"
+        },
+        {
+          "path": "img/reactions/sparkling_heart/sparkling_heart_static.svg",
+          "size": 2725,
+          "sha256": "4255c172bd571d4186775dd871553f84827bbedc2ec41dd699fd9e3ebce77b4c"
+        },
+        {
+          "path": "img/reactions/sparkling_heart/sparkling_heart.gif",
+          "size": 77316,
+          "sha256": "587032be4461aaae24f40cfcfe67b168a641f4d3b4bf80234fac97a9a620bd1f"
+        },
+        {
+          "path": "img/reactions/speak_no_evil_monkey/speak_no_evil_monkey_static.svg",
+          "size": 9859,
+          "sha256": "74ebfda0350a9349f1033a1cfdf49b0616da36e1012334c12027acb69607c804"
+        },
+        {
+          "path": "img/reactions/speak_no_evil_monkey/speak_no_evil_monkey.gif",
+          "size": 71001,
+          "sha256": "32315316f4279147bf3329a76beabe33027a84fcc1c94e112672acca9cc7a93b"
+        },
+        {
+          "path": "img/reactions/star_struck/star_struck_static.svg",
+          "size": 4901,
+          "sha256": "89aebd680fe3d5e17115dc4f6dcd83d9daf7544868e6b9f4974954181bed1b77"
+        },
+        {
+          "path": "img/reactions/star_struck/star_struck.gif",
+          "size": 132200,
+          "sha256": "faba2462e1cebddcc275d0b26e82da5e83bd5aaa7da37e36fb6f331bca573a37"
+        },
+        {
+          "path": "img/reactions/surprise_static.svg",
+          "size": 12372,
+          "sha256": "f612443eea738c03afab37bd9b264132d2b2de4a57f86dea871c6fcc6b8d0a28"
+        },
+        {
+          "path": "img/reactions/surprise.gif",
+          "size": 129724,
+          "sha256": "6c23d171a64c0a7a7aa113d092dd7b80a24229815e2140dc557f990fcfafc311"
+        },
+        {
+          "path": "img/reactions/surprise/surprise_static.svg",
+          "size": 12078,
+          "sha256": "7aa8f1e368a12e8452b447f7b3dca4b8bde8ba7f147f1770e4a6e5d895f9a830"
+        },
+        {
+          "path": "img/reactions/surprise/surprise.gif",
+          "size": 122875,
+          "sha256": "e48ca7f0f739c80b1d976b69e2f322ef795c03e41cb3675482c3bd75df79a337"
+        },
+        {
+          "path": "img/reactions/thinking_face/thinking_face_static.svg",
+          "size": 3361,
+          "sha256": "9b80f5bc3708288a735fdc94f1d1b97b22d3f34025f5e2e2817fca9a3cfe50db"
+        },
+        {
+          "path": "img/reactions/thinking_face/thinking_face.gif",
+          "size": 74941,
+          "sha256": "ad8d360d6e686a6e65e706bc141757352b37921f0d4c250bc8e6529a562069d5"
+        },
+        {
+          "path": "img/reactions/thumbs_up/thumbs_up_static.svg",
+          "size": 6111,
+          "sha256": "e4eef916daf949db213f903bcffd26bf4054262376304f4bc1f60dbf84f28437"
+        },
+        {
+          "path": "img/reactions/thumbs_up/thumbs_up.gif",
+          "size": 109029,
+          "sha256": "0e2ebc91c43c9fe1699e2856afafa043fff2718f5e0a3bb987bca960cc2ef26d"
+        },
+        {
+          "path": "img/reactions/unamused_face/unamused_face_static.svg",
+          "size": 2190,
+          "sha256": "3cd927fae55befc2c5ad31b0dbf9770a2aa3980cdc3fa83d23e214e7ef4cb6e5"
+        },
+        {
+          "path": "img/reactions/unamused_face/unamused_face.gif",
+          "size": 57925,
+          "sha256": "7c5cc86d073d1f28bb71533555274f5d410dbff675c227b6712dce31b89584f8"
+        },
+        {
+          "path": "img/reactions/upside_down_face/upside_down_face_static.svg",
+          "size": 1750,
+          "sha256": "7d8b4c8e5b673afbe2553529c6dffc77299092de696f428aea5b825910ad9390"
+        },
+        {
+          "path": "img/reactions/upside_down_face/upside_down_face.gif",
+          "size": 32035,
+          "sha256": "52f329a40770c126b073ab4d8d6dc698ef6584fa86950e505d869e03158aae16"
+        },
+        {
+          "path": "img/reactions/weary_face/weary_face_static.svg",
+          "size": 3783,
+          "sha256": "1ada599e7ef564b1213a6fb6b7d2fd027f42f4a99160ecaf3edfed0d1b77c248"
+        },
+        {
+          "path": "img/reactions/weary_face/weary_face.gif",
+          "size": 111526,
+          "sha256": "1d7c3f5365831e9502f548122a4f6a1ca4ecc650d05ac0fb550ce56c5a1676e6"
+        },
+        {
+          "path": "img/reactions/winking_face_with_tongue/winking_face_with_tongue_static.svg",
+          "size": 4076,
+          "sha256": "e29e1187e3724da177208121198b57e9d773b514cc8aaadf7d935b6fd39370ba"
+        },
+        {
+          "path": "img/reactions/winking_face_with_tongue/winking_face_with_tongue.gif",
+          "size": 76535,
+          "sha256": "4543c698c2212d684aa3206330c16540c2b21204a05a9d265c01c4fbe163a7d3"
+        },
+        {
+          "path": "img/reactions/winking_face/winking_face_static.svg",
+          "size": 2132,
+          "sha256": "f59bec768a3579f0fd897b814052f1fb5bf32862c669d5d2ab4124ef49e60609"
+        },
+        {
+          "path": "img/reactions/winking_face/winking_face.gif",
+          "size": 85194,
+          "sha256": "267c33707ebdc9627f660d5109883478de6c7ff2995e1f8f55c6b4e1804c89ba"
+        },
+        {
+          "path": "img/reactions/woman_facepalming/woman_facepalming_static.svg",
+          "size": 7111,
+          "sha256": "28e307d0752807d1b30b7f54fdd8dcf03abbad103669ae5bb51c840dcf04ec95"
+        },
+        {
+          "path": "img/reactions/woman_facepalming/woman_facepalming.gif",
+          "size": 59195,
+          "sha256": "e1e82e9df6d768daefa1e5b394f984cc8eead862b86ddf717faaef2b1bc605ab"
+        },
+        {
+          "path": "img/reactions/woozy_face/woozy_face_static.svg",
+          "size": 4168,
+          "sha256": "3a88134d6904d8900b291ed00c660efe3c8c967cceebf55e7c354c3640c68302"
+        },
+        {
+          "path": "img/reactions/woozy_face/woozy_face.gif",
+          "size": 124906,
+          "sha256": "b1f26f4ceb18d81f7a3206494a386b3c377525b5ebbffd68f22f5dc52b632a2f"
+        },
+        {
+          "path": "img/reactions/yawning_face/yawning_face_static.svg",
+          "size": 4953,
+          "sha256": "4139a52543dc99186fbfbd58e6cb97b1b58f21ec2ea875874bcf7df5f5f81360"
+        },
+        {
+          "path": "img/reactions/yawning_face/yawning_face.gif",
+          "size": 115132,
+          "sha256": "a72d2d393e9367912d9c747be763d7e3d12e1cb1819c17dacf30eaff2c301117"
+        },
+        {
+          "path": "img/reactions/zany_face/zany_face_static.svg",
+          "size": 6251,
+          "sha256": "6d4bcc5e90c03b0c17ec9d3b4d1290d7471d95e51eab47ee926ec98777f01399"
+        },
+        {
+          "path": "img/reactions/zany_face/zany_face.gif",
+          "size": 73305,
+          "sha256": "8feedf45b8b22888517181efea2ce4ada02176c199093c0537d19c9da54ce7ca"
+        },
+        {
+          "path": "img/reset_chat.svg",
+          "size": 3607,
+          "sha256": "1c5e1a0507a7623077bc9defb0c7a3fa1d98d64cc0d610cbf19109cc2fe03b59"
+        },
+        {
+          "path": "img/return_to_video/reel.svg",
+          "size": 267,
+          "sha256": "f3923fce71ef40113fc6ddc7a9a1408cde58bf7d2084fb1ddf08b9bf0682446f"
+        },
+        {
+          "path": "img/return_to_video/short.svg",
+          "size": 258,
+          "sha256": "2a08fe2e3a71daee2427d043eb3aeb3d01636d931f56431d815d080749231b4f"
+        },
+        {
+          "path": "img/return_to_video/video.svg",
+          "size": 241,
+          "sha256": "64d97e4abc58593645927193e20bf44d3173c479bb3d856a5ffa73f39490cffa"
+        },
+        {
+          "path": "img/rotate-cw.svg",
+          "size": 321,
+          "sha256": "4b8790aeeba0e351cb46b50650586c273368319f0bc9dd38f2c677a87af8a9bf"
+        },
+        {
+          "path": "img/service_banners/adn_banner.webp",
+          "size": 23666,
+          "sha256": "9251a34867f8a2104ce363968cc00663e7e460927517e12718e7a44501b7a129"
+        },
+        {
+          "path": "img/service_banners/apple_tv_banner.webp",
+          "size": 21270,
+          "sha256": "a1efdfa2d4e74643d453fbf1530450f373a936fd09cf86db90193845a06b7b53"
+        },
+        {
+          "path": "img/service_banners/canalplus_banner.webp",
+          "size": 44462,
+          "sha256": "df9fa4f3959c8c07d49c1aecd033fefde74311058c1f940c4b4888260ab5bc7e"
+        },
+        {
+          "path": "img/service_banners/crave_banner.webp",
+          "size": 33280,
+          "sha256": "ca7f80ff9e36aa6184f61c89097d20c70f06747bf31a688a290e9115962fcd11"
+        },
+        {
+          "path": "img/service_banners/crunch_banner.webp",
+          "size": 12206,
+          "sha256": "163a4ea3264fc9b7a4a625fb0096257b330f76610e317741eb60cc69a166260a"
+        },
+        {
+          "path": "img/service_banners/dazn_banner.webp",
+          "size": 31836,
+          "sha256": "0e4319a7078eb43d249a825b1ea3341e6ba3455ebe76840c223cd3685e27ee42"
+        },
+        {
+          "path": "img/service_banners/espn_banner.webp",
+          "size": 14452,
+          "sha256": "cda653e5e8efc4ba8dec520cc6431d612e4a1f1f3f33667b01874e27f0e8db9f"
+        },
+        {
+          "path": "img/service_banners/f1tv_banner.webp",
+          "size": 40678,
+          "sha256": "6f35bbd3e1407e564276ead55dea6df0a0071652345748bd2468cd4fbf424bd6"
+        },
+        {
+          "path": "img/service_banners/fancode_banner.webp",
+          "size": 34054,
+          "sha256": "dd18bc8603ba87ffceb51fc141cd61f481c9d0ebf52d6dbd5d0069562239d398"
+        },
+        {
+          "path": "img/service_banners/foxone_banner.webp",
+          "size": 35308,
+          "sha256": "48565ebdea7a1f3ca3d4027042ec7c81658923af1846f3db31c5e1f1235a02d9"
+        },
+        {
+          "path": "img/service_banners/fubo_banner.webp",
+          "size": 32456,
+          "sha256": "a2fdc16a83a11a5c91e825dceb17a99155eae2bfc11cfb7b1b1231ff816c42d2"
+        },
+        {
+          "path": "img/service_banners/funimation_banner.webp",
+          "size": 29044,
+          "sha256": "18d8b18d96153a7070eafdeac4b13824fc03072cf9d5c46d47875d8b635f33b7"
+        },
+        {
+          "path": "img/service_banners/hotstar_banner.webp",
+          "size": 29486,
+          "sha256": "6cf25a7ae540f21494bdc33d70e7da8a1c503a3bbb39320f1599bac8c16cf265"
+        },
+        {
+          "path": "img/service_banners/hulujp_banner.webp",
+          "size": 21502,
+          "sha256": "f72f0986be2919a8ab3efd33123b7c7c00519e7118be593ec61793a139b557db"
+        },
+        {
+          "path": "img/service_banners/instagram_banner.webp",
+          "size": 17080,
+          "sha256": "a0b3b1fddeb1106b32b40fc8ea7238706e4ee3a348fab8b635cd81126fd7519b"
+        },
+        {
+          "path": "img/service_banners/jiocinema_banner.webp",
+          "size": 26482,
+          "sha256": "8753b2c4fe0b6a7cae6ad54c29116381adfcd4332b04a3f14450839018e53b91"
+        },
+        {
+          "path": "img/service_banners/leaguepass_banner.webp",
+          "size": 65470,
+          "sha256": "03306ef5304a3b0f34f7eeb2a2344eae262b6538023e35bf6e6b0600d875c70c"
+        },
+        {
+          "path": "img/service_banners/migu_banner.webp",
+          "size": 38110,
+          "sha256": "0adf3c37ebc3bbda6df8554b64cfb2be65c70d71ff6bd5f22305f1e16d1de9b9"
+        },
+        {
+          "path": "img/service_banners/mubi_banner.webp",
+          "size": 32108,
+          "sha256": "b47271baa401cf3a3138010b7c91ad6a8fabecc1430c6126bbece97f5609c843"
+        },
+        {
+          "path": "img/service_banners/paramount_banner.webp",
+          "size": 12080,
+          "sha256": "16c16ea8c9172d795ce1035befdbadec0bdc27f88f5417d8ae0c3c0870d1b666"
+        },
+        {
+          "path": "img/service_banners/peacock_banner.webp",
+          "size": 25254,
+          "sha256": "027f35933979a4242317c774d751e747a4113053aeac8c86a933bebfafc5adbd"
+        },
+        {
+          "path": "img/service_banners/pluto_tv_banner.webp",
+          "size": 26728,
+          "sha256": "7b95aa86edb5062e8b9a318763c3c5c9da6046a7dff580a43c1237e7e8573937"
+        },
+        {
+          "path": "img/service_banners/rtl_banner.webp",
+          "size": 17266,
+          "sha256": "ad37fcd607699046567a59377d9273a08a0e07acce8fd2d886d3ff1c35cba6f6"
+        },
+        {
+          "path": "img/service_banners/shahid_banner.webp",
+          "size": 28350,
+          "sha256": "5862809a20a185680bd8cb7f622a74b7796e33a5150dd10f937ad23ac2a91bea"
+        },
+        {
+          "path": "img/service_banners/shudder_banner.webp",
+          "size": 27732,
+          "sha256": "49d4196601e3bae8b7615d2435e77ca9802336eef889f1a1dc31929bf8522601"
+        },
+        {
+          "path": "img/service_banners/sling_banner.webp",
+          "size": 29356,
+          "sha256": "70f01717686b717b5e216ffeb13f689fe5e44b11b0895d9c7718a6a7f86262db"
+        },
+        {
+          "path": "img/service_banners/sonyliv_banner.webp",
+          "size": 26820,
+          "sha256": "afcb0d00edbb660e18b3171fb4f10c2bc99f1899328b86dfa2a1688957b8cb88"
+        },
+        {
+          "path": "img/service_banners/sports_banners/tpsports_banner_nba1.webp",
+          "size": 39044,
+          "sha256": "a8e2c0e23670a3a09ad77bfa24197b9ff5320897da027ae37b9c07a4d55cc947"
+        },
+        {
+          "path": "img/service_banners/sports_banners/tpsports_banner_nba2.webp",
+          "size": 31938,
+          "sha256": "e3749d054f5740dc675f739e665cc171d10c40ef9aad1118f49746911cd57499"
+        },
+        {
+          "path": "img/service_banners/stan_banner.webp",
+          "size": 22354,
+          "sha256": "fefcc52d4bd4adfa4186091193473dd5e7b47226338a05ec7e1cf769288d916b"
+        },
+        {
+          "path": "img/service_banners/starplus_banner.webp",
+          "size": 20984,
+          "sha256": "5f331550792ea2d7c2709255dc0003813a65d7aa98483e3f738d056573f67d1b"
+        },
+        {
+          "path": "img/service_banners/tiktok_banner.webp",
+          "size": 32134,
+          "sha256": "17c81255058fe547895d064ae8672f5a5bda7b6b26e3cec27048df758d60b7e0"
+        },
+        {
+          "path": "img/service_banners/tubi_tv_banner.webp",
+          "size": 29598,
+          "sha256": "3c5c684b5f76cfd1c1cf4bab0226834ee6f5567f5f9b51e7c6fc7e2c76651be2"
+        },
+        {
+          "path": "img/service_banners/unext_banner.webp",
+          "size": 27644,
+          "sha256": "7df0d64fcc2795379b99d0a1fa7367ee2387273caf6d70f9e5ed8f6923e030f8"
+        },
+        {
+          "path": "img/service_banners/vidio_banner.webp",
+          "size": 20768,
+          "sha256": "d215c8ab3370c10b7fe52ad4eb2fe6aa7ab9f7a2a09a489f067b0453d8885adf"
+        },
+        {
+          "path": "img/service_banners/viki_banner.webp",
+          "size": 26114,
+          "sha256": "f506bd835bab99baba9db695ca05700b6cf704d3f2024bb0eb0cf35d69dd19da"
+        },
+        {
+          "path": "img/service_banners/viu_banner.webp",
+          "size": 22752,
+          "sha256": "826fd5d52cea5b59ddb6de466b293e5fa5091d1f3e920a6fff87bc7d85f4ca53"
+        },
+        {
+          "path": "img/service_banners/vix_banner.webp",
+          "size": 40874,
+          "sha256": "d8b8182c710b668c4a918077af3605696868be6cd39f3ceef47ad7f627d131fd"
+        },
+        {
+          "path": "img/service_banners/vk_video_banner.sources.txt",
+          "size": 1141,
+          "sha256": "6e505421555af140e608dfabfe76359e3acde5f29181136d9f0f3af6ef183f23"
+        },
+        {
+          "path": "img/service_banners/vk_video_banner.webp",
+          "size": 40202,
+          "sha256": "e0c2f5a565e91b4117437d3df45a1faf1395e71364042c3d2e66072060863b59"
+        },
+        {
+          "path": "img/service_banners/willow_banner.webp",
+          "size": 29864,
+          "sha256": "0631c8e2f19774fc32d82a190cc7c0edfa83af4055160e452380b4227530217a"
+        },
+        {
+          "path": "img/service_banners/zee5_banner.webp",
+          "size": 20512,
+          "sha256": "4c66e600e751fee67ff894360dc706bcf20eecd51ec89579cd85fee6c0eaeb2e"
+        },
+        {
+          "path": "img/service_logos/adn.png",
+          "size": 3793,
+          "sha256": "05394e121e47f3f2e6ec46e9fc240b851fff77d903251693e23fdc5decf396a3"
+        },
+        {
+          "path": "img/service_logos/appletv.svg",
+          "size": 1408,
+          "sha256": "f4034b0eac65bafe6e38f5eb53a868d988b5c8a75b51e4026d6f992d47e03236"
+        },
+        {
+          "path": "img/service_logos/canalplus.svg",
+          "size": 9904,
+          "sha256": "c125efbd864549e08cb63bd05e5c19a831ccf8ab8d83e3cea133f5725a1d927d"
+        },
+        {
+          "path": "img/service_logos/crave.svg",
+          "size": 3306,
+          "sha256": "fb1b234fb8fc6479009292b7d2995ce27bf5de05302ae208bd84ca23990bff7a"
+        },
+        {
+          "path": "img/service_logos/crunchyroll.svg",
+          "size": 3853,
+          "sha256": "855085116e710981ba5ab204a30d8c518ce4dace4861a70dce4144c7628605d0"
+        },
+        {
+          "path": "img/service_logos/dazn.svg",
+          "size": 169878,
+          "sha256": "d4255c49c85daae2b57bcb13ccdfbd24cec650f4a1c9e3644a1f3386541c3ee1"
+        },
+        {
+          "path": "img/service_logos/disney.svg",
+          "size": 11959,
+          "sha256": "84c9c3f1cf3bc94ddec17b57cc6ab02448cb0253362c1ca5978433cd578b1b11"
+        },
+        {
+          "path": "img/service_logos/espnplus.svg",
+          "size": 1659,
+          "sha256": "f735bc1a6b20ff8ee4691e3949c5f7f54fc2b690f0b03ca9bb546d9762415227"
+        },
+        {
+          "path": "img/service_logos/f1tv.svg",
+          "size": 745,
+          "sha256": "84eece1063b9f3bd2b062c00b5f2cc47b4d3dfae6c43dac361091d016abee36f"
+        },
+        {
+          "path": "img/service_logos/fancode.svg",
+          "size": 40216,
+          "sha256": "0fd2b94800d3f84d77a0c93ce8361f66725be15042f40fec3ec742cde4707a09"
+        },
+        {
+          "path": "img/service_logos/foxone.svg",
+          "size": 2157,
+          "sha256": "80bb0e95618f77d82f32f1a4aa7f06af0481d334f4c9bab1afe513a04ba63313"
+        },
+        {
+          "path": "img/service_logos/fubo.svg",
+          "size": 2175,
+          "sha256": "60147764b893fce651ae2d2b4dd34b71f4f0e4d54a4c2dbd1ee3149ea440177b"
+        },
+        {
+          "path": "img/service_logos/hulu.svg",
+          "size": 1161,
+          "sha256": "ede05ea8a437d29a0981622a0fc68d04f787028a7665cd161ee4e64292304759"
+        },
+        {
+          "path": "img/service_logos/hulujp.svg",
+          "size": 2208,
+          "sha256": "de6015efd79f3f48ae8729b9772665f440fb58654e46cb2ef81ed9c7ca1740ab"
+        },
+        {
+          "path": "img/service_logos/instagram.svg",
+          "size": 556,
+          "sha256": "104d146cac7f81b9321daabb806496cc69ff0be176c44a02268b9cacf2c77f19"
+        },
+        {
+          "path": "img/service_logos/jiocinema.svg",
+          "size": 10795,
+          "sha256": "2a13a3f8cbceeb4bb7e86e811fdf76570c0052258e3d9a741bbdae33d4c66276"
+        },
+        {
+          "path": "img/service_logos/jiohotstar.svg",
+          "size": 4777,
+          "sha256": "6b5944a84d5bb841a926d4ae5da56aa8c122ec80643609c8e69f62e2d13424e2"
+        },
+        {
+          "path": "img/service_logos/kinopoisk.svg",
+          "size": 1690,
+          "sha256": "ea245e943a32485b9039e284e32f2431fce59a267f59bf18b23a6a97b13d8f70"
+        },
+        {
+          "path": "img/service_logos/leaguepass.svg",
+          "size": 15096,
+          "sha256": "5daf281d587bd2524d6de94061ef0ff0057ea389a6978caf8c80809396c07dff"
+        },
+        {
+          "path": "img/service_logos/max.svg",
+          "size": 1627,
+          "sha256": "a8eb8a27ec097e299608eceaff1b3d681df037aef630470e20640169f95fbd7e"
+        },
+        {
+          "path": "img/service_logos/migu.svg",
+          "size": 124934,
+          "sha256": "24c6e03560c3a6a45c0605f7ce444262aa89e0724360f83bf2f25fd1518fa58c"
+        },
+        {
+          "path": "img/service_logos/mubi.svg",
+          "size": 4960,
+          "sha256": "760c8fd6cdd6712a236f4146ebfbef650db4a9982cc387d8780e5b66392df292"
+        },
+        {
+          "path": "img/service_logos/netflix.svg",
+          "size": 1349,
+          "sha256": "e4a943b785baccae3a3b9c625a19760c0c1082fb03f7a4992bf93c9950c86107"
+        },
+        {
+          "path": "img/service_logos/paramount.svg",
+          "size": 7945,
+          "sha256": "e0efab43b614b250e2dde6d6e8f17dcefdb8e5f6c26a8254aa5c23aded01db20"
+        },
+        {
+          "path": "img/service_logos/peacock.svg",
+          "size": 4412,
+          "sha256": "e458337e999e0d23a476e0ed53fbbd3d596e15f611b81d94db20aaf4e949e51f"
+        },
+        {
+          "path": "img/service_logos/pluto.svg",
+          "size": 3476,
+          "sha256": "834320605797a746eab6278d6855a11726acff2b95e9eaf5c92861feff66e16f"
+        },
+        {
+          "path": "img/service_logos/prime.svg",
+          "size": 11706,
+          "sha256": "03cd876da17eb58407325de7da047c5747827cece6e32e83f30f9f8d989eb3ee"
+        },
+        {
+          "path": "img/service_logos/rtlplus.svg",
+          "size": 832,
+          "sha256": "8dfd828597ef6f1de41e5a4c413c94d0545f3755c43f7a3dde0edea4df7e4570"
+        },
+        {
+          "path": "img/service_logos/shahid.svg",
+          "size": 2743,
+          "sha256": "9ee72868336609b0fef4df8f96c96c30830e29ccde8048e1896ae5411368f444"
+        },
+        {
+          "path": "img/service_logos/shudder.svg",
+          "size": 40170,
+          "sha256": "0c74994056d3195f90b2e25bef0c1a1e56a88610dd7c42cac42d4af195fe9c79"
+        },
+        {
+          "path": "img/service_logos/sling.svg",
+          "size": 4365,
+          "sha256": "aad97d4f679876e8112f9ffcd45f98b07849bcebd1727013e7c9acffdfbe55d8"
+        },
+        {
+          "path": "img/service_logos/sonyliv.svg",
+          "size": 51348,
+          "sha256": "21f4704f11631760ad635f15b8a1505001f6ae66fe865908b0e00e7711d417c8"
+        },
+        {
+          "path": "img/service_logos/spotify.svg",
+          "size": 8166,
+          "sha256": "9dbf143a888c71863c9d07e9d0b0a471c9d4a120c04de6a888276a87650fad46"
+        },
+        {
+          "path": "img/service_logos/stan.svg",
+          "size": 2255,
+          "sha256": "fc54547863620ca1a79f80e482ed02ddb8c85c47e76caee5cb3b77db998bf011"
+        },
+        {
+          "path": "img/service_logos/starplus.svg",
+          "size": 1784,
+          "sha256": "d0afec1a3e64f53e8a9e833298f390f52db546b50f955158d451c225acda7d0c"
+        },
+        {
+          "path": "img/service_logos/tiktok.svg",
+          "size": 898,
+          "sha256": "8cb7f759756e3b8f1db10974eed7a8118740c144796209c09632e3e300646550"
+        },
+        {
+          "path": "img/service_logos/tsnplus.svg",
+          "size": 18659,
+          "sha256": "03c63bf700fef50316bab72263fa10257c4e9eeca7cb3d30430265509c04e6df"
+        },
+        {
+          "path": "img/service_logos/tubi.svg",
+          "size": 2108,
+          "sha256": "8011e14f727a2301ed93550f28d6b42eca4ad8e9e836ff837a13c2c15d652a08"
+        },
+        {
+          "path": "img/service_logos/unext.svg",
+          "size": 3891,
+          "sha256": "03ca0fd29c4de53feff6182910ce5f9d4a2e40db82a1e7bd92f7cd75fa9b1863"
+        },
+        {
+          "path": "img/service_logos/vidio.png",
+          "size": 2357,
+          "sha256": "5231c3e7d8aae07557899f0d0385e40b1c17b187ce0997dd840bb005b15b3ec2"
+        },
+        {
+          "path": "img/service_logos/viki.svg",
+          "size": 3429,
+          "sha256": "ff7f608fc8dfc79b2430d1d1d6b795ce0b4aa8da10c9d3ed3518f44c61b1af6b"
+        },
+        {
+          "path": "img/service_logos/viu.svg",
+          "size": 3978,
+          "sha256": "fb2ada7308e2f4c89b266f055ed1e24d83a267118d3da9a8ea97d1e6ed71ac35"
+        },
+        {
+          "path": "img/service_logos/vix.svg",
+          "size": 8099,
+          "sha256": "a48a2bce7e2f5cf0b0e28ef32574387e066caf01ba01245c98923a0d5ad1fb73"
+        },
+        {
+          "path": "img/service_logos/vk_video.svg",
+          "size": 3026,
+          "sha256": "12f022d0346ae6447e5fbe4f8a767e50679aa26200900de84484fd1839ffe039"
+        },
+        {
+          "path": "img/service_logos/willow.svg",
+          "size": 6819,
+          "sha256": "05c4a7a34f792dcf3cb97ac37c3cbfffb1cb6418daffbe10c39939fcc63d2c29"
+        },
+        {
+          "path": "img/service_logos/youtube.svg",
+          "size": 5367,
+          "sha256": "9793fbbc93ecc08cb0851575ed6b5faa9bee83923313b5ced4f1419e4d300822"
+        },
+        {
+          "path": "img/service_logos/zee5.svg",
+          "size": 3479,
+          "sha256": "44084bc16882829de5e305ef657aeb2bc232bd54f88ce48144ba92e87c90f596"
+        },
+        {
+          "path": "img/Settings.svg",
+          "size": 4651,
+          "sha256": "09be0995eaf5ea8eb95656c8e77b43fdbc2ac13bb9915b86505bea1f0e997b5d"
+        },
+        {
+          "path": "img/tp_gradient.svg",
+          "size": 1192,
+          "sha256": "e18f0eb1238830e211e10e26ab5007806319346c7b56e8bb4d9e9c5d1b04ec80"
+        },
+        {
+          "path": "img/tp_logo.svg",
+          "size": 1324,
+          "sha256": "31d09f04331a3570e8a78a92fe4ec01a8e9d06b8c32bea5826bdb784446469d1"
+        },
+        {
+          "path": "img/tp_ticket.png",
+          "size": 31986,
+          "sha256": "075c7fa0921bc0e8058dac13cf0b1f8f91d9b3fab4b060b84383601cad7da144"
+        },
+        {
+          "path": "img/tsn_plus_banner.webp",
+          "size": 55822,
+          "sha256": "5c6d46efa15e4fd22c6835d4721eb568ae0dcf3c31736a259762e3d4e2311595"
+        },
+        {
+          "path": "img/unlock.svg",
+          "size": 744,
+          "sha256": "b62167220dfe54caa6c0669b0da33203994713c635a792a31d0c7e855a3c5393"
+        },
+        {
+          "path": "img/unlocked.svg",
+          "size": 2822,
+          "sha256": "d39c047d2ff5317dec78a8699f58ca99b271bca5a2f75e629a5e48014504e3ae"
+        },
+        {
+          "path": "img/x-circle.svg",
+          "size": 339,
+          "sha256": "2983c4439b90799168c7e045f24bae4ade909892ac04034aee9ba7934092bf5f"
+        },
+        {
+          "path": "img/x.svg",
+          "size": 299,
+          "sha256": "891da901166c26a96c1bdc1d9be6415a856a722156fc548672629d564b549941"
+        },
+        {
+          "path": "img/youtube_promo.jpg",
+          "size": 80408,
+          "sha256": "63734bdb92bd8059ad9eb2f69f05b541e39fc061f7eb8d505ca4b6e374afed1f"
+        },
+        {
+          "path": "lib/replace_state_script.js",
+          "size": 721,
+          "sha256": "79c371e1459b2d917b167012607a023ec1d96ca5a227257e8b879e4d60a2dac9"
+        },
+        {
+          "path": "lib/tp_libraries_min.js",
+          "size": 90571,
+          "sha256": "ba0903832a84f60a7ca46f04936aa5dbaa7d6ff4136e5493c8ef4f8998f8ef2b"
+        },
+        {
+          "path": "manifest.json",
+          "size": 1689,
+          "sha256": "2834c4eff1c4ecd01a6e9eb8d714321eb471317fdc0cced1ee8e8e8e859c5583"
+        },
+        {
+          "path": "normalize.css",
+          "size": 1967,
+          "sha256": "ea5f9d178020785372979d63b6edfe8b5deba3ae63ca4d3b3bc6958e951bb192"
+        },
+        {
+          "path": "popup_global.css",
+          "size": 1595,
+          "sha256": "3056884ecd5fafa0d84549596ef980662f6a68c7eddc59780eacceeeedc2dbb7"
+        },
+        {
+          "path": "popup_react_bundled.js",
+          "size": 457896,
+          "sha256": "226ddb984f2ae62cfc7ccfaf370a1172baf38833e4312186a2cddbf31abecaf2"
+        },
+        {
+          "path": "popup_react.html",
+          "size": 494,
+          "sha256": "431839759315b549de399ed0f89558b391e081bf1c587009f5aa908421dfec40"
+        },
+        {
+          "path": "popup.css",
+          "size": 14521,
+          "sha256": "70dae78bd4a645b895d07bd556673d12deb23e5b274b65e6c47b28a9599a5419"
+        },
+        {
+          "path": "web/connect_bundled.js",
+          "size": 69879,
+          "sha256": "861266798a93ff3e7ec5b0bdf9c65297d1ab3830c77b3c2a5a6e4e2e2a4fa00c"
+        },
+        {
+          "path": "web/connectFrame.html",
+          "size": 132,
+          "sha256": "d7bb57bf103b0b0a093fe6cf79a48e903dbd57d3536ad6e132f0613a6aa57374"
+        },
+        {
+          "path": "web/detect_bundled.js",
+          "size": 72174,
+          "sha256": "16a0dce7b1ee4f7695e277371138abcadff2b77e59266fe2a2f596c8be4cd100"
+        },
+        {
+          "path": "web/emojiPicker.html",
+          "size": 570,
+          "sha256": "8c9f3155ac4e87e19845dcf95bb487d7e1adaf181bbb13d79d6e8c61ee691dd8"
+        },
+        {
+          "path": "web/emojiPicker.js",
+          "size": 139,
+          "sha256": "36f344d972df2770907fb128e7e97d19452abe510efe524526de2cccb927e8f6"
+        },
+        {
+          "path": "web/sidebar_host.html",
+          "size": 652,
+          "sha256": "97cbf51291b1f9c2cd0bc6348337679a9b12e200834520f8c961ddc715eec800"
+        },
+        {
+          "path": "web/sidebar_host.js",
+          "size": 140,
+          "sha256": "7c824cda72de45506aec75dd6935b8ce449e0a6e953dde70eff319ab39d14d03"
+        },
+        {
+          "path": "web/version.txt",
+          "size": 5,
+          "sha256": "4a120f6faf2f6552581f30ff07f44d7436a6ccfc036cd9505cb399d084e7575a"
+        }
+      ],
+      "manifest": "{\n  \"manifest_version\": 3,\n  \"name\": \"__MSG_extName__\",\n  \"description\": \"__MSG_extDescription__\",\n  \"version\": \"5.9.4\",\n  \"default_locale\": \"en\",\n  \"content_security_policy\": {\n    \"extension_pages\": \"frame-src http://localhost:3000/ https://redirect.teleparty.com/ https://teleparty-auth---test.firebaseapp.com/ https://teleparty-mobile.firebaseapp.com/; script-src 'self'; object-src 'self';\"\n  },\n  \"action\": {\n    \"default_icon\": \"img/icon.png\",\n    \"default_title\": \"__MSG_extName__\",\n    \"default_popup\": \"popup_react.html\"\n  },\n  \"background\": {\n    \"service_worker\": \"background_service_bundled.js\"\n  },\n  \"icons\": {\n    \"16\": \"img/icon.png\",\n    \"48\": \"img/icon.png\",\n    \"128\": \"img/icon.png\"\n  },\n  \"web_accessible_resources\": [\n    {\n      \"resources\": [\n        \"*\"\n      ],\n      \"matches\": [\n        \"http://localhost/*\"\n      ]\n    },\n    {\n      \"resources\": [\n        \"img/*\",\n        \"html/*.html\",\n        \"css/*\",\n        \"web/*\"\n      ],\n      \"matches\": [\n        \"*://*/*\"\n      ]\n    },\n    {\n      \"resources\": [\n        \"web/*\"\n      ],\n      \"matches\": [\n        \"https://*.teleparty.com/*\",\n        \"https://*.netflixparty.com/*\"\n      ]\n    },\n    {\n      \"resources\": [\n        \"content_scripts/*\",\n        \"browse_scripts/*\"\n      ],\n      \"matches\": [\n        \"*://*/*\"\n      ]\n    },\n    {\n      \"resources\": [\n        \"lib/replace_state_script.js\",\n        \"lib/tp_libraries_min.js\"\n      ],\n      \"matches\": [\n        \"*://*/*\"\n      ]\n    }\n  ],\n  \"update_url\": \"https://clients2.google.com/service/update2/crx\",\n  \"permissions\": [\n    \"activeTab\",\n    \"storage\",\n    \"scripting\",\n    \"alarms\"\n  ],\n  \"optional_host_permissions\": [\n    \"*://*/*\"\n  ]\n}",
+      "review": null,
+      "addresses": [],
+      "coverage": {
+        "scripts": 203,
+        "parsed": 203,
+        "textOnly": [],
+        "addressLists": [
+          "browse_scripts/adn/adn_browse_bundled.js",
+          "browse_scripts/amazon/amazon_browse_bundled.js",
+          "browse_scripts/appletv/appletv_browse_bundled.js",
+          "browse_scripts/canalplus/canalplus_browse_bundled.js",
+          "browse_scripts/crave/crave_browse_bundled.js",
+          "browse_scripts/crunchyroll/crunchyroll_browse_bundled.js",
+          "browse_scripts/dazn/dazn_browse_bundled.js",
+          "browse_scripts/disney/disney_browse_bundled.js",
+          "browse_scripts/espn/espn_browse_bundled.js",
+          "browse_scripts/f1_tv/f1_tv_browse_bundled.js",
+          "browse_scripts/fancode/fancode_browse_bundled.js",
+          "browse_scripts/foxone/foxone_browse_bundled.js",
+          "browse_scripts/fubo/fubo_browse_bundled.js",
+          "browse_scripts/funimation/funimation_browse_bundled.js",
+          "browse_scripts/hbo_max/hbo_max_browse_bundled.js",
+          "browse_scripts/hotstar/hotstar_browse_bundled.js",
+          "browse_scripts/hulu/hulu_browse_bundled.js",
+          "browse_scripts/hulujp/hulujp_browse_bundled.js",
+          "browse_scripts/jio_cinema/jio_cinema_browse_bundled.js",
+          "browse_scripts/kinopoisk/kinopoisk_browse_bundled.js",
+          "browse_scripts/leaguepass/leaguepass_browse_bundled.js",
+          "browse_scripts/max/max_browse_bundled.js",
+          "browse_scripts/migu/migu_browse_bundled.js",
+          "browse_scripts/mubi/mubi_browse_bundled.js",
+          "browse_scripts/netflix/netflix_browse_bundled.js",
+          "browse_scripts/paramount/paramount_browse_bundled.js",
+          "browse_scripts/peacock/peacock_browse_bundled.js",
+          "browse_scripts/plutotv/plutotv_browse_bundled.js",
+          "browse_scripts/rtl/rtl_browse_bundled.js",
+          "browse_scripts/shahid/shahid_browse_bundled.js",
+          "browse_scripts/shudder/shudder_browse_bundled.js",
+          "browse_scripts/sling/sling_browse_bundled.js",
+          "browse_scripts/sonyliv/sonyliv_browse_bundled.js",
+          "browse_scripts/stan/stan_browse_bundled.js",
+          "browse_scripts/tiktok/tiktok_browse_bundled.js",
+          "browse_scripts/tsnplus/tsnplus_browse_bundled.js",
+          "browse_scripts/tubitv/tubitv_browse_bundled.js",
+          "browse_scripts/unext/unext_browse_bundled.js",
+          "browse_scripts/vidio/vidio_browse_bundled.js",
+          "browse_scripts/viki/viki_browse_bundled.js",
+          "browse_scripts/viu/viu_browse_bundled.js",
+          "browse_scripts/vix/vix_browse_bundled.js",
+          "browse_scripts/vk_video/vk_video_browse_bundled.js",
+          "browse_scripts/willow/willow_browse_bundled.js",
+          "browse_scripts/zee5/zee5_browse_bundled.js",
+          "ci_bundled.js"
+        ],
+        "skipped": [],
+        "libraryDataFrom": "2026-12-22"
+      }
+    }
+  ]
+}

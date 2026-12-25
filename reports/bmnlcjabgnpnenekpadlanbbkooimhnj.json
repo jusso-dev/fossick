@@ -1,0 +1,4891 @@
+{
+  "$schema": "https://fossick.middler.io/schema/results-1.json",
+  "schema": "fossick.results/1",
+  "tool": "Fossick 0.2.0",
+  "exported": "2026-12-23T04:22:50.669Z",
+  "count": 1,
+  "results": [
+    {
+      "schema": "fossick.report/1",
+      "tool": "Fossick 0.2.0",
+      "analysedAt": "2026-12-23T04:22:31.864Z",
+      "identity": {
+        "id": "bmnlcjabgnpnenekpadlanbbkooimhnj",
+        "name": "Honey: Automated Coupons & Rewards",
+        "version": "19.8.0",
+        "description": "Save money and earn rewards when you shop online.",
+        "author": "",
+        "homepage": null,
+        "manifestVersion": 3,
+        "browser": "chromium",
+        "icon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAACACAYAAADDPmHLAAAAAXNSR0IArs4c6QAADhhJREFUeAHtXXmQFUcZ//XscoMJSyBLIAmEa2FVzkAMSQySCKaEhBBQRNSyyvKIQLwVyoWsBqtM/tBYHqWp8ig8gCApCEYso+TABKGyhATYhDME2AVkgSzXwr43ft+8fbvvmJmed7A7091f1auZ6f66p/v7vtfHd/QIFAnsFRV9cMUag5hdAREfCoH+iItyqr4MsHvScy/YohuEXQKIUth8pVQDTAEbQsTo0kw0ihGNLlJKI5HnHOU1wLLr6bkOtrUPJaIWneI7xJLaU8UgXUEMsKsrJyPW/BA1bho1poJ+BdVXjA5pUodN/awlam9CSenTomrXlnz7nTPD7OV3lyJeP4de+C2S2LH5vtiUKyYFRA3V9jis8jVi+ebmXGrOSQDsRytmII4nafgelMtLDG47UUCIQ7CwSCyr3RD0jYEEwH5sZH802T+jf/zsoBUbvI6kgFiLLmKhWLqnTtYKqQDY1aMmIRZbT/N8P1llJj9EFBA4gZKSmaJq91a/Vll+mTTkz0Zz7N+G+X5UCmke/2GJdw4PfZroOQI4BWP2GirrieNTr8kKDwVs2jrOoXXBWrcmuTLXGfb5nw90cytk0iJHgYsoLZniNh1kCYCz4Lsc32GG/cgx2b/BvCbobI3JXBhmrwF4tW8WfP7EjGIu89TZyaU3Pm0EcPb5MXt9Oop5UooCJWJmqp6gVQAcDZ9dv9coeZRid3ZnWFkkyoclNYYpU0D9XMP8bHopl+JocYnXLdAmAHF8M5loropTIIXXjgA4Vj1j2FGc66nds8cmeA4yHTCwSdeAXhRo4XlCABL2fL0IoHtvW3guHE+eS/ZJokfrjkB32mjSfxtdRV/LceMyzNeE52ndFMx7y/HhS0s3D9pQgPw3LceBU5sem46mUYCcd0kAyHvXgJ4UIN5bLa7behJA916T2z5vA8lv34CmFCjjKaCXpp033Sbe0whAUTsGNKWA3dNywrU07b723aZQPZoCnBg97WmhJQGI9zQFUKCmAU0pIEppCrCNAGjKfuI9jwAGNKaARsO/RccR3DQBGDwRKKdI9msHUNTDNcR7MoI2URj+exRGV/8WcGgbcPAVoPmyFnIh7KoRHGuuLnTuDowjf5dxFNfavXewfrJA1KwD/vsn4PL5YGUiiqW2AAy5A7j3G0DPPvmx5/xp4LkVNCr4xlfmV3dISqm7Brjzi8AsYl6+zGcG9aARY/aPgTEPhIRdxW+GmgJwz9eBSfPl1IpdAc43kE8kXb1A0BqB66uY6oUR6XT1toATPin/xzYcBl76NXCAFnvM/NIuwIgpwJSFQFcP08i07wB1u4GzdZFmeGbj1RoB+g0D7qKh3w+OvgGsJJy9L7b985ubgF1/B1Yt9l79d+pKdX/Jr+ZI5qklAFMfIUd3Pn3OA5poRb++yntlf3IfsNMnNJJHifdd71F5NJPVEYCbxgMDPuDPhZq1NOef8sfZ+5J/vmJrAXUEYOwsf8Zx7q5Ncpxz7CHvAwPH+GRGL0sNAehEB5kMvs2f+icPAKff9cfh3HjcH6fPIP/8iOWqIQADR9NKvrM/6Y+96Z+fzO3VN3nnfg2qTXQvHbrUcAtA74GkyJEwhEl6Q6WcsCf3y3EY4/oR/nh+i0z/kqHMDace4Ib3A3c/nGBsI83JT9He3k9Z0/tGOXHPHpPjMIZsKmlqDFZPRLDCNwKM/Cgw7+dt/2oekmUr7yBbswtn5CxhC+GgCf54jSf88yOWGy4B4AXW9O+ShZbUr6kwaUF2Wmo+W/xkcPmCDAO4/fNynGO75DgRwgiXAEz8FOj482zyldEQX/mx7PRkimwByHjxWBLb/XojHXw+6l73vNTUg2pZBsMlADf7DL9s3fP6p9sBXBpsHwFgx5D7lqay2f3+HCmRjAC406YoqT187PZsmv3wV9xfY0v27lzKS0h49HhgBdCrn3vdqamv/oHqCfCu1DIhvw/XCHDpPX9yjZ4JDLsrG8eLudmY6SmsQHqQ7P0yFTKXOv62v50gvebIPIVLAI6RuVUG932f9urDM7CCTAEZOKxjmP9L8hMcl1GXyyMvIDdWy9cRLkXDnhQuAWCTrAw6dQHm/hTIWSffIgAlnYBb5wGf+S1w3S2ytyXMw+u+R59uOizHjSCGy5K7A3uxd3PCM7dcoo3r0gP4BAlBzV+B7au85/fUrvQiM27ldGDsg6RdvC41x/uenUOZ+Ude98aJeE74nEJZGfNp8tbx8sxpL4IffwvYsBw4c7S93tgh7wnXFMAkYIKvWgRcII/cjoArTeQu9hvgj19WnvlM3vCNAEmm8zA9fYlcNZvEL/TKjN/1HPDK7+VOI4W+K0TlwysASSLxtu9DnwP6DU2mFPd6+giw4xngzb8lIoSKW3voawu/ACRJ2J9MvuyTdws5fpTdlEzN/co6A57f970M7P8PwH6AGkN0BCCVSV3oUBPewvWmBWP3MhohPguw164fvPwU8G4NcGIvcOWSH2Yij7WSrCvgehn/1DvAxQAWRXnNocII1zYwKGl4e3Z0Z+LHZcbPkQvAzg3yhSV7+3AcYcVHEsGjme1hp5KdzwKv05QhMy5llg3pczQFIIuYGebjrPwACePnAnd8gQSJFE1e0HcIMHUxMHoG6QdogRrUycSrvhCkh28b2N5EYc3gzB9SVNBX/Zmf2i6efthpJYgjSmq5EN6rIQD5DgDs33f/Y8BwFwOTjFkcdPrxZf6OKrI6QpCvhgDwIQ/5AMcC8q4iX2DfxeFT8i0dinKKCEAetLz51oRdII+iaUXG06IxwqCGAGT6EMoYwn4A074twwqWz6NAhGMF1BCAYKxqw7ptgf8Cjj1/2fwb1NGkfGRb3RG7U2QbmAPVu12b2Ou7FTn8GvACOYmwppCBg0TY7Ozli5jAAvqQZvIAaRUjCPqNABPnuSuNtv0FWPO1NuYzM1kQ2EYgAxaqiIIiI0DAXQDP/aPvz2YVG4Ne+EV2OqewsUgGrJqOKOg1AlROyx7O+diXf9Ew7wXxZq+ctvQgcQlt2KG600sAxsxKJz4fBrnxB4Xr9YMuFtPfHoonfQSg/yiyIA5OJzofBKm4y1d6h7Of1BCAIHqAzNAyDhbdRgKgOaghAEGYOOT2dKytK4P5BaSXUu5JHwFIDTplfwL2DzDQ8vVw3QjBzL9yUbdeu/ZXkREgoB4gSYI3NibvtL8qIgA58LFuj7JhXjlQoRVVPwEIEn/YSh71b/QSgBhp9WqfV5+rOfRQLwFga5/sDIIciNeKGmFNoCLGoFZW+N/s3+Kfn29uEEWUoP8af3eAI52OkEs72x9kx9Lm254cyuklAAdfzYE0OaByuLoM+PQzDk9nYCdU9iheSW7oHQz6CADr/PP52EOQAJA+GTaGVKaypXAaMX/kPamphX3KJr2mgp70WQMcprCwfOBSo7wUH2M34IPZeJy2gELSMpnPmNtXZ+N3QIoaI0AQPRCHkuUD/E2hIDDrR2RcIq8iHmmuKQeGTPY+fIp9DnesC1LrVcdRQwAo4FcKrADKB068TecU0/Yx1ZbgVg+faHJnwDn9H0/Q2UNNbrW0e5oeUwAf/nD6cH7EZaeRoEfNB3kD2yGu1mI0yPszcPQQgIZDwV28MwjkPPJhVMUA/mDV8z8pRk1Fq0MPAThTVxjB+AtjSVfxfGvigyafWeJ/7H2+dRdQTg0BkH3f99TBAkhERfl42Ger6WtjF/Krhw+mWL2YDpg4m1/5q1hKDQF48Vfe/6z6WuC1pwsnIX9v6M8Pk/buf8HrYh0Cn0yy+hE6f+h88HLtiBnNI2LcCMSnivHWix0/S7sCjccB3vsf2eGGnX8aa/34+wXsYdyZ4gzcgBeOe/5JJ479jj5LX++GEZo0dQSgvUlq0Q56ICl6+g2nj0yXUbQRCQOfIcQjzjvbQ7PNk5GF9QC8iw6iSpHVpVc+B4ywdZF/0QXbos+z0ERlQEsKEO9pEWiTKBvQkwJ2swXbjAB6Mp96TbynKcA2/tG6SgDxnqYAQVESBrSkgI1GmgIQwOCtJXk06LQ4x5rABg16arroToEGC5YdblWVe8NNajEoQLznKaBAU1kxWmLq6BAKEO9JAKx9HfJy89KOpwDx3kKJIOW1AS0pQLy30CnO5rIgXnVa0kjhTtvMe0ssqaUvIsOMAgpz2qNrtcx73gayLXCTB5JJVpUCLTxPCEBJaRFcZlSllKL9auF5qx+AXVVBhm17rKLdNd1Ko4CoEdW14zgpMQIk7p5IwzEPKlPg8WTn2gQA5avJOeRQMsNcFaUA89gqX5PsXasAiOWbm2k8WJTMMFdFKUA8dnjd0r1WAeBnsayW4pbEWkW7brpFvE3wuI0UaQLgJHcRC2lbSOGrBpSiAPOUeZsBWQIglu6pQ0nJTMIznkIZxIrw40XmqcPbjE5kCQDni6rdW8lGQNEPRkWcQa8oPtrMS4enLq13FQDGo7liLRWcQ7dmJHAhXESS6J8v5ji89GhwqyLIIx929ahJiMXW01jQzwvHpIeQAjzn87DPo7kPeI4AyTJOBZ2tMWZ3kKRIFK60kyOeyZjPPZGOAKndtR+tmIE4nqTv6Q1KTTf3IaGAo+Shfb6znQ/WJukIkFqNU7EoHwZLzCfZodBbA+GgAPGCeUK8yYX53PacRoDMztrVlZPpAKWHaH1An+NCRaH1ZdZvnj0pwA48tY4Zn6x6omrXFk9MSUZBApBat72iog+u0FohZldAxIdS4/ojLsoJp4zu6QgtuyeFInWjSCT6ZrsopWmEroUJYOr7I35vJ4J0KU6TQ/WcaC0K2EnEbDQ4ntvsvMv+m+zCR548LY48BXf7/1+5dJpM5jyOAAAAAElFTkSuQmCC"
+      },
+      "level": "very high",
+      "access": {
+        "score": 76,
+        "level": "very high",
+        "raw": 141,
+        "parts": [
+          {
+            "category": "sites",
+            "severity": "critical",
+            "points": 45,
+            "share": 24
+          },
+          {
+            "category": "combinations",
+            "severity": "high",
+            "points": 60,
+            "share": 33
+          },
+          {
+            "category": "permissions",
+            "severity": "medium",
+            "points": 26,
+            "share": 14
+          },
+          {
+            "category": "content-scripts",
+            "severity": "medium",
+            "points": 8,
+            "share": 4
+          },
+          {
+            "category": "surface",
+            "severity": "low",
+            "points": 2,
+            "share": 1
+          }
+        ]
+      },
+      "code": {
+        "score": 39,
+        "level": "moderate",
+        "raw": 50,
+        "parts": [
+          {
+            "category": "libraries",
+            "severity": "high",
+            "points": 20,
+            "share": 16
+          },
+          {
+            "category": "behaviour",
+            "severity": "medium",
+            "points": 24,
+            "share": 19
+          },
+          {
+            "category": "network",
+            "severity": "low",
+            "points": 4,
+            "share": 3
+          },
+          {
+            "category": "remote-code",
+            "severity": "low",
+            "points": 2,
+            "share": 1
+          }
+        ]
+      },
+      "decision": null,
+      "signature": {
+        "status": "store",
+        "signedBy": "Chrome Web Store",
+        "summary": "Signatures verified. Published through Chrome Web Store and unchanged since."
+      },
+      "source": {
+        "name": "bmnlcjabgnpnenekpadlanbbkooimhnj.crx",
+        "kind": "crx",
+        "size": 6192594,
+        "sha256": "1ebb4e21c987c7aec9a30e8254f34a9afd77853b82d09f53683982f066a233a4"
+      },
+      "listing": {
+        "store": "chrome",
+        "url": "https://chromewebstore.google.com/detail/bmnlcjabgnpnenekpadlanbbkooimhnj",
+        "name": "Honey: Automated Coupons & Rewards",
+        "publisher": null,
+        "users": "12,000,000",
+        "rating": "2.2",
+        "updated": null
+      },
+      "capabilities": [
+        "Read and change the pages you visit, on every site",
+        "Read and change cookies, including sign-in sessions, for the sites it can reach",
+        "Run code inside pages on the sites it can reach",
+        "Watch network requests for the sites it can reach"
+      ],
+      "findings": [
+        {
+          "id": "sites-all",
+          "axis": "access",
+          "category": "sites",
+          "severity": "critical",
+          "points": 45,
+          "title": "Can reach every site you visit",
+          "detail": "This is standing access. The extension can read and change pages, and send requests with your sign-in cookies, on any matching site without asking again. A hijacked update would inherit it.",
+          "api": null,
+          "attack": null,
+          "count": 2,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 25,
+              "column": 10,
+              "offset": 676,
+              "length": 10,
+              "excerpt": "\"http://*/*\","
+            },
+            {
+              "path": "manifest.json",
+              "line": 26,
+              "column": 10,
+              "offset": 698,
+              "length": 11,
+              "excerpt": "\"https://*/*\""
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "combo-cookies",
+          "axis": "access",
+          "category": "combinations",
+          "severity": "high",
+          "points": 20,
+          "title": "Can copy signed-in sessions from any site",
+          "detail": "Cookies plus every site means session cookies can be read and reused elsewhere, which bypasses passwords and most multi-factor sign-in.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 48,
+              "column": 5,
+              "offset": 1063,
+              "length": 9,
+              "excerpt": "\"cookies\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "combo-webrequest",
+          "axis": "access",
+          "category": "combinations",
+          "severity": "high",
+          "points": 20,
+          "title": "Can watch web traffic on every site",
+          "detail": "webRequest plus every site exposes the addresses, headers and submitted form data of nearly all browsing.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 52,
+              "column": 5,
+              "offset": 1134,
+              "length": 12,
+              "excerpt": "\"webRequest\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "combo-scripting",
+          "axis": "access",
+          "category": "combinations",
+          "severity": "high",
+          "points": 20,
+          "title": "Can run code in any page on demand",
+          "detail": "The extension can inject scripts into any open page at any time, not only the scripts listed in its manifest.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 51,
+              "column": 5,
+              "offset": 1117,
+              "length": 11,
+              "excerpt": "\"scripting\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "library:DOMPurify@3.4.17",
+          "axis": "code",
+          "category": "libraries",
+          "severity": "high",
+          "points": 20,
+          "title": "DOMPurify 3.4.17 has 2 known vulnerabilities",
+          "detail": "DOMPurify SAFE_FOR_TEMPLATES bypass: nested <form> makes a template expression reassemble when sanitized output is reparsed. Whether it can be exploited here depends on how the library is used.",
+          "api": null,
+          "attack": null,
+          "count": 5,
+          "evidence": [
+            {
+              "path": "h0.js",
+              "line": null,
+              "column": null,
+              "offset": null,
+              "length": null,
+              "excerpt": "Found by file content"
+            },
+            {
+              "path": "h1-check.js",
+              "line": null,
+              "column": null,
+              "offset": null,
+              "length": null,
+              "excerpt": "Found by file content"
+            },
+            {
+              "path": "h1-searchEngine.js",
+              "line": null,
+              "column": null,
+              "offset": null,
+              "length": null,
+              "excerpt": "Found by file content"
+            },
+            {
+              "path": "h1-vendors-main-popover.js",
+              "line": null,
+              "column": null,
+              "offset": null,
+              "length": null,
+              "excerpt": "Found by file content"
+            },
+            {
+              "path": "h2.js",
+              "line": null,
+              "column": null,
+              "offset": null,
+              "length": null,
+              "excerpt": "Found by file content"
+            }
+          ],
+          "links": [
+            "https://github.com/cure53/DOMPurify/security/advisories/GHSA-hrxw-jjj6-2g2j",
+            "https://github.com/cure53/DOMPurify/pull/1744",
+            "https://github.com/cure53/DOMPurify/commit/d05b24333a25f6f2e949493749523563f15230e2",
+            "https://github.com/cure53/DOMPurify/security/advisories/GHSA-qm7q-q8h9-jg8q",
+            "https://www.vulncheck.com/advisories/dompurify-before-3.4.18-safe-for-templates-bypass-leading-to-xss"
+          ]
+        },
+        {
+          "id": "permission:cookies",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can read and change cookies",
+          "detail": "Read and change cookies, including sign-in sessions, for the sites it can reach.",
+          "api": "cookies",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 48,
+              "column": 5,
+              "offset": 1063,
+              "length": 9,
+              "excerpt": "\"cookies\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:scripting",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can run code inside pages on the sites it can reach",
+          "detail": "Run code inside pages on the sites it can reach.",
+          "api": "scripting",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 51,
+              "column": 5,
+              "offset": 1117,
+              "length": 11,
+              "excerpt": "\"scripting\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:webRequest",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can watch network requests",
+          "detail": "Watch network requests for the sites it can reach.",
+          "api": "webRequest",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 52,
+              "column": 5,
+              "offset": 1134,
+              "length": 12,
+              "excerpt": "\"webRequest\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "content-all",
+          "axis": "access",
+          "category": "content-scripts",
+          "severity": "medium",
+          "points": 8,
+          "title": "Runs its own code on every page",
+          "detail": "Content scripts load automatically on each matching page and can read what is shown and typed there.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 16,
+              "column": 3,
+              "offset": 483,
+              "length": 17,
+              "excerpt": "\"content_scripts\": ["
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "password-field",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "medium",
+          "points": 8,
+          "title": "Looks for password fields",
+          "detail": "Expected in a password manager. Worth a close look in anything else.",
+          "api": null,
+          "attack": null,
+          "count": 8,
+          "evidence": [
+            {
+              "path": "h0.js",
+              "line": 9,
+              "column": 289968,
+              "offset": 493010,
+              "length": 17,
+              "excerpt": "…=checkbox]\",file:\"[type=file]\",password:\"[type=password]\",radio:\"[type=radio]\",reset:\"[type=reset]\",image:\"[type=image]\",submit:\"[type=submit]\",parent:\":not(:empty)\",header:\":is(h1…"
+            },
+            {
+              "path": "h0.js",
+              "line": 141,
+              "column": 39195,
+              "offset": 3277980,
+              "length": 17,
+              "excerpt": "…=checkbox]\",file:\"[type=file]\",password:\"[type=password]\",radio:\"[type=radio]\",reset:\"[type=reset]\",image:\"[type=image]\",submit:\"[type=submit]\",parent:\":not(:empty)\",header:\":is(h1…"
+            },
+            {
+              "path": "h1-check.js",
+              "line": 2,
+              "column": 51413,
+              "offset": 51478,
+              "length": 17,
+              "excerpt": "…=checkbox]\",file:\"[type=file]\",password:\"[type=password]\",radio:\"[type=radio]\",reset:\"[type=reset]\",image:\"[type=image]\",submit:\"[type=submit]\",parent:\":not(:empty)\",header:\":is(h1…"
+            },
+            {
+              "path": "h1-searchEngine.js",
+              "line": 2,
+              "column": 58362,
+              "offset": 58434,
+              "length": 17,
+              "excerpt": "…=checkbox]\",file:\"[type=file]\",password:\"[type=password]\",radio:\"[type=radio]\",reset:\"[type=reset]\",image:\"[type=image]\",submit:\"[type=submit]\",parent:\":not(:empty)\",header:\":is(h1…"
+            },
+            {
+              "path": "h1-vendors-main-popover.js",
+              "line": 2,
+              "column": 718748,
+              "offset": 718828,
+              "length": 17,
+              "excerpt": "…=checkbox]\",file:\"[type=file]\",password:\"[type=password]\",radio:\"[type=radio]\",reset:\"[type=reset]\",image:\"[type=image]\",submit:\"[type=submit]\",parent:\":not(:empty)\",header:\":is(h1…"
+            },
+            {
+              "path": "h1-vendors-main-popover.js",
+              "line": 177,
+              "column": 958462,
+              "offset": 3850029,
+              "length": 34,
+              "excerpt": "…0}},\"input::-ms-clear\":{display:\"none\"},\"input[type=password]::-ms-reveal\":{display:\"none\"}}}).attach()}}()},(r=(0,a.useRef)(!1)).current||t(),r.current=!0,a.createElement(D.JssPro…"
+            },
+            {
+              "path": "h1-vendors-main-popover.js",
+              "line": 177,
+              "column": 2415738,
+              "offset": 5307305,
+              "length": 17,
+              "excerpt": "…=checkbox]\",file:\"[type=file]\",password:\"[type=password]\",radio:\"[type=radio]\",reset:\"[type=reset]\",image:\"[type=image]\",submit:\"[type=submit]\",parent:\":not(:empty)\",header:\":is(h1…"
+            },
+            {
+              "path": "h2.js",
+              "line": 2,
+              "column": 71649,
+              "offset": 71708,
+              "length": 17,
+              "excerpt": "…=checkbox]\",file:\"[type=file]\",password:\"[type=password]\",radio:\"[type=radio]\",reset:\"[type=reset]\",image:\"[type=image]\",submit:\"[type=submit]\",parent:\":not(:empty)\",header:\":is(h1…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "cookies-bulk",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "medium",
+          "points": 8,
+          "title": "Reads cookies in bulk",
+          "detail": "cookies.getAll can return every cookie the extension can reach, including session cookies. Check the filter it passes and where the result goes.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "h0.js",
+              "line": 124,
+              "column": 448702,
+              "offset": 2546048,
+              "length": 408,
+              "excerpt": "…nction l(e){return new(o())(function(t){chrome.cookies.getAll({url:e},function(e){var r;r=Array.isArray(e)?e.filter(function(e){return e}).map(function(e){return{name:\"\".concat(e.n…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:offscreen",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "low",
+          "points": 2,
+          "title": "Can run hidden pages in the background",
+          "detail": "Run hidden pages in the background.",
+          "api": "offscreen",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 53,
+              "column": 5,
+              "offset": 1152,
+              "length": 11,
+              "excerpt": "\"offscreen\""
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "exposed-files",
+          "axis": "access",
+          "category": "surface",
+          "severity": "low",
+          "points": 2,
+          "title": "Any website can load some of its files",
+          "detail": "Pages can open checkoutPaypal/*, extensionMixinScripts/*, images/*, offscreen/* and 2 more. That reveals the extension is installed, and framing an exposed page can trick users into clicking in it.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 30,
+              "column": 3,
+              "offset": 732,
+              "length": 26,
+              "excerpt": "\"web_accessible_resources\": ["
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "html-sink",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Writes HTML built at run time",
+          "detail": "If page or server content reaches innerHTML unfiltered, it can lead to script injection. Common in ordinary code, so treat this as a pointer for manual review.",
+          "api": null,
+          "attack": null,
+          "count": 41,
+          "evidence": [
+            {
+              "path": "h0.js",
+              "line": 2,
+              "column": 153346,
+              "offset": 153405,
+              "length": 13,
+              "excerpt": "…lueOf();if(t.setAttribute(\"honey-id\",r),t.innerHTML=e,document.body.appendChild(t),!s(`script[honey-id=\"${r}\"]`))return!1;return!0},t.dispatchEvent=c,t.eventFunctions=void 0,t.getE…"
+            },
+            {
+              "path": "h0.js",
+              "line": 87,
+              "column": 21377,
+              "offset": 1865675,
+              "length": 35,
+              "excerpt": "….createDocument(Qt,\"template\",null);try{t.documentElement.innerHTML=Xt?$e:o}catch(e){}}const i=t.body||t.documentElement;return e&&r&&i.insertBefore(n.createTextNode(r),i.childNode…"
+            },
+            {
+              "path": "h0.js",
+              "line": 111,
+              "column": 9794,
+              "offset": 1917539,
+              "length": 157,
+              "excerpt": "…ClassName(e)},p=[],re(function(e){var t;u.appendChild(e).innerHTML=\"<a id='\"+y+\"' href='' disabled='disabled'></a><select id='\"+y+\"-\\r\\\\' disabled='disabled'><option selected=''></…"
+            },
+            {
+              "path": "h0.js",
+              "line": 111,
+              "column": 36008,
+              "offset": 1943753,
+              "length": 40,
+              "excerpt": "…)[1].toLowerCase(),c=ke[s]||ke._default,a.innerHTML=c[1]+T.htmlPrefilter(i)+c[2],l=c[0];l--;)a=a.lastChild;T.merge(p,a.childNodes),(a=d.firstChild).textContent=\"\"}else p.push(t.cre…"
+            },
+            {
+              "path": "h0.js",
+              "line": 111,
+              "column": 48330,
+              "offset": 1956075,
+              "length": 13,
+              "excerpt": "…]||{}).nodeType&&(T.cleanData(Ie(t,!1)),t.innerHTML=e);t=0}catch(e){}}t&&this.empty().append(e)},null,e,arguments.length)},replaceWith:function(){var e=[];return We(this,arguments,…"
+            },
+            {
+              "path": "h1-check.js",
+              "line": 80,
+              "column": 21377,
+              "offset": 934934,
+              "length": 35,
+              "excerpt": "….createDocument(Qt,\"template\",null);try{t.documentElement.innerHTML=Xt?ze:i}catch(e){}}const a=t.body||t.documentElement;return e&&r&&a.insertBefore(n.createTextNode(r),a.childNode…"
+            },
+            {
+              "path": "h1-check.js",
+              "line": 104,
+              "column": 9794,
+              "offset": 977102,
+              "length": 157,
+              "excerpt": "…ClassName(e)},p=[],re(function(e){var t;c.appendChild(e).innerHTML=\"<a id='\"+y+\"' href='' disabled='disabled'></a><select id='\"+y+\"-\\r\\\\' disabled='disabled'><option selected=''></…"
+            },
+            {
+              "path": "h1-check.js",
+              "line": 104,
+              "column": 36008,
+              "offset": 1003316,
+              "length": 40,
+              "excerpt": "…)[1].toLowerCase(),u=Ce[s]||Ce._default,o.innerHTML=u[1]+T.htmlPrefilter(a)+u[2],l=u[0];l--;)o=o.lastChild;T.merge(p,o.childNodes),(o=d.firstChild).textContent=\"\"}else p.push(t.cre…"
+            },
+            {
+              "path": "h1-check.js",
+              "line": 104,
+              "column": 48330,
+              "offset": 1015638,
+              "length": 13,
+              "excerpt": "…]||{}).nodeType&&(T.cleanData(Oe(t,!1)),t.innerHTML=e);t=0}catch(e){}}t&&this.empty().append(e)},null,e,arguments.length)},replaceWith:function(){var e=[];return Ge(this,arguments,…"
+            },
+            {
+              "path": "h1-check.js",
+              "line": 109,
+              "column": 626393,
+              "offset": 1688172,
+              "length": 13,
+              "excerpt": "…lueOf();if(t.setAttribute(\"honey-id\",r),t.innerHTML=e,document.body.appendChild(t),!o(`script[honey-id=\"${r}\"]`))return!1;return!0},t.dispatchEvent=s,t.eventFunctions=void 0,t.getE…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "eval",
+          "axis": "code",
+          "category": "remote-code",
+          "severity": "low",
+          "points": 2,
+          "title": "Runs text as code",
+          "detail": "eval or the Function constructor turns a string into running code. If that string can come from a server or a page, so can the behaviour. This extension's policy blocks it on its own pages, so these are probably unused library fallbacks.",
+          "api": null,
+          "attack": null,
+          "count": 20,
+          "evidence": [
+            {
+              "path": "h0.js",
+              "line": 26,
+              "column": 30906,
+              "offset": 842011,
+              "length": 171,
+              "excerpt": "…ength),c=[],u=0;u<s;u++)c[u]=\"$\"+u;if(i=Function(\"binder\",\"return function (\"+function(e){for(var t=\"\",r=0;r<e.length;r+=1)t+=e[r],r+1<e.length&&(t+=\",\");return t}(c)+\"){ return bi…"
+            },
+            {
+              "path": "h0.js",
+              "line": 26,
+              "column": 468661,
+              "offset": 1279766,
+              "length": 21,
+              "excerpt": "…ments,'');};\\n\"+i+\"return __p;\\n\";try{a=new Function(s,\"_\",i)}catch(e){throw e.source=i,e}var c=function(e){return a.call(this,e,ht)};return c.source=\"function(\"+s+\"){\\n\"+i+\"}\",c}f…"
+            },
+            {
+              "path": "h0.js",
+              "line": 87,
+              "column": 41300,
+              "offset": 1885598,
+              "length": 175,
+              "excerpt": "…ength),c=[],u=0;u<s;u++)c[u]=\"$\"+u;if(i=Function(\"binder\",\"return function (\"+function(e,t){for(var r=\"\",n=0;n<e.length;n+=1)r+=e[n],n+1<e.length&&(r+=t);return r}(c,\",\")+\"){ retur…"
+            },
+            {
+              "path": "h0.js",
+              "line": 141,
+              "column": 6741,
+              "offset": 3245526,
+              "length": 38,
+              "excerpt": "…balThis?globalThis.regeneratorRuntime=n:Function(\"r\",\"regeneratorRuntime = r\")(n)}},45463(e){e.exports={nanoid:(e=21)=>{let t=\"\",r=0|e;for(;r-- >0;)t+=\"useandom-26T198340PX75pxJACK…"
+            },
+            {
+              "path": "h1-check.js",
+              "line": 19,
+              "column": 30906,
+              "offset": 247509,
+              "length": 171,
+              "excerpt": "…ength),u=[],c=0;c<s;c++)u[c]=\"$\"+c;if(a=Function(\"binder\",\"return function (\"+function(e){for(var t=\"\",r=0;r<e.length;r+=1)t+=e[r],r+1<e.length&&(t+=\",\");return t}(u)+\"){ return bi…"
+            },
+            {
+              "path": "h1-check.js",
+              "line": 19,
+              "column": 468661,
+              "offset": 685264,
+              "length": 21,
+              "excerpt": "…ments,'');};\\n\"+a+\"return __p;\\n\";try{o=new Function(s,\"_\",a)}catch(e){throw e.source=a,e}var u=function(e){return o.call(this,e,ht)};return u.source=\"function(\"+s+\"){\\n\"+a+\"}\",u}f…"
+            },
+            {
+              "path": "h1-check.js",
+              "line": 80,
+              "column": 40469,
+              "offset": 954026,
+              "length": 175,
+              "excerpt": "…ength),u=[],c=0;c<s;c++)u[c]=\"$\"+c;if(a=Function(\"binder\",\"return function (\"+function(e,t){for(var r=\"\",n=0;n<e.length;n+=1)r+=e[n],n+1<e.length&&(r+=t);return r}(u,\",\")+\"){ retur…"
+            },
+            {
+              "path": "h1-searchEngine.js",
+              "line": 19,
+              "column": 30906,
+              "offset": 254465,
+              "length": 171,
+              "excerpt": "…ength),u=[],c=0;c<s;c++)u[c]=\"$\"+c;if(o=Function(\"binder\",\"return function (\"+function(e){for(var t=\"\",r=0;r<e.length;r+=1)t+=e[r],r+1<e.length&&(t+=\",\");return t}(u)+\"){ return bi…"
+            },
+            {
+              "path": "h1-searchEngine.js",
+              "line": 19,
+              "column": 468661,
+              "offset": 692220,
+              "length": 21,
+              "excerpt": "…ments,'');};\\n\"+o+\"return __p;\\n\";try{a=new Function(s,\"_\",o)}catch(e){throw e.source=o,e}var u=function(e){return a.call(this,e,ht)};return u.source=\"function(\"+s+\"){\\n\"+o+\"}\",u}f…"
+            },
+            {
+              "path": "h1-searchEngine.js",
+              "line": 80,
+              "column": 42614,
+              "offset": 964817,
+              "length": 175,
+              "excerpt": "…ength),u=[],c=0;c<s;c++)u[c]=\"$\"+c;if(o=Function(\"binder\",\"return function (\"+function(e,t){for(var r=\"\",n=0;n<e.length;n+=1)r+=e[n],n+1<e.length&&(r+=t);return r}(u,\",\")+\"){ retur…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "key-listener",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Listens for key presses",
+          "detail": "Most often used for keyboard shortcuts. It matters more in a script that runs on every page.",
+          "api": null,
+          "attack": null,
+          "count": 19,
+          "evidence": [
+            {
+              "path": "h0.js",
+              "line": 26,
+              "column": 559476,
+              "offset": 1370581,
+              "length": 45,
+              "excerpt": "…document.addEventListener(\"click\",t,!1),Vr.document.addEventListener(\"keypress\",t,!1),[\"EventTarget\",\"Node\"].forEach(t=>{const r=Vr[t]&&Vr[t].prototype;r&&r.hasOwnProperty&&r.hasOw…"
+            },
+            {
+              "path": "h0.js",
+              "line": 26,
+              "column": 691963,
+              "offset": 1503068,
+              "length": 56,
+              "excerpt": "…stener(\"focus\",this._handleWindowFocus),Ho.addEventListener(\"keydown\",this._handleKeyboardEvent),this.clickDetector&&this.clickDetector.addListeners(),this._hasInitializedCoreListe…"
+            },
+            {
+              "path": "h1-gpTips.js",
+              "line": 70,
+              "column": 299682,
+              "offset": 555906,
+              "length": 41,
+              "excerpt": "…function(e){(0,l.onEscape)(e,k)};return document.addEventListener(\"keydown\",e,!1),function(){document.removeEventListener(\"keydown\",e,!1)}},[k]);var j=(0,r.useMemo)(function(){retu…"
+            },
+            {
+              "path": "h1-gpTips.js",
+              "line": 70,
+              "column": 367174,
+              "offset": 623398,
+              "length": 39,
+              "excerpt": "…ocument.addEventListener(\"mousedown\",J),document.addEventListener(\"keydown\",ee)):(document.removeEventListener(\"mousedown\",J),document.removeEventListener(\"keydown\",ee)),function()…"
+            },
+            {
+              "path": "h1-gpTips.js",
+              "line": 70,
+              "column": 384778,
+              "offset": 641002,
+              "length": 38,
+              "excerpt": "…n,i]),(0,r.useEffect)(function(){return document.addEventListener(\"keydown\",u),function(){document.removeEventListener(\"keydown\",u)}},[u])}}),ct=n.cw((e,t)=>{Object.defineProperty(…"
+            },
+            {
+              "path": "h1-main.js",
+              "line": 2,
+              "column": 82583,
+              "offset": 82647,
+              "length": 31,
+              "excerpt": "…se{if(r!==e)return;l.current()}};return e.addEventListener(\"keydown\",t),function(){return e.removeEventListener(\"keydown\",t)}}},[f]),(0,s().useEffect)(function(){if(o){var e=f.curr…"
+            },
+            {
+              "path": "h1-main.js",
+              "line": 2,
+              "column": 364685,
+              "offset": 364749,
+              "length": 45,
+              "excerpt": "…document.addEventListener(\"click\",t,!1),fl.document.addEventListener(\"keypress\",t,!1),[\"EventTarget\",\"Node\"].forEach(t=>{const n=fl[t]&&fl[t].prototype;n&&n.hasOwnProperty&&n.hasOw…"
+            },
+            {
+              "path": "h1-main.js",
+              "line": 2,
+              "column": 496562,
+              "offset": 496626,
+              "length": 56,
+              "excerpt": "…stener(\"focus\",this._handleWindowFocus),sd.addEventListener(\"keydown\",this._handleKeyboardEvent),this.clickDetector&&this.clickDetector.addListeners(),this._hasInitializedCoreListe…"
+            },
+            {
+              "path": "h1-popover.js",
+              "line": 2,
+              "column": 58422,
+              "offset": 58489,
+              "length": 31,
+              "excerpt": "…se{if(n!==e)return;l.current()}};return e.addEventListener(\"keydown\",t),function(){return e.removeEventListener(\"keydown\",t)}}},[f]),(0,c().useEffect)(function(){if(o){var e=f.curr…"
+            },
+            {
+              "path": "h1-searchEngine.js",
+              "line": 127,
+              "column": 650150,
+              "offset": 2020671,
+              "length": 41,
+              "excerpt": "…function(e){(0,u.onEscape)(e,w)};return document.addEventListener(\"keydown\",e,!1),function(){document.removeEventListener(\"keydown\",e,!1)}},[w]);var P=(0,n.useMemo)(function(){retu…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "request-headers",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Reads or changes request headers",
+          "detail": "Headers can carry sign-in tokens.",
+          "api": null,
+          "attack": null,
+          "count": 3,
+          "evidence": [
+            {
+              "path": "h0.js",
+              "line": 124,
+              "column": 1046760,
+              "offset": 3144106,
+              "length": 121,
+              "excerpt": "…\"),t&&t.blocking&&r.unshift(\"blocking\"),chrome.webRequest.onBeforeSendHeaders.addListener(e,{urls:t&&t.urls||[\"<all_urls>\"],types:t&&t.types,tabId:t&&t.tabId},r)},removeBeforeSendH…"
+            },
+            {
+              "path": "h0.js",
+              "line": 124,
+              "column": 1047021,
+              "offset": 3144367,
+              "length": 132,
+              "excerpt": "…)},addSendHeadersListener:function(e,t){chrome.webRequest.onSendHeaders.addListener(e,{urls:t&&t.urls||[\"<all_urls>\"],types:t&&t.types,tabId:t&&t.tabId},[\"requestHeaders\"])},remove…"
+            },
+            {
+              "path": "h0.js",
+              "line": 124,
+              "column": 1047402,
+              "offset": 3144748,
+              "length": 119,
+              "excerpt": "…\"),t&&t.blocking&&r.unshift(\"blocking\"),chrome.webRequest.onHeadersReceived.addListener(e,{urls:t&&t.urls||[\"<all_urls>\"],types:t&&t.types,tabId:t&&t.tabId},r)},removeHeadersReceiv…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "message-no-origin",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Accepts window messages without an obvious origin check",
+          "detail": "Any page or frame can post a message. The handler doesn't appear to check who sent it.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "h1-gpTips.js",
+              "line": 104,
+              "column": 255996,
+              "offset": 1187996,
+              "length": 189,
+              "excerpt": "…e injection\"):(window.__gpTipsBooted=!0,window.addEventListener(\"message\",function(e){var t,n;(null===(t=e.data)||void 0===t?void 0:t.type)===li.INSIGHTS_STATE_CHANGED&&ad(null===(…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "network-insecure",
+          "axis": "code",
+          "category": "network",
+          "severity": "low",
+          "points": 2,
+          "title": "Has unencrypted web addresses",
+          "detail": "Anything loaded over http:// can be read or changed in transit. Some may be plain links. Found: www.ibm.com, goo.gl, github.com, atelierbram.github.io, chriskempson.com, clrs.cc and 9 more.",
+          "api": null,
+          "attack": null,
+          "count": 15,
+          "evidence": [
+            {
+              "path": "h0.js",
+              "line": 9,
+              "column": 359159,
+              "offset": 562201,
+              "length": 60,
+              "excerpt": "http://www.ibm.com/data/dtd/v11/ibmxhtml1-transitional.dtd"
+            },
+            {
+              "path": "h0.js",
+              "line": 61,
+              "column": 1995,
+              "offset": 1644030,
+              "length": 64,
+              "excerpt": "http://goo.gl/MqrFmX"
+            },
+            {
+              "path": "h1-vendors-main-popover.js",
+              "line": 153,
+              "column": 38227,
+              "offset": 2556068,
+              "length": 42,
+              "excerpt": "http://github.com/idleberg"
+            },
+            {
+              "path": "h1-vendors-main-popover.js",
+              "line": 153,
+              "column": 39486,
+              "offset": 2557327,
+              "length": 86,
+              "excerpt": "http://atelierbram.github.io/syntax-highlighting/atelier-schemes/dune"
+            },
+            {
+              "path": "h1-vendors-main-popover.js",
+              "line": 153,
+              "column": 42641,
+              "offset": 2560482,
+              "length": 41,
+              "excerpt": "http://chriskempson.com/"
+            },
+            {
+              "path": "h1-vendors-main-popover.js",
+              "line": 153,
+              "column": 43859,
+              "offset": 2561700,
+              "length": 24,
+              "excerpt": "http://clrs.cc/"
+            },
+            {
+              "path": "h1-vendors-main-popover.js",
+              "line": 153,
+              "column": 45922,
+              "offset": 2563763,
+              "length": 38,
+              "excerpt": "http://sethawright.com/"
+            },
+            {
+              "path": "h1-vendors-main-popover.js",
+              "line": 153,
+              "column": 49220,
+              "offset": 2567061,
+              "length": 41,
+              "excerpt": "http://www.monokai.nl/"
+            },
+            {
+              "path": "h1-vendors-main-popover.js",
+              "line": 153,
+              "column": 50853,
+              "offset": 2568694,
+              "length": 36,
+              "excerpt": "http://railscasts.com/"
+            },
+            {
+              "path": "h1-vendors-main-popover.js",
+              "line": 153,
+              "column": 51269,
+              "offset": 2569110,
+              "length": 36,
+              "excerpt": "http://tybenz.com/"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "network-analytics",
+          "axis": "code",
+          "category": "network",
+          "severity": "low",
+          "points": 2,
+          "title": "Includes analytics or error reporting",
+          "detail": "Usage data is likely sent to a third party. Found: sentry.io and o197999.ingest.sentry.io.",
+          "api": null,
+          "attack": null,
+          "count": 2,
+          "evidence": [
+            {
+              "path": "h0.js",
+              "line": 26,
+              "column": 731363,
+              "offset": 1542468,
+              "length": 28,
+              "excerpt": "https://sentry.io/welcome/"
+            },
+            {
+              "path": "h0.js",
+              "line": 124,
+              "column": 1066694,
+              "offset": 3164040,
+              "length": 75,
+              "excerpt": "https://o197999.ingest.sentry.io/6008007"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "native-message",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "info",
+          "points": 0,
+          "title": "Talks to a program on the computer",
+          "detail": "Find out which program this is and review it as well. Fossick can only see the extension's side. This extension doesn't ask for the permission this needs, so the code can't work here. It is probably part of a shared library.",
+          "api": null,
+          "attack": null,
+          "count": 2,
+          "evidence": [
+            {
+              "path": "h0.js",
+              "line": 124,
+              "column": 990013,
+              "offset": 3087359,
+              "length": 58,
+              "excerpt": "…nst{auth_token:t,refresh_token:r}=await chrome.runtime.sendNativeMessage({name:\"get_auth_tokens\"})||{};return a={accessToken:t,refreshToken:r},a}async function d(){const e=await fe…"
+            },
+            {
+              "path": "h0.js",
+              "line": 124,
+              "column": 990748,
+              "offset": 3088094,
+              "length": 87,
+              "excerpt": "…return a={accessToken:e,refreshToken:t},chrome.runtime.sendNativeMessage({name:\"set_auth_tokens\",auth_token:e,refresh_token:t})}}({serviceName:\"honey-extension\",serviceVersion:\"19.…"
+            }
+          ],
+          "links": []
+        }
+      ],
+      "permissions": [
+        {
+          "name": "cookies",
+          "severity": "medium",
+          "summary": "Read and change cookies, including sign-in sessions, for the sites it can reach.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "scripting",
+          "severity": "medium",
+          "summary": "Run code inside pages on the sites it can reach.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "webRequest",
+          "severity": "medium",
+          "summary": "Watch network requests for the sites it can reach.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "offscreen",
+          "severity": "low",
+          "summary": "Run hidden pages in the background.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "alarms",
+          "severity": "info",
+          "summary": "Run code on a timer.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "storage",
+          "severity": "info",
+          "summary": "Save its own settings.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        },
+        {
+          "name": "unlimitedStorage",
+          "severity": "info",
+          "summary": "Save more of its own data than the usual limit.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        }
+      ],
+      "hosts": [
+        {
+          "pattern": "http://*/*",
+          "scope": "all",
+          "host": "every site",
+          "sensitive": null,
+          "from": "host permission"
+        },
+        {
+          "pattern": "https://*/*",
+          "scope": "all",
+          "host": "every site",
+          "sensitive": null,
+          "from": "host permission"
+        },
+        {
+          "pattern": "http://*/*",
+          "scope": "all",
+          "host": "every site",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "https://*/*",
+          "scope": "all",
+          "host": "every site",
+          "sensitive": null,
+          "from": "content script"
+        }
+      ],
+      "contentScripts": [
+        {
+          "matches": [
+            "http://*/*",
+            "https://*/*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "h1-check.js"
+          ],
+          "css": [],
+          "runAt": "document_end",
+          "allFrames": false,
+          "world": "ISOLATED",
+          "scope": "all"
+        }
+      ],
+      "csp": [
+        {
+          "scope": "extension pages",
+          "declared": true,
+          "raw": "script-src 'self'; object-src 'self';",
+          "directives": [
+            {
+              "name": "script-src",
+              "values": [
+                "'self'"
+              ]
+            },
+            {
+              "name": "object-src",
+              "values": [
+                "'self'"
+              ]
+            }
+          ]
+        }
+      ],
+      "endpoints": [
+        {
+          "host": "cdn-checkout.joinhoney.com",
+          "called": true,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://cdn-checkout.joinhoney.com/honey-checkout/stores.json"
+          ],
+          "files": [
+            "h0.js"
+          ]
+        },
+        {
+          "host": "cdn.honey.io",
+          "called": true,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://cdn.honey.io/",
+            "https://cdn.honey.io/ext/",
+            "https://cdn.honey.io/images/findsavings/coiny-dash-config.json",
+            "https://cdn.honey.io/images/tips/honey-24.svg",
+            "https://cdn.honey.io/images/tips/OffersGoldIcon.png"
+          ],
+          "files": [
+            "h0.js",
+            "h1-check.js",
+            "h1-gpTips.js"
+          ]
+        },
+        {
+          "host": "d.joinhoney.com",
+          "called": true,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://d.joinhoney.com/",
+            "https://d.joinhoney.com/features/owner/",
+            "https://d.joinhoney.com/v3?operationName=",
+            "https://d.joinhoney.com/v3",
+            "https://d.joinhoney.com/?honeypopover=true"
+          ],
+          "files": [
+            "h0.js",
+            "h1-vendors-main-popover.js"
+          ]
+        },
+        {
+          "host": "history.paypal.com",
+          "called": true,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://history.paypal.com/targeting/set-plugin?src=honey"
+          ],
+          "files": [
+            "h0.js"
+          ]
+        },
+        {
+          "host": "addons.mozilla.org",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://addons.mozilla.org/en-US/firefox/addon/honey/"
+          ],
+          "files": [
+            "h1-vendors-main-popover.js"
+          ]
+        },
+        {
+          "host": "amazon.com",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "insecure"
+          ],
+          "urls": [
+            "http://amazon.com/"
+          ],
+          "files": [
+            "h1-vendors-main-popover.js"
+          ]
+        },
+        {
+          "host": "apps.apple.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://apps.apple.com/us/app/honey-smart-shopping-assistant/id1358499588",
+            "https://apps.apple.com/us/app/paypal-honey-for-safari/id1472777122?mt=12&action=write-review"
+          ],
+          "files": [
+            "h1-gpTips.js",
+            "h1-searchEngine.js",
+            "h1-vendors-main-popover.js"
+          ]
+        },
+        {
+          "host": "atelierbram.github.io",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "insecure"
+          ],
+          "urls": [
+            "http://atelierbram.github.io/syntax-highlighting/atelier-schemes/dune",
+            "http://atelierbram.github.io/syntax-highlighting/atelier-schemes/forest",
+            "http://atelierbram.github.io/syntax-highlighting/atelier-schemes/heath",
+            "http://atelierbram.github.io/syntax-highlighting/atelier-schemes/lakeside/",
+            "http://atelierbram.github.io/syntax-highlighting/atelier-schemes/seaside/"
+          ],
+          "files": [
+            "h1-vendors-main-popover.js"
+          ]
+        },
+        {
+          "host": "bit.ly",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://bit.ly/3cXEKWf"
+          ],
+          "files": [
+            "h1-vendors-main-popover.js"
+          ]
+        },
+        {
+          "host": "cdn.joinhoney.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://cdn.joinhoney.com/dummy-store/api/.json",
+            "https://cdn.joinhoney.com/dummy-store/api/",
+            "https://cdn.joinhoney.com/",
+            "https://cdn.joinhoney.com/images/paypal-logo.svg",
+            "https://cdn.joinhoney.com/images/HamburgerMenuHoneyGold.png"
+          ],
+          "files": [
+            "h0.js",
+            "h1-check.js",
+            "h1-gpTips.js"
+          ]
+        },
+        {
+          "host": "checkout.prettylittlething.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://checkout.prettylittlething.com/checkout-api/coupon/set",
+            "https://checkout.prettylittlething.com/checkout-api/coupon"
+          ],
+          "files": [
+            "h0.js",
+            "h1-check.js",
+            "h1-searchEngine.js"
+          ]
+        },
+        {
+          "host": "checkout.prettylittlething.fr",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://checkout.prettylittlething.fr/checkout-api/coupon/set",
+            "https://checkout.prettylittlething.fr/checkout-api/coupon"
+          ],
+          "files": [
+            "h0.js",
+            "h1-check.js",
+            "h1-searchEngine.js"
+          ]
+        },
+        {
+          "host": "chriskempson.com",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "insecure"
+          ],
+          "urls": [
+            "http://chriskempson.com/"
+          ],
+          "files": [
+            "h1-vendors-main-popover.js"
+          ]
+        },
+        {
+          "host": "chrome.google.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://chrome.google.com/webstore/detail/honey/bmnlcjabgnpnenekpadlanbbkooimhnj/reviews"
+          ],
+          "files": [
+            "h1-vendors-main-popover.js"
+          ]
+        },
+        {
+          "host": "chromewebstore.google.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://chromewebstore.google.com/detail/honey-automatic-coupons-r/bmnlcjabgnpnenekpadlanbbkooimhnj/reviews"
+          ],
+          "files": [
+            "h1-vendors-main-popover.js"
+          ]
+        },
+        {
+          "host": "clrs.cc",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "insecure"
+          ],
+          "urls": [
+            "http://clrs.cc/"
+          ],
+          "files": [
+            "h1-vendors-main-popover.js"
+          ]
+        },
+        {
+          "host": "cscorley.github.io",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "insecure"
+          ],
+          "urls": [
+            "http://cscorley.github.io/"
+          ],
+          "files": [
+            "h1-vendors-main-popover.js"
+          ]
+        },
+        {
+          "host": "dash.joinhoney.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://dash.joinhoney.com/product-catalog/product?productId={PRODUCT_ID"
+          ],
+          "files": [
+            "h1-main.js",
+            "h1-popover.js"
+          ]
+        },
+        {
+          "host": "eniva.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://eniva.com/api/storefront/checkouts/"
+          ],
+          "files": [
+            "h0.js",
+            "h1-check.js",
+            "h1-searchEngine.js"
+          ]
+        },
+        {
+          "host": "ethanschoonover.com",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "insecure"
+          ],
+          "urls": [
+            "http://ethanschoonover.com/solarized"
+          ],
+          "files": [
+            "h1-vendors-main-popover.js"
+          ]
+        },
+        {
+          "host": "evilmartians.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://evilmartians.com/chronicles/postcss-8-plugin-migration"
+          ],
+          "files": [
+            "h0.js",
+            "h1-check.js",
+            "h1-searchEngine.js"
+          ]
+        },
+        {
+          "host": "extension.joinhoney.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://extension.joinhoney.com/"
+          ],
+          "files": [
+            "h0.js"
+          ]
+        },
+        {
+          "host": "github.com",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "insecure"
+          ],
+          "urls": [
+            "https://github.com/uuidjs/uuid",
+            "https://github.com/apostrophecms/sanitize-html/issues/547",
+            "https://github.com/react-grid-layout/react-draggable",
+            "http://github.com/idleberg",
+            "https://github.com/janniks"
+          ],
+          "files": [
+            "checkoutPaypal/honeySPBResponders.js",
+            "checkoutPaypal/merchantSPBResponders.js",
+            "h0.js"
+          ]
+        },
+        {
+          "host": "goo.gl",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "insecure"
+          ],
+          "urls": [
+            "http://goo.gl/MqrFmX",
+            "http://goo.gl/rRqMUw"
+          ],
+          "files": [
+            "h0.js",
+            "h1-check.js",
+            "h1-gpTips.js"
+          ]
+        },
+        {
+          "host": "hart-dev.com",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "insecure"
+          ],
+          "urls": [
+            "http://hart-dev.com/"
+          ],
+          "files": [
+            "h1-vendors-main-popover.js"
+          ]
+        },
+        {
+          "host": "help.joinhoney.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://help.joinhoney.com/article/302-what-does-honey-joining-paypal-mean-for-members",
+            "https://help.joinhoney.com/",
+            "https://help.joinhoney.com/article/30-how-does-honey-make-money",
+            "https://help.joinhoney.com/article/303-how-do-i-whitelist-honey-on-my-ad-blocker-so-i-can-still-earn-honey-gold",
+            "https://help.joinhoney.com/article/34-what-are-honey-gold-and-honey-gold-bonuses"
+          ],
+          "files": [
+            "h1-gpTips.js",
+            "h1-searchEngine.js",
+            "h1-vendors-main-popover.js"
+          ]
+        },
+        {
+          "host": "honeyscience.github.io",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://honeyscience.github.io/allowlist/",
+            "https://honeyscience.github.io/allowlist/honey-smart-shopping.txt&title=Honey-Smart-Shopping"
+          ],
+          "files": [
+            "h0.js",
+            "h1-check.js",
+            "h1-main.js"
+          ]
+        },
+        {
+          "host": "images-na.ssl-images-amazon.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://images-na.ssl-images-amazon.com/images/I/"
+          ],
+          "files": [
+            "h0.js",
+            "h1-check.js",
+            "h1-searchEngine.js"
+          ]
+        },
+        {
+          "host": "joinhoney.onelink.me",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://joinhoney.onelink.me/IFTq"
+          ],
+          "files": [
+            "h1-gpTips.js",
+            "h1-searchEngine.js",
+            "h1-vendors-main-popover.js"
+          ]
+        },
+        {
+          "host": "microsoftedge.microsoft.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://microsoftedge.microsoft.com/addons/detail/paypal-honey-automatic-c/amnbcmdbanbkjhnfoeceemmmdiepnbpp/reviews"
+          ],
+          "files": [
+            "h1-vendors-main-popover.js"
+          ]
+        },
+        {
+          "host": "o.honey.io",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://o.honey.io/store/",
+            "https://o.honey.io/"
+          ],
+          "files": [
+            "h0.js",
+            "h1-vendors-main-popover.js"
+          ]
+        },
+        {
+          "host": "o.joinhoney.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://o.joinhoney.com/*"
+          ],
+          "files": [
+            "h0.js"
+          ]
+        },
+        {
+          "host": "o197999.ingest.sentry.io",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "analytics"
+          ],
+          "urls": [
+            "https://o197999.ingest.sentry.io/6008007"
+          ],
+          "files": [
+            "h0.js",
+            "h1-main.js"
+          ]
+        },
+        {
+          "host": "order-api.jcpenney.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://order-api.jcpenney.com/order-api/v1/accounts//draft-order/adjustment/discounts",
+            "https://order-api.jcpenney.com/order-api/v1/accounts/",
+            "https://order-api.jcpenney.com/order-api/v1/accounts//draft-order/adjustment/discounts/"
+          ],
+          "files": [
+            "h0.js",
+            "h1-check.js",
+            "h1-searchEngine.js"
+          ]
+        },
+        {
+          "host": "out.joinhoney.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://out.joinhoney.com/*"
+          ],
+          "files": [
+            "h0.js"
+          ]
+        },
+        {
+          "host": "partners.alamo.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://partners.alamo.com/"
+          ],
+          "files": [
+            "h1-vendors-main-popover.js"
+          ]
+        },
+        {
+          "host": "partners.enterprise.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://partners.enterprise.com/"
+          ],
+          "files": [
+            "h1-vendors-main-popover.js"
+          ]
+        },
+        {
+          "host": "partners.nationalcar.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://partners.nationalcar.com/"
+          ],
+          "files": [
+            "h1-vendors-main-popover.js"
+          ]
+        },
+        {
+          "host": "play.google.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://play.google.com/store/apps/details?id=com.joinhoney.honeyandroid&hl=en_US"
+          ],
+          "files": [
+            "h1-gpTips.js",
+            "h1-searchEngine.js",
+            "h1-vendors-main-popover.js"
+          ]
+        },
+        {
+          "host": "prd-east.webapi.enterprise.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://prd-east.webapi.enterprise.com/enterprise-ewt/enterprise/reservations/initiate?locale=en_US&1570661901432"
+          ],
+          "files": [
+            "h1-vendors-main-popover.js"
+          ]
+        },
+        {
+          "host": "prd-east.webapi.nationalcar.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://prd-east.webapi.nationalcar.com/gma-national/reservations/initiate"
+          ],
+          "files": [
+            "h1-vendors-main-popover.js"
+          ]
+        },
+        {
+          "host": "prd-west.webapi.enterprise.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://prd-west.webapi.enterprise.com/enterprise-ewt/enterprise/reservations/initiate?locale=en_US&1570640317513"
+          ],
+          "files": [
+            "h1-vendors-main-popover.js"
+          ]
+        },
+        {
+          "host": "prd-west.webapi.nationalcar.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://prd-west.webapi.nationalcar.com/gma-national/reservations/initiate"
+          ],
+          "files": [
+            "h1-vendors-main-popover.js"
+          ]
+        },
+        {
+          "host": "railscasts.com",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "insecure"
+          ],
+          "urls": [
+            "http://railscasts.com/"
+          ],
+          "files": [
+            "h1-vendors-main-popover.js"
+          ]
+        },
+        {
+          "host": "redsky.target.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://redsky.target.com/redsky_aggregations/v1/web/pdp_circle_offers_v1"
+          ],
+          "files": [
+            "h0.js",
+            "h1-check.js",
+            "h1-searchEngine.js"
+          ]
+        },
+        {
+          "host": "regex101.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://regex101.com/r/HmaF1K/1",
+            "https://regex101.com/r/wpUsnJ/1",
+            "https://regex101.com/r/uwtRoG/1",
+            "https://regex101.com/r/kIkF5Q/1",
+            "https://regex101.com/r/FKTl2M/1"
+          ],
+          "files": [
+            "h0.js",
+            "h1-check.js",
+            "h1-searchEngine.js"
+          ]
+        },
+        {
+          "host": "regexr.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://regexr.com/687nr"
+          ],
+          "files": [
+            "h0.js",
+            "h1-check.js",
+            "h1-searchEngine.js"
+          ]
+        },
+        {
+          "host": "s.joinhoney.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://s.joinhoney.com/evs",
+            "https://s.joinhoney.com/",
+            "https://s.joinhoney.com/ev/"
+          ],
+          "files": [
+            "h0.js"
+          ]
+        },
+        {
+          "host": "secure-athleta.gap.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://secure-athleta.gap.com/shopping-bag-xapi/apply-bag-promo/"
+          ],
+          "files": [
+            "h0.js",
+            "h1-check.js",
+            "h1-searchEngine.js"
+          ]
+        },
+        {
+          "host": "secure-bananarepublic.gap.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://secure-bananarepublic.gap.com/shopping-bag-xapi/apply-bag-promo/"
+          ],
+          "files": [
+            "h0.js",
+            "h1-check.js",
+            "h1-searchEngine.js"
+          ]
+        },
+        {
+          "host": "secure-oldnavy.gap.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://secure-oldnavy.gap.com/shopping-bag-xapi/apply-bag-promo/"
+          ],
+          "files": [
+            "h0.js",
+            "h1-check.js",
+            "h1-searchEngine.js"
+          ]
+        },
+        {
+          "host": "secure-www.gap.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://secure-www.gap.com/shopping-bag-xapi/apply-bag-promo/"
+          ],
+          "files": [
+            "h0.js",
+            "h1-check.js",
+            "h1-searchEngine.js"
+          ]
+        },
+        {
+          "host": "sentry.io",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "analytics"
+          ],
+          "urls": [
+            "https://sentry.io/welcome/"
+          ],
+          "files": [
+            "h0.js",
+            "h1-main.js"
+          ]
+        },
+        {
+          "host": "sethawright.com",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "insecure"
+          ],
+          "urls": [
+            "http://sethawright.com/"
+          ],
+          "files": [
+            "h1-vendors-main-popover.js"
+          ]
+        },
+        {
+          "host": "shop.coles.com.au",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://shop.coles.com.au/",
+            "https://shop.coles.com.au/online/COLRSOrderSummaryDisplay?storeId=&catalogId=&langId=-1&skipSlic=undefined&requesttype=ajax",
+            "https://shop.coles.com.au/online/COLRSOrderSummaryDisplay?storeId=&catalogId=",
+            "https://shop.coles.com.au/online/COLRSOrderSummaryDisplay?storeId=",
+            "https://shop.coles.com.au/wcs/resources/store//cart/@self/assigned_promotion_code?updateCookies=true"
+          ],
+          "files": [
+            "h0.js",
+            "h1-check.js",
+            "h1-searchEngine.js"
+          ]
+        },
+        {
+          "host": "storage.cloud.google.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://storage.cloud.google.com/honey-cdn/images/tips/caret_down_movable.svg"
+          ],
+          "files": [
+            "h1-honeyscience-main-popover.js"
+          ]
+        },
+        {
+          "host": "storage.googleapis.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://storage.googleapis.com/honey-quest/assets/landing/check.svg"
+          ],
+          "files": [
+            "h1-vendors-main-popover.js"
+          ]
+        },
+        {
+          "host": "tjmaxx.tjx.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://tjmaxx.tjx.com/store/checkout/cart.jsp?_DARGS=/store/checkout/views/cart.jsp.promo"
+          ],
+          "files": [
+            "h0.js",
+            "h1-check.js",
+            "h1-searchEngine.js"
+          ]
+        },
+        {
+          "host": "twitter.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://twitter.com/intent/tweet"
+          ],
+          "files": [
+            "h1-vendors-main-popover.js"
+          ]
+        },
+        {
+          "host": "tybenz.com",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "insecure"
+          ],
+          "urls": [
+            "http://tybenz.com/"
+          ],
+          "files": [
+            "h1-vendors-main-popover.js"
+          ]
+        },
+        {
+          "host": "v.joinhoney.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://v.joinhoney.com/"
+          ],
+          "files": [
+            "h0.js",
+            "h1-check.js",
+            "h1-searchEngine.js"
+          ]
+        },
+        {
+          "host": "www.4wheelparts.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.4wheelparts.com/cart/shoppingCart.jsp?_DARGS=/cart/includes/shoppingCartEnd.jsp"
+          ],
+          "files": [
+            "h0.js",
+            "h1-check.js",
+            "h1-searchEngine.js"
+          ]
+        },
+        {
+          "host": "www.adidas.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.adidas.com/us/fakeProdUrl/"
+          ],
+          "files": [
+            "h0.js",
+            "h1-check.js",
+            "h1-searchEngine.js"
+          ]
+        },
+        {
+          "host": "www.ae.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.ae.com/ugp-api/bag/v1/coupon"
+          ],
+          "files": [
+            "h0.js",
+            "h1-check.js",
+            "h1-searchEngine.js"
+          ]
+        },
+        {
+          "host": "www.aeropostale.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.aeropostale.com/on/demandware.store/Sites-aeropostale-Site/en_US/Cart-AddCouponJson",
+            "https://www.aeropostale.com/on/demandware.store/Sites-aeropostale-Site/en_US/COBilling-UpdateSummary"
+          ],
+          "files": [
+            "h0.js",
+            "h1-check.js",
+            "h1-searchEngine.js"
+          ]
+        },
+        {
+          "host": "www.alamo.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.alamo.com/",
+            "https://www.alamo.com/en_US/car-rental/home.html",
+            "https://www.alamo.com/content/data/apis/live/reservation/start/submit.sfx.json/channelName%3Dalamo/locale%3Den_US.json"
+          ],
+          "files": [
+            "h1-vendors-main-popover.js"
+          ]
+        },
+        {
+          "host": "www.amazon.ca",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.amazon.ca/dp/"
+          ],
+          "files": [
+            "h0.js",
+            "h1-check.js",
+            "h1-searchEngine.js"
+          ]
+        },
+        {
+          "host": "www.amazon.co.uk",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.amazon.co.uk/dp/"
+          ],
+          "files": [
+            "h0.js",
+            "h1-check.js",
+            "h1-searchEngine.js"
+          ]
+        },
+        {
+          "host": "www.amazon.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.amazon.com/gp/buy/spc/handlers/add-giftcard-promotion.html/ref=ox_pay_page_gc_add",
+            "https://www.amazon.com/cart/ref=ox_sc_inf_saved-for-later",
+            "https://www.amazon.com/dp/",
+            "https://www.amazon.com/gp/css/account/address/view.html?ref_=cpe_oc_add_pref&viewID=newAddress&OneClickSettingsQuery=1&fromCPE=1"
+          ],
+          "files": [
+            "h0.js",
+            "h1-check.js",
+            "h1-searchEngine.js"
+          ]
+        },
+        {
+          "host": "www.amazon.com.au",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.amazon.com.au/dp/"
+          ],
+          "files": [
+            "h0.js",
+            "h1-check.js",
+            "h1-searchEngine.js"
+          ]
+        },
+        {
+          "host": "www.apple.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.apple.com/"
+          ],
+          "files": [
+            "h0.js",
+            "h1-check.js",
+            "h1-searchEngine.js"
+          ]
+        },
+        {
+          "host": "www.avis.ca",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.avis.ca/webapi/reservation/vehicles"
+          ],
+          "files": [
+            "h1-vendors-main-popover.js"
+          ]
+        },
+        {
+          "host": "www.avis.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.avis.com/",
+            "https://www.avis.com/webapi/reservation/vehicles"
+          ],
+          "files": [
+            "h0.js",
+            "h1-vendors-main-popover.js"
+          ]
+        },
+        {
+          "host": "www.bathandbodyworks.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.bathandbodyworks.com/"
+          ],
+          "files": [
+            "h0.js",
+            "h1-check.js",
+            "h1-searchEngine.js"
+          ]
+        },
+        {
+          "host": "www.belk.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.belk.com/on/demandware.store/Sites-Belk-Site/default/Coupon-Validate"
+          ],
+          "files": [
+            "h0.js",
+            "h1-check.js",
+            "h1-searchEngine.js"
+          ]
+        },
+        {
+          "host": "www.budget.ca",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.budget.ca/webapi/reservation/vehicles"
+          ],
+          "files": [
+            "h1-vendors-main-popover.js"
+          ]
+        },
+        {
+          "host": "www.budget.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.budget.com/",
+            "https://www.budget.com/webapi/reservation/vehicles"
+          ],
+          "files": [
+            "h0.js",
+            "h1-vendors-main-popover.js"
+          ]
+        },
+        {
+          "host": "www.buyagift.co.uk",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.buyagift.co.uk/Basket/ApplyDiscount?code="
+          ],
+          "files": [
+            "h0.js",
+            "h1-check.js",
+            "h1-searchEngine.js"
+          ]
+        },
+        {
+          "host": "www.carid.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.carid.com/cart.php",
+            "https://www.carid.com/cart.php?mode=unset_coupons"
+          ],
+          "files": [
+            "h0.js",
+            "h1-check.js",
+            "h1-searchEngine.js"
+          ]
+        },
+        {
+          "host": "www.catherines.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.catherines.com/on/demandware.store/Sites-oss-Site/default/Cart-SubmitForm"
+          ],
+          "files": [
+            "h0.js",
+            "h1-check.js",
+            "h1-searchEngine.js"
+          ]
+        },
+        {
+          "host": "www.cvs.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.cvs.com/RETAGPV3/RxExpress/V2/applyCoupon"
+          ],
+          "files": [
+            "h0.js",
+            "h1-check.js",
+            "h1-searchEngine.js"
+          ]
+        },
+        {
+          "host": "www.dollar.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.dollar.com/"
+          ],
+          "files": [
+            "h1-vendors-main-popover.js"
+          ]
+        },
+        {
+          "host": "www.dsw.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.dsw.com/",
+            "https://www.dsw.com/api/v1/coupons/claim?locale=en_US&pushSite=DSW",
+            "https://www.dsw.com/api/v1/cart/details?locale=en_US&pushSite=DSW"
+          ],
+          "files": [
+            "h0.js",
+            "h1-check.js",
+            "h1-searchEngine.js"
+          ]
+        },
+        {
+          "host": "www.enterprise.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.enterprise.com/",
+            "https://www.enterprise.com/en/home.html",
+            "https://www.enterprise.com/en/reserve.html"
+          ],
+          "files": [
+            "h1-vendors-main-popover.js"
+          ]
+        },
+        {
+          "host": "www.etsy.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.etsy.com/api/v3/ajax/bespoke/member/listings/"
+          ],
+          "files": [
+            "h0.js",
+            "h1-check.js",
+            "h1-searchEngine.js"
+          ]
+        },
+        {
+          "host": "www.expedia.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.expedia.com/Checkout",
+            "https://www.expedia.com/"
+          ],
+          "files": [
+            "h0.js",
+            "h1-check.js",
+            "h1-searchEngine.js"
+          ]
+        },
+        {
+          "host": "www.facebook.com",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "insecure"
+          ],
+          "urls": [
+            "https://www.facebook.com/honey",
+            "http://www.facebook.com/dialog/send?app_id=1551397998523315&link=$SHARELINK&redirect_uri=https://$SHARELINK",
+            "https://www.facebook.com/sharer/sharer.php?u=$SHARELINK"
+          ],
+          "files": [
+            "h1-gpTips.js",
+            "h1-searchEngine.js",
+            "h1-vendors-main-popover.js"
+          ]
+        },
+        {
+          "host": "www.fitflop.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.fitflop.com/us/en/cart/coupon"
+          ],
+          "files": [
+            "h0.js",
+            "h1-check.js",
+            "h1-searchEngine.js"
+          ]
+        },
+        {
+          "host": "www.forever21.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.forever21.com/",
+            "https://www.forever21.com/on/demandware.store/Sites-forever21-Site/en_US/Cart-AddCoupon",
+            "https://www.forever21.com/on/demandware.store/Sites-forever21-Site/en_US/Cart-RemoveCouponLineItem?code=&uuid=",
+            "https://www.forever21.com/on/demandware.store/Sites-forever21-Site/en_US/Cart-RemoveCouponLineItem?code="
+          ],
+          "files": [
+            "h0.js",
+            "h1-check.js",
+            "h1-searchEngine.js"
+          ]
+        },
+        {
+          "host": "www.foxrentacar.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.foxrentacar.com/",
+            "https://www.foxrentacar.com/content/fox-rent-a-car/en/reserve-a-car/jcr:content/centerParsys/bookingengine.vehicles.html"
+          ],
+          "files": [
+            "h1-vendors-main-popover.js"
+          ]
+        },
+        {
+          "host": "www.hammacher.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.hammacher.com/shoppingcart/applypromocode"
+          ],
+          "files": [
+            "h0.js",
+            "h1-check.js",
+            "h1-searchEngine.js"
+          ]
+        },
+        {
+          "host": "www.hertz.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.hertz.com/",
+            "https://www.hertz.com/rentacar/reservation/",
+            "https://www.hertz.com/rentacar"
+          ],
+          "files": [
+            "h1-vendors-main-popover.js"
+          ]
+        },
+        {
+          "host": "www.homedepot.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.homedepot.com/",
+            "https://www.homedepot.com/mcc-checkout/v2/checkout/getOrder",
+            "https://www.homedepot.com/mcc-checkout/v2/promo/add",
+            "https://www.homedepot.com/mcc-checkout/v2/promo/delete/"
+          ],
+          "files": [
+            "h0.js",
+            "h1-check.js",
+            "h1-searchEngine.js"
+          ]
+        },
+        {
+          "host": "www.ibm.com",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "insecure"
+          ],
+          "urls": [
+            "http://www.ibm.com/data/dtd/v11/ibmxhtml1-transitional.dtd"
+          ],
+          "files": [
+            "h0.js",
+            "h1-check.js",
+            "h1-searchEngine.js"
+          ]
+        },
+        {
+          "host": "www.instagram.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.instagram.com/honey"
+          ],
+          "files": [
+            "h1-gpTips.js",
+            "h1-searchEngine.js",
+            "h1-vendors-main-popover.js"
+          ]
+        },
+        {
+          "host": "www.jcrew.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.jcrew.com/checkout-api/graphql"
+          ],
+          "files": [
+            "h0.js",
+            "h1-check.js",
+            "h1-searchEngine.js"
+          ]
+        },
+        {
+          "host": "www.joinhoney.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.joinhoney.com/adblock/whitelist",
+            "https://www.joinhoney.com/",
+            "https://www.joinhoney.com/about",
+            "https://www.joinhoney.com/careers",
+            "https://www.joinhoney.com/news"
+          ],
+          "files": [
+            "h0.js",
+            "h1-gpTips.js",
+            "h1-main.js"
+          ]
+        },
+        {
+          "host": "www.kardiel.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.kardiel.com/api/storefront/checkouts/"
+          ],
+          "files": [
+            "h0.js",
+            "h1-check.js",
+            "h1-searchEngine.js"
+          ]
+        },
+        {
+          "host": "www.kohls.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.kohls.com/cnc/applyCoupons"
+          ],
+          "files": [
+            "h0.js",
+            "h1-check.js",
+            "h1-searchEngine.js"
+          ]
+        },
+        {
+          "host": "www.loft.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.loft.com/cws/cart/claimCoupon.jsp",
+            "https://www.loft.com/cws/cart/removeCoupon.jsp"
+          ],
+          "files": [
+            "h0.js",
+            "h1-check.js",
+            "h1-searchEngine.js"
+          ]
+        },
+        {
+          "host": "www.macys.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.macys.com/my-bag//promo?promoCode=",
+            "https://www.macys.com/my-bag/",
+            "https://www.macys.com/my-bag//promo"
+          ],
+          "files": [
+            "h0.js",
+            "h1-check.js",
+            "h1-searchEngine.js"
+          ]
+        },
+        {
+          "host": "www.monokai.nl",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "insecure"
+          ],
+          "urls": [
+            "http://www.monokai.nl/"
+          ],
+          "files": [
+            "h1-vendors-main-popover.js"
+          ]
+        },
+        {
+          "host": "www.nationalcar.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.nationalcar.com/",
+            "https://www.nationalcar.com/en/home.html",
+            "https://www.nationalcar.com/en/reserve",
+            "https://www.nationalcar.com/en/emerald-club.html"
+          ],
+          "files": [
+            "h1-vendors-main-popover.js"
+          ]
+        },
+        {
+          "host": "www.officedepot.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.officedepot.com/",
+            "https://www.officedepot.com/async/cart/getCartInfo.do",
+            "https://www.officedepot.com/async/cart/addCoupon.do",
+            "https://www.officedepot.com/async/cart/removeCoupon.do"
+          ],
+          "files": [
+            "h0.js",
+            "h1-check.js",
+            "h1-searchEngine.js"
+          ]
+        },
+        {
+          "host": "www.orbitz.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.orbitz.com/Checkout/applyCoupon",
+            "https://www.orbitz.com/Checkout/removeCoupon"
+          ],
+          "files": [
+            "h0.js",
+            "h1-check.js",
+            "h1-searchEngine.js"
+          ]
+        },
+        {
+          "host": "www.papajohns.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.papajohns.com/order/validate-promo?promo-code=",
+            "https://www.papajohns.com/order/apply-promo/?promo-code=",
+            "https://www.papajohns.com/order/apply-promo/",
+            "https://www.papajohns.com/order/view-cart"
+          ],
+          "files": [
+            "h0.js",
+            "h1-check.js",
+            "h1-searchEngine.js"
+          ]
+        },
+        {
+          "host": "www.paypal.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.paypal.com/smart/button?*",
+            "https://www.paypal.com/smart/buttons?*"
+          ],
+          "files": [
+            "h0.js"
+          ]
+        },
+        {
+          "host": "www.paypalobjects.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.paypalobjects.com/paypal-ui/web/fonts-and-normalize/1-1-0/fonts-and-normalize.min.css"
+          ],
+          "files": [
+            "h1-gpTips.js",
+            "h1-searchEngine.js",
+            "h1-vendors-main-popover.js"
+          ]
+        },
+        {
+          "host": "www.petsmart.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.petsmart.com/dw/shop/v18_8/products/"
+          ],
+          "files": [
+            "h0.js",
+            "h1-check.js",
+            "h1-searchEngine.js"
+          ]
+        },
+        {
+          "host": "www.pinterest.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.pinterest.com/honey"
+          ],
+          "files": [
+            "h1-gpTips.js",
+            "h1-searchEngine.js",
+            "h1-vendors-main-popover.js"
+          ]
+        },
+        {
+          "host": "www.prettylittlething.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.prettylittlething.com/pltmobile/coupon/couponPost/"
+          ],
+          "files": [
+            "h0.js",
+            "h1-check.js",
+            "h1-searchEngine.js"
+          ]
+        },
+        {
+          "host": "www.prettylittlething.fr",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.prettylittlething.fr/pltmobile/coupon/couponPost/"
+          ],
+          "files": [
+            "h0.js",
+            "h1-check.js",
+            "h1-searchEngine.js"
+          ]
+        },
+        {
+          "host": "www.puritan.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.puritan.com/shoppingcart/applyCoupon"
+          ],
+          "files": [
+            "h0.js",
+            "h1-check.js",
+            "h1-searchEngine.js"
+          ]
+        },
+        {
+          "host": "www.rokt.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.rokt.com/",
+            "https://www.rokt.com/privacy-policy/"
+          ],
+          "files": [
+            "h1-vendors-main-popover.js"
+          ]
+        },
+        {
+          "host": "www.saksfifthavenue.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.saksfifthavenue.com/cart-coupon-add"
+          ],
+          "files": [
+            "h0.js",
+            "h1-check.js",
+            "h1-searchEngine.js"
+          ]
+        },
+        {
+          "host": "www.sephora.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.sephora.com/api/shopping-cart/basket/promotions",
+            "https://www.sephora.com/api/shopping-cart/baskets/current/promotions"
+          ],
+          "files": [
+            "h0.js",
+            "h1-check.js",
+            "h1-searchEngine.js"
+          ]
+        },
+        {
+          "host": "www.shutterstock.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.shutterstock.com/papi/orders/?include=invoices",
+            "https://www.shutterstock.com/papi/orders/"
+          ],
+          "files": [
+            "h0.js",
+            "h1-check.js",
+            "h1-searchEngine.js"
+          ]
+        },
+        {
+          "host": "www.staples.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.staples.com/cc/api/checkout/default/coupon?responseType=WHOLE&mmx=true&buyNow=true&dp=Coupon"
+          ],
+          "files": [
+            "h0.js",
+            "h1-check.js",
+            "h1-searchEngine.js"
+          ]
+        },
+        {
+          "host": "www.thrifty.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.thrifty.com/",
+            "https://www.thrifty.com/Reservations/index.aspx?SavedState=True&ControlTarget=TransitionLocationTime"
+          ],
+          "files": [
+            "h1-vendors-main-popover.js"
+          ]
+        },
+        {
+          "host": "www.trustpilot.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.trustpilot.com/evaluate/www.joinhoney.com"
+          ],
+          "files": [
+            "h1-vendors-main-popover.js"
+          ]
+        },
+        {
+          "host": "www.twitter.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.twitter.com/honey"
+          ],
+          "files": [
+            "h1-gpTips.js",
+            "h1-searchEngine.js",
+            "h1-vendors-main-popover.js"
+          ]
+        },
+        {
+          "host": "www.vitacost.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.vitacost.com/Checkout/ShoppingCart.aspx?sce=view"
+          ],
+          "files": [
+            "h0.js",
+            "h1-check.js",
+            "h1-searchEngine.js"
+          ]
+        },
+        {
+          "host": "www.w3ctech.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.w3ctech.com/topic/2226"
+          ],
+          "files": [
+            "h0.js",
+            "h1-check.js",
+            "h1-searchEngine.js"
+          ]
+        },
+        {
+          "host": "www.walmart.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.walmart.com/orchestra/cartxo/graphql/getCart/a918e6836bc92d3b29812dae028085b88aeee4c461418b447964d7c7a9e0288a?variables=",
+            "https://www.walmart.com/ip/",
+            "https://www.walmart.com/orchestra/pdp/graphql/ItemById/8d596c4780b45446d5ccf7c95e35e38080d857437182a6b1b4f3b964f9d4c298/ip/"
+          ],
+          "files": [
+            "h0.js",
+            "h1-check.js",
+            "h1-searchEngine.js"
+          ]
+        },
+        {
+          "host": "www.wish.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.wish.com/api/promo-code/apply"
+          ],
+          "files": [
+            "h0.js",
+            "h1-check.js",
+            "h1-searchEngine.js"
+          ]
+        },
+        {
+          "host": "www.woolworths.com.au",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.woolworths.com.au/"
+          ],
+          "files": [
+            "h0.js",
+            "h1-check.js",
+            "h1-searchEngine.js"
+          ]
+        },
+        {
+          "host": "www.worldmarket.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.worldmarket.com/on/demandware.store/Sites-World_Market-Site/en_US/Cart-ApplyCoupon",
+            "https://www.worldmarket.com/on/demandware.store/Sites-World_Market-Site/en_US/Cart-RemoveCouponLineItem"
+          ],
+          "files": [
+            "h0.js",
+            "h1-check.js",
+            "h1-searchEngine.js"
+          ]
+        },
+        {
+          "host": "www2.hm.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www2.hm.com/en_ca/checkout/redeemVoucher",
+            "https://www2.hm.com/en_ca/checkout/releaseVoucher",
+            "https://www2.hm.com/"
+          ],
+          "files": [
+            "h0.js",
+            "h1-check.js",
+            "h1-searchEngine.js"
+          ]
+        },
+        {
+          "host": "www.example.com",
+          "called": true,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "http://www.example.com/"
+          ],
+          "files": [
+            "h0.js",
+            "h1-main.js"
+          ]
+        },
+        {
+          "host": "fb.me",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "http://fb.me/use-check-prop-types",
+            "https://fb.me/react-polyfills",
+            "https://fb.me/react-async-component-lifecycle-hooks"
+          ],
+          "files": [
+            "h1-gpTips.js",
+            "h1-searchEngine.js",
+            "h1-vendors-main-popover.js"
+          ]
+        },
+        {
+          "host": "npms.io",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "https://npms.io/search?q=ponyfill"
+          ],
+          "files": [
+            "h0.js",
+            "h1-vendors-main-popover.js"
+          ]
+        },
+        {
+          "host": "reactjs.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "https://reactjs.org/docs/error-decoder.html?invariant="
+          ],
+          "files": [
+            "h0.js",
+            "h1-gpTips.js",
+            "h1-searchEngine.js"
+          ]
+        },
+        {
+          "host": "redux.js.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "https://redux.js.org/Errors?code="
+          ],
+          "files": [
+            "h1-vendors-main-popover.js"
+          ]
+        },
+        {
+          "host": "www.w3.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "http://www.w3.org/1999/xhtml",
+            "http://www.w3.org/1998/Math/MathML",
+            "http://www.w3.org/2000/svg",
+            "http://www.w3.org/1999/xlink",
+            "http://www.w3.org/XML/1998/namespace"
+          ],
+          "files": [
+            "h0.js",
+            "h1-check.js",
+            "h1-gpTips.js"
+          ]
+        },
+        {
+          "host": "schema.org",
+          "called": false,
+          "listed": true,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "http://schema.org/Product",
+            "https://schema.org/Product",
+            "http://schema.org/Offer"
+          ],
+          "files": [
+            "h1-vendors-main-popover.js"
+          ]
+        }
+      ],
+      "libraries": [
+        {
+          "name": "DOMPurify",
+          "version": "3.4.17",
+          "path": "h0.js",
+          "detectedBy": "file content",
+          "vulnerabilities": [
+            {
+              "severity": "high",
+              "summary": "DOMPurify SAFE_FOR_TEMPLATES bypass: nested <form> makes a template expression reassemble when sanitized output is reparsed",
+              "ids": [
+                "CVE-2026-144292",
+                "GHSA-hrxw-jjj6-2g2j"
+              ],
+              "links": [
+                "https://github.com/cure53/DOMPurify/security/advisories/GHSA-hrxw-jjj6-2g2j",
+                "https://github.com/cure53/DOMPurify/pull/1744",
+                "https://github.com/cure53/DOMPurify/commit/d05b24333a25f6f2e949493749523563f15230e2"
+              ],
+              "below": "3.5.0"
+            },
+            {
+              "severity": "medium",
+              "summary": "DOMPurify: SAFE_FOR_TEMPLATES bypass: template expressions reassemble when sanitized output is reparsed (nested <form> and orphaned end tags)",
+              "ids": [
+                "CVE-2026-140391",
+                "GHSA-qm7q-q8h9-jg8q"
+              ],
+              "links": [
+                "https://github.com/cure53/DOMPurify/security/advisories/GHSA-qm7q-q8h9-jg8q",
+                "https://www.vulncheck.com/advisories/dompurify-before-3.4.18-safe-for-templates-bypass-leading-to-xss"
+              ],
+              "below": "3.4.18"
+            }
+          ]
+        },
+        {
+          "name": "DOMPurify",
+          "version": "3.4.17",
+          "path": "h1-check.js",
+          "detectedBy": "file content",
+          "vulnerabilities": [
+            {
+              "severity": "high",
+              "summary": "DOMPurify SAFE_FOR_TEMPLATES bypass: nested <form> makes a template expression reassemble when sanitized output is reparsed",
+              "ids": [
+                "CVE-2026-144292",
+                "GHSA-hrxw-jjj6-2g2j"
+              ],
+              "links": [
+                "https://github.com/cure53/DOMPurify/security/advisories/GHSA-hrxw-jjj6-2g2j",
+                "https://github.com/cure53/DOMPurify/pull/1744",
+                "https://github.com/cure53/DOMPurify/commit/d05b24333a25f6f2e949493749523563f15230e2"
+              ],
+              "below": "3.5.0"
+            },
+            {
+              "severity": "medium",
+              "summary": "DOMPurify: SAFE_FOR_TEMPLATES bypass: template expressions reassemble when sanitized output is reparsed (nested <form> and orphaned end tags)",
+              "ids": [
+                "CVE-2026-140391",
+                "GHSA-qm7q-q8h9-jg8q"
+              ],
+              "links": [
+                "https://github.com/cure53/DOMPurify/security/advisories/GHSA-qm7q-q8h9-jg8q",
+                "https://www.vulncheck.com/advisories/dompurify-before-3.4.18-safe-for-templates-bypass-leading-to-xss"
+              ],
+              "below": "3.4.18"
+            }
+          ]
+        },
+        {
+          "name": "DOMPurify",
+          "version": "3.4.17",
+          "path": "h1-searchEngine.js",
+          "detectedBy": "file content",
+          "vulnerabilities": [
+            {
+              "severity": "high",
+              "summary": "DOMPurify SAFE_FOR_TEMPLATES bypass: nested <form> makes a template expression reassemble when sanitized output is reparsed",
+              "ids": [
+                "CVE-2026-144292",
+                "GHSA-hrxw-jjj6-2g2j"
+              ],
+              "links": [
+                "https://github.com/cure53/DOMPurify/security/advisories/GHSA-hrxw-jjj6-2g2j",
+                "https://github.com/cure53/DOMPurify/pull/1744",
+                "https://github.com/cure53/DOMPurify/commit/d05b24333a25f6f2e949493749523563f15230e2"
+              ],
+              "below": "3.5.0"
+            },
+            {
+              "severity": "medium",
+              "summary": "DOMPurify: SAFE_FOR_TEMPLATES bypass: template expressions reassemble when sanitized output is reparsed (nested <form> and orphaned end tags)",
+              "ids": [
+                "CVE-2026-140391",
+                "GHSA-qm7q-q8h9-jg8q"
+              ],
+              "links": [
+                "https://github.com/cure53/DOMPurify/security/advisories/GHSA-qm7q-q8h9-jg8q",
+                "https://www.vulncheck.com/advisories/dompurify-before-3.4.18-safe-for-templates-bypass-leading-to-xss"
+              ],
+              "below": "3.4.18"
+            }
+          ]
+        },
+        {
+          "name": "DOMPurify",
+          "version": "3.4.17",
+          "path": "h1-vendors-main-popover.js",
+          "detectedBy": "file content",
+          "vulnerabilities": [
+            {
+              "severity": "high",
+              "summary": "DOMPurify SAFE_FOR_TEMPLATES bypass: nested <form> makes a template expression reassemble when sanitized output is reparsed",
+              "ids": [
+                "CVE-2026-144292",
+                "GHSA-hrxw-jjj6-2g2j"
+              ],
+              "links": [
+                "https://github.com/cure53/DOMPurify/security/advisories/GHSA-hrxw-jjj6-2g2j",
+                "https://github.com/cure53/DOMPurify/pull/1744",
+                "https://github.com/cure53/DOMPurify/commit/d05b24333a25f6f2e949493749523563f15230e2"
+              ],
+              "below": "3.5.0"
+            },
+            {
+              "severity": "medium",
+              "summary": "DOMPurify: SAFE_FOR_TEMPLATES bypass: template expressions reassemble when sanitized output is reparsed (nested <form> and orphaned end tags)",
+              "ids": [
+                "CVE-2026-140391",
+                "GHSA-qm7q-q8h9-jg8q"
+              ],
+              "links": [
+                "https://github.com/cure53/DOMPurify/security/advisories/GHSA-qm7q-q8h9-jg8q",
+                "https://www.vulncheck.com/advisories/dompurify-before-3.4.18-safe-for-templates-bypass-leading-to-xss"
+              ],
+              "below": "3.4.18"
+            }
+          ]
+        },
+        {
+          "name": "DOMPurify",
+          "version": "3.4.17",
+          "path": "h2.js",
+          "detectedBy": "file content",
+          "vulnerabilities": [
+            {
+              "severity": "high",
+              "summary": "DOMPurify SAFE_FOR_TEMPLATES bypass: nested <form> makes a template expression reassemble when sanitized output is reparsed",
+              "ids": [
+                "CVE-2026-144292",
+                "GHSA-hrxw-jjj6-2g2j"
+              ],
+              "links": [
+                "https://github.com/cure53/DOMPurify/security/advisories/GHSA-hrxw-jjj6-2g2j",
+                "https://github.com/cure53/DOMPurify/pull/1744",
+                "https://github.com/cure53/DOMPurify/commit/d05b24333a25f6f2e949493749523563f15230e2"
+              ],
+              "below": "3.5.0"
+            },
+            {
+              "severity": "medium",
+              "summary": "DOMPurify: SAFE_FOR_TEMPLATES bypass: template expressions reassemble when sanitized output is reparsed (nested <form> and orphaned end tags)",
+              "ids": [
+                "CVE-2026-140391",
+                "GHSA-qm7q-q8h9-jg8q"
+              ],
+              "links": [
+                "https://github.com/cure53/DOMPurify/security/advisories/GHSA-qm7q-q8h9-jg8q",
+                "https://www.vulncheck.com/advisories/dompurify-before-3.4.18-safe-for-templates-bypass-leading-to-xss"
+              ],
+              "below": "3.4.18"
+            }
+          ]
+        },
+        {
+          "name": "jquery",
+          "version": "3.7.1",
+          "path": "h0.js",
+          "detectedBy": "file content",
+          "vulnerabilities": []
+        },
+        {
+          "name": "jquery",
+          "version": "3.7.1",
+          "path": "h1-check.js",
+          "detectedBy": "file content",
+          "vulnerabilities": []
+        },
+        {
+          "name": "jquery",
+          "version": "3.7.1",
+          "path": "h1-gpTips.js",
+          "detectedBy": "file content",
+          "vulnerabilities": []
+        },
+        {
+          "name": "jquery",
+          "version": "3.7.1",
+          "path": "h1-searchEngine.js",
+          "detectedBy": "file content",
+          "vulnerabilities": []
+        },
+        {
+          "name": "jquery",
+          "version": "3.7.1",
+          "path": "h1-vendors-main-popover.js",
+          "detectedBy": "file content",
+          "vulnerabilities": []
+        },
+        {
+          "name": "jquery",
+          "version": "3.7.1",
+          "path": "h2.js",
+          "detectedBy": "file content",
+          "vulnerabilities": []
+        },
+        {
+          "name": "react",
+          "version": "16.14.0",
+          "path": "h0.js",
+          "detectedBy": "file content",
+          "vulnerabilities": []
+        },
+        {
+          "name": "react",
+          "version": "16.14.0",
+          "path": "h1-gpTips.js",
+          "detectedBy": "file content",
+          "vulnerabilities": []
+        },
+        {
+          "name": "react",
+          "version": "16.14.0",
+          "path": "h1-searchEngine.js",
+          "detectedBy": "file content",
+          "vulnerabilities": []
+        },
+        {
+          "name": "react",
+          "version": "16.14.0",
+          "path": "h1-vendors-main-popover.js",
+          "detectedBy": "file content",
+          "vulnerabilities": []
+        },
+        {
+          "name": "react-dom",
+          "version": "16.14.0",
+          "path": "h1-gpTips.js",
+          "detectedBy": "file content",
+          "vulnerabilities": []
+        },
+        {
+          "name": "react-dom",
+          "version": "16.14.0",
+          "path": "h1-searchEngine.js",
+          "detectedBy": "file content",
+          "vulnerabilities": []
+        },
+        {
+          "name": "react-dom",
+          "version": "16.14.0",
+          "path": "h1-vendors-main-popover.js",
+          "detectedBy": "file content",
+          "vulnerabilities": []
+        }
+      ],
+      "files": [
+        {
+          "path": "_locales/de/messages.json",
+          "size": 128453,
+          "sha256": "5946933ce55f89a78f49cd354e0d9cb2789708c1d1b4e3a78f9c333bde367fca"
+        },
+        {
+          "path": "_locales/en_AU/messages.json",
+          "size": 2413,
+          "sha256": "e39cc4264e3f793b1b6b2e6ef3011929dc5bc5952897958cc02681bdf911cd35"
+        },
+        {
+          "path": "_locales/en_GB/messages.json",
+          "size": 2413,
+          "sha256": "e39cc4264e3f793b1b6b2e6ef3011929dc5bc5952897958cc02681bdf911cd35"
+        },
+        {
+          "path": "_locales/en_US/messages.json",
+          "size": 2399,
+          "sha256": "7763b2653def8cc38da5b911aae1647f7a52f8f1864af56b3d7799484c7c46b4"
+        },
+        {
+          "path": "_locales/en/messages.json",
+          "size": 119972,
+          "sha256": "eb0cbffe68101fcd64822623239b8861249bd15348ec6c8e6c30b866862d283f"
+        },
+        {
+          "path": "_locales/es/messages.json",
+          "size": 129565,
+          "sha256": "e5a4bb5c59ddb0e0c429da41c88c6212876826357271f69d354ee8703f9bfdde"
+        },
+        {
+          "path": "_locales/fr/messages.json",
+          "size": 133804,
+          "sha256": "02a97f0fc335ea31ba9ca8c7df1caede71bc88272db4ea0c0f7b1e61502d44c3"
+        },
+        {
+          "path": "_locales/it/messages.json",
+          "size": 128172,
+          "sha256": "a5d60c2ea4197e16e8f54c9ac349b6cae2510ac39fd78e91593111940260d05b"
+        },
+        {
+          "path": "_locales/nl/messages.json",
+          "size": 127337,
+          "sha256": "97a1d6aeda9feeb83db904a33a788d13231b36647ee45945ed270a6d63ad709a"
+        },
+        {
+          "path": "_locales/pt_BR/messages.json",
+          "size": 128353,
+          "sha256": "3ba45eee6e9d7b1f9dd87a73de1fd7a33c626b436ddea29296c07587e21d0eff"
+        },
+        {
+          "path": "_metadata/verified_contents.json",
+          "size": 42702,
+          "sha256": "5f6b0e136d972d704fff68c0617c68caf01a447af1ea7e36346f8caa88f8595c"
+        },
+        {
+          "path": "checkoutPaypal/honeySPBContent.js",
+          "size": 1957,
+          "sha256": "7fc3cfff708be605a6206a8c98a9d9a06fe7ed0d2cc514a169061040084e32c2"
+        },
+        {
+          "path": "checkoutPaypal/honeySPBResponders.js",
+          "size": 14522,
+          "sha256": "f965b11be79c6af46339f8f309db64ee9afb2c66297d45141b90e24d46d726d9"
+        },
+        {
+          "path": "checkoutPaypal/merchantSPBContent.js",
+          "size": 1924,
+          "sha256": "be628b18955c315651efc348f774ced9a5a201b517dcfbb2c5e59a0e41f3d028"
+        },
+        {
+          "path": "checkoutPaypal/merchantSPBResponders.js",
+          "size": 22383,
+          "sha256": "b0b00def1b393bbbe46b9f9a74d4be613579b82a7209b348dc8434e84e43b6e5"
+        },
+        {
+          "path": "extensionMixinScripts/blockWindowAlert.js",
+          "size": 33,
+          "sha256": "ccf7100415eafd78bf420341ae77acad927206ceb0570d82903f96c0ce253e2e"
+        },
+        {
+          "path": "extensionMixinScripts/blockWindowAlertFalse.js",
+          "size": 33,
+          "sha256": "e18746fefb6746a613712b1371e0d9897bcac21353839ea177e2466d41e17de4"
+        },
+        {
+          "path": "extensionMixinScripts/blockWindowAlertTrue.js",
+          "size": 33,
+          "sha256": "83c7721558813c95e43192eb295f0ca46362693cf259e051450fab98086fb0e3"
+        },
+        {
+          "path": "extensionMixinScripts/blockWindowConfirm.js",
+          "size": 35,
+          "sha256": "9fb158ea06ade9e35a5e0a8a9ce23d534f63b775a47f0198f5422f8a17f9c0b3"
+        },
+        {
+          "path": "extensionMixinScripts/blockWindowConfirmFalse.js",
+          "size": 35,
+          "sha256": "1b0a1fa638c741f3262f09f7f4ef7be116b65bb89d916c8e3eb16be2e6d06762"
+        },
+        {
+          "path": "extensionMixinScripts/blockWindowConfirmTrue.js",
+          "size": 35,
+          "sha256": "0379ee69b403afaaaec0ee49ba000961744b3a04b44b833415f0b5f4319d8a3a"
+        },
+        {
+          "path": "extensionMixinScripts/blockWindowPrompt.js",
+          "size": 34,
+          "sha256": "39aabc8cc015790786bbb7311b8b1ae5bc7d494f7e6f5686569315eb8abd77ad"
+        },
+        {
+          "path": "extensionMixinScripts/blockWindowPromptFalse.js",
+          "size": 34,
+          "sha256": "1e6c375b7445302b99dba895c6a1023d8220d8e5952cd1a243d9f82f94d5fd9c"
+        },
+        {
+          "path": "extensionMixinScripts/blockWindowPromptTrue.js",
+          "size": 34,
+          "sha256": "fa500de3cc866abc99c76ff8c8c6875d6a30e0d6fec38d65e766cf23e38bd356"
+        },
+        {
+          "path": "extensionMixinScripts/clickElementThruPage.js",
+          "size": 180,
+          "sha256": "73449e8fd35cec52a3d06070a798eea648f1ba353757165c4a4f2c5b799f4af8"
+        },
+        {
+          "path": "h0.js",
+          "size": 3823580,
+          "sha256": "f66b367cb0caf718932c2a6e375d5f75beeb6939bb74f651d5c8e6c0a903a325"
+        },
+        {
+          "path": "h0.js.LICENSE.txt",
+          "size": 5105,
+          "sha256": "297b5dd72b57f4dda4ecc324d5bd2d79c0af9ce23bd6cb636dde6d3df4a3a41e"
+        },
+        {
+          "path": "h1-check.js",
+          "size": 2215541,
+          "sha256": "31fba8745efb2b3d6b8617914e8c4a759ebbf16f6bb654019fe1afc06293814b"
+        },
+        {
+          "path": "h1-check.js.LICENSE.txt",
+          "size": 4236,
+          "sha256": "e0d1b2a65f7be81381ab8c5838535763b96a4c094ba3ca643519e21da7942fde"
+        },
+        {
+          "path": "h1-gpTips.js",
+          "size": 1188355,
+          "sha256": "5b176f0408b2f5a9eb3cdd450e1ddab2b0d5adc07a5ecf808ac9af4717360f1d"
+        },
+        {
+          "path": "h1-gpTips.js.LICENSE.txt",
+          "size": 3337,
+          "sha256": "e41eb605503277d0c8d8f903bc76ecac8846bc2e89ab9e1eb7f848f48a23b270"
+        },
+        {
+          "path": "h1-honeyscience-main-popover.js",
+          "size": 140793,
+          "sha256": "ba7de188722ec59698f64844066264c4b372232cfcb2480277097574392fc66d"
+        },
+        {
+          "path": "h1-main.js",
+          "size": 710140,
+          "sha256": "0d815a1aa752d52e28dc6639e86e02fcbc9624abf6dc329195e3cd2c19b67369"
+        },
+        {
+          "path": "h1-main.js.LICENSE.txt",
+          "size": 163,
+          "sha256": "8c9946dfc859a2bfb26cc541125631cd96e7110fa20a702eb19275c9d1658805"
+        },
+        {
+          "path": "h1-offscreen.js",
+          "size": 472,
+          "sha256": "ba85f6a23ce7e0d59cf96f0861767fce238f8699332ae4d18c97cd339212c4d0"
+        },
+        {
+          "path": "h1-popover.js",
+          "size": 223888,
+          "sha256": "e6d94d09e62fda837929e9638706008546978b50f26e04df85dc8086eb208e9a"
+        },
+        {
+          "path": "h1-popover.js.LICENSE.txt",
+          "size": 163,
+          "sha256": "8c9946dfc859a2bfb26cc541125631cd96e7110fa20a702eb19275c9d1658805"
+        },
+        {
+          "path": "h1-searchEngine.js",
+          "size": 3090307,
+          "sha256": "0b299f847f1ab8d0e31ad9e28c3f0fb44e9b69b4d673df400fcce0bba8bd0706"
+        },
+        {
+          "path": "h1-searchEngine.js.LICENSE.txt",
+          "size": 5562,
+          "sha256": "fe7cfc76800f68df4e18188f5c52ef649cf3c8c103275d938f2876350fe41c26"
+        },
+        {
+          "path": "h1-vendors-main-popover.js",
+          "size": 6005527,
+          "sha256": "7018589214beff1b00cc501a1930b06ccb09ba472ff5a1ca4f0c89d16f10c24e"
+        },
+        {
+          "path": "h1-vendors-main-popover.js.LICENSE.txt",
+          "size": 6460,
+          "sha256": "fe4138bb7f35a057725609f633d741e1e99a812a4b2ffd0e2a6fb1933d442ffa"
+        },
+        {
+          "path": "h2.js",
+          "size": 2631134,
+          "sha256": "4fa764e78f3b4db7dffdd32fa145a21c272544b4c9a0238a882350df8ed709b8"
+        },
+        {
+          "path": "h2.js.LICENSE.txt",
+          "size": 4236,
+          "sha256": "e0d1b2a65f7be81381ab8c5838535763b96a4c094ba3ca643519e21da7942fde"
+        },
+        {
+          "path": "icons/active-16.png",
+          "size": 428,
+          "sha256": "0275d805d1b5b334567f60a66c484c7789d9fdf7bce9cf02f433480a8fc3d707"
+        },
+        {
+          "path": "icons/active-19-dev.png",
+          "size": 533,
+          "sha256": "da636f510e80a500d66c3a7414cb6c31345465e2eb66aa6b52f3dcec9797fb84"
+        },
+        {
+          "path": "icons/active-19-si.png",
+          "size": 446,
+          "sha256": "2e3d2cd02e88ca37f51dee5f0c1e417606a833f5127fe9320563c85d832bb30d"
+        },
+        {
+          "path": "icons/active-19.png",
+          "size": 601,
+          "sha256": "274e482dbbe8027bdfe6099c51566623eaf889fef2a71e2a9a5236b4a1e231b5"
+        },
+        {
+          "path": "icons/active-20.png",
+          "size": 597,
+          "sha256": "fd92d83d9068a2d2c13c557d56b68c52a40d4bb7633742535538e98fa73988e5"
+        },
+        {
+          "path": "icons/active-24.png",
+          "size": 658,
+          "sha256": "c8ec1ef14fd80ae8eacc9e7f7ed873aef96d69149db712893165717a12eec90d"
+        },
+        {
+          "path": "icons/active-25.png",
+          "size": 702,
+          "sha256": "b4aa057ce54ce429790159a1e740821f4dc5bf60283d754d7e074c3ee6d37573"
+        },
+        {
+          "path": "icons/active-30.png",
+          "size": 864,
+          "sha256": "603c7fbfffe70808e22e23440afe42988f94318221bf02d7559a7aae37d6bcd0"
+        },
+        {
+          "path": "icons/active-32.png",
+          "size": 895,
+          "sha256": "979eaad7b40a51868a7ce9a795c2f50b1e5229540b2a6b3982a1a108a3848011"
+        },
+        {
+          "path": "icons/active-35.png",
+          "size": 983,
+          "sha256": "a94ff0b990310baf2542f2d5581d547e12e8baa057e4882049b51c57cc08539e"
+        },
+        {
+          "path": "icons/active-38-dev.png",
+          "size": 948,
+          "sha256": "c134c91c99eae8c0aa359325377a81f7fb4e9cc644ac2be99678887749275ad4"
+        },
+        {
+          "path": "icons/active-38-si.png",
+          "size": 693,
+          "sha256": "d02c6d5e21ac91c1a9072cdb1535617dd472c3ac89fa676d7e6621e1708bc7a4"
+        },
+        {
+          "path": "icons/active-38.png",
+          "size": 1110,
+          "sha256": "6193a855ae69cc2b4229b8cb33d47b105511d163a5d04611a06c34da44af7766"
+        },
+        {
+          "path": "icons/active-40.png",
+          "size": 1173,
+          "sha256": "507981d8e7466efc3d7890f87ddb0a196d7932d85d76470e1f554479b059a3b2"
+        },
+        {
+          "path": "icons/active-48.png",
+          "size": 1290,
+          "sha256": "af90dbc1b3cb6c6c85a320515dc3e0781b7ed688315c734c9db967afbeb4945e"
+        },
+        {
+          "path": "icons/default-16.png",
+          "size": 410,
+          "sha256": "16841c145ce93235d3adfd24e759a3b684cfbca3612e65c1cab25446731c21a0"
+        },
+        {
+          "path": "icons/default-19-dev.png",
+          "size": 570,
+          "sha256": "4ba6794581d909569a7febea8e1ef803b1f7e9332ae3eee782c627102068b3bf"
+        },
+        {
+          "path": "icons/default-19.png",
+          "size": 570,
+          "sha256": "4ba6794581d909569a7febea8e1ef803b1f7e9332ae3eee782c627102068b3bf"
+        },
+        {
+          "path": "icons/default-20.png",
+          "size": 529,
+          "sha256": "8f4b7f44af5dfd8106d9462f38f868fdbaca4734e811fe0954484b3ffc96583b"
+        },
+        {
+          "path": "icons/default-24.png",
+          "size": 614,
+          "sha256": "a4553bc9fceccf85929477e876572df8c56645de7f9e58c0ece279b82884db77"
+        },
+        {
+          "path": "icons/default-25.png",
+          "size": 632,
+          "sha256": "651ea1b13514f435fe901b249bc34ec31282a1428624ea11940d2dc4c9d1b3a3"
+        },
+        {
+          "path": "icons/default-30.png",
+          "size": 789,
+          "sha256": "9f5cb20c5ba76f75b00246ba48357738c85cbd44b996361f051153b16cd5d058"
+        },
+        {
+          "path": "icons/default-32.png",
+          "size": 826,
+          "sha256": "fbc608ff2156f58c5d3ab81eebb405493871f7086cc344d11628477c26442e51"
+        },
+        {
+          "path": "icons/default-35.png",
+          "size": 943,
+          "sha256": "823fa1b8401a79bc72a17aad585205cd42df5ba69a14789251723f7eb8cebfce"
+        },
+        {
+          "path": "icons/default-38-dev.png",
+          "size": 988,
+          "sha256": "ed2d820b0bb9f60664f60d809a87adf2fbf7ec4e3af8deb0aaaeafb3a48026f7"
+        },
+        {
+          "path": "icons/default-38.png",
+          "size": 988,
+          "sha256": "ed2d820b0bb9f60664f60d809a87adf2fbf7ec4e3af8deb0aaaeafb3a48026f7"
+        },
+        {
+          "path": "icons/default-40.png",
+          "size": 1068,
+          "sha256": "1872d43e4dfdc6b6f3327b4eebc510257d1eca283b88af2e8aa22f54af393c31"
+        },
+        {
+          "path": "icons/default-48.png",
+          "size": 1167,
+          "sha256": "e5da242e1fdaed0f27c9f35ab555b08a1c22082ce677afcd651218df6113cf2d"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/1.png",
+          "size": 5007,
+          "sha256": "bc5261c104236c7887229aa134096c18d94f2907aa971f5c90096a105896e5a3"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/10.png",
+          "size": 4115,
+          "sha256": "bc354869c12c85eee42298243e2fbdac1808f1b36d319062cab0ad63520051d4"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/100.png",
+          "size": 4186,
+          "sha256": "5c3ce6625eaa1446e1db2e64fd2b07bb6fa4bf1b244a068921910633dd35db0a"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/101.png",
+          "size": 4291,
+          "sha256": "46355df302355ce10f2bb9b060221c45122a190d568645c19df7d9b83fc5b614"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/102.png",
+          "size": 4421,
+          "sha256": "4a3d41649454cdb96b54e9094dba8151a55bc7107effc2fd32ebf2be0d8eaa5a"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/103.png",
+          "size": 4629,
+          "sha256": "8a2ac8f36462e0f26046a47344e77575c5c7489858b23618e4f3834066118aa3"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/104.png",
+          "size": 4773,
+          "sha256": "f3c2638fe41ef45741dc5cc2d919b0ed0f65f034f282926fc3a2205a537dc2d1"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/105.png",
+          "size": 4911,
+          "sha256": "1d83060dd3b21cce81b2f9992ad8ddef0983cd58e4cb42519bf2a5e15097e083"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/106.png",
+          "size": 4991,
+          "sha256": "36b3a6ab015dacc9efca6e5672be679fa2ae30a9eebace4e268fff01647c4001"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/107.png",
+          "size": 5032,
+          "sha256": "1f623c244e84fd12f6ec8ef43be011194728777330b92225e38a9da34c3dc3d5"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/108.png",
+          "size": 5028,
+          "sha256": "d59da6764037b198f96769935bdf26bb5a8e71771f7cf9aa49a4d9b56f575bb4"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/109.png",
+          "size": 5044,
+          "sha256": "344c9ac84375196d491df40b10a2ab2ffc0e0ffa18ae42c26132ab357a721b63"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/11.png",
+          "size": 4051,
+          "sha256": "107471ab37a62fde1ceada0cdddeab4446fb56b30699e5a11b4ea34606e2f2aa"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/110.png",
+          "size": 5054,
+          "sha256": "8ded741e89bfd2efd4c7fa063e0d500168bf371457c216fe73b58b8d409e589e"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/111.png",
+          "size": 5033,
+          "sha256": "4df7b9b014bd529a70d29dd2de203e20db1b734722d8cf562eec201ac72e8937"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/112.png",
+          "size": 5044,
+          "sha256": "155d18036c21efa8726d0dcceb35635957e37f230f151071823f0107f0074cba"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/113.png",
+          "size": 5037,
+          "sha256": "64e86a75688865840fa92c4dfe24a5d90bfff59e6301b4a45bf2c134b33f0974"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/114.png",
+          "size": 5036,
+          "sha256": "7c88f8ea8bf048100340449b7df1d956aee9135589cf8558cbeeeb71cf6fdc0e"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/115.png",
+          "size": 5034,
+          "sha256": "c521b09ceae0bfdbf21087025260a920b691ce3220d643ba1037023742b00a12"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/116.png",
+          "size": 5042,
+          "sha256": "3410c76ec2515510a1fcae139b0ac6eac2cbaf3f3ee8be6221ba2beb0ab0cbbb"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/117.png",
+          "size": 5034,
+          "sha256": "afd48745108f10b87d3a343575405e929aa28b634b1d91616b367521fd900bb4"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/118.png",
+          "size": 5021,
+          "sha256": "5f5059b9d781582ebe731895e5e45e50a9d31911ab52d5adb399e9beeff1093b"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/119.png",
+          "size": 5038,
+          "sha256": "aa43bcd7190caf6ffd459050595c3c5278dded25fab22f953db713af32451f8f"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/12.png",
+          "size": 3981,
+          "sha256": "35fe3912e10975fd1bfc234dc1f2839c45b3bee504747ca0c4d09f6d17421e9d"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/120.png",
+          "size": 5035,
+          "sha256": "54391800979224fd36a764a52d3625eefd1e3be64f5b9e88775ff7b48f4d39ad"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/121.png",
+          "size": 5031,
+          "sha256": "aec951f93a7679a8be3a55f7148be1bea36f0102e44e3ef74dc233dfbec8ed73"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/122.png",
+          "size": 5046,
+          "sha256": "087dcd5310e760bf90ba62add0817292942a5561ed2942b8c6f1d3a95e7b53eb"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/123.png",
+          "size": 5036,
+          "sha256": "ea461b0f78cf4db13c0530ce6fd5db85ecf5e926a1cc8e4c3ad110f9be162f03"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/124.png",
+          "size": 5036,
+          "sha256": "4f83d71da504e5f78598506667ddcf86060acff91897951a1ea8cff28c187297"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/125.png",
+          "size": 5045,
+          "sha256": "a17213e01387c2d7eb558d134cf54ed2867c62a0e604d330316e5846d4df3b01"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/126.png",
+          "size": 5047,
+          "sha256": "48086c426d2086718966bd0b11bc0dbb51ba744eb1d75312156e13708c59ab84"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/127.png",
+          "size": 5044,
+          "sha256": "9f930aa6147189f670e869bd43b020596e2e47ca261f553651e5785320185ef2"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/128.png",
+          "size": 5048,
+          "sha256": "1d05e1e75c839a4b1269f2cf1a41d35cc215d0c317aad80c1aa65b3329509b97"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/129.png",
+          "size": 5049,
+          "sha256": "d3441471c37d42dcaf7576f5a1231fd19c5c25d364219fc6237658fad61382aa"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/13.png",
+          "size": 3936,
+          "sha256": "08950ef2bf1abb8138f41267fa10307612182b422b77d9755946654b037cb598"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/130.png",
+          "size": 5040,
+          "sha256": "ef7012d0a5805938738f5ee83385aa1343ad4ff62ed42c3716bd30451d3e3c07"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/131.png",
+          "size": 5056,
+          "sha256": "7a3faa9a97816193f261f9f565bb3acf3c92e4b5aebb24312e7448bb6c8a3aa3"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/132.png",
+          "size": 5055,
+          "sha256": "f2a0488718b2a1861ae3c4591e4fb95f3f96bf761687b6bc1fc7b385bbc2b5a5"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/133.png",
+          "size": 5056,
+          "sha256": "ce0afef12277c0c1a61b78dc3c190c1e6a251c685cea38e371c0fdf566df8f51"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/134.png",
+          "size": 5065,
+          "sha256": "b38d5cbe58fa3e79942dcf3081d5d8c400fa15ba2ed0c4528fd7289a62b0ef4b"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/14.png",
+          "size": 3877,
+          "sha256": "5f1a43285bd8775f929982697f459370032f26df24e06a5b9c4216fd5c3d7a15"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/15.png",
+          "size": 3878,
+          "sha256": "08df9f2be0f3e7fad93cadf10f6a8229ed6ba748f5500ca6eba01b0ac9d27ceb"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/16.png",
+          "size": 3878,
+          "sha256": "cd63c118ed28f1e1a991439ba3d930a82fba998f2274efd3645835bfd8103f18"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/17.png",
+          "size": 3878,
+          "sha256": "6c520d6dc7cc5c44437493e8cbaaa06f6ec153fd33142104316f67610d969bba"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/18.png",
+          "size": 3878,
+          "sha256": "b1b5ae265a20f7ef5322b338dcd64c9044fbe4eeb800283911cc3018943b282e"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/19.png",
+          "size": 3875,
+          "sha256": "d82b2615f49decf4d72345b7c201c5a3f338e36ad6f775349e89cf899856cc43"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/2.png",
+          "size": 4988,
+          "sha256": "9a9c549e2db34a3e98469d25d22b45489c5b8bf9629a8d518c4ba40505a7bcd2"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/20.png",
+          "size": 3872,
+          "sha256": "2dc07e8d668555e13f9c4a8d7ff92fa1fa8f74d61b6198291e48a2007d661ab3"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/21.png",
+          "size": 3872,
+          "sha256": "7ea72228c77b615b04682e538a77df6008977dd47fe8428289a598efdc88838d"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/22.png",
+          "size": 3874,
+          "sha256": "ed7d57a10135f21f977a55aa357680e09d6e4d6e4aab1b2272d7a44fd1fd34b8"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/23.png",
+          "size": 3893,
+          "sha256": "0c47fc814d7f2987e2c69e164273aaf8368dd8d79b98bdc34d75168b8a35798e"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/24.png",
+          "size": 3875,
+          "sha256": "45ddc925e4e04ed25ea61f69d478891ec6911b71b3fad4f2628db0e31c6b2d5e"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/25.png",
+          "size": 3890,
+          "sha256": "6d96730031b5fdcb4fd88af966464bf104f534f96388d2606a604994022faa07"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/26.png",
+          "size": 3891,
+          "sha256": "16b57808a5ef85525acc107e8b4d9646172a4f29ca2350ffa8fce9d68456001b"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/27.png",
+          "size": 3891,
+          "sha256": "b37f9cdf7e810457ccabda1ce8336b8a6be096cd00dc401448b4be62ba517b72"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/28.png",
+          "size": 3891,
+          "sha256": "36ad53e2165534c2550b876bd647bb555882e2e040521b76af47d63694b50563"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/29.png",
+          "size": 3891,
+          "sha256": "6db984b2418c54747d999674b1c5043c5f1438028b77e346d06f97f4e5dfd637"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/3.png",
+          "size": 4966,
+          "sha256": "5dc4e0609f0588a78704f02b53379b831d3421d14baddb177165c6daffac6492"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/30.png",
+          "size": 3985,
+          "sha256": "20334517bece5ab0da2684570511be7eecf7fe124e751b777651981a478c248b"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/31.png",
+          "size": 4087,
+          "sha256": "2f51b3646b52c82d2f0177bf09c7cffb60d27c2be33e95d9511ea1420e3eac2f"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/32.png",
+          "size": 4244,
+          "sha256": "7ddf1ba0f69f6e8aeb198a2eee9e1f1dd08e3604332fe36f5edec9ffa789b9c3"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/33.png",
+          "size": 4493,
+          "sha256": "93040ab32a32bd081466663337d929d09b7d66e981f9d200b131a4c1cada83b5"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/34.png",
+          "size": 4630,
+          "sha256": "f2e7953f67c30283971fac4b962cea7eaa6e94b638d545e6891cbfd448a3bb09"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/35.png",
+          "size": 4803,
+          "sha256": "3f5e471563aa0d9139698751990fe2f99de8e88e9c53e1eb232e62080f9440dd"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/36.png",
+          "size": 4903,
+          "sha256": "aa639cff658ed3dfc7e06ee9db007baba2c122262b29323a6446248e54c09ef8"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/37.png",
+          "size": 4975,
+          "sha256": "ae57b4f0fc9cce1a58a169c397b42cbe9aee315cafc051d6c945775a0b82b25c"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/38.png",
+          "size": 5022,
+          "sha256": "1ff8f8cead557eabceebafc666615584e7293a7825cc003db5dd29a9e8675259"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/39.png",
+          "size": 4994,
+          "sha256": "071581efd1cebb6e31727f415f10b7d7dc6232d541deb3a434c1f02df1ec9d52"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/4.png",
+          "size": 4858,
+          "sha256": "bbd9a47897551a2c0c185803af9a75f008d03c13eb6addbda9e60333a4a26194"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/40.png",
+          "size": 5008,
+          "sha256": "e3e745b28f7c7135bb2ddb92afad2489c7b54640f009b2a5679865a76564886d"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/41.png",
+          "size": 5000,
+          "sha256": "daea329f0e2a92200e575dcce5fe2aeb6d11016d5c216ee89deee2770d6c8f5e"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/42.png",
+          "size": 5008,
+          "sha256": "448b559e623fb4d76117c681bfd33271198a382402e1229d85135112f1e164ec"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/43.png",
+          "size": 5050,
+          "sha256": "2e64e295b7f0b2a4903f8562fc303a18bc981509726a26c241ea9e1835037d9d"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/44.png",
+          "size": 5021,
+          "sha256": "1b91803a5732b977b666900684d2f156a17cbe579d5cf8ea1cfc6f8be61e95f6"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/45.png",
+          "size": 5006,
+          "sha256": "d68d465c54f4b071f2af5c34037b7a5c1d1b7db79dfb2e1a8cd253463ef101f3"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/46.png",
+          "size": 4990,
+          "sha256": "5322d1855c8941fe126533e987d3e259021dff4516253bef1b6cf7278e30db7e"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/47.png",
+          "size": 4998,
+          "sha256": "6ce179eb7e2b82d23591a277fcae1011b9e89473a8f271f6cbe5637a4a11d50b"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/48.png",
+          "size": 4980,
+          "sha256": "3868eff54dd6b82641499a2006935752ebaeb532f1dc2045b017388be4dbf462"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/49.png",
+          "size": 5023,
+          "sha256": "66e9efa75a1a87bd60cf5244ca32a53f695a2432a7b0dc207b6c3a2875bda329"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/5.png",
+          "size": 4667,
+          "sha256": "4168ccee24df7ccfcd8611b9df3cf5253aa10c5f6e249cf181f3cb67a8d259df"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/50.png",
+          "size": 5002,
+          "sha256": "2c6627ab614abfc4505240de30dbc84df58a2bd0a0638f895f19ee4310ff26fc"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/51.png",
+          "size": 5031,
+          "sha256": "5a40cdedbd465e2166665dff963e9f75b1697d54d7f749656d472ad24267f403"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/52.png",
+          "size": 5045,
+          "sha256": "ead0282f1b860ba861c5c1844d58ff848e40ae06ef9c5eb0751565bd2e2a3c30"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/53.png",
+          "size": 4989,
+          "sha256": "5bbaf29736a90fd65b6e57cdd22694ebfed30fe91297abfae3b4fe10010bfdc4"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/54.png",
+          "size": 4994,
+          "sha256": "18a5ffd73f1648d9da490ffc5d27a29960beb01c12be24812a368c85dd8acc36"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/55.png",
+          "size": 5016,
+          "sha256": "7fac43de8a7cb1133281a4a5d4e20a98795dfb7a6a3796d845433420a61d6398"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/56.png",
+          "size": 5019,
+          "sha256": "b4035f248604671c839d1de2188221000cfd893ddab71b06dceb49377db10ed7"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/57.png",
+          "size": 5000,
+          "sha256": "1d2cec4f2df5bed99eba1041f73de88534b3155c89186080f970e74b015de344"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/58.png",
+          "size": 5025,
+          "sha256": "8a5b1378b574ef6073a89100d25c2554bd3b5e880f3f2b33b3160591e16f8646"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/59.png",
+          "size": 5026,
+          "sha256": "50419cefcd6544f2497850cb565ae83c5b5235eac861524fcca164a0cffc6be4"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/6.png",
+          "size": 4605,
+          "sha256": "2174b9086b15397a255fa629cf71d8858074830c272c7c282657fac41fc0a037"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/60.png",
+          "size": 5033,
+          "sha256": "dc20a2d431a658a579dac0ed421a9f22db3b273bf432393cc8feaf3d0fd655ec"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/61.png",
+          "size": 5030,
+          "sha256": "04aadc1d6d36e240ea912890eb534e76be598da87ef5225e6599da4fd3b282c6"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/62.png",
+          "size": 5025,
+          "sha256": "03f4e2c61b6e66f6b3b7389230d3e64a926687542573f549a287060a46c74ac7"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/63.png",
+          "size": 5039,
+          "sha256": "db7ba8a327ef0441ea7488da9149dc5b76cc99215e6f9df8c4e5ad08bfc20daf"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/64.png",
+          "size": 5033,
+          "sha256": "bc01fef528fcca58c346c25905ba26db3f3c53587d293a7588be910d0725f6d2"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/65.png",
+          "size": 5033,
+          "sha256": "b4721753539c019c0a672765d8d15337ea8a57c498d4b15d78cec3512198a28c"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/66.png",
+          "size": 5030,
+          "sha256": "ac25cb3fb8cc32d041eb887b066eb793b1251b34434cca8115c6fee03b046631"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/67.png",
+          "size": 5013,
+          "sha256": "d81e5d7824921e5fb3c1cbcf5256ceced129996ba0d1f35b785bdcdec2e01a7c"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/68.png",
+          "size": 5002,
+          "sha256": "c315e788ec4562096bac7d239e3abe7314444e37ce0d99f4176b1d3604c64c81"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/69.png",
+          "size": 5017,
+          "sha256": "34969d812229a3869e2e907ee78fe91b443cf45b4df1b57eb330c9b836ca93bd"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/7.png",
+          "size": 4445,
+          "sha256": "e4dcfe76b935f9f76522015fecaa317bbb0f22e15f8dca9f2e451ace7f6efbb7"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/70.png",
+          "size": 5022,
+          "sha256": "0ce010115bac083876871f697ec309ade6bad0fc7d2b0c6976119fecca280adb"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/71.png",
+          "size": 5018,
+          "sha256": "e59d47e8323d486882d79523059bf158de4d5a250e3e98bf51ab1a7c7e81aa2f"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/72.png",
+          "size": 5029,
+          "sha256": "b779789e0b214d2d1ea816f2f3ac0337438e4ed23b41834480b1675405a59f6e"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/73.png",
+          "size": 5032,
+          "sha256": "68b10f6f11bf09697330ceb5918db46d9d99f20d92f611e81a865e420aac5417"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/74.png",
+          "size": 5038,
+          "sha256": "0da235e00347492b797b34c6687a710db7f42bdefbef410a778f9d64bacb4233"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/75.png",
+          "size": 5039,
+          "sha256": "027e6c77fbb812ea83af0940686e34bdc689aa4ae346b2736cdde903be11885b"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/76.png",
+          "size": 5037,
+          "sha256": "1a6044aebeeeec31ea55b72acb0010f8f1ef33768f779abb2ed7cf7edd5c219a"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/77.png",
+          "size": 5018,
+          "sha256": "7a90f6f6367d96d880316e2388ebd83be25dfcaf98067d23e20b0ae9a766184f"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/78.png",
+          "size": 4994,
+          "sha256": "e5fa3e82649d5e8b6d38ebad3d8bfdba86b1a8db4d73f0b8df6ecd8bd317a38c"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/79.png",
+          "size": 5007,
+          "sha256": "61524cbc4bdbc85ea97b823fb493cc8715732f38a3eb1eb2d99068d636c31629"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/8.png",
+          "size": 4327,
+          "sha256": "86664a03a5dfdb163bfa4271ca67ff0b431a85ef86a9b9893b8b44bac4dd74cd"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/80.png",
+          "size": 5007,
+          "sha256": "c88b74e1cf43e559b5903de01eac653a16bb8f180af0a73488536d1ad83da5d5"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/81.png",
+          "size": 5014,
+          "sha256": "11b5d15cfb901f5395f92c9b129a699e6d48ffd09ca6f7d1199347ec95060e90"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/82.png",
+          "size": 4999,
+          "sha256": "559833f9746f921fdbc1c8e7b347787e4b828da6c0a5a71c292ee936d14a503a"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/83.png",
+          "size": 5011,
+          "sha256": "cf8f9ec34e7f8647f25968d8f5eeeb32008760c7ede47f26a46b4791bc2cd8fd"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/84.png",
+          "size": 5011,
+          "sha256": "f696579b96adf67322c47c836b4d6cd5f4cb07d8a9c254d283cfc4bb6210f1f1"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/85.png",
+          "size": 5018,
+          "sha256": "cb4fd79af1b163b94288f70d12face4b5dba0c4c77216fc3f7e22ee632e93f40"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/86.png",
+          "size": 5034,
+          "sha256": "bbe5b77b5ba9c039a5909b541c67705585371024ab42a74760aeb34ac5475d67"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/87.png",
+          "size": 4979,
+          "sha256": "53c01e5b4c4121bfff6815c75be626fedac58fe0b50c5f4b04a5de49d3e7a70c"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/88.png",
+          "size": 4868,
+          "sha256": "ae314aaab7d6803e454d48d59e73a58c5c7c91fa944391a52a6dd87398499c91"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/89.png",
+          "size": 4685,
+          "sha256": "f2d8634fbbd44b43a4cc43c52c9b58f32f9fd2900de1b80c9a8fbb556d063956"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/9.png",
+          "size": 4220,
+          "sha256": "e2a2410004d9e1bb3fc3a038133e3857000f4cd203a5c04d567666bb26f8596a"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/90.png",
+          "size": 4549,
+          "sha256": "bc572c33ddcbec687dcd07de13445f1968ce6077dcc1212988222958d737a7a2"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/91.png",
+          "size": 4373,
+          "sha256": "6d6bb482933b475b93ee7698faf626396a0376c010931ae67094bc19ac47034a"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/92.png",
+          "size": 4246,
+          "sha256": "2b39e2024dd85be233deb88ffce61416ebd1c8165724feb55c5c88e90bb2afb1"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/93.png",
+          "size": 4119,
+          "sha256": "a2935e09db981cd66099895b3beaa2d1862904bfa989bd7211531d8fe37a01f1"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/94.png",
+          "size": 4033,
+          "sha256": "87f8e629e6597e8b72628bf8c10edccfb04383b83193dae1ce771f7be6841a90"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/95.png",
+          "size": 3974,
+          "sha256": "8f7a8da4fc1580fae9f46379c3b1faa17408eb59b5aed0782dac2c933f9e4a70"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/96.png",
+          "size": 3972,
+          "sha256": "61f6e610debeecd022859179bb253a22269e462461293b87de24551e39ee4c2e"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/97.png",
+          "size": 3950,
+          "sha256": "9677e8d36cfef7d4ced9bb0dfb0d6230442a4a48cf4660eba92f59648244c50f"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/98.png",
+          "size": 3891,
+          "sha256": "efe89046fe7f1dd4b8a429d1224044f147a27a7ec8ea5239111f2967dfaec574"
+        },
+        {
+          "path": "icons/gold-activated-frames/32/99.png",
+          "size": 4052,
+          "sha256": "aec08c006af829b872b9dd0194add0997c9c7799c7e3f4e8c5dbcdc90dee4c65"
+        },
+        {
+          "path": "icons/gold-active-16.png",
+          "size": 473,
+          "sha256": "f5dd562d6a0ebebcbb6a4288c1172b4100e572cdc081b35ef732abe8828abe72"
+        },
+        {
+          "path": "icons/gold-active-19-dev.png",
+          "size": 537,
+          "sha256": "48d575cee49189d852009a881c2c17333461b472d9513f3a780332b34ab07d48"
+        },
+        {
+          "path": "icons/gold-active-19.png",
+          "size": 537,
+          "sha256": "48d575cee49189d852009a881c2c17333461b472d9513f3a780332b34ab07d48"
+        },
+        {
+          "path": "icons/gold-active-24.png",
+          "size": 665,
+          "sha256": "a7426d24c65816a41a4b5d792de0754cd4371660fcdfef65e55a1f14f550000d"
+        },
+        {
+          "path": "icons/gold-active-32.png",
+          "size": 818,
+          "sha256": "fa7cc22e7a004c3e742839c8d8102709ec96deb811b85d96b169b880edd17779"
+        },
+        {
+          "path": "icons/gold-active-38-dev.png",
+          "size": 5065,
+          "sha256": "b38d5cbe58fa3e79942dcf3081d5d8c400fa15ba2ed0c4528fd7289a62b0ef4b"
+        },
+        {
+          "path": "icons/gold-active-38.png",
+          "size": 5065,
+          "sha256": "b38d5cbe58fa3e79942dcf3081d5d8c400fa15ba2ed0c4528fd7289a62b0ef4b"
+        },
+        {
+          "path": "icons/gold-active-48.png",
+          "size": 1153,
+          "sha256": "ef7ef8977dfa0a5ad8b0a8443a87a9d43bb43613a4b59bf9d1071cdff29c7c19"
+        },
+        {
+          "path": "icons/honey-logo-128.png",
+          "size": 3678,
+          "sha256": "f2d9addb2c8e44a726b4f2356463862d3f8c6c6eb6f16bcae6afcec2b06f3fe1"
+        },
+        {
+          "path": "icons/honey-logo-16.png",
+          "size": 429,
+          "sha256": "8c2131428b088b5df0901002c0d3359e5c4bc67b27a760c58b096c397dc5579c"
+        },
+        {
+          "path": "icons/honey-logo-48.png",
+          "size": 1290,
+          "sha256": "af90dbc1b3cb6c6c85a320515dc3e0781b7ed688315c734c9db967afbeb4945e"
+        },
+        {
+          "path": "icons/honey-logo-dev-16.png",
+          "size": 454,
+          "sha256": "d207157d10c76cf3803d507fdfe71aea592778d5c45e0b864f8ac6593b0e7be8"
+        },
+        {
+          "path": "icons/honey-logo-dev-48.png",
+          "size": 3718,
+          "sha256": "d8fd4334288cf6a688d853a632178ba279d97764b6d653f169c8e3409d96d2b9"
+        },
+        {
+          "path": "icons/honey-logo-si-16.png",
+          "size": 392,
+          "sha256": "7accb0228faf11a097a7ddc3b51740d402226f3172259a80a406259aa12e3be2"
+        },
+        {
+          "path": "icons/honey-logo-si-48.png",
+          "size": 824,
+          "sha256": "c5695f852f679b494a5aaa802cda084a0ccc19ca22742417ef89039c52569417"
+        },
+        {
+          "path": "icons/rewards-activated-frames/32/1.png",
+          "size": 878,
+          "sha256": "d59707b756c1e7e2f9087df96abfa33ceb05e9f6fcfa70c5d217367423978060"
+        },
+        {
+          "path": "icons/rewards-activated-frames/32/10.png",
+          "size": 671,
+          "sha256": "7b3f1b54112c727673e289a5425b1ddc2c2a1770801f82267417b6c17d21f3c5"
+        },
+        {
+          "path": "icons/rewards-activated-frames/32/11.png",
+          "size": 689,
+          "sha256": "bf0e345aa1d8b41fe95f5b891b6e5f85bbe8c4b6877e998702954aa157685f59"
+        },
+        {
+          "path": "icons/rewards-activated-frames/32/12.png",
+          "size": 689,
+          "sha256": "e2358387c9c5d9ecfb3bf01fd74abcd766332c166211c3d5a5f7d7918cffd86f"
+        },
+        {
+          "path": "icons/rewards-activated-frames/32/13.png",
+          "size": 703,
+          "sha256": "b5ed465afcb16c9bd88157e256347c5ebc7235c7cbe094b4ebc29adf25a25c7a"
+        },
+        {
+          "path": "icons/rewards-activated-frames/32/14.png",
+          "size": 745,
+          "sha256": "f44b0a5c45c07a0c21350c5cc450f5261584b0f1a354a23ec65f2fbefdea7bd8"
+        },
+        {
+          "path": "icons/rewards-activated-frames/32/15.png",
+          "size": 804,
+          "sha256": "1558d97b6de09db3793d750255ae05c324ed171de5fbde045447eb85e3b729b0"
+        },
+        {
+          "path": "icons/rewards-activated-frames/32/16.png",
+          "size": 880,
+          "sha256": "f5df0affaba9e849fe726df58a78446da677bbaf9a7d635113ee8f0e5dda2e64"
+        },
+        {
+          "path": "icons/rewards-activated-frames/32/17.png",
+          "size": 889,
+          "sha256": "f6f78cd9470af2ba5f0adf7dbff0697dadfc59f422e1e9144742484aa98cba93"
+        },
+        {
+          "path": "icons/rewards-activated-frames/32/18.png",
+          "size": 890,
+          "sha256": "972c9b4d52d5f738e4b9a192c3e056a2483655d22b489f5ce2c504300a90d4b1"
+        },
+        {
+          "path": "icons/rewards-activated-frames/32/19.png",
+          "size": 910,
+          "sha256": "7e9a98761a7f8fcff2c0f4b1a31c8cb648457dcf33f5ad7e3d2c238ecb4d0741"
+        },
+        {
+          "path": "icons/rewards-activated-frames/32/2.png",
+          "size": 859,
+          "sha256": "7c322069c8bb658123d10e43325b7fb052375ebe6bb7b955e0c030b25d260f9f"
+        },
+        {
+          "path": "icons/rewards-activated-frames/32/20.png",
+          "size": 910,
+          "sha256": "2dbea5449b8f331b7eb5f99d9c50a34be3fc34e296039570a2882dedf599517c"
+        },
+        {
+          "path": "icons/rewards-activated-frames/32/21.png",
+          "size": 905,
+          "sha256": "211830fc7fd5b6c189363fef778f0d017c1767629f894b47c45744b7ee0ee692"
+        },
+        {
+          "path": "icons/rewards-activated-frames/32/22.png",
+          "size": 891,
+          "sha256": "c7aaaf13b79a279a25fee113b44277e042312b4f4a93a9fe6faf515382839c43"
+        },
+        {
+          "path": "icons/rewards-activated-frames/32/23.png",
+          "size": 897,
+          "sha256": "ddd4bf2e4fedb32e38c26aa181d904f75f74972e1cec24d88c27a5770aba2a8e"
+        },
+        {
+          "path": "icons/rewards-activated-frames/32/24.png",
+          "size": 891,
+          "sha256": "ed28ca709eb2ae9b499e86108a620e851d4ae036e106438b264981a7a3ab4437"
+        },
+        {
+          "path": "icons/rewards-activated-frames/32/25.png",
+          "size": 870,
+          "sha256": "60ac1be71222227738a22313a108b3af70e9446b225fa8eae6fbfdccecb3bc66"
+        },
+        {
+          "path": "icons/rewards-activated-frames/32/26.png",
+          "size": 879,
+          "sha256": "05893aea560f68d14186e05c5e0b958ff089583bca73922941af7b1bfe6e9905"
+        },
+        {
+          "path": "icons/rewards-activated-frames/32/27.png",
+          "size": 881,
+          "sha256": "9dcf77ef01e58502d6f0d167e81b5c98b3f95c04faf995aece587110b44300d8"
+        },
+        {
+          "path": "icons/rewards-activated-frames/32/28.png",
+          "size": 891,
+          "sha256": "23feba4acc9c6b6150fda5e6efa3b07264cc7298a9f78ba74ea03a72b30cb3d9"
+        },
+        {
+          "path": "icons/rewards-activated-frames/32/29.png",
+          "size": 895,
+          "sha256": "da254304c884ddbf5d1c3f9c769448401291d001091d2ab3a29b67b715f317df"
+        },
+        {
+          "path": "icons/rewards-activated-frames/32/3.png",
+          "size": 838,
+          "sha256": "1560e36f1ab5269ae1a272dc699134245e4a29bb42caa9194e314ebd7038b8af"
+        },
+        {
+          "path": "icons/rewards-activated-frames/32/30.png",
+          "size": 900,
+          "sha256": "26e6e0dae2dbe1fa15c72e09db958bfbf420606eb539df66ca8dc8579e9eb498"
+        },
+        {
+          "path": "icons/rewards-activated-frames/32/31.png",
+          "size": 897,
+          "sha256": "fde4c1246a51f5731c8004e07a8f1074de3fb783f5061a57960f356b167eeede"
+        },
+        {
+          "path": "icons/rewards-activated-frames/32/32.png",
+          "size": 899,
+          "sha256": "eebb893521e671e119861699e47d92dbdb32f86fe73109c202b13322405c0aac"
+        },
+        {
+          "path": "icons/rewards-activated-frames/32/33.png",
+          "size": 895,
+          "sha256": "f4d033654b0c41132d4a1593a6cb5b5135313aac6da08a0366035ad219014059"
+        },
+        {
+          "path": "icons/rewards-activated-frames/32/34.png",
+          "size": 891,
+          "sha256": "88ca19936ba0bb4fb52d771c85d0177f5eb0b7a0f83e0a2e29b82f18f73e97e0"
+        },
+        {
+          "path": "icons/rewards-activated-frames/32/35.png",
+          "size": 901,
+          "sha256": "afd38a228c8019f8ba91af45b7368cf4f2cd9c9db5fa5b3e140813303c0b6287"
+        },
+        {
+          "path": "icons/rewards-activated-frames/32/36.png",
+          "size": 905,
+          "sha256": "bd85d5ff6f5ada539e9a10796f9dbb0080513cc66c109896e186018148c0bc34"
+        },
+        {
+          "path": "icons/rewards-activated-frames/32/37.png",
+          "size": 922,
+          "sha256": "7fcdaef10910f18cf628f883547ec92328527b88b3de22549990621e94f95e66"
+        },
+        {
+          "path": "icons/rewards-activated-frames/32/38.png",
+          "size": 898,
+          "sha256": "06c9c8b2b6e4e4157abdd2a6ac2137197316c92014f281ee9f88b957d42ad4b9"
+        },
+        {
+          "path": "icons/rewards-activated-frames/32/39.png",
+          "size": 874,
+          "sha256": "9dd2a98a8ede18c5af9c93f705ae16a305eee08571f7b8154025d2d20de61df2"
+        },
+        {
+          "path": "icons/rewards-activated-frames/32/4.png",
+          "size": 835,
+          "sha256": "432ec5ebcfdc10c58dd746a209c88994d59164e5685bbd07faec30d3e495225c"
+        },
+        {
+          "path": "icons/rewards-activated-frames/32/40.png",
+          "size": 916,
+          "sha256": "c34f5cee3736bbfbd8b5a09eb3da15cd0639fb93a9c9e7c0f1c9e110a4264727"
+        },
+        {
+          "path": "icons/rewards-activated-frames/32/41.png",
+          "size": 864,
+          "sha256": "4a4d25e5b5dba4462031e8d0110ad138304a284e68eea6b4178feb36e4e8bfd2"
+        },
+        {
+          "path": "icons/rewards-activated-frames/32/42.png",
+          "size": 876,
+          "sha256": "42fb7d00a4992e1687fb9cebb6906e41ca2716058c23dadd7ea6fa5fff87efca"
+        },
+        {
+          "path": "icons/rewards-activated-frames/32/43.png",
+          "size": 810,
+          "sha256": "dc8001fafc394b3724ecebcc734cea96c182cbd4bdfc1e88f27a5fba0eaf235e"
+        },
+        {
+          "path": "icons/rewards-activated-frames/32/44.png",
+          "size": 815,
+          "sha256": "88eeeab2d68c4fea65cc9ebee6dac6cc2171c08c26e8b33348e307135b0bac86"
+        },
+        {
+          "path": "icons/rewards-activated-frames/32/45.png",
+          "size": 780,
+          "sha256": "197b7d4beb29387534aadda958907b43ede1ec81b0b3c2c38c28ded230a70197"
+        },
+        {
+          "path": "icons/rewards-activated-frames/32/46.png",
+          "size": 811,
+          "sha256": "c42428fe9579a402fe2b69605aa39b7e199bc9b4e44c33d63a1cce64df32a006"
+        },
+        {
+          "path": "icons/rewards-activated-frames/32/47.png",
+          "size": 825,
+          "sha256": "0b66502e7f0a91ae152ddd2dd43d085b6e1f18e2e73bf5b441267ed704b1fe90"
+        },
+        {
+          "path": "icons/rewards-activated-frames/32/48.png",
+          "size": 824,
+          "sha256": "ab17b18784bc2ba42637716a6bb7f3b1b21959464ccfd00a9bee8833e9bdee56"
+        },
+        {
+          "path": "icons/rewards-activated-frames/32/49.png",
+          "size": 784,
+          "sha256": "60a5b2725fbae6353c4f5d5c45d0a272588679692492a7f839f8fec815ab065d"
+        },
+        {
+          "path": "icons/rewards-activated-frames/32/5.png",
+          "size": 770,
+          "sha256": "ec5d2348dcbde187dc400783e4233d5532f8e6a944c072639bdcd5b118c99fe1"
+        },
+        {
+          "path": "icons/rewards-activated-frames/32/50.png",
+          "size": 759,
+          "sha256": "578476fe55946a005444b2884ceb697f990277900b7936c467984445d6c3cea2"
+        },
+        {
+          "path": "icons/rewards-activated-frames/32/51.png",
+          "size": 763,
+          "sha256": "fb8b1119b0a4a3579a753392bb161319171ce0d7f91fe4402a4ed8366e3eea9a"
+        },
+        {
+          "path": "icons/rewards-activated-frames/32/52.png",
+          "size": 714,
+          "sha256": "608a55e1cef2ac7156bbb9bac9d4311891a705043a31ec465801c8259b33d78c"
+        },
+        {
+          "path": "icons/rewards-activated-frames/32/53.png",
+          "size": 706,
+          "sha256": "7f5aa15dc9f20117f2717620724a583033e934b7986c878c348d0471fa928d44"
+        },
+        {
+          "path": "icons/rewards-activated-frames/32/54.png",
+          "size": 710,
+          "sha256": "747a4594c50069a15d691cc3bbe142df1f74786b5e74761035d9aeb3d570a82a"
+        },
+        {
+          "path": "icons/rewards-activated-frames/32/55.png",
+          "size": 747,
+          "sha256": "177c671ec75cddf2f496930cb8b0b9ec871524dd7c17181f9cb92cbedab6a1fe"
+        },
+        {
+          "path": "icons/rewards-activated-frames/32/56.png",
+          "size": 811,
+          "sha256": "ab9f307bcccffa67aca4020b54f01032db0ec53c96cdaee93839e338b25a6815"
+        },
+        {
+          "path": "icons/rewards-activated-frames/32/57.png",
+          "size": 852,
+          "sha256": "06845398725ba06d93887337f749faf2cf595c1e69f65b51095ac65675c4f479"
+        },
+        {
+          "path": "icons/rewards-activated-frames/32/58.png",
+          "size": 858,
+          "sha256": "61a3f8d56fe3a5d216c14dccf130e5e3152765d47102fff3e3eead492935655a"
+        },
+        {
+          "path": "icons/rewards-activated-frames/32/59.png",
+          "size": 872,
+          "sha256": "53b00fe924e9667f0bb095f22bce254744d3b7365d386761ac7df3b20d28424f"
+        },
+        {
+          "path": "icons/rewards-activated-frames/32/6.png",
+          "size": 751,
+          "sha256": "11a60eb1481d684e3836d12e8b7ff29ad89fff35f2644588fd9877020a95c0da"
+        },
+        {
+          "path": "icons/rewards-activated-frames/32/60.png",
+          "size": 865,
+          "sha256": "71d858271690ee5d511fc849efa7cb3e9ebfb298951e4997861225afd52cc499"
+        },
+        {
+          "path": "icons/rewards-activated-frames/32/61.png",
+          "size": 867,
+          "sha256": "eef189adb13af2ee1c2a3dfb3ec4b1a660bf0ca609d102475bbe280c6dab2848"
+        },
+        {
+          "path": "icons/rewards-activated-frames/32/62.png",
+          "size": 881,
+          "sha256": "ccf618f462bfc95422190e3f89f389a15e3e912733723d8d4b0c4436e25d13c8"
+        },
+        {
+          "path": "icons/rewards-activated-frames/32/7.png",
+          "size": 741,
+          "sha256": "78398a052dd7a1a0c67b25cba4cfd4b933111a3f1b2a65af470eed67df99da83"
+        },
+        {
+          "path": "icons/rewards-activated-frames/32/8.png",
+          "size": 737,
+          "sha256": "c6fa79cb145b0c7be0fe036b8a7f3810da12e558344c14949f7e1d239a4dee57"
+        },
+        {
+          "path": "icons/rewards-activated-frames/32/9.png",
+          "size": 695,
+          "sha256": "590e58c8fcad86feeae061075f4a76d44d3c5b9eee0736e30e8b242269c08a6a"
+        },
+        {
+          "path": "icons/rewards-active-16.png",
+          "size": 465,
+          "sha256": "df9276e7907c9c4e2876952387ac484d77b5c869cdaaae822242f90b99ff456d"
+        },
+        {
+          "path": "icons/rewards-active-19-dev.png",
+          "size": 533,
+          "sha256": "da636f510e80a500d66c3a7414cb6c31345465e2eb66aa6b52f3dcec9797fb84"
+        },
+        {
+          "path": "icons/rewards-active-19-si.png",
+          "size": 446,
+          "sha256": "2e3d2cd02e88ca37f51dee5f0c1e417606a833f5127fe9320563c85d832bb30d"
+        },
+        {
+          "path": "icons/rewards-active-19.png",
+          "size": 598,
+          "sha256": "c49db777db26d6bd3fabee98a3861a0bcfd334e6b1355770e35992baf526ca59"
+        },
+        {
+          "path": "icons/rewards-active-24.png",
+          "size": 676,
+          "sha256": "8b288eeab375897854818334ee635d81290de5aa3236a9662fe54fda93493917"
+        },
+        {
+          "path": "icons/rewards-active-32.png",
+          "size": 822,
+          "sha256": "324abfe817f1db3d561f5c1ae12225ac8f8b5bfa6116c105372e6a3ddd9d0b39"
+        },
+        {
+          "path": "icons/rewards-active-38-dev.png",
+          "size": 948,
+          "sha256": "c134c91c99eae8c0aa359325377a81f7fb4e9cc644ac2be99678887749275ad4"
+        },
+        {
+          "path": "icons/rewards-active-38-si.png",
+          "size": 693,
+          "sha256": "d02c6d5e21ac91c1a9072cdb1535617dd472c3ac89fa676d7e6621e1708bc7a4"
+        },
+        {
+          "path": "icons/rewards-active-38.png",
+          "size": 1000,
+          "sha256": "2b6bd50ca79c653ed82656cdd577abbeca5298ec873e75134a7c897076004451"
+        },
+        {
+          "path": "icons/rewards-active-48.png",
+          "size": 1151,
+          "sha256": "71a7dd80f72aafb4eff7bd7a5ab41d2205e5da1641fb0de0c1e12034e26bec46"
+        },
+        {
+          "path": "icons/sf/honey-logo-14.png",
+          "size": 507,
+          "sha256": "2c32de2afa746dac7a8d7f649a982a82a3a17ff102e05bc0d92e670259c784a1"
+        },
+        {
+          "path": "icons/sf/honey-logo-14@2x.png",
+          "size": 1073,
+          "sha256": "e52fcf6250aa6b3566664148ba17b5cfd71ef30b503e212c307e4a514f3dffe5"
+        },
+        {
+          "path": "icons/sf/Icon-24.png",
+          "size": 658,
+          "sha256": "c8ec1ef14fd80ae8eacc9e7f7ed873aef96d69149db712893165717a12eec90d"
+        },
+        {
+          "path": "icons/sf/Icon-32.png",
+          "size": 895,
+          "sha256": "979eaad7b40a51868a7ce9a795c2f50b1e5229540b2a6b3982a1a108a3848011"
+        },
+        {
+          "path": "icons/sf/Icon-64.png",
+          "size": 1661,
+          "sha256": "7fd3d07b2e69d8ea9590458c90d92618269681dabff68bfb1c21321a655f314b"
+        },
+        {
+          "path": "manifest.json",
+          "size": 1636,
+          "sha256": "c37e5f6ae86dbdeffc1230ab881d549bdbed65a585fc2d65bcb62f955f26b112"
+        },
+        {
+          "path": "offscreen/offscreen.html",
+          "size": 43,
+          "sha256": "80a127e2d7324df9da254f172a2c02f0e57e7baaad104111fd17507c7c18ebde"
+        },
+        {
+          "path": "paypal/default-css.min.css",
+          "size": 5564,
+          "sha256": "5ab643a5e60197cbc66fde248a11ef566b1051a06bf0fe42086815d8ef7f9773"
+        },
+        {
+          "path": "paypal/meta.js",
+          "size": 198,
+          "sha256": "e4b32f1d9dafbbedb223ea3bf1bdedd5e9e3a2cfdfd537aa79f800a40c472e05"
+        },
+        {
+          "path": "popover/popover.html",
+          "size": 450,
+          "sha256": "7bd5b623da1c1225be3afd8f6235d84ccd80b1567f8c5881c8cf66aa6bf3c7b9"
+        },
+        {
+          "path": "proxies/requestProxies.js",
+          "size": 1089,
+          "sha256": "682560ef50192ad159a7c7dea540c3029572aef3caa1fb1dd969f46a81676ce0"
+        }
+      ],
+      "manifest": "{\n\"update_url\": \"https://clients2.google.com/service/update2/crx\",\n\n  \"manifest_version\": 3,\n  \"name\": \"__MSG_Honey_Title__\",\n  \"version\": \"19.8.0\",\n  \"description\": \"__MSG_Automatically_find_and_apply_coupon_codes_when_you_shop_online__\",\n  \"default_locale\": \"en\",\n  \"content_security_policy\": {\n    \"extension_pages\": \"script-src 'self'; object-src 'self';\",\n    \"isolated_world\": \"script-src 'self'; object-src 'self';\"\n  },\n  \"background\": {\n    \"service_worker\": \"h0.js\"\n  },\n  \"content_scripts\": [\n    {\n      \"js\": [\n        \"h1-check.js\"\n      ],\n      \"run_at\": \"document_end\",\n      \"match_about_blank\": false,\n      \"all_frames\": false,\n      \"matches\": [\n        \"http://*/*\",\n        \"https://*/*\"\n      ]\n    }\n  ],\n  \"web_accessible_resources\": [\n    {\n      \"resources\": [\n        \"checkoutPaypal/*\",\n        \"extensionMixinScripts/*\",\n        \"images/*\",\n        \"offscreen/*\",\n        \"paypal/*\",\n        \"proxies/*\"\n      ],\n      \"matches\": [\n        \"http://*/*\",\n        \"https://*/*\"\n      ]\n    }\n  ],\n  \"permissions\": [\n    \"alarms\",\n    \"cookies\",\n    \"storage\",\n    \"unlimitedStorage\",\n    \"scripting\",\n    \"webRequest\",\n    \"offscreen\"\n  ],\n  \"host_permissions\": [\n    \"http://*/*\",\n    \"https://*/*\"\n  ],\n  \"icons\": {\n    \"16\": \"icons/honey-logo-16.png\",\n    \"48\": \"icons/honey-logo-48.png\",\n    \"128\": \"icons/honey-logo-128.png\"\n  },\n  \"action\": {\n    \"default_title\": \"PayPal Honey\",\n    \"default_icon\": {\n      \"16\": \"icons/default-16.png\",\n      \"19\": \"icons/default-19.png\",\n      \"32\": \"icons/default-32.png\",\n      \"38\": \"icons/default-38.png\"\n    },\n    \"default_popup\": \"popover/popover.html\"\n  }\n}",
+      "review": null,
+      "addresses": [],
+      "coverage": {
+        "scripts": 26,
+        "parsed": 26,
+        "textOnly": [],
+        "addressLists": [],
+        "skipped": [],
+        "libraryDataFrom": "2026-12-22"
+      }
+    }
+  ]
+}

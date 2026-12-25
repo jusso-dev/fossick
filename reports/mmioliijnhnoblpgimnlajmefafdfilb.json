@@ -1,0 +1,736 @@
+{
+  "$schema": "https://fossick.middler.io/schema/results-1.json",
+  "schema": "fossick.results/1",
+  "tool": "Fossick 0.2.0",
+  "exported": "2026-12-23T04:24:33.577Z",
+  "count": 1,
+  "results": [
+    {
+      "schema": "fossick.report/1",
+      "tool": "Fossick 0.2.0",
+      "analysedAt": "2026-12-23T04:24:32.030Z",
+      "identity": {
+        "id": "mmioliijnhnoblpgimnlajmefafdfilb",
+        "name": "Shazam: Find song names from your browser",
+        "version": "2.7.0",
+        "description": "Identify music, search lyrics & more",
+        "author": "",
+        "homepage": "https://www.shazam.com/apps",
+        "manifestVersion": 3,
+        "browser": "chromium",
+        "icon": "data:image/png;base64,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"
+      },
+      "level": "low",
+      "access": {
+        "score": 20,
+        "level": "low",
+        "raw": 22,
+        "parts": [
+          {
+            "category": "permissions",
+            "severity": "high",
+            "points": 20,
+            "share": 18
+          },
+          {
+            "category": "surface",
+            "severity": "low",
+            "points": 2,
+            "share": 2
+          }
+        ]
+      },
+      "code": {
+        "score": 13,
+        "level": "low",
+        "raw": 14,
+        "parts": [
+          {
+            "category": "behaviour",
+            "severity": "medium",
+            "points": 14,
+            "share": 13
+          }
+        ]
+      },
+      "decision": null,
+      "signature": {
+        "status": "store",
+        "signedBy": "Chrome Web Store",
+        "summary": "Signatures verified. Published through Chrome Web Store and unchanged since."
+      },
+      "source": {
+        "name": "mmioliijnhnoblpgimnlajmefafdfilb.crx",
+        "kind": "crx",
+        "size": 628606,
+        "sha256": "e6596433db464e4e70f5f150a11b3a098f3bb6da550a2da56e25ea1226f61ac1"
+      },
+      "listing": {
+        "store": "chrome",
+        "url": "https://chromewebstore.google.com/detail/mmioliijnhnoblpgimnlajmefafdfilb",
+        "name": "Shazam: Find song names from your browser",
+        "publisher": null,
+        "users": "5,000,000",
+        "rating": "4.7",
+        "updated": null
+      },
+      "capabilities": [
+        "Read and change pages on www.shazam.com and amp.shazam.com",
+        "Record the video and audio of a tab"
+      ],
+      "findings": [
+        {
+          "id": "permission:tabCapture",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "high",
+          "points": 20,
+          "title": "Can record the video and audio of a tab",
+          "detail": "Record the video and audio of a tab.",
+          "api": "tabCapture",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 3,
+              "column": 704,
+              "offset": 770,
+              "length": 12,
+              "excerpt": "…ult_icon\":\"icon-38.png\"},\"permissions\":[\"tabCapture\",\"storage\",\"unlimitedStorage\"],\"icons\":{\"128\":\"icon-128.png\"},\"content_scripts\":[{\"matches\":[\"*://www.shazam.com/*\",\"*://amp.sha…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "screen-capture",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "medium",
+          "points": 8,
+          "title": "Captures what is on screen",
+          "detail": "Screenshots or recordings of tabs can include anything visible. Check when it happens and where the image goes.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "popup.bundle.js",
+              "line": 39,
+              "column": 198035,
+              "offset": 388718,
+              "length": 382,
+              "excerpt": "…l,a=null,i=null,o=\"no\",s=0;const l=()=>{chrome.tabCapture.capture({audio:!0},e=>{a=e,r=new AudioContext;const t=r.createMediaStreamSource(e);\"no\"!==o&&\"pending\"!==o||(i=new Date);l…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "devtools",
+          "axis": "access",
+          "category": "surface",
+          "severity": "low",
+          "points": 2,
+          "title": "Adds a developer tools panel",
+          "detail": "While developer tools are open, it can inspect the page being debugged.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 3,
+              "column": 916,
+              "offset": 982,
+              "length": 15,
+              "excerpt": "….bundle.js\"],\"run_at\":\"document_idle\"}],\"devtools_page\":\"devtools.html\",\"web_accessible_resources\":[{\"resources\":[\"content.styles.css\",\"icon-128.png\",\"icon-38.png\",\"*.jpeg\",\"*.wasm…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "key-listener",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Listens for key presses",
+          "detail": "Most often used for keyboard shortcuts. It matters more in a script that runs on every page.",
+          "api": null,
+          "attack": null,
+          "count": 2,
+          "evidence": [
+            {
+              "path": "popup.bundle.js",
+              "line": 1,
+              "column": 13117,
+              "offset": 13116,
+              "length": 39,
+              "excerpt": "…r]=i.useState();T(()=>(Y()&&r(\"button\"),document.addEventListener(\"keydown\",me),()=>{document.removeEventListener(\"keydown\",me)}),[]);const a={ref:t,tabIndex:0,role:n,\"aria-hidden\"…"
+            },
+            {
+              "path": "popup.bundle.js",
+              "line": 1,
+              "column": 17986,
+              "offset": 17985,
+              "length": 31,
+              "excerpt": "…__outsidePressBubbles=z;const t=I(c);h&&t.addEventListener(\"keydown\",P),C&&t.addEventListener(p,E);let i=[];return y&&(H(u)&&(i=(0,r.v9)(u)),H(c)&&(i=i.concat((0,r.v9)(c))),!H(l)&&…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "html-sink",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Writes HTML built at run time",
+          "detail": "If page or server content reaches innerHTML unfiltered, it can lead to script injection. Common in ordinary code, so treat this as a pointer for manual review.",
+          "api": null,
+          "attack": null,
+          "count": 2,
+          "evidence": [
+            {
+              "path": "popup.bundle.js",
+              "line": 12,
+              "column": 12906,
+              "offset": 66945,
+              "length": 88,
+              "excerpt": "…|\"innerHTML\"in e)e.innerHTML=t;else{for((ue=ue||document.createElement(\"div\")).innerHTML=\"<svg>\"+t.valueOf().toString()+\"</svg>\",t=ue.firstChild;e.firstChild;)e.removeChild(e.first…"
+            },
+            {
+              "path": "popup.bundle.js",
+              "line": 12,
+              "column": 12883,
+              "offset": 66922,
+              "length": 13,
+              "excerpt": "…/svg\"!==e.namespaceURI||\"innerHTML\"in e)e.innerHTML=t;else{for((ue=ue||document.createElement(\"div\")).innerHTML=\"<svg>\"+t.valueOf().toString()+\"</svg>\",t=ue.firstChild;e.firstChild…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "message-no-origin",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Accepts window messages without an obvious origin check",
+          "detail": "Any page or frame can post a message. The handler doesn't appear to check who sent it.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "11.bundle.js",
+              "line": 1,
+              "column": 30,
+              "offset": 29,
+              "length": 163,
+              "excerpt": "(()=>{self.addEventListener&&self.addEventListener(\"message\",function(a){if(\"getSigX\"===a.data.type)self.importScripts(a.data.sigxJSPath),e(a.data.audioF32,a.data.index,…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "wasm",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "info",
+          "points": 0,
+          "title": "Runs WebAssembly",
+          "detail": "Compiled code is much harder to review than JavaScript, and Fossick does not analyse it.",
+          "api": null,
+          "attack": null,
+          "count": 2,
+          "evidence": [
+            {
+              "path": "8f9fb4225afac2882f56.js",
+              "line": 1,
+              "column": 9944,
+              "offset": 9943,
+              "length": 28,
+              "excerpt": "…BinaryPromise().then(function(n){return WebAssembly.instantiate(n,e)}).then(function(e){return e}).then(n,function(e){err(\"failed to asynchronously prepare wasm: \"+e),abort(e)})}if…"
+            },
+            {
+              "path": "8f9fb4225afac2882f56.js",
+              "line": 1,
+              "column": 10536,
+              "offset": 10535,
+              "length": 37,
+              "excerpt": "…\"same-origin\"}).then(function(n){return WebAssembly.instantiateStreaming(n,e).then(r,function(e){return err(\"wasm streaming compile failed: \"+e),err(\"falling back to ArrayBuffer in…"
+            }
+          ],
+          "links": []
+        }
+      ],
+      "permissions": [
+        {
+          "name": "tabCapture",
+          "severity": "high",
+          "summary": "Record the video and audio of a tab.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "storage",
+          "severity": "info",
+          "summary": "Save its own settings.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        },
+        {
+          "name": "unlimitedStorage",
+          "severity": "info",
+          "summary": "Save more of its own data than the usual limit.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        }
+      ],
+      "hosts": [
+        {
+          "pattern": "*://www.shazam.com/*",
+          "scope": "site",
+          "host": "www.shazam.com",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "*://amp.shazam.com/*",
+          "scope": "site",
+          "host": "amp.shazam.com",
+          "sensitive": null,
+          "from": "content script"
+        }
+      ],
+      "contentScripts": [
+        {
+          "matches": [
+            "*://www.shazam.com/*",
+            "*://amp.shazam.com/*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "contentScript.bundle.js"
+          ],
+          "css": [],
+          "runAt": "document_idle",
+          "allFrames": false,
+          "world": "ISOLATED",
+          "scope": "site"
+        }
+      ],
+      "csp": [
+        {
+          "scope": "extension pages",
+          "declared": true,
+          "raw": "script-src 'self' 'wasm-unsafe-eval'; object-src 'self';",
+          "directives": [
+            {
+              "name": "script-src",
+              "values": [
+                "'self'",
+                "'wasm-unsafe-eval'"
+              ]
+            },
+            {
+              "name": "object-src",
+              "values": [
+                "'self'"
+              ]
+            }
+          ]
+        }
+      ],
+      "endpoints": [
+        {
+          "host": "www.shazam.com",
+          "called": true,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.shazam.com/services/webrec/country",
+            "https://www.shazam.com/applemusic/track/",
+            "https://www.shazam.com/services/webrec/match_extensionv2",
+            "https://www.shazam.com/services/config/features/website.json"
+          ],
+          "files": [
+            "popup.bundle.js"
+          ]
+        },
+        {
+          "host": "amp.shazam.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://amp.shazam.com/count/v2/web/track/"
+          ],
+          "files": [
+            "popup.bundle.js"
+          ]
+        },
+        {
+          "host": "beacon.shazam.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://beacon.shazam.com/beacons/api/v1/beacon/%7Bappname"
+          ],
+          "files": [
+            "popup.bundle.js"
+          ]
+        },
+        {
+          "host": "chrome.google.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://chrome.google.com/webstore/detail/shazam-identify-songs-fro/mmioliijnhnoblpgimnlajmefafdfilb/reviews"
+          ],
+          "files": [
+            "popup.bundle.js"
+          ]
+        },
+        {
+          "host": "github.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://github.com/date-fns/date-fns/blob/master/docs/upgradeGuide.md",
+            "https://github.com/date-fns/date-fns/blob/master/docs/unicodeTokens.md",
+            "https://github.com/uuidjs/uuid"
+          ],
+          "files": [
+            "popup.bundle.js"
+          ]
+        },
+        {
+          "host": "music.amazon.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://music.amazon.com/search/"
+          ],
+          "files": [
+            "popup.bundle.js"
+          ]
+        },
+        {
+          "host": "music.youtube.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://music.youtube.com/search?q="
+          ],
+          "files": [
+            "popup.bundle.js"
+          ]
+        },
+        {
+          "host": "open.spotify.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://open.spotify.com/search/"
+          ],
+          "files": [
+            "popup.bundle.js"
+          ]
+        },
+        {
+          "host": "soundcloud.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://soundcloud.com/search?q="
+          ],
+          "files": [
+            "popup.bundle.js"
+          ]
+        },
+        {
+          "host": "www.youtube.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.youtube.com/results?search_query="
+          ],
+          "files": [
+            "popup.bundle.js"
+          ]
+        },
+        {
+          "host": "developer.mozilla.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "https://developer.mozilla.org/en/docs/Web/HTML/CORS_enabled_image"
+          ],
+          "files": [
+            "popup.bundle.js"
+          ]
+        },
+        {
+          "host": "reactjs.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "https://reactjs.org/docs/error-decoder.html?invariant="
+          ],
+          "files": [
+            "popup.bundle.js"
+          ]
+        },
+        {
+          "host": "www.w3.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "http://www.w3.org/1999/xlink",
+            "http://www.w3.org/XML/1998/namespace",
+            "http://www.w3.org/2000/svg",
+            "http://www.w3.org/1998/Math/MathML",
+            "http://www.w3.org/1999/xhtml"
+          ],
+          "files": [
+            "popup.bundle.js"
+          ]
+        }
+      ],
+      "libraries": [
+        {
+          "name": "react-dom",
+          "version": "18.3.1",
+          "path": "popup.bundle.js",
+          "detectedBy": "file content",
+          "vulnerabilities": []
+        }
+      ],
+      "files": [
+        {
+          "path": "_locales/cs/messages.json",
+          "size": 3234,
+          "sha256": "df0ddfd7f5d67b68289e180d1ccf0e7001be62b848bb02b732ac26bbdfd20003"
+        },
+        {
+          "path": "_locales/de/messages.json",
+          "size": 3312,
+          "sha256": "855adcfc37b81f7785153839839a5bf201266c9ed79add944f26cf8dfe1b3627"
+        },
+        {
+          "path": "_locales/default/en-US.json",
+          "size": 3602,
+          "sha256": "d353c503900362afa9a535e6770596610e17245acce83c119780c7ddd0d357ff"
+        },
+        {
+          "path": "_locales/default/extension-en-GB.json",
+          "size": 3517,
+          "sha256": "82394ffabefa49209a4eed6a9027fc0847a822c129ae55239420355652be4b8c"
+        },
+        {
+          "path": "_locales/el/messages.json",
+          "size": 4531,
+          "sha256": "9ae8d8b36aecd3e6e0261605d95db97af2928f403d3f10743b62214a4ada32ce"
+        },
+        {
+          "path": "_locales/en_GB/messages.json",
+          "size": 2988,
+          "sha256": "f81258770559406fc0cb6723620c175a369bbba6ba0f2bc2eca6ac116308a48a"
+        },
+        {
+          "path": "_locales/en/messages.json",
+          "size": 2928,
+          "sha256": "a86866405bd8327a1d0c3f58076870c7a1061229245cbe26c565ccc44beee478"
+        },
+        {
+          "path": "_locales/es/messages.json",
+          "size": 3244,
+          "sha256": "ff6b84785f82648e8051b1f7cfbeb82d20f61a2d90d189414a5f288885ced6eb"
+        },
+        {
+          "path": "_locales/fr/messages.json",
+          "size": 3364,
+          "sha256": "1e91cd5b7d4ea5bd7fa5807ae0de60e6862e304a3c814b1a7e2940e9d1e593b2"
+        },
+        {
+          "path": "_locales/hi/messages.json",
+          "size": 4883,
+          "sha256": "0a7c86d0907f4a1257755c11c2bdeeff93df0346862c2b244cce46d70520e300"
+        },
+        {
+          "path": "_locales/id/messages.json",
+          "size": 3092,
+          "sha256": "befccb8b78b5ab0b6fbe28327af2d19edcb4a11c1fcc5bce36abc93dfd79d51d"
+        },
+        {
+          "path": "_locales/it/messages.json",
+          "size": 3217,
+          "sha256": "cf11dced7d8021ba4c77a99a2acfaf2ad91da8ba707286d82ca17bb0f9812797"
+        },
+        {
+          "path": "_locales/ja/messages.json",
+          "size": 3624,
+          "sha256": "dcc8ac2524a3f223a329bccce2b5eaafb26c8b2514276fcf205065b30ac0cf2d"
+        },
+        {
+          "path": "_locales/ko/messages.json",
+          "size": 3484,
+          "sha256": "97b04649edcde54378ac37bf9869e9409e579d5fda4daff30d787581317a30c9"
+        },
+        {
+          "path": "_locales/nl/messages.json",
+          "size": 3243,
+          "sha256": "313f9100746f2e55b5d6d9d59cfd26e871a34d629455ded8934ecc7aa8813c02"
+        },
+        {
+          "path": "_locales/pl/messages.json",
+          "size": 3202,
+          "sha256": "541912406ae3943ad7628331ae4e999405cc7ae2f780e0f2353af5272802da1b"
+        },
+        {
+          "path": "_locales/pt_BR/messages.json",
+          "size": 3285,
+          "sha256": "fbdcbeae3e42a2d264e0eab3f1c93980a515b1421591ded8e58bfe90cf38f06f"
+        },
+        {
+          "path": "_locales/pt_PT/messages.json",
+          "size": 3249,
+          "sha256": "8950635ca954eb85757f22856040d74bafc83e9f8e762aaeef5de4a10c36306b"
+        },
+        {
+          "path": "_locales/ru/messages.json",
+          "size": 3862,
+          "sha256": "7f38dc197ebf46b5061ac2d58dad10f9a7712671149116f451fc080bf83a7b80"
+        },
+        {
+          "path": "_locales/sk/messages.json",
+          "size": 3261,
+          "sha256": "8bcde15651057af5d4581ab1e0f22a341a8dc26947516dd833e97de67c7805ad"
+        },
+        {
+          "path": "_locales/tr/messages.json",
+          "size": 3175,
+          "sha256": "497bfddadf2256514b917198286b56e8b22db96e5ee6a6008e1d91967dd9f4a7"
+        },
+        {
+          "path": "_locales/uk/messages.json",
+          "size": 4188,
+          "sha256": "93848f5b8252506607d6565c35608ead8ec87632807f7bf311ddab6defb4ecaf"
+        },
+        {
+          "path": "_locales/zh_CN/messages.json",
+          "size": 3042,
+          "sha256": "b0e38c913352f85484ef2b03805dd42efb256d88d2e5095b42279b387c366511"
+        },
+        {
+          "path": "_locales/zh_TW/messages.json",
+          "size": 3056,
+          "sha256": "70d59197abed5a72822f642d8a82444e214e629d3d6ca173d084f29330b5fc84"
+        },
+        {
+          "path": "_metadata/verified_contents.json",
+          "size": 5772,
+          "sha256": "c45076c5433a8e82b9bfee6feb028f5c20e93a5320b089e79e92e8bd58efa20b"
+        },
+        {
+          "path": "11.bundle.js",
+          "size": 426,
+          "sha256": "7d5f5786eb1ba3ce6de67a2defdb13899976e4fb26cc626d9bd8e985e5063c39"
+        },
+        {
+          "path": "8f9fb4225afac2882f56.js",
+          "size": 31270,
+          "sha256": "6efa11980f462048fde2b6d45bc944a221f837f47c3bb86e356f335e240318e8"
+        },
+        {
+          "path": "assets/nocoverart.jpeg",
+          "size": 11717,
+          "sha256": "d2b9402904d2691df9159e32ab6176c1ed0274b77342616f3eb446f3ffe9db12"
+        },
+        {
+          "path": "background.bundle.js",
+          "size": 404,
+          "sha256": "363a731cdd09c8e99b444c0020edef19913d51e0f81d161aa6d716d16d370a98"
+        },
+        {
+          "path": "content.styles.css",
+          "size": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "contentScript.bundle.js",
+          "size": 600,
+          "sha256": "571496fad5a05d93266a38efe27b9923e4467be819d5fa76dd8b665965d821d8"
+        },
+        {
+          "path": "f384fe9d9d59f3750003.wasm",
+          "size": 231490,
+          "sha256": "7f05d1d98ce4778bcd7eeed995e6365aa86b7191f0de4a8c1b5a67bd09d13430"
+        },
+        {
+          "path": "icon-128.png",
+          "size": 5392,
+          "sha256": "9fbe392f38e92dd2d8a92b5e4d3717f28276e28d429fcd0c0994eaada88d1023"
+        },
+        {
+          "path": "icon-38.png",
+          "size": 1800,
+          "sha256": "ef33b479faf5ade3e0f5c9b5f8ccbf78838ce8e90c832becdb127fc40fa919f6"
+        },
+        {
+          "path": "manifest.json",
+          "size": 1245,
+          "sha256": "dcf997e0245f16426699e90cb3204815685b9df2bf661aa5f3ac9b9ebc754875"
+        },
+        {
+          "path": "popup.bundle.js",
+          "size": 775099,
+          "sha256": "d088ca700ff978af5ea186614a5f059e58e3accdbe44cb66506e26195177e706"
+        },
+        {
+          "path": "popup.html",
+          "size": 209,
+          "sha256": "cf96d96f1dafc7b9d1304ac364c7259563cd811abce660b481f62d8c5d991ede"
+        },
+        {
+          "path": "sigx.wasm",
+          "size": 231490,
+          "sha256": "7f05d1d98ce4778bcd7eeed995e6365aa86b7191f0de4a8c1b5a67bd09d13430"
+        }
+      ],
+      "manifest": "{\n\"update_url\": \"https://clients2.google.com/service/update2/crx\",\n\"description\":\"__MSG_extDesc__\",\"version\":\"2.7.0\",\"manifest_version\":3,\"name\":\"__MSG_extName__\",\"homepage_url\":\"https://www.shazam.com/apps\",\"default_locale\":\"en\",\"key\":\"MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAgZF5kkaSe9YRaEshk1NXz0FkztiyoZ+EVgb4jfSTvG34JIPpDDi2vB/f9DQmSMUIowAYEM2wD6Etwl4Fq28wUaAFbDUBiNqFQr8aUSNypc03i2VyFht/38k6f2fDtsJBCURYXm0NMz7bayJZPAMuYt2Tn6QaaItHLVmEY3vgLG7cl5a9zUau8YGX2T8w7g2KiHDcV1F8AxOalX4jlGNXpjZ/p7svxw8XNqgBe9B4PPkfExMP8yr/8TVJyXQ9w9zch/J/wFqxbt83FZ+M8wkttYpbYa1D3KxC3PQBEIRjYeuvotXcwwOxHS41H8gzrlQb28Gh0RcvVJUhmtxSHFkJGwIDAQAB\",\"background\":{\"service_worker\":\"background.bundle.js\"},\"action\":{\"default_popup\":\"popup.html\",\"default_icon\":\"icon-38.png\"},\"permissions\":[\"tabCapture\",\"storage\",\"unlimitedStorage\"],\"icons\":{\"128\":\"icon-128.png\"},\"content_scripts\":[{\"matches\":[\"*://www.shazam.com/*\",\"*://amp.shazam.com/*\"],\"js\":[\"contentScript.bundle.js\"],\"run_at\":\"document_idle\"}],\"devtools_page\":\"devtools.html\",\"web_accessible_resources\":[{\"resources\":[\"content.styles.css\",\"icon-128.png\",\"icon-38.png\",\"*.jpeg\",\"*.wasm\"],\"matches\":[]}],\"content_security_policy\":{\"extension_pages\":\"script-src 'self' 'wasm-unsafe-eval'; object-src 'self';\"}}",
+      "review": null,
+      "addresses": [],
+      "coverage": {
+        "scripts": 5,
+        "parsed": 5,
+        "textOnly": [],
+        "addressLists": [],
+        "skipped": [],
+        "libraryDataFrom": "2026-12-22"
+      }
+    }
+  ]
+}

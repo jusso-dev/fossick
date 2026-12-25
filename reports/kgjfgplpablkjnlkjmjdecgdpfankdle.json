@@ -1,0 +1,853 @@
+{
+  "$schema": "https://fossick.middler.io/schema/results-1.json",
+  "schema": "fossick.results/1",
+  "tool": "Fossick 0.2.0",
+  "exported": "2026-12-23T04:23:39.768Z",
+  "count": 1,
+  "results": [
+    {
+      "schema": "fossick.report/1",
+      "tool": "Fossick 0.2.0",
+      "analysedAt": "2026-12-23T04:23:38.412Z",
+      "identity": {
+        "id": "kgjfgplpablkjnlkjmjdecgdpfankdle",
+        "name": "Zoom Chrome Extension",
+        "version": "1.9.17",
+        "description": "Schedule Zoom meetings directly from Google Calendar",
+        "author": "",
+        "homepage": "https://chrome.google.com/webstore/detail/zoom-scheduler/kgjfgplpablkjnlkjmjdecgdpfankdle",
+        "manifestVersion": 3,
+        "browser": "chromium",
+        "icon": "data:image/png;base64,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"
+      },
+      "level": "low",
+      "access": {
+        "score": 21,
+        "level": "low",
+        "raw": 24,
+        "parts": [
+          {
+            "category": "sites",
+            "severity": "high",
+            "points": 22,
+            "share": 19
+          },
+          {
+            "category": "surface",
+            "severity": "low",
+            "points": 2,
+            "share": 2
+          }
+        ]
+      },
+      "code": {
+        "score": 6,
+        "level": "low",
+        "raw": 6,
+        "parts": [
+          {
+            "category": "behaviour",
+            "severity": "low",
+            "points": 6,
+            "share": 6
+          }
+        ]
+      },
+      "decision": null,
+      "signature": {
+        "status": "store",
+        "signedBy": "Chrome Web Store",
+        "summary": "Signatures verified. Published through Chrome Web Store and unchanged since."
+      },
+      "source": {
+        "name": "kgjfgplpablkjnlkjmjdecgdpfankdle.crx",
+        "kind": "crx",
+        "size": 323749,
+        "sha256": "3c81de6772dcca8bf88001c0339e563cea55cc7172e443a7695334dd3ea3e11d"
+      },
+      "listing": {
+        "store": "chrome",
+        "url": "https://chromewebstore.google.com/detail/kgjfgplpablkjnlkjmjdecgdpfankdle",
+        "name": "Zoom Chrome Extension",
+        "publisher": null,
+        "users": "8,000,000",
+        "rating": "3.8",
+        "updated": null
+      },
+      "capabilities": [
+        "Read and change pages on www.google.com, calendar.google.com, zoom.us and 1 more"
+      ],
+      "findings": [
+        {
+          "id": "sites-sensitive",
+          "axis": "access",
+          "category": "sites",
+          "severity": "high",
+          "points": 20,
+          "title": "Has access to Google",
+          "detail": "These sites hold mail, files, money, code or sign-in details. Confirm the extension needs them for what it says it does.",
+          "api": null,
+          "attack": null,
+          "count": 4,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 3,
+              "column": 336,
+              "offset": 402,
+              "length": 33,
+              "excerpt": "…unlimitedStorage\"],\"host_permissions\":[\"https://www.google.com/calendar/*\",\"https://calendar.google.com/calendar/*\",\"https://*.zoom.us/*\",\"https://*.zoom.com/*\"],\"content_security_…"
+            },
+            {
+              "path": "manifest.json",
+              "line": 3,
+              "column": 372,
+              "offset": 438,
+              "length": 38,
+              "excerpt": "…\":[\"https://www.google.com/calendar/*\",\"https://calendar.google.com/calendar/*\",\"https://*.zoom.us/*\",\"https://*.zoom.com/*\"],\"content_security_policy\":{\"script-src\":\"'self' https:…"
+            },
+            {
+              "path": "manifest.json",
+              "line": 3,
+              "column": 336,
+              "offset": 402,
+              "length": 33,
+              "excerpt": "…unlimitedStorage\"],\"host_permissions\":[\"https://www.google.com/calendar/*\",\"https://calendar.google.com/calendar/*\",\"https://*.zoom.us/*\",\"https://*.zoom.com/*\"],\"content_security_…"
+            },
+            {
+              "path": "manifest.json",
+              "line": 3,
+              "column": 372,
+              "offset": 438,
+              "length": 38,
+              "excerpt": "…\":[\"https://www.google.com/calendar/*\",\"https://calendar.google.com/calendar/*\",\"https://*.zoom.us/*\",\"https://*.zoom.com/*\"],\"content_security_policy\":{\"script-src\":\"'self' https:…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "sites-named",
+          "axis": "access",
+          "category": "sites",
+          "severity": "low",
+          "points": 2,
+          "title": "Has access to 2 named sites",
+          "detail": "Access is limited to zoom.us and zoom.com.",
+          "api": null,
+          "attack": null,
+          "count": 4,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 3,
+              "column": 336,
+              "offset": 402,
+              "length": 33,
+              "excerpt": "…unlimitedStorage\"],\"host_permissions\":[\"https://www.google.com/calendar/*\",\"https://calendar.google.com/calendar/*\",\"https://*.zoom.us/*\",\"https://*.zoom.com/*\"],\"content_security_…"
+            },
+            {
+              "path": "manifest.json",
+              "line": 3,
+              "column": 372,
+              "offset": 438,
+              "length": 38,
+              "excerpt": "…\":[\"https://www.google.com/calendar/*\",\"https://calendar.google.com/calendar/*\",\"https://*.zoom.us/*\",\"https://*.zoom.com/*\"],\"content_security_policy\":{\"script-src\":\"'self' https:…"
+            },
+            {
+              "path": "manifest.json",
+              "line": 3,
+              "column": 413,
+              "offset": 479,
+              "length": 19,
+              "excerpt": "…ttps://calendar.google.com/calendar/*\",\"https://*.zoom.us/*\",\"https://*.zoom.com/*\"],\"content_security_policy\":{\"script-src\":\"'self' https://*.google.com https://*.zoom.us https://…"
+            },
+            {
+              "path": "manifest.json",
+              "line": 3,
+              "column": 435,
+              "offset": 501,
+              "length": 20,
+              "excerpt": "….com/calendar/*\",\"https://*.zoom.us/*\",\"https://*.zoom.com/*\"],\"content_security_policy\":{\"script-src\":\"'self' https://*.google.com https://*.zoom.us https://zoom.us\",\"object-src\":…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "exposed-files",
+          "axis": "access",
+          "category": "surface",
+          "severity": "low",
+          "points": 2,
+          "title": "Any website can load some of its files",
+          "detail": "Pages can open js/injectobserver.bundle.js. That reveals the extension is installed, and framing an exposed page can trick users into clicking in it.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 3,
+              "column": 2010,
+              "offset": 2076,
+              "length": 26,
+              "excerpt": "…n-48.png\",\"128\":\"/images/icon-128.png\"},\"web_accessible_resources\":[{\"resources\":[\"images/loading_24.gif\",\"images/select2.png\",\"images/loading_white.svg\",\"images/loading_gray.svg\",…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "html-sink",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Writes HTML built at run time",
+          "detail": "If page or server content reaches innerHTML unfiltered, it can lead to script injection. Common in ordinary code, so treat this as a pointer for manual review.",
+          "api": null,
+          "attack": null,
+          "count": 9,
+          "evidence": [
+            {
+              "path": "js/content.bundle.js",
+              "line": 1,
+              "column": 17650,
+              "offset": 17649,
+              "length": 16,
+              "excerpt": "…t;e&&\"\"!=n.text()&&(i=e+t),S(n,\"focus\"),n[0].innerHTML=i,n[0].dispatchEvent(new Event(\"paste\")),n.parents(\"[jsname=NorrI]\").addClass(\"CDELXb\")}else h.logForQueryDom(\"setDescNodeVal…"
+            },
+            {
+              "path": "js/content.bundle.js",
+              "line": 1,
+              "column": 18015,
+              "offset": 18014,
+              "length": 16,
+              "excerpt": "…t;i&&\"\"!=e.text()&&(n=i+t),S(e,\"focus\"),e[0].innerHTML=n,e[0].dispatchEvent(new Event(\"paste\")),e.parents(\"[jsname=NorrI]\").addClass(\"CDELXb\")}else h.logForQueryDom(\"setDescNodeHTM…"
+            },
+            {
+              "path": "js/content.bundle.js",
+              "line": 1,
+              "column": 18494,
+              "offset": 18493,
+              "length": 50,
+              "excerpt": "…);let i=this.getDescNode();i.length>0&&(i[0].innerHTML=this.removeZmDesc(i[0].innerHTML,t),i[0].dispatchEvent(new Event(\"paste\")))},removeZmSession:function(){let t=this.getWhereNo…"
+            },
+            {
+              "path": "js/content.bundle.js",
+              "line": 1,
+              "column": 36278,
+              "offset": 36277,
+              "length": 155,
+              "excerpt": "…Ct(){let t=I.getDescNode();t.length>0&&(t[0].innerHTML=function(t){let e=/—{9}\\<br\\>\\<br\\>Whiteboard[\\w\\W]*\\/wb\\/doc\\/([\\w\\-.]{8,})[\\w\\W]*\\<br\\>\\<br\\>—{9}/;return t.replace(e,\"\")}(…"
+            },
+            {
+              "path": "js/content.bundle.js",
+              "line": 1,
+              "column": 58170,
+              "offset": 58169,
+              "length": 43,
+              "excerpt": "…pace[\\w\\W]*\\<br\\>\\<br\\>\\<i\\>—{9}<\\/i\\>/;t[0].innerHTML=t[0].innerHTML.replace(e,\"\"),t[0].dispatchEvent(new Event(\"paste\"))}}function Ee(){let t=te(\".zoom-workspace-side-panel\");t.i…"
+            },
+            {
+              "path": "js/lib.bundle.js",
+              "line": 2,
+              "column": 21630,
+              "offset": 21697,
+              "length": 35,
+              "excerpt": "….createDocument(Qt,\"template\",null);try{t.documentElement.innerHTML=Jt?$e:o}catch(e){}}const i=t.body||t.documentElement;return e&&n&&i.insertBefore(r.createTextNode(n),i.childNode…"
+            },
+            {
+              "path": "js/lib.bundle.js",
+              "line": 2,
+              "column": 41321,
+              "offset": 41388,
+              "length": 157,
+              "excerpt": "…lassName(e)},p=[],ne((function(e){var t;u.appendChild(e).innerHTML=\"<a id='\"+y+\"' href='' disabled='disabled'></a><select id='\"+y+\"-\\r\\\\' disabled='disabled'><option selected=''></…"
+            },
+            {
+              "path": "js/lib.bundle.js",
+              "line": 2,
+              "column": 67625,
+              "offset": 67692,
+              "length": 40,
+              "excerpt": "…)[1].toLowerCase(),l=De[s]||De._default,a.innerHTML=l[1]+A.htmlPrefilter(i)+l[2],c=l[0];c--;)a=a.lastChild;A.merge(p,a.childNodes),(a=f.firstChild).textContent=\"\"}else p.push(t.cre…"
+            },
+            {
+              "path": "js/lib.bundle.js",
+              "line": 2,
+              "column": 79984,
+              "offset": 80051,
+              "length": 13,
+              "excerpt": "…]||{}).nodeType&&(A.cleanData(Ne(t,!1)),t.innerHTML=e);t=0}catch(e){}}t&&this.empty().append(e)}),null,e,arguments.length)},replaceWith:function(){var e=[];return Ye(this,arguments…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "external-message",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Accepts messages from other extensions or sites",
+          "detail": "Check that the handler confirms who is calling before it acts.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "js/background.bundle.js",
+              "line": 1,
+              "column": 16419,
+              "offset": 16418,
+              "length": 125,
+              "excerpt": "…},(()=>{chrome.runtime.lastError}))}})),chrome.runtime.onMessageExternal.addListener((function(e,t,a){return e&&e.message&&\"version\"==e.message&&a({version:1}),!0}))}},a={};functio…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "key-listener",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Listens for key presses",
+          "detail": "Most often used for keyboard shortcuts. It matters more in a script that runs on every page.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "js/utils.bundle.js",
+              "line": 1,
+              "column": 5086,
+              "offset": 5085,
+              "length": 59,
+              "excerpt": "…ction=e.shiftKey?\"backward\":\"forward\")},document.addEventListener(\"keydown\",this.keydownHandler,!0),this.documentHandler=e=>{this.$root.get(0).contains(e.target)||this.close(!0)},d…"
+            }
+          ],
+          "links": []
+        }
+      ],
+      "permissions": [
+        {
+          "name": "storage",
+          "severity": "info",
+          "summary": "Save its own settings.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        },
+        {
+          "name": "unlimitedStorage",
+          "severity": "info",
+          "summary": "Save more of its own data than the usual limit.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        }
+      ],
+      "hosts": [
+        {
+          "pattern": "https://www.google.com/calendar/*",
+          "scope": "site",
+          "host": "www.google.com",
+          "sensitive": "Google",
+          "from": "host permission"
+        },
+        {
+          "pattern": "https://calendar.google.com/calendar/*",
+          "scope": "site",
+          "host": "calendar.google.com",
+          "sensitive": "Google",
+          "from": "host permission"
+        },
+        {
+          "pattern": "https://*.zoom.us/*",
+          "scope": "site",
+          "host": "*.zoom.us",
+          "sensitive": null,
+          "from": "host permission"
+        },
+        {
+          "pattern": "https://*.zoom.com/*",
+          "scope": "site",
+          "host": "*.zoom.com",
+          "sensitive": null,
+          "from": "host permission"
+        },
+        {
+          "pattern": "https://www.google.com/calendar/*",
+          "scope": "site",
+          "host": "www.google.com",
+          "sensitive": "Google",
+          "from": "content script"
+        },
+        {
+          "pattern": "https://calendar.google.com/calendar/*",
+          "scope": "site",
+          "host": "calendar.google.com",
+          "sensitive": "Google",
+          "from": "content script"
+        },
+        {
+          "pattern": "https://*.zoom.us/zm/extension_login/*",
+          "scope": "site",
+          "host": "*.zoom.us",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "https://*.zoom.com/zm/extension_login/*",
+          "scope": "site",
+          "host": "*.zoom.com",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "https://*.zoom.us/myhome*",
+          "scope": "site",
+          "host": "*.zoom.us",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "https://*.zoom.com/myhome*",
+          "scope": "site",
+          "host": "*.zoom.com",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "https://*.zoom.us/wc/*",
+          "scope": "site",
+          "host": "*.zoom.us",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "https://*.zoom.com/wc/*",
+          "scope": "site",
+          "host": "*.zoom.com",
+          "sensitive": null,
+          "from": "content script"
+        }
+      ],
+      "contentScripts": [
+        {
+          "matches": [
+            "https://www.google.com/calendar/*",
+            "https://calendar.google.com/calendar/*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "js/lib.bundle.js",
+            "js/utils.bundle.js",
+            "js/content.bundle.js"
+          ],
+          "css": [
+            "css/compstyle.css",
+            "css/content.css"
+          ],
+          "runAt": "document_end",
+          "allFrames": true,
+          "world": "ISOLATED",
+          "scope": "site"
+        },
+        {
+          "matches": [
+            "https://*.zoom.us/zm/extension_login/*",
+            "https://*.zoom.com/zm/extension_login/*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "js/logintransit.bundle.js"
+          ],
+          "css": [],
+          "runAt": "document_end",
+          "allFrames": false,
+          "world": "ISOLATED",
+          "scope": "site"
+        },
+        {
+          "matches": [
+            "https://*.zoom.us/myhome*",
+            "https://*.zoom.com/myhome*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "js/extinstallcheck.bundle.js"
+          ],
+          "css": [],
+          "runAt": "document_end",
+          "allFrames": false,
+          "world": "ISOLATED",
+          "scope": "site"
+        },
+        {
+          "matches": [
+            "https://*.zoom.us/wc/*",
+            "https://*.zoom.com/wc/*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "js/webclient_content.js"
+          ],
+          "css": [],
+          "runAt": "document_end",
+          "allFrames": false,
+          "world": "ISOLATED",
+          "scope": "site"
+        }
+      ],
+      "csp": [
+        {
+          "scope": "extension pages",
+          "declared": false,
+          "raw": "script-src 'self'; object-src 'self'",
+          "directives": [
+            {
+              "name": "script-src",
+              "values": [
+                "'self'"
+              ]
+            },
+            {
+              "name": "object-src",
+              "values": [
+                "'self'"
+              ]
+            }
+          ]
+        }
+      ],
+      "endpoints": [
+        {
+          "host": "calendar.google.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://calendar.google.com/",
+            "https://calendar.google.com/*",
+            "https://calendar.google.com/calendar/event?action=TEMPLATE"
+          ],
+          "files": [
+            "js/content.bundle.js",
+            "js/injectobserver.bundle.js",
+            "js/background.bundle.js"
+          ]
+        },
+        {
+          "host": "support.zoom.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0058782"
+          ],
+          "files": [
+            "js/content.bundle.js"
+          ]
+        },
+        {
+          "host": "support.zoom.us",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://support.zoom.us/hc/en-us/articles/360048660871"
+          ],
+          "files": [
+            "js/utils.bundle.js"
+          ]
+        },
+        {
+          "host": "www.zoommildev.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.zoommildev.com/"
+          ],
+          "files": [
+            "js/utils.bundle.js"
+          ]
+        },
+        {
+          "host": "zoom.us",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://zoom.us/buy?plan=pro&from=pro&zcid=2166&utm_source=Product&utm_medium=email&utm_content=FreeToPro&utm_campaign="
+          ],
+          "files": [
+            "js/content.bundle.js"
+          ]
+        },
+        {
+          "host": "www.w3.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "http://www.w3.org/2000/svg",
+            "http://www.w3.org/1999/xlink",
+            "http://www.w3.org/1998/Math/MathML",
+            "http://www.w3.org/1999/xhtml"
+          ],
+          "files": [
+            "images/loading.svg",
+            "images/icon.svg",
+            "images/loading_gray.svg"
+          ]
+        }
+      ],
+      "libraries": [
+        {
+          "name": "jquery",
+          "version": "3.7.1",
+          "path": "js/lib.bundle.js",
+          "detectedBy": "file content",
+          "vulnerabilities": []
+        }
+      ],
+      "files": [
+        {
+          "path": "_locales/en_US/messages.json",
+          "size": 3403,
+          "sha256": "6ebaa7b351b36443d1e65e82bb8b81e8db4a1a13a755b7007c4f470148890b6e"
+        },
+        {
+          "path": "_locales/en/messages.json",
+          "size": 3403,
+          "sha256": "6ebaa7b351b36443d1e65e82bb8b81e8db4a1a13a755b7007c4f470148890b6e"
+        },
+        {
+          "path": "_locales/es_ES/messages.json",
+          "size": 3673,
+          "sha256": "c00c8b51760f297912b2bc1f6c238e8af1efadd9994397892329406f0a502d25"
+        },
+        {
+          "path": "_locales/fr_FR/messages.json",
+          "size": 3829,
+          "sha256": "79e151dd20220be91bd0f020fb3046d00614d6d377df4916d4c24652a6002957"
+        },
+        {
+          "path": "_locales/zh_CN/messages.json",
+          "size": 3671,
+          "sha256": "c317981a5df20f8fb63288721e8ed2aa86a6545248a551427365c85b8fca55f0"
+        },
+        {
+          "path": "_metadata/verified_contents.json",
+          "size": 6336,
+          "sha256": "c1c2c05ee1b6b14c970b9c7ae2ba1fd3b8f514d904d7904cebfc6e1091620dde"
+        },
+        {
+          "path": "css/compstyle.css",
+          "size": 90745,
+          "sha256": "8b60f05e8854698255c841e1d1b11dd5c1337e3f9acb5f0ee987670cd279c1e0"
+        },
+        {
+          "path": "css/content.css",
+          "size": 67426,
+          "sha256": "fc9c8ae13c50967844acbca8ba221cc265874eeb9deedc4d4be4923998e5ea18"
+        },
+        {
+          "path": "css/options.css",
+          "size": 20599,
+          "sha256": "074efa723b223136c43a765f70d631defd63129abeb0e2d62fad610da5b0a35d"
+        },
+        {
+          "path": "css/popup.css",
+          "size": 19573,
+          "sha256": "9b22cc58d6b2b7aca13bc13970643d42263132c4dc79f0e211e3b02a23b64024"
+        },
+        {
+          "path": "css/styles.css",
+          "size": 111994,
+          "sha256": "f50778352d30593d8d6e9e024b9ddbe2dc6cd07a6aef2d016052b7661a642deb"
+        },
+        {
+          "path": "images/g_w_2.png",
+          "size": 1122,
+          "sha256": "b07ea1d9524aa9b0b04c28ba766a5273a0087ecc7e2f751f3f53b063b42d7636"
+        },
+        {
+          "path": "images/header_bg.png",
+          "size": 579,
+          "sha256": "f04b30f1bac4f08a181fcadeac7041f8351c3edac0eabaaf39fe0c5d561dd883"
+        },
+        {
+          "path": "images/icon-128.png",
+          "size": 16633,
+          "sha256": "707362cf7a1ce1e42806170df560be01092712c432a4e3d235728b3ce07f748d"
+        },
+        {
+          "path": "images/icon-16.png",
+          "size": 805,
+          "sha256": "3ec4aa264b3820a4b373ccc4c0e3455360802ddfc73aff7423fe01afbfce7303"
+        },
+        {
+          "path": "images/icon-19.png",
+          "size": 996,
+          "sha256": "e3a846d627311a6d626e98b417117e5355236de8e710ac333508a54c5a34133c"
+        },
+        {
+          "path": "images/icon-19@2x.png",
+          "size": 2499,
+          "sha256": "ee8b0cddfc29b374254adcac06ad9f3c5005735ae4d6caffc94c93f681589539"
+        },
+        {
+          "path": "images/icon-32.png",
+          "size": 1943,
+          "sha256": "ac172bfb3394b4edaad77f4cbd99cfbb01814f736fc0c6a76d70ddc2e9215e81"
+        },
+        {
+          "path": "images/icon-48.png",
+          "size": 3623,
+          "sha256": "c7990580dff64ef03491bfb700401344f705943b2795e82263da3bc550a712c9"
+        },
+        {
+          "path": "images/icon.svg",
+          "size": 2754,
+          "sha256": "a9ab4494e85def0ea6d68789a98483664d9118323812b018455998ae67ec8a9d"
+        },
+        {
+          "path": "images/loading_24.gif",
+          "size": 2545,
+          "sha256": "483c4a0396691993a641ec409c44b8b7e1daab0ae7e2b2944c4bc59520bb7655"
+        },
+        {
+          "path": "images/loading_gray.svg",
+          "size": 3370,
+          "sha256": "09fdaeba803b221b1279f41d31b5d6253a74d081bd2d35224d3c9ca002c283d4"
+        },
+        {
+          "path": "images/loading_white.svg",
+          "size": 3370,
+          "sha256": "a2c593b8c6d470fd0ee0bf0af42d6453f8a764af2e6210343661beaf012fd745"
+        },
+        {
+          "path": "images/loading.svg",
+          "size": 1798,
+          "sha256": "90aabf38f32deb789010f9324d0164c0d646d5b50394a73eb5accc7ef87e0d26"
+        },
+        {
+          "path": "images/logo3@2x.png",
+          "size": 8355,
+          "sha256": "cd8a9ae612bf88503a7602cd8a3d5aa0609a823c5aa5e104a91bf0499f04b3f1"
+        },
+        {
+          "path": "images/photo.jpg",
+          "size": 16970,
+          "sha256": "bdf9075087a12f970d7d8d8e91fe84da904b3b8273fa9c529196181606ac97e7"
+        },
+        {
+          "path": "images/select2.png",
+          "size": 613,
+          "sha256": "d6b5d8d83dbc18fb8d77c8761d331cd9e5123c9684950bab0406e98a24ac5ae8"
+        },
+        {
+          "path": "images/settings_icon.png",
+          "size": 3351,
+          "sha256": "2eeb37cd606db9c9cecd46992ccadbaba0c1aafea98d4da69b5ea1eeaadea4f3"
+        },
+        {
+          "path": "js/background.bundle.js",
+          "size": 17602,
+          "sha256": "3b5ca69f8b811d36fad977c1f35fffcaf10bdc7eef49b70ee4769ffedc6a4461"
+        },
+        {
+          "path": "js/bg-loader.js",
+          "size": 126,
+          "sha256": "7c257f5d0181497c415a40a3614bd81dba8d7f458f040896d90a33690e2b9f41"
+        },
+        {
+          "path": "js/content.bundle.js",
+          "size": 295664,
+          "sha256": "cae14625711184868c48c401522e6eb4e5c5b9186116b6264f9278d9d7664d76"
+        },
+        {
+          "path": "js/extinstallcheck.bundle.js",
+          "size": 207,
+          "sha256": "1f09cf86e5b6f7101d0ede237d6352d568af21119b6dedd18bcfd36fed4d82d9"
+        },
+        {
+          "path": "js/injectobserver.bundle.js",
+          "size": 9911,
+          "sha256": "a37ca415b1c15db93fc668965cdd8423c535875de5e544a85e28fb45aa95013f"
+        },
+        {
+          "path": "js/lib.bundle.js",
+          "size": 118605,
+          "sha256": "9679aa3312528389d0292f8ed90878446c813d4a60114b986d6a0f8950d31d47"
+        },
+        {
+          "path": "js/lib.bundle.js.LICENSE.txt",
+          "size": 733,
+          "sha256": "7946bae1d8cb7c3438f2f2659a4ca7e921dde61fd3d1a4c95c4dcd75eccff316"
+        },
+        {
+          "path": "js/logintransit.bundle.js",
+          "size": 210,
+          "sha256": "c2dbdc8f7739bd93a734f12ef2860dbce02f0963627f998a550bf7381273c3ac"
+        },
+        {
+          "path": "js/options.bundle.js",
+          "size": 35642,
+          "sha256": "fa66de914fdd897dca1f900838617e0259d0ecdca9193ee9bb4ffe0e0d13958e"
+        },
+        {
+          "path": "js/popup.bundle.js",
+          "size": 5754,
+          "sha256": "82117127fc0ba8be8714556aee295804815b9fab3d8f03511a6504e12a3042e1"
+        },
+        {
+          "path": "js/utils.bundle.js",
+          "size": 144470,
+          "sha256": "946e15c81bf2e545f661b6ea30a8394926325155ad71523c38eee5baa2627fc7"
+        },
+        {
+          "path": "js/webclient_content.js",
+          "size": 502,
+          "sha256": "ada44f6a8718736bcffba495ffe8aca2dec03c55d22e45d106627b403c54d2f4"
+        },
+        {
+          "path": "manifest.json",
+          "size": 2292,
+          "sha256": "f00aba4c3aa9792982658081c1a472a0347003b07723c0795842a9e4802d3e3a"
+        },
+        {
+          "path": "options.html",
+          "size": 10081,
+          "sha256": "76220fe1cc1aa231eb91cf1c841276e3044a4c67cfa0d4b77a0b9b93dff068af"
+        },
+        {
+          "path": "popup.html",
+          "size": 8222,
+          "sha256": "e9c4ad28955fc1a4a8817211d87de76c3db0529d67ea2ff42bcdc2cff50acc0f"
+        },
+        {
+          "path": "version.txt",
+          "size": 166,
+          "sha256": "cbf7c75c33712f84612f544629b256da8b1d8dd51f8ba7f34c358711bc052793"
+        }
+      ],
+      "manifest": "{\n\"update_url\": \"https://clients2.google.com/service/update2/crx\",\n\"version\":\"1.9.17\",\"manifest_version\":3,\"name\":\"Zoom Chrome Extension\",\"description\":\"Schedule Zoom meetings directly from Google Calendar\",\"homepage_url\":\"https://chrome.google.com/webstore/detail/zoom-scheduler/kgjfgplpablkjnlkjmjdecgdpfankdle\",\"default_locale\":\"en\",\"permissions\":[\"storage\",\"unlimitedStorage\"],\"host_permissions\":[\"https://www.google.com/calendar/*\",\"https://calendar.google.com/calendar/*\",\"https://*.zoom.us/*\",\"https://*.zoom.com/*\"],\"content_security_policy\":{\"script-src\":\"'self' https://*.google.com https://*.zoom.us https://zoom.us\",\"object-src\":\"'self'\"},\"background\":{\"service_worker\":\"js/bg-loader.js\"},\"action\":{\"default_icon\":{\"19\":\"images/icon-19.png\",\"38\":\"images/icon-19@2x.png\"},\"default_popup\":\"popup.html\",\"default_title\":\"Zoom Chrome Extension\"},\"content_scripts\":[{\"css\":[\"css/compstyle.css\",\"css/content.css\"],\"js\":[\"js/lib.bundle.js\",\"js/utils.bundle.js\",\"js/content.bundle.js\"],\"run_at\":\"document_end\",\"all_frames\":true,\"matches\":[\"https://www.google.com/calendar/*\",\"https://calendar.google.com/calendar/*\"]},{\"js\":[\"js/logintransit.bundle.js\"],\"run_at\":\"document_end\",\"matches\":[\"https://*.zoom.us/zm/extension_login/*\",\"https://*.zoom.com/zm/extension_login/*\"]},{\"js\":[\"js/extinstallcheck.bundle.js\"],\"run_at\":\"document_end\",\"matches\":[\"https://*.zoom.us/myhome*\",\"https://*.zoom.com/myhome*\"]},{\"js\":[\"js/webclient_content.js\"],\"run_at\":\"document_end\",\"all_frames\":false,\"matches\":[\"https://*.zoom.us/wc/*\",\"https://*.zoom.com/wc/*\"]}],\"options_page\":\"options.html\",\"key\":\"MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAlan6AArPtHCPCKtQ/5ca/dJehlghjF0M0bR9j2WmNFRM+/vFvIPXqs2VbAvnYHgkoB1UxrtMK/bcVHzAb3Nxctfg5oWrV5P7Xamh1zIBN8MERge83ipbMtOZJPLA+qWUqS7pKcWBA6eyHvic7JeKOjSK6yqWmWEm8cyvdgBKF/io1p9lthOJjWpmbanwHvnaPbelVuUVzYtoxTPF7n3vsNJzHh3sPav4RfQzxvqQSt7he1n/XifGeAK1C+YEqyKRd/fi193XQZDzk4IqYFuvVYnvT8/Ks3W54Hptm9gBC7QZA+5wP0NfAsa5+/MwlTnHb+ZcoB4RbbpFyBAArjVPZwIDAQAB\",\"icons\":{\"16\":\"/images/icon-16.png\",\"48\":\"/images/icon-48.png\",\"128\":\"/images/icon-128.png\"},\"web_accessible_resources\":[{\"resources\":[\"images/loading_24.gif\",\"images/select2.png\",\"images/loading_white.svg\",\"images/loading_gray.svg\",\"images/icon.svg\",\"js/injectobserver.bundle.js\"],\"matches\":[\"<all_urls>\"]}]}",
+      "review": null,
+      "addresses": [],
+      "coverage": {
+        "scripts": 11,
+        "parsed": 11,
+        "textOnly": [],
+        "addressLists": [],
+        "skipped": [],
+        "libraryDataFrom": "2026-12-22"
+      }
+    }
+  ]
+}

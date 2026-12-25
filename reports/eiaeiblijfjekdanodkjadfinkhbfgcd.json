@@ -1,0 +1,4699 @@
+{
+  "$schema": "https://fossick.middler.io/schema/results-1.json",
+  "schema": "fossick.results/1",
+  "tool": "Fossick 0.2.0",
+  "exported": "2026-12-23T04:23:21.342Z",
+  "count": 1,
+  "results": [
+    {
+      "schema": "fossick.report/1",
+      "tool": "Fossick 0.2.0",
+      "analysedAt": "2026-12-23T04:23:05.610Z",
+      "identity": {
+        "id": "eiaeiblijfjekdanodkjadfinkhbfgcd",
+        "name": "NordPass® Password Manager & Digital Vault",
+        "version": "7.14.7",
+        "description": "NordPass is your freedom from password stress. Generate and securely store strong passwords and autofill them with a single click.",
+        "author": "",
+        "homepage": null,
+        "manifestVersion": 3,
+        "browser": "chromium",
+        "icon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAACACAYAAADDPmHLAAAACXBIWXMAAAsTAAALEwEAmpwYAAAMmUlEQVR4nO1deWxcRxmfJlUOIGmbVtyHeiQpl4SgHKJISG1JBf8gIUTTNEAuJS0UJA6Jo01CgwoFNaWFtIQGxBFSGlOaqvHM2nEcx4lz2+/t2ms7tuPE8bn2+j7W19of+mYdx/Ee3uPN8bzzk35S5I3e++ab782b911DiAwUFd1MSvPuJTZbQ2y6kVhsB7HpK8RmB4hFc4lFTxKLlhGL1XPatJVYrDuadITYDLSmRUdiyh4ZU2R8fKx8zLlcB6gLrhPPBq4j1BXqzLU4V3A7sdljxGb7iM0uEJsOK58Y15Gizi4Qi71KLLqO61RrFBUtIRbbTCxWQmwWVq/Aeccw162XbeK61gZn2XJis13EZkENlJQtDHKdo+6VAXYuIBZ7gli0XQOFZCct1L1nG58LqSjPvYtYtEi5AgxhSgeniM+zWs7kRzZ3Q0b5TC8DtOggsTyPipv4nJyFxGYvKh+oIcxhCC/wuXIU/pxFxGIHjfKZOwzQYoec+1KoZYuJRfOUD8oQUtQB4w9uRsClxDz54OqVIKPXgU1fUj4IQ8jQCHanN/nofjTKh3mhA4t+J8XJP7zSfOqx+WQAg6SU3Z3c5KNXyWbFyoU2BGeNgJUk5zEso48b5bP5aoBbE09+9VvLiMUCGghqaAuKHZQW3BLfACJRPaN8e17rYFfsyT+ds9SEdFk2MBjbS2jRLRoIZ2jL0AHdGMMAeCaPmQA7K3RQfOPk+/NWmDQulk0M35hjaLP1GghlaEvUQRlbO9MA9s3XCVjo9cCdlUWw5tJ5+H5TJfy89SI8114Pf+xogL92NnG+2HEFng1cgp+1XIRtjRX8/36ksghu0kB+YbTo3pkGUKpcIIf4If8x+PZVH/ytqwn8wwMwMjkB6SI0EQZvqJ9fa32DF97vL5xHBsDORiYfCxBcnrf/2ZpT/CmuHx0C0bg4MggvdTTwe6oed4YMRULFkYodcBs/6D8G29tq+YSoQvXwIPyytYavOqr1kRa9dBUhXs/DygVJgXdXHedP4PBE+ku70xibnIR/dTXDR6tPKNdPSrQ8D+H3/2blgiTBT1SfhDd62mACJkFXTMAkHOxp5bKq1ldy9GxAA9ipXpD4fKcvH37VVgejGWzmZGN8cpKvUsvLjyjXX2LmPo1pXy+rFyQ21zV4oXVsBNyKlrERWNtgK9djXFpsD34CHlAuyCzik/Of7laYLzjUG4Dbygs0NAC6H1cAqlyQGfxMzSmoGxH/OScbDaMh+ELtad0M4G2tgkBPNPld9a5PFeiUerzJr1zPM1iMK4BPA0G4GzZb8Fx7vR5uZovZuALUqPbV7+1shGzDP7qa4WavR7URVOEmsEGVAKgA/LbPVrzR06bWCLBfEbFZm4qb4xKIkbhsx/7uFnWvA4s1YypYl4qb/yZwSbXutQHqQtEqEMQ9QL/sGz/ZVKla59rhyaZKBQZA+3AFGJR508/VnOLBE4No9/H9tWfkGgA+/DJrAG8tL4Aro6FZQze4hsaxYbi9QqLH0KIDaAAhWTd8szcwPViD2Mjt65C5KRwistqvbmmsiDNkg9nYdLVclgGEcBM4KvpGK8oLIDg+GjVQg9joHB+DOyqOSjAAOoyu4DHRN/pz8GqcoRrEA+pMuAHg6k9sOi7yJp++WAJhs+tPK7tIeOIprv6iK4IK+jtBZyVPaJxi5unrELwK0HHcA0yIusF9NadAZ7za2Qj7NA9EoQ4FGkEYvwImRd3gvxoHevrC4/BefyG8u+Io9ITHQOeAkTADwIdf1MVXVhVr/e7/SUv1tKw/bq4GXYGvKGHp5vjwizKAP3RcAV2BxSSLvHnTsuK/VRaYzIXn2y+LWwVEXHSB7YHmsWHQFV+rvxAl81cunQeds4sxccY1BoDVtTq7WuPJTfs6QFeggbrGADDdSUdgwunqquK4cq+uKtY2KRVLz1xhAJji1BseBx2xu2Pud+nz7ZdBV/cwvlq1NwD0XumI9vFRuCWJUq1lviPaViN96mKJ/gbw0xY9P6kwGpnsGDY3loOO+FFzlf4GcLivHXSDFepLaRe9wPbA+aFe0A1v97XrbQCYyNCtwKs2OcdvX0oj1er+2jNzXlfFPkBrA3ifv1C6Ui4M9cIzbXVxf3+tuzXt8Rzobol73adba+DMYA/IhuMpY05e7Mt1Z6W7STHJdLE3D2pjePKwyRN2+0p3PB/wH4PBiXDUdfFeeE8sZJXt7v6i04mjbk77wiYM1+799ctlUb/vaKvNeEzb22qjrvvgpXPTv2O7OZnYcNWnrwH8rr1eqnt0dgcONsuT50TzpqW+/BsymfP6gzf8jjKgLK4tInHyYn+X6AF85Ep05417qo7f0BfwYYfcp9+8Yk1f0w71Rf2OXUBk4S+djfoagKz4/5FZT2G8kjNs4ebU2I70B/k18Z0fq/ePrDhCJpta4QaAKUyiMTKHP/8dvnzejQPxv96AY2P7ePUJXr2DeGjGHmDm6iOjdV2iYJZyAzg52C1cAcls7PD1gEBDcHJ8r0xlN++MIwP+XTSKB7r0NYBzgr1nNVOfX8nIcmwgkozqZH79HRVHuaNr9kbwGlE2lFEkUMfaGgBap0h8NUYiRzx+rPoEL0LF3AQnx/jD5kqeTxjPtSw6seS4zisAPhk6bX4wLe0XDm4EyVS4u3y4Hz6ZoBuoyBZ3uNnU1gBEFX/iE5dOq3bcrf8peN1Z5BQfqDvHzxWI9ztmG4vKNMYvLW0NAPPsdWuegO5ppw2A2Ay+cbks4e8/aK50R8mYkxd7qrVGSLAnk4RIUaXWS3yJN6MoM8ruNJx+pTlqAHhSh9PBns/XaNZd006eIoJF2D9ZWwPAuLuT2CPg/S2be4IN2RMNxE2XU8WWgfER3lJG9QQSB3TiVLAIdYs5i9oaANKpCptHdW6zbqdGXLadQOXwgIDSMIeLQxNl0aTi7NCil66tV5n8P52uDeDFoQ6Xh2PH70yDPasSBHvcylVVxRkdYYfYmkJmc5IMO94g4sOVRRkNEo+HUT1ZRBAT5S4mA9St8w0iBLSIqRoeSGuAeFDEXN/XbubiDKqQK4b7RbWIcb5JVLqpYU5l8OjMh9MMFuEZA2KaRAloE4fJE6ni9R6HM1005sGe1INFiYJPmbWJE9QosizUl/Tg+ifGeQq26okhkojBolQKaLFKSZAsIWGtYlMJhmCMXfWkEMnEMSeL74k7Z2hIWLNo9FglUybmC/XrcHQKyCYGi5JZJbvCY/AuX77AZtEC28U/O8ehEOja1O4oNVse70siWLRL5Gcxbxcv8MCI91QU8vKseMAkS9WTQBTzWqJpLKDusI2d6AMjhB4Z89tAfdxgj5anadryg0XxGlLgCir4/kH0A7SKvAnuBdpiDPAxp+PaLub6GMEi7Ggi/PBpfmiUhGPj8LTMmSgc6Jx3wR6SAVEXqBPBfv9YBlAv5eBI7LhxrWgEu3AJ63zpYq6cESw6Pdgjri9g9MGRco6OxXIu3NQI3dW6nL8O1HEjwJoGiUfH0pMyEyOw3Fq1onXlUl++8zl/iVmMBpCreuCGTOXx8fTfZgJYdhqhRffjHuBl5YIYghoDYHvwK2CHmQCWrUb4FCFetkkDQQxtJSvAd9ERtMZMAMtOA/TSBwgpzbtXuSCGoGYFOLySkJychTIPkDZkeugA0wBg5wLCYdPzygUyBLk6oKcjk88NgO0zE8Cyywgtuve6AVh0nXKBDEGuDnK/dd0A/HkrRJ8hbMg00gHO9aFbrxsAXwVYiXrBDIkcHRSTKBiHEGSXA2g2atliYtF25cIZgmAdBElR0ZJoA4h8DewyE8DmuRHSZ0hcVL+1jNisTb2QhkSEDnCFP8uWxzcAvgp4tpkJYPPTCC26hcwJdA/a9LhyYQ3B2clnxwjATSQplOXdI7JkzJDJfvIHSHnuXclN/rQRsLVmopj7jZU3AZvp9UsFFn1B+QAMIUMD+D1JG7gfsNjrZhKYSw2RvnY95Jsu/DmLiM2Y+sEYktSe/Fw+d44AL2RWAnCNEVr0Te7ZdRSR18Fu5YMzhAQTP8nf+Rkv+3N9HZhPRNDyUy/t3X6q8ObfSSxWqHzQhhCZfFYSSfCUCe4xZFuJxQJmIpiip54FuHs3aQ+fCGBwgUcRaYcxBCZp8rmud/HgnTbAGLNNN/JsE5NeBgImfTwSo/FsiB/P1wXlubdNbRb3EoudNXUHLJ1JH+K6Qx166SNcp64FFp/gJqWMPcjTkSy6nVclY3ky1qjzVYOV8nY12LfGok3EYt0x2KP9a8ZiPbFl52Oqn2rJU8rHjGNHHUR0sZ3rhuvo8EquMwn4P5vVdFgDDMOiAAAAAElFTkSuQmCC"
+      },
+      "level": "very high",
+      "access": {
+        "score": 83,
+        "level": "very high",
+        "raw": 180,
+        "parts": [
+          {
+            "category": "sites",
+            "severity": "critical",
+            "points": 45,
+            "share": 21
+          },
+          {
+            "category": "permissions",
+            "severity": "high",
+            "points": 75,
+            "share": 35
+          },
+          {
+            "category": "combinations",
+            "severity": "high",
+            "points": 40,
+            "share": 18
+          },
+          {
+            "category": "content-scripts",
+            "severity": "medium",
+            "points": 18,
+            "share": 8
+          },
+          {
+            "category": "surface",
+            "severity": "low",
+            "points": 2,
+            "share": 1
+          }
+        ]
+      },
+      "code": {
+        "score": 21,
+        "level": "low",
+        "raw": 24,
+        "parts": [
+          {
+            "category": "behaviour",
+            "severity": "medium",
+            "points": 18,
+            "share": 16
+          },
+          {
+            "category": "network",
+            "severity": "low",
+            "points": 4,
+            "share": 3
+          },
+          {
+            "category": "remote-code",
+            "severity": "low",
+            "points": 2,
+            "share": 2
+          }
+        ]
+      },
+      "decision": null,
+      "signature": {
+        "status": "store",
+        "signedBy": "Chrome Web Store",
+        "summary": "Signatures verified. Published through Chrome Web Store and unchanged since."
+      },
+      "source": {
+        "name": "eiaeiblijfjekdanodkjadfinkhbfgcd.crx",
+        "kind": "crx",
+        "size": 10626919,
+        "sha256": "e0941a0e941d776fe8cc55f060462678e8d4a20f94c5bd44b950b25f9189b17e"
+      },
+      "listing": {
+        "store": "chrome",
+        "url": "https://chromewebstore.google.com/detail/eiaeiblijfjekdanodkjadfinkhbfgcd",
+        "name": "NordPass® Password Manager & Digital Vault",
+        "publisher": null,
+        "users": "10,000,000",
+        "rating": "4.7",
+        "updated": null
+      },
+      "capabilities": [
+        "Read and change the pages you visit, on every site",
+        "Answer HTTP and proxy sign-in prompts",
+        "Change browser privacy settings, such as Safe Browsing and password saving",
+        "Run code inside pages on the sites it can reach",
+        "See the address and title of every open tab",
+        "See every page visit as it happens",
+        "Watch network requests for the sites it can reach"
+      ],
+      "findings": [
+        {
+          "id": "sites-all",
+          "axis": "access",
+          "category": "sites",
+          "severity": "critical",
+          "points": 45,
+          "title": "Can reach every site you visit",
+          "detail": "This is standing access. The extension can read and change pages, and send requests with your sign-in cookies, on any matching site without asking again. A hijacked update would inherit it.",
+          "api": null,
+          "attack": null,
+          "count": 2,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 40,
+              "column": 10,
+              "offset": 1496,
+              "length": 10,
+              "excerpt": "\"http://*/*\","
+            },
+            {
+              "path": "manifest.json",
+              "line": 41,
+              "column": 10,
+              "offset": 1518,
+              "length": 11,
+              "excerpt": "\"https://*/*\""
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:webRequestAuthProvider",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "high",
+          "points": 20,
+          "title": "Can answer HTTP and proxy sign-in prompts",
+          "detail": "Answer HTTP and proxy sign-in prompts.",
+          "api": "webRequestAuthProvider",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 367,
+              "column": 5,
+              "offset": 11151,
+              "length": 24,
+              "excerpt": "\"webRequestAuthProvider\""
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "combo-webrequest",
+          "axis": "access",
+          "category": "combinations",
+          "severity": "high",
+          "points": 20,
+          "title": "Can watch web traffic on every site",
+          "detail": "webRequest plus every site exposes the addresses, headers and submitted form data of nearly all browsing.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 364,
+              "column": 5,
+              "offset": 11099,
+              "length": 12,
+              "excerpt": "\"webRequest\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "combo-scripting",
+          "axis": "access",
+          "category": "combinations",
+          "severity": "high",
+          "points": 20,
+          "title": "Can run code in any page on demand",
+          "detail": "The extension can inject scripts into any open page at any time, not only the scripts listed in its manifest.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 366,
+              "column": 5,
+              "offset": 11134,
+              "length": 11,
+              "excerpt": "\"scripting\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:clipboardRead",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "high",
+          "points": 10,
+          "title": "Can read whatever has been copied, if you agree later",
+          "detail": "Read whatever has been copied, such as passwords and tokens. The browser asks before granting it.",
+          "api": "clipboardRead",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 401,
+              "column": 5,
+              "offset": 11932,
+              "length": 15,
+              "excerpt": "\"clipboardRead\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:privacy",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can change browser privacy settings",
+          "detail": "Change browser privacy settings, such as Safe Browsing and password saving.",
+          "api": "privacy",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 360,
+              "column": 5,
+              "offset": 11036,
+              "length": 9,
+              "excerpt": "\"privacy\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:scripting",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can run code inside pages on the sites it can reach",
+          "detail": "Run code inside pages on the sites it can reach.",
+          "api": "scripting",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 366,
+              "column": 5,
+              "offset": 11134,
+              "length": 11,
+              "excerpt": "\"scripting\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:tabs",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can see the address and title of every open tab",
+          "detail": "See the address and title of every open tab.",
+          "api": "tabs",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 362,
+              "column": 5,
+              "offset": 11066,
+              "length": 6,
+              "excerpt": "\"tabs\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:webNavigation",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can see every page visit as it happens",
+          "detail": "See every page visit as it happens.",
+          "api": "webNavigation",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 363,
+              "column": 5,
+              "offset": 11078,
+              "length": 15,
+              "excerpt": "\"webNavigation\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:webRequest",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can watch network requests",
+          "detail": "Watch network requests for the sites it can reach.",
+          "api": "webRequest",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 364,
+              "column": 5,
+              "offset": 11099,
+              "length": 12,
+              "excerpt": "\"webRequest\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "content-all",
+          "axis": "access",
+          "category": "content-scripts",
+          "severity": "medium",
+          "points": 8,
+          "title": "Runs its own code on every page",
+          "detail": "Content scripts load automatically on each matching page and can read what is shown and typed there.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 17,
+              "column": 3,
+              "offset": 875,
+              "length": 17,
+              "excerpt": "\"content_scripts\": ["
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "content-main",
+          "axis": "access",
+          "category": "content-scripts",
+          "severity": "medium",
+          "points": 8,
+          "title": "Shares the page's own JavaScript environment",
+          "detail": "Scripts in the MAIN world can replace built-in functions such as fetch, and see data the page handles.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 106,
+              "column": 16,
+              "offset": 3166,
+              "length": 6,
+              "excerpt": "\"world\": \"MAIN\""
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "clipboard-read",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "medium",
+          "points": 8,
+          "title": "Reads the clipboard",
+          "detail": "Copied text often includes passwords and tokens.",
+          "api": null,
+          "attack": null,
+          "count": 3,
+          "evidence": [
+            {
+              "path": "js/background.js",
+              "line": 176,
+              "column": 41816,
+              "offset": 2639739,
+              "length": 22,
+              "excerpt": "…ody.appendChild(t),t.focus();try{return e.execCommand(`paste`),t.value}finally{e.body.removeChild(t)}}else throw Error(`Fallback read from clipboard not supported`)},Eqe=async()=>n…"
+            },
+            {
+              "path": "js/background.js",
+              "line": 176,
+              "column": 42003,
+              "offset": 2639926,
+              "length": 30,
+              "excerpt": "…firefox`&&navigator.clipboard?.readText?navigator.clipboard.readText():chrome.offscreen?(await hX(),chrome.runtime.sendMessage({type:`read-from-clipboard`,target:pX})):Tqe(),Dqe=as…"
+            },
+            {
+              "path": "js/offscreen.js",
+              "line": 1,
+              "column": 3515,
+              "offset": 3514,
+              "length": 29,
+              "excerpt": "…);case`read-from-clipboard`:{g.select(),document.execCommand(`paste`);let e=g.value;return g.value=``,Promise.resolve(e)}case`parse-xml-string-to-json`:{let t=new DOMParser().parse…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:idle",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "low",
+          "points": 2,
+          "title": "Can see when the computer is idle or locked",
+          "detail": "See when the computer is idle or locked.",
+          "api": "idle",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 359,
+              "column": 5,
+              "offset": 11024,
+              "length": 6,
+              "excerpt": "\"idle\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:offscreen",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "low",
+          "points": 2,
+          "title": "Can run hidden pages in the background",
+          "detail": "Run hidden pages in the background.",
+          "api": "offscreen",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 365,
+              "column": 5,
+              "offset": 11117,
+              "length": 11,
+              "excerpt": "\"offscreen\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "content-early",
+          "axis": "access",
+          "category": "content-scripts",
+          "severity": "low",
+          "points": 2,
+          "title": "Runs before the page loads, in every frame",
+          "detail": "The scripts start first and also run inside embedded frames, such as payment and sign-in forms.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 81,
+              "column": 17,
+              "offset": 2502,
+              "length": 16,
+              "excerpt": "\"run_at\": \"document_start\""
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "exposed-files",
+          "axis": "access",
+          "category": "surface",
+          "severity": "low",
+          "points": 2,
+          "title": "Any website can load some of its files",
+          "detail": "Pages can open biometrics.html. That reveals the extension is installed, and framing an exposed page can trick users into clicking in it.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 138,
+              "column": 3,
+              "offset": 3805,
+              "length": 26,
+              "excerpt": "\"web_accessible_resources\": ["
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "password-field",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Looks for password fields",
+          "detail": "Expected in a password manager. Worth a close look in anything else.",
+          "api": null,
+          "attack": null,
+          "count": 2,
+          "evidence": [
+            {
+              "path": "js/PasswordHealthSubRoutes.chunk.js",
+              "line": 1,
+              "column": 4467,
+              "offset": 4466,
+              "length": 13,
+              "excerpt": "…r?(l=()=>r(()=>t(M.ADD_ITEM(`password`,`type=password`))),e[5]=t,e[6]=r,e[7]=l):l=e[7];let u;e[8]===Symbol.for(`react.memo_cache_sentinel`)?(u=(0,J.jsx)(P,{id:`createPasswordButton…"
+            },
+            {
+              "path": "js/app.js",
+              "line": 5,
+              "column": 807087,
+              "offset": 841312,
+              "length": 13,
+              "excerpt": "…ddLogin),yS.push(K.ADD_ITEM(`password`,`type=password`))}),onImport:()=>l(()=>{u.action.record(J.TapEmptyStatePasswordImportItems),yS.push(K.IMPORT)})}),t[6]=u,t[7]=l,t[8]=e):e=t[8…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "html-sink",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Writes HTML built at run time",
+          "detail": "If page or server content reaches innerHTML unfiltered, it can lead to script injection. Common in ordinary code, so treat this as a pointer for manual review.",
+          "api": null,
+          "attack": null,
+          "count": 11,
+          "evidence": [
+            {
+              "path": "js/UploadModal.chunk.js",
+              "line": 82,
+              "column": 11517,
+              "offset": 20050,
+              "length": 26,
+              "excerpt": "….setAttribute(`nonce`,this.props.nonce),this.styleRef.innerHTML=ee,this.currentDoc.head.appendChild(this.styleRef)),this.imageRef.current&&this.imageRef.current.complete&&this.onMe…"
+            },
+            {
+              "path": "js/iconUi.js",
+              "line": 9,
+              "column": 1791,
+              "offset": 234041,
+              "length": 13,
+              "excerpt": "…null)throw Error(i(60));o?.__html!==n&&(e.innerHTML=n)}}break;case`multiple`:e.multiple=r&&typeof r!=`function`&&typeof r!=`symbol`;break;case`muted`:e.muted=r&&typeof r!=`function…"
+            },
+            {
+              "path": "js/iconUi.js",
+              "line": 9,
+              "column": 4703,
+              "offset": 236953,
+              "length": 13,
+              "excerpt": "…null)throw Error(i(60));o?.__html!==n&&(e.innerHTML=n)}}break;case`children`:if(typeof r==`string`)cn(e,r);else if(typeof r==`number`||typeof r==`bigint`)cn(e,``+r);else return;bre…"
+            },
+            {
+              "path": "js/iconUi.js",
+              "line": 46,
+              "column": 17,
+              "offset": 1314749,
+              "length": 44,
+              "excerpt": "`)}set value(e){this.element.innerHTML=e.replace(/\\n$/,`"
+            },
+            {
+              "path": "js/promptUi.js",
+              "line": 71,
+              "column": 1791,
+              "offset": 716559,
+              "length": 13,
+              "excerpt": "…null)throw Error(i(60));o?.__html!==n&&(e.innerHTML=n)}}break;case`multiple`:e.multiple=r&&typeof r!=`function`&&typeof r!=`symbol`;break;case`muted`:e.muted=r&&typeof r!=`function…"
+            },
+            {
+              "path": "js/promptUi.js",
+              "line": 71,
+              "column": 4703,
+              "offset": 719471,
+              "length": 13,
+              "excerpt": "…null)throw Error(i(60));o?.__html!==n&&(e.innerHTML=n)}}break;case`children`:if(typeof r==`string`)rn(e,r);else if(typeof r==`number`||typeof r==`bigint`)rn(e,``+r);else return;bre…"
+            },
+            {
+              "path": "js/promptUi.js",
+              "line": 108,
+              "column": 17,
+              "offset": 1500815,
+              "length": 44,
+              "excerpt": "`)}set value(e){this.element.innerHTML=e.replace(/\\n$/,`"
+            },
+            {
+              "path": "js/styles.chunk.js",
+              "line": 12,
+              "column": 1791,
+              "offset": 305265,
+              "length": 13,
+              "excerpt": "…null)throw Error(i(60));o?.__html!==n&&(e.innerHTML=n)}}break;case`multiple`:e.multiple=r&&typeof r!=`function`&&typeof r!=`symbol`;break;case`muted`:e.muted=r&&typeof r!=`function…"
+            },
+            {
+              "path": "js/styles.chunk.js",
+              "line": 12,
+              "column": 4703,
+              "offset": 308177,
+              "length": 13,
+              "excerpt": "…null)throw Error(i(60));o?.__html!==n&&(e.innerHTML=n)}}break;case`children`:if(typeof r==`string`)nn(e,r);else if(typeof r==`number`||typeof r==`bigint`)nn(e,``+r);else return;bre…"
+            },
+            {
+              "path": "js/styles.chunk.js",
+              "line": 61,
+              "column": 17,
+              "offset": 1105633,
+              "length": 44,
+              "excerpt": "`)}set value(e){this.element.innerHTML=e.replace(/\\n$/,`"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "key-listener",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Listens for key presses",
+          "detail": "Most often used for keyboard shortcuts. It matters more in a script that runs on every page.",
+          "api": null,
+          "attack": null,
+          "count": 31,
+          "evidence": [
+            {
+              "path": "js/app.js",
+              "line": 5,
+              "column": 269177,
+              "offset": 303402,
+              "length": 40,
+              "excerpt": "…e.key===`z`&&e.preventDefault()};return globalThis.addEventListener(`keydown`,e),()=>{globalThis.removeEventListener(`keydown`,e)}},[]),(0,Q.useEffect)(()=>(o(Vt(null)),()=>{o(Vt(n…"
+            },
+            {
+              "path": "js/app.js",
+              "line": 5,
+              "column": 336187,
+              "offset": 370412,
+              "length": 60,
+              "excerpt": "…[40]===F?ce=t[41]:(ce=()=>{w.current=!0,document.addEventListener(`keydown`,ae,{once:!0,capture:!0}),globalThis.document?.activeElement===F&&C(!1)},t[40]=F,t[41]=ce);let le=ce,ue;t…"
+            },
+            {
+              "path": "js/app.js",
+              "line": 5,
+              "column": 949927,
+              "offset": 984152,
+              "length": 60,
+              "excerpt": "…_cache_sentinel`)?(rt=()=>{P.current=!0,document.addEventListener(`keydown`,et,{once:!0,capture:!0}),document.activeElement===E.current&&ce()},t[104]=rt):rt=t[104];let it=rt,at,ot;…"
+            },
+            {
+              "path": "js/app.js",
+              "line": 5,
+              "column": 959955,
+              "offset": 994180,
+              "length": 36,
+              "excerpt": "…ape`&&(t||(n=e.timeStamp),t=!1)};return window.addEventListener(`keydown`,r),window.addEventListener(`keyup`,i),()=>{window.removeEventListener(`keydown`,r),window.removeEventListe…"
+            },
+            {
+              "path": "js/app.js",
+              "line": 5,
+              "column": 959992,
+              "offset": 994217,
+              "length": 34,
+              "excerpt": "…rn window.addEventListener(`keydown`,r),window.addEventListener(`keyup`,i),()=>{window.removeEventListener(`keydown`,r),window.removeEventListener(`keyup`,i)}},r=[e],t[0]=e,t[1]=n,…"
+            },
+            {
+              "path": "js/background.js",
+              "line": 152,
+              "column": 11914,
+              "offset": 2506830,
+              "length": 45,
+              "excerpt": "…document.addEventListener(`click`,t,!1),LK.document.addEventListener(`keypress`,t,!1),[`EventTarget`,`Node`].forEach(t=>{let n=LK[t]?.prototype;n?.hasOwnProperty?.(`addEventListene…"
+            },
+            {
+              "path": "js/classifier.js",
+              "line": 32,
+              "column": 63695,
+              "offset": 519194,
+              "length": 54,
+              "excerpt": "…Listener(`pointerdown`,Mv,{capture:!0}),globalThis.addEventListener(`keydown`,Mv,{capture:!0});var Nv=e=>{Av=e},Pv=()=>{Av=null},Fv=()=>{if(!globalThis.nordpassAutofillIconBridge){…"
+            },
+            {
+              "path": "js/classifier.js",
+              "line": 88,
+              "column": 31123,
+              "offset": 1624874,
+              "length": 59,
+              "excerpt": "…s.element.parentElement,{childList:!0}),this.element.addEventListener(`keydown`,this.handleKeyDown),this.element.addEventListener(`keyup`,this.handleKeyUp),this.element.addEventLis…"
+            },
+            {
+              "path": "js/classifier.js",
+              "line": 88,
+              "column": 31183,
+              "offset": 1624934,
+              "length": 55,
+              "excerpt": "…tListener(`keydown`,this.handleKeyDown),this.element.addEventListener(`keyup`,this.handleKeyUp),this.element.addEventListener(`mouseup`,this.handleClick)}removeListeners(){this.obs…"
+            },
+            {
+              "path": "js/classifier.js",
+              "line": 90,
+              "column": 43226,
+              "offset": 1675929,
+              "length": 34,
+              "excerpt": "…&&(r.addEventListener(`mousedown`,i,!1),r.addEventListener(`keydown`,a,!1));let[s]=X(n.toReversed(),[`password`,`newPassword`]);s&&s.addEventListener(`keydown`,a,!1)},XK=new WeakSe…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "eval",
+          "axis": "code",
+          "category": "remote-code",
+          "severity": "low",
+          "points": 2,
+          "title": "Runs text as code",
+          "detail": "eval or the Function constructor turns a string into running code. If that string can come from a server or a page, so can the behaviour. This extension's policy blocks it on its own pages, so these are probably unused library fallbacks.",
+          "api": null,
+          "attack": null,
+          "count": 2,
+          "evidence": [
+            {
+              "path": "js/background.js",
+              "line": 68,
+              "column": 6236,
+              "offset": 1420126,
+              "length": 38,
+              "excerpt": "…object`?globalThis.regeneratorRuntime=n:Function(`r`,`regeneratorRuntime = r`)(n)}}),rxe=H((e,t)=>{U(),G(),W(),(function(n,r){typeof e==`object`&&typeof t<`u`?r(e,jC(),Wbe(),Xbe(),…"
+            },
+            {
+              "path": "js/background.js",
+              "line": 68,
+              "column": 61509,
+              "offset": 1475399,
+              "length": 91,
+              "excerpt": "…ength),p=[],m=0;m<f;m++)p[m]=`$`+m;if(u=Function(`binder`,`return function (`+o(p,`,`)+`){ return binder.apply(this,arguments); }`)(d),c.prototype){var h=function(){};h.prototype=c…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "external-message",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Accepts messages from other extensions or sites",
+          "detail": "Check that the handler confirms who is calling before it acts.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "js/background.js",
+              "line": 176,
+              "column": 408701,
+              "offset": 3006624,
+              "length": 600,
+              "excerpt": "…tCancellationModal),e=null)})},j1e=()=>{K.runtime.onMessageExternal.addListener(({type:e},t)=>{if([bi,yi].includes(t.id||``)){if(K.runtime.id===yi)switch(e){case`CHECK_STANDALONE_S…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "message-no-origin",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Accepts window messages without an obvious origin check",
+          "detail": "Any page or frame can post a message. The handler doesn't appear to check who sent it.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "js/decryptWorker.js",
+              "line": 1,
+              "column": 815265,
+              "offset": 815264,
+              "length": 64,
+              "excerpt": "…or))}).catch(e=>n(dd(t.id,e)))},pd=Sc();addEventListener(`message`,e=>{fd(pd,e.data,e=>postMessage(e))})})();"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "network-insecure",
+          "axis": "code",
+          "category": "network",
+          "severity": "low",
+          "points": 2,
+          "title": "Has unencrypted web addresses",
+          "detail": "Anything loaded over http:// can be read or changed in transit. Some may be plain links. Found: bit.ly.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "js/background.js",
+              "line": 134,
+              "column": 64451,
+              "offset": 1766197,
+              "length": 58,
+              "excerpt": "http://bit.ly/2kdckMn"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "network-analytics",
+          "axis": "code",
+          "category": "network",
+          "severity": "low",
+          "points": 2,
+          "title": "Includes analytics or error reporting",
+          "detail": "Usage data is likely sent to a third party. Found: www.appsflyer.com and docs.sentry.io.",
+          "api": null,
+          "attack": null,
+          "count": 2,
+          "evidence": [
+            {
+              "path": "js/background.js",
+              "line": 62,
+              "column": 76748,
+              "offset": 1201806,
+              "length": 47,
+              "excerpt": "https://www.appsflyer.com/legal/privacy-policy/"
+            },
+            {
+              "path": "js/styles.chunk.js",
+              "line": 60,
+              "column": 30211,
+              "offset": 820662,
+              "length": 145,
+              "excerpt": "https://docs.sentry.io/platforms/javascript/best-practices/browser-extensions/"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:clipboardWrite",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "low",
+          "points": 1,
+          "title": "Can replace what is on the clipboard, if you agree later",
+          "detail": "Replace what is on the clipboard. The browser asks before granting it.",
+          "api": "clipboardWrite",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 402,
+              "column": 5,
+              "offset": 11953,
+              "length": 16,
+              "excerpt": "\"clipboardWrite\""
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "wasm",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "info",
+          "points": 0,
+          "title": "Runs WebAssembly",
+          "detail": "Compiled code is much harder to review than JavaScript, and Fossick does not analyse it.",
+          "api": null,
+          "attack": null,
+          "count": 3,
+          "evidence": [
+            {
+              "path": "js/background.js",
+              "line": 1,
+              "column": 910712,
+              "offset": 910711,
+              "length": 28,
+              "excerpt": "…f the wasm failed`}(e)}(e);return await WebAssembly.instantiate(r,n)}catch(e){_(`failed to asynchronously prepare wasm: ${e}`),x(e)}}(n,r)}(0,l,r)).instance))}(),function(){functio…"
+            },
+            {
+              "path": "js/biometrics.chunk.js",
+              "line": 1,
+              "column": 475151,
+              "offset": 475150,
+              "length": 28,
+              "excerpt": "…f the wasm failed`}(e)}(e);return await WebAssembly.instantiate(r,t)}catch(e){v(`failed to asynchronously prepare wasm: ${e}`),te(e)}}(t,r)}(0,u,t)).instance))}(),function(){functi…"
+            },
+            {
+              "path": "js/decryptWorker.js",
+              "line": 1,
+              "column": 621583,
+              "offset": 621582,
+              "length": 28,
+              "excerpt": "…f the wasm failed`}(e)}(e);return await WebAssembly.instantiate(r,n)}catch(e){_(`failed to asynchronously prepare wasm: ${e}`),x(e)}}(n,r)}(0,l,r)).instance))}(),function(){functio…"
+            }
+          ],
+          "links": []
+        }
+      ],
+      "permissions": [
+        {
+          "name": "clipboardRead",
+          "severity": "high",
+          "summary": "Read whatever has been copied, such as passwords and tokens.",
+          "optional": true,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "webRequestAuthProvider",
+          "severity": "high",
+          "summary": "Answer HTTP and proxy sign-in prompts.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "privacy",
+          "severity": "medium",
+          "summary": "Change browser privacy settings, such as Safe Browsing and password saving.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "scripting",
+          "severity": "medium",
+          "summary": "Run code inside pages on the sites it can reach.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "tabs",
+          "severity": "medium",
+          "summary": "See the address and title of every open tab.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        },
+        {
+          "name": "webNavigation",
+          "severity": "medium",
+          "summary": "See every page visit as it happens.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "webRequest",
+          "severity": "medium",
+          "summary": "Watch network requests for the sites it can reach.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "clipboardWrite",
+          "severity": "low",
+          "summary": "Replace what is on the clipboard.",
+          "optional": true,
+          "known": true,
+          "referenced": null
+        },
+        {
+          "name": "idle",
+          "severity": "low",
+          "summary": "See when the computer is idle or locked.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "offscreen",
+          "severity": "low",
+          "summary": "Run hidden pages in the background.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "alarms",
+          "severity": "info",
+          "summary": "Run code on a timer.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "contextMenus",
+          "severity": "info",
+          "summary": "Add items to the right-click menu.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "storage",
+          "severity": "info",
+          "summary": "Save its own settings.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        }
+      ],
+      "hosts": [
+        {
+          "pattern": "http://*/*",
+          "scope": "all",
+          "host": "every site",
+          "sensitive": null,
+          "from": "host permission"
+        },
+        {
+          "pattern": "https://*/*",
+          "scope": "all",
+          "host": "every site",
+          "sensitive": null,
+          "from": "host permission"
+        },
+        {
+          "pattern": "http://*/*",
+          "scope": "all",
+          "host": "every site",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "https://*/*",
+          "scope": "all",
+          "host": "every site",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "https://nordpass.com/app/*",
+          "scope": "site",
+          "host": "nordpass.com",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "https://nordpass.com/*/app/*",
+          "scope": "site",
+          "host": "nordpass.com",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "https://rockycliff.net/app/*",
+          "scope": "site",
+          "host": "rockycliff.net",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "https://rockycliff.net/*/app/*",
+          "scope": "site",
+          "host": "rockycliff.net",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "https://panel.nordpass.com/*",
+          "scope": "site",
+          "host": "panel.nordpass.com",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "https://ecp.stag.global.nordpass.com/*",
+          "scope": "site",
+          "host": "ecp.stag.global.nordpass.com",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "https://ecp-core.dev.global.nordpass.com/*",
+          "scope": "site",
+          "host": "ecp-core.dev.global.nordpass.com",
+          "sensitive": null,
+          "from": "content script"
+        }
+      ],
+      "contentScripts": [
+        {
+          "matches": [
+            "http://*/*",
+            "https://*/*"
+          ],
+          "excludeMatches": [
+            "*://nobodyone.dev/*",
+            "*://nonone.dev/*",
+            "*://nordaccount.com/*",
+            "*://app.stag.global.nordpass.com/*",
+            "*://app.nordpass.com/*",
+            "*://panel.nordpass.com/*",
+            "*://nordpass.com/secure-password/",
+            "*://nordbusinessaccount.com/*",
+            "*://auth.stag.global.nordpass.com/*",
+            "*://data.nordpoolgroup.com/*",
+            "*://*/*.svg"
+          ],
+          "js": [
+            "js/classifier.js"
+          ],
+          "css": [
+            "css/autofill.css"
+          ],
+          "runAt": "document_end",
+          "allFrames": true,
+          "world": "ISOLATED",
+          "scope": "all"
+        },
+        {
+          "matches": [
+            "http://*/*",
+            "https://*/*"
+          ],
+          "excludeMatches": [
+            "*://nobodyone.dev/*",
+            "*://nonone.dev/*",
+            "*://nordaccount.com/*",
+            "*://app.stag.global.nordpass.com/*",
+            "*://app.nordpass.com/*",
+            "*://panel.nordpass.com/*",
+            "*://nordpass.com/secure-password/",
+            "*://nordbusinessaccount.com/*",
+            "*://auth.stag.global.nordpass.com/*",
+            "*://data.nordpoolgroup.com/*",
+            "*://*/*.svg"
+          ],
+          "js": [
+            "js/content.js"
+          ],
+          "css": [],
+          "runAt": "document_end",
+          "allFrames": false,
+          "world": "ISOLATED",
+          "scope": "all"
+        },
+        {
+          "matches": [
+            "https://nordpass.com/app/*",
+            "https://nordpass.com/*/app/*",
+            "https://rockycliff.net/app/*",
+            "https://rockycliff.net/*/app/*"
+          ],
+          "excludeMatches": [
+            "*://*/*.svg"
+          ],
+          "js": [
+            "js/redirectContent.js"
+          ],
+          "css": [],
+          "runAt": "document_start",
+          "allFrames": false,
+          "world": "ISOLATED",
+          "scope": "site"
+        },
+        {
+          "matches": [
+            "http://*/*",
+            "https://*/*"
+          ],
+          "excludeMatches": [
+            "*://nobodyone.dev/*",
+            "*://nonone.dev/*",
+            "*://nordaccount.com/*",
+            "*://app.stag.global.nordpass.com/*",
+            "*://app.nordpass.com/*",
+            "*://panel.nordpass.com/*",
+            "*://nordpass.com/secure-password/",
+            "*://nordbusinessaccount.com/*",
+            "*://auth.stag.global.nordpass.com/*",
+            "*://data.nordpoolgroup.com/*",
+            "*://*/*.svg"
+          ],
+          "js": [
+            "js/passkeys.js"
+          ],
+          "css": [],
+          "runAt": "document_start",
+          "allFrames": true,
+          "world": "MAIN",
+          "scope": "all"
+        },
+        {
+          "matches": [
+            "http://*/*",
+            "https://*/*"
+          ],
+          "excludeMatches": [
+            "*://*/*.svg"
+          ],
+          "js": [
+            "js/nordpass-script.js"
+          ],
+          "css": [],
+          "runAt": "document_start",
+          "allFrames": false,
+          "world": "MAIN",
+          "scope": "all"
+        },
+        {
+          "matches": [
+            "https://panel.nordpass.com/*",
+            "https://ecp.stag.global.nordpass.com/*",
+            "https://ecp-core.dev.global.nordpass.com/*"
+          ],
+          "excludeMatches": [
+            "*://*/*.svg"
+          ],
+          "js": [
+            "js/ecp-extension-detection.js"
+          ],
+          "css": [],
+          "runAt": "document_start",
+          "allFrames": false,
+          "world": "ISOLATED",
+          "scope": "site"
+        }
+      ],
+      "csp": [
+        {
+          "scope": "extension pages",
+          "declared": true,
+          "raw": "default-src 'none'; font-src 'self'; style-src 'self'; script-src 'self' 'wasm-unsafe-eval'; child-src 'none'; frame-src 'none'; connect-src 'self' data: https://*.nordpass.com https://*.npass.app https://*.nordbusinessaccount.com https://*.nordsec.com https://api.cloudstorage.global.nordlocker.com https://api-contentstorage.us.nordlocker.com https://nl-cs-production-cloud-storage.s3.amazonaws.com https://nl-cs-production-cloud-storage.s3.us-east-1.amazonaws.com https://nl-cs-production-cloud-storage-eu.s3.eu-central-1.amazonaws.com https://nl-cs-production-cloud-storage-unit1.s3.amazonaws.com https://nl-cs-production-cloud-storage-unit2.s3.amazonaws.com https://nl-cs-production-cloud-storage-unit3.s3.amazonaws.com https://nl-cs-production-cloud-storage-unit4.s3.amazonaws.com https://nl-cs-production-cloud-storage-unit1.s3.us-east-1.amazonaws.com https://nl-cs-production-cloud-storage-unit2.s3.us-east-1.amazonaws.com https://nl-cs-production-cloud-storage-unit3.s3.us-east-1.amazonaws.com https://nl-cs-production-cloud-storage-unit4.s3.us-east-1.amazonaws.com https://staging.api.cloudstorage.global.nordlocker.com https://api-contentstorage.stag.us.nordlocker.com https://nl-cs-staging-cloud-storage.s3.amazonaws.com https://nl-cs-staging-cloud-storage.s3.us-east-1.amazonaws.com https://nl-cs-staging-cloud-storage-eu.s3.eu-central-1.amazonaws.com https://nl-cs-staging-cloud-storage-unit1.s3.amazonaws.com https://nl-cs-staging-cloud-storage-unit2.s3.amazonaws.com https://nl-cs-staging-cloud-storage-unit3.s3.amazonaws.com https://nl-cs-staging-cloud-storage-unit4.s3.amazonaws.com https://nl-cs-staging-cloud-storage-unit1.s3.us-east-1.amazonaws.com https://nl-cs-staging-cloud-storage-unit2.s3.us-east-1.amazonaws.com https://nl-cs-staging-cloud-storage-unit3.s3.us-east-1.amazonaws.com https://nl-cs-staging-cloud-storage-unit4.s3.us-east-1.amazonaws.com https://np-prod-blobvaults-production.s3.us-east-1.amazonaws.com https://np-prod-eu-blobvaults-production.s3.eu-central-1.amazonaws.com https://np-stag-blobvaults-staging.s3.us-east-1.amazonaws.com https://np-stag-eu-blobvaults-staging.s3.eu-central-1.amazonaws.com https://np-prod-us-nordpass-diagnostic-logs.s3.amazonaws.com https://np-prod-eu-nordpass-diagnostic-logs.s3.eu-central-1.amazonaws.com https://np-stag-us-nordpass-diagnostic-logs.s3.amazonaws.com https://np-stag-eu-nordpass-diagnostic-logs.s3.eu-central-1.amazonaws.com https://lastpass.com/ https://login.microsoftonline.com/ https://graph.microsoft.com/oidc/userinfo https://graph.microsoft.com/v1.0/me https://accounts.lastpass.com/federatedlogin/api/v1/getkey wss://*.nordpass.com:8884/ wss://*.nordpass.com:8885/mqtt wss://*.mismatch.site:8895/mqtt wss://*.nonmountain.net:8885/mqtt; worker-src 'self'; img-src 'self' data: https://*.nordpass.com https://*.npass.app https://*.nordbusinessaccount.com https://*.nordsec.com blob: https://assets-static-np.s3.amazonaws.com",
+          "directives": [
+            {
+              "name": "default-src",
+              "values": [
+                "'none'"
+              ]
+            },
+            {
+              "name": "font-src",
+              "values": [
+                "'self'"
+              ]
+            },
+            {
+              "name": "style-src",
+              "values": [
+                "'self'"
+              ]
+            },
+            {
+              "name": "script-src",
+              "values": [
+                "'self'",
+                "'wasm-unsafe-eval'"
+              ]
+            },
+            {
+              "name": "child-src",
+              "values": [
+                "'none'"
+              ]
+            },
+            {
+              "name": "frame-src",
+              "values": [
+                "'none'"
+              ]
+            },
+            {
+              "name": "connect-src",
+              "values": [
+                "'self'",
+                "data:",
+                "https://*.nordpass.com",
+                "https://*.npass.app",
+                "https://*.nordbusinessaccount.com",
+                "https://*.nordsec.com",
+                "https://api.cloudstorage.global.nordlocker.com",
+                "https://api-contentstorage.us.nordlocker.com",
+                "https://nl-cs-production-cloud-storage.s3.amazonaws.com",
+                "https://nl-cs-production-cloud-storage.s3.us-east-1.amazonaws.com",
+                "https://nl-cs-production-cloud-storage-eu.s3.eu-central-1.amazonaws.com",
+                "https://nl-cs-production-cloud-storage-unit1.s3.amazonaws.com",
+                "https://nl-cs-production-cloud-storage-unit2.s3.amazonaws.com",
+                "https://nl-cs-production-cloud-storage-unit3.s3.amazonaws.com",
+                "https://nl-cs-production-cloud-storage-unit4.s3.amazonaws.com",
+                "https://nl-cs-production-cloud-storage-unit1.s3.us-east-1.amazonaws.com",
+                "https://nl-cs-production-cloud-storage-unit2.s3.us-east-1.amazonaws.com",
+                "https://nl-cs-production-cloud-storage-unit3.s3.us-east-1.amazonaws.com",
+                "https://nl-cs-production-cloud-storage-unit4.s3.us-east-1.amazonaws.com",
+                "https://staging.api.cloudstorage.global.nordlocker.com",
+                "https://api-contentstorage.stag.us.nordlocker.com",
+                "https://nl-cs-staging-cloud-storage.s3.amazonaws.com",
+                "https://nl-cs-staging-cloud-storage.s3.us-east-1.amazonaws.com",
+                "https://nl-cs-staging-cloud-storage-eu.s3.eu-central-1.amazonaws.com",
+                "https://nl-cs-staging-cloud-storage-unit1.s3.amazonaws.com",
+                "https://nl-cs-staging-cloud-storage-unit2.s3.amazonaws.com",
+                "https://nl-cs-staging-cloud-storage-unit3.s3.amazonaws.com",
+                "https://nl-cs-staging-cloud-storage-unit4.s3.amazonaws.com",
+                "https://nl-cs-staging-cloud-storage-unit1.s3.us-east-1.amazonaws.com",
+                "https://nl-cs-staging-cloud-storage-unit2.s3.us-east-1.amazonaws.com",
+                "https://nl-cs-staging-cloud-storage-unit3.s3.us-east-1.amazonaws.com",
+                "https://nl-cs-staging-cloud-storage-unit4.s3.us-east-1.amazonaws.com",
+                "https://np-prod-blobvaults-production.s3.us-east-1.amazonaws.com",
+                "https://np-prod-eu-blobvaults-production.s3.eu-central-1.amazonaws.com",
+                "https://np-stag-blobvaults-staging.s3.us-east-1.amazonaws.com",
+                "https://np-stag-eu-blobvaults-staging.s3.eu-central-1.amazonaws.com",
+                "https://np-prod-us-nordpass-diagnostic-logs.s3.amazonaws.com",
+                "https://np-prod-eu-nordpass-diagnostic-logs.s3.eu-central-1.amazonaws.com",
+                "https://np-stag-us-nordpass-diagnostic-logs.s3.amazonaws.com",
+                "https://np-stag-eu-nordpass-diagnostic-logs.s3.eu-central-1.amazonaws.com",
+                "https://lastpass.com/",
+                "https://login.microsoftonline.com/",
+                "https://graph.microsoft.com/oidc/userinfo",
+                "https://graph.microsoft.com/v1.0/me",
+                "https://accounts.lastpass.com/federatedlogin/api/v1/getkey",
+                "wss://*.nordpass.com:8884/",
+                "wss://*.nordpass.com:8885/mqtt",
+                "wss://*.mismatch.site:8895/mqtt",
+                "wss://*.nonmountain.net:8885/mqtt"
+              ]
+            },
+            {
+              "name": "worker-src",
+              "values": [
+                "'self'"
+              ]
+            },
+            {
+              "name": "img-src",
+              "values": [
+                "'self'",
+                "data:",
+                "https://*.nordpass.com",
+                "https://*.npass.app",
+                "https://*.nordbusinessaccount.com",
+                "https://*.nordsec.com",
+                "blob:",
+                "https://assets-static-np.s3.amazonaws.com"
+              ]
+            }
+          ]
+        }
+      ],
+      "endpoints": [
+        {
+          "host": "downloads.npass.app",
+          "called": true,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://downloads.npass.app/extension/models_"
+          ],
+          "files": [
+            "js/background.js"
+          ]
+        },
+        {
+          "host": "account.adobe.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://account.adobe.com/security"
+          ],
+          "files": [
+            "js/background.js",
+            "js/promptUi.js",
+            "js/styles.chunk.js"
+          ]
+        },
+        {
+          "host": "account.live.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://account.live.com/proofs/manage/additional"
+          ],
+          "files": [
+            "js/background.js",
+            "js/promptUi.js",
+            "js/styles.chunk.js"
+          ]
+        },
+        {
+          "host": "account.synology.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://account.synology.com/security/"
+          ],
+          "files": [
+            "js/background.js",
+            "js/promptUi.js",
+            "js/styles.chunk.js"
+          ]
+        },
+        {
+          "host": "accounts.binance.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://accounts.binance.com/en/manage-yubikey-authenticator"
+          ],
+          "files": [
+            "js/background.js",
+            "js/promptUi.js",
+            "js/styles.chunk.js"
+          ]
+        },
+        {
+          "host": "accounts.ebay.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://accounts.ebay.com/acctsec/security-center"
+          ],
+          "files": [
+            "js/background.js",
+            "js/promptUi.js",
+            "js/styles.chunk.js"
+          ]
+        },
+        {
+          "host": "accounts.lastpass.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://accounts.lastpass.com/federatedlogin/api/v1/getkey"
+          ],
+          "files": [
+            "app.html",
+            "biometrics.html",
+            "index.html"
+          ]
+        },
+        {
+          "host": "accounts.nintendo.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://accounts.nintendo.com/"
+          ],
+          "files": [
+            "js/background.js",
+            "js/promptUi.js",
+            "js/styles.chunk.js"
+          ]
+        },
+        {
+          "host": "accounts.zoho.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://accounts.zoho.com/home"
+          ],
+          "files": [
+            "js/background.js",
+            "js/promptUi.js",
+            "js/styles.chunk.js"
+          ]
+        },
+        {
+          "host": "accountsettings.connect.visma.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://accountsettings.connect.visma.com/"
+          ],
+          "files": [
+            "js/background.js",
+            "js/promptUi.js",
+            "js/styles.chunk.js"
+          ]
+        },
+        {
+          "host": "addons.mozilla.org",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://addons.mozilla.org/firefox/addon/nordpass-password-management/privacy/",
+            "https://addons.mozilla.org/firefox/addon/"
+          ],
+          "files": [
+            "js/background.js",
+            "js/promptUi.js",
+            "js/styles.chunk.js"
+          ]
+        },
+        {
+          "host": "analyze.stag.global.nordpass.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://analyze.stag.global.nordpass.com/"
+          ],
+          "files": [
+            "js/background.js",
+            "js/promptUi.js",
+            "js/styles.chunk.js"
+          ]
+        },
+        {
+          "host": "api-contentstorage.stag.us.nordlocker.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://api-contentstorage.stag.us.nordlocker.com/"
+          ],
+          "files": [
+            "app.html",
+            "biometrics.html",
+            "index.html"
+          ]
+        },
+        {
+          "host": "api-contentstorage.us.nordlocker.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://api-contentstorage.us.nordlocker.com/"
+          ],
+          "files": [
+            "app.html",
+            "biometrics.html",
+            "index.html"
+          ]
+        },
+        {
+          "host": "api-toggle.nordpass.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://api-toggle.nordpass.com/"
+          ],
+          "files": [
+            "js/background.js",
+            "js/promptUi.js",
+            "js/styles.chunk.js"
+          ]
+        },
+        {
+          "host": "api-toggle.stag.us.nordpass.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://api-toggle.stag.us.nordpass.com/"
+          ],
+          "files": [
+            "js/background.js",
+            "js/promptUi.js",
+            "js/styles.chunk.js"
+          ]
+        },
+        {
+          "host": "api.cloudstorage.global.nordlocker.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://api.cloudstorage.global.nordlocker.com/"
+          ],
+          "files": [
+            "app.html",
+            "biometrics.html",
+            "index.html"
+          ]
+        },
+        {
+          "host": "api.eu.nordpass.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://api.eu.nordpass.com/"
+          ],
+          "files": [
+            "js/background.js",
+            "js/classifier.js",
+            "js/initWebSentry.chunk.js"
+          ]
+        },
+        {
+          "host": "api.nordpass.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://api.nordpass.com/",
+            "https://api.nordpass.com/v1/payments"
+          ],
+          "files": [
+            "js/background.js",
+            "js/classifier.js",
+            "js/initWebSentry.chunk.js"
+          ]
+        },
+        {
+          "host": "api.stag.eu.nordpass.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://api.stag.eu.nordpass.com/"
+          ],
+          "files": [
+            "js/background.js",
+            "js/classifier.js",
+            "js/initWebSentry.chunk.js"
+          ]
+        },
+        {
+          "host": "api.stag.us.nordpass.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://api.stag.us.nordpass.com/"
+          ],
+          "files": [
+            "js/background.js",
+            "js/classifier.js",
+            "js/initWebSentry.chunk.js"
+          ]
+        },
+        {
+          "host": "app.arpari.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://app.arpari.com/login"
+          ],
+          "files": [
+            "js/background.js",
+            "js/promptUi.js",
+            "js/styles.chunk.js"
+          ]
+        },
+        {
+          "host": "app.corbado.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://app.corbado.com/"
+          ],
+          "files": [
+            "js/background.js",
+            "js/promptUi.js",
+            "js/styles.chunk.js"
+          ]
+        },
+        {
+          "host": "app.dashlane.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://app.dashlane.com/"
+          ],
+          "files": [
+            "js/app.js"
+          ]
+        },
+        {
+          "host": "app.docusign.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://app.docusign.com/auth"
+          ],
+          "files": [
+            "js/background.js",
+            "js/promptUi.js",
+            "js/styles.chunk.js"
+          ]
+        },
+        {
+          "host": "app.hancock.ink",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://app.hancock.ink/"
+          ],
+          "files": [
+            "js/background.js",
+            "js/promptUi.js",
+            "js/styles.chunk.js"
+          ]
+        },
+        {
+          "host": "app.link.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://app.link.com/"
+          ],
+          "files": [
+            "js/background.js",
+            "js/promptUi.js",
+            "js/styles.chunk.js"
+          ]
+        },
+        {
+          "host": "app.nordpass.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://app.nordpass.com/",
+            "https://app.nordpass.com/link-shares"
+          ],
+          "files": [
+            "js/background.js",
+            "js/promptUi.js",
+            "js/styles.chunk.js"
+          ]
+        },
+        {
+          "host": "apps.apple.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://apps.apple.com/app/id6443917910"
+          ],
+          "files": [
+            "js/background.js",
+            "js/promptUi.js",
+            "js/styles.chunk.js"
+          ]
+        },
+        {
+          "host": "assets-static-np.s3.amazonaws.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://assets-static-np.s3.amazonaws.com/"
+          ],
+          "files": [
+            "app.html",
+            "biometrics.html",
+            "index.html"
+          ]
+        },
+        {
+          "host": "auth.formextractorai.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://auth.formextractorai.com/settings"
+          ],
+          "files": [
+            "js/background.js",
+            "js/promptUi.js",
+            "js/styles.chunk.js"
+          ]
+        },
+        {
+          "host": "auth.mangadex.org",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://auth.mangadex.org/"
+          ],
+          "files": [
+            "js/background.js",
+            "js/promptUi.js",
+            "js/styles.chunk.js"
+          ]
+        },
+        {
+          "host": "authgear.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://authgear.com/"
+          ],
+          "files": [
+            "js/background.js",
+            "js/promptUi.js",
+            "js/styles.chunk.js"
+          ]
+        },
+        {
+          "host": "avatars.nordpass.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://avatars.nordpass.com/"
+          ],
+          "files": [
+            "js/background.js",
+            "js/promptUi.js",
+            "js/styles.chunk.js"
+          ]
+        },
+        {
+          "host": "avatars.stag.global.nordpass.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://avatars.stag.global.nordpass.com/"
+          ],
+          "files": [
+            "js/background.js",
+            "js/promptUi.js",
+            "js/styles.chunk.js"
+          ]
+        },
+        {
+          "host": "b2b-checkout-web-staging.mountainkube.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://b2b-checkout-web-staging.mountainkube.com/"
+          ],
+          "files": [
+            "js/background.js",
+            "js/promptUi.js",
+            "js/styles.chunk.js"
+          ]
+        },
+        {
+          "host": "base-ui.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://base-ui.com/production-error"
+          ],
+          "files": [
+            "js/iconUi.js",
+            "js/promptUi.js",
+            "js/styles.chunk.js"
+          ]
+        },
+        {
+          "host": "be.haeppie.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://be.haeppie.com/"
+          ],
+          "files": [
+            "js/background.js",
+            "js/promptUi.js",
+            "js/styles.chunk.js"
+          ]
+        },
+        {
+          "host": "bit.ly",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "insecure"
+          ],
+          "urls": [
+            "https://bit.ly/3cXEKWf",
+            "http://bit.ly/2kdckMn"
+          ],
+          "files": [
+            "js/background.js",
+            "js/biometrics.chunk.js",
+            "js/classifier.js"
+          ]
+        },
+        {
+          "host": "bridgecrest.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://bridgecrest.com/"
+          ],
+          "files": [
+            "js/background.js",
+            "js/promptUi.js",
+            "js/styles.chunk.js"
+          ]
+        },
+        {
+          "host": "business.nordsec.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://business.nordsec.com/legal/privacy-policy/nordpass",
+            "https://business.nordsec.com/legal/terms-of-service/nordpass",
+            "https://business.nordsec.com/",
+            "https://business.nordsec.com/legal/terms-of-service",
+            "https://business.nordsec.com/legal/data-processing-agreement"
+          ],
+          "files": [
+            "js/background.js",
+            "js/promptUi.js",
+            "js/styles.chunk.js"
+          ]
+        },
+        {
+          "host": "cc.tietoa.fi",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://cc.tietoa.fi/log-in"
+          ],
+          "files": [
+            "js/classifier.js",
+            "js/content.js"
+          ]
+        },
+        {
+          "host": "chromewebstore.google.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://chromewebstore.google.com/detail/"
+          ],
+          "files": [
+            "js/background.js",
+            "js/promptUi.js",
+            "js/styles.chunk.js"
+          ]
+        },
+        {
+          "host": "connect.auone.jp",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://connect.auone.jp/net/vw/cca_eu_net/cca?ID=ENET0570"
+          ],
+          "files": [
+            "js/background.js",
+            "js/promptUi.js",
+            "js/styles.chunk.js"
+          ]
+        },
+        {
+          "host": "console-us.beyondidentity.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://console-us.beyondidentity.com/signup"
+          ],
+          "files": [
+            "js/background.js",
+            "js/promptUi.js",
+            "js/styles.chunk.js"
+          ]
+        },
+        {
+          "host": "debug.nordpass.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://debug.nordpass.com/11"
+          ],
+          "files": [
+            "js/background.js",
+            "js/classifier.js",
+            "js/initExtensionSentry.chunk.js"
+          ]
+        },
+        {
+          "host": "docs.google.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://docs.google.com/forms/d/e/1FAIpQLSdlANn6MF0HVi0kBxL-B2AbyKFC67KP13dcxK0kbegYRSGQBA/viewform?usp=dialog"
+          ],
+          "files": [
+            "js/background.js",
+            "js/promptUi.js",
+            "js/styles.chunk.js"
+          ]
+        },
+        {
+          "host": "docs.sentry.io",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "analytics"
+          ],
+          "urls": [
+            "https://docs.sentry.io/platforms/javascript/best-practices/browser-extensions/"
+          ],
+          "files": [
+            "js/styles.chunk.js"
+          ]
+        },
+        {
+          "host": "ecp-core.dev.global.nordpass.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://ecp-core.dev.global.nordpass.com/"
+          ],
+          "files": [
+            "js/background.js",
+            "js/promptUi.js",
+            "js/styles.chunk.js"
+          ]
+        },
+        {
+          "host": "features.nordpass.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://features.nordpass.com/"
+          ],
+          "files": [
+            "js/background.js"
+          ]
+        },
+        {
+          "host": "formatjs.github.io",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://formatjs.github.io/docs/tooling/babel-plugin",
+            "https://formatjs.github.io/docs/tooling/ts-transformer",
+            "https://formatjs.github.io/docs/tooling/linter",
+            "https://formatjs.github.io/docs/getting-started/message-distribution",
+            "https://formatjs.github.io/docs/react-intl/api"
+          ],
+          "files": [
+            "js/background.js",
+            "js/classifier.js",
+            "js/content.js"
+          ]
+        },
+        {
+          "host": "fusionauth.io",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://fusionauth.io/"
+          ],
+          "files": [
+            "js/background.js",
+            "js/promptUi.js",
+            "js/styles.chunk.js"
+          ]
+        },
+        {
+          "host": "g.co",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://g.co/passkeys"
+          ],
+          "files": [
+            "js/background.js",
+            "js/promptUi.js",
+            "js/styles.chunk.js"
+          ]
+        },
+        {
+          "host": "github.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://github.com/blitz-js/superjson/issues/116",
+            "https://github.com/hildjj/cbor2",
+            "https://github.com/irfan798",
+            "https://github.com/gkgoat1",
+            "https://github.com/fensterhebel"
+          ],
+          "files": [
+            "js/background.js",
+            "js/classifier.js",
+            "js/content.js"
+          ]
+        },
+        {
+          "host": "graph.microsoft.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://graph.microsoft.com/oidc/userinfo",
+            "https://graph.microsoft.com/v1.0/me",
+            "https://graph.microsoft.com/v1.0/me?$select=id"
+          ],
+          "files": [
+            "app.html",
+            "biometrics.html",
+            "index.html"
+          ]
+        },
+        {
+          "host": "help.coinbase.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://help.coinbase.com/en/coinbase/getting-started/getting-started-with-coinbase/passkeys"
+          ],
+          "files": [
+            "js/background.js",
+            "js/promptUi.js",
+            "js/styles.chunk.js"
+          ]
+        },
+        {
+          "host": "help.okta.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://help.okta.com/oie/en-us/Content/Topics/identity-engine/authenticators/configure-webauthn.htm"
+          ],
+          "files": [
+            "js/background.js",
+            "js/promptUi.js",
+            "js/styles.chunk.js"
+          ]
+        },
+        {
+          "host": "help.shopify.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://help.shopify.com/manual/your-account/logging-in/passkeys"
+          ],
+          "files": [
+            "js/background.js",
+            "js/promptUi.js",
+            "js/styles.chunk.js"
+          ]
+        },
+        {
+          "host": "horizon.pics",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://horizon.pics/settings"
+          ],
+          "files": [
+            "js/background.js",
+            "js/promptUi.js",
+            "js/styles.chunk.js"
+          ]
+        },
+        {
+          "host": "id.smt.docomo.ne.jp",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://id.smt.docomo.ne.jp/ast/tra/id/conts/setwebauthn/top/"
+          ],
+          "files": [
+            "js/background.js",
+            "js/promptUi.js",
+            "js/styles.chunk.js"
+          ]
+        },
+        {
+          "host": "lastpass.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://lastpass.com/",
+            "https://lastpass.com/lmiapi/login/type",
+            "https://lastpass.com/login.php",
+            "https://lastpass.com/logout.php",
+            "https://lastpass.com/iterations.php"
+          ],
+          "files": [
+            "app.html",
+            "biometrics.html",
+            "index.html"
+          ]
+        },
+        {
+          "host": "lnk.bio",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://lnk.bio/manage/settings"
+          ],
+          "files": [
+            "js/background.js",
+            "js/promptUi.js",
+            "js/styles.chunk.js"
+          ]
+        },
+        {
+          "host": "login.microsoftonline.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://login.microsoftonline.com/"
+          ],
+          "files": [
+            "app.html",
+            "biometrics.html",
+            "index.html"
+          ]
+        },
+        {
+          "host": "login.yahoo.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://login.yahoo.com/myaccount/security"
+          ],
+          "files": [
+            "js/background.js",
+            "js/promptUi.js",
+            "js/styles.chunk.js"
+          ]
+        },
+        {
+          "host": "mail.google.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://mail.google.com/"
+          ],
+          "files": [
+            "js/app.js"
+          ]
+        },
+        {
+          "host": "microsoftedge.microsoft.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://microsoftedge.microsoft.com/addons/detail/"
+          ],
+          "files": [
+            "js/background.js",
+            "js/promptUi.js",
+            "js/styles.chunk.js"
+          ]
+        },
+        {
+          "host": "minter.io",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://minter.io/app/edit/passkeys/add"
+          ],
+          "files": [
+            "js/background.js",
+            "js/promptUi.js",
+            "js/styles.chunk.js"
+          ]
+        },
+        {
+          "host": "my.nordaccount.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://my.nordaccount.com/checkout/nordpass",
+            "https://my.nordaccount.com/account-settings/account-security/",
+            "https://my.nordaccount.com/dashboard",
+            "https://my.nordaccount.com/legal/privacy-policy/nordpass/",
+            "https://my.nordaccount.com/legal/terms-of-service/"
+          ],
+          "files": [
+            "js/background.js",
+            "js/promptUi.js",
+            "js/styles.chunk.js"
+          ]
+        },
+        {
+          "host": "my.usfcu.org",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://my.usfcu.org/settings/security"
+          ],
+          "files": [
+            "js/background.js",
+            "js/promptUi.js",
+            "js/styles.chunk.js"
+          ]
+        },
+        {
+          "host": "nl-cs-production-cloud-storage-eu.s3.eu-central-1.amazonaws.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://nl-cs-production-cloud-storage-eu.s3.eu-central-1.amazonaws.com/"
+          ],
+          "files": [
+            "app.html",
+            "biometrics.html",
+            "index.html"
+          ]
+        },
+        {
+          "host": "nl-cs-production-cloud-storage-unit1.s3.amazonaws.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://nl-cs-production-cloud-storage-unit1.s3.amazonaws.com/"
+          ],
+          "files": [
+            "app.html",
+            "biometrics.html",
+            "index.html"
+          ]
+        },
+        {
+          "host": "nl-cs-production-cloud-storage-unit1.s3.us-east-1.amazonaws.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://nl-cs-production-cloud-storage-unit1.s3.us-east-1.amazonaws.com/"
+          ],
+          "files": [
+            "app.html",
+            "biometrics.html",
+            "index.html"
+          ]
+        },
+        {
+          "host": "nl-cs-production-cloud-storage-unit2.s3.amazonaws.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://nl-cs-production-cloud-storage-unit2.s3.amazonaws.com/"
+          ],
+          "files": [
+            "app.html",
+            "biometrics.html",
+            "index.html"
+          ]
+        },
+        {
+          "host": "nl-cs-production-cloud-storage-unit2.s3.us-east-1.amazonaws.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://nl-cs-production-cloud-storage-unit2.s3.us-east-1.amazonaws.com/"
+          ],
+          "files": [
+            "app.html",
+            "biometrics.html",
+            "index.html"
+          ]
+        },
+        {
+          "host": "nl-cs-production-cloud-storage-unit3.s3.amazonaws.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://nl-cs-production-cloud-storage-unit3.s3.amazonaws.com/"
+          ],
+          "files": [
+            "app.html",
+            "biometrics.html",
+            "index.html"
+          ]
+        },
+        {
+          "host": "nl-cs-production-cloud-storage-unit3.s3.us-east-1.amazonaws.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://nl-cs-production-cloud-storage-unit3.s3.us-east-1.amazonaws.com/"
+          ],
+          "files": [
+            "app.html",
+            "biometrics.html",
+            "index.html"
+          ]
+        },
+        {
+          "host": "nl-cs-production-cloud-storage-unit4.s3.amazonaws.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://nl-cs-production-cloud-storage-unit4.s3.amazonaws.com/"
+          ],
+          "files": [
+            "app.html",
+            "biometrics.html",
+            "index.html"
+          ]
+        },
+        {
+          "host": "nl-cs-production-cloud-storage-unit4.s3.us-east-1.amazonaws.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://nl-cs-production-cloud-storage-unit4.s3.us-east-1.amazonaws.com/"
+          ],
+          "files": [
+            "app.html",
+            "biometrics.html",
+            "index.html"
+          ]
+        },
+        {
+          "host": "nl-cs-production-cloud-storage.s3.amazonaws.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://nl-cs-production-cloud-storage.s3.amazonaws.com/"
+          ],
+          "files": [
+            "app.html",
+            "biometrics.html",
+            "index.html"
+          ]
+        },
+        {
+          "host": "nl-cs-production-cloud-storage.s3.us-east-1.amazonaws.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://nl-cs-production-cloud-storage.s3.us-east-1.amazonaws.com/"
+          ],
+          "files": [
+            "app.html",
+            "biometrics.html",
+            "index.html"
+          ]
+        },
+        {
+          "host": "nl-cs-staging-cloud-storage-eu.s3.eu-central-1.amazonaws.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://nl-cs-staging-cloud-storage-eu.s3.eu-central-1.amazonaws.com/"
+          ],
+          "files": [
+            "app.html",
+            "biometrics.html",
+            "index.html"
+          ]
+        },
+        {
+          "host": "nl-cs-staging-cloud-storage-unit1.s3.amazonaws.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://nl-cs-staging-cloud-storage-unit1.s3.amazonaws.com/"
+          ],
+          "files": [
+            "app.html",
+            "biometrics.html",
+            "index.html"
+          ]
+        },
+        {
+          "host": "nl-cs-staging-cloud-storage-unit1.s3.us-east-1.amazonaws.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://nl-cs-staging-cloud-storage-unit1.s3.us-east-1.amazonaws.com/"
+          ],
+          "files": [
+            "app.html",
+            "biometrics.html",
+            "index.html"
+          ]
+        },
+        {
+          "host": "nl-cs-staging-cloud-storage-unit2.s3.amazonaws.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://nl-cs-staging-cloud-storage-unit2.s3.amazonaws.com/"
+          ],
+          "files": [
+            "app.html",
+            "biometrics.html",
+            "index.html"
+          ]
+        },
+        {
+          "host": "nl-cs-staging-cloud-storage-unit2.s3.us-east-1.amazonaws.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://nl-cs-staging-cloud-storage-unit2.s3.us-east-1.amazonaws.com/"
+          ],
+          "files": [
+            "app.html",
+            "biometrics.html",
+            "index.html"
+          ]
+        },
+        {
+          "host": "nl-cs-staging-cloud-storage-unit3.s3.amazonaws.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://nl-cs-staging-cloud-storage-unit3.s3.amazonaws.com/"
+          ],
+          "files": [
+            "app.html",
+            "biometrics.html",
+            "index.html"
+          ]
+        },
+        {
+          "host": "nl-cs-staging-cloud-storage-unit3.s3.us-east-1.amazonaws.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://nl-cs-staging-cloud-storage-unit3.s3.us-east-1.amazonaws.com/"
+          ],
+          "files": [
+            "app.html",
+            "biometrics.html",
+            "index.html"
+          ]
+        },
+        {
+          "host": "nl-cs-staging-cloud-storage-unit4.s3.amazonaws.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://nl-cs-staging-cloud-storage-unit4.s3.amazonaws.com/"
+          ],
+          "files": [
+            "app.html",
+            "biometrics.html",
+            "index.html"
+          ]
+        },
+        {
+          "host": "nl-cs-staging-cloud-storage-unit4.s3.us-east-1.amazonaws.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://nl-cs-staging-cloud-storage-unit4.s3.us-east-1.amazonaws.com/"
+          ],
+          "files": [
+            "app.html",
+            "biometrics.html",
+            "index.html"
+          ]
+        },
+        {
+          "host": "nl-cs-staging-cloud-storage.s3.amazonaws.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://nl-cs-staging-cloud-storage.s3.amazonaws.com/"
+          ],
+          "files": [
+            "app.html",
+            "biometrics.html",
+            "index.html"
+          ]
+        },
+        {
+          "host": "nl-cs-staging-cloud-storage.s3.us-east-1.amazonaws.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://nl-cs-staging-cloud-storage.s3.us-east-1.amazonaws.com/"
+          ],
+          "files": [
+            "app.html",
+            "biometrics.html",
+            "index.html"
+          ]
+        },
+        {
+          "host": "nordcheckout.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://nordcheckout.com/?product_group=nordpass&currency=USD&coupon=DWELCOMEBACK099",
+            "https://nordcheckout.com/?product_group=nordpass&product_filters%5Bsubgroup%5D=individual&coupon=inappdeal"
+          ],
+          "files": [
+            "js/background.js",
+            "js/promptUi.js",
+            "js/styles.chunk.js"
+          ]
+        },
+        {
+          "host": "nordpass.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://nordpass.com/blog/desktop-app-update-notes/",
+            "https://nordpass.com/business-terms-of-service/",
+            "https://nordpass.com/company-password-manager/",
+            "https://nordpass.com/uninstall-survey/?utm_source=app&utm_medium=web-extension&utm_campaign=uninstall-survey",
+            "https://nordpass.com/download/android/"
+          ],
+          "files": [
+            "js/background.js",
+            "js/promptUi.js",
+            "js/redirectContent.js"
+          ]
+        },
+        {
+          "host": "nordvpn.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://nordvpn.com/accessibility-statement/"
+          ],
+          "files": [
+            "js/background.js",
+            "js/promptUi.js",
+            "js/styles.chunk.js"
+          ]
+        },
+        {
+          "host": "novemberborn.net",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://novemberborn.net/"
+          ],
+          "files": [
+            "js/background.js"
+          ]
+        },
+        {
+          "host": "np-prod-blobvaults-production.s3.us-east-1.amazonaws.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://np-prod-blobvaults-production.s3.us-east-1.amazonaws.com/"
+          ],
+          "files": [
+            "app.html",
+            "biometrics.html",
+            "index.html"
+          ]
+        },
+        {
+          "host": "np-prod-eu-blobvaults-production.s3.eu-central-1.amazonaws.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://np-prod-eu-blobvaults-production.s3.eu-central-1.amazonaws.com/"
+          ],
+          "files": [
+            "app.html",
+            "biometrics.html",
+            "index.html"
+          ]
+        },
+        {
+          "host": "np-prod-eu-nordpass-diagnostic-logs.s3.eu-central-1.amazonaws.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://np-prod-eu-nordpass-diagnostic-logs.s3.eu-central-1.amazonaws.com/"
+          ],
+          "files": [
+            "app.html",
+            "biometrics.html",
+            "index.html"
+          ]
+        },
+        {
+          "host": "np-prod-us-nordpass-diagnostic-logs.s3.amazonaws.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://np-prod-us-nordpass-diagnostic-logs.s3.amazonaws.com/"
+          ],
+          "files": [
+            "app.html",
+            "biometrics.html",
+            "index.html"
+          ]
+        },
+        {
+          "host": "np-stag-blobvaults-staging.s3.us-east-1.amazonaws.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://np-stag-blobvaults-staging.s3.us-east-1.amazonaws.com/"
+          ],
+          "files": [
+            "app.html",
+            "biometrics.html",
+            "index.html"
+          ]
+        },
+        {
+          "host": "np-stag-eu-blobvaults-staging.s3.eu-central-1.amazonaws.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://np-stag-eu-blobvaults-staging.s3.eu-central-1.amazonaws.com/"
+          ],
+          "files": [
+            "app.html",
+            "biometrics.html",
+            "index.html"
+          ]
+        },
+        {
+          "host": "np-stag-eu-nordpass-diagnostic-logs.s3.eu-central-1.amazonaws.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://np-stag-eu-nordpass-diagnostic-logs.s3.eu-central-1.amazonaws.com/"
+          ],
+          "files": [
+            "app.html",
+            "biometrics.html",
+            "index.html"
+          ]
+        },
+        {
+          "host": "np-stag-us-nordpass-diagnostic-logs.s3.amazonaws.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://np-stag-us-nordpass-diagnostic-logs.s3.amazonaws.com/"
+          ],
+          "files": [
+            "app.html",
+            "biometrics.html",
+            "index.html"
+          ]
+        },
+        {
+          "host": "online.capecodfive.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://online.capecodfive.com/settings/security/"
+          ],
+          "files": [
+            "js/background.js",
+            "js/promptUi.js",
+            "js/styles.chunk.js"
+          ]
+        },
+        {
+          "host": "online.cutx.org",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://online.cutx.org/settings/security"
+          ],
+          "files": [
+            "js/background.js",
+            "js/promptUi.js",
+            "js/styles.chunk.js"
+          ]
+        },
+        {
+          "host": "onlyfans.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://onlyfans.com/my/settings/account/passwordless-sign-in"
+          ],
+          "files": [
+            "js/background.js",
+            "js/promptUi.js",
+            "js/styles.chunk.js"
+          ]
+        },
+        {
+          "host": "outlook.live.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://outlook.live.com/"
+          ],
+          "files": [
+            "js/app.js"
+          ]
+        },
+        {
+          "host": "panel.nordpass.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://panel.nordpass.com/"
+          ],
+          "files": [
+            "js/background.js",
+            "js/promptUi.js",
+            "js/styles.chunk.js"
+          ]
+        },
+        {
+          "host": "payfit.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://payfit.com/"
+          ],
+          "files": [
+            "js/background.js",
+            "js/promptUi.js",
+            "js/styles.chunk.js"
+          ]
+        },
+        {
+          "host": "porkbun.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://porkbun.com/account"
+          ],
+          "files": [
+            "js/background.js",
+            "js/promptUi.js",
+            "js/styles.chunk.js"
+          ]
+        },
+        {
+          "host": "pricing.nordsec.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://pricing.nordsec.com/graphql"
+          ],
+          "files": [
+            "js/background.js"
+          ]
+        },
+        {
+          "host": "profile.nvgs.nvidia.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://profile.nvgs.nvidia.com/security"
+          ],
+          "files": [
+            "js/background.js",
+            "js/promptUi.js",
+            "js/styles.chunk.js"
+          ]
+        },
+        {
+          "host": "qapital.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://qapital.com/"
+          ],
+          "files": [
+            "js/background.js",
+            "js/promptUi.js",
+            "js/styles.chunk.js"
+          ]
+        },
+        {
+          "host": "reactrouter.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://reactrouter.com/en/main/routers/picking-a-router"
+          ],
+          "files": [
+            "js/background.js",
+            "js/promptUi.js",
+            "js/styles.chunk.js"
+          ]
+        },
+        {
+          "host": "robinhood.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://robinhood.com/us/en/support/articles/passkeys/"
+          ],
+          "files": [
+            "js/background.js",
+            "js/promptUi.js",
+            "js/styles.chunk.js"
+          ]
+        },
+        {
+          "host": "rockycliff.net",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://rockycliff.net/"
+          ],
+          "files": [
+            "js/background.js",
+            "js/promptUi.js",
+            "js/styles.chunk.js"
+          ]
+        },
+        {
+          "host": "rolldown.rs",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://rolldown.rs/in-depth/bundling-cjs"
+          ],
+          "files": [
+            "js/rolldown-runtime.chunk.js"
+          ]
+        },
+        {
+          "host": "s1.npass.app",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://s1.npass.app/",
+            "https://s1.npass.app/icons/"
+          ],
+          "files": [
+            "app.html",
+            "biometrics.html",
+            "index.html"
+          ]
+        },
+        {
+          "host": "shop.tietoa.cc",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://shop.tietoa.cc/log-in"
+          ],
+          "files": [
+            "js/classifier.js",
+            "js/content.js"
+          ]
+        },
+        {
+          "host": "staging.api.cloudstorage.global.nordlocker.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://staging.api.cloudstorage.global.nordlocker.com/"
+          ],
+          "files": [
+            "app.html",
+            "biometrics.html",
+            "index.html"
+          ]
+        },
+        {
+          "host": "static-assets.nordpass.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://static-assets.nordpass.com/banners/icons/light.svg",
+            "https://static-assets.nordpass.com/banners/icons/dark.svg",
+            "https://static-assets.nordpass.com/default/sales-modal/bg-light.png",
+            "https://static-assets.nordpass.com/default/sales-modal/bg-dark.png"
+          ],
+          "files": [
+            "js/background.js",
+            "js/biometrics.chunk.js",
+            "js/promptUi.js"
+          ]
+        },
+        {
+          "host": "support.nordpass.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://support.nordpass.com/hc/en-us/articles/13876344728849-How-to-set-up-2FA-codes-with-NordPass-Authenticator",
+            "https://support.nordpass.com/hc/en-us/articles/360002451798-How-to-export-passwords-from-Google-Chrome-",
+            "https://support.nordpass.com/hc/en-us/articles/360002451778-How-to-export-passwords-from-Firefox-",
+            "https://support.nordpass.com/hc/en-us/articles/360005501797-How-to-export-passwords-from-Edge-",
+            "https://support.nordpass.com/hc/en-us/articles/360002451858-How-to-export-passwords-from-Opera-"
+          ],
+          "files": [
+            "js/TotpModalsHandler.chunk.js",
+            "js/app.js",
+            "js/background.js"
+          ]
+        },
+        {
+          "host": "support.tiktok.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://support.tiktok.com/en/log-in-troubleshoot/log-in/log-in-with-a-passkey"
+          ],
+          "files": [
+            "js/background.js",
+            "js/promptUi.js",
+            "js/styles.chunk.js"
+          ]
+        },
+        {
+          "host": "tailscale.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://tailscale.com/kb/1269/passkeys/"
+          ],
+          "files": [
+            "js/background.js",
+            "js/promptUi.js",
+            "js/styles.chunk.js"
+          ]
+        },
+        {
+          "host": "tietoa.atlassian.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://tietoa.atlassian.com/login"
+          ],
+          "files": [
+            "js/classifier.js",
+            "js/content.js"
+          ]
+        },
+        {
+          "host": "tietoa.slack.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://tietoa.slack.com/sign_in_with_password"
+          ],
+          "files": [
+            "js/classifier.js",
+            "js/content.js"
+          ]
+        },
+        {
+          "host": "tietoa.slite.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://tietoa.slite.com/auth/login"
+          ],
+          "files": [
+            "js/classifier.js",
+            "js/content.js"
+          ]
+        },
+        {
+          "host": "tinyurl.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://tinyurl.com/y2uuvskb"
+          ],
+          "files": [
+            "js/background.js",
+            "js/styles.chunk.js"
+          ]
+        },
+        {
+          "host": "trustworthy.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://trustworthy.com/"
+          ],
+          "files": [
+            "js/background.js",
+            "js/promptUi.js",
+            "js/styles.chunk.js"
+          ]
+        },
+        {
+          "host": "ucp-staging1.nobodyone.dev",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://ucp-staging1.nobodyone.dev/account-settings/account-security/",
+            "https://ucp-staging1.nobodyone.dev/dashboard",
+            "https://ucp-staging1.nobodyone.dev/checkout/nordpass"
+          ],
+          "files": [
+            "js/background.js",
+            "js/promptUi.js",
+            "js/styles.chunk.js"
+          ]
+        },
+        {
+          "host": "virginmedia.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://virginmedia.com/"
+          ],
+          "files": [
+            "js/background.js",
+            "js/promptUi.js",
+            "js/styles.chunk.js"
+          ]
+        },
+        {
+          "host": "www.amazon.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.amazon.com/your-account"
+          ],
+          "files": [
+            "js/background.js",
+            "js/promptUi.js",
+            "js/styles.chunk.js"
+          ]
+        },
+        {
+          "host": "www.appsflyer.com",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "analytics"
+          ],
+          "urls": [
+            "https://www.appsflyer.com/legal/privacy-policy/"
+          ],
+          "files": [
+            "js/background.js",
+            "js/promptUi.js",
+            "js/styles.chunk.js"
+          ]
+        },
+        {
+          "host": "www.bestbuy.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.bestbuy.com/identity/accountSettings/"
+          ],
+          "files": [
+            "js/background.js",
+            "js/promptUi.js",
+            "js/styles.chunk.js"
+          ]
+        },
+        {
+          "host": "www.boursorama.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.boursorama.com/"
+          ],
+          "files": [
+            "js/background.js",
+            "js/promptUi.js",
+            "js/styles.chunk.js"
+          ]
+        },
+        {
+          "host": "www.braze.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.braze.com/company/legal/privacy"
+          ],
+          "files": [
+            "js/background.js",
+            "js/promptUi.js",
+            "js/styles.chunk.js"
+          ]
+        },
+        {
+          "host": "www.caremark.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.caremark.com/digital-fast/caremark-login-web/"
+          ],
+          "files": [
+            "js/background.js",
+            "js/promptUi.js",
+            "js/styles.chunk.js"
+          ]
+        },
+        {
+          "host": "www.cvs.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.cvs.com/account/login"
+          ],
+          "files": [
+            "js/background.js",
+            "js/promptUi.js",
+            "js/styles.chunk.js"
+          ]
+        },
+        {
+          "host": "www.flooidcloudhosting.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.flooidcloudhosting.com/login"
+          ],
+          "files": [
+            "js/classifier.js",
+            "js/content.js"
+          ]
+        },
+        {
+          "host": "www.g2.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.g2.com/contributor/nordpass-v"
+          ],
+          "files": [
+            "js/background.js",
+            "js/promptUi.js",
+            "js/styles.chunk.js"
+          ]
+        },
+        {
+          "host": "www.homedepot.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.homedepot.com/myaccount/security"
+          ],
+          "files": [
+            "js/background.js",
+            "js/promptUi.js",
+            "js/styles.chunk.js"
+          ]
+        },
+        {
+          "host": "www.instacart.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.instacart.com/"
+          ],
+          "files": [
+            "js/background.js",
+            "js/promptUi.js",
+            "js/styles.chunk.js"
+          ]
+        },
+        {
+          "host": "www.kayak.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.kayak.com/profile/account"
+          ],
+          "files": [
+            "js/background.js",
+            "js/promptUi.js",
+            "js/styles.chunk.js"
+          ]
+        },
+        {
+          "host": "www.marketcircle.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.marketcircle.com/learn/passkeys"
+          ],
+          "files": [
+            "js/background.js",
+            "js/promptUi.js",
+            "js/styles.chunk.js"
+          ]
+        },
+        {
+          "host": "www.nordlocker.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.nordlocker.com/"
+          ],
+          "files": [
+            "js/background.js",
+            "js/promptUi.js",
+            "js/styles.chunk.js"
+          ]
+        },
+        {
+          "host": "www.nordvpn.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.nordvpn.com/"
+          ],
+          "files": [
+            "js/background.js",
+            "js/promptUi.js",
+            "js/styles.chunk.js"
+          ]
+        },
+        {
+          "host": "www.okx.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.okx.com/account/security/passkeys"
+          ],
+          "files": [
+            "js/background.js",
+            "js/promptUi.js",
+            "js/styles.chunk.js"
+          ]
+        },
+        {
+          "host": "www.paypal.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.paypal.com/myaccount/security/"
+          ],
+          "files": [
+            "js/background.js",
+            "js/promptUi.js",
+            "js/styles.chunk.js"
+          ]
+        },
+        {
+          "host": "www.roblox.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.roblox.com/my/account"
+          ],
+          "files": [
+            "js/background.js",
+            "js/promptUi.js",
+            "js/styles.chunk.js"
+          ]
+        },
+        {
+          "host": "www.surveymonkey.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.surveymonkey.com/r/npextensionfeedback?utm_source=app&utm_medium=extension"
+          ],
+          "files": [
+            "js/background.js",
+            "js/promptUi.js",
+            "js/styles.chunk.js"
+          ]
+        },
+        {
+          "host": "www.tietoa.atlassian.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.tietoa.atlassian.com/login"
+          ],
+          "files": [
+            "js/classifier.js",
+            "js/content.js"
+          ]
+        },
+        {
+          "host": "www.tietoa.cc",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.tietoa.cc/log-in"
+          ],
+          "files": [
+            "js/classifier.js",
+            "js/content.js"
+          ]
+        },
+        {
+          "host": "www.uber.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.uber.com/en-DE/blog/use-passkeys-wherever-you-sign-in-to-uber/"
+          ],
+          "files": [
+            "js/background.js",
+            "js/promptUi.js",
+            "js/styles.chunk.js"
+          ]
+        },
+        {
+          "host": "developer.mozilla.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "https://developer.mozilla.org/en-US/docs/Web/HTTP/Basics_of_HTTP/MIME_types/Common_types",
+            "https://developer.mozilla.org/en-US/docs/Web/API/File_System_Access_API"
+          ],
+          "files": [
+            "js/app.js"
+          ]
+        },
+        {
+          "host": "fb.me",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "http://fb.me/use-check-prop-types"
+          ],
+          "files": [
+            "js/styles.chunk.js"
+          ]
+        },
+        {
+          "host": "json-schema.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "http://json-schema.org/draft-04/schema",
+            "http://json-schema.org/draft-07/schema",
+            "https://json-schema.org/draft/2020-12/schema"
+          ],
+          "files": [
+            "js/background.js",
+            "js/biometrics.chunk.js",
+            "js/classifier.js"
+          ]
+        },
+        {
+          "host": "react.dev",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "https://react.dev/errors/"
+          ],
+          "files": [
+            "js/iconUi.js",
+            "js/promptUi.js",
+            "js/styles.chunk.js"
+          ]
+        },
+        {
+          "host": "reactjs.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "https://reactjs.org/docs/forms.html"
+          ],
+          "files": [
+            "js/styles.chunk.js"
+          ]
+        },
+        {
+          "host": "redux-toolkit.js.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "https://redux-toolkit.js.org/Errors?code="
+          ],
+          "files": [
+            "js/background.js",
+            "js/biometrics.chunk.js",
+            "js/classifier.js"
+          ]
+        },
+        {
+          "host": "redux.js.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "https://redux.js.org/Errors?code="
+          ],
+          "files": [
+            "js/background.js",
+            "js/biometrics.chunk.js",
+            "js/classifier.js"
+          ]
+        },
+        {
+          "host": "www.w3.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "http://www.w3.org/2000/svg",
+            "http://www.w3.org/1999/xhtml",
+            "http://www.w3.org/1999/xlink",
+            "http://www.w3.org/1998/Math/MathML",
+            "http://www.w3.org/XML/1998/namespace"
+          ],
+          "files": [
+            "assets/PIN-dark-DNIsUB6d.svg",
+            "assets/PIN-eH1Q2ix-.svg",
+            "assets/add-two-factor-code-OEYhkv6R.svg"
+          ]
+        }
+      ],
+      "libraries": [],
+      "files": [
+        {
+          "path": "_locales/de/messages.json",
+          "size": 278,
+          "sha256": "90da458c2d367c5fdc35e7ba68cd53152915bb7eba5a4f0a0701a22fb2792db8"
+        },
+        {
+          "path": "_locales/en/messages.json",
+          "size": 258,
+          "sha256": "9857e2c98ad95d1fbd620c46ad40a8931d2ea8ff80b6c75c3ffa92061ce44a9a"
+        },
+        {
+          "path": "_locales/es/messages.json",
+          "size": 289,
+          "sha256": "869c600d02d92db03a513f787679ea5354243b1d9810a40d0f4f24ac4801bc0a"
+        },
+        {
+          "path": "_locales/fr/messages.json",
+          "size": 343,
+          "sha256": "e135f2fd64523d6bdaabd3aa07c799015f43af9787882e1af5db8e220b9af71a"
+        },
+        {
+          "path": "_locales/it/messages.json",
+          "size": 290,
+          "sha256": "924b33277167a60170111a3c6b3485340bc942762c7af817fde08c3ba5cecef7"
+        },
+        {
+          "path": "_locales/ja/messages.json",
+          "size": 343,
+          "sha256": "c63949a9438235ec7035720f329fdd512bfd285bb2e85695aaafed9890b739d3"
+        },
+        {
+          "path": "_locales/lt/messages.json",
+          "size": 332,
+          "sha256": "3813edbead13a42af59cb5730ccefc241abf64d456cd5133a0a82b9c9271c3df"
+        },
+        {
+          "path": "_locales/nl/messages.json",
+          "size": 281,
+          "sha256": "b1fa8e1f679f161eb3b6b7b9cad1ab85fb93abf376286d8b083ecf247568c396"
+        },
+        {
+          "path": "_locales/no/messages.json",
+          "size": 263,
+          "sha256": "36060f19fc6d86c2de7515c5307e952f8f0e84fa248a296fb25a3033c74861c3"
+        },
+        {
+          "path": "_locales/pt_BR/messages.json",
+          "size": 278,
+          "sha256": "917111b42aa32ce69eb52c0327d15938f59bdaedca487fe36f6e0f72ce2bab26"
+        },
+        {
+          "path": "_metadata/verified_contents.json",
+          "size": 27003,
+          "sha256": "eeaccb71cd5e6666207cff6db3029e782e276621b5e1a626b8d3bdf539e7fcb8"
+        },
+        {
+          "path": "app.html",
+          "size": 4361,
+          "sha256": "86ac4d295910fe44c965602a124dd9df2e728c540ea1b9684c53cc8dd76335dc"
+        },
+        {
+          "path": "assets/add-two-factor-code-OEYhkv6R.svg",
+          "size": 5423,
+          "sha256": "cd6d90fd1b75f749e72b70432e4e9cfa228bb819121b5767c4c43d96cd03b2cc"
+        },
+        {
+          "path": "assets/authenticator-dark-CQL5abOF.png",
+          "size": 98400,
+          "sha256": "55e4a3544d7d9fd92e8dcb1d05a76e44fba0652137d2763664cacf725d62daad"
+        },
+        {
+          "path": "assets/authenticator-light-Cf5R_3TF.png",
+          "size": 96889,
+          "sha256": "b00db5c0021ee92c1ae5c0037afaafa8628463f3b2cf43f499e2701797798463"
+        },
+        {
+          "path": "assets/autofill-autosave-preview-5GI3xSqC.svg",
+          "size": 89795,
+          "sha256": "6aa534f58781d978fb4c2961113f5a5ebc1ee403c5c5e5d66a0dbe406099423d"
+        },
+        {
+          "path": "assets/badge-dark-DVPbIP__.svg",
+          "size": 7887,
+          "sha256": "3ffa3e8006945d6eee854f52ab9a889a28706ac15ee72de87373cb26c2bebd51"
+        },
+        {
+          "path": "assets/badge-Dm42hNd-.svg",
+          "size": 8490,
+          "sha256": "3d69cdf88ce202739b14b38feffd60dd27a4f9f592111481158b88b75ce6d7b9"
+        },
+        {
+          "path": "assets/biometrics-BxlHv9rJ.svg",
+          "size": 3188,
+          "sha256": "9de9f6293eca49e42e4e08cfa9dbde70f87b6daf9c2956b457bd724e3471e77f"
+        },
+        {
+          "path": "assets/devices-BAF4dNe0.png",
+          "size": 8352,
+          "sha256": "b0a1d97c9f3df6c70189e83398ce32e05bb123e02c5f2b19de02e25fd3b8bd9e"
+        },
+        {
+          "path": "assets/devices-dark-BKHOwR_u.png",
+          "size": 8248,
+          "sha256": "aa44af5758962492c06d1286fbfe612842719bcbca34f4a57fdb574e0075aed0"
+        },
+        {
+          "path": "assets/devices-dark@2x-04qkzoU8.png",
+          "size": 19466,
+          "sha256": "b8ebd16abf4eeeba98e5ac89514dfb1e98fd451fdddf029cfc349da4bad854a3"
+        },
+        {
+          "path": "assets/devices@2x-CUIN77gG.png",
+          "size": 19410,
+          "sha256": "59c7d912f3239a50e1f551ec36ba054abb70ddc2670d1a29154dc519350bc7af"
+        },
+        {
+          "path": "assets/email-masking-VSGcDfq2.png",
+          "size": 243602,
+          "sha256": "4331501b550b6bac28b609c9599f1781939ba9a4778b493cab8b0e6818eb92fc"
+        },
+        {
+          "path": "assets/extension-D-dOivSn.svg",
+          "size": 88631,
+          "sha256": "b87177e13de5a47aa9edcb861555e770737fc117cfa13f392ab8f3c130e9fdf7"
+        },
+        {
+          "path": "assets/extension-dark-CzSZFs6g.svg",
+          "size": 88836,
+          "sha256": "b33b16b5cf5c65c6a3473ddc19928b6e44132d8acb70715903116a799d009a0b"
+        },
+        {
+          "path": "assets/file-attachments-preview-DTGteXhW.svg",
+          "size": 42489,
+          "sha256": "a2bc35ef443f1da9d65e4be1357c4b3e974f2b203b27d778dcd3fb44575faf77"
+        },
+        {
+          "path": "assets/finger-print-dark-DW_nY06U.svg",
+          "size": 11610,
+          "sha256": "c4d85b1bcb1ceeb4b40f7478fe28b71af1ff2fe64057dd8e85de4cf56629e5c4"
+        },
+        {
+          "path": "assets/finger-print-DoCirkl8.svg",
+          "size": 11686,
+          "sha256": "fb2d0e7e43e0db1999859c3dd98dcab401b2a7f3a245749d834b383d982d21e2"
+        },
+        {
+          "path": "assets/font-2cb74c78.woff2",
+          "size": 22868,
+          "sha256": "2cb74c78294bf69bb4c40e56d703014eecb0776df9a23418be836392fc7fdf89"
+        },
+        {
+          "path": "assets/font-2ed6ac9e.woff2",
+          "size": 32752,
+          "sha256": "2ed6ac9efae6d21f51b2946176a0eef79a4043d643f9ac976e66d7fc4d57803a"
+        },
+        {
+          "path": "assets/font-7ddd9658.woff2",
+          "size": 51636,
+          "sha256": "7ddd9658a57d7c5811b4f6aa43625433d72c05ac83c46a231ef3dfd88813c8a1"
+        },
+        {
+          "path": "assets/font-a28eb6d3.woff2",
+          "size": 85272,
+          "sha256": "a28eb6d3ccb534ae0c94ca999371df024aab60b08c3c8a5720ee9e32fa0faaa2"
+        },
+        {
+          "path": "assets/font-c9407645.woff2",
+          "size": 48432,
+          "sha256": "c940764593d0fe5d596be327ca7558855e018039fb78509aa21921fd3644c3e4"
+        },
+        {
+          "path": "assets/font-e3f94a6c.woff2",
+          "size": 91836,
+          "sha256": "e3f94a6c4b2177643513bf5e2317b8458183d064e40031fa04c074136be205e8"
+        },
+        {
+          "path": "assets/Inter-italic-latin-CFePW7Dw.woff2",
+          "size": 51636,
+          "sha256": "7ddd9658a57d7c5811b4f6aa43625433d72c05ac83c46a231ef3dfd88813c8a1"
+        },
+        {
+          "path": "assets/Inter-italic-latin-ext-D6ke0lXJ.woff2",
+          "size": 91836,
+          "sha256": "e3f94a6c4b2177643513bf5e2317b8458183d064e40031fa04c074136be205e8"
+        },
+        {
+          "path": "assets/Inter-latin-8kRkwJBP.woff2",
+          "size": 48432,
+          "sha256": "c940764593d0fe5d596be327ca7558855e018039fb78509aa21921fd3644c3e4"
+        },
+        {
+          "path": "assets/Inter-latin-ext-B_-bZUTo.woff2",
+          "size": 85272,
+          "sha256": "a28eb6d3ccb534ae0c94ca999371df024aab60b08c3c8a5720ee9e32fa0faaa2"
+        },
+        {
+          "path": "assets/keepassxc-CZhNfYkz.svg",
+          "size": 5369,
+          "sha256": "aa27a17817e6f17416b551a87c7c84ea92b2090d002b728600f5d98398b382e8"
+        },
+        {
+          "path": "assets/lang/de.json",
+          "size": 254794,
+          "sha256": "1cde820b46cdfe09ef360fe1030fe2492ff9d8d26b2801e83841db03c7c148ba"
+        },
+        {
+          "path": "assets/lang/en.json",
+          "size": 217833,
+          "sha256": "6fdb6b9c95e9994db056da84474a3b5967dc64f57fc87d4906248250b1df0f35"
+        },
+        {
+          "path": "assets/lang/es.json",
+          "size": 247285,
+          "sha256": "aa411d0b79a69df4c4e38528907692662479dd6a9bd97a133eaef369d899cd0e"
+        },
+        {
+          "path": "assets/lang/fr.json",
+          "size": 259962,
+          "sha256": "6b0601536d2972b29e4f3a9c334fc685001b186e20f7f9cb8c87d6157826d1ac"
+        },
+        {
+          "path": "assets/lang/it.json",
+          "size": 243596,
+          "sha256": "ba795de577584047bdbf6860f16f35f961ed5f55e0618f6cdf8452b1cb765950"
+        },
+        {
+          "path": "assets/lang/ja.json",
+          "size": 281186,
+          "sha256": "8a49d2f3f26c72e8a30c253d7a95f38a75dadc5264ba842a4109bc36f6fcff20"
+        },
+        {
+          "path": "assets/lang/lt.json",
+          "size": 249493,
+          "sha256": "968b38d4c0f2f8ce7e941a8efcc4d88f8c4b5a316bfb8a4cb81d13b8d0805588"
+        },
+        {
+          "path": "assets/lang/nl.json",
+          "size": 234058,
+          "sha256": "dafe4f958e4be0378cfcb378b589e8ac5b41e84f5327b5bbbdb1357a1bf5a2d0"
+        },
+        {
+          "path": "assets/lang/no.json",
+          "size": 228693,
+          "sha256": "8dc0c748caaeb70ccd791fd72bee4e7cc1268ee14eae5d697f419bc5abfdd4bb"
+        },
+        {
+          "path": "assets/lang/pt.json",
+          "size": 238654,
+          "sha256": "47d848005246316871716c930983423528f0985b2130e6caf0680e2429c8e469"
+        },
+        {
+          "path": "assets/laptop-CS-AuroD.png",
+          "size": 24617,
+          "sha256": "0cf14d5e6db8cc328be51a25e12cc4f93d7d12559fa8bab372955be5c6941fb4"
+        },
+        {
+          "path": "assets/laptop-dark-qx2rbI59.png",
+          "size": 25353,
+          "sha256": "5439f374ba78de8ee48d062d099029036d81a0c7875f09758eef80e925fd0c09"
+        },
+        {
+          "path": "assets/laptop-dark@2x-CDOi7Urv.png",
+          "size": 64524,
+          "sha256": "1edb737181d07ddb232b5445c7643768fb7d85d214edb6941e229dac98e2dbed"
+        },
+        {
+          "path": "assets/laptop@2x-CFUEwSlL.png",
+          "size": 63284,
+          "sha256": "6266002e39e083abfcef1efcd3c382721eee8e2ce97aa73ee444a0bdbc89703b"
+        },
+        {
+          "path": "assets/linkSharingAdmin-CYP45HW4.png",
+          "size": 84249,
+          "sha256": "f05ca2101ede16209e193e5863d211b642f12f242dc06c0e03e898ae70d330d3"
+        },
+        {
+          "path": "assets/linkSharingAdminStrip-D_Lz8gMc.png",
+          "size": 138893,
+          "sha256": "e3964a70c4b3f86c1214673c6d6d257b25b792aa801feed684a9424e762e97fa"
+        },
+        {
+          "path": "assets/manifestIcons/icon-128.png",
+          "size": 3303,
+          "sha256": "77f64aa4c3a18d97ca8cab029fbb3dbf9e6cd94ffda9b4fa32efa8168abba523"
+        },
+        {
+          "path": "assets/manifestIcons/icon-16.png",
+          "size": 404,
+          "sha256": "45aa22668da78e157450412e0d493af73e6fd246def983ea52c45e55574e56e0"
+        },
+        {
+          "path": "assets/manifestIcons/icon-32.png",
+          "size": 809,
+          "sha256": "0b1842be851bc5d89335ef6183672fc7f270ce7777015781f79f0b2f0b59e81f"
+        },
+        {
+          "path": "assets/manifestIcons/icon-48.png",
+          "size": 1189,
+          "sha256": "5e9c379ecbfe030a982033400c11ff7611fa88989f840b3b14da280b21c0f922"
+        },
+        {
+          "path": "assets/manifestIcons/icon-96.png",
+          "size": 2412,
+          "sha256": "b059a8a788caf9291d5177397291fe02c20e11f1d67cb50ad55f0c420dd6b39a"
+        },
+        {
+          "path": "assets/manifestIcons/icon.svg",
+          "size": 1218,
+          "sha256": "805216a396ed63a595dba81de1302f9110b3e1896444957c8aa145eed7a7b852"
+        },
+        {
+          "path": "assets/passkeys-preview-BsRC78F9.svg",
+          "size": 39479,
+          "sha256": "6dcaee0d2a70baaf9685fb298796febc84c266e2f0dddf14eae6b711f654c5f7"
+        },
+        {
+          "path": "assets/PIN-dark-DNIsUB6d.svg",
+          "size": 11402,
+          "sha256": "5fa5252918d9d225ac889c5822831b157b70461e78d8f772da65c533c99298b2"
+        },
+        {
+          "path": "assets/PIN-eH1Q2ix-.svg",
+          "size": 10471,
+          "sha256": "d786a96dd39f9b6734fdc48905198116f2ba9ebf35bf84a23af0fc59785264da"
+        },
+        {
+          "path": "assets/platforms-BxGJanAJ.png",
+          "size": 4467,
+          "sha256": "c607102d9d62baedfa3764f1067a48f8df86c8dc51ca9ca78fdf47632c702c9a"
+        },
+        {
+          "path": "assets/platforms-dark-CEpomfUh.png",
+          "size": 4329,
+          "sha256": "f747d07c5836af098789d091ec1601b4193dafccc033661f55db1563d27438f6"
+        },
+        {
+          "path": "assets/platforms-dark@2x-MaM-6-dE.png",
+          "size": 10013,
+          "sha256": "aa153aa93594c2907709246fcadde8a6a983ab9b8ffe28e3101f773f70aef14b"
+        },
+        {
+          "path": "assets/platforms@2x-DTrkf93c.png",
+          "size": 10314,
+          "sha256": "9e94bdb197beb6afef8226bf34acc23f401287003ac19b9ea81a645516d55d76"
+        },
+        {
+          "path": "assets/recovery-dark-BmBaik0P.svg",
+          "size": 9362,
+          "sha256": "8dde8ca1a364c2c93189457c77c209e2b2d5441e127e13777c13000f151b1955"
+        },
+        {
+          "path": "assets/recovery-DvQr1430.svg",
+          "size": 9240,
+          "sha256": "106b762558ef8c9258e56814ef242eea10ad141148f3274891598b8a52638f0e"
+        },
+        {
+          "path": "assets/request-email-code-dark-DSkJOZMk.png",
+          "size": 60197,
+          "sha256": "644b3ae7950a443e89d982cd81dc3a2c2073d1a7b4c91c7bc125893a5557e75c"
+        },
+        {
+          "path": "assets/request-email-code-light-CKfHFX7U.png",
+          "size": 67692,
+          "sha256": "3887616ec08d6a845d3601fb6be6b40e16ffa1dda609441deb59d1de0e4c9f88"
+        },
+        {
+          "path": "assets/RobotoMono-latin-BAKpfWyj.woff2",
+          "size": 32752,
+          "sha256": "2ed6ac9efae6d21f51b2946176a0eef79a4043d643f9ac976e66d7fc4d57803a"
+        },
+        {
+          "path": "assets/RobotoMono-latin-ext-CSSVNFqV.woff2",
+          "size": 22868,
+          "sha256": "2cb74c78294bf69bb4c40e56d703014eecb0776df9a23418be836392fc7fdf89"
+        },
+        {
+          "path": "assets/update-C8MCbz0o.svg",
+          "size": 4557,
+          "sha256": "f97ad73d99cd8d265b1e0d99216be2315c9b022c5d1610a47b897d9e2b093c37"
+        },
+        {
+          "path": "assets/update-dark-B38u8Vo9.svg",
+          "size": 4458,
+          "sha256": "73621b26f807959ce8d07a95a87428e97ecbf670c9037ec5b782c018b3afafd8"
+        },
+        {
+          "path": "assets/vault-CpW85_yr.svg",
+          "size": 7848,
+          "sha256": "0a3a7390a2b61c2c9aa46685a860f1fbf7be6c33fdc7b3291e3d23723758076f"
+        },
+        {
+          "path": "assets/vault-dark-T-ZoWldI.svg",
+          "size": 6140,
+          "sha256": "09f496dc3c23cbac26b76feb95c83ebacc501e76cf4aa18161fd4c1c4f2012fb"
+        },
+        {
+          "path": "biometrics.html",
+          "size": 4369,
+          "sha256": "01668215a73e8e1c62dfb0948ea282758b607aedb55991a6f657ec69c536e377"
+        },
+        {
+          "path": "css/autofill.css",
+          "size": 239,
+          "sha256": "630830547dde7c718a1eddfc3d7942513584ac09def9263b4bdee7af51fa09dd"
+        },
+        {
+          "path": "css/content.css",
+          "size": 1174407,
+          "sha256": "12f7a8dfb15160ddd830d8e6c7f45055194c5cfe5a221bfb04284ea8c1e19fb8"
+        },
+        {
+          "path": "css/popup.css",
+          "size": 149,
+          "sha256": "d6e22cd1fee55c79b4ebee729963f8921f1b7160634c97fe77b84cdcb87c0de6"
+        },
+        {
+          "path": "css/styles.css",
+          "size": 403927,
+          "sha256": "71e62135206ff8877286a09df3b87084c5803ba17d945d8b1341192446bfe4f8"
+        },
+        {
+          "path": "englishWords.json",
+          "size": 1325079,
+          "sha256": "3ee019b4890ac001f28ebe952139ae660c7d0a7b7212d8eee106ae8a57c25598"
+        },
+        {
+          "path": "favicon.png",
+          "size": 809,
+          "sha256": "0b1842be851bc5d89335ef6183672fc7f270ce7777015781f79f0b2f0b59e81f"
+        },
+        {
+          "path": "FieldClassifier/change_email.json",
+          "size": 34270,
+          "sha256": "ff49a10247f0c5f3238667a17cccc09b1cc33cfd8b0d1fb567bee31dc0a59693"
+        },
+        {
+          "path": "FieldClassifier/change_password.json",
+          "size": 33872,
+          "sha256": "dc3743adbaa18a45b9f37300186ef9d6f28452f944c14dedfc33f7e760488def"
+        },
+        {
+          "path": "FieldClassifier/credit_card.json",
+          "size": 53281,
+          "sha256": "5b2666498fe45b9515654ade69a37c1decc024e84ea73935cc5d1109ffdf0177"
+        },
+        {
+          "path": "FieldClassifier/forgot_password.json",
+          "size": 33581,
+          "sha256": "2d8fd89d6ca7b74f42ce8d1edb8f1cb30189f6257f4a90d981182a5705b2d3d3"
+        },
+        {
+          "path": "FieldClassifier/identity.json",
+          "size": 47919,
+          "sha256": "746499f75d76e4979173f48ff65e1e234ce4cd39ed5f43dad2aff48570ba45dd"
+        },
+        {
+          "path": "FieldClassifier/login_register.json",
+          "size": 31147,
+          "sha256": "cc86c80a3a333b8c32edf49821988f9fbe0f99f7fb78e7ac0365fd9effc77eb6"
+        },
+        {
+          "path": "FieldClassifier/login.json",
+          "size": 41103,
+          "sha256": "7800baa147bff15388abd4367ed90347fa323ee57bd0f71c70d0e069b07e6cbc"
+        },
+        {
+          "path": "FieldClassifier/register.json",
+          "size": 47012,
+          "sha256": "272bc017b5d731bf94a4f5f9866a9a8e0bc4d619f18f2254fe9657da9329d9d0"
+        },
+        {
+          "path": "FieldClassifier/subscribe.json",
+          "size": 39279,
+          "sha256": "595c45897e8ae2c9ca2ab8ad70e67e0956fe2c6a3ad019137fc968f6e7009ab7"
+        },
+        {
+          "path": "FieldClassifier/time_based_one_time_password.json",
+          "size": 33607,
+          "sha256": "2c1010f4171878c5b2ef0b9158a776a950105bfc667a4b911910999e9f51dd8c"
+        },
+        {
+          "path": "FormClassifier/model.json",
+          "size": 192939,
+          "sha256": "2450220f835460145c6220854b4a6047c7850d03821276af08529c7d8e5a4ada"
+        },
+        {
+          "path": "frequencyList.json",
+          "size": 96543,
+          "sha256": "e088866584d928d9751dfe71877f8b1aaeb655dca35974b8c8faaff7df830dbf"
+        },
+        {
+          "path": "index.html",
+          "size": 4905,
+          "sha256": "82c2d766c7a086334c49d38069415f3ae561b9faa8edad955dc0abd35b7efbce"
+        },
+        {
+          "path": "js/AccountRecovery.chunk.js",
+          "size": 3710,
+          "sha256": "512724e00524dcc652a9d53011a23325af30dbc39d0662d1ba2bf9047783b25d"
+        },
+        {
+          "path": "js/api.chunk.js",
+          "size": 567,
+          "sha256": "7cd58b0cce1b687267d61bcafae759bd7b4132d32163069731c5ec8b51103466"
+        },
+        {
+          "path": "js/app.js",
+          "size": 1232183,
+          "sha256": "01a74eb54b1da90eca917489db12c570cac887dd289bb2d099fa4011f5ab27cd"
+        },
+        {
+          "path": "js/ApplicationKeysPinRecommendationIntro.chunk.js",
+          "size": 1777,
+          "sha256": "6973777ca909ad60b8a6854017b7284f70c8129097ad10f989039d0e99db5930"
+        },
+        {
+          "path": "js/ApplicationKeysRecovery.chunk.js",
+          "size": 1577,
+          "sha256": "2d4c8d158f6b0b06511dee6b0f2ab791c3ff1074efd58b44ea8f280bf105ac90"
+        },
+        {
+          "path": "js/ApplicationLogsSection.chunk.js",
+          "size": 1461,
+          "sha256": "ea14f835b4e5b257d91c462d823d8a4063f193b6aa47780afa68d16ba21c396a"
+        },
+        {
+          "path": "js/ApplicationTypeIcon.chunk.js",
+          "size": 879,
+          "sha256": "2d6812e5cb1bc4fd5bc85c378fb7f8423185fcdb45361c4011f587e3f16e74b6"
+        },
+        {
+          "path": "js/AutofillRecommendationIntro.chunk.js",
+          "size": 1266,
+          "sha256": "5e2b5ecb531f6fb23b9455f120d4fa281e627056275c563fb3d9080a099986e0"
+        },
+        {
+          "path": "js/AutolockRecommendationIntro.chunk.js",
+          "size": 1552,
+          "sha256": "8c8645337979a0275675d1182c437cf6f7fa24a4dc4c0403a2f3d9f04f251d28"
+        },
+        {
+          "path": "js/AvailablePasskeysSuggestions.chunk.js",
+          "size": 5653,
+          "sha256": "1e249ff3131c30615649a587b82a997e8e59bdcd8ce40e974347ca1165aa5d39"
+        },
+        {
+          "path": "js/background.js",
+          "size": 3104995,
+          "sha256": "5c23642a9be3a29d080d049ea7e9bc3964f3ac9efa65a87d4ed60f86926cf638"
+        },
+        {
+          "path": "js/BackupVisual.chunk.js",
+          "size": 731,
+          "sha256": "90686474e783d79098d2c6a266a4c5f5f39e724a2ec48e1a94061708df72261a"
+        },
+        {
+          "path": "js/biometrics.chunk.js",
+          "size": 716878,
+          "sha256": "88ef6eac0529c649e174d901bfaaf7a8dc47ac7354d624c5e968b1ed6e3951d4"
+        },
+        {
+          "path": "js/biometrics.js",
+          "size": 1365,
+          "sha256": "9d5f2c0f6a570e8875b76ff22d46d65c7156b8516a960ed6e400691a9ce6cbfc"
+        },
+        {
+          "path": "js/BiometricsRecommendationIntro.chunk.js",
+          "size": 1696,
+          "sha256": "07dd1d42d228e0a710eeee0221be829eb870e29a162f2ad9c6a51b55e586b6ce"
+        },
+        {
+          "path": "js/BreachDetails.chunk.js",
+          "size": 38508,
+          "sha256": "6c9ea7b000771ddacd7254d9b7e15fe3ac3c4a01c52725e7cd31c2fa1dfb6497"
+        },
+        {
+          "path": "js/classifier.js",
+          "size": 1707383,
+          "sha256": "5d4ed15180049e7ca80439e9115bb8fc536d03035b5b28ff47e283756342913c"
+        },
+        {
+          "path": "js/content.js",
+          "size": 776717,
+          "sha256": "8f637773900b311c384bb1429e8e5b0fc5046026cf98714c6414d30bc47026e1"
+        },
+        {
+          "path": "js/createListener.chunk.js",
+          "size": 818,
+          "sha256": "e2c1a3cc23f38b90391cba6edf8bfc45f52a35439f7ebffa16520cf17f134742"
+        },
+        {
+          "path": "js/CreditCardRecommendationIntro.chunk.js",
+          "size": 1291,
+          "sha256": "1e0dd6ed9b966acafc7e6ce3f3dc02857e433847370673907ec42d4a01cad451"
+        },
+        {
+          "path": "js/CurrentB2BSaleModal.chunk.js",
+          "size": 5499,
+          "sha256": "70241a4fa16c892e7481aec4a48c694cc440b57c052d759fb10a3d06b7bbf303"
+        },
+        {
+          "path": "js/CurrentSaleModal.chunk.js",
+          "size": 8252,
+          "sha256": "c5b0744fe31b20db23fbf922196956fd1a821fffbc547dbcaa9879e173f7ab36"
+        },
+        {
+          "path": "js/DataBreachScanner.chunk.js",
+          "size": 39788,
+          "sha256": "fe1c489a3eae28844fde2298e94b0318d250bfc301bc792afb0ca107afe29d21"
+        },
+        {
+          "path": "js/DataBreachScannerLayout.chunk.js",
+          "size": 984,
+          "sha256": "7a50a9f4cd2bd368ee6fc4d98af30a5f70270b4332204e8960b89cadff4d5681"
+        },
+        {
+          "path": "js/de.chunk.js",
+          "size": 350910,
+          "sha256": "690be1075071e9d733344c09ee4fb111ae84c1bce4d29b0fc63565bd9329e067"
+        },
+        {
+          "path": "js/decryptWorker.js",
+          "size": 815333,
+          "sha256": "40ae7a0dbf90996d5e3f034ef84e6df7c277f923abf6007ad7d9b330215b4a65"
+        },
+        {
+          "path": "js/devLog.chunk.js",
+          "size": 338109,
+          "sha256": "3c2843b5cba14fb06ae6972f3347e37589e7369c601bc01ceb948b06d360c1de"
+        },
+        {
+          "path": "js/DirectFlowContainer.chunk.js",
+          "size": 49862,
+          "sha256": "d6679074b408c69f84cd16c7849b2cc662499e91d06aa82fe03b618b7236a688"
+        },
+        {
+          "path": "js/ecp-extension-detection.js",
+          "size": 684,
+          "sha256": "167843983eba7ce7125791a72f54a714aefa83f2d1d9763bf69a7dec044cf658"
+        },
+        {
+          "path": "js/EmailMasking.chunk.js",
+          "size": 37079,
+          "sha256": "5e9865b66d13f49f15b994ecd64937356c27d1e96a94f5e80c2c3720ea88ea57"
+        },
+        {
+          "path": "js/EmergencyAccess.chunk.js",
+          "size": 12171,
+          "sha256": "46a25055a4c824266499e1f24af2624f3cfe4900aba6a15954c0b7b4eb48bc08"
+        },
+        {
+          "path": "js/es.chunk.js",
+          "size": 346451,
+          "sha256": "f8358dfd72d54c10c817ef50e9ada8953013668cf8df85c6e055bf1c2459eb6d"
+        },
+        {
+          "path": "js/FileSaver.min.chunk.js",
+          "size": 3079,
+          "sha256": "251b781562739e65583a739539424ad9c657b72c9395a06fb7005b0a68399b01"
+        },
+        {
+          "path": "js/FirstItemSelect.chunk.js",
+          "size": 5517,
+          "sha256": "b8094c42b28d7f8d90c6407f50e1577f7a5f83344bb0d96901c1b7b222874001"
+        },
+        {
+          "path": "js/ForceCrashButton.chunk.js",
+          "size": 1340,
+          "sha256": "42256ed04359d5ba0c94c08505305726a1e24a7ff593d23269d1f960fee716ec"
+        },
+        {
+          "path": "js/fr.chunk.js",
+          "size": 372335,
+          "sha256": "ca61cfc9ece0acccd7a4a9d82e73afad5a45a009321e5e491deff6b05c5971e2"
+        },
+        {
+          "path": "js/getBreachDateTranslation.chunk.js",
+          "size": 606,
+          "sha256": "b90c1f9ad35e6b27cb60eb8afa30f895110396b288c56f597c34ea768f01efd3"
+        },
+        {
+          "path": "js/GetExtension.chunk.js",
+          "size": 1361,
+          "sha256": "77f613efa102c7fab99b981c2df468e2aeafd23aff0454cf24203afeab06c348"
+        },
+        {
+          "path": "js/getPromoSectionItems.chunk.js",
+          "size": 1522,
+          "sha256": "19d6d2b253f9756383ba5040ba7671839b80e9da091af89886b0e6f35bcfcdfa"
+        },
+        {
+          "path": "js/iconUi.js",
+          "size": 1720938,
+          "sha256": "acb4ebe124b4329827a568243909124fbf280c5e6791da1d633abab026e5b9d1"
+        },
+        {
+          "path": "js/ImportContentContainer.chunk.js",
+          "size": 5083,
+          "sha256": "be5d91cac505bfab2760420e60c1c66468a89e55639b8a61c4c85c44d780a33a"
+        },
+        {
+          "path": "js/importDataUtils.chunk.js",
+          "size": 120852,
+          "sha256": "07c9432f5ca364f9bf7725850cf36550dfdb07e5352e5b150076ddf487be680b"
+        },
+        {
+          "path": "js/ImportFlowReview.chunk.js",
+          "size": 21977,
+          "sha256": "b30f67d7e79ef163967ec4f90aca9c717b9b1591f1ff9a70b95f828542df63f2"
+        },
+        {
+          "path": "js/ImportFlowSelect.chunk.js",
+          "size": 1931,
+          "sha256": "757dc8ecbb91f682e70a894889500351e533d0f52f4d975da1342ac3073e94fe"
+        },
+        {
+          "path": "js/ImportFlowUpload.chunk.js",
+          "size": 9899,
+          "sha256": "fcc445134143f4b5c5a2792a257f1392a50c75504f59c2e75efdbab317c37969"
+        },
+        {
+          "path": "js/ImportWizard.chunk.js",
+          "size": 3920,
+          "sha256": "fb1e31ded8115abf66111045eb0772e2c0324ba60d987163c55edabd06a9893c"
+        },
+        {
+          "path": "js/initExtensionSentry.chunk.js",
+          "size": 3676,
+          "sha256": "18f62780a34ba0129373ecbc3e77caa254a4e83516e30a5adf33e491ba6f7ce1"
+        },
+        {
+          "path": "js/initWebSentry.chunk.js",
+          "size": 1416,
+          "sha256": "9b34c2e6c456f75121359a0413dd2064344e4111e1b4901fa33294cded996f01"
+        },
+        {
+          "path": "js/it.chunk.js",
+          "size": 333447,
+          "sha256": "aa1c0698e5f1cc930f2ce73e2312d644feed399fc41bd8a0da2cd9beda059620"
+        },
+        {
+          "path": "js/ItemDetailsDrawer.chunk.js",
+          "size": 8380,
+          "sha256": "e7f949e1af3c5d319e50f0bc6a87b4b80e247ea40f114a56bf9cbe690c080c92"
+        },
+        {
+          "path": "js/ItemDetailsView.chunk.js",
+          "size": 12702,
+          "sha256": "29b49749ad11cf30786b1236f228ca8bf5fa53af5e9e1c0777257346e9d11267"
+        },
+        {
+          "path": "js/ja.chunk.js",
+          "size": 541356,
+          "sha256": "492281d5376c526ad3343c051e8fd84c9a44679a9a5ede3949e70c577d6e3411"
+        },
+        {
+          "path": "js/LaunchButton.chunk.js",
+          "size": 7295,
+          "sha256": "2b45376da11d5f22e598341a3aa64549bdf2f42d53042eab37ed7dcc50f56674"
+        },
+        {
+          "path": "js/LinkedAccountSetup.chunk.js",
+          "size": 16072,
+          "sha256": "fb6e7a6fc239ff1e256797b5be883fb0ba2f93bc6e163bd1faca96b8be9c1961"
+        },
+        {
+          "path": "js/logMessage.chunk.js",
+          "size": 3862,
+          "sha256": "159e9d98848a34ee8e70444915130d00ea9c8d3d2469c54d53b601723d6ae337"
+        },
+        {
+          "path": "js/lt.chunk.js",
+          "size": 373311,
+          "sha256": "98503a82220dec7734cfd6a99f5bbc2e821a1eb9f71a2d835b3707bb2895e167"
+        },
+        {
+          "path": "js/ManualFlowForm.chunk.js",
+          "size": 5636,
+          "sha256": "cc05d19d74f813d565694f8dffaeb328e15a0f30c3a4cb78faed332f78df4453"
+        },
+        {
+          "path": "js/ManualFlowPresets.chunk.js",
+          "size": 18638,
+          "sha256": "fe41adf40b1384c8dec4b9acdc32544eb6ed91238a17573d3f2ce5487cbd9f4a"
+        },
+        {
+          "path": "js/MaskedCCValue.chunk.js",
+          "size": 845,
+          "sha256": "47d0cbf19cb584a5223c85998430f071c670110f6cfa61a4bf5fa5929cabe66b"
+        },
+        {
+          "path": "js/MaskedValue.chunk.js",
+          "size": 825,
+          "sha256": "362239798be41748570d6c2938fd38c412b8cbfda455b1c9bda78d1e57a33b74"
+        },
+        {
+          "path": "js/MotionConfig.chunk.js",
+          "size": 852,
+          "sha256": "d22f8ea19d8777f57c370207eca8a449b671c8fa16de86ee449f325485695ac9"
+        },
+        {
+          "path": "js/netflix.chunk.js",
+          "size": 5848,
+          "sha256": "545a27e1e1cdff5f95d5602f4f66033bce42d62c1d748c61c4cfb777af26c208"
+        },
+        {
+          "path": "js/nl.chunk.js",
+          "size": 321380,
+          "sha256": "403e6177187ff188afae1d98d09332a01054589f68e35d1bf2cf455e552e22bc"
+        },
+        {
+          "path": "js/no.chunk.js",
+          "size": 325226,
+          "sha256": "da8ac2e4d6be9aa68a613c9c46cad99cc812580d2f3aba5951cca8a667e5ccef"
+        },
+        {
+          "path": "js/nordpass-script.js",
+          "size": 1420,
+          "sha256": "bef16380b62d4a3969341069d9a18c4ec97725fc74f2379d5573f8cc11d303e5"
+        },
+        {
+          "path": "js/offscreen.js",
+          "size": 3969,
+          "sha256": "c5f5db99c9ce0972ae2809c92cc0a7d5d87f084fdb8f2138682eb336639f4320"
+        },
+        {
+          "path": "js/Onboarding.chunk.js",
+          "size": 11394,
+          "sha256": "2bbb20672f54d9a4b5817a0eac7acd3c9694ef7af5dccfead183b17f11357481"
+        },
+        {
+          "path": "js/OrganizationAccountRecovery.chunk.js",
+          "size": 6053,
+          "sha256": "cf503848db82803bac135c403ce985049a6537643f4978620445295931339d31"
+        },
+        {
+          "path": "js/OrganizationInvite.chunk.js",
+          "size": 17792,
+          "sha256": "af3a02c0950b994f8c052c6f44f962932f518251fe5a227ec52fdabe240a4429"
+        },
+        {
+          "path": "js/OrganizationVaultDoesNotExist.chunk.js",
+          "size": 2790,
+          "sha256": "e0e19854cdcb43d516e7d2b7410de45377a615145aab771f57898243b181b67f"
+        },
+        {
+          "path": "js/passkeys.js",
+          "size": 189312,
+          "sha256": "1de8fd59d784bd999a6643474bd706bfaa9fd72733f0f9c0bd2d5a59d597f938"
+        },
+        {
+          "path": "js/PasswordHealthSubRoutes.chunk.js",
+          "size": 56079,
+          "sha256": "0299311187ea937437b23e463230f07ef6fd04810c0cc46b09aa3b70659d2fb9"
+        },
+        {
+          "path": "js/PersonalInfoRecommendationIntro.chunk.js",
+          "size": 1270,
+          "sha256": "00e5702eb0a8f9a8cc5355188e663d604d4a7bed626618009436f41fa3dbe7f6"
+        },
+        {
+          "path": "js/popup.js",
+          "size": 229255,
+          "sha256": "2c5584d49d303e0d5dc9776db074433444bd81dd98ae75d8ae3148a31da304dd"
+        },
+        {
+          "path": "js/PremiumPaywall.chunk.js",
+          "size": 20403,
+          "sha256": "1fba8d2fca0e4eed4cc40b4b971b9c9ecdb28d90628cac761ecf93dfc8b2a7c0"
+        },
+        {
+          "path": "js/PremiumSaleModal.chunk.js",
+          "size": 11216,
+          "sha256": "062154293acaa9f35d6365108be4511ee83fb682995397d325f56e39488eb403"
+        },
+        {
+          "path": "js/promptUi.js",
+          "size": 2931079,
+          "sha256": "8d0666fc7b108b2ec9aab383bc3b779dde1872922124c4c276a87f0cd4e74da1"
+        },
+        {
+          "path": "js/pt.chunk.js",
+          "size": 340258,
+          "sha256": "e7c57092de4b574f8e64b5c6cbe44cc4fe990e7b37fa757dd1341a8ce65e9be9"
+        },
+        {
+          "path": "js/RecommendationIntroWrapper.chunk.js",
+          "size": 1506,
+          "sha256": "d3448b5e486170830cf2e0343138990f2761e2b94bb9b69d0f28534479023dfb"
+        },
+        {
+          "path": "js/redirectContent.js",
+          "size": 222443,
+          "sha256": "bce9930f1717e0514692aa0633839c548920738ba1901eb016f28ffaef0602c7"
+        },
+        {
+          "path": "js/ResetVault.chunk.js",
+          "size": 4787,
+          "sha256": "074f5d1ca39d9dd577d8ea61475a0adf69540dddf476afcf544542911d457931"
+        },
+        {
+          "path": "js/RevealableSecret.chunk.js",
+          "size": 762,
+          "sha256": "5b0efc8c6cbdc97275ba0dd254b5903498b8e41f4e9b95881812d8fea8f0a960"
+        },
+        {
+          "path": "js/rolldown-runtime.chunk.js",
+          "size": 1559,
+          "sha256": "1b791f96789c71f2c247cf5b09e4df03d910ce17dbd78402b30a90e95cc55727"
+        },
+        {
+          "path": "js/SecurityHubOverview.chunk.js",
+          "size": 39589,
+          "sha256": "cacf937842fa0f190417f8314f7539c3f29e64a71d5feba15077d2516f2d450b"
+        },
+        {
+          "path": "js/selectSuggestedEmails.chunk.js",
+          "size": 14011,
+          "sha256": "bc4d80c30066cf45e775db9c3a2add7f369a5a6e92c9b4b0c3e5d7f00781abc1"
+        },
+        {
+          "path": "js/SettingsRoutes.chunk.js",
+          "size": 186066,
+          "sha256": "d7ae150c362263b50313821616a19c40bec6295adfddef32962ff470153ac5e2"
+        },
+        {
+          "path": "js/SetupAuthenticatorAgainDialog.chunk.js",
+          "size": 2149,
+          "sha256": "e3b2b4b1cd98ee3b476ef295de6ca5ca51011862ba9fd32f1eb2c7947751d17d"
+        },
+        {
+          "path": "js/styles.chunk.js",
+          "size": 2976262,
+          "sha256": "dd3b4e919b07ace05dcd8f5b8b7fc8b30ed3610c5d895d6a4f93c372ac9058c3"
+        },
+        {
+          "path": "js/TotpModalsHandler.chunk.js",
+          "size": 27726,
+          "sha256": "aace7491ba6b0fe16cf8cf25b56e86b0601c7d4240f57152fbb8beb8bdf255af"
+        },
+        {
+          "path": "js/UnlockMethodMigration.chunk.js",
+          "size": 9783,
+          "sha256": "83683b97af9f9204ed2c4865c70a675a2090203860af7234965b8b38b3075a32"
+        },
+        {
+          "path": "js/UploadModal.chunk.js",
+          "size": 30541,
+          "sha256": "32382d664692e7b30b0b0dcbbd0058d98a354d9f6054c11381c75d1358ac6154"
+        },
+        {
+          "path": "js/useActionLoadingState.chunk.js",
+          "size": 898,
+          "sha256": "2162246da7fe145a8b8e30c09958a0054cbd3eeef91b42dd3ab2210b63144bc2"
+        },
+        {
+          "path": "js/useChangePasswordOnWebsite.chunk.js",
+          "size": 1497,
+          "sha256": "3b65e99e6ac7715486f494f18696bead073c15a2c55da28f21f488242876ad74"
+        },
+        {
+          "path": "js/useMonitoringAssetActions.chunk.js",
+          "size": 5300,
+          "sha256": "0d3352d1603aee75e725c9d32c8577e9489b0e3a885fc1c011fabc6d143d81d5"
+        },
+        {
+          "path": "js/useOnEnterKey.chunk.js",
+          "size": 550,
+          "sha256": "19d73fdb4d989c5fe22f18695616e8ec4529fa1c74a8cd7c6a97a329f8856e58"
+        },
+        {
+          "path": "js/VpnInstallerGreetingScreen.chunk.js",
+          "size": 32235,
+          "sha256": "d2272daa3a1b0100a09ea9e66ae6719f0b9edba6e99a4ad116933dbc477c3b8f"
+        },
+        {
+          "path": "js/WelcomeBack.chunk.js",
+          "size": 113077,
+          "sha256": "59a8f564adbf3cf0e99a3a54a1fbde8d9b2340e6da7171ae44b1f86c9458b2c7"
+        },
+        {
+          "path": "js/WhatsNew.chunk.js",
+          "size": 27864,
+          "sha256": "cfbe23fd16ff77f455d08058e0a0f0c25e744c449e8e3523eebbf915b2f94387"
+        },
+        {
+          "path": "manifest.json",
+          "size": 14955,
+          "sha256": "7fccf9bd42abd6e1a6c2e03d6b34395b7f3be287fe6dafb0162db74f7aa576e1"
+        },
+        {
+          "path": "offscreen.html",
+          "size": 3577,
+          "sha256": "edeabf62f22de36a0873723f8449e7c75cded492fb5b35d0c1d6fa85ac05dbcc"
+        },
+        {
+          "path": "SubmitClassifier/model.json",
+          "size": 86680,
+          "sha256": "9f20b09e7a9fa93632b2f0372e0afeca343694542275a34dad948067141e99d8"
+        }
+      ],
+      "manifest": "{\n\"update_url\": \"https://clients2.google.com/service/update2/crx\",\n\n  \"manifest_version\": 3,\n  \"name\": \"__MSG_extName__\",\n  \"short_name\": \"NordPass\",\n  \"description\": \"__MSG_extDescription__\",\n  \"default_locale\": \"en\",\n  \"key\": \"MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAjzR2hhphvvLPIno5KHTo7k+T4k1abkRwQ6f62LM+7QgCaRRAJ4Ht6lA5y4MdC+a3uMsYdWlDzzjKF2s80uFKPVHAOiPmKuS8fdeOGORfq+BC635CjS0bIpo0PSuOglZ4g7qLY5JBRKUYIsFsTcjPLH8TKyomjEp/Un82khffktKr5eQr8FFSKyjVaeNC14zy/zV6cnXusH59jLN4yEp1UOunewTpeD3rDIKgkBQfBDhf/uk8MoUbIdNeVG3YZ0VB7lFN9j+Tf80w2dtzJ6rxVEfJ2RbGUVlIq1HxVS5Y75cA7rhtBCSofK2B5U3mfzXRdt6m1QzQ3zn4bFuvjSdOJQIDAQAB\",\n  \"icons\": {\n    \"16\": \"assets/manifestIcons/icon-16.png\",\n    \"32\": \"assets/manifestIcons/icon-32.png\",\n    \"48\": \"assets/manifestIcons/icon-48.png\",\n    \"96\": \"assets/manifestIcons/icon-96.png\",\n    \"128\": \"assets/manifestIcons/icon-128.png\"\n  },\n  \"content_scripts\": [\n    {\n      \"all_frames\": true,\n      \"js\": [\n        \"js/classifier.js\"\n      ],\n      \"css\": [\n        \"css/autofill.css\"\n      ],\n      \"exclude_matches\": [\n        \"*://nobodyone.dev/*\",\n        \"*://nonone.dev/*\",\n        \"*://nordaccount.com/*\",\n        \"*://app.stag.global.nordpass.com/*\",\n        \"*://app.nordpass.com/*\",\n        \"*://panel.nordpass.com/*\",\n        \"*://nordpass.com/secure-password/\",\n        \"*://nordbusinessaccount.com/*\",\n        \"*://auth.stag.global.nordpass.com/*\",\n        \"*://data.nordpoolgroup.com/*\",\n        \"*://*/*.svg\"\n      ],\n      \"matches\": [\n        \"http://*/*\",\n        \"https://*/*\"\n      ],\n      \"run_at\": \"document_end\"\n    },\n    {\n      \"js\": [\n        \"js/content.js\"\n      ],\n      \"exclude_matches\": [\n        \"*://nobodyone.dev/*\",\n        \"*://nonone.dev/*\",\n        \"*://nordaccount.com/*\",\n        \"*://app.stag.global.nordpass.com/*\",\n        \"*://app.nordpass.com/*\",\n        \"*://panel.nordpass.com/*\",\n        \"*://nordpass.com/secure-password/\",\n        \"*://nordbusinessaccount.com/*\",\n        \"*://auth.stag.global.nordpass.com/*\",\n        \"*://data.nordpoolgroup.com/*\",\n        \"*://*/*.svg\"\n      ],\n      \"matches\": [\n        \"http://*/*\",\n        \"https://*/*\"\n      ],\n      \"run_at\": \"document_end\"\n    },\n    {\n      \"js\": [\n        \"js/redirectContent.js\"\n      ],\n      \"matches\": [\n        \"https://nordpass.com/app/*\",\n        \"https://nordpass.com/*/app/*\",\n        \"https://rockycliff.net/app/*\",\n        \"https://rockycliff.net/*/app/*\"\n      ],\n      \"exclude_matches\": [\n        \"*://*/*.svg\"\n      ],\n      \"run_at\": \"document_start\"\n    },\n    {\n      \"all_frames\": true,\n      \"js\": [\n        \"js/passkeys.js\"\n      ],\n      \"exclude_matches\": [\n        \"*://nobodyone.dev/*\",\n        \"*://nonone.dev/*\",\n        \"*://nordaccount.com/*\",\n        \"*://app.stag.global.nordpass.com/*\",\n        \"*://app.nordpass.com/*\",\n        \"*://panel.nordpass.com/*\",\n        \"*://nordpass.com/secure-password/\",\n        \"*://nordbusinessaccount.com/*\",\n        \"*://auth.stag.global.nordpass.com/*\",\n        \"*://data.nordpoolgroup.com/*\",\n        \"*://*/*.svg\"\n      ],\n      \"matches\": [\n        \"http://*/*\",\n        \"https://*/*\"\n      ],\n      \"run_at\": \"document_start\",\n      \"world\": \"MAIN\"\n    },\n    {\n      \"all_frames\": false,\n      \"js\": [\n        \"js/nordpass-script.js\"\n      ],\n      \"matches\": [\n        \"http://*/*\",\n        \"https://*/*\"\n      ],\n      \"exclude_matches\": [\n        \"*://*/*.svg\"\n      ],\n      \"run_at\": \"document_start\",\n      \"world\": \"MAIN\"\n    },\n    {\n      \"js\": [\n        \"js/ecp-extension-detection.js\"\n      ],\n      \"matches\": [\n        \"https://panel.nordpass.com/*\",\n        \"https://ecp.stag.global.nordpass.com/*\",\n        \"https://ecp-core.dev.global.nordpass.com/*\"\n      ],\n      \"exclude_matches\": [\n        \"*://*/*.svg\"\n      ],\n      \"run_at\": \"document_start\"\n    }\n  ],\n  \"web_accessible_resources\": [\n    {\n      \"resources\": [\n        \"assets/*.svg\",\n        \"assets/*.woff2\",\n        \"assets/lang/*.json\",\n        \"biometrics.html\",\n        \"css/content.css\",\n        \"englishWords.json\"\n      ],\n      \"matches\": [\n        \"https://*/*\",\n        \"http://*/*\"\n      ]\n    },\n    {\n      \"resources\": [\n        \"app.html\"\n      ],\n      \"matches\": [\n        \"https://*.nordaccount.com/*\",\n        \"https://*.nordpass.com/*\",\n        \"https://*.nordbusinessaccount.com/*\",\n        \"https://*.nobodyone.dev/*\",\n        \"https://*.apple.com/*\",\n        \"https://*.google.com/*\",\n        \"https://*.google.ad/*\",\n        \"https://*.google.ae/*\",\n        \"https://*.google.com.af/*\",\n        \"https://*.google.com.ag/*\",\n        \"https://*.google.com.ai/*\",\n        \"https://*.google.al/*\",\n        \"https://*.google.am/*\",\n        \"https://*.google.co.ao/*\",\n        \"https://*.google.com.ar/*\",\n        \"https://*.google.as/*\",\n        \"https://*.google.at/*\",\n        \"https://*.google.com.au/*\",\n        \"https://*.google.az/*\",\n        \"https://*.google.ba/*\",\n        \"https://*.google.com.bd/*\",\n        \"https://*.google.be/*\",\n        \"https://*.google.bf/*\",\n        \"https://*.google.bg/*\",\n        \"https://*.google.com.bh/*\",\n        \"https://*.google.bi/*\",\n        \"https://*.google.bj/*\",\n        \"https://*.google.com.bn/*\",\n        \"https://*.google.com.bo/*\",\n        \"https://*.google.com.br/*\",\n        \"https://*.google.bs/*\",\n        \"https://*.google.bt/*\",\n        \"https://*.google.co.bw/*\",\n        \"https://*.google.by/*\",\n        \"https://*.google.com.bz/*\",\n        \"https://*.google.ca/*\",\n        \"https://*.google.cd/*\",\n        \"https://*.google.cf/*\",\n        \"https://*.google.cg/*\",\n        \"https://*.google.ch/*\",\n        \"https://*.google.ci/*\",\n        \"https://*.google.co.ck/*\",\n        \"https://*.google.cl/*\",\n        \"https://*.google.cm/*\",\n        \"https://*.google.cn/*\",\n        \"https://*.google.com.co/*\",\n        \"https://*.google.co.cr/*\",\n        \"https://*.google.com.cu/*\",\n        \"https://*.google.cv/*\",\n        \"https://*.google.com.cy/*\",\n        \"https://*.google.cz/*\",\n        \"https://*.google.de/*\",\n        \"https://*.google.dj/*\",\n        \"https://*.google.dk/*\",\n        \"https://*.google.dm/*\",\n        \"https://*.google.com.do/*\",\n        \"https://*.google.dz/*\",\n        \"https://*.google.com.ec/*\",\n        \"https://*.google.ee/*\",\n        \"https://*.google.com.eg/*\",\n        \"https://*.google.es/*\",\n        \"https://*.google.com.et/*\",\n        \"https://*.google.fi/*\",\n        \"https://*.google.com.fj/*\",\n        \"https://*.google.fm/*\",\n        \"https://*.google.fr/*\",\n        \"https://*.google.ga/*\",\n        \"https://*.google.ge/*\",\n        \"https://*.google.gg/*\",\n        \"https://*.google.com.gh/*\",\n        \"https://*.google.com.gi/*\",\n        \"https://*.google.gl/*\",\n        \"https://*.google.gm/*\",\n        \"https://*.google.gr/*\",\n        \"https://*.google.com.gt/*\",\n        \"https://*.google.gy/*\",\n        \"https://*.google.com.hk/*\",\n        \"https://*.google.hn/*\",\n        \"https://*.google.hr/*\",\n        \"https://*.google.ht/*\",\n        \"https://*.google.hu/*\",\n        \"https://*.google.co.id/*\",\n        \"https://*.google.ie/*\",\n        \"https://*.google.co.il/*\",\n        \"https://*.google.im/*\",\n        \"https://*.google.co.in/*\",\n        \"https://*.google.iq/*\",\n        \"https://*.google.is/*\",\n        \"https://*.google.it/*\",\n        \"https://*.google.je/*\",\n        \"https://*.google.com.jm/*\",\n        \"https://*.google.jo/*\",\n        \"https://*.google.co.jp/*\",\n        \"https://*.google.co.ke/*\",\n        \"https://*.google.com.kh/*\",\n        \"https://*.google.ki/*\",\n        \"https://*.google.kg/*\",\n        \"https://*.google.co.kr/*\",\n        \"https://*.google.com.kw/*\",\n        \"https://*.google.kz/*\",\n        \"https://*.google.la/*\",\n        \"https://*.google.com.lb/*\",\n        \"https://*.google.li/*\",\n        \"https://*.google.lk/*\",\n        \"https://*.google.co.ls/*\",\n        \"https://*.google.lt/*\",\n        \"https://*.google.lu/*\",\n        \"https://*.google.lv/*\",\n        \"https://*.google.com.ly/*\",\n        \"https://*.google.co.ma/*\",\n        \"https://*.google.md/*\",\n        \"https://*.google.me/*\",\n        \"https://*.google.mg/*\",\n        \"https://*.google.mk/*\",\n        \"https://*.google.ml/*\",\n        \"https://*.google.com.mm/*\",\n        \"https://*.google.mn/*\",\n        \"https://*.google.ms/*\",\n        \"https://*.google.com.mt/*\",\n        \"https://*.google.mu/*\",\n        \"https://*.google.mv/*\",\n        \"https://*.google.mw/*\",\n        \"https://*.google.com.mx/*\",\n        \"https://*.google.com.my/*\",\n        \"https://*.google.co.mz/*\",\n        \"https://*.google.com.na/*\",\n        \"https://*.google.com.ng/*\",\n        \"https://*.google.com.ni/*\",\n        \"https://*.google.ne/*\",\n        \"https://*.google.nl/*\",\n        \"https://*.google.no/*\",\n        \"https://*.google.com.np/*\",\n        \"https://*.google.nr/*\",\n        \"https://*.google.nu/*\",\n        \"https://*.google.co.nz/*\",\n        \"https://*.google.com.om/*\",\n        \"https://*.google.com.pa/*\",\n        \"https://*.google.com.pe/*\",\n        \"https://*.google.com.pg/*\",\n        \"https://*.google.com.ph/*\",\n        \"https://*.google.com.pk/*\",\n        \"https://*.google.pl/*\",\n        \"https://*.google.pn/*\",\n        \"https://*.google.com.pr/*\",\n        \"https://*.google.ps/*\",\n        \"https://*.google.pt/*\",\n        \"https://*.google.com.py/*\",\n        \"https://*.google.com.qa/*\",\n        \"https://*.google.ro/*\",\n        \"https://*.google.ru/*\",\n        \"https://*.google.rw/*\",\n        \"https://*.google.com.sa/*\",\n        \"https://*.google.com.sb/*\",\n        \"https://*.google.sc/*\",\n        \"https://*.google.se/*\",\n        \"https://*.google.com.sg/*\",\n        \"https://*.google.sh/*\",\n        \"https://*.google.si/*\",\n        \"https://*.google.sk/*\",\n        \"https://*.google.com.sl/*\",\n        \"https://*.google.sn/*\",\n        \"https://*.google.so/*\",\n        \"https://*.google.sm/*\",\n        \"https://*.google.sr/*\",\n        \"https://*.google.st/*\",\n        \"https://*.google.com.sv/*\",\n        \"https://*.google.td/*\",\n        \"https://*.google.tg/*\",\n        \"https://*.google.co.th/*\",\n        \"https://*.google.com.tj/*\",\n        \"https://*.google.tl/*\",\n        \"https://*.google.tm/*\",\n        \"https://*.google.tn/*\",\n        \"https://*.google.to/*\",\n        \"https://*.google.com.tr/*\",\n        \"https://*.google.tt/*\",\n        \"https://*.google.com.tw/*\",\n        \"https://*.google.co.tz/*\",\n        \"https://*.google.com.ua/*\",\n        \"https://*.google.co.ug/*\",\n        \"https://*.google.co.uk/*\",\n        \"https://*.google.com.uy/*\",\n        \"https://*.google.co.uz/*\",\n        \"https://*.google.com.vc/*\",\n        \"https://*.google.co.ve/*\",\n        \"https://*.google.vg/*\",\n        \"https://*.google.co.vi/*\",\n        \"https://*.google.com.vn/*\",\n        \"https://*.google.vu/*\",\n        \"https://*.google.ws/*\",\n        \"https://*.google.rs/*\",\n        \"https://*.google.co.za/*\",\n        \"https://*.google.co.zm/*\",\n        \"https://*.google.co.zw/*\",\n        \"https://*.google.cat/*\"\n      ]\n    }\n  ],\n  \"permissions\": [\n    \"alarms\",\n    \"contextMenus\",\n    \"idle\",\n    \"privacy\",\n    \"storage\",\n    \"tabs\",\n    \"webNavigation\",\n    \"webRequest\",\n    \"offscreen\",\n    \"scripting\",\n    \"webRequestAuthProvider\"\n  ],\n  \"browser_specific_settings\": {\n    \"gecko\": {\n      \"id\": \"nordpassStandalone@nordsecurity.com\",\n      \"strict_min_version\": \"142.0\",\n      \"data_collection_permissions\": {\n        \"required\": [\n          \"personallyIdentifyingInfo\",\n          \"browsingActivity\"\n        ],\n        \"optional\": [\n          \"technicalAndInteraction\"\n        ]\n      }\n    },\n    \"safari\": {\n      \"strict_min_version\": \"26.0\"\n    }\n  },\n  \"background\": {\n    \"service_worker\": \"js/background.js\"\n  },\n  \"version\": \"7.14.7\",\n  \"minimum_chrome_version\": \"119.0\",\n  \"action\": {\n    \"default_icon\": \"assets/manifestIcons/icon-48.png\",\n    \"default_popup\": \"index.html\"\n  },\n  \"host_permissions\": [\n    \"http://*/*\",\n    \"https://*/*\"\n  ],\n  \"optional_permissions\": [\n    \"clipboardRead\",\n    \"clipboardWrite\"\n  ],\n  \"content_security_policy\": {\n    \"extension_pages\": \"default-src 'none'; font-src 'self'; style-src 'self'; script-src 'self' 'wasm-unsafe-eval'; child-src 'none'; frame-src 'none'; connect-src 'self' data: https://*.nordpass.com https://*.npass.app https://*.nordbusinessaccount.com https://*.nordsec.com https://api.cloudstorage.global.nordlocker.com https://api-contentstorage.us.nordlocker.com https://nl-cs-production-cloud-storage.s3.amazonaws.com https://nl-cs-production-cloud-storage.s3.us-east-1.amazonaws.com https://nl-cs-production-cloud-storage-eu.s3.eu-central-1.amazonaws.com https://nl-cs-production-cloud-storage-unit1.s3.amazonaws.com https://nl-cs-production-cloud-storage-unit2.s3.amazonaws.com https://nl-cs-production-cloud-storage-unit3.s3.amazonaws.com https://nl-cs-production-cloud-storage-unit4.s3.amazonaws.com https://nl-cs-production-cloud-storage-unit1.s3.us-east-1.amazonaws.com https://nl-cs-production-cloud-storage-unit2.s3.us-east-1.amazonaws.com https://nl-cs-production-cloud-storage-unit3.s3.us-east-1.amazonaws.com https://nl-cs-production-cloud-storage-unit4.s3.us-east-1.amazonaws.com https://staging.api.cloudstorage.global.nordlocker.com https://api-contentstorage.stag.us.nordlocker.com https://nl-cs-staging-cloud-storage.s3.amazonaws.com https://nl-cs-staging-cloud-storage.s3.us-east-1.amazonaws.com https://nl-cs-staging-cloud-storage-eu.s3.eu-central-1.amazonaws.com https://nl-cs-staging-cloud-storage-unit1.s3.amazonaws.com https://nl-cs-staging-cloud-storage-unit2.s3.amazonaws.com https://nl-cs-staging-cloud-storage-unit3.s3.amazonaws.com https://nl-cs-staging-cloud-storage-unit4.s3.amazonaws.com https://nl-cs-staging-cloud-storage-unit1.s3.us-east-1.amazonaws.com https://nl-cs-staging-cloud-storage-unit2.s3.us-east-1.amazonaws.com https://nl-cs-staging-cloud-storage-unit3.s3.us-east-1.amazonaws.com https://nl-cs-staging-cloud-storage-unit4.s3.us-east-1.amazonaws.com https://np-prod-blobvaults-production.s3.us-east-1.amazonaws.com https://np-prod-eu-blobvaults-production.s3.eu-central-1.amazonaws.com https://np-stag-blobvaults-staging.s3.us-east-1.amazonaws.com https://np-stag-eu-blobvaults-staging.s3.eu-central-1.amazonaws.com https://np-prod-us-nordpass-diagnostic-logs.s3.amazonaws.com https://np-prod-eu-nordpass-diagnostic-logs.s3.eu-central-1.amazonaws.com https://np-stag-us-nordpass-diagnostic-logs.s3.amazonaws.com https://np-stag-eu-nordpass-diagnostic-logs.s3.eu-central-1.amazonaws.com https://lastpass.com/ https://login.microsoftonline.com/ https://graph.microsoft.com/oidc/userinfo https://graph.microsoft.com/v1.0/me https://accounts.lastpass.com/federatedlogin/api/v1/getkey wss://*.nordpass.com:8884/ wss://*.nordpass.com:8885/mqtt wss://*.mismatch.site:8895/mqtt wss://*.nonmountain.net:8885/mqtt; worker-src 'self'; img-src 'self' data: https://*.nordpass.com https://*.npass.app https://*.nordbusinessaccount.com https://*.nordsec.com blob: https://assets-static-np.s3.amazonaws.com\"\n  }\n}",
+      "review": null,
+      "addresses": [],
+      "coverage": {
+        "scripts": 98,
+        "parsed": 98,
+        "textOnly": [],
+        "addressLists": [],
+        "skipped": [],
+        "libraryDataFrom": "2026-12-22"
+      }
+    }
+  ]
+}

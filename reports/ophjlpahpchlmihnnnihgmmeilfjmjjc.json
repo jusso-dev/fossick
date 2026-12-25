@@ -1,0 +1,3412 @@
+{
+  "$schema": "https://fossick.middler.io/schema/results-1.json",
+  "schema": "fossick.results/1",
+  "tool": "Fossick 0.2.0",
+  "exported": "2026-12-23T04:25:55.111Z",
+  "count": 1,
+  "results": [
+    {
+      "schema": "fossick.report/1",
+      "tool": "Fossick 0.2.0",
+      "analysedAt": "2026-12-23T04:25:45.745Z",
+      "identity": {
+        "id": "ophjlpahpchlmihnnnihgmmeilfjmjjc",
+        "name": "LINE",
+        "version": "3.7.2",
+        "description": "Free messaging any time, anywhere",
+        "author": "",
+        "homepage": null,
+        "manifestVersion": 3,
+        "browser": "chromium",
+        "icon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAACACAYAAADDPmHLAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAAyZpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuNi1jMTExIDc5LjE1ODMyNSwgMjAxNS8wOS8xMC0wMToxMDoyMCAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvIiB4bWxuczp4bXBNTT0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wL21tLyIgeG1sbnM6c3RSZWY9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9zVHlwZS9SZXNvdXJjZVJlZiMiIHhtcDpDcmVhdG9yVG9vbD0iQWRvYmUgUGhvdG9zaG9wIENDIDIwMTUgKFdpbmRvd3MpIiB4bXBNTTpJbnN0YW5jZUlEPSJ4bXAuaWlkOkQ1MEUwOTg1REYwQjExRTc5RDg1QUQwNUY0NDZENDczIiB4bXBNTTpEb2N1bWVudElEPSJ4bXAuZGlkOkQ1MEUwOTg2REYwQjExRTc5RDg1QUQwNUY0NDZENDczIj4gPHhtcE1NOkRlcml2ZWRGcm9tIHN0UmVmOmluc3RhbmNlSUQ9InhtcC5paWQ6RDUwRTA5ODNERjBCMTFFNzlEODVBRDA1RjQ0NkQ0NzMiIHN0UmVmOmRvY3VtZW50SUQ9InhtcC5kaWQ6RDUwRTA5ODRERjBCMTFFNzlEODVBRDA1RjQ0NkQ0NzMiLz4gPC9yZGY6RGVzY3JpcHRpb24+IDwvcmRmOlJERj4gPC94OnhtcG1ldGE+IDw/eHBhY2tldCBlbmQ9InIiPz4WtCsNAAANjklEQVR42uydCVBV1R/Hf2yKgmxuiGiKC24oVGq5oGYpNVqaaZFpppjZIk01TqORlWOTZlkaaY5ZmlkONtnfJmnRciMyS0BEDHfFHWRxAWT5n+9571EgAu9y7nt3OR/n9xgfcN/lnO89y+/8zu+4UENJJG/2OojZEGa9mIUya8XMlyQiKWCWy+wgswxm25ntoCjKb8hFXRRWuit7Hc1skvVrI1k/TqGU1wbRGmabmBhK1RVAIrlZK30Osy6y/DXFMWaLmK2yRwgudlR+f/a6glm4LGtNk87sGSaC3WIEYHnq46zmKstXF1Qwe5vZPCaEMuUCSCQf9prAbIQsU12yjdnDtQ0UXWqp/Jbs9UdmEbIcdU0Kf4Cj6GL9BZDIp3C/yso3lAiG1tQSuN6iz/9GVr6hwMB9o7Vu6xAA0ZvMhssyMxz3WgfytXQBiTSAve4ipQ4iidYpJ3hto+j3mwWQSO7s9W9mYbKcDD8euNM2PfxvFxAjK98044FJVVsAy9N/iFmILB9TcJiwaBdF5bYWYIysfFPRmSyLeJVdwJOyTEzHZEsXYHH6XGLmLsvEVJQwa44WIFJWvilBDMcgCGCILAvTMgQC6CHLwbT0QtPf3dDtnGsjCmocxK1Vo1bk5+FHfu5+/Htebl5UXF5MpRWl/GteaR7l3cijs8VnuZ0vOW90AYRCAAFG+Wu6NO1C/Xz7UbhPOPVu1pu6Nu1K7T3bk6uLsjiWq2VXKetaFmVeyaSUwhTaV7CPkvOTqaC0wChF1gqzgAq93j2e6qgWUTSyxUgaGjCUP+FqU15RTvuv7Kdfcn6hxEuJtPPyTt566BXdCaBN4zYU3SaaJgRO4E+7i5PXrdAafH/xe/rq7Ff046Uf6UbFDSkA0aAJf6DFAzSz3Uz+xCtt0tXmYslFWnNmDS0/uZyOXj8qBdBQmrg1oSlBU+iVjq9QSBP9eKor2L9N5zfRwmML6Y/8P6QAlIzcY4JjKC4kjgIbB+p6lIVuYW7WXPqr4C8pgPrwYKsH6f3Q96lT006Gmm+tP7ueZv8zm7KLsqUAagLTtfge8TSq5SjDTroxrXwt6zVadnIZlVWUSQHYmBY8jT7o9gF5u3mTGUjOS6ZJ+yfR4WuHnT/AduaH+7r70jfh39CqnqtMU/ngLr+7KGVACk0OmmxeAfT07kl7795LD7d+mMwI3NBrwtbQxz0+5oNeUwkAnruk/knUuWlnMjvwbWy5Ywv5e/ibQwAT20ykzbdvJh93H5JYuCfgHtrRbwf3chpaANODp9MXvb8gDxcPWevV6OXdi3b220nBnsHGFACe/BU9Vjjdd69l4PvY1ncbtWzU0lgCGNF8BH0W9plmffhaAkvaGBM0dWtqDAF08+pGCeEJstm3gzt87qAve3/pkNZSVQE0c29G30Z8Kwd8ChjTagy9GvKqvgWwtNtS3gJIlDG/83y62+9ufQpgbOuxNKXtFFmLDcDNxY3Whq1VdTygigDQ5H/U/SNZgwKAs+z1Tq/rSwBxneJ4vJ5EDC93eJm6enXVhwCwrDur/SxZawJxd3Gnd7q8ow8BzAmZ49TFDaOCMVWET4S2BYDwranBU2VtqcTsDrO1LYCng5+WDh8VGRc4TniMpDABwGuFyB6JeuDhQpS0SISFhA3yH8RXs+xld95umnd4Ht+fZxvwYByBJVJ7QAj2lktbKv/v7+5Pq3utrlxn/ynnJ1p4dCGVWVPnurF/b3R+gwb7D671useuH6PnDz7P4/lsQkckz1Ntn+L/R2zftPRpdLzouN1/e3RgNM1oN8Ou30krTKM+SX3EDTBFXQiuSyVsPLeRtuZsrfIelkbtFcDyU8vpxPUTVd6LLYzlW8bA+jPraVvutirfz0jNoNQBqbVuKdueu51+uPhDlfcQ928TwKmiU3wziBKwEdVeAWDPY4cmHej49eNC6k1YF4AdO0qocGJM6rnic/RE2hNOvQcl3N/ifm2NAdDMIsZPj/yc8zPvPvREXd2WwwXQ37e/rgdXiNVPykty+Oc2dm2srLz9xJW3kDFAD299JxnBQO6x1Md4qHaAh5h0CUu6Lalz1jS8ubKUzB2bdOQLRNfKrmlDAKFeobqfYmEwNzV9Ko9fEBGI8eJtL6p2r7g/LBJhRqCJLqBt47aGmGd/d+E7WnpiqS7uVdRim5AWwBGZORwFNnDCp4GwrIbwW+5vdT7FfXz6VOYrshdRgaNCBKDXxZ8WjVrQpZJLVd4rKS+hCSkT+HgAIW1KGfbnsDp/Br6OrX23Krq+p6untvwAemRG8Awa6DfwpveR3WP6gemqf37OjRzFvysFIKL5c3Gnr/t8XeO2rA3nNtCq06s0e++FZYXaEYDNT65HsBMHmzRr4oWDL1D6lXRN3reoVHVCxgDni/WdUHF0y9EUe1ssfXjiwyrvF5UX0ZITSxRdE1vf6xwnBAwzhgAwh9Y7i7ouol2Xd92Uywd5AZWQNzxP1ftFAkvNdAGibsaZYCazoc8GXWxiQcsk6qETIgCkUDUC2Jy5sudKzd9nxpUMxS2TKl1AamEq96djI4MINl/YXOd6NxZSFocupnae7YQW7qOBj9Kvub/SJ6c+adB1xuyrOz4CGdGmtrU/hhLpaYXNhERc5ErZFZ5EuaY5tRIwD69Ppk2si6ux+2hJ6BLafXl3g2YAcCvXBQJYlAigegCNJvwASJxsFJChFDua1d6irSQQBZ7K7Ze3a08ASI1qJLCpNb57vObuCy2LyHT1wgSA5hJjAXtRGhRhG7nbqCkc3cPVo8afrez/XGrvAdG9ILPJTdd1qf26Su6/vqw9s1aooIQminy2/bN2PzWIy0s4n2B35kz4wp8MepI31+D3vN+rJGbGdA7ftw1MTxad5K1UOVlGz3gfUblYEKoNBF18nv05lVSUVL43PGA4hTX795DVhHMJlF1sfwrYSP9Iut3ndrv8LSE7QiojqDUnACR7PD30dL28YBL7gWv6o5Nid10LXQzCbKC6O1UiBrSUn2Z/Kvy6wlcDIQAcviQRy/yj8+l62XXtCyD3Ri7NPzJf1phAsD7RUMeUwwQAlp1YptllVL0BX8FzGc+pll5eFQHg4CRE1GglJ76eee/4e6oeO+NGT9Abalz4dNFpPl+ODIiUtdiApn9i2kRVHyRVD4zAXBupTzHfldg/owpPCqcj146o+jmqxgRCuYiwhRNGUn+w1BudGq165asuAIDzd0f9PcpIx62qzkuHXuKHUToCh0QF7y/cz0WgxjzWaMSfjHeoM81hYeEIYpAiqJ2N5zdSbGasQz/TofsCkKHjvr33SU9hDeAwarVH/E4XAEBOoIF/DBSW4sQIIATtoX0P8WAPR+OUnUEIauyb3PemnD1mBImt0DWK2OuvGwEAbMocsXcEvXXkLWERrnoDcQQIHnVW5TtVADY/AVLEDd4zmA5dPWSqyse6fnRatFOafc0IwAby8yD3XdzhOL7pwejMyZrDgzu0sFaiudPDsTkD8f5K8w5qGUyBJ++fzKd7WkFzArCBzNgLuiwQmhPPmZwpPkNj942lPfl7NHVfmhWAjX6+/WjWbbNofOvxus1EgtPCx6aM5WFdWkPzArCBPERIRh0THEMhTUJ0U/krT6/k/b2zB3u6F8B/QQKn8YHjaVzrcZo9gBr9/cyMmYrzCEsB1BMIAAmhufkPpbaezk9Z98/Vf+iR1Ef4IpjW0b0AqoMDFcK8w3juYlhf3748w7ajzixenb2aYg/G8oAOPWA4AdQEkipi/DC742y+eUUN8kvzacaBGTy5lJ4whQBs4ByC5LuSycvNS+h1sS3t8bTHdbnAZao0cQhV33RB3C5mePKwByJyT6RuVzfdyWSIWnPIvJpJk9Im0d6CvbouD9MlimzoyiN+f/HxxRSRFKH7yjdlC1DXdvDaQDY0+PLh2TMKpmsBlCSVQl//7rF3eZy+kSrflC1Ad6/udv38n/l/UsyBGCGHM0gBOBlsVavvKdyFpYU0N2suxZ+KN3TEkqkEgMqvKy8QWH92PT84Irso2/BlgtLIZ2aKnC51nW2EUT3cuM44QcxJFEAAF8wigFudbYQ9eAhOXXd2ndkCVHMggExmXczw11ZPY3fw6kFadGwRrTuzTmjmLR2RCQEcYDbaDH/tjss7aMieIRTkGUTphekyiwlRBhaDcOjvFpKYkdEQANZHcXpRI1kepgJ9XnNX9vwjcuF/sjxMxxZW9wU2V/AXsjxMB086bBMA0lFkyTIxDTiMYdO/AojiGZTfluViGt5ldV763xbA1g3sk2VjeBCqXHki5r8CiCLsVHyGWbksI8NSwevY+vRXbwEgAmxck4l+jcvbrI6rLHTUFBACAfwky8pw4KSpedXfrHm3RCLh9MTfmEXIcjMEGNsNY09/fvVv1BwSFkXI6jhSDgoNU/kja6r8WwvAIoKLXDWWpkOiT9CVD7XWJdknAIsI8q0twQLrCFKiDzCTe5PZA9bW/JbUf8dkIg1gryuYhcny1TQp1qlevQ4ZqH9YuGX6gDPOZpLFlSjRFnDlP8XszvpWvn0tQNXWAIEkyOI0mRmS+LjL8ncKSDuCldx1zDZbXfp20fBN85Yp4xCr9WDWjVlzZj6yfoSC8RjiNxHChyguHCC8y7qcr5j/CzAAMG6FLcPRn5gAAAAASUVORK5CYII="
+      },
+      "level": "high",
+      "access": {
+        "score": 57,
+        "level": "high",
+        "raw": 85,
+        "parts": [
+          {
+            "category": "sites",
+            "severity": "critical",
+            "points": 45,
+            "share": 30
+          },
+          {
+            "category": "combinations",
+            "severity": "high",
+            "points": 20,
+            "share": 14
+          },
+          {
+            "category": "permissions",
+            "severity": "medium",
+            "points": 20,
+            "share": 13
+          }
+        ]
+      },
+      "code": {
+        "score": 30,
+        "level": "moderate",
+        "raw": 36,
+        "parts": [
+          {
+            "category": "libraries",
+            "severity": "high",
+            "points": 20,
+            "share": 17
+          },
+          {
+            "category": "remote-code",
+            "severity": "medium",
+            "points": 8,
+            "share": 6
+          },
+          {
+            "category": "behaviour",
+            "severity": "low",
+            "points": 6,
+            "share": 5
+          },
+          {
+            "category": "network",
+            "severity": "low",
+            "points": 2,
+            "share": 2
+          }
+        ]
+      },
+      "decision": null,
+      "signature": {
+        "status": "store",
+        "signedBy": "Chrome Web Store",
+        "summary": "Signatures verified. Published through Chrome Web Store and unchanged since."
+      },
+      "source": {
+        "name": "ophjlpahpchlmihnnnihgmmeilfjmjjc.crx",
+        "kind": "crx",
+        "size": 5289035,
+        "sha256": "3722ab02edb0aba49c229399ee8df5b4b5a38c60b76efadadfbae395015eb859"
+      },
+      "listing": {
+        "store": "chrome",
+        "url": "https://chromewebstore.google.com/detail/ophjlpahpchlmihnnnihgmmeilfjmjjc",
+        "name": "LINE",
+        "publisher": null,
+        "users": "4,000,000",
+        "rating": "2.4",
+        "updated": null
+      },
+      "capabilities": [
+        "Read and change the pages you visit, on every site",
+        "Read and change cookies, including sign-in sessions, for the sites it can reach",
+        "Start, watch and change downloads"
+      ],
+      "findings": [
+        {
+          "id": "sites-all",
+          "axis": "access",
+          "category": "sites",
+          "severity": "critical",
+          "points": 45,
+          "title": "Can reach every site you visit",
+          "detail": "This is standing access. The extension can read and change pages, and send requests with your sign-in cookies, on any matching site without asking again. A hijacked update would inherit it.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 43,
+              "column": 6,
+              "offset": 981,
+              "length": 7,
+              "excerpt": "\"*://*/*\""
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "combo-cookies",
+          "axis": "access",
+          "category": "combinations",
+          "severity": "high",
+          "points": 20,
+          "title": "Can copy signed-in sessions from any site",
+          "detail": "Cookies plus every site means session cookies can be read and reused elsewhere, which bypasses passwords and most multi-factor sign-in.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 40,
+              "column": 5,
+              "offset": 937,
+              "length": 9,
+              "excerpt": "\"cookies\""
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "library:axios@1.6.8",
+          "axis": "code",
+          "category": "libraries",
+          "severity": "high",
+          "points": 20,
+          "title": "axios 1.6.8 has 31 known vulnerabilities",
+          "detail": "Axios does not correctly normalize hostnames when checking NO_PROXY rules, causing requests to loopback addresses with a trailing dot (localhost.) or IPv6 literals ([::1]) to bypass NO_PROXY matching and be routed through the configured proxy. Attackers controlling request URLs can exploit this to bypass SSRF mitigations and reach sensitive loopback or internal services.. Whether it can be exploited here depends on how the library is used.",
+          "api": null,
+          "attack": null,
+          "count": 3,
+          "evidence": [
+            {
+              "path": "static/js/cropperSandbox.js",
+              "line": null,
+              "column": null,
+              "offset": null,
+              "length": null,
+              "excerpt": "Found by file content"
+            },
+            {
+              "path": "static/js/ltsmSandbox.js",
+              "line": null,
+              "column": null,
+              "offset": null,
+              "length": null,
+              "excerpt": "Found by file content"
+            },
+            {
+              "path": "static/js/main.js",
+              "line": null,
+              "column": null,
+              "offset": null,
+              "length": null,
+              "excerpt": "Found by file content"
+            }
+          ],
+          "links": [
+            "https://github.com/axios/axios/security/advisories/GHSA-3p68-rc4w-qgx5",
+            "https://github.com/axios/axios/pull/10661",
+            "https://github.com/axios/axios/commit/fb3befb6daac6cad26b2e54094d0f2d9e47f24df",
+            "https://github.com/axios/axios/security/advisories/GHSA-fvcv-3m26-pcqx",
+            "https://github.com/axios/axios/pull/10660"
+          ]
+        },
+        {
+          "id": "permission:cookies",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can read and change cookies",
+          "detail": "Read and change cookies, including sign-in sessions, for the sites it can reach.",
+          "api": "cookies",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 40,
+              "column": 5,
+              "offset": 937,
+              "length": 9,
+              "excerpt": "\"cookies\""
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:downloads",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can start, watch and change downloads",
+          "detail": "Start, watch and change downloads.",
+          "api": "downloads",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 36,
+              "column": 5,
+              "offset": 862,
+              "length": 11,
+              "excerpt": "\"downloads\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "eval",
+          "axis": "code",
+          "category": "remote-code",
+          "severity": "medium",
+          "points": 8,
+          "title": "Runs text as code",
+          "detail": "eval or the Function constructor turns a string into running code. If that string can come from a server or a page, so can the behaviour. This extension has sandboxed pages, where it is allowed.",
+          "api": null,
+          "attack": null,
+          "count": 9,
+          "evidence": [
+            {
+              "path": "static/js/cropperSandbox.js",
+              "line": 2,
+              "column": 182707,
+              "offset": 182778,
+              "length": 94,
+              "excerpt": "…th),s=[],c=0;c<o;c++)s.push(\"$\"+c);if(i=Function(\"binder\",\"return function (\"+s.join(\",\")+\"){ return binder.apply(this,arguments); }\")((function(){if(this instanceof i){var n=r.app…"
+            },
+            {
+              "path": "static/js/cropperSandbox.js",
+              "line": 2,
+              "column": 196855,
+              "offset": 196926,
+              "length": 33,
+              "excerpt": "…t=function(){if(!s)return!1;try{return Function(\"return function*() {}\")()}catch(e){}}();r=!!t&&c(t)}return c(e)===r}},21864:e=>{\"use strict\";e.exports=function(e){return\"number\"=…"
+            },
+            {
+              "path": "static/js/cropperSandbox.js",
+              "line": 2,
+              "column": 768047,
+              "offset": 768118,
+              "length": 38,
+              "excerpt": "…balThis?globalThis.regeneratorRuntime=r:Function(\"r\",\"regeneratorRuntime = r\")(r)}},30306:(e,t,n)=>{\"use strict\";var r=[\"BigInt64Array\",\"BigUint64Array\",\"Float32Array\",\"Float64Arra…"
+            },
+            {
+              "path": "static/js/ltsmSandbox.js",
+              "line": 2,
+              "column": 659505,
+              "offset": 659573,
+              "length": 94,
+              "excerpt": "…th),s=[],u=0;u<a;u++)s.push(\"$\"+u);if(i=Function(\"binder\",\"return function (\"+s.join(\",\")+\"){ return binder.apply(this,arguments); }\")((function(){if(this instanceof i){var r=n.app…"
+            },
+            {
+              "path": "static/js/ltsmSandbox.js",
+              "line": 2,
+              "column": 723871,
+              "offset": 723939,
+              "length": 33,
+              "excerpt": "…t=function(){if(!s)return!1;try{return Function(\"return function*() {}\")()}catch(e){}}();n=!!t&&u(t)}return u(e)===n}},21864:e=>{\"use strict\";e.exports=function(e){return\"number\"=…"
+            },
+            {
+              "path": "static/js/ltsmSandbox.js",
+              "line": 2,
+              "column": 1557448,
+              "offset": 1557516,
+              "length": 38,
+              "excerpt": "…balThis?globalThis.regeneratorRuntime=n:Function(\"r\",\"regeneratorRuntime = r\")(n)}},30306:(e,t,r)=>{\"use strict\";var n=[\"BigInt64Array\",\"BigUint64Array\",\"Float32Array\",\"Float64Arra…"
+            },
+            {
+              "path": "static/js/main.js",
+              "line": 2,
+              "column": 322749,
+              "offset": 322810,
+              "length": 94,
+              "excerpt": "…th),s=[],l=0;l<o;l++)s.push(\"$\"+l);if(a=Function(\"binder\",\"return function (\"+s.join(\",\")+\"){ return binder.apply(this,arguments); }\")((function(){if(this instanceof a){var n=r.app…"
+            },
+            {
+              "path": "static/js/main.js",
+              "line": 2,
+              "column": 365119,
+              "offset": 365180,
+              "length": 33,
+              "excerpt": "…t=function(){if(!s)return!1;try{return Function(\"return function*() {}\")()}catch(e){}}();r=!!t&&l(t)}return l(e)===r}},21864:e=>{\"use strict\";e.exports=function(e){return\"number\"=…"
+            },
+            {
+              "path": "static/js/main.js",
+              "line": 2,
+              "column": 1002990,
+              "offset": 1003051,
+              "length": 38,
+              "excerpt": "…balThis?globalThis.regeneratorRuntime=r:Function(\"r\",\"regeneratorRuntime = r\")(r)}},30306:(e,t,n)=>{\"use strict\";var r=[\"BigInt64Array\",\"BigUint64Array\",\"Float32Array\",\"Float64Arra…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:notifications",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "low",
+          "points": 2,
+          "title": "Can show desktop notifications",
+          "detail": "Show desktop notifications.",
+          "api": "notifications",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 38,
+              "column": 5,
+              "offset": 894,
+              "length": 15,
+              "excerpt": "\"notifications\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:system.display",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "low",
+          "points": 2,
+          "title": "Can read display details",
+          "detail": "Read display details, which help identify a device.",
+          "api": "system.display",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 39,
+              "column": 5,
+              "offset": 915,
+              "length": 16,
+              "excerpt": "\"system.display\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "message-no-origin",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Accepts window messages without an obvious origin check",
+          "detail": "Any page or frame can post a message. The handler doesn't appear to check who sent it.",
+          "api": null,
+          "attack": null,
+          "count": 8,
+          "evidence": [
+            {
+              "path": "cache.js",
+              "line": 1,
+              "column": 157,
+              "offset": 156,
+              "length": 93,
+              "excerpt": "…(\"activate\",(()=>self.clients.claim())),self.addEventListener(\"message\",(({data:e})=>{\"clear-cache\"===e&&caches.delete(CACHE_NAME)})),self.addEventListener(\"fetch\",(e=>{const{reque…"
+            },
+            {
+              "path": "static/js/527.54797821.chunk.js",
+              "line": 1,
+              "column": 27347,
+              "offset": 27346,
+              "length": 146,
+              "excerpt": "…on(t){t.PROGRESS=\"progress\"}(V||(V={})),globalThis.addEventListener(\"message\",(t=>{const{type:e,reqSeq:r,payload:o}=t.data;switch(e){case U.REQUEST:q(r,o);break;case U.CONTROL:$(r,…"
+            },
+            {
+              "path": "static/js/cropperSandbox.js",
+              "line": 2,
+              "column": 428313,
+              "offset": 428384,
+              "length": 164,
+              "excerpt": "…e){if(e===self)t.seedFile=function(e,t){self.addEventListener(\"message\",(function e(n){var r=n.data;r.forge&&r.forge.prng&&(self.removeEventListener(\"message\",e),t(r.forge.prng.err…"
+            },
+            {
+              "path": "static/js/cropperSandbox.js",
+              "line": 2,
+              "column": 526885,
+              "offset": 526956,
+              "length": 119,
+              "excerpt": "…reateObjectURL(new Blob([\"(\",function(){self.addEventListener(\"message\",(function(e){for(var t=Date.now(),n=t+4;Date.now()<n;);self.postMessage({st:t,et:n})}))}.toString(),\")()\"],{…"
+            },
+            {
+              "path": "static/js/ltsmSandbox.js",
+              "line": 2,
+              "column": 1089742,
+              "offset": 1089810,
+              "length": 164,
+              "excerpt": "…e){if(e===self)t.seedFile=function(e,t){self.addEventListener(\"message\",(function e(r){var n=r.data;n.forge&&n.forge.prng&&(self.removeEventListener(\"message\",e),t(n.forge.prng.err…"
+            },
+            {
+              "path": "static/js/ltsmSandbox.js",
+              "line": 2,
+              "column": 1188314,
+              "offset": 1188382,
+              "length": 119,
+              "excerpt": "…reateObjectURL(new Blob([\"(\",function(){self.addEventListener(\"message\",(function(e){for(var t=Date.now(),r=t+4;Date.now()<r;);self.postMessage({st:t,et:r})}))}.toString(),\")()\"],{…"
+            },
+            {
+              "path": "static/js/main.js",
+              "line": 2,
+              "column": 596883,
+              "offset": 596944,
+              "length": 164,
+              "excerpt": "…e){if(e===self)t.seedFile=function(e,t){self.addEventListener(\"message\",(function e(n){var r=n.data;r.forge&&r.forge.prng&&(self.removeEventListener(\"message\",e),t(r.forge.prng.err…"
+            },
+            {
+              "path": "static/js/main.js",
+              "line": 2,
+              "column": 695455,
+              "offset": 695516,
+              "length": 119,
+              "excerpt": "…reateObjectURL(new Blob([\"(\",function(){self.addEventListener(\"message\",(function(e){for(var t=Date.now(),n=t+4;Date.now()<n;);self.postMessage({st:t,et:n})}))}.toString(),\")()\"],{…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "html-sink",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Writes HTML built at run time",
+          "detail": "If page or server content reaches innerHTML unfiltered, it can lead to script injection. Common in ordinary code, so treat this as a pointer for manual review.",
+          "api": null,
+          "attack": null,
+          "count": 19,
+          "evidence": [
+            {
+              "path": "static/js/939.9573a11d.chunk.js",
+              "line": 1,
+              "column": 93242,
+              "offset": 93241,
+              "length": 57,
+              "excerpt": "…n=t.clickCallback,r=t.src,o=t.namespace;e.innerHTML=JSON.stringify(a.clipboardValue(r),null,\"  \"),document.body.appendChild(e),e.select(),document.execCommand(\"copy\"),document.body…"
+            },
+            {
+              "path": "static/js/cropperSandbox.js",
+              "line": 2,
+              "column": 158660,
+              "offset": 158731,
+              "length": 18,
+              "excerpt": "…);Ce(e,{width:t.width,height:t.height}),e.innerHTML=t.html,De(e,B)}))},preview:function(){var e=this.imageData,t=this.canvasData,n=this.cropBoxData,r=n.width,i=n.height,a=e.width,o…"
+            },
+            {
+              "path": "static/js/cropperSandbox.js",
+              "line": 2,
+              "column": 175475,
+              "offset": 175546,
+              "length": 14,
+              "excerpt": "…entNode,i=document.createElement(\"div\");i.innerHTML=de;var a=i.querySelector(\".\".concat(v,\"-container\")),o=a.querySelector(\".\".concat(v,\"-canvas\")),s=a.querySelector(\".\".concat(v,\"…"
+            },
+            {
+              "path": "static/js/cropperSandbox.js",
+              "line": 2,
+              "column": 607476,
+              "offset": 607547,
+              "length": 88,
+              "excerpt": "…|\"innerHTML\"in e)e.innerHTML=t;else{for((ue=ue||document.createElement(\"div\")).innerHTML=\"<svg>\"+t.valueOf().toString()+\"</svg>\",t=ue.firstChild;e.firstChild;)e.removeChild(e.first…"
+            },
+            {
+              "path": "static/js/cropperSandbox.js",
+              "line": 2,
+              "column": 607453,
+              "offset": 607524,
+              "length": 13,
+              "excerpt": "…/svg\"!==e.namespaceURI||\"innerHTML\"in e)e.innerHTML=t;else{for((ue=ue||document.createElement(\"div\")).innerHTML=\"<svg>\"+t.valueOf().toString()+\"</svg>\",t=ue.firstChild;e.firstChild…"
+            },
+            {
+              "path": "static/js/cropperSandbox.js",
+              "line": 2,
+              "column": 1192882,
+              "offset": 1192953,
+              "length": 13,
+              "excerpt": "…t n=Ol.createElement(\"template\");return n.innerHTML=e,n}}function Yl(e,t,n=e,r){var i,a,o,s;if(t===Gl)return t;let c=void 0!==r?null===(i=n._$Co)||void 0===i?void 0:i[r]:n._$Cl;con…"
+            },
+            {
+              "path": "static/js/cropperSandbox.js",
+              "line": 29,
+              "column": 250313,
+              "offset": 1614193,
+              "length": 173,
+              "excerpt": "…t t=document.querySelector(\"#root\");t&&(t.innerHTML=`<div class=\"button-wrap\"><button class=\"capture\"><img src=\"${_x}\" alt=\"Capture\" /></button><button class=\"cancel\"><img src=\"${S…"
+            },
+            {
+              "path": "static/js/ltsmSandbox.js",
+              "line": 2,
+              "column": 1329516,
+              "offset": 1329584,
+              "length": 88,
+              "excerpt": "…|\"innerHTML\"in e)e.innerHTML=t;else{for((ce=ce||document.createElement(\"div\")).innerHTML=\"<svg>\"+t.valueOf().toString()+\"</svg>\",t=ce.firstChild;e.firstChild;)e.removeChild(e.first…"
+            },
+            {
+              "path": "static/js/ltsmSandbox.js",
+              "line": 2,
+              "column": 1329493,
+              "offset": 1329561,
+              "length": 13,
+              "excerpt": "…/svg\"!==e.namespaceURI||\"innerHTML\"in e)e.innerHTML=t;else{for((ce=ce||document.createElement(\"div\")).innerHTML=\"<svg>\"+t.valueOf().toString()+\"</svg>\",t=ce.firstChild;e.firstChild…"
+            },
+            {
+              "path": "static/js/ltsmSandbox.js",
+              "line": 2,
+              "column": 2012321,
+              "offset": 2012389,
+              "length": 13,
+              "excerpt": "…t r=ed.createElement(\"template\");return r.innerHTML=e,r}}function Ed(e,t,r=e,n){var i,o,a,s;if(t===pd)return t;let u=void 0!==n?null===(i=r._$Co)||void 0===i?void 0:i[n]:r._$Cl;con…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "key-listener",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Listens for key presses",
+          "detail": "Most often used for keyboard shortcuts. It matters more in a script that runs on every page.",
+          "api": null,
+          "attack": null,
+          "count": 3,
+          "evidence": [
+            {
+              "path": "static/js/cropperSandbox.js",
+              "line": 29,
+              "column": 250063,
+              "offset": 1613943,
+              "length": 72,
+              "excerpt": "…,(e=>0!==e.button&&e.preventDefault())),window.addEventListener(\"keydown\",(e=>\"Escape\"===e.key&&window.close())),document.addEventListener(\"DOMContentLoaded\",(()=>{const e=new URLS…"
+            },
+            {
+              "path": "static/js/main.js",
+              "line": 38,
+              "column": 26509,
+              "offset": 1245867,
+              "length": 31,
+              "excerpt": "…EA\"].includes(n.nodeName)||e(t)};return t.addEventListener(\"keydown\",n),()=>t.removeEventListener(\"keydown\",n)}),[e,t])})((e=>{i&&\"Escape\"===e.key&&(null===g||void 0===g||g())}),nu…"
+            },
+            {
+              "path": "static/js/main.js",
+              "line": 38,
+              "column": 51185,
+              "offset": 1270543,
+              "length": 45,
+              "excerpt": "…document.addEventListener(\"click\",t,!1),ro.document.addEventListener(\"keypress\",t,!1),[\"EventTarget\",\"Node\"].forEach((t=>{const n=ro[t]&&ro[t].prototype;n&&n.hasOwnProperty&&n.hasO…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "network-insecure",
+          "axis": "code",
+          "category": "network",
+          "severity": "low",
+          "points": 2,
+          "title": "Has unencrypted web addresses",
+          "detail": "Anything loaded over http:// can be read or changed in transit. Some may be plain links. Found: me2.do, www.windowsphone.com, openapis.jboard.naver.jp and itunes.apple.com.",
+          "api": null,
+          "attack": null,
+          "count": 4,
+          "evidence": [
+            {
+              "path": "static/js/269.c21f1f9c.chunk.js",
+              "line": 1,
+              "column": 173171,
+              "offset": 173170,
+              "length": 24,
+              "excerpt": "http://me2.do/FVJNs2fX"
+            },
+            {
+              "path": "static/js/269.c21f1f9c.chunk.js",
+              "line": 1,
+              "column": 412153,
+              "offset": 412152,
+              "length": 87,
+              "excerpt": "http://www.windowsphone.com/th-TH/store/app/line/a18daaa9-9a1c-4064-91dd-794644cd88e7"
+            },
+            {
+              "path": "static/js/269.c21f1f9c.chunk.js",
+              "line": 1,
+              "column": 760378,
+              "offset": 760377,
+              "length": 70,
+              "excerpt": "http://openapis.jboard.naver.jp/mobile/document/line_desktop/TH/3883"
+            },
+            {
+              "path": "static/js/385.b9259aea.chunk.js",
+              "line": 1,
+              "column": 141335,
+              "offset": 141334,
+              "length": 59,
+              "excerpt": "http://itunes.apple.com/en/app/line/id443904275?ls=1&mt=8"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "wasm",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "info",
+          "points": 0,
+          "title": "Runs WebAssembly",
+          "detail": "Compiled code is much harder to review than JavaScript, and Fossick does not analyse it.",
+          "api": null,
+          "attack": null,
+          "count": 2,
+          "evidence": [
+            {
+              "path": "static/js/ltsmSandbox.js",
+              "line": 2,
+              "column": 134792,
+              "offset": 134860,
+              "length": 28,
+              "excerpt": "…n de(ae)}))}().then((function(t){return WebAssembly.instantiate(t,e)})).then((function(e){return e})).then(t,(function(e){w(\"failed to asynchronously prepare wasm: \"+e),oe(e)}))}if…"
+            },
+            {
+              "path": "static/js/ltsmSandbox.js",
+              "line": 2,
+              "column": 135237,
+              "offset": 135305,
+              "length": 37,
+              "excerpt": "…same-origin\"}).then((function(t){return WebAssembly.instantiateStreaming(t,e).then(r,(function(e){return w(\"wasm streaming compile failed: \"+e),w(\"falling back to ArrayBuffer insta…"
+            }
+          ],
+          "links": []
+        }
+      ],
+      "permissions": [
+        {
+          "name": "cookies",
+          "severity": "medium",
+          "summary": "Read and change cookies, including sign-in sessions, for the sites it can reach.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "downloads",
+          "severity": "medium",
+          "summary": "Start, watch and change downloads.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "notifications",
+          "severity": "low",
+          "summary": "Show desktop notifications.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "system.display",
+          "severity": "low",
+          "summary": "Read display details, which help identify a device.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        },
+        {
+          "name": "storage",
+          "severity": "info",
+          "summary": "Save its own settings.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        }
+      ],
+      "hosts": [
+        {
+          "pattern": "*://*/*",
+          "scope": "all",
+          "host": "every site",
+          "sensitive": null,
+          "from": "host permission"
+        }
+      ],
+      "contentScripts": [],
+      "csp": [
+        {
+          "scope": "extension pages",
+          "declared": false,
+          "raw": "script-src 'self'; object-src 'self'",
+          "directives": [
+            {
+              "name": "script-src",
+              "values": [
+                "'self'"
+              ]
+            },
+            {
+              "name": "object-src",
+              "values": [
+                "'self'"
+              ]
+            }
+          ]
+        },
+        {
+          "scope": "sandboxed pages",
+          "declared": false,
+          "raw": "sandbox allow-scripts allow-forms allow-popups allow-modals; script-src 'self' 'unsafe-inline' 'unsafe-eval'; child-src 'self'",
+          "directives": [
+            {
+              "name": "sandbox",
+              "values": [
+                "allow-scripts",
+                "allow-forms",
+                "allow-popups",
+                "allow-modals"
+              ]
+            },
+            {
+              "name": "script-src",
+              "values": [
+                "'self'",
+                "'unsafe-inline'",
+                "'unsafe-eval'"
+              ]
+            },
+            {
+              "name": "child-src",
+              "values": [
+                "'self'"
+              ]
+            }
+          ]
+        }
+      ],
+      "endpoints": [
+        {
+          "host": "bit.ly",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://bit.ly/3cXEKWf"
+          ],
+          "files": [
+            "static/js/cropperSandbox.js",
+            "static/js/ltsmSandbox.js",
+            "static/js/main.js"
+          ]
+        },
+        {
+          "host": "ci-beta.line-apps-beta.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://ci-beta.line-apps-beta.com/R4"
+          ],
+          "files": [
+            "static/js/cropperSandbox.js",
+            "static/js/ltsmSandbox.js",
+            "static/js/main.js"
+          ]
+        },
+        {
+          "host": "ci-beta2.line-apps-beta.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://ci-beta2.line-apps-beta.com/R4"
+          ],
+          "files": [
+            "static/js/cropperSandbox.js",
+            "static/js/ltsmSandbox.js",
+            "static/js/main.js"
+          ]
+        },
+        {
+          "host": "ci-beta3.line-apps-beta.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://ci-beta3.line-apps-beta.com/R4"
+          ],
+          "files": [
+            "static/js/cropperSandbox.js",
+            "static/js/ltsmSandbox.js",
+            "static/js/main.js"
+          ]
+        },
+        {
+          "host": "ci-rc.line-apps-rc.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://ci-rc.line-apps-rc.com/R4"
+          ],
+          "files": [
+            "static/js/cropperSandbox.js",
+            "static/js/ltsmSandbox.js",
+            "static/js/main.js"
+          ]
+        },
+        {
+          "host": "ci-rc2.line-apps-rc.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://ci-rc2.line-apps-rc.com/R4"
+          ],
+          "files": [
+            "static/js/cropperSandbox.js",
+            "static/js/ltsmSandbox.js",
+            "static/js/main.js"
+          ]
+        },
+        {
+          "host": "ci-rc3.line-apps-rc.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://ci-rc3.line-apps-rc.com/R4"
+          ],
+          "files": [
+            "static/js/cropperSandbox.js",
+            "static/js/ltsmSandbox.js",
+            "static/js/main.js"
+          ]
+        },
+        {
+          "host": "ci.line-apps.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://ci.line-apps.com/R4"
+          ],
+          "files": [
+            "static/js/cropperSandbox.js",
+            "static/js/ltsmSandbox.js",
+            "static/js/main.js"
+          ]
+        },
+        {
+          "host": "cix-beta.line-apps-beta.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://cix-beta.line-apps-beta.com/R4"
+          ],
+          "files": [
+            "static/js/cropperSandbox.js",
+            "static/js/ltsmSandbox.js",
+            "static/js/main.js"
+          ]
+        },
+        {
+          "host": "cix-beta2.line-apps-beta.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://cix-beta2.line-apps-beta.com/R4"
+          ],
+          "files": [
+            "static/js/cropperSandbox.js",
+            "static/js/ltsmSandbox.js",
+            "static/js/main.js"
+          ]
+        },
+        {
+          "host": "cix-beta3.line-apps-beta.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://cix-beta3.line-apps-beta.com/R4"
+          ],
+          "files": [
+            "static/js/cropperSandbox.js",
+            "static/js/ltsmSandbox.js",
+            "static/js/main.js"
+          ]
+        },
+        {
+          "host": "cix-rc.line-apps-rc.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://cix-rc.line-apps-rc.com/R4"
+          ],
+          "files": [
+            "static/js/cropperSandbox.js",
+            "static/js/ltsmSandbox.js",
+            "static/js/main.js"
+          ]
+        },
+        {
+          "host": "cix-rc2.line-apps-rc.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://cix-rc2.line-apps-rc.com/R4"
+          ],
+          "files": [
+            "static/js/cropperSandbox.js",
+            "static/js/ltsmSandbox.js",
+            "static/js/main.js"
+          ]
+        },
+        {
+          "host": "cix-rc3.line-apps-rc.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://cix-rc3.line-apps-rc.com/R4"
+          ],
+          "files": [
+            "static/js/cropperSandbox.js",
+            "static/js/ltsmSandbox.js",
+            "static/js/main.js"
+          ]
+        },
+        {
+          "host": "cix.line-apps.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://cix.line-apps.com/R4"
+          ],
+          "files": [
+            "static/js/cropperSandbox.js",
+            "static/js/ltsmSandbox.js",
+            "static/js/main.js"
+          ]
+        },
+        {
+          "host": "contact-cc.line.me",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://contact-cc.line.me/category2Id/10092",
+            "https://contact-cc.line.me/category2Id/12696"
+          ],
+          "files": [
+            "static/js/main.js"
+          ]
+        },
+        {
+          "host": "emojipack.landpress.line.me",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://emojipack.landpress.line.me/"
+          ],
+          "files": [
+            "static/js/main.js"
+          ]
+        },
+        {
+          "host": "github.com",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "insecure"
+          ],
+          "urls": [
+            "http://github.com/idleberg",
+            "https://github.com/janniks",
+            "http://github.com/tpoisot",
+            "https://github.com/alexx2/",
+            "http://github.com/alexx2/"
+          ],
+          "files": [
+            "static/js/939.9573a11d.chunk.js",
+            "static/js/cropperSandbox.js",
+            "static/js/ltsmSandbox.js"
+          ]
+        },
+        {
+          "host": "help.line.me",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://help.line.me/line/%1/?contentId=20018989&lang=%2",
+            "https://help.line.me/line/chrome/pc?contentId=20019585",
+            "https://help.line.me/line/chrome/pc",
+            "https://help.line.me/line/chrome/pc?contentId=10002664",
+            "https://help.line.me/line/chrome/categoryId/20010037/3/pc"
+          ],
+          "files": [
+            "static/js/269.c21f1f9c.chunk.js",
+            "static/js/329.a956e407.chunk.js",
+            "static/js/385.b9259aea.chunk.js"
+          ]
+        },
+        {
+          "host": "help.naver.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://help.naver.com/support/contents/contents.nhn?serviceNo=532&categoryNo=1533"
+          ],
+          "files": [
+            "static/js/269.c21f1f9c.chunk.js",
+            "static/js/329.a956e407.chunk.js",
+            "static/js/385.b9259aea.chunk.js"
+          ]
+        },
+        {
+          "host": "itunes.apple.com",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "insecure"
+          ],
+          "urls": [
+            "https://itunes.apple.com/th/app/line/id443904275",
+            "https://itunes.apple.com/ru/app/line/id443904275",
+            "http://itunes.apple.com/en/app/line/id443904275?ls=1&mt=8",
+            "https://itunes.apple.com/tr/app/line/id443904275",
+            "http://itunes.apple.com/jp/app/line/id443904275?ls=1&mt=8"
+          ],
+          "files": [
+            "static/js/269.c21f1f9c.chunk.js",
+            "static/js/329.a956e407.chunk.js",
+            "static/js/385.b9259aea.chunk.js"
+          ]
+        },
+        {
+          "host": "lin.ee",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://lin.ee/z2xzAsq/xssq/chat",
+            "https://lin.ee/O3obLY5/btdv/ko-kr",
+            "https://lin.ee/iGIBK8J/wcvn"
+          ],
+          "files": [
+            "static/js/main.js"
+          ]
+        },
+        {
+          "host": "line-tw-official.weblog.to",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://line-tw-official.weblog.to/archives/20602295.html"
+          ],
+          "files": [
+            "static/js/main.js"
+          ]
+        },
+        {
+          "host": "line.me",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://line.me/R/nv/settings/account"
+          ],
+          "files": [
+            "static/js/main.js"
+          ]
+        },
+        {
+          "host": "linevoom.line.me",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://linevoom.line.me/user/"
+          ],
+          "files": [
+            "static/js/main.js"
+          ]
+        },
+        {
+          "host": "me2.do",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "insecure"
+          ],
+          "urls": [
+            "http://me2.do/FVJNs2fX",
+            "http://me2.do/F0BqJo2w",
+            "http://me2.do/FYc54WAQ",
+            "http://me2.do/xXCU9Yk0",
+            "http://me2.do/5n7WIOpr"
+          ],
+          "files": [
+            "static/js/269.c21f1f9c.chunk.js",
+            "static/js/329.a956e407.chunk.js",
+            "static/js/385.b9259aea.chunk.js"
+          ]
+        },
+        {
+          "host": "nid.naver.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://nid.naver.com/user/help.nhn?todo=idinquiry",
+            "https://nid.naver.com/user/help.nhn?todo=pwinquiry"
+          ],
+          "files": [
+            "static/js/269.c21f1f9c.chunk.js",
+            "static/js/329.a956e407.chunk.js",
+            "static/js/385.b9259aea.chunk.js"
+          ]
+        },
+        {
+          "host": "openapis.jboard.naver.jp",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "insecure"
+          ],
+          "urls": [
+            "http://openapis.jboard.naver.jp/mobile/document/line_desktop/TH/3883",
+            "http://openapis.jboard.naver.jp/mobile/document/line_desktop/RU/7683",
+            "http://openapis.jboard.naver.jp/mobile/document/line_desktop/EN/997",
+            "http://openapis.jboard.naver.jp/mobile/document/line_desktop/TR/7284",
+            "http://openapis.jboard.naver.jp/mobile/document/line_desktop/JA/996"
+          ],
+          "files": [
+            "static/js/269.c21f1f9c.chunk.js",
+            "static/js/329.a956e407.chunk.js",
+            "static/js/385.b9259aea.chunk.js"
+          ]
+        },
+        {
+          "host": "play.google.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://play.google.com/store/apps/details?id=jp.naver.line.android&hl=th",
+            "https://play.google.com/store/apps/details?id=jp.naver.line.android&hl=ru",
+            "https://play.google.com/store/apps/details?id=jp.naver.line.android&hl=en",
+            "https://play.google.com/store/apps/details?id=jp.naver.line.android&hl=tr",
+            "https://play.google.com/store/apps/details?id=jp.naver.line.android&hl=ja"
+          ],
+          "files": [
+            "static/js/269.c21f1f9c.chunk.js",
+            "static/js/329.a956e407.chunk.js",
+            "static/js/385.b9259aea.chunk.js"
+          ]
+        },
+        {
+          "host": "reactrouter.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://reactrouter.com/v6/upgrading/future"
+          ],
+          "files": [
+            "static/js/main.js"
+          ]
+        },
+        {
+          "host": "sentry-uit.line-apps.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://sentry-uit.line-apps.com/12"
+          ],
+          "files": [
+            "static/js/main.js"
+          ]
+        },
+        {
+          "host": "static.line-scdn.net",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://static.line-scdn.net/uts/edge"
+          ],
+          "files": [
+            "static/js/cropperSandbox.js",
+            "static/js/ltsmSandbox.js",
+            "static/js/main.js"
+          ]
+        },
+        {
+          "host": "store.line.me",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://store.line.me/"
+          ],
+          "files": [
+            "static/js/main.js"
+          ]
+        },
+        {
+          "host": "terms.line.me",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://terms.line.me/line_terms?lang=th",
+            "https://terms.line.me/line_terms?lang=en",
+            "https://terms.line.me/line_terms?lang=ja",
+            "https://terms.line.me/line_terms?lang=id",
+            "https://terms.line.me/line_terms?lang=en%EF%BC%BD%E3%80%82"
+          ],
+          "files": [
+            "static/js/269.c21f1f9c.chunk.js",
+            "static/js/329.a956e407.chunk.js",
+            "static/js/385.b9259aea.chunk.js"
+          ]
+        },
+        {
+          "host": "uts-front.line-apps.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://uts-front.line-apps.com/"
+          ],
+          "files": [
+            "static/js/cropperSandbox.js",
+            "static/js/ltsmSandbox.js",
+            "static/js/main.js"
+          ]
+        },
+        {
+          "host": "www.windowsphone.com",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "insecure"
+          ],
+          "urls": [
+            "http://www.windowsphone.com/th-TH/store/app/line/a18daaa9-9a1c-4064-91dd-794644cd88e7",
+            "http://www.windowsphone.com/ru-RU/store/app/line/a18daaa9-9a1c-4064-91dd-794644cd88e7",
+            "http://www.windowsphone.com/en-US/store/app/line/a18daaa9-9a1c-4064-91dd-794644cd88e7",
+            "http://www.windowsphone.com/tr-TR/store/app/line/a18daaa9-9a1c-4064-91dd-794644cd88e7",
+            "http://www.windowsphone.com/ja-JP/store/app/line/a18daaa9-9a1c-4064-91dd-794644cd88e7"
+          ],
+          "files": [
+            "static/js/269.c21f1f9c.chunk.js",
+            "static/js/329.a956e407.chunk.js",
+            "static/js/385.b9259aea.chunk.js"
+          ]
+        },
+        {
+          "host": "www.example.com",
+          "called": true,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "http://www.example.com/"
+          ],
+          "files": [
+            "static/js/main.js"
+          ]
+        },
+        {
+          "host": "npms.io",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "https://npms.io/search?q=ponyfill"
+          ],
+          "files": [
+            "static/js/cropperSandbox.js",
+            "static/js/ltsmSandbox.js",
+            "static/js/main.js"
+          ]
+        },
+        {
+          "host": "reactjs.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "https://reactjs.org/docs/error-decoder.html?invariant="
+          ],
+          "files": [
+            "static/js/cropperSandbox.js",
+            "static/js/ltsmSandbox.js",
+            "static/js/main.js"
+          ]
+        },
+        {
+          "host": "redux-toolkit.js.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "https://redux-toolkit.js.org/Errors?code="
+          ],
+          "files": [
+            "static/js/cropperSandbox.js",
+            "static/js/ltsmSandbox.js",
+            "static/js/main.js"
+          ]
+        },
+        {
+          "host": "redux.js.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "https://redux.js.org/Errors?code="
+          ],
+          "files": [
+            "static/js/cropperSandbox.js",
+            "static/js/ltsmSandbox.js",
+            "static/js/main.js"
+          ]
+        },
+        {
+          "host": "www.w3.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "http://www.w3.org/2000/svg",
+            "http://www.w3.org/1999/xlink",
+            "http://www.w3.org/XML/1998/namespace",
+            "http://www.w3.org/1998/Math/MathML",
+            "http://www.w3.org/1999/xhtml"
+          ],
+          "files": [
+            "static/media/add_profile.f96bf5abfc64f6a9f6e4424af67ab8bb.svg",
+            "static/media/group_profile.42028724cb7955562d46428a89fb98ca.svg",
+            "static/media/icon_1001_32x32.21fe8816f64e75a43794ebd86ef42745.svg"
+          ]
+        },
+        {
+          "host": "atelierbram.github.io",
+          "called": false,
+          "listed": true,
+          "flags": [
+            "insecure"
+          ],
+          "urls": [
+            "http://atelierbram.github.io/syntax-highlighting/atelier-schemes/dune",
+            "http://atelierbram.github.io/syntax-highlighting/atelier-schemes/forest",
+            "http://atelierbram.github.io/syntax-highlighting/atelier-schemes/heath",
+            "http://atelierbram.github.io/syntax-highlighting/atelier-schemes/lakeside/",
+            "http://atelierbram.github.io/syntax-highlighting/atelier-schemes/seaside/"
+          ],
+          "files": [
+            "static/js/939.9573a11d.chunk.js"
+          ]
+        },
+        {
+          "host": "chriskempson.com",
+          "called": false,
+          "listed": true,
+          "flags": [
+            "insecure"
+          ],
+          "urls": [
+            "http://chriskempson.com/"
+          ],
+          "files": [
+            "static/js/939.9573a11d.chunk.js"
+          ]
+        },
+        {
+          "host": "clrs.cc",
+          "called": false,
+          "listed": true,
+          "flags": [
+            "insecure"
+          ],
+          "urls": [
+            "http://clrs.cc/"
+          ],
+          "files": [
+            "static/js/939.9573a11d.chunk.js"
+          ]
+        },
+        {
+          "host": "cscorley.github.io",
+          "called": false,
+          "listed": true,
+          "flags": [
+            "insecure"
+          ],
+          "urls": [
+            "http://cscorley.github.io/"
+          ],
+          "files": [
+            "static/js/939.9573a11d.chunk.js"
+          ]
+        },
+        {
+          "host": "ethanschoonover.com",
+          "called": false,
+          "listed": true,
+          "flags": [
+            "insecure"
+          ],
+          "urls": [
+            "http://ethanschoonover.com/solarized"
+          ],
+          "files": [
+            "static/js/939.9573a11d.chunk.js"
+          ]
+        },
+        {
+          "host": "hart-dev.com",
+          "called": false,
+          "listed": true,
+          "flags": [
+            "insecure"
+          ],
+          "urls": [
+            "http://hart-dev.com/"
+          ],
+          "files": [
+            "static/js/939.9573a11d.chunk.js"
+          ]
+        },
+        {
+          "host": "railscasts.com",
+          "called": false,
+          "listed": true,
+          "flags": [
+            "insecure"
+          ],
+          "urls": [
+            "http://railscasts.com/"
+          ],
+          "files": [
+            "static/js/939.9573a11d.chunk.js"
+          ]
+        },
+        {
+          "host": "sethawright.com",
+          "called": false,
+          "listed": true,
+          "flags": [
+            "insecure"
+          ],
+          "urls": [
+            "http://sethawright.com/"
+          ],
+          "files": [
+            "static/js/939.9573a11d.chunk.js"
+          ]
+        },
+        {
+          "host": "tybenz.com",
+          "called": false,
+          "listed": true,
+          "flags": [
+            "insecure"
+          ],
+          "urls": [
+            "http://tybenz.com/"
+          ],
+          "files": [
+            "static/js/939.9573a11d.chunk.js"
+          ]
+        },
+        {
+          "host": "www.monokai.nl",
+          "called": false,
+          "listed": true,
+          "flags": [
+            "insecure"
+          ],
+          "urls": [
+            "http://www.monokai.nl/"
+          ],
+          "files": [
+            "static/js/939.9573a11d.chunk.js"
+          ]
+        },
+        {
+          "host": "fb.me",
+          "called": false,
+          "listed": true,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "https://fb.me/react-async-component-lifecycle-hooks"
+          ],
+          "files": [
+            "static/js/939.9573a11d.chunk.js"
+          ]
+        }
+      ],
+      "libraries": [
+        {
+          "name": "axios",
+          "version": "1.6.8",
+          "path": "static/js/cropperSandbox.js",
+          "detectedBy": "file content",
+          "vulnerabilities": [
+            {
+              "severity": "critical",
+              "summary": "Axios does not correctly normalize hostnames when checking NO_PROXY rules, causing requests to loopback addresses with a trailing dot (localhost.) or IPv6 literals ([::1]) to bypass NO_PROXY matching and be routed through the configured proxy. Attackers controlling request URLs can exploit this to bypass SSRF mitigations and reach sensitive loopback or internal services.",
+              "ids": [
+                "CVE-2025-62718",
+                "GHSA-3p68-rc4w-qgx5"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-3p68-rc4w-qgx5",
+                "https://github.com/axios/axios/pull/10661",
+                "https://github.com/axios/axios/commit/fb3befb6daac6cad26b2e54094d0f2d9e47f24df"
+              ],
+              "below": "1.15.0"
+            },
+            {
+              "severity": "critical",
+              "summary": "Axios is vulnerable to being used as a gadget in a prototype pollution attack chain: when Object.prototype is polluted with CRLF-containing header values via another dependency, Axios merges the polluted properties into request headers without sanitization. This allows HTTP request smuggling attacks including bypassing AWS IMDSv2 session token requirements to steal cloud credentials.",
+              "ids": [
+                "CVE-2026-40175",
+                "GHSA-fvcv-3m26-pcqx"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-fvcv-3m26-pcqx",
+                "https://github.com/axios/axios/pull/10660",
+                "https://github.com/axios/axios/commit/363185461b90b1b78845dc8a99a1f103d9b122a1"
+              ],
+              "below": "1.15.0"
+            },
+            {
+              "severity": "high",
+              "summary": "Server-Side Request Forgery in axios",
+              "ids": [
+                "CVE-2024-39338",
+                "GHSA-8hc4-vh64-cxmj"
+              ],
+              "links": [
+                "https://github.com/advisories/GHSA-8hc4-vh64-cxmj",
+                "https://nvd.nist.gov/vuln/detail/CVE-2024-39338",
+                "https://github.com/axios/axios/issues/6463"
+              ],
+              "below": "1.7.4"
+            },
+            {
+              "severity": "high",
+              "summary": "axios Requests Vulnerable To Possible SSRF and Credential Leakage via Absolute URL",
+              "ids": [
+                "CVE-2025-27152",
+                "GHSA-jr5f-v2jv-69x6"
+              ],
+              "links": [
+                "https://github.com/advisories/GHSA-jr5f-v2jv-69x6",
+                "https://github.com/axios/axios/security/advisories/GHSA-jr5f-v2jv-69x6",
+                "https://nvd.nist.gov/vuln/detail/CVE-2025-27152"
+              ],
+              "below": "1.8.2"
+            },
+            {
+              "severity": "high",
+              "summary": "When Axios runs on Node.js and is given a data: scheme URL, it decodes the entire payload into memory and returns a synthetic 200 response, ignoring maxContentLength and maxBodyLength limits. An attacker can supply a very large data: URI to cause unbounded memory allocation and crash the process, constituting a Denial of Service.",
+              "ids": [
+                "CVE-2025-58754",
+                "GHSA-4hjh-wcwx-xvwj"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-4hjh-wcwx-xvwj",
+                "https://github.com/axios/axios/pull/7011",
+                "https://github.com/axios/axios/commit/945435fc51467303768202250debb8d4ae892593"
+              ],
+              "below": "1.12.0"
+            },
+            {
+              "severity": "high",
+              "summary": "The mergeConfig function in axios crashes with a TypeError when processing configuration objects containing __proto__ as an own property, such as those created via JSON.parse. An attacker who can pass a JSON payload with __proto__ as a config key can trigger a complete Denial of Service.",
+              "ids": [
+                "CVE-2026-25639",
+                "GHSA-43fc-jf86-j433"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-43fc-jf86-j433",
+                "https://github.com/axios/axios/pull/7369",
+                "https://github.com/axios/axios/pull/7388"
+              ],
+              "below": "1.13.5"
+            },
+            {
+              "severity": "high",
+              "summary": "Axios is vulnerable to a prototype pollution gadget that allows header injection in the Node.js HTTP adapter. When Object.prototype is polluted with duck-typed FormData properties including getHeaders, Axios treats any plain object payload as a FormData instance and calls the attacker-controlled getHeaders() function, merging arbitrary headers into the outgoing request.",
+              "ids": [
+                "CVE-2026-42035",
+                "GHSA-6chq-wfr3-2hj9"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-6chq-wfr3-2hj9"
+              ],
+              "below": "1.15.1"
+            },
+            {
+              "severity": "high",
+              "summary": "Axios has multiple prototype pollution gadgets where config properties are read without hasOwnProperty guards. When Object.prototype is polluted by a co-dependency, an attacker can silently intercept and modify every JSON response (parseReviver gadget) or fully hijack the underlying HTTP transport to intercept credentials and headers (transport gadget).",
+              "ids": [
+                "CVE-2026-42033",
+                "GHSA-pf86-5x62-jrwf"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-pf86-5x62-jrwf"
+              ],
+              "below": "1.15.1"
+            },
+            {
+              "severity": "high",
+              "summary": "The Axios 1.15.0 patch for NO_PROXY hostname normalization is incomplete: the isLoopback() function only recognizes three specific addresses (localhost, 127.0.0.1, ::1) but not the full RFC 1122 loopback subnet 127.0.0.0/8. Requests to any 127.x.x.x address other than 127.0.0.1 bypass NO_PROXY matching and are routed through the configured proxy, enabling SSRF.",
+              "ids": [
+                "CVE-2026-42043",
+                "GHSA-pmwg-cvhr-8vh7"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-pmwg-cvhr-8vh7"
+              ],
+              "below": "1.15.1"
+            },
+            {
+              "severity": "high",
+              "summary": "Axios contains prototype pollution gadgets in request config processing; a polluted Object.prototype.transformResponse can be executed with access to request credentials and response data, enabling credential theft and response hijacking across all requests.",
+              "ids": [
+                "CVE-2026-44495",
+                "GHSA-3g43-6gmg-66jw"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-3g43-6gmg-66jw"
+              ],
+              "below": "1.15.2"
+            },
+            {
+              "severity": "high",
+              "summary": "Axios has five config properties (auth, baseURL, socketPath, beforeRedirect, insecureHTTPParser) that are read from the merged config object without hasOwnProperty guards, making them exploitable as prototype pollution gadgets. When Object.prototype is polluted, these properties enable credential injection, request hijacking to attacker-controlled servers, SSRF via Unix sockets, and arbitrary code execution via redirect callbacks.",
+              "ids": [
+                "CVE-2026-42264",
+                "GHSA-q8qp-cvcw-x6jj"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-q8qp-cvcw-x6jj"
+              ],
+              "below": "1.15.2"
+            },
+            {
+              "severity": "high",
+              "summary": "Axios is vulnerable to a prototype pollution gadget attack where a polluted Object.prototype.proxy causes all HTTP requests to be routed through an attacker-controlled proxy, enabling full man-in-the-middle attacks including credential interception.",
+              "ids": [
+                "CVE-2026-44494",
+                "GHSA-35jp-ww65-95wh"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-35jp-ww65-95wh"
+              ],
+              "below": "1.16.0"
+            },
+            {
+              "severity": "high",
+              "summary": "Axios: Regular Expression Denial of Service (ReDoS) via Cookie Name Injection",
+              "ids": [
+                "CVE-2026-44496",
+                "GHSA-hfxv-24rg-xrqf"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-hfxv-24rg-xrqf",
+                "https://github.com/axios/axios/releases/tag/v0.32.0",
+                "https://github.com/axios/axios/releases/tag/v1.16.0"
+              ],
+              "below": "1.16.0"
+            },
+            {
+              "severity": "high",
+              "summary": "Axios: Proxy-Authorization header leaks to redirect target when proxy is re-evaluated to direct connection",
+              "ids": [
+                "CVE-2026-44486",
+                "GHSA-j5f8-grm9-p9fc"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-j5f8-grm9-p9fc",
+                "https://github.com/axios/axios/pull/10794",
+                "https://github.com/axios/axios/commit/afca61a070728e717203c2bc21e7b589b59b858b"
+              ],
+              "below": "1.16.0"
+            },
+            {
+              "severity": "high",
+              "summary": "Axios: Proxy-Authorization Credential Leak to Origin Server Across HTTP-to-HTTPS Redirect in Axios Node.js HTTP Adapter",
+              "ids": [
+                "CVE-2026-44487",
+                "GHSA-p92q-9vqr-4j8v"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-p92q-9vqr-4j8v",
+                "https://github.com/axios/axios/releases/tag/v0.32.0",
+                "https://github.com/axios/axios/releases/tag/v1.16.0"
+              ],
+              "below": "1.16.0"
+            },
+            {
+              "severity": "medium",
+              "summary": "Axios is vulnerable to CRLF injection via the Content-Type header in multipart form-data requests. When constructing per-part headers for binary or Blob-like values, value.type is interpolated without sanitizing CRLF sequences, allowing an attacker who controls the MIME type of an uploaded file to inject arbitrary headers into the multipart body.",
+              "ids": [
+                "CVE-2026-42037",
+                "GHSA-445q-vr5w-6q77"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-445q-vr5w-6q77"
+              ],
+              "below": "1.15.1"
+            },
+            {
+              "severity": "medium",
+              "summary": "Axios does not enforce maxBodyLength for stream request bodies when maxRedirects is set to 0, because the native HTTP transport path used in that configuration does not perform byte counting. Oversized streamed uploads are sent in full despite the configured body size limit, enabling uncontrolled upstream data transfer and potential resource exhaustion.",
+              "ids": [
+                "CVE-2026-42034",
+                "GHSA-5c9x-8gcm-mpgx"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-5c9x-8gcm-mpgx"
+              ],
+              "below": "1.15.1"
+            },
+            {
+              "severity": "medium",
+              "summary": "The toFormData helper in Axios recursively walks nested objects without a depth limit or try/catch protection. An attacker who can provide a deeply nested object as request data or params can trigger a stack overflow, crashing the Node.js request handler or process.",
+              "ids": [
+                "CVE-2026-42039",
+                "GHSA-62hf-57xw-28j9"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-62hf-57xw-28j9"
+              ],
+              "below": "1.15.1"
+            },
+            {
+              "severity": "medium",
+              "summary": "The fix for the NO_PROXY hostname normalization bypass (GHSA-3p68-rc4w-qgx5) is incomplete: shouldBypassProxy() does not resolve loopback address equivalents. When NO_PROXY=localhost is set, requests to 127.0.0.1 and [::1] are still routed through the configured proxy, enabling SSRF bypasses against internal services.",
+              "ids": [
+                "CVE-2026-42038",
+                "GHSA-m7pr-hjqh-92cm"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-m7pr-hjqh-92cm"
+              ],
+              "below": "1.15.1"
+            },
+            {
+              "severity": "medium",
+              "summary": "Axios does not enforce maxContentLength when responseType is set to 'stream'. The response stream is returned directly without byte-counting, allowing unbounded downstream consumption of arbitrarily large server responses despite the configured limit.",
+              "ids": [
+                "CVE-2026-42036",
+                "GHSA-vf2m-468p-8v99"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-vf2m-468p-8v99"
+              ],
+              "below": "1.15.1"
+            },
+            {
+              "severity": "medium",
+              "summary": "Axios is vulnerable to a prototype pollution gadget via the validateStatus config property, which uniquely uses the JavaScript in operator (which traverses the prototype chain) during config merging. When Object.prototype.validateStatus is polluted with () => true, all HTTP error responses (401, 403, 500, etc.) are silently treated as successes, bypassing authentication and error handling.",
+              "ids": [
+                "CVE-2026-42041",
+                "GHSA-w9j2-pvgh-6h63"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-w9j2-pvgh-6h63"
+              ],
+              "below": "1.15.1"
+            },
+            {
+              "severity": "medium",
+              "summary": "Axios's XSRF token protection uses truthy/falsy semantics rather than strict boolean comparison for the withXSRFToken config property. When Object.prototype is polluted with any truthy non-boolean value for withXSRFToken, the same-origin check is bypassed and the XSRF token is sent to all cross-origin destinations, enabling CSRF attacks after token theft.",
+              "ids": [
+                "CVE-2026-42042",
+                "GHSA-xx6v-rp6x-q39c"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-xx6v-rp6x-q39c"
+              ],
+              "below": "1.15.1"
+            },
+            {
+              "severity": "medium",
+              "summary": "Axios is vulnerable to a prototype pollution gadget via the parseReviver configuration property. When Object.prototype.parseReviver is polluted, Axios uses the attacker-controlled function as a JSON.parse reviver on every response, enabling silent selective modification of JSON values (e.g. privilege escalation) and exfiltration of all response data including API keys.",
+              "ids": [
+                "CVE-2026-42044",
+                "GHSA-3w6x-2g7m-8v23"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-3w6x-2g7m-8v23"
+              ],
+              "below": "1.15.2"
+            },
+            {
+              "severity": "medium",
+              "summary": "Axios 1.15.2 exposes two prototype pollution gadgets: HTTP header injection via utils.merge() building plain objects that walk the prototype chain, and a crash DoS where a polluted Object.prototype.get or .set causes TypeError on every axios request.",
+              "ids": [
+                "CVE-2026-44490",
+                "GHSA-898c-q2cr-xwhg"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-898c-q2cr-xwhg"
+              ],
+              "below": "1.16.0"
+            },
+            {
+              "severity": "medium",
+              "summary": "Axios: Excessive recursion in formDataToJSON can cause denial of service",
+              "ids": [
+                "CVE-2026-67313",
+                "GHSA-42h9-826w-cgv3"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-42h9-826w-cgv3",
+                "https://github.com/axios/axios/pull/11000",
+                "https://github.com/axios/axios/pull/11001"
+              ],
+              "below": "1.18.0"
+            },
+            {
+              "severity": "medium",
+              "summary": "Axios: Nested axios option objects can consume polluted prototype values",
+              "ids": [
+                "CVE-2026-67319",
+                "GHSA-7q8q-rj6j-mhjq"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-7q8q-rj6j-mhjq",
+                "https://github.com/axios/axios/pull/11000",
+                "https://github.com/axios/axios/pull/11001"
+              ],
+              "below": "1.18.0"
+            },
+            {
+              "severity": "medium",
+              "summary": "Axios: Prototype pollution gadgets can alter axios request construction",
+              "ids": [
+                "CVE-2026-67316",
+                "GHSA-mmx7-hfxf-jppx"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-mmx7-hfxf-jppx",
+                "https://github.com/axios/axios/pull/11000",
+                "https://github.com/axios/axios/pull/11001"
+              ],
+              "below": "1.18.0"
+            },
+            {
+              "severity": "medium",
+              "summary": "Axios: Deep formToJSON Key Recursion Can Cause Denial of Service",
+              "ids": [
+                "CVE-2026-67312",
+                "GHSA-pmv8-rq9r-6j72"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-pmv8-rq9r-6j72",
+                "https://github.com/axios/axios/pull/11000",
+                "https://github.com/axios/axios/pull/11001"
+              ],
+              "below": "1.18.0"
+            },
+            {
+              "severity": "medium",
+              "summary": "Axios: Prototype-Pollution Gadget in the Default Instance Allows Inherited Object.prototype.method to Override HTTP Method",
+              "ids": [
+                "CVE-2026-101902",
+                "GHSA-9fr6-4gfg-395g"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-9fr6-4gfg-395g",
+                "https://github.com/axios/axios/pull/11141",
+                "https://github.com/axios/axios/commit/d19040bda7a8be2f82c3c6e1a5bc03917daee39a"
+              ],
+              "below": "1.20.0"
+            },
+            {
+              "severity": "medium",
+              "summary": "Axios: Header Injection via Inherited headers After Minimal Interceptor",
+              "ids": [
+                "CVE-2026-101904",
+                "GHSA-j8rh-479h-cp32"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-j8rh-479h-cp32",
+                "https://github.com/axios/axios/pull/11141",
+                "https://github.com/axios/axios/commit/d19040bda7a8be2f82c3c6e1a5bc03917daee39a"
+              ],
+              "below": "1.20.0"
+            },
+            {
+              "severity": "low",
+              "summary": "The encode() function in Axios's AxiosURLSearchParams helper contains a character map entry that reverses the safe percent-encoding of null bytes: '%00' is mapped back to a raw null byte '\\x00' after encodeURIComponent has correctly encoded it. Applications using AxiosURLSearchParams directly without an external encoder will produce URLs containing raw null bytes, which can cause truncation or WAF bypass in downstream C-based parsers.",
+              "ids": [
+                "CVE-2026-42040",
+                "GHSA-xhjh-pmcv-23jw"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-xhjh-pmcv-23jw"
+              ],
+              "below": "1.15.1"
+            }
+          ]
+        },
+        {
+          "name": "axios",
+          "version": "1.6.8",
+          "path": "static/js/ltsmSandbox.js",
+          "detectedBy": "file content",
+          "vulnerabilities": [
+            {
+              "severity": "critical",
+              "summary": "Axios does not correctly normalize hostnames when checking NO_PROXY rules, causing requests to loopback addresses with a trailing dot (localhost.) or IPv6 literals ([::1]) to bypass NO_PROXY matching and be routed through the configured proxy. Attackers controlling request URLs can exploit this to bypass SSRF mitigations and reach sensitive loopback or internal services.",
+              "ids": [
+                "CVE-2025-62718",
+                "GHSA-3p68-rc4w-qgx5"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-3p68-rc4w-qgx5",
+                "https://github.com/axios/axios/pull/10661",
+                "https://github.com/axios/axios/commit/fb3befb6daac6cad26b2e54094d0f2d9e47f24df"
+              ],
+              "below": "1.15.0"
+            },
+            {
+              "severity": "critical",
+              "summary": "Axios is vulnerable to being used as a gadget in a prototype pollution attack chain: when Object.prototype is polluted with CRLF-containing header values via another dependency, Axios merges the polluted properties into request headers without sanitization. This allows HTTP request smuggling attacks including bypassing AWS IMDSv2 session token requirements to steal cloud credentials.",
+              "ids": [
+                "CVE-2026-40175",
+                "GHSA-fvcv-3m26-pcqx"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-fvcv-3m26-pcqx",
+                "https://github.com/axios/axios/pull/10660",
+                "https://github.com/axios/axios/commit/363185461b90b1b78845dc8a99a1f103d9b122a1"
+              ],
+              "below": "1.15.0"
+            },
+            {
+              "severity": "high",
+              "summary": "Server-Side Request Forgery in axios",
+              "ids": [
+                "CVE-2024-39338",
+                "GHSA-8hc4-vh64-cxmj"
+              ],
+              "links": [
+                "https://github.com/advisories/GHSA-8hc4-vh64-cxmj",
+                "https://nvd.nist.gov/vuln/detail/CVE-2024-39338",
+                "https://github.com/axios/axios/issues/6463"
+              ],
+              "below": "1.7.4"
+            },
+            {
+              "severity": "high",
+              "summary": "axios Requests Vulnerable To Possible SSRF and Credential Leakage via Absolute URL",
+              "ids": [
+                "CVE-2025-27152",
+                "GHSA-jr5f-v2jv-69x6"
+              ],
+              "links": [
+                "https://github.com/advisories/GHSA-jr5f-v2jv-69x6",
+                "https://github.com/axios/axios/security/advisories/GHSA-jr5f-v2jv-69x6",
+                "https://nvd.nist.gov/vuln/detail/CVE-2025-27152"
+              ],
+              "below": "1.8.2"
+            },
+            {
+              "severity": "high",
+              "summary": "When Axios runs on Node.js and is given a data: scheme URL, it decodes the entire payload into memory and returns a synthetic 200 response, ignoring maxContentLength and maxBodyLength limits. An attacker can supply a very large data: URI to cause unbounded memory allocation and crash the process, constituting a Denial of Service.",
+              "ids": [
+                "CVE-2025-58754",
+                "GHSA-4hjh-wcwx-xvwj"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-4hjh-wcwx-xvwj",
+                "https://github.com/axios/axios/pull/7011",
+                "https://github.com/axios/axios/commit/945435fc51467303768202250debb8d4ae892593"
+              ],
+              "below": "1.12.0"
+            },
+            {
+              "severity": "high",
+              "summary": "The mergeConfig function in axios crashes with a TypeError when processing configuration objects containing __proto__ as an own property, such as those created via JSON.parse. An attacker who can pass a JSON payload with __proto__ as a config key can trigger a complete Denial of Service.",
+              "ids": [
+                "CVE-2026-25639",
+                "GHSA-43fc-jf86-j433"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-43fc-jf86-j433",
+                "https://github.com/axios/axios/pull/7369",
+                "https://github.com/axios/axios/pull/7388"
+              ],
+              "below": "1.13.5"
+            },
+            {
+              "severity": "high",
+              "summary": "Axios is vulnerable to a prototype pollution gadget that allows header injection in the Node.js HTTP adapter. When Object.prototype is polluted with duck-typed FormData properties including getHeaders, Axios treats any plain object payload as a FormData instance and calls the attacker-controlled getHeaders() function, merging arbitrary headers into the outgoing request.",
+              "ids": [
+                "CVE-2026-42035",
+                "GHSA-6chq-wfr3-2hj9"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-6chq-wfr3-2hj9"
+              ],
+              "below": "1.15.1"
+            },
+            {
+              "severity": "high",
+              "summary": "Axios has multiple prototype pollution gadgets where config properties are read without hasOwnProperty guards. When Object.prototype is polluted by a co-dependency, an attacker can silently intercept and modify every JSON response (parseReviver gadget) or fully hijack the underlying HTTP transport to intercept credentials and headers (transport gadget).",
+              "ids": [
+                "CVE-2026-42033",
+                "GHSA-pf86-5x62-jrwf"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-pf86-5x62-jrwf"
+              ],
+              "below": "1.15.1"
+            },
+            {
+              "severity": "high",
+              "summary": "The Axios 1.15.0 patch for NO_PROXY hostname normalization is incomplete: the isLoopback() function only recognizes three specific addresses (localhost, 127.0.0.1, ::1) but not the full RFC 1122 loopback subnet 127.0.0.0/8. Requests to any 127.x.x.x address other than 127.0.0.1 bypass NO_PROXY matching and are routed through the configured proxy, enabling SSRF.",
+              "ids": [
+                "CVE-2026-42043",
+                "GHSA-pmwg-cvhr-8vh7"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-pmwg-cvhr-8vh7"
+              ],
+              "below": "1.15.1"
+            },
+            {
+              "severity": "high",
+              "summary": "Axios contains prototype pollution gadgets in request config processing; a polluted Object.prototype.transformResponse can be executed with access to request credentials and response data, enabling credential theft and response hijacking across all requests.",
+              "ids": [
+                "CVE-2026-44495",
+                "GHSA-3g43-6gmg-66jw"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-3g43-6gmg-66jw"
+              ],
+              "below": "1.15.2"
+            },
+            {
+              "severity": "high",
+              "summary": "Axios has five config properties (auth, baseURL, socketPath, beforeRedirect, insecureHTTPParser) that are read from the merged config object without hasOwnProperty guards, making them exploitable as prototype pollution gadgets. When Object.prototype is polluted, these properties enable credential injection, request hijacking to attacker-controlled servers, SSRF via Unix sockets, and arbitrary code execution via redirect callbacks.",
+              "ids": [
+                "CVE-2026-42264",
+                "GHSA-q8qp-cvcw-x6jj"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-q8qp-cvcw-x6jj"
+              ],
+              "below": "1.15.2"
+            },
+            {
+              "severity": "high",
+              "summary": "Axios is vulnerable to a prototype pollution gadget attack where a polluted Object.prototype.proxy causes all HTTP requests to be routed through an attacker-controlled proxy, enabling full man-in-the-middle attacks including credential interception.",
+              "ids": [
+                "CVE-2026-44494",
+                "GHSA-35jp-ww65-95wh"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-35jp-ww65-95wh"
+              ],
+              "below": "1.16.0"
+            },
+            {
+              "severity": "high",
+              "summary": "Axios: Regular Expression Denial of Service (ReDoS) via Cookie Name Injection",
+              "ids": [
+                "CVE-2026-44496",
+                "GHSA-hfxv-24rg-xrqf"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-hfxv-24rg-xrqf",
+                "https://github.com/axios/axios/releases/tag/v0.32.0",
+                "https://github.com/axios/axios/releases/tag/v1.16.0"
+              ],
+              "below": "1.16.0"
+            },
+            {
+              "severity": "high",
+              "summary": "Axios: Proxy-Authorization header leaks to redirect target when proxy is re-evaluated to direct connection",
+              "ids": [
+                "CVE-2026-44486",
+                "GHSA-j5f8-grm9-p9fc"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-j5f8-grm9-p9fc",
+                "https://github.com/axios/axios/pull/10794",
+                "https://github.com/axios/axios/commit/afca61a070728e717203c2bc21e7b589b59b858b"
+              ],
+              "below": "1.16.0"
+            },
+            {
+              "severity": "high",
+              "summary": "Axios: Proxy-Authorization Credential Leak to Origin Server Across HTTP-to-HTTPS Redirect in Axios Node.js HTTP Adapter",
+              "ids": [
+                "CVE-2026-44487",
+                "GHSA-p92q-9vqr-4j8v"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-p92q-9vqr-4j8v",
+                "https://github.com/axios/axios/releases/tag/v0.32.0",
+                "https://github.com/axios/axios/releases/tag/v1.16.0"
+              ],
+              "below": "1.16.0"
+            },
+            {
+              "severity": "medium",
+              "summary": "Axios is vulnerable to CRLF injection via the Content-Type header in multipart form-data requests. When constructing per-part headers for binary or Blob-like values, value.type is interpolated without sanitizing CRLF sequences, allowing an attacker who controls the MIME type of an uploaded file to inject arbitrary headers into the multipart body.",
+              "ids": [
+                "CVE-2026-42037",
+                "GHSA-445q-vr5w-6q77"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-445q-vr5w-6q77"
+              ],
+              "below": "1.15.1"
+            },
+            {
+              "severity": "medium",
+              "summary": "Axios does not enforce maxBodyLength for stream request bodies when maxRedirects is set to 0, because the native HTTP transport path used in that configuration does not perform byte counting. Oversized streamed uploads are sent in full despite the configured body size limit, enabling uncontrolled upstream data transfer and potential resource exhaustion.",
+              "ids": [
+                "CVE-2026-42034",
+                "GHSA-5c9x-8gcm-mpgx"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-5c9x-8gcm-mpgx"
+              ],
+              "below": "1.15.1"
+            },
+            {
+              "severity": "medium",
+              "summary": "The toFormData helper in Axios recursively walks nested objects without a depth limit or try/catch protection. An attacker who can provide a deeply nested object as request data or params can trigger a stack overflow, crashing the Node.js request handler or process.",
+              "ids": [
+                "CVE-2026-42039",
+                "GHSA-62hf-57xw-28j9"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-62hf-57xw-28j9"
+              ],
+              "below": "1.15.1"
+            },
+            {
+              "severity": "medium",
+              "summary": "The fix for the NO_PROXY hostname normalization bypass (GHSA-3p68-rc4w-qgx5) is incomplete: shouldBypassProxy() does not resolve loopback address equivalents. When NO_PROXY=localhost is set, requests to 127.0.0.1 and [::1] are still routed through the configured proxy, enabling SSRF bypasses against internal services.",
+              "ids": [
+                "CVE-2026-42038",
+                "GHSA-m7pr-hjqh-92cm"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-m7pr-hjqh-92cm"
+              ],
+              "below": "1.15.1"
+            },
+            {
+              "severity": "medium",
+              "summary": "Axios does not enforce maxContentLength when responseType is set to 'stream'. The response stream is returned directly without byte-counting, allowing unbounded downstream consumption of arbitrarily large server responses despite the configured limit.",
+              "ids": [
+                "CVE-2026-42036",
+                "GHSA-vf2m-468p-8v99"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-vf2m-468p-8v99"
+              ],
+              "below": "1.15.1"
+            },
+            {
+              "severity": "medium",
+              "summary": "Axios is vulnerable to a prototype pollution gadget via the validateStatus config property, which uniquely uses the JavaScript in operator (which traverses the prototype chain) during config merging. When Object.prototype.validateStatus is polluted with () => true, all HTTP error responses (401, 403, 500, etc.) are silently treated as successes, bypassing authentication and error handling.",
+              "ids": [
+                "CVE-2026-42041",
+                "GHSA-w9j2-pvgh-6h63"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-w9j2-pvgh-6h63"
+              ],
+              "below": "1.15.1"
+            },
+            {
+              "severity": "medium",
+              "summary": "Axios's XSRF token protection uses truthy/falsy semantics rather than strict boolean comparison for the withXSRFToken config property. When Object.prototype is polluted with any truthy non-boolean value for withXSRFToken, the same-origin check is bypassed and the XSRF token is sent to all cross-origin destinations, enabling CSRF attacks after token theft.",
+              "ids": [
+                "CVE-2026-42042",
+                "GHSA-xx6v-rp6x-q39c"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-xx6v-rp6x-q39c"
+              ],
+              "below": "1.15.1"
+            },
+            {
+              "severity": "medium",
+              "summary": "Axios is vulnerable to a prototype pollution gadget via the parseReviver configuration property. When Object.prototype.parseReviver is polluted, Axios uses the attacker-controlled function as a JSON.parse reviver on every response, enabling silent selective modification of JSON values (e.g. privilege escalation) and exfiltration of all response data including API keys.",
+              "ids": [
+                "CVE-2026-42044",
+                "GHSA-3w6x-2g7m-8v23"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-3w6x-2g7m-8v23"
+              ],
+              "below": "1.15.2"
+            },
+            {
+              "severity": "medium",
+              "summary": "Axios 1.15.2 exposes two prototype pollution gadgets: HTTP header injection via utils.merge() building plain objects that walk the prototype chain, and a crash DoS where a polluted Object.prototype.get or .set causes TypeError on every axios request.",
+              "ids": [
+                "CVE-2026-44490",
+                "GHSA-898c-q2cr-xwhg"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-898c-q2cr-xwhg"
+              ],
+              "below": "1.16.0"
+            },
+            {
+              "severity": "medium",
+              "summary": "Axios: Excessive recursion in formDataToJSON can cause denial of service",
+              "ids": [
+                "CVE-2026-67313",
+                "GHSA-42h9-826w-cgv3"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-42h9-826w-cgv3",
+                "https://github.com/axios/axios/pull/11000",
+                "https://github.com/axios/axios/pull/11001"
+              ],
+              "below": "1.18.0"
+            },
+            {
+              "severity": "medium",
+              "summary": "Axios: Nested axios option objects can consume polluted prototype values",
+              "ids": [
+                "CVE-2026-67319",
+                "GHSA-7q8q-rj6j-mhjq"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-7q8q-rj6j-mhjq",
+                "https://github.com/axios/axios/pull/11000",
+                "https://github.com/axios/axios/pull/11001"
+              ],
+              "below": "1.18.0"
+            },
+            {
+              "severity": "medium",
+              "summary": "Axios: Prototype pollution gadgets can alter axios request construction",
+              "ids": [
+                "CVE-2026-67316",
+                "GHSA-mmx7-hfxf-jppx"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-mmx7-hfxf-jppx",
+                "https://github.com/axios/axios/pull/11000",
+                "https://github.com/axios/axios/pull/11001"
+              ],
+              "below": "1.18.0"
+            },
+            {
+              "severity": "medium",
+              "summary": "Axios: Deep formToJSON Key Recursion Can Cause Denial of Service",
+              "ids": [
+                "CVE-2026-67312",
+                "GHSA-pmv8-rq9r-6j72"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-pmv8-rq9r-6j72",
+                "https://github.com/axios/axios/pull/11000",
+                "https://github.com/axios/axios/pull/11001"
+              ],
+              "below": "1.18.0"
+            },
+            {
+              "severity": "medium",
+              "summary": "Axios: Prototype-Pollution Gadget in the Default Instance Allows Inherited Object.prototype.method to Override HTTP Method",
+              "ids": [
+                "CVE-2026-101902",
+                "GHSA-9fr6-4gfg-395g"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-9fr6-4gfg-395g",
+                "https://github.com/axios/axios/pull/11141",
+                "https://github.com/axios/axios/commit/d19040bda7a8be2f82c3c6e1a5bc03917daee39a"
+              ],
+              "below": "1.20.0"
+            },
+            {
+              "severity": "medium",
+              "summary": "Axios: Header Injection via Inherited headers After Minimal Interceptor",
+              "ids": [
+                "CVE-2026-101904",
+                "GHSA-j8rh-479h-cp32"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-j8rh-479h-cp32",
+                "https://github.com/axios/axios/pull/11141",
+                "https://github.com/axios/axios/commit/d19040bda7a8be2f82c3c6e1a5bc03917daee39a"
+              ],
+              "below": "1.20.0"
+            },
+            {
+              "severity": "low",
+              "summary": "The encode() function in Axios's AxiosURLSearchParams helper contains a character map entry that reverses the safe percent-encoding of null bytes: '%00' is mapped back to a raw null byte '\\x00' after encodeURIComponent has correctly encoded it. Applications using AxiosURLSearchParams directly without an external encoder will produce URLs containing raw null bytes, which can cause truncation or WAF bypass in downstream C-based parsers.",
+              "ids": [
+                "CVE-2026-42040",
+                "GHSA-xhjh-pmcv-23jw"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-xhjh-pmcv-23jw"
+              ],
+              "below": "1.15.1"
+            }
+          ]
+        },
+        {
+          "name": "axios",
+          "version": "1.6.8",
+          "path": "static/js/main.js",
+          "detectedBy": "file content",
+          "vulnerabilities": [
+            {
+              "severity": "critical",
+              "summary": "Axios does not correctly normalize hostnames when checking NO_PROXY rules, causing requests to loopback addresses with a trailing dot (localhost.) or IPv6 literals ([::1]) to bypass NO_PROXY matching and be routed through the configured proxy. Attackers controlling request URLs can exploit this to bypass SSRF mitigations and reach sensitive loopback or internal services.",
+              "ids": [
+                "CVE-2025-62718",
+                "GHSA-3p68-rc4w-qgx5"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-3p68-rc4w-qgx5",
+                "https://github.com/axios/axios/pull/10661",
+                "https://github.com/axios/axios/commit/fb3befb6daac6cad26b2e54094d0f2d9e47f24df"
+              ],
+              "below": "1.15.0"
+            },
+            {
+              "severity": "critical",
+              "summary": "Axios is vulnerable to being used as a gadget in a prototype pollution attack chain: when Object.prototype is polluted with CRLF-containing header values via another dependency, Axios merges the polluted properties into request headers without sanitization. This allows HTTP request smuggling attacks including bypassing AWS IMDSv2 session token requirements to steal cloud credentials.",
+              "ids": [
+                "CVE-2026-40175",
+                "GHSA-fvcv-3m26-pcqx"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-fvcv-3m26-pcqx",
+                "https://github.com/axios/axios/pull/10660",
+                "https://github.com/axios/axios/commit/363185461b90b1b78845dc8a99a1f103d9b122a1"
+              ],
+              "below": "1.15.0"
+            },
+            {
+              "severity": "high",
+              "summary": "Server-Side Request Forgery in axios",
+              "ids": [
+                "CVE-2024-39338",
+                "GHSA-8hc4-vh64-cxmj"
+              ],
+              "links": [
+                "https://github.com/advisories/GHSA-8hc4-vh64-cxmj",
+                "https://nvd.nist.gov/vuln/detail/CVE-2024-39338",
+                "https://github.com/axios/axios/issues/6463"
+              ],
+              "below": "1.7.4"
+            },
+            {
+              "severity": "high",
+              "summary": "axios Requests Vulnerable To Possible SSRF and Credential Leakage via Absolute URL",
+              "ids": [
+                "CVE-2025-27152",
+                "GHSA-jr5f-v2jv-69x6"
+              ],
+              "links": [
+                "https://github.com/advisories/GHSA-jr5f-v2jv-69x6",
+                "https://github.com/axios/axios/security/advisories/GHSA-jr5f-v2jv-69x6",
+                "https://nvd.nist.gov/vuln/detail/CVE-2025-27152"
+              ],
+              "below": "1.8.2"
+            },
+            {
+              "severity": "high",
+              "summary": "When Axios runs on Node.js and is given a data: scheme URL, it decodes the entire payload into memory and returns a synthetic 200 response, ignoring maxContentLength and maxBodyLength limits. An attacker can supply a very large data: URI to cause unbounded memory allocation and crash the process, constituting a Denial of Service.",
+              "ids": [
+                "CVE-2025-58754",
+                "GHSA-4hjh-wcwx-xvwj"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-4hjh-wcwx-xvwj",
+                "https://github.com/axios/axios/pull/7011",
+                "https://github.com/axios/axios/commit/945435fc51467303768202250debb8d4ae892593"
+              ],
+              "below": "1.12.0"
+            },
+            {
+              "severity": "high",
+              "summary": "The mergeConfig function in axios crashes with a TypeError when processing configuration objects containing __proto__ as an own property, such as those created via JSON.parse. An attacker who can pass a JSON payload with __proto__ as a config key can trigger a complete Denial of Service.",
+              "ids": [
+                "CVE-2026-25639",
+                "GHSA-43fc-jf86-j433"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-43fc-jf86-j433",
+                "https://github.com/axios/axios/pull/7369",
+                "https://github.com/axios/axios/pull/7388"
+              ],
+              "below": "1.13.5"
+            },
+            {
+              "severity": "high",
+              "summary": "Axios is vulnerable to a prototype pollution gadget that allows header injection in the Node.js HTTP adapter. When Object.prototype is polluted with duck-typed FormData properties including getHeaders, Axios treats any plain object payload as a FormData instance and calls the attacker-controlled getHeaders() function, merging arbitrary headers into the outgoing request.",
+              "ids": [
+                "CVE-2026-42035",
+                "GHSA-6chq-wfr3-2hj9"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-6chq-wfr3-2hj9"
+              ],
+              "below": "1.15.1"
+            },
+            {
+              "severity": "high",
+              "summary": "Axios has multiple prototype pollution gadgets where config properties are read without hasOwnProperty guards. When Object.prototype is polluted by a co-dependency, an attacker can silently intercept and modify every JSON response (parseReviver gadget) or fully hijack the underlying HTTP transport to intercept credentials and headers (transport gadget).",
+              "ids": [
+                "CVE-2026-42033",
+                "GHSA-pf86-5x62-jrwf"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-pf86-5x62-jrwf"
+              ],
+              "below": "1.15.1"
+            },
+            {
+              "severity": "high",
+              "summary": "The Axios 1.15.0 patch for NO_PROXY hostname normalization is incomplete: the isLoopback() function only recognizes three specific addresses (localhost, 127.0.0.1, ::1) but not the full RFC 1122 loopback subnet 127.0.0.0/8. Requests to any 127.x.x.x address other than 127.0.0.1 bypass NO_PROXY matching and are routed through the configured proxy, enabling SSRF.",
+              "ids": [
+                "CVE-2026-42043",
+                "GHSA-pmwg-cvhr-8vh7"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-pmwg-cvhr-8vh7"
+              ],
+              "below": "1.15.1"
+            },
+            {
+              "severity": "high",
+              "summary": "Axios contains prototype pollution gadgets in request config processing; a polluted Object.prototype.transformResponse can be executed with access to request credentials and response data, enabling credential theft and response hijacking across all requests.",
+              "ids": [
+                "CVE-2026-44495",
+                "GHSA-3g43-6gmg-66jw"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-3g43-6gmg-66jw"
+              ],
+              "below": "1.15.2"
+            },
+            {
+              "severity": "high",
+              "summary": "Axios has five config properties (auth, baseURL, socketPath, beforeRedirect, insecureHTTPParser) that are read from the merged config object without hasOwnProperty guards, making them exploitable as prototype pollution gadgets. When Object.prototype is polluted, these properties enable credential injection, request hijacking to attacker-controlled servers, SSRF via Unix sockets, and arbitrary code execution via redirect callbacks.",
+              "ids": [
+                "CVE-2026-42264",
+                "GHSA-q8qp-cvcw-x6jj"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-q8qp-cvcw-x6jj"
+              ],
+              "below": "1.15.2"
+            },
+            {
+              "severity": "high",
+              "summary": "Axios is vulnerable to a prototype pollution gadget attack where a polluted Object.prototype.proxy causes all HTTP requests to be routed through an attacker-controlled proxy, enabling full man-in-the-middle attacks including credential interception.",
+              "ids": [
+                "CVE-2026-44494",
+                "GHSA-35jp-ww65-95wh"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-35jp-ww65-95wh"
+              ],
+              "below": "1.16.0"
+            },
+            {
+              "severity": "high",
+              "summary": "Axios: Regular Expression Denial of Service (ReDoS) via Cookie Name Injection",
+              "ids": [
+                "CVE-2026-44496",
+                "GHSA-hfxv-24rg-xrqf"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-hfxv-24rg-xrqf",
+                "https://github.com/axios/axios/releases/tag/v0.32.0",
+                "https://github.com/axios/axios/releases/tag/v1.16.0"
+              ],
+              "below": "1.16.0"
+            },
+            {
+              "severity": "high",
+              "summary": "Axios: Proxy-Authorization header leaks to redirect target when proxy is re-evaluated to direct connection",
+              "ids": [
+                "CVE-2026-44486",
+                "GHSA-j5f8-grm9-p9fc"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-j5f8-grm9-p9fc",
+                "https://github.com/axios/axios/pull/10794",
+                "https://github.com/axios/axios/commit/afca61a070728e717203c2bc21e7b589b59b858b"
+              ],
+              "below": "1.16.0"
+            },
+            {
+              "severity": "high",
+              "summary": "Axios: Proxy-Authorization Credential Leak to Origin Server Across HTTP-to-HTTPS Redirect in Axios Node.js HTTP Adapter",
+              "ids": [
+                "CVE-2026-44487",
+                "GHSA-p92q-9vqr-4j8v"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-p92q-9vqr-4j8v",
+                "https://github.com/axios/axios/releases/tag/v0.32.0",
+                "https://github.com/axios/axios/releases/tag/v1.16.0"
+              ],
+              "below": "1.16.0"
+            },
+            {
+              "severity": "medium",
+              "summary": "Axios is vulnerable to CRLF injection via the Content-Type header in multipart form-data requests. When constructing per-part headers for binary or Blob-like values, value.type is interpolated without sanitizing CRLF sequences, allowing an attacker who controls the MIME type of an uploaded file to inject arbitrary headers into the multipart body.",
+              "ids": [
+                "CVE-2026-42037",
+                "GHSA-445q-vr5w-6q77"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-445q-vr5w-6q77"
+              ],
+              "below": "1.15.1"
+            },
+            {
+              "severity": "medium",
+              "summary": "Axios does not enforce maxBodyLength for stream request bodies when maxRedirects is set to 0, because the native HTTP transport path used in that configuration does not perform byte counting. Oversized streamed uploads are sent in full despite the configured body size limit, enabling uncontrolled upstream data transfer and potential resource exhaustion.",
+              "ids": [
+                "CVE-2026-42034",
+                "GHSA-5c9x-8gcm-mpgx"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-5c9x-8gcm-mpgx"
+              ],
+              "below": "1.15.1"
+            },
+            {
+              "severity": "medium",
+              "summary": "The toFormData helper in Axios recursively walks nested objects without a depth limit or try/catch protection. An attacker who can provide a deeply nested object as request data or params can trigger a stack overflow, crashing the Node.js request handler or process.",
+              "ids": [
+                "CVE-2026-42039",
+                "GHSA-62hf-57xw-28j9"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-62hf-57xw-28j9"
+              ],
+              "below": "1.15.1"
+            },
+            {
+              "severity": "medium",
+              "summary": "The fix for the NO_PROXY hostname normalization bypass (GHSA-3p68-rc4w-qgx5) is incomplete: shouldBypassProxy() does not resolve loopback address equivalents. When NO_PROXY=localhost is set, requests to 127.0.0.1 and [::1] are still routed through the configured proxy, enabling SSRF bypasses against internal services.",
+              "ids": [
+                "CVE-2026-42038",
+                "GHSA-m7pr-hjqh-92cm"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-m7pr-hjqh-92cm"
+              ],
+              "below": "1.15.1"
+            },
+            {
+              "severity": "medium",
+              "summary": "Axios does not enforce maxContentLength when responseType is set to 'stream'. The response stream is returned directly without byte-counting, allowing unbounded downstream consumption of arbitrarily large server responses despite the configured limit.",
+              "ids": [
+                "CVE-2026-42036",
+                "GHSA-vf2m-468p-8v99"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-vf2m-468p-8v99"
+              ],
+              "below": "1.15.1"
+            },
+            {
+              "severity": "medium",
+              "summary": "Axios is vulnerable to a prototype pollution gadget via the validateStatus config property, which uniquely uses the JavaScript in operator (which traverses the prototype chain) during config merging. When Object.prototype.validateStatus is polluted with () => true, all HTTP error responses (401, 403, 500, etc.) are silently treated as successes, bypassing authentication and error handling.",
+              "ids": [
+                "CVE-2026-42041",
+                "GHSA-w9j2-pvgh-6h63"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-w9j2-pvgh-6h63"
+              ],
+              "below": "1.15.1"
+            },
+            {
+              "severity": "medium",
+              "summary": "Axios's XSRF token protection uses truthy/falsy semantics rather than strict boolean comparison for the withXSRFToken config property. When Object.prototype is polluted with any truthy non-boolean value for withXSRFToken, the same-origin check is bypassed and the XSRF token is sent to all cross-origin destinations, enabling CSRF attacks after token theft.",
+              "ids": [
+                "CVE-2026-42042",
+                "GHSA-xx6v-rp6x-q39c"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-xx6v-rp6x-q39c"
+              ],
+              "below": "1.15.1"
+            },
+            {
+              "severity": "medium",
+              "summary": "Axios is vulnerable to a prototype pollution gadget via the parseReviver configuration property. When Object.prototype.parseReviver is polluted, Axios uses the attacker-controlled function as a JSON.parse reviver on every response, enabling silent selective modification of JSON values (e.g. privilege escalation) and exfiltration of all response data including API keys.",
+              "ids": [
+                "CVE-2026-42044",
+                "GHSA-3w6x-2g7m-8v23"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-3w6x-2g7m-8v23"
+              ],
+              "below": "1.15.2"
+            },
+            {
+              "severity": "medium",
+              "summary": "Axios 1.15.2 exposes two prototype pollution gadgets: HTTP header injection via utils.merge() building plain objects that walk the prototype chain, and a crash DoS where a polluted Object.prototype.get or .set causes TypeError on every axios request.",
+              "ids": [
+                "CVE-2026-44490",
+                "GHSA-898c-q2cr-xwhg"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-898c-q2cr-xwhg"
+              ],
+              "below": "1.16.0"
+            },
+            {
+              "severity": "medium",
+              "summary": "Axios: Excessive recursion in formDataToJSON can cause denial of service",
+              "ids": [
+                "CVE-2026-67313",
+                "GHSA-42h9-826w-cgv3"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-42h9-826w-cgv3",
+                "https://github.com/axios/axios/pull/11000",
+                "https://github.com/axios/axios/pull/11001"
+              ],
+              "below": "1.18.0"
+            },
+            {
+              "severity": "medium",
+              "summary": "Axios: Nested axios option objects can consume polluted prototype values",
+              "ids": [
+                "CVE-2026-67319",
+                "GHSA-7q8q-rj6j-mhjq"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-7q8q-rj6j-mhjq",
+                "https://github.com/axios/axios/pull/11000",
+                "https://github.com/axios/axios/pull/11001"
+              ],
+              "below": "1.18.0"
+            },
+            {
+              "severity": "medium",
+              "summary": "Axios: Prototype pollution gadgets can alter axios request construction",
+              "ids": [
+                "CVE-2026-67316",
+                "GHSA-mmx7-hfxf-jppx"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-mmx7-hfxf-jppx",
+                "https://github.com/axios/axios/pull/11000",
+                "https://github.com/axios/axios/pull/11001"
+              ],
+              "below": "1.18.0"
+            },
+            {
+              "severity": "medium",
+              "summary": "Axios: Deep formToJSON Key Recursion Can Cause Denial of Service",
+              "ids": [
+                "CVE-2026-67312",
+                "GHSA-pmv8-rq9r-6j72"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-pmv8-rq9r-6j72",
+                "https://github.com/axios/axios/pull/11000",
+                "https://github.com/axios/axios/pull/11001"
+              ],
+              "below": "1.18.0"
+            },
+            {
+              "severity": "medium",
+              "summary": "Axios: Prototype-Pollution Gadget in the Default Instance Allows Inherited Object.prototype.method to Override HTTP Method",
+              "ids": [
+                "CVE-2026-101902",
+                "GHSA-9fr6-4gfg-395g"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-9fr6-4gfg-395g",
+                "https://github.com/axios/axios/pull/11141",
+                "https://github.com/axios/axios/commit/d19040bda7a8be2f82c3c6e1a5bc03917daee39a"
+              ],
+              "below": "1.20.0"
+            },
+            {
+              "severity": "medium",
+              "summary": "Axios: Header Injection via Inherited headers After Minimal Interceptor",
+              "ids": [
+                "CVE-2026-101904",
+                "GHSA-j8rh-479h-cp32"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-j8rh-479h-cp32",
+                "https://github.com/axios/axios/pull/11141",
+                "https://github.com/axios/axios/commit/d19040bda7a8be2f82c3c6e1a5bc03917daee39a"
+              ],
+              "below": "1.20.0"
+            },
+            {
+              "severity": "low",
+              "summary": "The encode() function in Axios's AxiosURLSearchParams helper contains a character map entry that reverses the safe percent-encoding of null bytes: '%00' is mapped back to a raw null byte '\\x00' after encodeURIComponent has correctly encoded it. Applications using AxiosURLSearchParams directly without an external encoder will produce URLs containing raw null bytes, which can cause truncation or WAF bypass in downstream C-based parsers.",
+              "ids": [
+                "CVE-2026-42040",
+                "GHSA-xhjh-pmcv-23jw"
+              ],
+              "links": [
+                "https://github.com/axios/axios/security/advisories/GHSA-xhjh-pmcv-23jw"
+              ],
+              "below": "1.15.1"
+            }
+          ]
+        },
+        {
+          "name": "react-dom",
+          "version": "18.2.0",
+          "path": "static/js/cropperSandbox.js",
+          "detectedBy": "file content",
+          "vulnerabilities": []
+        },
+        {
+          "name": "react-dom",
+          "version": "18.2.0",
+          "path": "static/js/ltsmSandbox.js",
+          "detectedBy": "file content",
+          "vulnerabilities": []
+        },
+        {
+          "name": "react-dom",
+          "version": "18.2.0",
+          "path": "static/js/main.js",
+          "detectedBy": "file content",
+          "vulnerabilities": []
+        }
+      ],
+      "files": [
+        {
+          "path": "_locales/en/messages.json",
+          "size": 117,
+          "sha256": "53026ce0bd727345219c93a9759c2d2108a9b82c450f7c84a3943198c83f9441"
+        },
+        {
+          "path": "_locales/ja/messages.json",
+          "size": 148,
+          "sha256": "7165b1c90d98335b036d85b37ae516317549cb0d16d50c05b10241407da61db4"
+        },
+        {
+          "path": "_locales/ko/messages.json",
+          "size": 132,
+          "sha256": "e136fbcd630c01520bef863b68614c770d34fd533e15335b7706e639c129b07a"
+        },
+        {
+          "path": "_locales/th/messages.json",
+          "size": 162,
+          "sha256": "997c6363c84fe8f98b1463a5e29fb829eb2fc90c17dc57ed890455be26079bfb"
+        },
+        {
+          "path": "_locales/zh_CN/messages.json",
+          "size": 109,
+          "sha256": "2fb57d9a5ec07d02b4f0d0506a3d2757d68d8f6d781b70514f0105f073afbdcd"
+        },
+        {
+          "path": "_locales/zh_TW/messages.json",
+          "size": 112,
+          "sha256": "79a95172d84f462d8bc2b1ba0933a85894bcb6c84f20b6c2ce538fe6e3f28224"
+        },
+        {
+          "path": "_metadata/verified_contents.json",
+          "size": 18849,
+          "sha256": "dac7f957e66e26ea6f18b1f471d8bbcd849e0338ddb12f248f987aa2b02f6755"
+        },
+        {
+          "path": "asset-manifest.json",
+          "size": 11074,
+          "sha256": "03b716d317f3cb76a3226b4818ecfa8c209a425e7e6c2643ca50bebd5ffd2c87"
+        },
+        {
+          "path": "background.js",
+          "size": 1912,
+          "sha256": "de61b4302b6412673becef8c1be3263c5be8be68f927bde211042aeee0b4a854"
+        },
+        {
+          "path": "cache.js",
+          "size": 551,
+          "sha256": "d8fbfb9b4b6742558a7ba9bb25ef044cd44dcfbdb08bfa587f575399f2004658"
+        },
+        {
+          "path": "cropperSandbox.html",
+          "size": 533,
+          "sha256": "5355481ff2d998dad9a9ea00b4494e535c834c05ae0a5ddcbcd1abedc8e0d3a4"
+        },
+        {
+          "path": "index.html",
+          "size": 578,
+          "sha256": "6ce3201ae48dbd3204dc08c51e5efd6bc395d3e3493b077d8b017a3bf060789f"
+        },
+        {
+          "path": "line_logo_128x128_off.png",
+          "size": 4689,
+          "sha256": "a67d609c0d181b5f7609d3000b336b713c9411eb8680cf3906d74970426238b0"
+        },
+        {
+          "path": "line_logo_128x128_on.png",
+          "size": 4382,
+          "sha256": "528e2827e015e2af17fdbe2bf9a4e487327cce51f826227eb5b4508b9e57d631"
+        },
+        {
+          "path": "line_logo_32x32_off.png",
+          "size": 1773,
+          "sha256": "9f8c912150790c6443d7f3008e415be266a8ec5255df2579b3fe7f3d43c69b4e"
+        },
+        {
+          "path": "line_logo_32x32_on.png",
+          "size": 1839,
+          "sha256": "c92ecab21f812c3dcf47a7d05f14b638bce6198010902eb5f2e07bac7c0e0da3"
+        },
+        {
+          "path": "line_logo_48x48_off.png",
+          "size": 2324,
+          "sha256": "e97e9b49ef1a53b5a17afd93721b66b48e71af62f2f4cbf639022ccb4b8aa639"
+        },
+        {
+          "path": "line_logo_48x48_on.png",
+          "size": 2314,
+          "sha256": "463a30efe351097ce6815a8f9a077248d9e1890549412720088a92b39d73798a"
+        },
+        {
+          "path": "line_logo_64x64_off.png",
+          "size": 2831,
+          "sha256": "24e1377473b7ac3cd70ac211880e944fb651f47e408529be63fa3f960f2f2941"
+        },
+        {
+          "path": "line_logo_64x64_on.png",
+          "size": 2720,
+          "sha256": "e16b39927c35d4d8a70313a79d2f8bc3f953cd5d8ed34f53dacf96cd7481fa5e"
+        },
+        {
+          "path": "line_logo_80x80_off.png",
+          "size": 1222,
+          "sha256": "514287dfee85bb763651103c3905a77a98bccaea004d430481a46ffeb4f4e666"
+        },
+        {
+          "path": "line_logo_80x80_on.png",
+          "size": 2632,
+          "sha256": "0ff748f27806c8452e1b88b76326c5d4a24d008ff7530c9e05abc1e4c8c4d465"
+        },
+        {
+          "path": "line_logo_96x96_off.png",
+          "size": 3722,
+          "sha256": "6514401d08a156d1e1653fb8cf996d6fd123fd8e2490375eaed8d861d710d733"
+        },
+        {
+          "path": "line_logo_96x96_on.png",
+          "size": 3562,
+          "sha256": "4789013522ac76da9470712a52fab01a2f5931466ab1ba95b9a7a0db82acf909"
+        },
+        {
+          "path": "ltsmSandbox.html",
+          "size": 445,
+          "sha256": "37f1937a3159f2f36bb741b842e4ed089dfb3d337bd67e4a69235968bd26605e"
+        },
+        {
+          "path": "manifest_whale.json",
+          "size": 191,
+          "sha256": "7b9219899832e4d4a65564a7e10a48aaf9f910ba49ace744439a1f22af4de5e1"
+        },
+        {
+          "path": "manifest.json",
+          "size": 1017,
+          "sha256": "ffaebd09f15e1feaeec6b5be255a7da583586bed66af50a2a17d366cff8e2d82"
+        },
+        {
+          "path": "popup.html",
+          "size": 351,
+          "sha256": "c4a85ad91c0eb70daa3b0307de3a7f587e2b94b73bcf2c1b03f3b5bc2b8da189"
+        },
+        {
+          "path": "static/css/cropperSandbox.7d5408fc.css",
+          "size": 4222,
+          "sha256": "366f6edd7af86be2b724aaa4307534e1d43e240efcaf25889251116c8559f161"
+        },
+        {
+          "path": "static/css/main.0e756bd5.css",
+          "size": 274744,
+          "sha256": "c27a6a39efcdb002367eaa0f7f0dbcf42f6c20aa05a56f85e668ab7c02253cf3"
+        },
+        {
+          "path": "static/js/269.c21f1f9c.chunk.js",
+          "size": 844643,
+          "sha256": "a73a09a31521e24e3c832250b4c34c664a843d7d276d936b2bee05cd9234f5bf"
+        },
+        {
+          "path": "static/js/329.a956e407.chunk.js",
+          "size": 934523,
+          "sha256": "e7ad440e66774cd30d10e84334252e342260c2846ab245f1525e7200f4b065bd"
+        },
+        {
+          "path": "static/js/385.b9259aea.chunk.js",
+          "size": 294830,
+          "sha256": "64f6103ed524c2cedf64c2ef66abf0f76868c2e986adbc3b49e1c10f64542aff"
+        },
+        {
+          "path": "static/js/407.985e7d80.chunk.js",
+          "size": 355783,
+          "sha256": "8254e9ebdb3b4f3473c8329d6705c3a52d8d8887746d1d54a9ad940ab0b8fc86"
+        },
+        {
+          "path": "static/js/415.fa295fb5.chunk.js",
+          "size": 548388,
+          "sha256": "cd12d000d2301c1e3ea1f83b1f9657f037fd1fe88e484f9ede536a9e94ffed4f"
+        },
+        {
+          "path": "static/js/496.ea0753fc.chunk.js",
+          "size": 7614,
+          "sha256": "58e830e332a51268c761e53ec3b0dd1262d6006b24b8d9c8f8723e18a00bcb57"
+        },
+        {
+          "path": "static/js/527.54797821.chunk.js",
+          "size": 29433,
+          "sha256": "0b6e803a97b08f13b7584af5fa46c4da044feb75c9185400726f2d1721eca5e4"
+        },
+        {
+          "path": "static/js/606.532cea9d.chunk.js",
+          "size": 303032,
+          "sha256": "3f2a1286b255d5377beedecc70e170a789b522875e10e073a2a84d4c1b3ec120"
+        },
+        {
+          "path": "static/js/615.763cedaf.chunk.js",
+          "size": 292232,
+          "sha256": "6a176e12f3fdcacaf835e518fc9396565a796d563f7d774c1d8e0c270ac6ffbc"
+        },
+        {
+          "path": "static/js/687.bd74ace7.chunk.js",
+          "size": 295453,
+          "sha256": "bc857418dda06461a4161cbd926c9d89c4d1c0d060a9cd5265835d2c2cc43160"
+        },
+        {
+          "path": "static/js/808.c5ddb842.chunk.js",
+          "size": 402078,
+          "sha256": "c42b3d18eb9b0f1fd110b4aca5c7fc067188145ac722deba4f3e5f2c061cf0d6"
+        },
+        {
+          "path": "static/js/82.aa040d14.chunk.js",
+          "size": 466176,
+          "sha256": "954fdcba698a297284682dbd385a4617e4c0c44b1399a5f8ced17b032521e004"
+        },
+        {
+          "path": "static/js/844.2a66a7ad.chunk.js",
+          "size": 294830,
+          "sha256": "aa493c1348f86225a7f046aa2dfda20b9531a81348700bc08396ccd925dd60e9"
+        },
+        {
+          "path": "static/js/939.9573a11d.chunk.js",
+          "size": 117694,
+          "sha256": "d1e1ea42dfe3d1d86a571c4c8de66acb3e0dbb211bfbbd2027270fd95be9689f"
+        },
+        {
+          "path": "static/js/970.fad3caad.chunk.js",
+          "size": 412553,
+          "sha256": "fb8c259c2398ebb41730e2ae41e9d59a524d6ef6c307cf3c2cc8de181a08cf8b"
+        },
+        {
+          "path": "static/js/cropperSandbox.js",
+          "size": 1614452,
+          "sha256": "42b5e967a245a18c42160a38b5fd094bc7a7013fbbe2527488b4fb402bcd927c"
+        },
+        {
+          "path": "static/js/cropperSandbox.js.LICENSE.txt",
+          "size": 3889,
+          "sha256": "51b047d08213acceabc12dd295df465ad546ff137ead4ea67e72d6697f2b0e99"
+        },
+        {
+          "path": "static/js/ltsm.wasm",
+          "size": 2254973,
+          "sha256": "58bb4e189ab9bbd7d72ed415258da36afd50e306cb019bab75329d4f5f1b65b3"
+        },
+        {
+          "path": "static/js/ltsmSandbox.js",
+          "size": 2420558,
+          "sha256": "5c66cba945cc039d817e87fef2aa1e28c8adb7be0f94fca5b95bb6bcf5a07c94"
+        },
+        {
+          "path": "static/js/ltsmSandbox.js.LICENSE.txt",
+          "size": 4424,
+          "sha256": "c13a6580dc6f7ddfe8de8ce4507db8c731b6266ee571e4ddf7266119ff8ce6eb"
+        },
+        {
+          "path": "static/js/main.js",
+          "size": 3762026,
+          "sha256": "2912a06d868c2829636be1613c622f28807efe74a7868cfb143678a38b80cc2a"
+        },
+        {
+          "path": "static/js/main.js.LICENSE.txt",
+          "size": 5079,
+          "sha256": "45378929de12e738530f2e6dd1be194fcc8678abdaf3356fe9488f3411c43193"
+        },
+        {
+          "path": "static/js/popup.js",
+          "size": 257154,
+          "sha256": "561644b7b9406a73373217d1ad50bd47e805e8b075fd7585452c4dcacb2fb8ed"
+        },
+        {
+          "path": "static/js/popup.js.LICENSE.txt",
+          "size": 705,
+          "sha256": "fa90306bcae10b623a7729207d4f75664849136443ca2fd2fa76e399deb55c68"
+        },
+        {
+          "path": "static/media/add_profile.f96bf5abfc64f6a9f6e4424af67ab8bb.svg",
+          "size": 753,
+          "sha256": "abd3784359bb65c07b37c17964b23bf6cd5aaa98012e16d25a6869d632a9c424"
+        },
+        {
+          "path": "static/media/group_profile.42028724cb7955562d46428a89fb98ca.svg",
+          "size": 1160,
+          "sha256": "f59022ffede86ae2d152fdbe7fa0142be616f7f02f26f13d9e3db7a74d95a783"
+        },
+        {
+          "path": "static/media/icon_1001_32x32.21fe8816f64e75a43794ebd86ef42745.svg",
+          "size": 6757,
+          "sha256": "304aa266e7ea59cd919ab76fdc9a70259ef6f6825147475afaee7dab096b2ba6"
+        },
+        {
+          "path": "static/media/icon_1002_32x32.0e51c1dde57ca38e5d7b7ca71ce2f3a8.svg",
+          "size": 3788,
+          "sha256": "f49f653ce2e52781498649042c376cedea5c4b1597f892bcb6df506efef6d591"
+        },
+        {
+          "path": "static/media/icon_1003_32x32.8c8b5aa2e3b1f3399624ca1d5f24d368.svg",
+          "size": 7707,
+          "sha256": "4a6049fdfa767a7a367cc84ab583cea864b18c41d36fb20a02f401579e6a81ff"
+        },
+        {
+          "path": "static/media/icon_1004_32x32.0e7e51ea5bcc7765344183e5e0264453.svg",
+          "size": 18934,
+          "sha256": "e9a58f76d77ee7f98c6888a109a3148d02ffac321e77db2ded7c36b2256d11e6"
+        },
+        {
+          "path": "static/media/icon_1005_32x32.312f5dd2aa684086687555f8b60f7429.svg",
+          "size": 3353,
+          "sha256": "ba17b5555a7587123440d9713c5db0779171d631167a3371ebdf4564bfef2c9e"
+        },
+        {
+          "path": "static/media/icon_1006_32x32.bb61b1884a7baf3867fcec10f9097e55.svg",
+          "size": 3003,
+          "sha256": "4a13aae2e619d5dd73a731ff420deb4b40505c02ca187a8d60bcb278dffde986"
+        },
+        {
+          "path": "static/media/icon_animation_sound.a0747fd48ead272898750209d23ceb04.svg",
+          "size": 1099,
+          "sha256": "c563c39144f0007326377a924dcb716e5eeacc35f174de7da360aede81f54336"
+        },
+        {
+          "path": "static/media/icon_animation.03fa5fcea6eb982796d76b52b6045b86.svg",
+          "size": 300,
+          "sha256": "3cd79670dde75adf48ab495a0a443e7ba0626fc7b69725e4be4cf85bc2c62e0d"
+        },
+        {
+          "path": "static/media/icon_arrow_down.7877af9480228f7b4f024e7c4c1b1363.svg",
+          "size": 319,
+          "sha256": "08a3ab684bdf2df8d1e6850b428c2a0324e7fea3bc77d4d5f7213bd570101813"
+        },
+        {
+          "path": "static/media/icon_arrow_viewer.c8f12f85316de63c7a263dcf96663062.svg",
+          "size": 1624,
+          "sha256": "e0baf8a6be797082ce3a1f52a3e0db8f4e61bd8938648f772c11d40634d5d710"
+        },
+        {
+          "path": "static/media/icon_button_1001.f2d7f6011a7935ba8668.png",
+          "size": 39818,
+          "sha256": "8237a880a10e550f872959371b525b2a31230e8acc25ad5f42f5b2193d49ede3"
+        },
+        {
+          "path": "static/media/icon_button_1002.7c1f9d13d6e99137335e.png",
+          "size": 43402,
+          "sha256": "e335685af7bd36657b7a661ebe36464e135041a228b1c651b48f5254b43125dd"
+        },
+        {
+          "path": "static/media/icon_button_1003.f2e35f0a9dd2d3bb25b3.png",
+          "size": 35018,
+          "sha256": "7b30c66af39512224ee675504f9341d714eb2c45ab753b4ce368ccaf8fd11ca4"
+        },
+        {
+          "path": "static/media/icon_button_1004.1294178b077e10a5fd6f.png",
+          "size": 53333,
+          "sha256": "d8efeb046544881c6a6981d5d301ce8597bbf24d422e9eb61740a9ec3cee894d"
+        },
+        {
+          "path": "static/media/icon_button_1005.64219aba699ce9abccb4.png",
+          "size": 30627,
+          "sha256": "c98aa47c5655cdb48c70f6e7b03af8d9b85ff2aec3320cc918d2d58dc09e1cef"
+        },
+        {
+          "path": "static/media/icon_button_1006.e8cf71ee8b8bfb44a71f.png",
+          "size": 40192,
+          "sha256": "9e7a9d35cbc7ee07e773ac09346c0511b628944c319d6a1875df118335cdf4fe"
+        },
+        {
+          "path": "static/media/icon_capture.c0191df2699b533bcb43dea2d723710a.svg",
+          "size": 387,
+          "sha256": "1b7e46fe5fa4b51983c3591ab1356db280d3fcf8bfa6608f7ad2dbabd10d81ac"
+        },
+        {
+          "path": "static/media/icon_chat_ellipsis_plus.4dd61802d0bbff6ca7d9cba86c38ed1e.svg",
+          "size": 869,
+          "sha256": "dd0825d4d3345db052caf2a2aacdd250066f70bef2715e3da9bce74cd7d4f9f6"
+        },
+        {
+          "path": "static/media/icon_drag.977b06165ede51c1bfa728d5e79397a4.svg",
+          "size": 1104,
+          "sha256": "f2d93b452b5f4a8d405a1f0152ac68dfbfaab58e5a7a61fbf9de7f9e57a6a0e6"
+        },
+        {
+          "path": "static/media/icon_effect_sound.5b7ed69df7e53db0dc33a674e5e181b4.svg",
+          "size": 1455,
+          "sha256": "ecb541d2fa59611bae692379dd4680b96800491647419e6e99744df9cadbe555"
+        },
+        {
+          "path": "static/media/icon_effect.1a5f713171fc7f331746ccfeb33f3d44.svg",
+          "size": 599,
+          "sha256": "e58b8f9bdfb4c5d2068f3816954ce8cff2836a96fb7cc98091cf0b518682a8af"
+        },
+        {
+          "path": "static/media/icon_error_chatlist_item.7f59fb6308cac1518d201dea34919391.svg",
+          "size": 409,
+          "sha256": "c915431392eb21ebcbb38e1d07d083ae14a0fb44f740e5f2d256bdaa85b9eec5"
+        },
+        {
+          "path": "static/media/icon_esc_reaction.41269f18b325c6539768f8f78bbf8829.svg",
+          "size": 992,
+          "sha256": "5ef03307bc7c07f7aa11c7548e5dd6646697c186b0c05e1d81a1f0aef0deb466"
+        },
+        {
+          "path": "static/media/icon_floating_chat.7e8c06d9b5da0714eaf9ff285246a999.svg",
+          "size": 838,
+          "sha256": "ce06564af1026692fef0c6a9f7e31eef250bc93f94ffd32af59b3b100108633e"
+        },
+        {
+          "path": "static/media/icon_floating_group_chat.ddece2cbbfa71fc79ddac31eac0cccdb.svg",
+          "size": 1744,
+          "sha256": "aaaef97da99d745ab6f4ab99c94d12fe9e43fa7a17e3db448406a2c5909381ca"
+        },
+        {
+          "path": "static/media/icon_gif.7955af7457c55622f497778348b2d011.svg",
+          "size": 1037,
+          "sha256": "f6017905e4a73fcdcf9a97142744e5e7e2f8b0d25b92f686849ad8d6c99e3111"
+        },
+        {
+          "path": "static/media/icon_lar_times.e6326f4248d3ecb44012da7438eda09f.svg",
+          "size": 316,
+          "sha256": "dcbe77144515de8e772e515cf114dfa1032be7d507587cff28ea2fed10ec6963"
+        },
+        {
+          "path": "static/media/icon_las_plus.9a1445c3816cb24ee03ea8f562f4bee1.svg",
+          "size": 196,
+          "sha256": "298f68532f85512003215842ea5d02c9506e8813dd6a0deb0780346d0ac9e094"
+        },
+        {
+          "path": "static/media/icon_las_times.45eb1b12e92cdfa29f2042595562c19b.svg",
+          "size": 304,
+          "sha256": "b99131bc79f451d854a42dce380cdfb15dd286746b0a67fe6041ddf97e50bf8e"
+        },
+        {
+          "path": "static/media/icon_line.5910f21361cf4f7fb2a5f2d754f8db2e.svg",
+          "size": 1579,
+          "sha256": "43ea8b1cb4055c9488f8a39ff8ab3670c45005538abae02f826b0b3c2f859f06"
+        },
+        {
+          "path": "static/media/icon_login_info.bab47ad2d6760353f804fe17c8afc7ea.svg",
+          "size": 890,
+          "sha256": "d0d3ccba39a756be1fb8eec783d17b1d026ce13f344e2518076c8855c582aafe"
+        },
+        {
+          "path": "static/media/icon_logo.22c3308826b7a3ad69ebe65eae43a79e.svg",
+          "size": 2728,
+          "sha256": "b4ab59a47eb1e17d88f1e3b87ec993787cde26c3670cfae5738a60e219b49cbd"
+        },
+        {
+          "path": "static/media/icon_media_default.84d4c70f69adfd2efdf6765e06416c37.svg",
+          "size": 782,
+          "sha256": "499c6a8ed051bc14237a207e5611674e5f0905597aae175832440ed008504ed9"
+        },
+        {
+          "path": "static/media/icon_message.bfa65ae0b1d9fca1993586a99b78917d.svg",
+          "size": 262,
+          "sha256": "baab0dcd8309b06fe4fb64e4e4557fe67b0e66dc77f526f59b1921ff6f520b22"
+        },
+        {
+          "path": "static/media/icon_mute.4bb771007c946ce4c37425418be7bac3.svg",
+          "size": 557,
+          "sha256": "61ecc427e0787fc93dd014091e9118392cacdded72c9508a603c8420fcc83252"
+        },
+        {
+          "path": "static/media/icon_new_chatlist_item.4fb56cd2d8b37f111e19b59c2f335bfd.svg",
+          "size": 405,
+          "sha256": "cbb3a3da9cdb9435eeff469f9316598452df112d4be9f50dcdebd538f707081d"
+        },
+        {
+          "path": "static/media/icon_pin.d8e21f8c9e23ed3fa3ebe9198c41348d.svg",
+          "size": 653,
+          "sha256": "03136f5b9225a28a1fc46c7b6970e134a3665737786be607a10d3838d516891f"
+        },
+        {
+          "path": "static/media/icon_popup_sound.ae0d1527b7c05b6537014980e7af3c06.svg",
+          "size": 1005,
+          "sha256": "854603f3838a5196eb140f2656a27c1df025a452e8a58de1113b6a876107991b"
+        },
+        {
+          "path": "static/media/icon_popup.3cc6f55490ef9cffcb9c2650aea8588a.svg",
+          "size": 241,
+          "sha256": "b41bfd44dbc9d3de6187ce25ecaa7413e09d54f1a1cd6dece090bf373d41222b"
+        },
+        {
+          "path": "static/media/icon_premium_badge.010296334d12149a760b65fc932b9cbf.svg",
+          "size": 574,
+          "sha256": "30ddd2707dfed1f4a4e52eeb6720b4d22c26efd826eba9db22ed7642084eb2c5"
+        },
+        {
+          "path": "static/media/icon_qr_line.979dcda77d4807d97e3d27ccba9f21ce.svg",
+          "size": 2043,
+          "sha256": "0f43e90af06ba68c64dcc72acc500f9f516295b47883edcccd1ee72156486de7"
+        },
+        {
+          "path": "static/media/icon_qr_refresh.59cda7540bcabd4a245dd20cf111fffc.svg",
+          "size": 869,
+          "sha256": "f825403a0b41ffac6f5617535f7647653c90c1a68d45c1ed0b45b9e911c3cbae"
+        },
+        {
+          "path": "static/media/icon_reaction_more.39a48c732b97b77935451270a5124bc0.svg",
+          "size": 1960,
+          "sha256": "1bc07c84cd5713ef24f9a96b764c87eca561e75f4076d81b2c9fffa5747fa763"
+        },
+        {
+          "path": "static/media/icon_replay.4ed50886326e66723703.svg",
+          "size": 392,
+          "sha256": "b4ead6ca03e20e519ff3e75840f183edaf8f72126a4ef1cdc94527c8af893193"
+        },
+        {
+          "path": "static/media/icon_report_alert.870bcfd1665376d02f83be05f6ac03ff.svg",
+          "size": 634,
+          "sha256": "38bfccf5d37a955d63243b01d52cc7ba92bb88c2ebea29d3fe56f92572139962"
+        },
+        {
+          "path": "static/media/icon_reset.ad8f7527faef2593893ba613119e7966.svg",
+          "size": 886,
+          "sha256": "2f751f6d197cee173088c504201cbfe0c8156b9ba24ffb2b53819fe89a5c61c0"
+        },
+        {
+          "path": "static/media/icon_rotation.f5ab6a0a6af94ff8e8e1caff98d697d7.svg",
+          "size": 830,
+          "sha256": "1f467b2e47a657d4bb1d33f51697d49d16e317b616a15e58e19f84dccf228458"
+        },
+        {
+          "path": "static/media/icon_search.94ae55d4e6350d5e8929155eea0c79f6.svg",
+          "size": 1041,
+          "sha256": "7fcdb526009c68e80e63fcec63ce5ba5399a822a50e1658f1c56a844bbb3d19f"
+        },
+        {
+          "path": "static/media/icon_select_sticker.da37e4cd9fb1f60dd35cba362813280d.svg",
+          "size": 1534,
+          "sha256": "f12cda205878f7503632c22c79210273a4b06ff11b25c48b156af5865c9affd8"
+        },
+        {
+          "path": "static/media/icon_send_file.9c267822c2acde7d482b46513eb0009c.svg",
+          "size": 829,
+          "sha256": "f240e38a2101a4c887c9488c0d71d3416ba2bf5a3167ff954bbf79f22e491afe"
+        },
+        {
+          "path": "static/media/icon_sound.51e08e52532ec13332a9950d739a47c1.svg",
+          "size": 1321,
+          "sha256": "be2c1a91b8a13d744a922018a3073aee321f447929436ea7f9cd0f9f2c243f92"
+        },
+        {
+          "path": "static/media/icon_tale.5e5d961840706bc842d1.svg",
+          "size": 2726,
+          "sha256": "0cd53a94d31689a51aae3bd85c76f76a89840a3898b38e1555fb28949b4dde53"
+        },
+        {
+          "path": "static/media/icon_text.e272ee198c8bc943aa3a591eb4b09f0e.svg",
+          "size": 316,
+          "sha256": "3a8578a2e2292be0e16aad99787e1464959a540a44039a3455e6800755f2b918"
+        },
+        {
+          "path": "static/media/icon_unverified_badge.0ba65384898abcd8e9ba449425a5808b.svg",
+          "size": 574,
+          "sha256": "c7cb40d346ffd08ae898d8459b67b87097a68a85ae12743eb9168b332de30abb"
+        },
+        {
+          "path": "static/media/icon_verified_badge.fe2858c262da560d4ecd9cae091658e9.svg",
+          "size": 574,
+          "sha256": "4000cd4fa969880555b0f96d0070cbf4616c9e30ff628fb262df66a9860498b2"
+        },
+        {
+          "path": "static/media/icon_video.a15b5461ae031ad469c8bf752f28a72b.svg",
+          "size": 1193,
+          "sha256": "082d6d1a73fcd5dc84ca5bea8398ffacb3d86adbbfd5420d521ead0444a68324"
+        },
+        {
+          "path": "static/media/index.cd351d7c31d0d3fccf96.cjs",
+          "size": 325,
+          "sha256": "582d85c9598c78089a89e9ea3396576394922e04236f6f9d495abf0409af63aa"
+        },
+        {
+          "path": "static/media/notification.0796a563bc00490b8515.wav",
+          "size": 73796,
+          "sha256": "00d059a3d4cea3fe64f22999caf36b3c8b1068802183981a643f5a8c4fb584ac"
+        },
+        {
+          "path": "static/media/search_profile.ef192c28811fbcfb8b1b77f548483c53.svg",
+          "size": 1339,
+          "sha256": "7371eccaf8b974a7859ca4469d2e9688a3ae55b31c379ba57408e47b3b9ceb80"
+        },
+        {
+          "path": "static/media/textarea-ex-webfont.c87944b076870afaa40d.woff2",
+          "size": 10652,
+          "sha256": "d990e230d33a206f9a3efaeaef153f6e13b728d15272c35aff5d4cc9530f6a27"
+        }
+      ],
+      "manifest": "{\n\"update_url\": \"https://clients2.google.com/service/update2/crx\",\n\n  \"name\": \"LINE\",\n  \"description\": \"__MSG_appDescription__\",\n  \"manifest_version\": 3,\n  \"default_locale\": \"en\",\n  \"background\": {\n    \"service_worker\": \"background.js\",\n    \"type\": \"module\"\n  },\n  \"sandbox\": {\n    \"pages\": [\n      \"ltsmSandbox.html\",\n      \"cropperSandbox.html\"\n    ]\n  },\n  \"action\": {\n    \"default_title\": \"LINE\",\n    \"default_icon\": {\n      \"32\": \"line_logo_48x48_off.png\",\n      \"48\": \"line_logo_48x48_off.png\",\n      \"64\": \"line_logo_128x128_off.png\",\n      \"96\": \"line_logo_128x128_off.png\",\n      \"128\": \"line_logo_128x128_off.png\"\n    }\n  },\n  \"icons\": {\n    \"32\": \"line_logo_48x48_on.png\",\n    \"48\": \"line_logo_48x48_on.png\",\n    \"64\": \"line_logo_128x128_on.png\",\n    \"96\": \"line_logo_128x128_on.png\",\n    \"128\": \"line_logo_128x128_on.png\"\n  },\n  \"permissions\": [\n    \"downloads\",\n    \"storage\",\n    \"notifications\",\n    \"system.display\",\n    \"cookies\"\n  ],\n  \"host_permissions\": [\n    \"*://*/*\"\n  ],\n  \"version\": \"3.7.2\"\n}",
+      "review": null,
+      "addresses": [],
+      "coverage": {
+        "scripts": 22,
+        "parsed": 22,
+        "textOnly": [],
+        "addressLists": [
+          "static/js/939.9573a11d.chunk.js"
+        ],
+        "skipped": [],
+        "libraryDataFrom": "2026-12-22"
+      }
+    }
+  ]
+}

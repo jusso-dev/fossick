@@ -1,0 +1,1869 @@
+{
+  "$schema": "https://fossick.middler.io/schema/results-1.json",
+  "schema": "fossick.results/1",
+  "tool": "Fossick 0.2.0",
+  "exported": "2026-12-23T04:22:59.652Z",
+  "count": 1,
+  "results": [
+    {
+      "schema": "fossick.report/1",
+      "tool": "Fossick 0.2.0",
+      "analysedAt": "2026-12-23T04:22:55.945Z",
+      "identity": {
+        "id": "llbcnfanfmjhpedaedhbcnpgeepdnnok",
+        "name": "Online Security",
+        "version": "7.6.0",
+        "description": "Powering your web experience with a reliable, endpoint protection layer.",
+        "author": "",
+        "homepage": null,
+        "manifestVersion": 3,
+        "browser": "chromium",
+        "icon": "data:image/png;base64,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"
+      },
+      "level": "very high",
+      "access": {
+        "score": 90,
+        "level": "very high",
+        "raw": 227,
+        "parts": [
+          {
+            "category": "sites",
+            "severity": "critical",
+            "points": 45,
+            "share": 18
+          },
+          {
+            "category": "permissions",
+            "severity": "high",
+            "points": 130,
+            "share": 51
+          },
+          {
+            "category": "combinations",
+            "severity": "high",
+            "points": 40,
+            "share": 16
+          },
+          {
+            "category": "content-scripts",
+            "severity": "medium",
+            "points": 8,
+            "share": 3
+          },
+          {
+            "category": "surface",
+            "severity": "low",
+            "points": 4,
+            "share": 2
+          }
+        ]
+      },
+      "code": {
+        "score": 43,
+        "level": "moderate",
+        "raw": 56,
+        "parts": [
+          {
+            "category": "behaviour",
+            "severity": "high",
+            "points": 50,
+            "share": 38
+          },
+          {
+            "category": "network",
+            "severity": "low",
+            "points": 4,
+            "share": 3
+          },
+          {
+            "category": "remote-code",
+            "severity": "low",
+            "points": 2,
+            "share": 2
+          }
+        ]
+      },
+      "decision": null,
+      "signature": {
+        "status": "store",
+        "signedBy": "Chrome Web Store",
+        "summary": "Signatures verified. Published through Chrome Web Store and unchanged since."
+      },
+      "source": {
+        "name": "llbcnfanfmjhpedaedhbcnpgeepdnnok.crx",
+        "kind": "crx",
+        "size": 1554708,
+        "sha256": "e5cade1fb18dbd8900fa1791ebe69add053c1cd01029a9c64457ae43d3acd543"
+      },
+      "listing": {
+        "store": "chrome",
+        "url": "https://chromewebstore.google.com/detail/llbcnfanfmjhpedaedhbcnpgeepdnnok",
+        "name": "Online Security",
+        "publisher": null,
+        "users": "11,000,000",
+        "rating": "2.8",
+        "updated": null
+      },
+      "capabilities": [
+        "Read and change the pages you visit, on every site",
+        "Read and delete the full browsing history",
+        "List, disable or remove other extensions, including security tools",
+        "Exchange messages with a program installed on the computer, outside the browser sandbox",
+        "Erase history, cookies, cache and saved passwords",
+        "Change per-site settings for cookies, JavaScript, camera and more",
+        "Read and change cookies, including sign-in sessions, for the sites it can reach",
+        "Block or redirect requests, and change headers on sites it can reach, using rules",
+        "Start, watch and change downloads",
+        "Open downloaded files",
+        "See the address and title of every open tab",
+        "See every page visit as it happens"
+      ],
+      "findings": [
+        {
+          "id": "sites-all",
+          "axis": "access",
+          "category": "sites",
+          "severity": "critical",
+          "points": 45,
+          "title": "Can reach every site you visit",
+          "detail": "This is standing access. The extension can read and change pages, and send requests with your sign-in cookies, on any matching site without asking again. A hijacked update would inherit it.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 3,
+              "column": 677,
+              "offset": 743,
+              "length": 10,
+              "excerpt": "…alarms\",\"cookies\"],\"host_permissions\":[\"<all_urls>\"],\"icons\":{\"128\":\"assets/icons/icon-128.png\"},\"content_scripts\":[{\"matches\":[\"<all_urls>\"],\"js\":[\"contentScript.bundle.js\"],\"css\"…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:history",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "high",
+          "points": 20,
+          "title": "Can read and delete the full browsing history",
+          "detail": "Read and delete the full browsing history.",
+          "api": "history",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 3,
+              "column": 601,
+              "offset": 667,
+              "length": 9,
+              "excerpt": "…Menus\",\"contentSettings\",\"browsingData\",\"history\",\"nativeMessaging\",\"idle\",\"alarms\",\"cookies\"],\"host_permissions\":[\"<all_urls>\"],\"icons\":{\"128\":\"assets/icons/icon-128.png\"},\"conten…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:management",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "high",
+          "points": 20,
+          "title": "Can list, disable or remove other extensions",
+          "detail": "List, disable or remove other extensions, including security tools.",
+          "api": "management",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 3,
+              "column": 430,
+              "offset": 496,
+              "length": 12,
+              "excerpt": "…missions\":[\"storage\",\"unlimitedStorage\",\"management\",\"tabs\",\"declarativeNetRequest\",\"downloads\",\"downloads.shelf\",\"downloads.open\",\"notifications\",\"webNavigation\",\"contextMenus\",\"c…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:nativeMessaging",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "high",
+          "points": 20,
+          "title": "Can exchange messages with a program installed on the computer",
+          "detail": "Exchange messages with a program installed on the computer, outside the browser sandbox.",
+          "api": "nativeMessaging",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 3,
+              "column": 611,
+              "offset": 677,
+              "length": 17,
+              "excerpt": "…ntentSettings\",\"browsingData\",\"history\",\"nativeMessaging\",\"idle\",\"alarms\",\"cookies\"],\"host_permissions\":[\"<all_urls>\"],\"icons\":{\"128\":\"assets/icons/icon-128.png\"},\"content_scripts\"…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "combo-cookies",
+          "axis": "access",
+          "category": "combinations",
+          "severity": "high",
+          "points": 20,
+          "title": "Can copy signed-in sessions from any site",
+          "detail": "Cookies plus every site means session cookies can be read and reused elsewhere, which bypasses passwords and most multi-factor sign-in.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 3,
+              "column": 645,
+              "offset": 711,
+              "length": 9,
+              "excerpt": "…tory\",\"nativeMessaging\",\"idle\",\"alarms\",\"cookies\"],\"host_permissions\":[\"<all_urls>\"],\"icons\":{\"128\":\"assets/icons/icon-128.png\"},\"content_scripts\":[{\"matches\":[\"<all_urls>\"],\"js\":[…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "combo-native",
+          "axis": "access",
+          "category": "combinations",
+          "severity": "high",
+          "points": 20,
+          "title": "Links web pages to a program on the computer",
+          "detail": "Reaching every site and a local program gives web content a path out of the browser sandbox. Review the native program as well.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 3,
+              "column": 611,
+              "offset": 677,
+              "length": 17,
+              "excerpt": "…ntentSettings\",\"browsingData\",\"history\",\"nativeMessaging\",\"idle\",\"alarms\",\"cookies\"],\"host_permissions\":[\"<all_urls>\"],\"icons\":{\"128\":\"assets/icons/icon-128.png\"},\"content_scripts\"…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "manage-extensions",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "high",
+          "points": 20,
+          "title": "Can switch off or remove other extensions",
+          "detail": "Malicious extensions use this to disable security tools.",
+          "api": null,
+          "attack": null,
+          "count": 5,
+          "evidence": [
+            {
+              "path": "background.bundle.js",
+              "line": 30,
+              "column": 36326,
+              "offset": 1204276,
+              "length": 34,
+              "excerpt": "…t].malicious&&!i[t].whitelisted&&(await chrome.management.setEnabled(t,!1),i[t].enabled=!1)}await chrome.storage.local.set({extensions:i});const{threatCount:a,nonThreatCount:s}=thi…"
+            },
+            {
+              "path": "background.bundle.js",
+              "line": 30,
+              "column": 37202,
+              "offset": 1205152,
+              "length": 33,
+              "excerpt": "…hrome.storage.local.set({extensions:i}),chrome.management.setEnabled(t,e)}async setWhitelistedExtensionNotify(t){let e=await this.getExtensions();const n=Object.keys(e).indexOf(t),…"
+            },
+            {
+              "path": "background.bundle.js",
+              "line": 30,
+              "column": 37717,
+              "offset": 1205667,
+              "length": 46,
+              "excerpt": "…al.set({extensions:n}),new Promise((i=>{chrome.management.setEnabled(t,e,(()=>{i(n)}))}))}uninstallExtension(t){this._tabs.removeAllOnlineSecurityTabs(),chrome.management.uninstall…"
+            },
+            {
+              "path": "background.bundle.js",
+              "line": 30,
+              "column": 37830,
+              "offset": 1205780,
+              "length": 53,
+              "excerpt": "…his._tabs.removeAllOnlineSecurityTabs(),chrome.management.uninstall(t,{showConfirmDialog:!0})}async preScanUrl(t,e){const n=new URL(t).pathname.split(\"/\").find((t=>/^[a-p]{32}$/.te…"
+            },
+            {
+              "path": "background.bundle.js",
+              "line": 30,
+              "column": 39265,
+              "offset": 1207215,
+              "length": 34,
+              "excerpt": "…listed,h[n]=l[n]),u&&!l[n].whitelisted){chrome.management.setEnabled(n,!1),s=!1;const t=`bad-extension-instalation-alert|${n}`,e=Yt.t(\"common:bg_ext_notify_title\",{extTitle:l[n].na…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:browsingData",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can erase history, cookies, cache and saved passwords",
+          "detail": "Erase history, cookies, cache and saved passwords.",
+          "api": "browsingData",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 3,
+              "column": 586,
+              "offset": 652,
+              "length": 14,
+              "excerpt": "…ation\",\"contextMenus\",\"contentSettings\",\"browsingData\",\"history\",\"nativeMessaging\",\"idle\",\"alarms\",\"cookies\"],\"host_permissions\":[\"<all_urls>\"],\"icons\":{\"128\":\"assets/icons/icon-12…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:contentSettings",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can change per-site settings for cookies, JavaScript, camera and more",
+          "detail": "Change per-site settings for cookies, JavaScript, camera and more.",
+          "api": "contentSettings",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 3,
+              "column": 568,
+              "offset": 634,
+              "length": 17,
+              "excerpt": "…cations\",\"webNavigation\",\"contextMenus\",\"contentSettings\",\"browsingData\",\"history\",\"nativeMessaging\",\"idle\",\"alarms\",\"cookies\"],\"host_permissions\":[\"<all_urls>\"],\"icons\":{\"128\":\"as…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:cookies",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can read and change cookies",
+          "detail": "Read and change cookies, including sign-in sessions, for the sites it can reach.",
+          "api": "cookies",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 3,
+              "column": 645,
+              "offset": 711,
+              "length": 9,
+              "excerpt": "…tory\",\"nativeMessaging\",\"idle\",\"alarms\",\"cookies\"],\"host_permissions\":[\"<all_urls>\"],\"icons\":{\"128\":\"assets/icons/icon-128.png\"},\"content_scripts\":[{\"matches\":[\"<all_urls>\"],\"js\":[…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:declarativeNetRequest",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can block or redirect requests, and change headers on sites it can reach",
+          "detail": "Block or redirect requests, and change headers on sites it can reach, using rules. Nothing in the package's scripts mentions this API, so it may not be needed.",
+          "api": "declarativeNetRequest",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 3,
+              "column": 450,
+              "offset": 516,
+              "length": 23,
+              "excerpt": "…,\"unlimitedStorage\",\"management\",\"tabs\",\"declarativeNetRequest\",\"downloads\",\"downloads.shelf\",\"downloads.open\",\"notifications\",\"webNavigation\",\"contextMenus\",\"contentSettings\",\"bro…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:downloads",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can start, watch and change downloads",
+          "detail": "Start, watch and change downloads.",
+          "api": "downloads",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 3,
+              "column": 474,
+              "offset": 540,
+              "length": 11,
+              "excerpt": "…agement\",\"tabs\",\"declarativeNetRequest\",\"downloads\",\"downloads.shelf\",\"downloads.open\",\"notifications\",\"webNavigation\",\"contextMenus\",\"contentSettings\",\"browsingData\",\"history\",\"na…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:downloads.open",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can open downloaded files",
+          "detail": "Open downloaded files.",
+          "api": "downloads.open",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 3,
+              "column": 504,
+              "offset": 570,
+              "length": 16,
+              "excerpt": "…tRequest\",\"downloads\",\"downloads.shelf\",\"downloads.open\",\"notifications\",\"webNavigation\",\"contextMenus\",\"contentSettings\",\"browsingData\",\"history\",\"nativeMessaging\",\"idle\",\"alarms\"…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:tabs",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can see the address and title of every open tab",
+          "detail": "See the address and title of every open tab.",
+          "api": "tabs",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 3,
+              "column": 443,
+              "offset": 509,
+              "length": 6,
+              "excerpt": "…torage\",\"unlimitedStorage\",\"management\",\"tabs\",\"declarativeNetRequest\",\"downloads\",\"downloads.shelf\",\"downloads.open\",\"notifications\",\"webNavigation\",\"contextMenus\",\"contentSetting…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:webNavigation",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can see every page visit as it happens",
+          "detail": "See every page visit as it happens.",
+          "api": "webNavigation",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 3,
+              "column": 537,
+              "offset": 603,
+              "length": 15,
+              "excerpt": "…shelf\",\"downloads.open\",\"notifications\",\"webNavigation\",\"contextMenus\",\"contentSettings\",\"browsingData\",\"history\",\"nativeMessaging\",\"idle\",\"alarms\",\"cookies\"],\"host_permissions\":[\"…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "content-all",
+          "axis": "access",
+          "category": "content-scripts",
+          "severity": "medium",
+          "points": 8,
+          "title": "Runs its own code on every page",
+          "detail": "Content scripts load automatically on each matching page and can read what is shown and typed there.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 3,
+              "column": 734,
+              "offset": 800,
+              "length": 17,
+              "excerpt": "…ns\":{\"128\":\"assets/icons/icon-128.png\"},\"content_scripts\":[{\"matches\":[\"<all_urls>\"],\"js\":[\"contentScript.bundle.js\"],\"css\":[\"content.styles.css\"]}],\"web_accessible_resources\":[{\"r…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "cookies-bulk",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "medium",
+          "points": 8,
+          "title": "Reads cookies in bulk",
+          "detail": "cookies.getAll can return every cookie the extension can reach, including session cookies. Check the filter it passes and where the result goes.",
+          "api": null,
+          "attack": null,
+          "count": 8,
+          "evidence": [
+            {
+              "path": "contentScript.bundle.js",
+              "line": 51,
+              "column": 358813,
+              "offset": 625782,
+              "length": 12,
+              "excerpt": "…ue),t},Sa={get:wa,getAll:async e=>await va.getAll(e),remove:async e=>await va.remove(e),set:ka,getExtParam:xa,setExtParam:async(e,t)=>{const n=await ya();await ka({url:n,name:e,val…"
+            },
+            {
+              "path": "background.bundle.js",
+              "line": 28,
+              "column": 502715,
+              "offset": 1118447,
+              "length": 12,
+              "excerpt": "…ue),e},to={get:Xr,getAll:async t=>await Jr.getAll(t),remove:async t=>await Jr.remove(t),set:Yr,getExtParam:Qr,setExtParam:async(t,e)=>{const n=await Gr();await Yr({url:n,name:t,val…"
+            },
+            {
+              "path": "background.bundle.js",
+              "line": 28,
+              "column": 504455,
+              "offset": 1120187,
+              "length": 26,
+              "excerpt": "…nst e=`${t}/identity-protection`;(await oo.cookies.getAll({url:e})).filter((t=>\"/\"!==t.path)).forEach((t=>{oo.cookies.remove({url:e,name:t.name})}))}))}async getAllowedCookiesList(…"
+            },
+            {
+              "path": "background.bundle.js",
+              "line": 28,
+              "column": 504832,
+              "offset": 1120564,
+              "length": 49,
+              "excerpt": "…t{domain:t,topLevelDomains:r}=i,o=await oo.cookies.getAll({domain:`${t}.${r.join(\".\")}`});e[n]=o.length}else go.log(\"domain not listed\")}}catch(t){go.error(\"error fetching cookies\"…"
+            },
+            {
+              "path": "background.bundle.js",
+              "line": 28,
+              "column": 505164,
+              "offset": 1120896,
+              "length": 29,
+              "excerpt": "…e[n].action===Ot){const i=Sr(t),r=await oo.cookies.getAll({domain:i}),o={...e,[n]:{...e[n],allowedCookies:r.length,cookies:r.length}};await chrome.storage.local.set({maliciousLinks…"
+            },
+            {
+              "path": "background.bundle.js",
+              "line": 28,
+              "column": 505373,
+              "offset": 1121105,
+              "length": 29,
+              "excerpt": "…ite(t){const e=Mr(t),n=xr(t,!0),i=await oo.cookies.getAll({domain:n});i.forEach((t=>{oo.cookies.remove({url:e,name:t.name})}));const{maliciousLinks:r={}}=await chrome.storage.local…"
+            },
+            {
+              "path": "background.bundle.js",
+              "line": 30,
+              "column": 27481,
+              "offset": 1195431,
+              "length": 29,
+              "excerpt": "…ies(t){const e=Mr(t),n=xr(t,!0),i=await oo.cookies.getAll({domain:n});return i.forEach((t=>{oo.cookies.remove({url:e,name:t.name})})),i.length}registerEventsListeners(){chrome.tabs…"
+            },
+            {
+              "path": "background.bundle.js",
+              "line": 40,
+              "column": 18384,
+              "offset": 1236931,
+              "length": 35,
+              "excerpt": "…ruserid))return n.ruserid;const i=await oo.cookies.getAll({name:\"ruserid\"});for(let t=0;t<i.length;t++){const{domain:e,value:n}=i[t];if(!zr(n)){if(Hr[e])return n;if(Wr[e])return n}…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "native-message",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "medium",
+          "points": 8,
+          "title": "Talks to a program on the computer",
+          "detail": "Find out which program this is and review it as well. Fossick can only see the extension's side.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "background.bundle.js",
+              "line": 28,
+              "column": 262856,
+              "offset": 878588,
+              "length": 124,
+              "excerpt": "…:r}=t,o={type:e,seq:n,path:i,args:r[0]};chrome.runtime.sendNativeMessage(\"com.reasonlabs.extension\",o,(t=>{chrome.runtime.lastError,this.handleNativeMessage(o,t)}))}catch(t){}}}__w…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "history-read",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "medium",
+          "points": 8,
+          "title": "Reads browsing history",
+          "detail": "Check whether the results stay on the device.",
+          "api": null,
+          "attack": null,
+          "count": 2,
+          "evidence": [
+            {
+              "path": "background.bundle.js",
+              "line": 30,
+              "column": 12692,
+              "offset": 1180642,
+              "length": 59,
+              "excerpt": "…cludes(o)}async scanAll(){const t=await chrome.history.search({text:\"\",maxResults:1e5,startTime:0}),e=await this.getAll(),n=new Map,i=(await oo.storage.get(\"maliciousLinks\")).malic…"
+            },
+            {
+              "path": "background.bundle.js",
+              "line": 30,
+              "column": 41267,
+              "offset": 1209217,
+              "length": 69,
+              "excerpt": "…e.setDate(e.getDate()-30);const n=await chrome.history.search({text:\"\",startTime:e.getTime(),maxResults:1e4}),i={};n.forEach((async t=>{const e=Mr(t.url);i[e]||(i[e]={url:e,visited…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission-unknown",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "low",
+          "points": 2,
+          "title": "Asks for 1 permission Fossick does not know",
+          "detail": "Check the browser's documentation for downloads.shelf.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 3,
+              "column": 486,
+              "offset": 552,
+              "length": 17,
+              "excerpt": "…bs\",\"declarativeNetRequest\",\"downloads\",\"downloads.shelf\",\"downloads.open\",\"notifications\",\"webNavigation\",\"contextMenus\",\"contentSettings\",\"browsingData\",\"history\",\"nativeMessagin…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:idle",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "low",
+          "points": 2,
+          "title": "Can see when the computer is idle or locked",
+          "detail": "See when the computer is idle or locked.",
+          "api": "idle",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 3,
+              "column": 629,
+              "offset": 695,
+              "length": 6,
+              "excerpt": "…owsingData\",\"history\",\"nativeMessaging\",\"idle\",\"alarms\",\"cookies\"],\"host_permissions\":[\"<all_urls>\"],\"icons\":{\"128\":\"assets/icons/icon-128.png\"},\"content_scripts\":[{\"matches\":[\"<al…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:notifications",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "low",
+          "points": 2,
+          "title": "Can show desktop notifications",
+          "detail": "Show desktop notifications.",
+          "api": "notifications",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 3,
+              "column": 521,
+              "offset": 587,
+              "length": 15,
+              "excerpt": "…ads\",\"downloads.shelf\",\"downloads.open\",\"notifications\",\"webNavigation\",\"contextMenus\",\"contentSettings\",\"browsingData\",\"history\",\"nativeMessaging\",\"idle\",\"alarms\",\"cookies\"],\"host…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "external-connect",
+          "axis": "access",
+          "category": "surface",
+          "severity": "low",
+          "points": 2,
+          "title": "5 website patterns can send it messages",
+          "detail": "Pages on https://*.reasonlabs.com/*, https://onlinesecurity-app.com/*, https://onlinesecurityext.com/*, https://insights.onlinesecurityext.com/* and 1 more can message the extension directly. A flaw on one of those sites could reach the extension's permissions.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 3,
+              "column": 1196,
+              "offset": 1262,
+              "length": 24,
+              "excerpt": "…t.com/*\",\"https://app.getmozo.com/*\"]}],\"externally_connectable\":{\"matches\":[\"https://*.reasonlabs.com/*\",\"https://onlinesecurity-app.com/*\",\"https://onlinesecurityext.com/*\",\"http…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "exposed-files",
+          "axis": "access",
+          "category": "surface",
+          "severity": "low",
+          "points": 2,
+          "title": "Any website can load some of its files",
+          "detail": "Pages can open assets/images/*, assets/fonts/* and assets/icons/*. That reveals the extension is installed, and framing an exposed page can trick users into clicking in it.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 3,
+              "column": 843,
+              "offset": 909,
+              "length": 26,
+              "excerpt": "…dle.js\"],\"css\":[\"content.styles.css\"]}],\"web_accessible_resources\":[{\"resources\":[\"assets/images/*\",\"assets/fonts/*\",\"assets/icons/*\",\"content.styles.css\"],\"matches\":[\"<all_urls>\"]…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "look-alike",
+          "axis": "code",
+          "category": "network",
+          "severity": "low",
+          "points": 2,
+          "title": "Outside address that resembles the extension's own name",
+          "detail": "Attackers register names like the developer's to blend in. Check that these belong to the developer: api.onlinesecurityext.com, beta.onlinesecurityext.com, insights.onlinesecurityext.com, onlinesecurity-app.com and onlinesecurityext.com.",
+          "api": null,
+          "attack": null,
+          "count": 5,
+          "evidence": [
+            {
+              "path": "background.bundle.js",
+              "line": null,
+              "column": null,
+              "offset": null,
+              "length": null,
+              "excerpt": "https://api.onlinesecurityext.com/v1/assets/stats"
+            },
+            {
+              "path": "background.bundle.js",
+              "line": null,
+              "column": null,
+              "offset": null,
+              "length": null,
+              "excerpt": "https://beta.onlinesecurityext.com/"
+            },
+            {
+              "path": "contentScript.bundle.js",
+              "line": null,
+              "column": null,
+              "offset": null,
+              "length": null,
+              "excerpt": "https://insights.onlinesecurityext.com/"
+            },
+            {
+              "path": "contentScript.bundle.js",
+              "line": null,
+              "column": null,
+              "offset": null,
+              "length": null,
+              "excerpt": "https://onlinesecurity-app.com/"
+            },
+            {
+              "path": "background.bundle.js",
+              "line": null,
+              "column": null,
+              "offset": null,
+              "length": null,
+              "excerpt": "https://onlinesecurityext.com/"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "eval",
+          "axis": "code",
+          "category": "remote-code",
+          "severity": "low",
+          "points": 2,
+          "title": "Runs text as code",
+          "detail": "eval or the Function constructor turns a string into running code. If that string can come from a server or a page, so can the behaviour. This extension's policy blocks it on its own pages, so these are probably unused library fallbacks.",
+          "api": null,
+          "attack": null,
+          "count": 7,
+          "evidence": [
+            {
+              "path": "contentScript.bundle.js",
+              "line": 24,
+              "column": 33145,
+              "offset": 111620,
+              "length": 175,
+              "excerpt": "…ength),l=[],c=0;c<s;c++)l[c]=\"$\"+c;if(i=Function(\"binder\",\"return function (\"+function(e,t){for(var n=\"\",a=0;a<e.length;a+=1)n+=e[a],a+1<e.length&&(n+=t);return n}(l,\",\")+\"){ retur…"
+            },
+            {
+              "path": "contentScript.bundle.js",
+              "line": 24,
+              "column": 45980,
+              "offset": 124455,
+              "length": 33,
+              "excerpt": "…t=function(){if(!s)return!1;try{return Function(\"return function*() {}\")()}catch(e){}}();a=!!t&&l(t)}return l(e)===a}},3003:e=>{\"use strict\";e.exports=function(e){return e!=e}},41…"
+            },
+            {
+              "path": "index.bundle.js",
+              "line": 12,
+              "column": 1435,
+              "offset": 74856,
+              "length": 175,
+              "excerpt": "…ength),l=[],u=0;u<s;u++)l[u]=\"$\"+u;if(i=Function(\"binder\",\"return function (\"+function(e,t){for(var n=\"\",o=0;o<e.length;o+=1)n+=e[o],o+1<e.length&&(n+=t);return n}(l,\",\")+\"){ retur…"
+            },
+            {
+              "path": "index.bundle.js",
+              "line": 12,
+              "column": 14270,
+              "offset": 87691,
+              "length": 33,
+              "excerpt": "…t=function(){if(!s)return!1;try{return Function(\"return function*() {}\")()}catch(e){}}();o=!!t&&l(t)}return l(e)===o}},3003:e=>{\"use strict\";e.exports=function(e){return e!=e}},41…"
+            },
+            {
+              "path": "background.bundle.js",
+              "line": 13,
+              "column": 256483,
+              "offset": 457492,
+              "length": 175,
+              "excerpt": "…ength),c=[],u=0;u<s;u++)c[u]=\"$\"+u;if(o=Function(\"binder\",\"return function (\"+function(t,e){for(var n=\"\",i=0;i<t.length;i+=1)n+=t[i],i+1<t.length&&(n+=e);return n}(c,\",\")+\"){ retur…"
+            },
+            {
+              "path": "background.bundle.js",
+              "line": 15,
+              "column": 3319,
+              "offset": 490334,
+              "length": 33,
+              "excerpt": "…e=function(){if(!s)return!1;try{return Function(\"return function*() {}\")()}catch(t){}}();i=!!e&&c(e)}return c(t)===i}},3003:t=>{\"use strict\";t.exports=function(t){return t!=t}},41…"
+            },
+            {
+              "path": "background.bundle.js",
+              "line": 28,
+              "column": 93705,
+              "offset": 709437,
+              "length": 15,
+              "excerpt": "…type.runInThisContext=function(){return eval(this.code)},Script.prototype.runInNewContext=function(t){var e=Script.createContext(t),n=this.runInContext(e);return t&&forEach(Object_…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "html-sink",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Writes HTML built at run time",
+          "detail": "If page or server content reaches innerHTML unfiltered, it can lead to script injection. Common in ordinary code, so treat this as a pointer for manual review.",
+          "api": null,
+          "attack": null,
+          "count": 9,
+          "evidence": [
+            {
+              "path": "contentScript.bundle.js",
+              "line": 33,
+              "column": 12911,
+              "offset": 144041,
+              "length": 88,
+              "excerpt": "…|\"innerHTML\"in e)e.innerHTML=t;else{for((ue=ue||document.createElement(\"div\")).innerHTML=\"<svg>\"+t.valueOf().toString()+\"</svg>\",t=ue.firstChild;e.firstChild;)e.removeChild(e.first…"
+            },
+            {
+              "path": "contentScript.bundle.js",
+              "line": 33,
+              "column": 12888,
+              "offset": 144018,
+              "length": 13,
+              "excerpt": "…/svg\"!==e.namespaceURI||\"innerHTML\"in e)e.innerHTML=t;else{for((ue=ue||document.createElement(\"div\")).innerHTML=\"<svg>\"+t.valueOf().toString()+\"</svg>\",t=ue.firstChild;e.firstChild…"
+            },
+            {
+              "path": "contentScript.bundle.js",
+              "line": 51,
+              "column": 372001,
+              "offset": 638970,
+              "length": 13,
+              "excerpt": "…fsetHeight}px\"\\n          />\\n        `;o.innerHTML=i,e.insertAdjacentElement(\"afterend\",o),n||e.addEventListener(\"click\",(e=>{e.preventDefault()}))}))}async registerEventsListener…"
+            },
+            {
+              "path": "index.bundle.js",
+              "line": 21,
+              "column": 12911,
+              "offset": 131027,
+              "length": 88,
+              "excerpt": "…|\"innerHTML\"in e)e.innerHTML=t;else{for((ce=ce||document.createElement(\"div\")).innerHTML=\"<svg>\"+t.valueOf().toString()+\"</svg>\",t=ce.firstChild;e.firstChild;)e.removeChild(e.first…"
+            },
+            {
+              "path": "index.bundle.js",
+              "line": 21,
+              "column": 12888,
+              "offset": 131004,
+              "length": 13,
+              "excerpt": "…/svg\"!==e.namespaceURI||\"innerHTML\"in e)e.innerHTML=t;else{for((ce=ce||document.createElement(\"div\")).innerHTML=\"<svg>\"+t.valueOf().toString()+\"</svg>\",t=ce.firstChild;e.firstChild…"
+            },
+            {
+              "path": "background.bundle.js",
+              "line": 28,
+              "column": 507542,
+              "offset": 1123274,
+              "length": 14,
+              "excerpt": "…o=document.createElement(\"div\"));return Go.innerHTML=t,Go.innerHTML}(e),t)}function Lo(t){var e=new Set(t.originalValue.split(/\\s+/).filter(Boolean));t.mutations.forEach((function(…"
+            },
+            {
+              "path": "background.bundle.js",
+              "line": 28,
+              "column": 508222,
+              "offset": 1123954,
+              "length": 13,
+              "excerpt": "…rn t.innerHTML},qo=function(t,e){return t.innerHTML=e};function Uo(t){var e=Ro(t);return e.html||(e.html=Co(t,\"html\",Bo,qo,Po)),e.html}var Fo=function(t){return{parentNode:t.parent…"
+            },
+            {
+              "path": "background.bundle.js",
+              "line": 28,
+              "column": 548744,
+              "offset": 1164476,
+              "length": 17,
+              "excerpt": "…const n=document.createElement(\"style\");n.innerHTML=t.css,document.head.appendChild(n),e.push((()=>n.remove()))}if(t.js){const n=document.createElement(\"script\");n.innerHTML=t.js,t…"
+            },
+            {
+              "path": "background.bundle.js",
+              "line": 28,
+              "column": 548866,
+              "offset": 1164598,
+              "length": 16,
+              "excerpt": "…onst n=document.createElement(\"script\");n.innerHTML=t.js,this._options.jsInjectionNonce&&(n.nonce=this._options.jsInjectionNonce),document.head.appendChild(n),e.push((()=>n.remove(…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "key-listener",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Listens for key presses",
+          "detail": "Most often used for keyboard shortcuts. It matters more in a script that runs on every page.",
+          "api": null,
+          "attack": null,
+          "count": 2,
+          "evidence": [
+            {
+              "path": "background.bundle.js",
+              "line": 40,
+              "column": 45206,
+              "offset": 1263753,
+              "length": 45,
+              "excerpt": "…document.addEventListener(\"click\",e,!1),eh.document.addEventListener(\"keypress\",e,!1),[\"EventTarget\",\"Node\"].forEach((e=>{const n=eh[e]&&eh[e].prototype;n&&n.hasOwnProperty&&n.hasO…"
+            },
+            {
+              "path": "background.bundle.js",
+              "line": 40,
+              "column": 220078,
+              "offset": 1438625,
+              "length": 56,
+              "excerpt": "…stener(\"focus\",this._handleWindowFocus),Ep.addEventListener(\"keydown\",this._handleKeyboardEvent),this.clickDetector&&this.clickDetector.addListeners(),this._hasInitializedCoreListe…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "external-message",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Accepts messages from other extensions or sites",
+          "detail": "Check that the handler confirms who is calling before it acts.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "background.bundle.js",
+              "line": 1,
+              "column": 6457,
+              "offset": 6456,
+              "length": 232,
+              "excerpt": "…class extends f{constructor(t){super(t),chrome.runtime.onConnectExternal.addListener((t=>{this[u]=t,this[u].onDisconnect.addListener((()=>{this[u].onMessage.removeListener(this[c].…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "network-analytics",
+          "axis": "code",
+          "category": "network",
+          "severity": "low",
+          "points": 2,
+          "title": "Includes analytics or error reporting",
+          "detail": "Usage data is likely sent to a third party. Found: o1271931.ingest.sentry.io.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "background.bundle.js",
+              "line": 40,
+              "column": 238532,
+              "offset": 1457079,
+              "length": 85,
+              "excerpt": "https://o1271931.ingest.sentry.io/4506545531322368"
+            }
+          ],
+          "links": []
+        }
+      ],
+      "permissions": [
+        {
+          "name": "history",
+          "severity": "high",
+          "summary": "Read and delete the full browsing history.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "management",
+          "severity": "high",
+          "summary": "List, disable or remove other extensions, including security tools.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "nativeMessaging",
+          "severity": "high",
+          "summary": "Exchange messages with a program installed on the computer, outside the browser sandbox.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "browsingData",
+          "severity": "medium",
+          "summary": "Erase history, cookies, cache and saved passwords.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "contentSettings",
+          "severity": "medium",
+          "summary": "Change per-site settings for cookies, JavaScript, camera and more.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "cookies",
+          "severity": "medium",
+          "summary": "Read and change cookies, including sign-in sessions, for the sites it can reach.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "declarativeNetRequest",
+          "severity": "medium",
+          "summary": "Block or redirect requests, and change headers on sites it can reach, using rules.",
+          "optional": false,
+          "known": true,
+          "referenced": false
+        },
+        {
+          "name": "downloads",
+          "severity": "medium",
+          "summary": "Start, watch and change downloads.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "downloads.open",
+          "severity": "medium",
+          "summary": "Open downloaded files.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "tabs",
+          "severity": "medium",
+          "summary": "See the address and title of every open tab.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        },
+        {
+          "name": "webNavigation",
+          "severity": "medium",
+          "summary": "See every page visit as it happens.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "downloads.shelf",
+          "severity": "low",
+          "summary": "Fossick has no description for this permission. Check the browser's documentation.",
+          "optional": false,
+          "known": false,
+          "referenced": null
+        },
+        {
+          "name": "idle",
+          "severity": "low",
+          "summary": "See when the computer is idle or locked.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "notifications",
+          "severity": "low",
+          "summary": "Show desktop notifications.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "alarms",
+          "severity": "info",
+          "summary": "Run code on a timer.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "contextMenus",
+          "severity": "info",
+          "summary": "Add items to the right-click menu.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "storage",
+          "severity": "info",
+          "summary": "Save its own settings.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        },
+        {
+          "name": "unlimitedStorage",
+          "severity": "info",
+          "summary": "Save more of its own data than the usual limit.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        }
+      ],
+      "hosts": [
+        {
+          "pattern": "<all_urls>",
+          "scope": "all",
+          "host": "every site",
+          "sensitive": null,
+          "from": "host permission"
+        },
+        {
+          "pattern": "<all_urls>",
+          "scope": "all",
+          "host": "every site",
+          "sensitive": null,
+          "from": "content script"
+        }
+      ],
+      "contentScripts": [
+        {
+          "matches": [
+            "<all_urls>"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "contentScript.bundle.js"
+          ],
+          "css": [
+            "content.styles.css"
+          ],
+          "runAt": "document_idle",
+          "allFrames": false,
+          "world": "ISOLATED",
+          "scope": "all"
+        }
+      ],
+      "csp": [
+        {
+          "scope": "extension pages",
+          "declared": false,
+          "raw": "script-src 'self'; object-src 'self'",
+          "directives": [
+            {
+              "name": "script-src",
+              "values": [
+                "'self'"
+              ]
+            },
+            {
+              "name": "object-src",
+              "values": [
+                "'self'"
+              ]
+            }
+          ]
+        }
+      ],
+      "endpoints": [
+        {
+          "host": "ab.reasonlabsapi.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://ab.reasonlabsapi.com/"
+          ],
+          "files": [
+            "background.bundle.js"
+          ]
+        },
+        {
+          "host": "api.onlinesecurityext.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://api.onlinesecurityext.com/v1/assets/stats",
+            "https://api.onlinesecurityext.com/v1/users",
+            "https://api.onlinesecurityext.com/"
+          ],
+          "files": [
+            "background.bundle.js"
+          ]
+        },
+        {
+          "host": "app-beta.getmozo.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://app-beta.getmozo.com/"
+          ],
+          "files": [
+            "contentScript.bundle.js",
+            "background.bundle.js"
+          ]
+        },
+        {
+          "host": "app.getmozo.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://app.getmozo.com/",
+            "https://app.getmozo.com/download-scanner/torrent-inspection"
+          ],
+          "files": [
+            "contentScript.bundle.js",
+            "background.bundle.js"
+          ]
+        },
+        {
+          "host": "auth.reasonsecurity.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://auth.reasonsecurity.com/v1/refresh-token"
+          ],
+          "files": [
+            "background.bundle.js"
+          ]
+        },
+        {
+          "host": "beta.onlinesecurityext.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://beta.onlinesecurityext.com/"
+          ],
+          "files": [
+            "background.bundle.js"
+          ]
+        },
+        {
+          "host": "cdn.growthbook.io",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://cdn.growthbook.io/"
+          ],
+          "files": [
+            "background.bundle.js"
+          ]
+        },
+        {
+          "host": "cdn.reasonlabs.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://cdn.reasonlabs.com/ose/ncon/",
+            "https://cdn.reasonlabs.com/ose/ose-unsafe.svg",
+            "https://cdn.reasonlabs.com/ose/ose-safe.svg"
+          ],
+          "files": [
+            "contentScript.bundle.js"
+          ]
+        },
+        {
+          "host": "chrome.google.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://chrome.google.com/webstore/detail/online-security/"
+          ],
+          "files": [
+            "background.bundle.js"
+          ]
+        },
+        {
+          "host": "chromewebstore.google.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://chromewebstore.google.com/detail/online-security/"
+          ],
+          "files": [
+            "background.bundle.js"
+          ]
+        },
+        {
+          "host": "config.reasonsecurity.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://config.reasonsecurity.com/public"
+          ],
+          "files": [
+            "background.bundle.js"
+          ]
+        },
+        {
+          "host": "extgw.mozoapi.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://extgw.mozoapi.com/protection/extension/scan",
+            "https://extgw.mozoapi.com/protection/url/scan",
+            "https://extgw.mozoapi.com/protection/url",
+            "https://extgw.mozoapi.com/protection/social/"
+          ],
+          "files": [
+            "background.bundle.js"
+          ]
+        },
+        {
+          "host": "extgw.mozointernal.net",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://extgw.mozointernal.net/protection/url"
+          ],
+          "files": [
+            "background.bundle.js"
+          ]
+        },
+        {
+          "host": "github.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://github.com/uuidjs/uuid",
+            "https://github.com/crypto-browserify/crypto-browserify"
+          ],
+          "files": [
+            "contentScript.bundle.js",
+            "background.bundle.js"
+          ]
+        },
+        {
+          "host": "insights.onlinesecurityext.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://insights.onlinesecurityext.com/"
+          ],
+          "files": [
+            "contentScript.bundle.js",
+            "background.bundle.js"
+          ]
+        },
+        {
+          "host": "lp.getmozo.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://lp.getmozo.com/idp/online-security/mozoai-protection/qr"
+          ],
+          "files": [
+            "index.bundle.js"
+          ]
+        },
+        {
+          "host": "microsoftedge.microsoft.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://microsoftedge.microsoft.com/addons/detail/online-security/"
+          ],
+          "files": [
+            "background.bundle.js"
+          ]
+        },
+        {
+          "host": "o1271931.ingest.sentry.io",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "analytics"
+          ],
+          "urls": [
+            "https://o1271931.ingest.sentry.io/4506545531322368"
+          ],
+          "files": [
+            "background.bundle.js"
+          ]
+        },
+        {
+          "host": "onlinesecurity-app.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://onlinesecurity-app.com/"
+          ],
+          "files": [
+            "contentScript.bundle.js",
+            "background.bundle.js"
+          ]
+        },
+        {
+          "host": "onlinesecurityext.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://onlinesecurityext.com/"
+          ],
+          "files": [
+            "background.bundle.js"
+          ]
+        },
+        {
+          "host": "pac.rlpaservices.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://pac.rlpaservices.com/"
+          ],
+          "files": [
+            "background.bundle.js"
+          ]
+        },
+        {
+          "host": "reasonlabs.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://reasonlabs.com/"
+          ],
+          "files": [
+            "background.bundle.js"
+          ]
+        },
+        {
+          "host": "shield.reasonsecurity.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://shield.reasonsecurity.com/ReasonLabs-EPP-setup.exe?aflt="
+          ],
+          "files": [
+            "background.bundle.js"
+          ]
+        },
+        {
+          "host": "tga.reasonlabs.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://tga.reasonlabs.com/"
+          ],
+          "files": [
+            "background.bundle.js"
+          ]
+        },
+        {
+          "host": "ud.reasonsecurity.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://ud.reasonsecurity.com/employee/userinfo?extend=subscriptions&"
+          ],
+          "files": [
+            "background.bundle.js"
+          ]
+        },
+        {
+          "host": "www.instagram.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.instagram.com/"
+          ],
+          "files": [
+            "assets/images/inig.js"
+          ]
+        },
+        {
+          "host": "www.example.com",
+          "called": true,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "http://www.example.com/"
+          ],
+          "files": [
+            "background.bundle.js"
+          ]
+        },
+        {
+          "host": "fb.me",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "http://fb.me/use-check-prop-types",
+            "https://fb.me/react-async-component-lifecycle-hooks"
+          ],
+          "files": [
+            "index.bundle.js"
+          ]
+        },
+        {
+          "host": "reactjs.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "https://reactjs.org/docs/error-decoder.html?invariant="
+          ],
+          "files": [
+            "contentScript.bundle.js",
+            "index.bundle.js"
+          ]
+        },
+        {
+          "host": "www.w3.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "http://www.w3.org/2000/svg",
+            "http://www.w3.org/1999/xlink",
+            "http://www.w3.org/XML/1998/namespace",
+            "http://www.w3.org/1998/Math/MathML",
+            "http://www.w3.org/1999/xhtml"
+          ],
+          "files": [
+            "assets/images/attention-icon-blue.svg",
+            "assets/images/close-white.svg",
+            "assets/images/question-mark.svg"
+          ]
+        }
+      ],
+      "libraries": [
+        {
+          "name": "react-dom",
+          "version": "18.3.1",
+          "path": "contentScript.bundle.js",
+          "detectedBy": "file content",
+          "vulnerabilities": []
+        },
+        {
+          "name": "react-dom",
+          "version": "18.3.1",
+          "path": "index.bundle.js",
+          "detectedBy": "file content",
+          "vulnerabilities": []
+        },
+        {
+          "name": "ua-parser-js",
+          "version": "1.0.38",
+          "path": "background.bundle.js",
+          "detectedBy": "file content",
+          "vulnerabilities": []
+        }
+      ],
+      "files": [
+        {
+          "path": "_metadata/verified_contents.json",
+          "size": 5579,
+          "sha256": "0b1bff7bd2b44150ecf74bc1ae525ef653715343a86819ad4e050e8f680c499b"
+        },
+        {
+          "path": "assets/fonts/noto-sans-bold.woff",
+          "size": 12632,
+          "sha256": "5adee3972bb1a6f74b582f79a5d3b4735e665c00b2e49938a4fb68755e56d9df"
+        },
+        {
+          "path": "assets/fonts/noto-sans-medium.ttf",
+          "size": 583016,
+          "sha256": "9d0511ca54de389e3ef4e8a8accdd94e6fdf73eb144f7bba2017e55924092822"
+        },
+        {
+          "path": "assets/fonts/noto-sans-regular.woff",
+          "size": 12840,
+          "sha256": "8e5f3060067847d71c398a897b8f8aecadbacadec3324b41d6eec5b3014fed89"
+        },
+        {
+          "path": "assets/fonts/noto-sans-semibold.ttf",
+          "size": 583312,
+          "sha256": "6a27c11bf011fbe565c4d5be9ab49d8535c7cfefeb3aa44dad5d1339f68aad1b"
+        },
+        {
+          "path": "assets/fonts/segoe-ui-bold.woff",
+          "size": 20444,
+          "sha256": "d711a54cb4822ccf7926b1a95b7a43107fcfe8ef99a817e6906a1063657c7b28"
+        },
+        {
+          "path": "assets/fonts/segoe-ui.woff",
+          "size": 19904,
+          "sha256": "f424915a692bc5a458d6e7d9c99e4fe0cf5cb8883bd3516b01d4fef5da8d3663"
+        },
+        {
+          "path": "assets/icons/icon-128.png",
+          "size": 9458,
+          "sha256": "61852b1da8c1770fd6c06766ed7f75e56a3dc4e02a83168179a3e9933c17bfec"
+        },
+        {
+          "path": "assets/icons/icon-34.png",
+          "size": 1703,
+          "sha256": "292c12cd12215018116e2115411c55c0bd385e2dd9452a0d805bc394887f9e3c"
+        },
+        {
+          "path": "assets/icons/icon-notification-pwd.png",
+          "size": 24266,
+          "sha256": "4f4cd6118f7512cec34634927976cc7fb85480da9d314bebd46e90e03cdbb4c0"
+        },
+        {
+          "path": "assets/icons/icon-threat-alert.png",
+          "size": 3001,
+          "sha256": "5d66716d54081700f26864c95d6e1134185e93a889ed023505b494f9435b598f"
+        },
+        {
+          "path": "assets/icons/icon-threat.png",
+          "size": 2756,
+          "sha256": "eef9ca55d5ecab35249071b25bd344c4377ec49f93e36275119bd6f7785c105b"
+        },
+        {
+          "path": "assets/icons/icon-upgrade.png",
+          "size": 11380,
+          "sha256": "d7c3419a937f9f64a79a69e5c4059a9c208ef7e62f7d105bd3b4c69ad8b8ba19"
+        },
+        {
+          "path": "assets/images/attention-icon-blue.svg",
+          "size": 4941,
+          "sha256": "9a652deac5a9d4e3d776a61dc8dc1d74f3a95180c38e0ad3253313ecde80e7ee"
+        },
+        {
+          "path": "assets/images/attention-icon.svg",
+          "size": 5776,
+          "sha256": "efa7e6c0c46a6d683af630bf036eaa3371ab9210eeafd07c6e0acb6e66d830f9"
+        },
+        {
+          "path": "assets/images/btn-lightning-stroke.png",
+          "size": 2156,
+          "sha256": "679eccd5b29c4bfcf1d7601a0d03effcf34e19dd9076d6468932160e4449abf9"
+        },
+        {
+          "path": "assets/images/check.svg",
+          "size": 241,
+          "sha256": "98ce9f3ebf75b2ca71e096bd01988540667d9e9636d5512fe17d099d9eba91ea"
+        },
+        {
+          "path": "assets/images/close-blue.svg",
+          "size": 288,
+          "sha256": "9c5c3329378a3bfba29911b873f1d94239f6ac54dffe6bab113b3d51d8dc0ae0"
+        },
+        {
+          "path": "assets/images/close-icon.svg",
+          "size": 283,
+          "sha256": "947325c209b02cbf029b7197985fbf55740d1b4f65242757889827699f646cc3"
+        },
+        {
+          "path": "assets/images/close-white.svg",
+          "size": 288,
+          "sha256": "39c46e8e2da43cc6f31ec85120a8879bee0eefdde9b20ce92d1f5e8733b6eb40"
+        },
+        {
+          "path": "assets/images/gradient.svg",
+          "size": 684,
+          "sha256": "e535c2de774a669e8d1af59726dc80913621e7cf0a39d72b3848136734aed117"
+        },
+        {
+          "path": "assets/images/infb.js",
+          "size": 2802,
+          "sha256": "e6ca0095f297a8a9f5c5ee79f7e2626eab0315cfd4457ffeaf76fb7b2d057f53"
+        },
+        {
+          "path": "assets/images/inig.js",
+          "size": 11202,
+          "sha256": "07ad7f6f73396c2c22106e9388b069bf16de5643d85fbe6466b3b29e5d987bc2"
+        },
+        {
+          "path": "assets/images/intk.js",
+          "size": 1869,
+          "sha256": "5e9ade22f68f8ae1c7095e83a36089ce954c925a157a9314a017739ef3e20e19"
+        },
+        {
+          "path": "assets/images/logo_with_name.svg",
+          "size": 6113,
+          "sha256": "50b8105f05d040108c3165a2adc97353bfbde95331414a03ded0239f999853d9"
+        },
+        {
+          "path": "assets/images/logo-background.svg",
+          "size": 3848,
+          "sha256": "160878520651e0e15d19e21e562dc8627d54993f6f63b1086937c7c8a0c7b90e"
+        },
+        {
+          "path": "assets/images/logo-white.svg",
+          "size": 6105,
+          "sha256": "acfc9127a99a36ca57f7c75af5fa1e6dc1e24d6cf3dab5fbb2172aa4ebf7a0b1"
+        },
+        {
+          "path": "assets/images/question-mark.svg",
+          "size": 506,
+          "sha256": "a149322e3b25416c3e800c34e8fd9fe74fac75908e09c3d5c1f33e6ee1a2416f"
+        },
+        {
+          "path": "background.bundle.js",
+          "size": 1499023,
+          "sha256": "8eb114c985fd69667a60faac9b44c1a8c8251503ed99c70d61bc0c5d58a4b894"
+        },
+        {
+          "path": "content.styles.css",
+          "size": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "contentScript.bundle.js",
+          "size": 692434,
+          "sha256": "3f6a87880265ea42f1c1eb097bdea736ca367b9b4d6487efd0b99a27345671b2"
+        },
+        {
+          "path": "index.bundle.js",
+          "size": 576042,
+          "sha256": "daf84269082ae691bb9c5f17ee8f0c9666b46e4b4d2679d8b3161a68083c0ce3"
+        },
+        {
+          "path": "index.html",
+          "size": 420,
+          "sha256": "4bb7f4972f998216559bf6da5ea9d832d2851cbfb0b678bc872e68a16d55e4aa"
+        },
+        {
+          "path": "manifest.json",
+          "size": 1871,
+          "sha256": "ba0c8f8d8925bbe31a5e81ec23b33c3f80c2d41029bb0ab4a7f3ad2b0c82db57"
+        },
+        {
+          "path": "rules.json",
+          "size": 939,
+          "sha256": "79ecc25acaf4d184958e339a9e48a1f0d187f82a676843dc6a40ff907e1853f3"
+        }
+      ],
+      "manifest": "{\n\"update_url\": \"https://clients2.google.com/service/update2/crx\",\n\"description\":\"Powering your web experience with a reliable, endpoint protection layer.\",\"version\":\"7.6.0\",\"version_name\":\"7.6.0\",\"manifest_version\":3,\"name\":\"Online Security\",\"background\":{\"service_worker\":\"background.bundle.js\"},\"action\":{\"default_icon\":\"assets/icons/icon-34.png\"},\"declarative_net_request\":{\"rule_resources\":[{\"id\":\"ruleset_1\",\"enabled\":true,\"path\":\"rules.json\"}]},\"permissions\":[\"storage\",\"unlimitedStorage\",\"management\",\"tabs\",\"declarativeNetRequest\",\"downloads\",\"downloads.shelf\",\"downloads.open\",\"notifications\",\"webNavigation\",\"contextMenus\",\"contentSettings\",\"browsingData\",\"history\",\"nativeMessaging\",\"idle\",\"alarms\",\"cookies\"],\"host_permissions\":[\"<all_urls>\"],\"icons\":{\"128\":\"assets/icons/icon-128.png\"},\"content_scripts\":[{\"matches\":[\"<all_urls>\"],\"js\":[\"contentScript.bundle.js\"],\"css\":[\"content.styles.css\"]}],\"web_accessible_resources\":[{\"resources\":[\"assets/images/*\",\"assets/fonts/*\",\"assets/icons/*\",\"content.styles.css\"],\"matches\":[\"<all_urls>\"]},{\"resources\":[\"index.html\"],\"matches\":[\"https://*.reasonlabs.com/*\",\"https://onlinesecurity-app.com/*\",\"https://onlinesecurityext.com/*\",\"https://insights.onlinesecurityext.com/*\",\"https://app.getmozo.com/*\"]}],\"externally_connectable\":{\"matches\":[\"https://*.reasonlabs.com/*\",\"https://onlinesecurity-app.com/*\",\"https://onlinesecurityext.com/*\",\"https://insights.onlinesecurityext.com/*\",\"https://app.getmozo.com/*\"]},\"key\":\"MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA10JyiI39paY1JQrrgcKc/a3crhw9fcfS7WEKdiMXx2HTMnuJDW6s5qHPS2uifvsTKO4rdFblLV6pPsinyy/EG9F3LDre7E6VoB4RBKDB/c8elvC8Y4rvTskCu2l4hua+uj8XDAOIZyR8FFyij+MztuswLa9tKLKUC6nmD1X1DCeGgSxWgqAAcEqEeFiSzDD2iwnwuqafkVw06DPZLp2U1IX/ukspJJ37cSwRbg/R993bdFcfxpjIQZyZqIUSjENVatzLqvC4TkrD2270GJ6/JWHn+524oc86avP2B6pIjI3JGYeuQszUWJhn6YfbIvE6Y1Fvwh7nOD1Q1qP54MEoxwIDAQAB\"}",
+      "review": null,
+      "addresses": [],
+      "coverage": {
+        "scripts": 6,
+        "parsed": 6,
+        "textOnly": [],
+        "addressLists": [],
+        "skipped": [],
+        "libraryDataFrom": "2026-12-22"
+      }
+    }
+  ]
+}

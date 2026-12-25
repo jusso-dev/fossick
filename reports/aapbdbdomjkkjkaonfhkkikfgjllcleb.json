@@ -1,0 +1,1057 @@
+{
+  "$schema": "https://fossick.middler.io/schema/results-1.json",
+  "schema": "fossick.results/1",
+  "tool": "Fossick 0.2.0",
+  "exported": "2026-12-23T04:21:56.727Z",
+  "count": 1,
+  "results": [
+    {
+      "schema": "fossick.report/1",
+      "tool": "Fossick 0.2.0",
+      "analysedAt": "2026-12-23T04:21:53.543Z",
+      "identity": {
+        "id": "aapbdbdomjkkjkaonfhkkikfgjllcleb",
+        "name": "Google Translate",
+        "version": "2.0.18",
+        "description": "View translations easily as you browse the web. By the Google Translate team.",
+        "author": "google-translate-chrome-extension-owners@google.com",
+        "homepage": null,
+        "manifestVersion": 3,
+        "browser": "chromium",
+        "icon": "data:image/png;base64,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"
+      },
+      "level": "moderate",
+      "access": {
+        "score": 27,
+        "level": "moderate",
+        "raw": 32,
+        "parts": [
+          {
+            "category": "content-scripts",
+            "severity": "high",
+            "points": 20,
+            "share": 17
+          },
+          {
+            "category": "permissions",
+            "severity": "medium",
+            "points": 12,
+            "share": 10
+          }
+        ]
+      },
+      "code": {
+        "score": 6,
+        "level": "low",
+        "raw": 6,
+        "parts": [
+          {
+            "category": "remote-code",
+            "severity": "low",
+            "points": 2,
+            "share": 2
+          },
+          {
+            "category": "behaviour",
+            "severity": "low",
+            "points": 2,
+            "share": 2
+          },
+          {
+            "category": "network",
+            "severity": "low",
+            "points": 2,
+            "share": 2
+          }
+        ]
+      },
+      "decision": null,
+      "signature": {
+        "status": "store",
+        "signedBy": "Chrome Web Store",
+        "summary": "Signatures verified. Published through Chrome Web Store and unchanged since."
+      },
+      "source": {
+        "name": "aapbdbdomjkkjkaonfhkkikfgjllcleb.crx",
+        "kind": "crx",
+        "size": 1156366,
+        "sha256": "f2717e06e01c458959f5935c45eb2bff9286ca66cff0fc51980803f3a3dbd1fd"
+      },
+      "listing": {
+        "store": "chrome",
+        "url": "https://chromewebstore.google.com/detail/aapbdbdomjkkjkaonfhkkikfgjllcleb",
+        "name": "Google Translate",
+        "publisher": null,
+        "users": "38,000,000",
+        "rating": "3.0",
+        "updated": null
+      },
+      "capabilities": [
+        "Run its own code on every page you visit",
+        "Run code inside pages on the sites it can reach"
+      ],
+      "findings": [
+        {
+          "id": "content-all",
+          "axis": "access",
+          "category": "content-scripts",
+          "severity": "high",
+          "points": 20,
+          "title": "Runs its own code on every page",
+          "detail": "Content scripts load automatically on each matching page and can read what is shown and typed there.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 1,
+              "column": 217,
+              "offset": 216,
+              "length": 17,
+              "excerpt": "…, \"storage\", \"offscreen\", \"scripting\"], \"content_scripts\": [{\"matches\": [\"<all_urls>\"], \"js\": [\"bubble_compiled.js\"], \"css\": [\"bubble_gss.css\"], \"all_frames\": true}], \"background\":…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:scripting",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can run code inside pages on the sites it can reach",
+          "detail": "Run code inside pages on the sites it can reach.",
+          "api": "scripting",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 1,
+              "column": 203,
+              "offset": 202,
+              "length": 11,
+              "excerpt": "…\"contextMenus\", \"storage\", \"offscreen\", \"scripting\"], \"content_scripts\": [{\"matches\": [\"<all_urls>\"], \"js\": [\"bubble_compiled.js\"], \"css\": [\"bubble_gss.css\"], \"all_frames\": true}],…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:activeTab",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "low",
+          "points": 2,
+          "title": "Can reach the current tab when you click the extension",
+          "detail": "Reach the current tab when you click the extension.",
+          "api": "activeTab",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 1,
+              "column": 150,
+              "offset": 149,
+              "length": 11,
+              "excerpt": "…8969005060131950570__\", \"permissions\": [\"activeTab\", \"contextMenus\", \"storage\", \"offscreen\", \"scripting\"], \"content_scripts\": [{\"matches\": [\"<all_urls>\"], \"js\": [\"bubble_compiled.j…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:offscreen",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "low",
+          "points": 2,
+          "title": "Can run hidden pages in the background",
+          "detail": "Run hidden pages in the background.",
+          "api": "offscreen",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 1,
+              "column": 190,
+              "offset": 189,
+              "length": 11,
+              "excerpt": "…\"activeTab\", \"contextMenus\", \"storage\", \"offscreen\", \"scripting\"], \"content_scripts\": [{\"matches\": [\"<all_urls>\"], \"js\": [\"bubble_compiled.js\"], \"css\": [\"bubble_gss.css\"], \"all_fra…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "eval",
+          "axis": "code",
+          "category": "remote-code",
+          "severity": "low",
+          "points": 2,
+          "title": "Runs text as code",
+          "detail": "eval or the Function constructor turns a string into running code. If that string can come from a server or a page, so can the behaviour. This extension's policy blocks it on its own pages, so these are probably unused library fallbacks.",
+          "api": null,
+          "attack": null,
+          "count": 12,
+          "evidence": [
+            {
+              "path": "options_compiled.js",
+              "line": 117,
+              "column": 207,
+              "offset": 48156,
+              "length": 61,
+              "excerpt": "…;goog.loadModuleFromSource_=function(a){eval(goog.CLOSURE_EVAL_PREFILTER_.createScript(arguments[1]));return a};goog.normalizePath_=function(a){a=a.split(\"/\");for(var b=0;b<a.lengt…"
+            },
+            {
+              "path": "options_compiled.js",
+              "line": 122,
+              "column": 475,
+              "offset": 50640,
+              "length": 11,
+              "excerpt": "…Date.now()};goog.globalEval=function(a){(0,eval)(a)};"
+            },
+            {
+              "path": "bubble_compiled.js",
+              "line": 117,
+              "column": 207,
+              "offset": 48156,
+              "length": 61,
+              "excerpt": "…;goog.loadModuleFromSource_=function(a){eval(goog.CLOSURE_EVAL_PREFILTER_.createScript(arguments[1]));return a};goog.normalizePath_=function(a){a=a.split(\"/\");for(var b=0;b<a.lengt…"
+            },
+            {
+              "path": "bubble_compiled.js",
+              "line": 122,
+              "column": 475,
+              "offset": 50640,
+              "length": 11,
+              "excerpt": "…Date.now()};goog.globalEval=function(a){(0,eval)(a)};"
+            },
+            {
+              "path": "bubble_compiled.js",
+              "line": 5214,
+              "column": 230,
+              "offset": 2378528,
+              "length": 15,
+              "excerpt": "…contents$goog$json_isValid(a))try{var c=eval(\"(\"+a+\")\");b&&module$contents$goog$json_errorLoggerInternal(\"Invalid JSON: \"+a,b);return c}catch(d){}throw Error(\"Invalid JSON string:…"
+            },
+            {
+              "path": "offscreen_compiled.js",
+              "line": 63,
+              "column": 221,
+              "offset": 26455,
+              "length": 61,
+              "excerpt": "…;goog.loadModuleFromSource_=function(a){eval(goog.CLOSURE_EVAL_PREFILTER_.createScript(arguments[1]));return a};goog.normalizePath_=function(a){a=a.split(\"/\");for(var b=0;b<a.lengt…"
+            },
+            {
+              "path": "offscreen_compiled.js",
+              "line": 68,
+              "column": 465,
+              "offset": 28929,
+              "length": 11,
+              "excerpt": "…Date.now()};goog.globalEval=function(a){(0,eval)(a)};"
+            },
+            {
+              "path": "main_compiled.js",
+              "line": 112,
+              "column": 207,
+              "offset": 46098,
+              "length": 61,
+              "excerpt": "…;goog.loadModuleFromSource_=function(a){eval(goog.CLOSURE_EVAL_PREFILTER_.createScript(arguments[1]));return a};goog.normalizePath_=function(a){a=a.split(\"/\");for(var b=0;b<a.lengt…"
+            },
+            {
+              "path": "main_compiled.js",
+              "line": 117,
+              "column": 475,
+              "offset": 48582,
+              "length": 11,
+              "excerpt": "…Date.now()};goog.globalEval=function(a){(0,eval)(a)};"
+            },
+            {
+              "path": "popup_compiled.js",
+              "line": 117,
+              "column": 207,
+              "offset": 48156,
+              "length": 61,
+              "excerpt": "…;goog.loadModuleFromSource_=function(a){eval(goog.CLOSURE_EVAL_PREFILTER_.createScript(arguments[1]));return a};goog.normalizePath_=function(a){a=a.split(\"/\");for(var b=0;b<a.lengt…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "html-sink",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Writes HTML built at run time",
+          "detail": "If page or server content reaches innerHTML unfiltered, it can lead to script injection. Common in ordinary code, so treat this as a pointer for manual review.",
+          "api": null,
+          "attack": null,
+          "count": 15,
+          "evidence": [
+            {
+              "path": "options_compiled.js",
+              "line": 3050,
+              "column": 310,
+              "offset": 1345636,
+              "length": 106,
+              "excerpt": "…lements$element_throwIfScriptOrStyle(a);a.innerHTML=(0,module$exports$google3$third_party$javascript$safevalues$internals$html_impl.unwrapHtml)(b)}"
+            },
+            {
+              "path": "options_compiled.js",
+              "line": 3052,
+              "column": 249,
+              "offset": 1346190,
+              "length": 106,
+              "excerpt": "…lements$element_throwIfScriptOrStyle(c);a.outerHTML=(0,module$exports$google3$third_party$javascript$safevalues$internals$html_impl.unwrapHtml)(b)}module$exports$google3$third_part…"
+            },
+            {
+              "path": "options_compiled.js",
+              "line": 3053,
+              "column": 293,
+              "offset": 1346787,
+              "length": 118,
+              "excerpt": "…lements$element_throwIfScriptOrStyle(d);a.insertAdjacentHTML(b,(0,module$exports$google3$third_party$javascript$safevalues$internals$html_impl.unwrapHtml)(c))}"
+            },
+            {
+              "path": "options_compiled.js",
+              "line": 3570,
+              "column": 67,
+              "offset": 1592250,
+              "length": 92,
+              "excerpt": "…oog$soy_unsafeSetInnerHtmlInternal(a,b){a.innerHTML=(0,module$exports$google3$third_party$javascript$safevalues$index.unwrapHtml)(b)}"
+            },
+            {
+              "path": "options_compiled.js",
+              "line": 3637,
+              "column": 308,
+              "offset": 1622999,
+              "length": 13,
+              "excerpt": "…ustedTypes?goog.dom.setTextContent(a,b):a.innerHTML=b};goog.style.setPreWrap=function(a){a.style.whiteSpace=goog.userAgent.GECKO?\"-moz-pre-wrap\":\"pre-wrap\"};"
+            },
+            {
+              "path": "bubble_compiled.js",
+              "line": 3832,
+              "column": 310,
+              "offset": 1714733,
+              "length": 106,
+              "excerpt": "…lements$element_throwIfScriptOrStyle(a);a.innerHTML=(0,module$exports$google3$third_party$javascript$safevalues$internals$html_impl.unwrapHtml)(b)}"
+            },
+            {
+              "path": "bubble_compiled.js",
+              "line": 3834,
+              "column": 249,
+              "offset": 1715287,
+              "length": 106,
+              "excerpt": "…lements$element_throwIfScriptOrStyle(c);a.outerHTML=(0,module$exports$google3$third_party$javascript$safevalues$internals$html_impl.unwrapHtml)(b)}module$exports$google3$third_part…"
+            },
+            {
+              "path": "bubble_compiled.js",
+              "line": 3835,
+              "column": 293,
+              "offset": 1715884,
+              "length": 118,
+              "excerpt": "…lements$element_throwIfScriptOrStyle(d);a.insertAdjacentHTML(b,(0,module$exports$google3$third_party$javascript$safevalues$internals$html_impl.unwrapHtml)(c))}"
+            },
+            {
+              "path": "bubble_compiled.js",
+              "line": 4697,
+              "column": 67,
+              "offset": 2132185,
+              "length": 92,
+              "excerpt": "…oog$soy_unsafeSetInnerHtmlInternal(a,b){a.innerHTML=(0,module$exports$google3$third_party$javascript$safevalues$index.unwrapHtml)(b)}"
+            },
+            {
+              "path": "bubble_compiled.js",
+              "line": 4764,
+              "column": 308,
+              "offset": 2162934,
+              "length": 13,
+              "excerpt": "…ustedTypes?goog.dom.setTextContent(a,b):a.innerHTML=b};goog.style.setPreWrap=function(a){a.style.whiteSpace=goog.userAgent.GECKO?\"-moz-pre-wrap\":\"pre-wrap\"};"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "network-insecure",
+          "axis": "code",
+          "category": "network",
+          "severity": "low",
+          "points": 2,
+          "title": "Has unencrypted web addresses",
+          "detail": "Anything loaded over http:// can be read or changed in transit. Some may be plain links. Found: fonts.googleapis.com, translate.google.com and www.google.com.",
+          "api": null,
+          "attack": null,
+          "count": 3,
+          "evidence": [
+            {
+              "path": "popup.html",
+              "line": 5,
+              "column": 5,
+              "offset": 54,
+              "length": null,
+              "excerpt": "http://fonts.googleapis.com/css?family=Roboto"
+            },
+            {
+              "path": "options.html",
+              "line": 39,
+              "column": 25,
+              "offset": 1239,
+              "length": null,
+              "excerpt": "http://translate.google.com/"
+            },
+            {
+              "path": "options.html",
+              "line": 40,
+              "column": 45,
+              "offset": 1354,
+              "length": null,
+              "excerpt": "http://www.google.com/privacy.html"
+            }
+          ],
+          "links": []
+        }
+      ],
+      "permissions": [
+        {
+          "name": "scripting",
+          "severity": "medium",
+          "summary": "Run code inside pages on the sites it can reach.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "activeTab",
+          "severity": "low",
+          "summary": "Reach the current tab when you click the extension.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        },
+        {
+          "name": "offscreen",
+          "severity": "low",
+          "summary": "Run hidden pages in the background.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "contextMenus",
+          "severity": "info",
+          "summary": "Add items to the right-click menu.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "storage",
+          "severity": "info",
+          "summary": "Save its own settings.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        }
+      ],
+      "hosts": [
+        {
+          "pattern": "<all_urls>",
+          "scope": "all",
+          "host": "every site",
+          "sensitive": null,
+          "from": "content script"
+        }
+      ],
+      "contentScripts": [
+        {
+          "matches": [
+            "<all_urls>"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "bubble_compiled.js"
+          ],
+          "css": [
+            "bubble_gss.css"
+          ],
+          "runAt": "document_idle",
+          "allFrames": true,
+          "world": "ISOLATED",
+          "scope": "all"
+        }
+      ],
+      "csp": [
+        {
+          "scope": "extension pages",
+          "declared": false,
+          "raw": "script-src 'self'; object-src 'self'",
+          "directives": [
+            {
+              "name": "script-src",
+              "values": [
+                "'self'"
+              ]
+            },
+            {
+              "name": "object-src",
+              "values": [
+                "'self'"
+              ]
+            }
+          ]
+        }
+      ],
+      "endpoints": [
+        {
+          "host": "csp.withgoogle.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://csp.withgoogle.com/csp/lcreport/"
+          ],
+          "files": [
+            "options_compiled.js",
+            "bubble_compiled.js",
+            "main_compiled.js"
+          ]
+        },
+        {
+          "host": "fonts.googleapis.com",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "insecure"
+          ],
+          "urls": [
+            "http://fonts.googleapis.com/css?family=Roboto"
+          ],
+          "files": [
+            "popup.html"
+          ]
+        },
+        {
+          "host": "github.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://github.com/google/closure-library/wiki/goog.module:-an-ES6-module-like-alternative-to-goog.provide",
+            "https://github.com/google/safevalues/issues"
+          ],
+          "files": [
+            "options_compiled.js",
+            "bubble_compiled.js",
+            "main_compiled.js"
+          ]
+        },
+        {
+          "host": "ssl.gstatic.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://ssl.gstatic.com/translate/google_translate_logo.png"
+          ],
+          "files": [
+            "options.html"
+          ]
+        },
+        {
+          "host": "support.google.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://support.google.com/chrome/answer/173424",
+            "https://support.google.com/chrome/answer/173424?hl="
+          ],
+          "files": [
+            "popup.html",
+            "bubble_compiled.js",
+            "popup_compiled.js"
+          ]
+        },
+        {
+          "host": "translate-pa.googleapis.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://translate-pa.googleapis.com/v1/supportedLanguages",
+            "https://translate-pa.googleapis.com/v1/textToSpeech",
+            "https://translate-pa.googleapis.com/"
+          ],
+          "files": [
+            "options_compiled.js",
+            "bubble_compiled.js",
+            "main_compiled.js"
+          ]
+        },
+        {
+          "host": "translate.google.com",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "insecure"
+          ],
+          "urls": [
+            "https://translate.google.com/?source=gtx",
+            "http://translate.google.com/",
+            "https://translate.google.com/?source=",
+            "http://translate.google.com/translate?sl=&tl=&hl=&u=",
+            "http://translate.google.com/translate?sl=&tl=&hl="
+          ],
+          "files": [
+            "popup.html",
+            "options.html",
+            "options_compiled.js"
+          ]
+        },
+        {
+          "host": "translate.googleapis.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://translate.googleapis.com/"
+          ],
+          "files": [
+            "bubble_compiled.js",
+            "popup_compiled.js"
+          ]
+        },
+        {
+          "host": "www.google.com",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "insecure"
+          ],
+          "urls": [
+            "http://www.google.com/privacy.html"
+          ],
+          "files": [
+            "options.html"
+          ]
+        },
+        {
+          "host": "example.com",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "https://example.com/"
+          ],
+          "files": [
+            "options_compiled.js",
+            "bubble_compiled.js",
+            "main_compiled.js"
+          ]
+        },
+        {
+          "host": "www.w3.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "http://www.w3.org/2000/svg",
+            "http://www.w3.org/1999/xhtml",
+            "http://www.w3.org/1998/Math/MathML",
+            "http://www.w3.org/TR/wai-aria/roles"
+          ],
+          "files": [
+            "options_compiled.js",
+            "bubble_compiled.js",
+            "main_compiled.js"
+          ]
+        }
+      ],
+      "libraries": [],
+      "files": [
+        {
+          "path": "_locales/am/messages.json",
+          "size": 7819,
+          "sha256": "da62f0830bdef1344202fd404031b5abb8c6965dfc92abf10e8b596167a570d2"
+        },
+        {
+          "path": "_locales/ar/messages.json",
+          "size": 7335,
+          "sha256": "308eb77c189864cabd43ded6d10ce1914bb4d3e214f3b645e7b6afe8beb535da"
+        },
+        {
+          "path": "_locales/bg/messages.json",
+          "size": 8014,
+          "sha256": "47dc04f526b3b0007e922ab60adce08c017f3301ab963033f78433e9a9f4d0ff"
+        },
+        {
+          "path": "_locales/bn/messages.json",
+          "size": 7492,
+          "sha256": "5d79afd4589288bee731f1a995f1c21077c5d2ba58658764415bfef19db28f9b"
+        },
+        {
+          "path": "_locales/ca/messages.json",
+          "size": 3859,
+          "sha256": "169b83278bf193bb3352cab6342158be7abe29e53f6ccecc043c307b574cf78d"
+        },
+        {
+          "path": "_locales/cs/messages.json",
+          "size": 4319,
+          "sha256": "0e786dffe9a65e63eb431dd91e51f34f3531681dedfebd39714c4e1b2b6c635e"
+        },
+        {
+          "path": "_locales/da/messages.json",
+          "size": 3784,
+          "sha256": "bd20ba44d6b1da172fc40cb1444e6ad556114f7299ff198a7ed265271cc48bb5"
+        },
+        {
+          "path": "_locales/de/messages.json",
+          "size": 3975,
+          "sha256": "8ee993823a59d9f11392135de2b9e2d38589910d5d2d3645b6029e6b2ab1ae84"
+        },
+        {
+          "path": "_locales/el/messages.json",
+          "size": 8466,
+          "sha256": "f4e6b105cf320115c0ad0814d125a4b69ce6a3a273506ee84f9d908d5704a261"
+        },
+        {
+          "path": "_locales/en_GB/messages.json",
+          "size": 3549,
+          "sha256": "9f284d8e99abee61d13f7f00c89741826123d2fef12f6177236d60406162a5ae"
+        },
+        {
+          "path": "_locales/en/messages.json",
+          "size": 3550,
+          "sha256": "6cd30840a86737b6c0151a2b95786fc16e6b58be0bb7e18f0fa2e83da22d3781"
+        },
+        {
+          "path": "_locales/es_419/messages.json",
+          "size": 3934,
+          "sha256": "4fbdbff012fc4b3562df9c5e92fe244b78b877ad0d17926ba8e8b348d60716bf"
+        },
+        {
+          "path": "_locales/es/messages.json",
+          "size": 3952,
+          "sha256": "e48720302848efc5f07536a11fecc2a4a22d61f86fd84a77d4c1944a8478d7d6"
+        },
+        {
+          "path": "_locales/et/messages.json",
+          "size": 3740,
+          "sha256": "8b3190475cf45d64e41065c064b7eda10dc307000086cd238d4d92c095efe38d"
+        },
+        {
+          "path": "_locales/fa/messages.json",
+          "size": 7233,
+          "sha256": "984b4c5b10f102a315ecd933d7f0e76249b532251e9d1d46d6944896073f1703"
+        },
+        {
+          "path": "_locales/fi/messages.json",
+          "size": 4044,
+          "sha256": "192b81cd3319338338d7eabbbee93999cf49564c21a12efc4aff54ab6b602510"
+        },
+        {
+          "path": "_locales/fil/messages.json",
+          "size": 3715,
+          "sha256": "6f107cfa285dda0feee2affa9c4345f87643938e8d8cd21b322e63fd21a5974e"
+        },
+        {
+          "path": "_locales/fr/messages.json",
+          "size": 4057,
+          "sha256": "b2d7a9da683dc8943a81c853c81f1066ad2f3c54bb12efebc6a88251edc96b94"
+        },
+        {
+          "path": "_locales/gu/messages.json",
+          "size": 7175,
+          "sha256": "73f6d0a1a4e3e2974457c9fb12ecf888700b2e8f44ed42e08d6d3b3adbaca3a6"
+        },
+        {
+          "path": "_locales/hi/messages.json",
+          "size": 7684,
+          "sha256": "a791fa9b77f1e25e8d8eb460738704df6aef765f9fc7205458324ef29df248f0"
+        },
+        {
+          "path": "_locales/hr/messages.json",
+          "size": 3814,
+          "sha256": "940713334848cd24212ecd2d8695cfe20daac41d48aa93c5868e592f4621ed88"
+        },
+        {
+          "path": "_locales/hu/messages.json",
+          "size": 4453,
+          "sha256": "1a7996b861c304b16666fe410eb7cf183b31f753e4fe7598b7c10284066617a0"
+        },
+        {
+          "path": "_locales/id/messages.json",
+          "size": 3644,
+          "sha256": "0ed03a4158b9e18fff9f9ea685f86bc8bac971c94653dad964b2cd149c1ed919"
+        },
+        {
+          "path": "_locales/it/messages.json",
+          "size": 3780,
+          "sha256": "4fe203d8c126dcea1d4b37ffb2688ebc957036d3a7c2d5d85c181b7f88809b8f"
+        },
+        {
+          "path": "_locales/iw/messages.json",
+          "size": 7219,
+          "sha256": "8cb807139e01401569f734071119266bac4eba7a43aabde59470bc7c455b549d"
+        },
+        {
+          "path": "_locales/ja/messages.json",
+          "size": 5066,
+          "sha256": "6502849fea4b539a49610c0187aac1057224049cf78990fcb66d94d18d566ac7"
+        },
+        {
+          "path": "_locales/kn/messages.json",
+          "size": 7509,
+          "sha256": "b4c376295ef625343fd447d563e7a00e17327f99cf103c86f165e369047a53d3"
+        },
+        {
+          "path": "_locales/ko/messages.json",
+          "size": 4975,
+          "sha256": "88111ae187258f9be00639cc956430562f7359589518e140503fe06c8153bbdc"
+        },
+        {
+          "path": "_locales/lt/messages.json",
+          "size": 4321,
+          "sha256": "053cb12749b0f483df01406c63a90c023ced6ff955456aa4849a61e1804ca0cb"
+        },
+        {
+          "path": "_locales/lv/messages.json",
+          "size": 4183,
+          "sha256": "d6aa80af1dae931d0ce20401dae8e7ebde40f9dab2772217d0d795ed612312ca"
+        },
+        {
+          "path": "_locales/ml/messages.json",
+          "size": 8630,
+          "sha256": "cc785b2db7f5bdbb9434a789325ec4656cbcf95555c7a6862256bfd59219f01a"
+        },
+        {
+          "path": "_locales/mr/messages.json",
+          "size": 7164,
+          "sha256": "e915d02b263327a1e200c1853c1137d935e6e2da5188a7d721c99df37bc2a6ca"
+        },
+        {
+          "path": "_locales/ms/messages.json",
+          "size": 3713,
+          "sha256": "8ba18f7ee2a5dbaef2240529a57f7d835bc3fcf514e143ada56e31e86971ef20"
+        },
+        {
+          "path": "_locales/nl/messages.json",
+          "size": 3672,
+          "sha256": "5675103aadc145c9f634b9a2f22b604fd3018d1d5ada78d271546d4397bd5f21"
+        },
+        {
+          "path": "_locales/no/messages.json",
+          "size": 3810,
+          "sha256": "ca04cdc7dddd871583f0acde38a839e3fc20d82d5ba7369f2478d10f85a4e0a9"
+        },
+        {
+          "path": "_locales/pl/messages.json",
+          "size": 4033,
+          "sha256": "fdb11d9e8fcee9d6386cf83f76a3d234f05e0eddf2ea28c2449938f4fcd31384"
+        },
+        {
+          "path": "_locales/pt_BR/messages.json",
+          "size": 3897,
+          "sha256": "1623e9b1e2e7932109d071b018a3f5370394d7d14cb54063d7d29df97630ba02"
+        },
+        {
+          "path": "_locales/pt_PT/messages.json",
+          "size": 3839,
+          "sha256": "d4c3c1fe5c1ecf019fc99d8f034e9bd435c6fab3dcf86fc7f2936f25a731aad8"
+        },
+        {
+          "path": "_locales/ro/messages.json",
+          "size": 4001,
+          "sha256": "943cadb00f1cd6c2e7c2c0d1dca10b396bde01ee291ceecae55c3efe5ad89d80"
+        },
+        {
+          "path": "_locales/ru/messages.json",
+          "size": 7823,
+          "sha256": "5732971fd9d3f7c207ea874d4f9ff0d371be6cf9b69a5599ea0957c25d28dfa3"
+        },
+        {
+          "path": "_locales/sk/messages.json",
+          "size": 4113,
+          "sha256": "7bcc9617462dfbe7524ad3e15fb20e2b73bad21415449ded99e6a3813d188a2a"
+        },
+        {
+          "path": "_locales/sl/messages.json",
+          "size": 3829,
+          "sha256": "61ae197e931206a5fb93a792e751a4e0cb155bfcef007b8b439ad95e607d26c5"
+        },
+        {
+          "path": "_locales/sr/messages.json",
+          "size": 7237,
+          "sha256": "a425fb30669cbcff567d1a0d98f2c9138913b9ee43a39da1076107bad25aa144"
+        },
+        {
+          "path": "_locales/sv/messages.json",
+          "size": 3945,
+          "sha256": "ad0c9ce3769a72634d07769a67b79cb46f0d37cd5c58b565272dc43130a8e822"
+        },
+        {
+          "path": "_locales/sw/messages.json",
+          "size": 3687,
+          "sha256": "de479704ee9abeaa7098700f58742cb6c48d33cbc1a4cf0d37a0f106048c9c79"
+        },
+        {
+          "path": "_locales/ta/messages.json",
+          "size": 8820,
+          "sha256": "29d4f7f251d1367683002adbbed94ac595a5d05c8b686290d68809d59c18597d"
+        },
+        {
+          "path": "_locales/te/messages.json",
+          "size": 7709,
+          "sha256": "1b96dca8d51697a921848a1f7eae931f2a91f9290e0aabf30c16b8888a879e91"
+        },
+        {
+          "path": "_locales/th/messages.json",
+          "size": 6840,
+          "sha256": "b27c97df3a3f552e567959a2e201ffdfc3145ceefb9d5620179ccb667ca05a47"
+        },
+        {
+          "path": "_locales/tr/messages.json",
+          "size": 4065,
+          "sha256": "0123d5319ebc49d7f38312a0736a8108ce37eaac4450425b13b7d8e415696f2f"
+        },
+        {
+          "path": "_locales/uk/messages.json",
+          "size": 8085,
+          "sha256": "06cbbcad90256bd734de4c2f2e841ff747562b4c45cfab08b7b963c77303f3d5"
+        },
+        {
+          "path": "_locales/vi/messages.json",
+          "size": 4745,
+          "sha256": "8f447ddd3d6bfdc08dd00263b174eb6c6529586e5b30a83d2c3c72263b7d3174"
+        },
+        {
+          "path": "_locales/zh_CN/messages.json",
+          "size": 4319,
+          "sha256": "21f853bba98b5c40f37d42518ea24b2309c56586839ad4a8fa43b4d3ab2cabd3"
+        },
+        {
+          "path": "_locales/zh_TW/messages.json",
+          "size": 4452,
+          "sha256": "d3ba807f6066fc5104c22a1636371f09ea39d9fcda231aad148c0e08cc7c9c34"
+        },
+        {
+          "path": "bubble_compiled.js",
+          "size": 2449496,
+          "sha256": "d315d7c65c64265b1ba369bb9465d307f1d5e4f7fbed7e44c18a29d2a9a8e13f"
+        },
+        {
+          "path": "bubble_gss.css",
+          "size": 4903,
+          "sha256": "a1cf9935908ebdd5f1d89e5318bfef690ad3f44b8f9f021c2f095d7a3bb1be13"
+        },
+        {
+          "path": "icons/128.png",
+          "size": 6386,
+          "sha256": "fb5df7ab5e7450ab03312b504c1cf152bcb64350ec8bf8089cd7a6b4bc419b27"
+        },
+        {
+          "path": "icons/16.png",
+          "size": 679,
+          "sha256": "98ee70457aa094f861b65b44c9ff60f60dd03eb3859c94cf296f6e7728b62374"
+        },
+        {
+          "path": "icons/19.png",
+          "size": 782,
+          "sha256": "dbeabb6b17623afc22ca07ff7279b5c9db2576e2a151c5ee06789485c0b09f2d"
+        },
+        {
+          "path": "icons/32.png",
+          "size": 1420,
+          "sha256": "bc03e2ec968f2107409eea53ee11bd013aae008003bd65717e0a9335c0a33d59"
+        },
+        {
+          "path": "icons/38.png",
+          "size": 1703,
+          "sha256": "8c64df0d3152d1515620feff93d2a036e5b4bc5b9b976349211a4f08e30a52fb"
+        },
+        {
+          "path": "icons/48.png",
+          "size": 1847,
+          "sha256": "5fe03bfd95a2d4e640ed7d04dcb08ef991c327a5ab6f6fdb9eb06e1efc76af30"
+        },
+        {
+          "path": "icons/audio.png",
+          "size": 294,
+          "sha256": "787639e3e816ca55490047c62a320e0e7c0cdfce44407baee1d0adff57cd1522"
+        },
+        {
+          "path": "icons/new_translation.png",
+          "size": 307,
+          "sha256": "608379d37a164a406b77e83066a49ce6c2b60ede4d4cf93239c57358e76162e2"
+        },
+        {
+          "path": "main_compiled.js",
+          "size": 1296101,
+          "sha256": "96eac93a0f13be20a8325a1fd13b1874667e82f7344608581947a5230b1aaf48"
+        },
+        {
+          "path": "manifest.json",
+          "size": 1021,
+          "sha256": "62a95197318a5950852ea121dfa6cfdb6eef973887204394c789ce6bf8ff678b"
+        },
+        {
+          "path": "offscreen_compiled.js",
+          "size": 35860,
+          "sha256": "bfae235071c12d222d066234a2420fb0ab34e425589bc96da24608fc63d34166"
+        },
+        {
+          "path": "offscreen.html",
+          "size": 46,
+          "sha256": "6ba1d83fc30638d9febc2dae3d3120a8a4df4a4a7cc2a225697862324bc75cc7"
+        },
+        {
+          "path": "options_compiled.js",
+          "size": 1858163,
+          "sha256": "439befd10d2f113fe4c4de701b77515c64d08f47b87bd0e9a58ee9cdec6c82d3"
+        },
+        {
+          "path": "options_css_compiled.css",
+          "size": 19053,
+          "sha256": "a7202218ea2c955bf5aa43caf3470216b55ee7c1ae268539b8e67ce30025840e"
+        },
+        {
+          "path": "options.html",
+          "size": 1449,
+          "sha256": "9fa31dc342721659c6dc305fb5b5885690db58dbc40a05278331729f6541e5b6"
+        },
+        {
+          "path": "popup_compiled.js",
+          "size": 2425454,
+          "sha256": "4d833662f2a02202f1d40cafc27c2ba006717efaa607912c25a988c71d6ed01e"
+        },
+        {
+          "path": "popup_css_compiled.css",
+          "size": 16376,
+          "sha256": "fb48695ac7ee9835367bbf0268e486eaa0c1056c9d5676c26e0555d33d3d3798"
+        },
+        {
+          "path": "popup.html",
+          "size": 1149,
+          "sha256": "58f83d84263b1594e64844d2b2490fd01631aaa6ef740981b91e26698bcdc448"
+        }
+      ],
+      "manifest": "{\"manifest_version\": 3, \"description\": \"__MSG_5636646071825253269__\", \"default_locale\": \"en\", \"name\": \"__MSG_8969005060131950570__\", \"permissions\": [\"activeTab\", \"contextMenus\", \"storage\", \"offscreen\", \"scripting\"], \"content_scripts\": [{\"matches\": [\"<all_urls>\"], \"js\": [\"bubble_compiled.js\"], \"css\": [\"bubble_gss.css\"], \"all_frames\": true}], \"background\": {\"service_worker\": \"main_compiled.js\"}, \"version\": \"2.0.18\", \"action\": {\"default_icon\": {\"19\": \"icons/19.png\", \"38\": \"icons/38.png\"}, \"default_title\": \"__MSG_2509634311667449183__\", \"default_popup\": \"popup.html\"}, \"web_accessible_resources\": [{\"resources\": [\"popup_css_compiled.css\"], \"matches\": [\"<all_urls>\"]}], \"options_page\": \"options.html\", \"minimum_chrome_version\": \"115\", \"icons\": {\"16\": \"icons/16.png\", \"19\": \"icons/19.png\", \"32\": \"icons/32.png\", \"38\": \"icons/38.png\", \"48\": \"icons/48.png\", \"128\": \"icons/128.png\"}, \"update_url\": \"https://clients2.google.com/service/update2/crx\", \"author\": {\"email\": \"google-translate-chrome-extension-owners@google.com\"}}",
+      "review": null,
+      "addresses": [],
+      "coverage": {
+        "scripts": 5,
+        "parsed": 5,
+        "textOnly": [],
+        "addressLists": [],
+        "skipped": [],
+        "libraryDataFrom": "2026-12-22"
+      }
+    }
+  ]
+}

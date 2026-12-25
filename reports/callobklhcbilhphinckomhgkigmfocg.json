@@ -1,0 +1,1168 @@
+{
+  "$schema": "https://fossick.middler.io/schema/results-1.json",
+  "schema": "fossick.results/1",
+  "tool": "Fossick 0.2.0",
+  "exported": "2026-12-23T04:23:10.231Z",
+  "count": 1,
+  "results": [
+    {
+      "schema": "fossick.report/1",
+      "tool": "Fossick 0.2.0",
+      "analysedAt": "2026-12-23T04:23:08.530Z",
+      "identity": {
+        "id": "callobklhcbilhphinckomhgkigmfocg",
+        "name": "Endpoint Verification",
+        "version": "1.140.0",
+        "description": "Allows Google Workspace administrators to view laptop and desktop status, including OS, device, and user information.",
+        "author": "secureconnect-cws-publishing@google.com",
+        "homepage": null,
+        "manifestVersion": 3,
+        "browser": "chromium",
+        "icon": "data:image/png;base64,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"
+      },
+      "level": "very high",
+      "access": {
+        "score": 75,
+        "level": "very high",
+        "raw": 140,
+        "parts": [
+          {
+            "category": "permissions",
+            "severity": "high",
+            "points": 100,
+            "share": 53
+          },
+          {
+            "category": "sites",
+            "severity": "high",
+            "points": 20,
+            "share": 11
+          },
+          {
+            "category": "surface",
+            "severity": "high",
+            "points": 20,
+            "share": 11
+          }
+        ]
+      },
+      "code": {
+        "score": 30,
+        "level": "moderate",
+        "raw": 36,
+        "parts": [
+          {
+            "category": "behaviour",
+            "severity": "medium",
+            "points": 20,
+            "share": 17
+          },
+          {
+            "category": "remote-code",
+            "severity": "medium",
+            "points": 8,
+            "share": 7
+          },
+          {
+            "category": "libraries",
+            "severity": "medium",
+            "points": 8,
+            "share": 6
+          }
+        ]
+      },
+      "decision": null,
+      "signature": {
+        "status": "store",
+        "signedBy": "Chrome Web Store",
+        "summary": "Signatures verified. Published through Chrome Web Store and unchanged since."
+      },
+      "source": {
+        "name": "callobklhcbilhphinckomhgkigmfocg.crx",
+        "kind": "crx",
+        "size": 1374197,
+        "sha256": "617bdda6bc41ac9e177691d489c22de458fa38bd738e792d964c61b99c151eed"
+      },
+      "listing": {
+        "store": "chrome",
+        "url": "https://chromewebstore.google.com/detail/callobklhcbilhphinckomhgkigmfocg",
+        "name": "Endpoint Verification",
+        "publisher": null,
+        "users": "10,000,000",
+        "rating": "3.0",
+        "updated": null
+      },
+      "capabilities": [
+        "Read and change pages on google.com",
+        "Create and use enterprise certificates on managed devices",
+        "Exchange messages with a program installed on the computer, outside the browser sandbox",
+        "Use client certificates managed by the device",
+        "Read and change cookies, including sign-in sessions, for the sites it can reach",
+        "Read managed device identifiers",
+        "Request OAuth tokens for the signed-in account",
+        "Read the signed-in account's email address"
+      ],
+      "findings": [
+        {
+          "id": "sites-sensitive",
+          "axis": "access",
+          "category": "sites",
+          "severity": "high",
+          "points": 20,
+          "title": "Has access to Google sign-in",
+          "detail": "These sites hold mail, files, money, code or sign-in details. Confirm the extension needs them for what it says it does.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 1,
+              "column": 588,
+              "offset": 587,
+              "length": 18,
+              "excerpt": "…n_description__\", \"host_permissions\": [\"*://*.google.com/*\"], \"icons\": {\"128\": \"icon_128_normal.png\", \"19\": \"icon_19_normal.png\", \"38\": \"icon_38_normal.png\", \"512\": \"icon_512_norma…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:enterprise.platformKeys",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "high",
+          "points": 20,
+          "title": "Can create and use enterprise certificates on managed devices",
+          "detail": "Create and use enterprise certificates on managed devices.",
+          "api": "enterprise.platformKeys",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 1,
+              "column": 1130,
+              "offset": 1129,
+              "length": 25,
+              "excerpt": "…alarms\", \"enterprise.deviceAttributes\", \"enterprise.platformKeys\", \"gcm\", \"identity\", \"identity.email\", \"platformKeys\", \"enterprise.reportingPrivate\", \"offscreen\"], \"sandbox\": {\"pa…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:nativeMessaging",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "high",
+          "points": 20,
+          "title": "Can exchange messages with a program installed on the computer",
+          "detail": "Exchange messages with a program installed on the computer, outside the browser sandbox.",
+          "api": "nativeMessaging",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 1,
+              "column": 1059,
+              "offset": 1058,
+              "length": 17,
+              "excerpt": "…l\"}, \"permissions\": [\"cookies\", \"idle\", \"nativeMessaging\", \"storage\", \"alarms\", \"enterprise.deviceAttributes\", \"enterprise.platformKeys\", \"gcm\", \"identity\", \"identity.email\", \"plat…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:platformKeys",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "high",
+          "points": 20,
+          "title": "Can use client certificates managed by the device",
+          "detail": "Use client certificates managed by the device.",
+          "api": "platformKeys",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 1,
+              "column": 1194,
+              "offset": 1193,
+              "length": 14,
+              "excerpt": "…\", \"gcm\", \"identity\", \"identity.email\", \"platformKeys\", \"enterprise.reportingPrivate\", \"offscreen\"], \"sandbox\": {\"pages\": [\"iframe_sandbox.html\"]}, \"version\": \"1.140.0\", \"update_ur…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "oauth",
+          "axis": "access",
+          "category": "surface",
+          "severity": "high",
+          "points": 20,
+          "title": "Asks to sign in to Google Cloud",
+          "detail": "It requests OAuth scopes that reach account data: https://www.googleapis.com/auth/cloud-platform.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 1,
+              "column": 821,
+              "offset": 820,
+              "length": 8,
+              "excerpt": "…n\": 3, \"name\": \"Endpoint Verification\", \"oauth2\": {\"client_id\": \"159084122861-5v2jb9mom4h04piuj12rq5rb2952j98k.apps.googleusercontent.com\", \"scopes\": [\"https://www.googleapis.com/a…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:cookies",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can read and change cookies",
+          "detail": "Read and change cookies, including sign-in sessions, for the sites it can reach.",
+          "api": "cookies",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 1,
+              "column": 1040,
+              "offset": 1039,
+              "length": 9,
+              "excerpt": "…page\": \"options.html\"}, \"permissions\": [\"cookies\", \"idle\", \"nativeMessaging\", \"storage\", \"alarms\", \"enterprise.deviceAttributes\", \"enterprise.platformKeys\", \"gcm\", \"identity\", \"ide…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:enterprise.deviceAttributes",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can read managed device identifiers",
+          "detail": "Read managed device identifiers.",
+          "api": "enterprise.deviceAttributes",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 1,
+              "column": 1099,
+              "offset": 1098,
+              "length": 29,
+              "excerpt": "…\"nativeMessaging\", \"storage\", \"alarms\", \"enterprise.deviceAttributes\", \"enterprise.platformKeys\", \"gcm\", \"identity\", \"identity.email\", \"platformKeys\", \"enterprise.reportingPrivate\"…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:identity",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can request OAuth tokens for the signed-in account",
+          "detail": "Request OAuth tokens for the signed-in account.",
+          "api": "identity",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 1,
+              "column": 1164,
+              "offset": 1163,
+              "length": 10,
+              "excerpt": "…tes\", \"enterprise.platformKeys\", \"gcm\", \"identity\", \"identity.email\", \"platformKeys\", \"enterprise.reportingPrivate\", \"offscreen\"], \"sandbox\": {\"pages\": [\"iframe_sandbox.html\"]}, \"v…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:identity.email",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can read the signed-in account's email address",
+          "detail": "Read the signed-in account's email address.",
+          "api": "identity.email",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 1,
+              "column": 1176,
+              "offset": 1175,
+              "length": 16,
+              "excerpt": "…prise.platformKeys\", \"gcm\", \"identity\", \"identity.email\", \"platformKeys\", \"enterprise.reportingPrivate\", \"offscreen\"], \"sandbox\": {\"pages\": [\"iframe_sandbox.html\"]}, \"version\": \"1.…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "eval",
+          "axis": "code",
+          "category": "remote-code",
+          "severity": "medium",
+          "points": 8,
+          "title": "Runs text as code",
+          "detail": "eval or the Function constructor turns a string into running code. If that string can come from a server or a page, so can the behaviour. This extension has sandboxed pages, where it is allowed.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "background_service_worker.js",
+              "line": 19462,
+              "column": 29,
+              "offset": 1805512,
+              "length": 21,
+              "excerpt": "w+\"return __p;\\n\";try{var y=new Function(l,\"_\",w)}catch(I){throw I.source=w,I;}p=function(I){return y.call(this,I,H)};p.source=\"function(\"+l+\"){\\n\"+w+\"}\";return p},resu…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "native-message",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "medium",
+          "points": 8,
+          "title": "Talks to a program on the computer",
+          "detail": "Find out which program this is and review it as well. Fossick can only see the extension's side.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "background_service_worker.js",
+              "line": 17523,
+              "column": 416,
+              "offset": 868192,
+              "length": 34,
+              "excerpt": "…g to '${a.Lc}'...`);a.Nb=new vo;const b=chrome.runtime.connectNative(a.Lc);var c=chrome.runtime.lastError;if(c)throw a.Nb=void 0,"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "cookies-bulk",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "medium",
+          "points": 8,
+          "title": "Reads cookies in bulk",
+          "detail": "cookies.getAll can return every cookie the extension can reach, including session cookies. Check the filter it passes and where the result goes.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "background_service_worker.js",
+              "line": 19581,
+              "column": 524,
+              "offset": 1872115,
+              "length": 145,
+              "excerpt": "…unction px(){return new Promise((a,b)=>{chrome.cookies.getAll({domain:\".google.com\"},c=>{const d=chrome.runtime.lastError;d?b(new X(1,im,d.message||\"Call to c.c.getAll failed.\")):a…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "library:moment.js@2.29.4",
+          "axis": "code",
+          "category": "libraries",
+          "severity": "medium",
+          "points": 8,
+          "title": "moment.js 2.29.4 has 1 known vulnerability",
+          "detail": "moment vulnerable to Path Traversal via crafted non-string locale name. Whether it can be exploited here depends on how the library is used.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "background_service_worker.js",
+              "line": null,
+              "column": null,
+              "offset": null,
+              "length": null,
+              "excerpt": "Found by file content"
+            }
+          ],
+          "links": [
+            "https://github.com/moment/moment/security/advisories/GHSA-4p3w-j4w9-5jqw",
+            "https://github.com/moment/moment/pull/6386",
+            "https://github.com/moment/moment/commit/5f7d983c9881e65e07574de9dda3190d99520c07"
+          ]
+        },
+        {
+          "id": "permission-unknown",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "low",
+          "points": 2,
+          "title": "Asks for 1 permission Fossick does not know",
+          "detail": "Check the browser's documentation for enterprise.reportingPrivate.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 1,
+              "column": 1210,
+              "offset": 1209,
+              "length": 29,
+              "excerpt": "…ity\", \"identity.email\", \"platformKeys\", \"enterprise.reportingPrivate\", \"offscreen\"], \"sandbox\": {\"pages\": [\"iframe_sandbox.html\"]}, \"version\": \"1.140.0\", \"update_url\": \"https://cli…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:gcm",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "low",
+          "points": 2,
+          "title": "Can receive push messages from a server",
+          "detail": "Receive push messages from a server.",
+          "api": "gcm",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 1,
+              "column": 1157,
+              "offset": 1156,
+              "length": 5,
+              "excerpt": "…Attributes\", \"enterprise.platformKeys\", \"gcm\", \"identity\", \"identity.email\", \"platformKeys\", \"enterprise.reportingPrivate\", \"offscreen\"], \"sandbox\": {\"pages\": [\"iframe_sandbox.html…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:idle",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "low",
+          "points": 2,
+          "title": "Can see when the computer is idle or locked",
+          "detail": "See when the computer is idle or locked.",
+          "api": "idle",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 1,
+              "column": 1051,
+              "offset": 1050,
+              "length": 6,
+              "excerpt": "…ions.html\"}, \"permissions\": [\"cookies\", \"idle\", \"nativeMessaging\", \"storage\", \"alarms\", \"enterprise.deviceAttributes\", \"enterprise.platformKeys\", \"gcm\", \"identity\", \"identity.email…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:offscreen",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "low",
+          "points": 2,
+          "title": "Can run hidden pages in the background",
+          "detail": "Run hidden pages in the background.",
+          "api": "offscreen",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 1,
+              "column": 1241,
+              "offset": 1240,
+              "length": 11,
+              "excerpt": "…rmKeys\", \"enterprise.reportingPrivate\", \"offscreen\"], \"sandbox\": {\"pages\": [\"iframe_sandbox.html\"]}, \"version\": \"1.140.0\", \"update_url\": \"https://clients2.google.com/service/update…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "html-sink",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Writes HTML built at run time",
+          "detail": "If page or server content reaches innerHTML unfiltered, it can lead to script injection. Common in ordinary code, so treat this as a pointer for manual review.",
+          "api": null,
+          "attack": null,
+          "count": 3,
+          "evidence": [
+            {
+              "path": "log_script.js",
+              "line": 50,
+              "column": 124,
+              "offset": 20509,
+              "length": 13,
+              "excerpt": "…d(Fb(d).createTextNode(String(b)))}else d.innerHTML=b;a.appendChild(c,d);this.g.className+=\" logdiv\"}Hb.prototype.U=function(a){if(a){var b=this.g.scrollHeight-this.g.scrollTop-thi…"
+            },
+            {
+              "path": "log_script.js",
+              "line": 50,
+              "column": 374,
+              "offset": 20759,
+              "length": 16,
+              "excerpt": "…sg\";a=this.Y.X(a);c.nodeType===1&&yb(c);c.innerHTML=H(a);this.g.appendChild(c);b&&(this.g.scrollTop=this.g.scrollHeight)}};"
+            },
+            {
+              "path": "log_script.js",
+              "line": 51,
+              "column": 77,
+              "offset": 20919,
+              "length": 17,
+              "excerpt": "…s.g){var a=this.g;a.nodeType===1&&yb(a);a.innerHTML=H(Ya)}};var Jb=class{constructor(){var a=Ib;this.va=a;this.background=tb(a)}initialize(){const a=this;return m(function*(){const…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "key-listener",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Listens for key presses",
+          "detail": "Most often used for keyboard shortcuts. It matters more in a script that runs on every page.",
+          "api": null,
+          "attack": null,
+          "count": 5,
+          "evidence": [
+            {
+              "path": "mdl_all_js_compiled.js",
+              "line": 66,
+              "column": 183,
+              "offset": 24264,
+              "length": 66,
+              "excerpt": "…\",this.drawerToggleHandler_.bind(this)),c.addEventListener(\"keydown\",this.drawerToggleHandler_.bind(this)),this.element_.classList.add(this.CssClasses_.HAS_DRAWER),this.element_.cl…"
+            },
+            {
+              "path": "mdl_all_js_compiled.js",
+              "line": 67,
+              "column": 114,
+              "offset": 24740,
+              "length": 78,
+              "excerpt": "…Handler_.bind(this)),this.obfuscator_=c,this.drawer_.addEventListener(\"keydown\",this.keyboardEventHandler_.bind(this)),this.drawer_.setAttribute(\"aria-hidden\",\"true\"));this.screenS…"
+            },
+            {
+              "path": "mdl_all_js_compiled.js",
+              "line": 73,
+              "column": 368,
+              "offset": 28587,
+              "length": 69,
+              "excerpt": "…click\",this.handleForClick_.bind(this)),c.addEventListener(\"keydown\",this.handleForKeyboardEvent_.bind(this));c=this.element_.querySelectorAll(\".\"+this.CssClasses_.ITEM);this.bound…"
+            },
+            {
+              "path": "mdl_all_js_compiled.js",
+              "line": 74,
+              "column": 194,
+              "offset": 28934,
+              "length": 55,
+              "excerpt": "…his.boundItemClick_),c[d].tabIndex=\"-1\",c[d].addEventListener(\"keydown\",this.boundItemKeydown_);if(this.element_.classList.contains(this.CssClasses_.RIPPLE_EFFECT))for(this.element…"
+            },
+            {
+              "path": "mdl_all_js_compiled.js",
+              "line": 131,
+              "column": 97,
+              "offset": 60267,
+              "length": 64,
+              "excerpt": "…yDownHandler=this.onKeyDown_.bind(this),this.input_.addEventListener(\"keydown\",this.boundKeyDownHandler));var b=this.element_.classList.contains(this.CssClasses_.IS_INVALID);this.u…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "missing",
+          "axis": "code",
+          "category": "integrity",
+          "severity": "info",
+          "points": 0,
+          "title": "Refers to scripts that aren't in the package",
+          "detail": "Either the package is incomplete, or something about it is being read differently here than in a browser.",
+          "api": null,
+          "attack": null,
+          "count": 2,
+          "evidence": [
+            {
+              "path": "background.html",
+              "line": null,
+              "column": null,
+              "offset": null,
+              "length": null,
+              "excerpt": "Asks for third_party_scripts.js_binary-bundle.js"
+            },
+            {
+              "path": "background.html",
+              "line": null,
+              "column": null,
+              "offset": null,
+              "length": null,
+              "excerpt": "Asks for background_script.js"
+            }
+          ],
+          "links": []
+        }
+      ],
+      "permissions": [
+        {
+          "name": "enterprise.platformKeys",
+          "severity": "high",
+          "summary": "Create and use enterprise certificates on managed devices.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        },
+        {
+          "name": "nativeMessaging",
+          "severity": "high",
+          "summary": "Exchange messages with a program installed on the computer, outside the browser sandbox.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "platformKeys",
+          "severity": "high",
+          "summary": "Use client certificates managed by the device.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "cookies",
+          "severity": "medium",
+          "summary": "Read and change cookies, including sign-in sessions, for the sites it can reach.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "enterprise.deviceAttributes",
+          "severity": "medium",
+          "summary": "Read managed device identifiers.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        },
+        {
+          "name": "identity",
+          "severity": "medium",
+          "summary": "Request OAuth tokens for the signed-in account.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "identity.email",
+          "severity": "medium",
+          "summary": "Read the signed-in account's email address.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "enterprise.reportingPrivate",
+          "severity": "low",
+          "summary": "Fossick has no description for this permission. Check the browser's documentation.",
+          "optional": false,
+          "known": false,
+          "referenced": null
+        },
+        {
+          "name": "gcm",
+          "severity": "low",
+          "summary": "Receive push messages from a server.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "idle",
+          "severity": "low",
+          "summary": "See when the computer is idle or locked.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "offscreen",
+          "severity": "low",
+          "summary": "Run hidden pages in the background.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "alarms",
+          "severity": "info",
+          "summary": "Run code on a timer.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "storage",
+          "severity": "info",
+          "summary": "Save its own settings.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        }
+      ],
+      "hosts": [
+        {
+          "pattern": "*://*.google.com/*",
+          "scope": "site",
+          "host": "*.google.com",
+          "sensitive": "Google sign-in",
+          "from": "host permission"
+        }
+      ],
+      "contentScripts": [],
+      "csp": [
+        {
+          "scope": "extension pages",
+          "declared": true,
+          "raw": "script-src 'self'; object-src 'self'",
+          "directives": [
+            {
+              "name": "script-src",
+              "values": [
+                "'self'"
+              ]
+            },
+            {
+              "name": "object-src",
+              "values": [
+                "'self'"
+              ]
+            }
+          ]
+        },
+        {
+          "scope": "sandboxed pages",
+          "declared": true,
+          "raw": "sandbox allow-scripts allow-downloads allow-forms allow-popups allow-modals; script-src 'self' 'unsafe-inline' 'unsafe-eval'; child-src 'self'",
+          "directives": [
+            {
+              "name": "sandbox",
+              "values": [
+                "allow-scripts",
+                "allow-downloads",
+                "allow-forms",
+                "allow-popups",
+                "allow-modals"
+              ]
+            },
+            {
+              "name": "script-src",
+              "values": [
+                "'self'",
+                "'unsafe-inline'",
+                "'unsafe-eval'"
+              ]
+            },
+            {
+              "name": "child-src",
+              "values": [
+                "'self'"
+              ]
+            }
+          ]
+        }
+      ],
+      "endpoints": [
+        {
+          "host": "accounts.google.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://accounts.google.com/addsession",
+            "https://accounts.google.com/"
+          ],
+          "files": [
+            "popup_script.js",
+            "background_service_worker.js"
+          ]
+        },
+        {
+          "host": "autopush-secureconnect-pa-googleapis.mtls.sandbox.google.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://autopush-secureconnect-pa-googleapis.mtls.sandbox.google.com/"
+          ],
+          "files": [
+            "background_service_worker.js"
+          ]
+        },
+        {
+          "host": "dl.google.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://dl.google.com/tag/s/appguid=%7B5289EAA4-96AA-881C-BCCA-C3A9D2D95347%7D&appname=SecureConnect-Win&needsadmin=false/secureconnect/install/win/regular/EndpointVerification.exe",
+            "https://dl.google.com/dl/secureconnect/install/mac/EndpointVerification.dmg"
+          ],
+          "files": [
+            "popup_script.js"
+          ]
+        },
+        {
+          "host": "play.google.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://play.google.com/log?format=json&hasfast=true"
+          ],
+          "files": [
+            "background_service_worker.js"
+          ]
+        },
+        {
+          "host": "secureconnect-pa.clients6.google.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://secureconnect-pa.clients6.google.com/"
+          ],
+          "files": [
+            "background_service_worker.js"
+          ]
+        },
+        {
+          "host": "secureconnect-pa.corp.google.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://secureconnect-pa.corp.google.com/"
+          ],
+          "files": [
+            "background_service_worker.js"
+          ]
+        },
+        {
+          "host": "secureconnect-pa.mtls.clients6.google.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://secureconnect-pa.mtls.clients6.google.com/"
+          ],
+          "files": [
+            "background_service_worker.js"
+          ]
+        },
+        {
+          "host": "support.google.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://support.google.com/a/users/answer/9018161",
+            "https://support.google.com/a/users/answer/9018161?hl=en",
+            "https://support.google.com/a?p=ev_data_key_troubleshooting_win",
+            "https://support.google.com/a?p=ev_data_key_troubleshooting_osx",
+            "https://support.google.com/a?p=ev_troubleshooting"
+          ],
+          "files": [
+            "popup.html",
+            "popup_script.js"
+          ]
+        },
+        {
+          "host": "verifiedaccess.googleapis.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://verifiedaccess.googleapis.com/"
+          ],
+          "files": [
+            "background_service_worker.js"
+          ]
+        },
+        {
+          "host": "www.google.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.google.com/"
+          ],
+          "files": [
+            "background_service_worker.js"
+          ]
+        },
+        {
+          "host": "momentjs.com",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "http://momentjs.com/guides/"
+          ],
+          "files": [
+            "background_service_worker.js"
+          ]
+        }
+      ],
+      "libraries": [
+        {
+          "name": "moment.js",
+          "version": "2.29.4",
+          "path": "background_service_worker.js",
+          "detectedBy": "file content",
+          "vulnerabilities": [
+            {
+              "severity": "medium",
+              "summary": "moment vulnerable to Path Traversal via crafted non-string locale name",
+              "ids": [
+                "CVE-2026-17495",
+                "GHSA-4p3w-j4w9-5jqw"
+              ],
+              "links": [
+                "https://github.com/moment/moment/security/advisories/GHSA-4p3w-j4w9-5jqw",
+                "https://github.com/moment/moment/pull/6386",
+                "https://github.com/moment/moment/commit/5f7d983c9881e65e07574de9dda3190d99520c07"
+              ],
+              "below": "2.31.0"
+            }
+          ]
+        }
+      ],
+      "files": [
+        {
+          "path": "_locales/en/messages.json",
+          "size": 8015,
+          "sha256": "4570e114eaca266a7f7f743b93f5211bd8a7b90833c219fed8d16f21de3fd80a"
+        },
+        {
+          "path": "background_service_worker.js",
+          "size": 1974234,
+          "sha256": "2de34923b82173fc82f6c73aa163ff7bccd0dab53eb21f364ba05e7f75886c26"
+        },
+        {
+          "path": "background.html",
+          "size": 139,
+          "sha256": "c358b919a5167ec929d0dcc12daa5ac676cdd8d9d7e68234746768908d695c4e"
+        },
+        {
+          "path": "css/material_icons/material_icons.css",
+          "size": 536,
+          "sha256": "d8fe30df9f490d5cedadc3daa1d8db4ba9c57941845449389dcaa288f02fee1d"
+        },
+        {
+          "path": "css/material_icons/MaterialIcons-Regular.woff2",
+          "size": 129780,
+          "sha256": "ea57fd3d10c778822a566ccd0f5cb24eb412557f669a622a9c70e067ca6a1f0d"
+        },
+        {
+          "path": "css/roboto/Roboto-Black.woff2",
+          "size": 65032,
+          "sha256": "42d52f82ad587c47d139cb19f97dd84aa59811fc5342652b463fbc2e8c82099d"
+        },
+        {
+          "path": "css/roboto/Roboto-Bold.woff2",
+          "size": 64844,
+          "sha256": "03de3a7dc6b45899a6feb819c400d2e8ede9878c2255049664a24cd74fa99e2e"
+        },
+        {
+          "path": "css/roboto/Roboto-BoldItalic.woff2",
+          "size": 70368,
+          "sha256": "f495b9f502ae1c8beadc8e06556d539be26f8675e39089292112ae3a3ec0938f"
+        },
+        {
+          "path": "css/roboto/Roboto-Italic.woff2",
+          "size": 70212,
+          "sha256": "d2f9b505560b84bf70ef6c16542bebc5a7109ded754dbd62cf0e51ec9d0e3a1f"
+        },
+        {
+          "path": "css/roboto/Roboto-Light.woff2",
+          "size": 64240,
+          "sha256": "0ae3fca7dfb447694d17f61304b1496fc4a47097aa800ec5e398def859a0d420"
+        },
+        {
+          "path": "css/roboto/Roboto-Medium.woff2",
+          "size": 65500,
+          "sha256": "33d29c19f481d788208eda56e3adb7e542cd9007f1f05ee6df7752ec1307dfc7"
+        },
+        {
+          "path": "css/roboto/Roboto-Regular.woff2",
+          "size": 64736,
+          "sha256": "7d9accef4f46377f4477eafed77d83e670d31e6e9bae58c096d8eac6961c4722"
+        },
+        {
+          "path": "css/roboto/Roboto-Thin.woff2",
+          "size": 62908,
+          "sha256": "98b2682d6296f7efa9f1e14dddbf90d841f89725d9242c98bddd08ce10fd316b"
+        },
+        {
+          "path": "css/roboto/roboto.css",
+          "size": 1206,
+          "sha256": "fb0666f702d13005fb1befb1e27b39d898e3aa3bee19794fb7f4aa0326c15555"
+        },
+        {
+          "path": "googlelogo/2x/googlelogo_color_84x28dp.png",
+          "size": 3449,
+          "sha256": "848f91f8e0046963c4def1c29da4a23955f32271a38f6a57981192aacbdd1ca9"
+        },
+        {
+          "path": "icon_128_normal.png",
+          "size": 1875,
+          "sha256": "dab9d204110feb79bccdd77da42634df53e293f71b35b489f0a785726bc0dfdd"
+        },
+        {
+          "path": "icon_19_normal.png",
+          "size": 383,
+          "sha256": "e02f645433f5b430230785ecd4d0f48a394bd906332535857965ff62e454be92"
+        },
+        {
+          "path": "icon_19_severe.png",
+          "size": 631,
+          "sha256": "727215adc2fe30e081a4b2a7df8ea151a6cf9e5af33fe97d85ddc8d9582aef51"
+        },
+        {
+          "path": "icon_19_warning.png",
+          "size": 618,
+          "sha256": "90a005cfe24330a6ea67119dfd771d335a79fda54593b6a17e6259697cf8dfc1"
+        },
+        {
+          "path": "icon_38_normal.png",
+          "size": 654,
+          "sha256": "2d02ac2bea513776161b9cafbfc2a8c98b80cb776687d4d062ed1248d9dd5389"
+        },
+        {
+          "path": "icon_38_severe.png",
+          "size": 1157,
+          "sha256": "d8529cace9bf0870e9adff10b7d6f2cb9eb25b40a6358a174e1a857f994b721e"
+        },
+        {
+          "path": "icon_38_warning.png",
+          "size": 1183,
+          "sha256": "781f91c73b72b4e45f97f98405f37e2c3a2417956bc577561937a947e8a85109"
+        },
+        {
+          "path": "icon_512_normal.png",
+          "size": 10187,
+          "sha256": "0c9c541862dc915bbee7670b51cb3bbfcca94c9e8332a55f5f7e0a5780f8b0a3"
+        },
+        {
+          "path": "iframe_sandbox.html",
+          "size": 3176,
+          "sha256": "478b03f3ef4c96b5b8bc2083fe212d3320f6e9db482374fa1fab5b16e8f525e4"
+        },
+        {
+          "path": "log_script.js",
+          "size": 26278,
+          "sha256": "766e998b64f76740e9a89b7da6023266aa9d577cdef1761d893df55950523b1b"
+        },
+        {
+          "path": "log.css",
+          "size": 155,
+          "sha256": "f9bd527e52042f7933086a7f664bfb659a7061292bd75f7d7dc7764b49a789ab"
+        },
+        {
+          "path": "log.html",
+          "size": 1070,
+          "sha256": "ce4ad61020c0369b15d2b0874fc4048ef54950a41e5d84ea37fd4b81c1040457"
+        },
+        {
+          "path": "manifest.json",
+          "size": 1387,
+          "sha256": "ebd5e1629e94f5eb66f8dc937148820b79c0c5463d727edbcfbe69b83f6bd883"
+        },
+        {
+          "path": "material_design_lite.css",
+          "size": 152299,
+          "sha256": "e089a1ec6abfd7c13af13fbf2180835ea1b38158ac8d7ae0ccb59bb1be3feeb6"
+        },
+        {
+          "path": "mdl_all_js_compiled.js",
+          "size": 63054,
+          "sha256": "86ef04c9fd6c28ba39f40266ad92de34e5698518b8f97d1933ecf14e6d018d97"
+        },
+        {
+          "path": "offscreen_script.js",
+          "size": 24630,
+          "sha256": "4934d251043040f4c81c3158ed462812034d94c6590025e7c7bcb92ed4665272"
+        },
+        {
+          "path": "offscreen.html",
+          "size": 109,
+          "sha256": "33241955a7053507413b6f5a217b7171cde9353972a3b1254281bb1fb1d8ef42"
+        },
+        {
+          "path": "options_script.js",
+          "size": 32336,
+          "sha256": "4a22856cbbc0bfa2372400be44e3359245a733c1a77aa8aedfad6e1f93f80178"
+        },
+        {
+          "path": "options.css",
+          "size": 432,
+          "sha256": "198e4d502182ac4d6f7c529ba08fbd1c903d00a7976f9b851f5f137351402f1f"
+        },
+        {
+          "path": "options.html",
+          "size": 1922,
+          "sha256": "7e8a195d25ef499520d4e665d2e6a9644e74c137d792b0d398e0946bb92d229f"
+        },
+        {
+          "path": "popup_script.js",
+          "size": 26622,
+          "sha256": "e6bdce84d7c6324cdacd97782aa93612458c133f56a93f713ab573d56cee6c74"
+        },
+        {
+          "path": "popup.css",
+          "size": 2825,
+          "sha256": "adc89799154685993a7a56cf47d50ea416ee2eac69a4ed2251b60707a505759f"
+        },
+        {
+          "path": "popup.html",
+          "size": 5177,
+          "sha256": "bf0a17ed501c2b9071fae1dba412f514e6797478cb70f58f3b527ed67c7c4c8b"
+        }
+      ],
+      "manifest": "{\"action\": {\"default_icon\": {\"19\": \"icon_19_normal.png\", \"38\": \"icon_38_normal.png\"}, \"default_popup\": \"popup.html\"}, \"author\": {\"email\": \"secureconnect-cws-publishing@google.com\"}, \"background\": {\"service_worker\": \"background_service_worker.js\"}, \"content_security_policy\": {\"extension_pages\": \"script-src 'self'; object-src 'self'\", \"sandbox\": \"sandbox allow-scripts allow-downloads allow-forms allow-popups allow-modals; script-src 'self' 'unsafe-inline' 'unsafe-eval'; child-src 'self'\"}, \"default_locale\": \"en\", \"description\": \"__MSG_extension_description__\", \"host_permissions\": [\"*://*.google.com/*\"], \"icons\": {\"128\": \"icon_128_normal.png\", \"19\": \"icon_19_normal.png\", \"38\": \"icon_38_normal.png\", \"512\": \"icon_512_normal.png\"}, \"incognito\": \"not_allowed\", \"manifest_version\": 3, \"name\": \"Endpoint Verification\", \"oauth2\": {\"client_id\": \"159084122861-5v2jb9mom4h04piuj12rq5rb2952j98k.apps.googleusercontent.com\", \"scopes\": [\"https://www.googleapis.com/auth/cloud-platform\"]}, \"options_ui\": {\"page\": \"options.html\"}, \"permissions\": [\"cookies\", \"idle\", \"nativeMessaging\", \"storage\", \"alarms\", \"enterprise.deviceAttributes\", \"enterprise.platformKeys\", \"gcm\", \"identity\", \"identity.email\", \"platformKeys\", \"enterprise.reportingPrivate\", \"offscreen\"], \"sandbox\": {\"pages\": [\"iframe_sandbox.html\"]}, \"version\": \"1.140.0\", \"update_url\": \"https://clients2.google.com/service/update2/crx\"}",
+      "review": null,
+      "addresses": [],
+      "coverage": {
+        "scripts": 6,
+        "parsed": 6,
+        "textOnly": [],
+        "addressLists": [],
+        "skipped": [],
+        "libraryDataFrom": "2026-12-22"
+      }
+    }
+  ]
+}

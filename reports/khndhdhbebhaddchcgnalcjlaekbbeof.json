@@ -1,0 +1,1233 @@
+{
+  "$schema": "https://fossick.middler.io/schema/results-1.json",
+  "schema": "fossick.results/1",
+  "tool": "Fossick 0.2.0",
+  "exported": "2026-12-23T04:23:44.163Z",
+  "count": 1,
+  "results": [
+    {
+      "schema": "fossick.report/1",
+      "tool": "Fossick 0.2.0",
+      "analysedAt": "2026-12-23T04:23:42.816Z",
+      "identity": {
+        "id": "khndhdhbebhaddchcgnalcjlaekbbeof",
+        "name": "Bitdefender Anti-tracker",
+        "version": "1.6.0.44",
+        "description": "Protects your privacy by blocking trackers that collect different type of data everytime you navigate online.",
+        "author": "",
+        "homepage": null,
+        "manifestVersion": 3,
+        "browser": "chromium",
+        "icon": "data:image/png;base64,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"
+      },
+      "level": "very high",
+      "access": {
+        "score": 83,
+        "level": "very high",
+        "raw": 175,
+        "parts": [
+          {
+            "category": "sites",
+            "severity": "critical",
+            "points": 45,
+            "share": 21
+          },
+          {
+            "category": "permissions",
+            "severity": "high",
+            "points": 62,
+            "share": 29
+          },
+          {
+            "category": "combinations",
+            "severity": "high",
+            "points": 60,
+            "share": 29
+          },
+          {
+            "category": "content-scripts",
+            "severity": "medium",
+            "points": 8,
+            "share": 4
+          }
+        ]
+      },
+      "code": {
+        "score": 16,
+        "level": "low",
+        "raw": 18,
+        "parts": [
+          {
+            "category": "behaviour",
+            "severity": "medium",
+            "points": 16,
+            "share": 14
+          },
+          {
+            "category": "network",
+            "severity": "low",
+            "points": 2,
+            "share": 2
+          }
+        ]
+      },
+      "decision": null,
+      "signature": {
+        "status": "store",
+        "signedBy": "Chrome Web Store",
+        "summary": "Signatures verified. Published through Chrome Web Store and unchanged since."
+      },
+      "source": {
+        "name": "khndhdhbebhaddchcgnalcjlaekbbeof.crx",
+        "kind": "crx",
+        "size": 359181,
+        "sha256": "a73e715c2a32fe630544fc3b6cb8b9a62e3bd740dd8bbba79385db11c368f0dd"
+      },
+      "listing": {
+        "store": "chrome",
+        "url": "https://chromewebstore.google.com/detail/khndhdhbebhaddchcgnalcjlaekbbeof",
+        "name": "Bitdefender Anti-tracker",
+        "publisher": null,
+        "users": "8,000,000",
+        "rating": "3.2",
+        "updated": null
+      },
+      "capabilities": [
+        "Read and change the pages you visit, on every site",
+        "Exchange messages with a program installed on the computer, outside the browser sandbox",
+        "Block or redirect requests, and change headers on sites it can reach, using rules",
+        "Run code inside pages on the sites it can reach",
+        "See the address and title of every open tab",
+        "See every page visit as it happens",
+        "Watch network requests for the sites it can reach"
+      ],
+      "findings": [
+        {
+          "id": "sites-all",
+          "axis": "access",
+          "category": "sites",
+          "severity": "critical",
+          "points": 45,
+          "title": "Can reach every site you visit",
+          "detail": "This is standing access. The extension can read and change pages, and send requests with your sign-in cookies, on any matching site without asking again. A hijacked update would inherit it.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 37,
+              "column": 6,
+              "offset": 877,
+              "length": 7,
+              "excerpt": "\"*://*/*\""
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:nativeMessaging",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "high",
+          "points": 20,
+          "title": "Can exchange messages with a program installed on the computer",
+          "detail": "Exchange messages with a program installed on the computer, outside the browser sandbox.",
+          "api": "nativeMessaging",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 46,
+              "column": 5,
+              "offset": 1055,
+              "length": 17,
+              "excerpt": "\"nativeMessaging\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "combo-webrequest",
+          "axis": "access",
+          "category": "combinations",
+          "severity": "high",
+          "points": 20,
+          "title": "Can watch web traffic on every site",
+          "detail": "webRequest plus every site exposes the addresses, headers and submitted form data of nearly all browsing.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 42,
+              "column": 5,
+              "offset": 952,
+              "length": 12,
+              "excerpt": "\"webRequest\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "combo-scripting",
+          "axis": "access",
+          "category": "combinations",
+          "severity": "high",
+          "points": 20,
+          "title": "Can run code in any page on demand",
+          "detail": "The extension can inject scripts into any open page at any time, not only the scripts listed in its manifest.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 47,
+              "column": 5,
+              "offset": 1079,
+              "length": 11,
+              "excerpt": "\"scripting\""
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "combo-native",
+          "axis": "access",
+          "category": "combinations",
+          "severity": "high",
+          "points": 20,
+          "title": "Links web pages to a program on the computer",
+          "detail": "Reaching every site and a local program gives web content a path out of the browser sandbox. Review the native program as well.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 46,
+              "column": 5,
+              "offset": 1055,
+              "length": 17,
+              "excerpt": "\"nativeMessaging\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:declarativeNetRequest",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can block or redirect requests, and change headers on sites it can reach",
+          "detail": "Block or redirect requests, and change headers on sites it can reach, using rules.",
+          "api": "declarativeNetRequest",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 43,
+              "column": 5,
+              "offset": 971,
+              "length": 23,
+              "excerpt": "\"declarativeNetRequest\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:scripting",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can run code inside pages on the sites it can reach",
+          "detail": "Run code inside pages on the sites it can reach.",
+          "api": "scripting",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 47,
+              "column": 5,
+              "offset": 1079,
+              "length": 11,
+              "excerpt": "\"scripting\""
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:tabs",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can see the address and title of every open tab",
+          "detail": "See the address and title of every open tab.",
+          "api": "tabs",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 40,
+              "column": 5,
+              "offset": 917,
+              "length": 6,
+              "excerpt": "\"tabs\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:webNavigation",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can see every page visit as it happens",
+          "detail": "See every page visit as it happens.",
+          "api": "webNavigation",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 41,
+              "column": 5,
+              "offset": 930,
+              "length": 15,
+              "excerpt": "\"webNavigation\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:webRequest",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can watch network requests",
+          "detail": "Watch network requests for the sites it can reach.",
+          "api": "webRequest",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 42,
+              "column": 5,
+              "offset": 952,
+              "length": 12,
+              "excerpt": "\"webRequest\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "content-all",
+          "axis": "access",
+          "category": "content-scripts",
+          "severity": "medium",
+          "points": 8,
+          "title": "Runs its own code on every page",
+          "detail": "Content scripts load automatically on each matching page and can read what is shown and typed there.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 20,
+              "column": 3,
+              "offset": 515,
+              "length": 17,
+              "excerpt": "\"content_scripts\": ["
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "native-message",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "medium",
+          "points": 8,
+          "title": "Talks to a program on the computer",
+          "detail": "Find out which program this is and review it as well. Fossick can only see the extension's side.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "background.js",
+              "line": 2779,
+              "column": 19,
+              "offset": 94736,
+              "length": 50,
+              "excerpt": "this.port = chrome.runtime.connectNative(this.native_hostname);"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:declarativeNetRequestFeedback",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "low",
+          "points": 2,
+          "title": "Can see which network rules matched",
+          "detail": "See which network rules matched, which reveals pages visited.",
+          "api": "declarativeNetRequestFeedback",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 44,
+              "column": 5,
+              "offset": 1001,
+              "length": 31,
+              "excerpt": "\"declarativeNetRequestFeedback\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "request-headers",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Reads or changes request headers",
+          "detail": "Headers can carry sign-in tokens.",
+          "api": null,
+          "attack": null,
+          "count": 2,
+          "evidence": [
+            {
+              "path": "background.js",
+              "line": 2173,
+              "column": 5,
+              "offset": 74177,
+              "length": 135,
+              "excerpt": "chrome.webRequest.onBeforeSendHeaders.addListener(this.onBeforeSendHeaders, {"
+            },
+            {
+              "path": "background.js",
+              "line": 2185,
+              "column": 5,
+              "offset": 74607,
+              "length": 132,
+              "excerpt": "chrome.webRequest.onHeadersReceived.addListener(this.onHeadersReceived, {"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "dynamic-rules",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Changes network rules while running",
+          "detail": "Rules added at run time are not visible in the package. They can block, redirect or change requests.",
+          "api": null,
+          "attack": null,
+          "count": 4,
+          "evidence": [
+            {
+              "path": "background.js",
+              "line": 3201,
+              "column": 13,
+              "offset": 108267,
+              "length": 88,
+              "excerpt": "scripts_compat.dnr.declarativeNetRequest.updateDynamicRules(updateDynamicRulesetOptions);"
+            },
+            {
+              "path": "background.js",
+              "line": 3206,
+              "column": 9,
+              "offset": 108435,
+              "length": 264,
+              "excerpt": "scripts_compat.dnr.declarativeNetRequest.updateDynamicRules({"
+            },
+            {
+              "path": "background.js",
+              "line": 3249,
+              "column": 13,
+              "offset": 110415,
+              "length": 88,
+              "excerpt": "scripts_compat.dnr.declarativeNetRequest.updateSessionRules(updateSessionRulesetOptions);"
+            },
+            {
+              "path": "background.js",
+              "line": 3254,
+              "column": 9,
+              "offset": 110583,
+              "length": 136,
+              "excerpt": "scripts_compat.dnr.declarativeNetRequest.updateSessionRules({"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "html-sink",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Writes HTML built at run time",
+          "detail": "If page or server content reaches innerHTML unfiltered, it can lead to script injection. Common in ordinary code, so treat this as a pointer for manual review.",
+          "api": null,
+          "attack": null,
+          "count": 2,
+          "evidence": [
+            {
+              "path": "main.js",
+              "line": 510,
+              "column": 306,
+              "offset": 50417,
+              "length": 52,
+              "excerpt": "…se{mb=mb||document.createElement(\"div\");mb.innerHTML=\"<svg>\"+b.valueOf().toString()+\"</svg>\";for(b=mb.firstChild;a.firstChild;)a.removeChild(a.firstChild);for(;b.firstChild;)a.appe…"
+            },
+            {
+              "path": "main.js",
+              "line": 510,
+              "column": 250,
+              "offset": 50361,
+              "length": 13,
+              "excerpt": "…/svg\"!==a.namespaceURI||\"innerHTML\"in a)a.innerHTML=b;else{mb=mb||document.createElement(\"div\");mb.innerHTML=\"<svg>\"+b.valueOf().toString()+\"</svg>\";for(b=mb.firstChild;a.firstChil…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "key-listener",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Listens for key presses",
+          "detail": "Most often used for keyboard shortcuts. It matters more in a script that runs on every page.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "main.js",
+              "line": 11998,
+              "column": 3,
+              "offset": 514866,
+              "length": 80,
+              "excerpt": "types_WINDOW.document.addEventListener(\"keypress\", globalDOMEventHandler, false);"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "network-analytics",
+          "axis": "code",
+          "category": "network",
+          "severity": "low",
+          "points": 2,
+          "title": "Includes analytics or error reporting",
+          "detail": "Usage data is likely sent to a third party. Found: docs.sentry.io and o4504802466004992.ingest.sentry.io.",
+          "api": null,
+          "attack": null,
+          "count": 2,
+          "evidence": [
+            {
+              "path": "main.js",
+              "line": 13696,
+              "column": 11,
+              "offset": 850944,
+              "length": 147,
+              "excerpt": "https://docs.sentry.io/platforms/javascript/best-practices/browser-extensions/"
+            },
+            {
+              "path": "main.js",
+              "line": 13800,
+              "column": 10,
+              "offset": 853656,
+              "length": 94,
+              "excerpt": "https://o4504802466004992.ingest.sentry.io/4504995704537088"
+            }
+          ],
+          "links": []
+        }
+      ],
+      "permissions": [
+        {
+          "name": "nativeMessaging",
+          "severity": "high",
+          "summary": "Exchange messages with a program installed on the computer, outside the browser sandbox.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "declarativeNetRequest",
+          "severity": "medium",
+          "summary": "Block or redirect requests, and change headers on sites it can reach, using rules.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "scripting",
+          "severity": "medium",
+          "summary": "Run code inside pages on the sites it can reach.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "tabs",
+          "severity": "medium",
+          "summary": "See the address and title of every open tab.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        },
+        {
+          "name": "webNavigation",
+          "severity": "medium",
+          "summary": "See every page visit as it happens.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "webRequest",
+          "severity": "medium",
+          "summary": "Watch network requests for the sites it can reach.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "declarativeNetRequestFeedback",
+          "severity": "low",
+          "summary": "See which network rules matched, which reveals pages visited.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        },
+        {
+          "name": "storage",
+          "severity": "info",
+          "summary": "Save its own settings.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        }
+      ],
+      "hosts": [
+        {
+          "pattern": "*://*/*",
+          "scope": "all",
+          "host": "every site",
+          "sensitive": null,
+          "from": "host permission"
+        },
+        {
+          "pattern": "<all_urls>",
+          "scope": "all",
+          "host": "every site",
+          "sensitive": null,
+          "from": "content script"
+        }
+      ],
+      "contentScripts": [
+        {
+          "matches": [
+            "<all_urls>"
+          ],
+          "excludeMatches": [],
+          "js": [],
+          "css": [
+            "content_styles.css"
+          ],
+          "runAt": "document_idle",
+          "allFrames": true,
+          "world": "ISOLATED",
+          "scope": "all"
+        }
+      ],
+      "csp": [
+        {
+          "scope": "extension pages",
+          "declared": false,
+          "raw": "script-src 'self'; object-src 'self'",
+          "directives": [
+            {
+              "name": "script-src",
+              "values": [
+                "'self'"
+              ]
+            },
+            {
+              "name": "object-src",
+              "values": [
+                "'self'"
+              ]
+            }
+          ]
+        }
+      ],
+      "endpoints": [
+        {
+          "host": "assets.myapp.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://assets.myapp.com/hero.png"
+          ],
+          "files": [
+            "main.js"
+          ]
+        },
+        {
+          "host": "console.aws.amazon.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://console.aws.amazon.com/cloudwatch/home?region=us-east-1"
+          ],
+          "files": [
+            "main.js"
+          ]
+        },
+        {
+          "host": "develop.sentry.dev",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://develop.sentry.dev/sdk/performance/frames-delay/"
+          ],
+          "files": [
+            "main.js"
+          ]
+        },
+        {
+          "host": "docs.sentry.io",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "analytics"
+          ],
+          "urls": [
+            "https://docs.sentry.io/platforms/javascript/best-practices/browser-extensions/"
+          ],
+          "files": [
+            "main.js"
+          ]
+        },
+        {
+          "host": "fonts.googleapis.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://fonts.googleapis.com/css?family=Roboto:400"
+          ],
+          "files": [
+            "home.html"
+          ]
+        },
+        {
+          "host": "github.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://github.com/open-telemetry/semantic-conventions/blob/main/docs/database/database-spans.md"
+          ],
+          "files": [
+            "main.js"
+          ]
+        },
+        {
+          "host": "o4504802466004992.ingest.sentry.io",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "analytics"
+          ],
+          "urls": [
+            "https://o4504802466004992.ingest.sentry.io/4504995704537088"
+          ],
+          "files": [
+            "main.js"
+          ]
+        },
+        {
+          "host": "opentelemetry.io",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://opentelemetry.io/docs/concepts/signals/traces/"
+          ],
+          "files": [
+            "main.js"
+          ]
+        },
+        {
+          "host": "vitals.vercel-insights.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://vitals.vercel-insights.com/v1"
+          ],
+          "files": [
+            "main.js"
+          ]
+        },
+        {
+          "host": "web.dev",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://web.dev/articles/ttfb"
+          ],
+          "files": [
+            "main.js"
+          ]
+        },
+        {
+          "host": "example.com",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "https://example.com/static/img.png",
+            "https://example.com/test?foo=bar",
+            "https://example.com/",
+            "https://example.com/foo?bar=baz"
+          ],
+          "files": [
+            "main.js"
+          ]
+        },
+        {
+          "host": "reactjs.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "https://reactjs.org/docs/error-decoder.html?invariant="
+          ],
+          "files": [
+            "main.js"
+          ]
+        },
+        {
+          "host": "www.w3.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "http://www.w3.org/2000/svg",
+            "http://www.w3.org/1999/xlink",
+            "http://www.w3.org/XML/1998/namespace",
+            "http://www.w3.org/1998/Math/MathML",
+            "http://www.w3.org/1999/xhtml"
+          ],
+          "files": [
+            "assets/images/Advertising_off.svg",
+            "assets/images/Advertising_on.svg",
+            "assets/images/Analytics_off.svg"
+          ]
+        }
+      ],
+      "libraries": [
+        {
+          "name": "react-dom",
+          "version": "18.2.0",
+          "path": "main.js",
+          "detectedBy": "file content",
+          "vulnerabilities": []
+        }
+      ],
+      "files": [
+        {
+          "path": "_locales/cs/messages.json",
+          "size": 12913,
+          "sha256": "5b45c7600c62ca6fc4a045029e2943d2f0d69d0a716df6a0df7bdbfa19826557"
+        },
+        {
+          "path": "_locales/de/messages.json",
+          "size": 11265,
+          "sha256": "abd6a14401dfde21a1938d8ecf32d1f20a485955f22d061b594abb4d69bf7a6a"
+        },
+        {
+          "path": "_locales/el/messages.json",
+          "size": 30093,
+          "sha256": "7d499f6fb45b815cc48bbe66f4b19e6c2c5f08457a5ac9a80d220e17a6f296f8"
+        },
+        {
+          "path": "_locales/en/messages.json",
+          "size": 10172,
+          "sha256": "86c878097f1b83c541262ed75fd7fa28e19fade9061d0cfb6bbde0efb713bda9"
+        },
+        {
+          "path": "_locales/es/messages.json",
+          "size": 11539,
+          "sha256": "39e6acf618054ef2cdd0989fa1989656a43a0d0d0ec0c1369df44d023d366204"
+        },
+        {
+          "path": "_locales/fr/messages.json",
+          "size": 11753,
+          "sha256": "1038eac0f1349375eec61a32b15102edc9d32581a8feaca32ea1494ac0fc1a80"
+        },
+        {
+          "path": "_locales/hu/messages.json",
+          "size": 13978,
+          "sha256": "97ef779f0efa800be0326e74fac51c23c7ff1417502720c72a0bf62e7fbaef6f"
+        },
+        {
+          "path": "_locales/it/messages.json",
+          "size": 10848,
+          "sha256": "77259c73ad7410cb0b5a50cb02bd073c8b6148fb800bf723e95cff797872010e"
+        },
+        {
+          "path": "_locales/ja/messages.json",
+          "size": 18808,
+          "sha256": "0f5bb0f60bd973e8524616527b38328ec29d33f5aae7c2e9308ca2070d2f3084"
+        },
+        {
+          "path": "_locales/ko/messages.json",
+          "size": 15160,
+          "sha256": "0842dbd96d0d5611f288beaef9baa33774abe878d577aa87d737f2ed91f13c98"
+        },
+        {
+          "path": "_locales/nl/messages.json",
+          "size": 10897,
+          "sha256": "02a345eecfee942b836ed88ca86cae15c87bf7cb272ef8074ceeb41a8a26cf9a"
+        },
+        {
+          "path": "_locales/pl/messages.json",
+          "size": 11811,
+          "sha256": "1ac706b2a7dbd4fc559ffab4b0bd5b532ec7684c32fbf6cc6a145c436790e691"
+        },
+        {
+          "path": "_locales/pt_BR/messages.json",
+          "size": 11388,
+          "sha256": "16485533b300f9cf0556971866714e3ff817c20b06c0c25051609f9384f9fe07"
+        },
+        {
+          "path": "_locales/pt_PT/messages.json",
+          "size": 11486,
+          "sha256": "bf3ad3400de737e42f4552f8d3908f7dde231a876756ff71cb42d6fe959beda3"
+        },
+        {
+          "path": "_locales/ro/messages.json",
+          "size": 12415,
+          "sha256": "2a026fe2d9b8c40aa29897103e96fa099ffbb12a5f9e87eb6a947e193ce19f75"
+        },
+        {
+          "path": "_locales/ru/messages.json",
+          "size": 28580,
+          "sha256": "f90ef01ca10712c4006ea630066ea0e319394902bfbb3ebed23c169c5a4edfcc"
+        },
+        {
+          "path": "_locales/sv/messages.json",
+          "size": 11685,
+          "sha256": "f69d403c95b1a8e12e54fb1754cd5ca32c8d577f63e298c42416d7cd56c2d79e"
+        },
+        {
+          "path": "_locales/th/messages.json",
+          "size": 28196,
+          "sha256": "d15a7ae8717973ff3402daa8eabc3d6b95c4a22717ca1a91ec3e0afc20639674"
+        },
+        {
+          "path": "_locales/tr/messages.json",
+          "size": 12193,
+          "sha256": "7f8b5a7de9080f1a1333e7837c6f443d476e7a518f20368d3725208aa62a5a33"
+        },
+        {
+          "path": "_locales/vi/messages.json",
+          "size": 15094,
+          "sha256": "8793e5484f380e3af8239725d92ffcf83b4328ddad518c2b15d0375a129684e4"
+        },
+        {
+          "path": "_locales/zh/messages.json",
+          "size": 13019,
+          "sha256": "db7354add24acc18e989c4d94638c31f1dc43f9a7d02139c34b4cdb058ca8e96"
+        },
+        {
+          "path": "_metadata/verified_contents.json",
+          "size": 9893,
+          "sha256": "7e7a9a0c2883f9d72af46d3c87c618ffc9d54d3f9eb1ebd7321a3c0063eafb71"
+        },
+        {
+          "path": "anims.js",
+          "size": 6715,
+          "sha256": "5f82cbd29701141aaf5002a7c32183e1e3802d76dbfe7f329f121674e8f7392e"
+        },
+        {
+          "path": "assets/bdlogo_disabled.png",
+          "size": 3319,
+          "sha256": "2fcf500b0ba69e7aed57e24a29eb73c3cb189698998949db6147dd6307e68448"
+        },
+        {
+          "path": "assets/bdlogo.png",
+          "size": 3530,
+          "sha256": "5d5910893e51ed9855a1f5e92b157ab3d67c95e202b05b5eaf7737e16d85247d"
+        },
+        {
+          "path": "assets/images/Advertising_off.svg",
+          "size": 2149,
+          "sha256": "1160bda898dbbdfd15992dc45359482c5c405248e799a5b3868743510ef0739f"
+        },
+        {
+          "path": "assets/images/Advertising_on.svg",
+          "size": 2167,
+          "sha256": "1ce16ff52cfbac55c6d802bf5f7ad98d72c17668f1e9e4b80e80f801f7338d25"
+        },
+        {
+          "path": "assets/images/Analytics_off.svg",
+          "size": 3209,
+          "sha256": "b0718870bf452fa14fd6f135226989b28a9809a6977011f6ed30e3133a80f6be"
+        },
+        {
+          "path": "assets/images/Analytics_on.svg",
+          "size": 3209,
+          "sha256": "9628745fa3b6e83ad13afa8a2db44c5e4dc13804939cc331d41963ad83b896de"
+        },
+        {
+          "path": "assets/images/antitracker-icon.svg",
+          "size": 1928,
+          "sha256": "1617fa7f6a0ec8fb702c490795e35fca02578c8b8bc26f747874120ad2643348"
+        },
+        {
+          "path": "assets/images/check-large-g.svg",
+          "size": 453,
+          "sha256": "3e4fcd2bba392e6a34d647a81e334d7e2d7b121cc0b2733ff0bd0c6b8ffd1bc5"
+        },
+        {
+          "path": "assets/images/Cookies_off.svg",
+          "size": 1749,
+          "sha256": "329d42136b964fc9c18bfef0501683acea7a38199c89be4f830493483140cb58"
+        },
+        {
+          "path": "assets/images/Cookies_on.svg",
+          "size": 1749,
+          "sha256": "babf9bda927693ffbd48bed3b1c11df74f68731a20978b85e765d1fecee8c756"
+        },
+        {
+          "path": "assets/images/Customer-Interaction_off.svg",
+          "size": 2959,
+          "sha256": "5690a0875c3ab4a343a7c2deede8a12398ecdfe5a34474271b2a29c0f656556a"
+        },
+        {
+          "path": "assets/images/Customer-Interaction_on.svg",
+          "size": 2997,
+          "sha256": "c4e91c19f9339d8d7623b5e23a1c640074d3bfdb692e8d63d80695cf15366553"
+        },
+        {
+          "path": "assets/images/delete-b.svg",
+          "size": 1524,
+          "sha256": "0ce913ba306a034dd52c8cd036b1908c91d25e7ed678ee8038d10054744f7a08"
+        },
+        {
+          "path": "assets/images/delete.svg",
+          "size": 1524,
+          "sha256": "aa4bb4c3f8038bb184400f0ed451dfbadf37122f92af4ed922c911383f3a26fe"
+        },
+        {
+          "path": "assets/images/down-arrow.svg",
+          "size": 494,
+          "sha256": "4a62a9ba2b6eb9ba3919ddfef3fe08c0a9377b5adbf94ede78453f00e251044a"
+        },
+        {
+          "path": "assets/images/Essentials_off.svg",
+          "size": 1875,
+          "sha256": "d2f01332a6ce16c35f77b54ef4bfa0edfd906c79a2047b0085555c44392c149b"
+        },
+        {
+          "path": "assets/images/Essentials_on.svg",
+          "size": 1875,
+          "sha256": "7aab2d06400293ef4efc52a93da4d4e67d4e6bfdec522d2b50e737edca65233a"
+        },
+        {
+          "path": "assets/images/i-hover.svg",
+          "size": 1082,
+          "sha256": "66cf2ecb493601af7e94bc984bd3227385f59e69f025ec4bca720d0c147212f4"
+        },
+        {
+          "path": "assets/images/i.svg",
+          "size": 1091,
+          "sha256": "fa5606f90050d23fc59d0090be4921b61427507e708c1e6352bd6b04d61cc499"
+        },
+        {
+          "path": "assets/images/indicator.svg",
+          "size": 585,
+          "sha256": "02750e1827639e0a2cf7cf7d2822968b055feb0a3e49e64d0c09cbc41a9ff077"
+        },
+        {
+          "path": "assets/images/lock.svg",
+          "size": 1494,
+          "sha256": "e090e2a4d8fb4d53f10ae6e02a02dd1c8caae820f0fbcf144028c24e04e82f42"
+        },
+        {
+          "path": "assets/images/no-data.svg",
+          "size": 3606,
+          "sha256": "c0b20b5c6fbb346a30383dc0373e16b1d131f09afb237777d1e43e524dfdc50c"
+        },
+        {
+          "path": "assets/images/pause.svg",
+          "size": 848,
+          "sha256": "477b1b620b0ade30b3a570542942310503d503ddb751f19c6f0b58d883f6e010"
+        },
+        {
+          "path": "assets/images/plus.svg",
+          "size": 602,
+          "sha256": "1800e8c791e580b335d70e9bbac13c5272ae9caf03f0a32ccf4d0bd6631bc4db"
+        },
+        {
+          "path": "assets/images/right-arrow-b.svg",
+          "size": 525,
+          "sha256": "5d216d767c96a067b1a44555d314491d6eefe720bafa016fef1b1adfbddfd56e"
+        },
+        {
+          "path": "assets/images/right-arrow.svg",
+          "size": 525,
+          "sha256": "949993dc2411eb1b00f647773a0b26937a9085d00be1dfb98a3afe80f41efbce"
+        },
+        {
+          "path": "assets/images/settings-icon.svg",
+          "size": 5342,
+          "sha256": "da49c5c3a62c1e892c380c6c93f74f84427546b9f4c535040d579dea85803af0"
+        },
+        {
+          "path": "assets/images/Social-Media_off.svg",
+          "size": 2826,
+          "sha256": "c72dc885ba99cf8466e40f5b1817efeacb3bc7d52939cad682c0ae85b1b9c977"
+        },
+        {
+          "path": "assets/images/Social-Media_on.svg",
+          "size": 2886,
+          "sha256": "6f84f390673d5919632c2c4f60fa142afeb7f14ca6558a6f1811cbe99b741db6"
+        },
+        {
+          "path": "assets/images/unlock.svg",
+          "size": 1498,
+          "sha256": "70d8d262d816a193e4d3411786a85942e60d81978abc5c4e640e07c95d75e9bf"
+        },
+        {
+          "path": "assets/images/up-arrow.svg",
+          "size": 530,
+          "sha256": "aa4eaef30cf2e00962bbdc65ce334fd1ed883f58f052723b0108345edd9f1abc"
+        },
+        {
+          "path": "background.js",
+          "size": 120782,
+          "sha256": "4a85061a5f4babc9bcaf25584f88d56e9038a97ebeedda67ea7a31524397fd6f"
+        },
+        {
+          "path": "content_styles.css",
+          "size": 108,
+          "sha256": "68b3c4c4f51a91eeb189fc03c80ca1b064a81e4dbc52a37a47316e04c78fdfaf"
+        },
+        {
+          "path": "home.html",
+          "size": 391,
+          "sha256": "45ae1069086fb3d642879f6960717321f341fa68f23893fbedd358d06b43fa00"
+        },
+        {
+          "path": "main.js",
+          "size": 856172,
+          "sha256": "a9002f07c8cd954588f6bbe5ad77702418b2152871e6fe7b8ad78d217ca826bb"
+        },
+        {
+          "path": "manifest.json",
+          "size": 2183,
+          "sha256": "078f517db149b8b7ebf3c134fc3fa05c9d81df1bae8c5ad59135c6987fc176f0"
+        },
+        {
+          "path": "styles.css",
+          "size": 28211,
+          "sha256": "76465e68e2fa3f8e952d9996eae3678b4a04be6cbcd660e55e8755522eb69391"
+        },
+        {
+          "path": "tracking/dnr/advertising.json",
+          "size": 96724,
+          "sha256": "f19ee6882fc93d5fc6bef5ff5bf6fe4f7a338ab01367f6c43d015f69cd5645da"
+        },
+        {
+          "path": "tracking/dnr/analytics.json",
+          "size": 28243,
+          "sha256": "9e101ede7aeb25d4a5dfecf8067b814f6e40bded062f60fabb203d998b2ca440"
+        },
+        {
+          "path": "tracking/dnr/customer_interaction.json",
+          "size": 10515,
+          "sha256": "4263cae4cb26e066522268226d7037f2bc6341f6cf3d598162f28109857f358a"
+        },
+        {
+          "path": "tracking/dnr/domain_cookies.json",
+          "size": 303188,
+          "sha256": "7f52e4f47f5a243c582bd926da9dcc9a2024b7bcec1976899fae9ef08d271368"
+        },
+        {
+          "path": "tracking/dnr/essential.json",
+          "size": 5052,
+          "sha256": "5a36c4618caca409ecc2b957366da07b5d52f14762b0ed44d28380aac18059b9"
+        },
+        {
+          "path": "tracking/dnr/exceptions.json",
+          "size": 11853,
+          "sha256": "9218b8f4c247abf24f003097bf4dd5be098890e34442ff37c1bee44e9f0e3a37"
+        },
+        {
+          "path": "tracking/dnr/social_media.json",
+          "size": 5680,
+          "sha256": "f5eb044737189f734bf497013da53cc6e27c5d0b92ff3f5ddb9b5905b92c4392"
+        },
+        {
+          "path": "tracking/dnr/special_offers.json",
+          "size": 5078,
+          "sha256": "1cf80189134ef785b7baf883e941b58f5fd847fe5ac24ca108ed5b84f4ab08c9"
+        },
+        {
+          "path": "tracking/trackers.json",
+          "size": 22382,
+          "sha256": "2886f82bf372f4f9cc3374832e97ef579bba26d56ec6bf17a58d7a3e6f697d1f"
+        }
+      ],
+      "manifest": "{\r\n  \"manifest_version\": 3,\r\n  \"version\": \"1.6.0.44\",\r\n  \"name\": \"__MSG_app_name__\",\r\n  \"short_name\": \"__MSG_short_name__\",\r\n  \"description\": \"__MSG_app_desc__\",\r\n  \"default_locale\": \"en\",\r\n  \"update_url\":\t\"https://clients2.google.com/service/update2/crx\",\r\n  \"icons\": {\r\n    \"128\": \"assets/bdlogo.png\"\r\n  },\r\n  \"action\": {\r\n    \"default_icon\": \"assets/bdlogo.png\",\r\n    \"default_title\": \"__MSG_app_name__\",\r\n    \"default_popup\": \"home.html\"\r\n  },\r\n  \"background\": {\r\n    \"service_worker\": \"background.js\"\r\n  },\r\n  \"content_scripts\": [\r\n    {\r\n      \"matches\": [\"<all_urls>\"],\r\n      \"all_frames\": true,\r\n      \"css\": [\"content_styles.css\"]\r\n    }\r\n  ],\r\n  \"web_accessible_resources\": [\r\n    {\r\n      \"resources\": [ \r\n        \"_locales/*.*/messages.json\",\r\n        \"tracking/trackers.json\"\r\n      ],\r\n      \"matches\": [\"<all_urls>\"]\r\n    }\r\n  ],\r\n  \"host_permissions\": [\r\n    \"*://*/*\"\r\n  ],\r\n  \"permissions\": [\r\n    \"tabs\",\r\n    \"webNavigation\",\r\n    \"webRequest\",\r\n    \"declarativeNetRequest\",\r\n    \"declarativeNetRequestFeedback\",\r\n    \"storage\",\r\n    \"nativeMessaging\",\r\n    \"scripting\"\r\n  ],\r\n  \"declarative_net_request\": {\r\n    \"rule_resources\": [\r\n      {\r\n        \"id\": \"advertising\",\r\n        \"enabled\": true,\r\n        \"path\": \"tracking/dnr/advertising.json\"\r\n      },\r\n      {\r\n        \"id\": \"analytics\",\r\n        \"enabled\": true,\r\n        \"path\": \"tracking/dnr/analytics.json\"\r\n      },\r\n      {\r\n        \"id\": \"customer_interaction\",\r\n        \"enabled\": true,\r\n        \"path\": \"tracking/dnr/customer_interaction.json\"\r\n      },\r\n      {\r\n        \"id\": \"social_media\",\r\n        \"enabled\": true,\r\n        \"path\": \"tracking/dnr/social_media.json\"\r\n      },\r\n      {\r\n        \"id\": \"essential\",\r\n        \"enabled\": true,\r\n        \"path\": \"tracking/dnr/essential.json\"\r\n      },\r\n      {\r\n        \"id\": \"domain_cookies\",\r\n        \"enabled\": true,\r\n        \"path\": \"tracking/dnr/domain_cookies.json\"\r\n      },\r\n      {\r\n        \"id\": \"exceptions\",\r\n        \"enabled\": true,\r\n        \"path\": \"tracking/dnr/exceptions.json\"\r\n      },\r\n      {\r\n        \"id\": \"special_offers\",\r\n        \"enabled\": true,\r\n        \"path\": \"tracking/dnr/special_offers.json\"\r\n      }\r\n    ]\r\n  }\r\n}\r\n",
+      "review": null,
+      "addresses": [],
+      "coverage": {
+        "scripts": 3,
+        "parsed": 3,
+        "textOnly": [],
+        "addressLists": [],
+        "skipped": [],
+        "libraryDataFrom": "2026-12-22"
+      }
+    }
+  ]
+}

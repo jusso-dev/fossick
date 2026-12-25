@@ -1,0 +1,1316 @@
+{
+  "$schema": "https://fossick.middler.io/schema/results-1.json",
+  "schema": "fossick.results/1",
+  "tool": "Fossick 0.2.0",
+  "exported": "2026-12-23T04:23:08.177Z",
+  "count": 1,
+  "results": [
+    {
+      "schema": "fossick.report/1",
+      "tool": "Fossick 0.2.0",
+      "analysedAt": "2026-12-23T04:23:05.763Z",
+      "identity": {
+        "id": "bhghoamapcdpbohphigoooaddinpkbai",
+        "name": "Authenticator",
+        "version": "8.0.1",
+        "description": "Authenticator generates two-factor authentication codes in your browser.",
+        "author": "",
+        "homepage": null,
+        "manifestVersion": 3,
+        "browser": "chromium",
+        "icon": "data:image/png;base64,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"
+      },
+      "level": "low",
+      "access": {
+        "score": 17,
+        "level": "low",
+        "raw": 19,
+        "parts": [
+          {
+            "category": "permissions",
+            "severity": "medium",
+            "points": 19,
+            "share": 17
+          }
+        ]
+      },
+      "code": {
+        "score": 15,
+        "level": "low",
+        "raw": 16,
+        "parts": [
+          {
+            "category": "behaviour",
+            "severity": "medium",
+            "points": 14,
+            "share": 13
+          },
+          {
+            "category": "network",
+            "severity": "low",
+            "points": 2,
+            "share": 2
+          }
+        ]
+      },
+      "decision": null,
+      "signature": {
+        "status": "store",
+        "signedBy": "Chrome Web Store",
+        "summary": "Signatures verified. Published through Chrome Web Store and unchanged since."
+      },
+      "source": {
+        "name": "bhghoamapcdpbohphigoooaddinpkbai.crx",
+        "kind": "crx",
+        "size": 3012522,
+        "sha256": "cf21d578ba3bb30af6c4ca2cb495e89a13296aca0a3e1467d957351d7940bbb2"
+      },
+      "listing": {
+        "store": "chrome",
+        "url": "https://chromewebstore.google.com/detail/bhghoamapcdpbohphigoooaddinpkbai",
+        "name": "Authenticator",
+        "publisher": null,
+        "users": "10,000,000",
+        "rating": "3.6",
+        "updated": null
+      },
+      "capabilities": [
+        "Request OAuth tokens for the signed-in account",
+        "Run code inside pages on the sites it can reach"
+      ],
+      "findings": [
+        {
+          "id": "permission:identity",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can request OAuth tokens for the signed-in account",
+          "detail": "Request OAuth tokens for the signed-in account.",
+          "api": "identity",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 56,
+              "column": 9,
+              "offset": 1424,
+              "length": 10,
+              "excerpt": "\"identity\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:scripting",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can run code inside pages on the sites it can reach",
+          "detail": "Run code inside pages on the sites it can reach.",
+          "api": "scripting",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 58,
+              "column": 9,
+              "offset": 1462,
+              "length": 11,
+              "excerpt": "\"scripting\""
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "screen-capture",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "medium",
+          "points": 8,
+          "title": "Captures what is on screen",
+          "detail": "Screenshots or recordings of tabs can include anything visible. Check when it happens and where the image goes.",
+          "api": null,
+          "attack": null,
+          "count": 2,
+          "evidence": [
+            {
+              "path": "dist/background.js",
+              "line": 2,
+              "column": 352414,
+              "offset": 352481,
+              "length": 56,
+              "excerpt": "…void 0,void 0,(function*(){return yield chrome.tabs.captureVisibleTab(e.windowId,{format:\"png\"})}))}(t.tab);M&&M.id&&(e.info.url=r,chrome.tabs.sendMessage(M.id,{action:\"sendCapture…"
+            },
+            {
+              "path": "dist/qrdebug.js",
+              "line": 1,
+              "column": 196,
+              "offset": 195,
+              "length": 600,
+              "excerpt": "…th,d=e.info.height,a=e.info.windowWidth,chrome.tabs.captureVisibleTab(i.windowId,{format:\"png\"},(e=>{const t=new Image;t.src=e,t.onload=()=>{const e=t.width/a,c=document.createElem…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:activeTab",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "low",
+          "points": 2,
+          "title": "Can reach the current tab when you click the extension",
+          "detail": "Reach the current tab when you click the extension.",
+          "api": "activeTab",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 54,
+              "column": 9,
+              "offset": 1384,
+              "length": 11,
+              "excerpt": "\"activeTab\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "html-sink",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Writes HTML built at run time",
+          "detail": "If page or server content reaches innerHTML unfiltered, it can lead to script injection. Common in ordinary code, so treat this as a pointer for manual review.",
+          "api": null,
+          "attack": null,
+          "count": 5,
+          "evidence": [
+            {
+              "path": "dist/import.js",
+              "line": 2,
+              "column": 497619,
+              "offset": 497682,
+              "length": 75,
+              "excerpt": "…ML\"===r&&vn(s.tagName)&&i(s.innerHTML)){(Yn=Yn||document.createElement(\"div\")).innerHTML=\"<svg>\".concat(n,\"</svg>\");for(var f=Yn.firstChild;s.firstChild;)s.removeChild(s.firstChild…"
+            },
+            {
+              "path": "dist/options.js",
+              "line": 2,
+              "column": 50807,
+              "offset": 50871,
+              "length": 75,
+              "excerpt": "…ML\"===n&&hr(s.tagName)&&r(s.innerHTML)){(Gr=Gr||document.createElement(\"div\")).innerHTML=\"<svg>\".concat(a,\"</svg>\");for(var f=Gr.firstChild;s.firstChild;)s.removeChild(s.firstChild…"
+            },
+            {
+              "path": "dist/permissions.js",
+              "line": 2,
+              "column": 50807,
+              "offset": 50875,
+              "length": 75,
+              "excerpt": "…ML\"===n&&hr(s.tagName)&&r(s.innerHTML)){(Jr=Jr||document.createElement(\"div\")).innerHTML=\"<svg>\".concat(a,\"</svg>\");for(var f=Jr.firstChild;s.firstChild;)s.removeChild(s.firstChild…"
+            },
+            {
+              "path": "dist/popup.js",
+              "line": 2,
+              "column": 441081,
+              "offset": 441143,
+              "length": 75,
+              "excerpt": "…ML\"===n&&vr(a.tagName)&&r(a.innerHTML)){($r=$r||document.createElement(\"div\")).innerHTML=\"<svg>\".concat(s,\"</svg>\");for(var l=$r.firstChild;a.firstChild;)a.removeChild(a.firstChild…"
+            },
+            {
+              "path": "dist/qrdebug.js",
+              "line": 1,
+              "column": 518,
+              "offset": 517,
+              "length": 374,
+              "excerpt": "…),s=document.getElementById(\"info\");s&&(s.innerHTML=`<b>Scan Data:</b><br><br>Window Inner Width: ${a}<br>Width: ${o}<br>Height: ${d}<br>Left: ${n}<br>Top: ${r}<br>Screen Width: ${…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "message-no-origin",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Accepts window messages without an obvious origin check",
+          "detail": "Any page or frame can post a message. The handler doesn't appear to check who sent it.",
+          "api": null,
+          "attack": null,
+          "count": 8,
+          "evidence": [
+            {
+              "path": "dist/import.js",
+              "line": 2,
+              "column": 594357,
+              "offset": 594420,
+              "length": 60,
+              "excerpt": "…{action:\"hash\",value:r,salt:n.salt};t&&(window.addEventListener(\"message\",(t=>{e(t.data.response)})),t.contentWindow.postMessage(i,\"*\"))}))).split(\"$\")[5];if(!i)throw new Error(\"ar…"
+            },
+            {
+              "path": "dist/import.js",
+              "line": 2,
+              "column": 594650,
+              "offset": 594713,
+              "length": 60,
+              "excerpt": "…ction:\"verify\",value:i,hash:n.hash};t&&(window.addEventListener(\"message\",(t=>{e(t.data.response)})),t.contentWindow.postMessage(r,\"*\"))})))?i:null}))}function Va(e){return ja(this…"
+            },
+            {
+              "path": "dist/popup.js",
+              "line": 2,
+              "column": 524020,
+              "offset": 524082,
+              "length": 60,
+              "excerpt": "…dbox missing!\");return new Promise((e=>{window.addEventListener(\"message\",(t=>{e(t.data.response)})),n.contentWindow.postMessage(r,\"*\")}))}))}(t,e.salt);if(!n)throw new Error(\"argo…"
+            },
+            {
+              "path": "dist/popup.js",
+              "line": 2,
+              "column": 524437,
+              "offset": 524499,
+              "length": 60,
+              "excerpt": "…dbox missing!\");return new Promise((e=>{window.addEventListener(\"message\",(t=>{e(t.data.response)})),n.contentWindow.postMessage(r,\"*\")}))}))}(r,e.hash)}))}(r,t)}))}var Ua=function…"
+            },
+            {
+              "path": "dist/popup.js",
+              "line": 2,
+              "column": 575025,
+              "offset": 575087,
+              "length": 60,
+              "excerpt": "…{action:\"hash\",value:t,salt:n.salt};r&&(window.addEventListener(\"message\",(t=>{e(t.data.response)})),r.contentWindow.postMessage(i,\"*\"))}))).split(\"$\")[5];if(!i)throw new Error(\"ar…"
+            },
+            {
+              "path": "dist/popup.js",
+              "line": 2,
+              "column": 575312,
+              "offset": 575374,
+              "length": 60,
+              "excerpt": "…ction:\"verify\",value:i,hash:n.hash};t&&(window.addEventListener(\"message\",(t=>{e(t.data.response)})),t.contentWindow.postMessage(r,\"*\"))})))&&(e.state.encryption.set(n.id,new Nc(i,…"
+            },
+            {
+              "path": "dist/popup.js",
+              "line": 2,
+              "column": 574394,
+              "offset": 574456,
+              "length": 60,
+              "excerpt": "…ction:\"verify\",value:n,hash:o.hash};t&&(window.addEventListener(\"message\",(t=>{e(t.data.response)})),t.contentWindow.postMessage(r,\"*\"))}))))return e.commit(\"wrongPassword\"),void e…"
+            },
+            {
+              "path": "dist/popup.js",
+              "line": 2,
+              "column": 580503,
+              "offset": 580565,
+              "length": 60,
+              "excerpt": "…\"),i={action:\"hash\",value:e,salt:n};r&&(window.addEventListener(\"message\",(e=>{t(e.data.response)})),r.contentWindow.postMessage(i,\"*\"))}))}))}class qc{getModule(){return e=this,t=…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "key-listener",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Listens for key presses",
+          "detail": "Most often used for keyboard shortcuts. It matters more in a script that runs on every page.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "dist/popup.js",
+              "line": 2,
+              "column": 592340,
+              "offset": 592402,
+              "length": 321,
+              "excerpt": "…ackupTime=e,Cs.commitItems())}),5e3);if(document.addEventListener(\"keyup\",(e=>{if(\"/\"===e.key){if(t.$store.getters[\"style/isMenuShown\"])return;t.$store.commit(\"accounts/stopFilter\"…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "network-insecure",
+          "axis": "code",
+          "category": "network",
+          "severity": "low",
+          "points": 2,
+          "title": "Has unencrypted web addresses",
+          "detail": "Anything loaded over http:// can be read or changed in transit. Some may be plain links. Found: www.droidfonts.com.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "view/licenses.html",
+              "line": 24,
+              "column": 7,
+              "offset": 562,
+              "length": null,
+              "excerpt": "http://www.droidfonts.com/"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:clipboardWrite",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "low",
+          "points": 1,
+          "title": "Can replace what is on the clipboard, if you agree later",
+          "detail": "Replace what is on the clipboard. The browser asks before granting it.",
+          "api": "clipboardWrite",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 61,
+              "column": 9,
+              "offset": 1519,
+              "length": 16,
+              "excerpt": "\"clipboardWrite\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "missing",
+          "axis": "code",
+          "category": "integrity",
+          "severity": "info",
+          "points": 0,
+          "title": "Refers to scripts that aren't in the package",
+          "detail": "Either the package is incomplete, or something about it is being read differently here than in a browser.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "view/test.html",
+              "line": null,
+              "column": null,
+              "offset": null,
+              "length": null,
+              "excerpt": "Asks for dist/test.js"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "wasm",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "info",
+          "points": 0,
+          "title": "Runs WebAssembly",
+          "detail": "Compiled code is much harder to review than JavaScript, and Fossick does not analyse it.",
+          "api": null,
+          "attack": null,
+          "count": 2,
+          "evidence": [
+            {
+              "path": "dist/argon.js",
+              "line": 1,
+              "column": 4438,
+              "offset": 4437,
+              "length": 28,
+              "excerpt": "…urn q(K)}))}().then((function(I){return WebAssembly.instantiate(I,A)})).then(I,(function(A){h(\"failed to asynchronously prepare wasm: \"+A),J(A)}))}if(H++,Q.monitorRunDependencies&&…"
+            },
+            {
+              "path": "dist/argon.js",
+              "line": 1,
+              "column": 4896,
+              "offset": 4895,
+              "length": 37,
+              "excerpt": "…same-origin\"}).then((function(I){return WebAssembly.instantiateStreaming(I,A).then(g,(function(A){return h(\"wasm streaming compile failed: \"+A),h(\"falling back to ArrayBuffer insta…"
+            }
+          ],
+          "links": []
+        }
+      ],
+      "permissions": [
+        {
+          "name": "identity",
+          "severity": "medium",
+          "summary": "Request OAuth tokens for the signed-in account.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "scripting",
+          "severity": "medium",
+          "summary": "Run code inside pages on the sites it can reach.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "activeTab",
+          "severity": "low",
+          "summary": "Reach the current tab when you click the extension.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        },
+        {
+          "name": "clipboardWrite",
+          "severity": "low",
+          "summary": "Replace what is on the clipboard.",
+          "optional": true,
+          "known": true,
+          "referenced": null
+        },
+        {
+          "name": "alarms",
+          "severity": "info",
+          "summary": "Run code on a timer.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "contextMenus",
+          "severity": "info",
+          "summary": "Add items to the right-click menu.",
+          "optional": true,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "storage",
+          "severity": "info",
+          "summary": "Save its own settings.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        }
+      ],
+      "hosts": [
+        {
+          "pattern": "https://www.google.com/",
+          "scope": "site",
+          "host": "www.google.com",
+          "sensitive": "Google",
+          "from": "optional host permission"
+        },
+        {
+          "pattern": "https://*.dropboxapi.com/*",
+          "scope": "site",
+          "host": "*.dropboxapi.com",
+          "sensitive": null,
+          "from": "optional host permission"
+        },
+        {
+          "pattern": "https://www.googleapis.com/*",
+          "scope": "site",
+          "host": "www.googleapis.com",
+          "sensitive": null,
+          "from": "optional host permission"
+        },
+        {
+          "pattern": "https://accounts.google.com/o/oauth2/revoke",
+          "scope": "site",
+          "host": "accounts.google.com",
+          "sensitive": "Google sign-in",
+          "from": "optional host permission"
+        },
+        {
+          "pattern": "https://graph.microsoft.com/me/*",
+          "scope": "site",
+          "host": "graph.microsoft.com",
+          "sensitive": null,
+          "from": "optional host permission"
+        },
+        {
+          "pattern": "https://login.microsoftonline.com/common/oauth2/v2.0/token",
+          "scope": "site",
+          "host": "login.microsoftonline.com",
+          "sensitive": "Microsoft sign-in",
+          "from": "optional host permission"
+        }
+      ],
+      "contentScripts": [],
+      "csp": [
+        {
+          "scope": "extension pages",
+          "declared": true,
+          "raw": "script-src 'self'; font-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; connect-src https://www.google.com/ https://*.dropboxapi.com https://www.googleapis.com/ https://accounts.google.com/o/oauth2/revoke https://login.microsoftonline.com/common/oauth2/v2.0/token https://graph.microsoft.com/; default-src 'none'",
+          "directives": [
+            {
+              "name": "script-src",
+              "values": [
+                "'self'"
+              ]
+            },
+            {
+              "name": "font-src",
+              "values": [
+                "'self'"
+              ]
+            },
+            {
+              "name": "img-src",
+              "values": [
+                "'self'",
+                "data:"
+              ]
+            },
+            {
+              "name": "style-src",
+              "values": [
+                "'self'",
+                "'unsafe-inline'"
+              ]
+            },
+            {
+              "name": "connect-src",
+              "values": [
+                "https://www.google.com/",
+                "https://*.dropboxapi.com",
+                "https://www.googleapis.com/",
+                "https://accounts.google.com/o/oauth2/revoke",
+                "https://login.microsoftonline.com/common/oauth2/v2.0/token",
+                "https://graph.microsoft.com/"
+              ]
+            },
+            {
+              "name": "default-src",
+              "values": [
+                "'none'"
+              ]
+            }
+          ]
+        },
+        {
+          "scope": "sandboxed pages",
+          "declared": true,
+          "raw": "sandbox allow-scripts; script-src 'self' 'unsafe-eval';",
+          "directives": [
+            {
+              "name": "sandbox",
+              "values": [
+                "allow-scripts"
+              ]
+            },
+            {
+              "name": "script-src",
+              "values": [
+                "'self'",
+                "'unsafe-eval'"
+              ]
+            }
+          ]
+        }
+      ],
+      "endpoints": [
+        {
+          "host": "accounts.google.com",
+          "called": true,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://accounts.google.com/o/oauth2/v2/auth?response_type=code&access_type=offline&client_id=292457304165-v92d8om5dckuu0hk1s4ki3r94muisvsg.apps.googleusercontent.com&scope=https%3A//www.googleapis.com/auth/drive.file&prompt=consent&redirect_uri=",
+            "https://accounts.google.com/*",
+            "https://accounts.google.com/o/oauth2/revoke",
+            "https://accounts.google.com/o/oauth2/revoke?token="
+          ],
+          "files": [
+            "dist/background.js",
+            "dist/permissions.js",
+            "dist/popup.js"
+          ]
+        },
+        {
+          "host": "api.dropboxapi.com",
+          "called": true,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://api.dropboxapi.com/2/users/get_current_account",
+            "https://api.dropboxapi.com/2/auth/token/revoke"
+          ],
+          "files": [
+            "dist/background.js",
+            "dist/popup.js"
+          ]
+        },
+        {
+          "host": "content.dropboxapi.com",
+          "called": true,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://content.dropboxapi.com/2/files/upload"
+          ],
+          "files": [
+            "dist/background.js",
+            "dist/popup.js"
+          ]
+        },
+        {
+          "host": "graph.microsoft.com",
+          "called": true,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://graph.microsoft.com/v1.0/me/drive/special/approot",
+            "https://graph.microsoft.com/v1.0/me/drive/special/approot:/",
+            "https://graph.microsoft.com/v1.0/me/",
+            "https://graph.microsoft.com/*",
+            "https://graph.microsoft.com/me/*"
+          ],
+          "files": [
+            "dist/background.js",
+            "dist/permissions.js",
+            "dist/popup.js"
+          ]
+        },
+        {
+          "host": "login.microsoftonline.com",
+          "called": true,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://login.microsoftonline.com/common/oauth2/v2.0/token",
+            "https://login.microsoftonline.com/common/oauth2/v2.0/authorize?client_id=60f5b580-663b-42b2-9026-1862182b5582&response_type=code&redirect_uri=",
+            "https://login.microsoftonline.com/*"
+          ],
+          "files": [
+            "dist/background.js",
+            "dist/permissions.js",
+            "dist/popup.js"
+          ]
+        },
+        {
+          "host": "www.google.com",
+          "called": true,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.google.com/*",
+            "https://www.google.com/generate_204",
+            "https://www.google.com/"
+          ],
+          "files": [
+            "dist/permissions.js",
+            "dist/popup.js"
+          ]
+        },
+        {
+          "host": "www.googleapis.com",
+          "called": true,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.googleapis.com/drive/v3/files",
+            "https://www.googleapis.com/oauth2/v4/token?client_id=292457304165-v92d8om5dckuu0hk1s4ki3r94muisvsg.apps.googleusercontent.com&client_secret=3tRd4462fbfKjgzHS4CEI_Hh&refresh_token=&grant_type=refresh_token",
+            "https://www.googleapis.com/oauth2/v4/token?client_id=292457304165-v92d8om5dckuu0hk1s4ki3r94muisvsg.apps.googleusercontent.com&client_secret=3tRd4462fbfKjgzHS4CEI_Hh&refresh_token=",
+            "https://www.googleapis.com/auth/drive.file",
+            "https://www.googleapis.com/drive/v3/files/?fields=trashed"
+          ],
+          "files": [
+            "dist/background.js",
+            "dist/permissions.js",
+            "dist/popup.js"
+          ]
+        },
+        {
+          "host": "authenticator.cc",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://authenticator.cc/oauth",
+            "https://authenticator.cc/oauth-edge"
+          ],
+          "files": [
+            "dist/background.js"
+          ]
+        },
+        {
+          "host": "github.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://github.com/Authenticator-Extension",
+            "https://github.com/FortAwesome/Font-Awesome",
+            "https://github.com/multiwebinc",
+            "https://github.com/edi9999/jsqrcode/blob/master/test/qrcode.js"
+          ],
+          "files": [
+            "view/licenses.html",
+            "dist/content.js",
+            "dist/import.js"
+          ]
+        },
+        {
+          "host": "otp.ee",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://otp.ee/chromeissues",
+            "https://otp.ee/otpbackup",
+            "https://otp.ee/quickstart",
+            "https://otp.ee/translate",
+            "https://otp.ee/sourcecode"
+          ],
+          "files": [
+            "dist/background.js",
+            "dist/import.js",
+            "dist/popup.js"
+          ]
+        },
+        {
+          "host": "www.droidfonts.com",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "insecure"
+          ],
+          "urls": [
+            "http://www.droidfonts.com/"
+          ],
+          "files": [
+            "view/licenses.html"
+          ]
+        },
+        {
+          "host": "www.dropbox.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.dropbox.com/oauth2/authorize?response_type=token&client_id=mmx38seexw3tvps&redirect_uri="
+          ],
+          "files": [
+            "dist/background.js"
+          ]
+        },
+        {
+          "host": "www.w3.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "http://www.w3.org/2000/svg",
+            "http://www.w3.org/1999/xlink",
+            "http://www.w3.org/1998/Math/MathML"
+          ],
+          "files": [
+            "images/icon.svg",
+            "dist/import.js",
+            "dist/options.js"
+          ]
+        }
+      ],
+      "libraries": [],
+      "files": [
+        {
+          "path": "_locales/ar/messages.json",
+          "size": 18241,
+          "sha256": "834fecf7ff999b4d6ae690f9f5e2cf2e0f1e635d3e4fe912e227e29c627df96e"
+        },
+        {
+          "path": "_locales/bg/messages.json",
+          "size": 19621,
+          "sha256": "f918ad302f3ffa2799bedc3e4f4153280f6a35343ea3fd49602d5b3ad0e81b13"
+        },
+        {
+          "path": "_locales/bn/messages.json",
+          "size": 23874,
+          "sha256": "68d2f5f383bf9ed2a10c90097c21b7df7795d29fe1af74d6b4a431b253731d97"
+        },
+        {
+          "path": "_locales/ca/messages.json",
+          "size": 15984,
+          "sha256": "d46f4d7d363f973a5706514f97bf637d776b9372e2e73f204a5bd41ab166cc2f"
+        },
+        {
+          "path": "_locales/cs/messages.json",
+          "size": 15628,
+          "sha256": "0f7836fd3f3d8f013ec2e9628da38625b9c8a21c87d87cd1254102b6cfe0c3cc"
+        },
+        {
+          "path": "_locales/da/messages.json",
+          "size": 15340,
+          "sha256": "7cde5fa9847789da6e1244705aba27d45a62b87e20f42c41cd2a288625c3b7c6"
+        },
+        {
+          "path": "_locales/de/messages.json",
+          "size": 16028,
+          "sha256": "087f51f47db511155de8979301e356f6933a0f681d2e615352978095120f7669"
+        },
+        {
+          "path": "_locales/el/messages.json",
+          "size": 22198,
+          "sha256": "428f20ccbf787ccd808a3f42545de225d2a707faf95372a5e110893115e2cf40"
+        },
+        {
+          "path": "_locales/en/messages.json",
+          "size": 14865,
+          "sha256": "2a548294d9f7638f51d0b068569a247e9f3f3d0c016449324e02d820a6a639dc"
+        },
+        {
+          "path": "_locales/es/messages.json",
+          "size": 16234,
+          "sha256": "ab969ec74442f1bd30198c1a6ce7bf913db8deb2aaa5bc903ef4d3af84da18aa"
+        },
+        {
+          "path": "_locales/et/messages.json",
+          "size": 15146,
+          "sha256": "dffec9c0ed2761ca95b311bec4835c56fb9a92dd253c1ba10de0316a753627a6"
+        },
+        {
+          "path": "_locales/fa/messages.json",
+          "size": 19168,
+          "sha256": "e245d3ff8826f510142bb272a490d5a6b39deaeca898ad1cb1bf036ecc7b9765"
+        },
+        {
+          "path": "_locales/fi/messages.json",
+          "size": 15516,
+          "sha256": "4a00f486128844b00a71729abde43d9346665992fa0fa53b180266a3127e29a9"
+        },
+        {
+          "path": "_locales/fr/messages.json",
+          "size": 16445,
+          "sha256": "84bf6b77f24d679d4394914408198eaf594cd83150a277810283aa0aa119d4f4"
+        },
+        {
+          "path": "_locales/fy/messages.json",
+          "size": 15834,
+          "sha256": "494905777bad659fcb8c8091175887a9850ba08e3b025cb0c6821ab130dc1e64"
+        },
+        {
+          "path": "_locales/he/messages.json",
+          "size": 16087,
+          "sha256": "5fe58aaf1629c2d2625908ae864d62c34964558e41a46c7ef3638feea22fa6ce"
+        },
+        {
+          "path": "_locales/hi/messages.json",
+          "size": 22508,
+          "sha256": "aeea59f2d7f310f703dfe02115ea15221fc3ea392dee949280ab73d782248605"
+        },
+        {
+          "path": "_locales/hr/messages.json",
+          "size": 15623,
+          "sha256": "30fabef08a2e224b501585aeaa9e8925a74bf488fb665252cddf05168152cf46"
+        },
+        {
+          "path": "_locales/hu/messages.json",
+          "size": 16331,
+          "sha256": "01e8d00564d374df9e90fec33ddfc5ef919c2958b0af1a6b526b8ad42c39b4c4"
+        },
+        {
+          "path": "_locales/hy/messages.json",
+          "size": 19453,
+          "sha256": "510224a27d3925e3cb8686c4544dde6a0ed926bcc0e21184aa4fa427843bf9f1"
+        },
+        {
+          "path": "_locales/id/messages.json",
+          "size": 15409,
+          "sha256": "9faeec6029568b72ba38d5119a499465a8085e35c4e9f7b9d4d93aff9562ce66"
+        },
+        {
+          "path": "_locales/it/messages.json",
+          "size": 15732,
+          "sha256": "49c3ddba461ab0b09889676af66f2c0f6b7a3716391cb49ee7bd6b275849642e"
+        },
+        {
+          "path": "_locales/ja/messages.json",
+          "size": 17846,
+          "sha256": "9409f1f39461fc07eaa587db3d24f92b2f7dcf0e91593ed7926e7edbccf52eb9"
+        },
+        {
+          "path": "_locales/ka/messages.json",
+          "size": 25160,
+          "sha256": "d323ab72c15727eccf01e27ab348d37049b98ef3f23a9c4a3725ce6dc48c1a67"
+        },
+        {
+          "path": "_locales/kaa/messages.json",
+          "size": 16446,
+          "sha256": "8eea44de2588d99ccd73acf773f329896f0eeb63d009890af041f0439b4b31e6"
+        },
+        {
+          "path": "_locales/ko/messages.json",
+          "size": 16462,
+          "sha256": "a68c66f7cf1c5e15e04905b89be39f0dd4ba66222c174c42d4ad49593d7f41a2"
+        },
+        {
+          "path": "_locales/lt/messages.json",
+          "size": 16186,
+          "sha256": "0ba8a122b8acd2e877ac00a60bb208118799289d8439441d4048c9446f398feb"
+        },
+        {
+          "path": "_locales/lv/messages.json",
+          "size": 16250,
+          "sha256": "305641e72a508c2260f1c5d0ab55b00f666effb24c2db45dd77cb3affb41b67b"
+        },
+        {
+          "path": "_locales/nl/messages.json",
+          "size": 15753,
+          "sha256": "5570d371862ee587c561d023a08d8dc08a2525d715010cdafe9881765f146aeb"
+        },
+        {
+          "path": "_locales/no/messages.json",
+          "size": 15378,
+          "sha256": "d6d1cc0e51f4757a95c37dd23a92fd02b098be7a5021863e71ff3c8e8689f95c"
+        },
+        {
+          "path": "_locales/pl/messages.json",
+          "size": 16049,
+          "sha256": "49e20d18610cf145cd0eaecb534b3139352288f7ada791bc86cd7b041f09c9f9"
+        },
+        {
+          "path": "_locales/pt_BR/messages.json",
+          "size": 15849,
+          "sha256": "d15d8ab65d85d53f5e5cdb5cb94737f78f29d71c08e44adab22a7059e53ccb97"
+        },
+        {
+          "path": "_locales/pt/messages.json",
+          "size": 15507,
+          "sha256": "c9fabc689ed0893dbb8669d89b33896a2ec598067ce0a8603e94513c0228dbc4"
+        },
+        {
+          "path": "_locales/ro/messages.json",
+          "size": 15890,
+          "sha256": "3ccc9d0508aa3d3150f0b1765f90bd5489cfce7c3fbfeaf762adfb6819aee245"
+        },
+        {
+          "path": "_locales/ru/messages.json",
+          "size": 20249,
+          "sha256": "e1e67bb526c2656e63aecaaa73bf0c4cfd6193e74082431f80a0eb6731304673"
+        },
+        {
+          "path": "_locales/sq/messages.json",
+          "size": 17303,
+          "sha256": "805a6bea79c7a0ae2d48dc40a13b7b0f5aa1424176665dcb0c7b9aa4bf21f290"
+        },
+        {
+          "path": "_locales/sr/messages.json",
+          "size": 17279,
+          "sha256": "6150ef36424be300d8b87aac78c744cfe7a6bf5a01c69e663284aa6cf32de1ba"
+        },
+        {
+          "path": "_locales/sv/messages.json",
+          "size": 15627,
+          "sha256": "76af750d20cbdc5e8c4124a25dc398c16e249f32167f7295478571b0facae806"
+        },
+        {
+          "path": "_locales/th/messages.json",
+          "size": 22200,
+          "sha256": "5abf55009bcd1a3862964e7f307d4c59e2cb89510ebb31af8450fc89f8f3a6ae"
+        },
+        {
+          "path": "_locales/tr/messages.json",
+          "size": 15868,
+          "sha256": "c2e081e4520219581a991b25e0ca3b48cfbb938d2f43928853255afc2e6720b5"
+        },
+        {
+          "path": "_locales/uk/messages.json",
+          "size": 20301,
+          "sha256": "a4ce7ee065716a6e6e666dfd8d3a77b57169d8556675b60615851432747db056"
+        },
+        {
+          "path": "_locales/vi/messages.json",
+          "size": 16479,
+          "sha256": "f37b56e71f3e7afdc2f5b2a0f7ddfadd939fea7fffd6ed0821848a78f2a8e1d6"
+        },
+        {
+          "path": "_locales/zh_CN/messages.json",
+          "size": 14603,
+          "sha256": "f165069ba1eba6ff751b31ac8d650487f564943e96260668992e12e6ace07874"
+        },
+        {
+          "path": "_locales/zh_TW/messages.json",
+          "size": 14413,
+          "sha256": "db4e6be7a94c97ea9ceb7b4a97e058ec6e8fb710c35732725e7e7df372bddc23"
+        },
+        {
+          "path": "_metadata/verified_contents.json",
+          "size": 12747,
+          "sha256": "537299cc0c690057121596940e871bf79d580815ed60a95fe1c679c0d5cbbb77"
+        },
+        {
+          "path": "css/content.css",
+          "size": 436,
+          "sha256": "15f8b8caad456e78ce3d8c739bf008c4bbeb7193a69d1bf8480aef92abb1f249"
+        },
+        {
+          "path": "css/content.css.map",
+          "size": 213,
+          "sha256": "c9b6c41d29aceb120b5379dbaff6c5e5c02e6d8a333a712b1aed0ea7a19e7b14"
+        },
+        {
+          "path": "css/DroidSansMono.woff2",
+          "size": 7568,
+          "sha256": "4fbb0d67de39768ad27b9ace08bc2ba0eff7cfbb2c5bbb4c72f4209fb5d4d4cb"
+        },
+        {
+          "path": "css/import.css",
+          "size": 4345,
+          "sha256": "b73274523a8146de85a6905bb2e683445b445785b5af55ee5784ecbc7faac82b"
+        },
+        {
+          "path": "css/import.css.map",
+          "size": 1141,
+          "sha256": "7f7ebbec4ceb1f88daed08715ac2b00daf8b3a3706b166f1b2ac2854f9a94774"
+        },
+        {
+          "path": "css/mocha.css",
+          "size": 5596,
+          "sha256": "6b88fff5dd13265d5b6cd175502f33521f299eeafd44b408cb2686015b63f1f3"
+        },
+        {
+          "path": "css/mocha.css.map",
+          "size": 1397,
+          "sha256": "bb29a629a73245871e8e4b4e6d28e20bcfc77f70175e31721f50c6b58d5d2bfe"
+        },
+        {
+          "path": "css/permissions.css",
+          "size": 3056,
+          "sha256": "e03b00a7c77124d4057cdbbaba92057a32a5e2fa3b9e66e733e25eee46b000c4"
+        },
+        {
+          "path": "css/permissions.css.map",
+          "size": 833,
+          "sha256": "3f6aecf6f4d4c5e15a81b1709d5718015f8879360b447346e788d2b53d3f9779"
+        },
+        {
+          "path": "css/popup.css",
+          "size": 43810,
+          "sha256": "48b9f6ff50b2050c2ecdeb15feb308d46e0fdffeb5ca32cd36c3807b7ea050cd"
+        },
+        {
+          "path": "css/popup.css.map",
+          "size": 10217,
+          "sha256": "57f2074d1ba5e4628532dfac9240b820e4fc758f5548165dddd334fb8ea6f654"
+        },
+        {
+          "path": "dist/argon.js",
+          "size": 46761,
+          "sha256": "154fcf0d342aee3dc52106b3d1ebea46053b2950385302c970755b4ddfd7036a"
+        },
+        {
+          "path": "dist/argon.js.map",
+          "size": 84785,
+          "sha256": "ad557f17928cb716d1ce1cdfa1c1691e518ca281972c88c0d6c87625b517da07"
+        },
+        {
+          "path": "dist/background.js",
+          "size": 358294,
+          "sha256": "b3ced871da3cb3e35bac7836a552b7f9c1c2cac118a98f2e17840f123cec631a"
+        },
+        {
+          "path": "dist/background.js.LICENSE.txt",
+          "size": 1471,
+          "sha256": "71ccccf01420f6d64c1e2f86385f1e3a5bf8981af5c9220cf9641637cb401cf3"
+        },
+        {
+          "path": "dist/background.js.map",
+          "size": 1634788,
+          "sha256": "4263ef4784ccfb5a2bc4865fa2e64752fc0e5ae1d51a58d09bec0281dd90d253"
+        },
+        {
+          "path": "dist/content.js",
+          "size": 221278,
+          "sha256": "a524ce37f7a5eb90714b69264084eca11fdf2c28afdf5678cd7f447ca27e3751"
+        },
+        {
+          "path": "dist/content.js.map",
+          "size": 602431,
+          "sha256": "e005432a14f012e03afa8bcb13d8db208e08d9d6254ae1de7634bc0d74516a54"
+        },
+        {
+          "path": "dist/import.js",
+          "size": 597646,
+          "sha256": "ba5c01141ad8431a2068e23ec06fd91916d56f763899de4a2d379df7aadd287c"
+        },
+        {
+          "path": "dist/import.js.LICENSE.txt",
+          "size": 1559,
+          "sha256": "efc98485617ccdd1ecd03393b5ccc37af89673f41c34f6b5f7515e984a6dd010"
+        },
+        {
+          "path": "dist/import.js.map",
+          "size": 2669365,
+          "sha256": "7ddaa1640b4b2cfad4873ee075a3034de30ef9de26cdcc08ea44a52fa927b855"
+        },
+        {
+          "path": "dist/options.js",
+          "size": 73587,
+          "sha256": "96e38e74d125d63ab23018a61032b20333c61755c535b25af6201959a47bdbfc"
+        },
+        {
+          "path": "dist/options.js.LICENSE.txt",
+          "size": 87,
+          "sha256": "7730b29c17a059e69ace04cb9b28a85bdbea9c7bf116e3c35111bd8a62e0507d"
+        },
+        {
+          "path": "dist/options.js.map",
+          "size": 451855,
+          "sha256": "b1cb28d88d865bb782824c021f7226f202534103da8eb487aef7a19b72f737a1"
+        },
+        {
+          "path": "dist/permissions.js",
+          "size": 96376,
+          "sha256": "b5a10f41aa9dc29000741287852b72bd08cb91dbab8f445813e2a3bc5f113954"
+        },
+        {
+          "path": "dist/permissions.js.LICENSE.txt",
+          "size": 148,
+          "sha256": "565ccd75ffee4bc9df791548de49c056b4626d386d03473fd3f6380c1b9a62ea"
+        },
+        {
+          "path": "dist/permissions.js.map",
+          "size": 546159,
+          "sha256": "f6b572bde9436bcb69259cebceb53fdd0dd23750d5a93d9fba9aea1ede98f3b7"
+        },
+        {
+          "path": "dist/popup.js",
+          "size": 593405,
+          "sha256": "1593e05efab491127d6ed569c39d31bde6ec2bfcb07d8a2d5fab1667ebbaf780"
+        },
+        {
+          "path": "dist/popup.js.LICENSE.txt",
+          "size": 1710,
+          "sha256": "25a3bc8f16a5ffb2ef31501ee046937f48c14e65334cc61c2b6db9dde66aeb30"
+        },
+        {
+          "path": "dist/popup.js.map",
+          "size": 2676200,
+          "sha256": "cc9ef0c026dccd6a12187d47ba6668bb9f90cc0594e7f18011d97b392eb65723"
+        },
+        {
+          "path": "dist/qrdebug.js",
+          "size": 1016,
+          "sha256": "3958054f9122be95883880d2e3434f0ace9700c2b95d9a025523c8e99e2a593a"
+        },
+        {
+          "path": "dist/qrdebug.js.map",
+          "size": 3771,
+          "sha256": "5b45e6525b38b8df8ea42b2b4c9c8fb92f0c21b14ded2a190c8e656d07af9103"
+        },
+        {
+          "path": "images/icon.svg",
+          "size": 1965,
+          "sha256": "d11113a888840c260c5f578cacc03cb435097c00eb8e3ca99b4852cc174b2a98"
+        },
+        {
+          "path": "images/icon128.png",
+          "size": 3098,
+          "sha256": "ea822817cd5e9ac2c8cf4404778e7d93d28b7c7f9ab7907f37e0ccd4a21b4b9b"
+        },
+        {
+          "path": "images/icon16.png",
+          "size": 729,
+          "sha256": "661d3bb76f3d822530c7792a00613b79359cd8fee8a658f0967477d6e456c2b8"
+        },
+        {
+          "path": "images/icon19.png",
+          "size": 853,
+          "sha256": "f00a5fb4550515033baf9ff64279b5fd5b051f4c1d7d2de1a08c52c68bfaf356"
+        },
+        {
+          "path": "images/icon38.png",
+          "size": 1356,
+          "sha256": "92cd063d60271633f3678c53777cdca2a813f9fa129c0f30b810aa87bf7c9784"
+        },
+        {
+          "path": "images/icon48.png",
+          "size": 1615,
+          "sha256": "712a5f9519dfef37710171ee3e6c6a710d377873e052760c9924ab908d05c48f"
+        },
+        {
+          "path": "images/scan.gif",
+          "size": 32144,
+          "sha256": "3f98e235d64bf80f906cebbca518ccb57660a734d10d40073953d2d890c92a0e"
+        },
+        {
+          "path": "LICENSE",
+          "size": 1080,
+          "sha256": "8cb341fcabd04649d7662104d6f952caca56558cf4a19b349b632e95d3debc7a"
+        },
+        {
+          "path": "manifest-pwa.json",
+          "size": 156,
+          "sha256": "9c19de79accf71f673eec5f659019c57e5d5319509b26af3f78733e46813ce3b"
+        },
+        {
+          "path": "manifest.json",
+          "size": 2373,
+          "sha256": "b0bf2777fe42fd7dc35f76c28567fb0c0a00bdee9065e31f0c6a746c5b4a507a"
+        },
+        {
+          "path": "schema.json",
+          "size": 2044,
+          "sha256": "8b2db02aab972e6dceaf787d93dbcc0ff034704bc5ccd944c5e4394d18551f0a"
+        },
+        {
+          "path": "view/argon.html",
+          "size": 138,
+          "sha256": "ec4fdd9ff1f4b308589c69d454648624a274e1e5a4a67c62c39b3136aee0149e"
+        },
+        {
+          "path": "view/import.html",
+          "size": 370,
+          "sha256": "2612e85a5efa67d1d5a5de1d9e24e69f75f9ed7d4fdd8963827ea1403759acd7"
+        },
+        {
+          "path": "view/licenses.html",
+          "size": 1465,
+          "sha256": "b72b66155f468e404143c972c926a0650c8497014409eeed495580698c353b09"
+        },
+        {
+          "path": "view/options.html",
+          "size": 169,
+          "sha256": "41f9c8bb504e9c330dea4d640ab5784348788fc218a028ee6de6b359cf5a3a7a"
+        },
+        {
+          "path": "view/permissions.html",
+          "size": 303,
+          "sha256": "284cfeda69c6415f37c49ff9f6c4b7ca8f5783a9d15ec0edeb09d462d4726d8c"
+        },
+        {
+          "path": "view/popup.html",
+          "size": 435,
+          "sha256": "3fbb9f94858e224a476b5163709258d1c7d2fc8fe018dd2cc1b70808414594db"
+        },
+        {
+          "path": "view/qrdebug.html",
+          "size": 278,
+          "sha256": "04544604912bd6e22b5d4d9a4d69c5ee3a94a829de4f78d8596ec1e0d85ceda7"
+        },
+        {
+          "path": "view/test.html",
+          "size": 342,
+          "sha256": "4e386d68e053085a2149cf00315297898457b7421d1bd8da2059d8a24c686d94"
+        }
+      ],
+      "manifest": "{\n\"update_url\": \"https://clients2.google.com/service/update2/crx\",\n\n    \"manifest_version\": 3,\n    \"name\": \"__MSG_extName__\",\n    \"short_name\": \"__MSG_extShortName__\",\n    \"version\": \"8.0.1\",\n    \"default_locale\": \"en\",\n    \"description\": \"__MSG_extDesc__\",\n    \"icons\": {\n        \"16\": \"images/icon16.png\",\n        \"48\": \"images/icon48.png\",\n        \"128\": \"images/icon128.png\"\n    },\n    \"action\": {\n        \"default_icon\": {\n            \"19\": \"images/icon19.png\",\n            \"38\": \"images/icon38.png\"\n        },\n        \"default_title\": \"__MSG_extShortName__\",\n        \"default_popup\": \"view/popup.html\"\n    },\n    \"commands\": {\n        \"_execute_action\": {},\n        \"scan-qr\": {\n            \"description\": \"Scan a QR code\"\n        },\n        \"autofill\": {\n            \"description\": \"Autofill the matched code\"\n        }\n    },\n    \"options_ui\": {\n        \"page\": \"view/options.html\",\n        \"open_in_tab\": false\n    },\n    \"storage\": {\n        \"managed_schema\": \"schema.json\"\n    },\n    \"oauth2\": {\n        \"client_id\": \"292457304165-u8ve4j79gag5o231n5u2pdtdrbfdo1hh.apps.googleusercontent.com\",\n        \"scopes\": [\n            \"https://www.googleapis.com/auth/drive.file\"\n        ]\n    },\n    \"background\": {\n        \"service_worker\": \"dist/background.js\"\n    },\n    \"sandbox\": {\n        \"pages\": [\n            \"view/argon.html\"\n        ]\n    },\n    \"permissions\": [\n        \"activeTab\",\n        \"storage\",\n        \"identity\",\n        \"alarms\",\n        \"scripting\"\n    ],\n    \"optional_permissions\": [\n        \"clipboardWrite\",\n        \"contextMenus\"\n    ],\n    \"optional_host_permissions\": [\n        \"https://www.google.com/\",\n        \"https://*.dropboxapi.com/*\",\n        \"https://www.googleapis.com/*\",\n        \"https://accounts.google.com/o/oauth2/revoke\",\n        \"https://graph.microsoft.com/me/*\",\n        \"https://login.microsoftonline.com/common/oauth2/v2.0/token\"\n    ],\n    \"content_security_policy\": {\n        \"extension_pages\": \"script-src 'self'; font-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; connect-src https://www.google.com/ https://*.dropboxapi.com https://www.googleapis.com/ https://accounts.google.com/o/oauth2/revoke https://login.microsoftonline.com/common/oauth2/v2.0/token https://graph.microsoft.com/; default-src 'none'\",\n        \"sandbox\": \"sandbox allow-scripts; script-src 'self' 'unsafe-eval';\"\n    }\n  }\n",
+      "review": null,
+      "addresses": [],
+      "coverage": {
+        "scripts": 8,
+        "parsed": 8,
+        "textOnly": [],
+        "addressLists": [],
+        "skipped": [],
+        "libraryDataFrom": "2026-12-22"
+      }
+    }
+  ]
+}

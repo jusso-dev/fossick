@@ -1,0 +1,5338 @@
+{
+  "$schema": "https://fossick.middler.io/schema/results-1.json",
+  "schema": "fossick.results/1",
+  "tool": "Fossick 0.2.0",
+  "exported": "2026-12-23T04:26:12.513Z",
+  "count": 1,
+  "results": [
+    {
+      "schema": "fossick.report/1",
+      "tool": "Fossick 0.2.0",
+      "analysedAt": "2026-12-23T04:25:58.827Z",
+      "identity": {
+        "id": "bfnaelmomeimhlpmgjnjophhpkkoljpa",
+        "name": "Phantom",
+        "version": "26.49.0",
+        "description": "A crypto wallet reimagined for DeFi & NFTs",
+        "author": "",
+        "homepage": null,
+        "manifestVersion": 3,
+        "browser": "chromium",
+        "icon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAACACAMAAAD04JH5AAAAgVBMVEVMaXGvn++sn/Krn/Grn/Knn++sn/Krn/Ovn/eqn/Grn/Gqn/Krn/Osn/Krn/GroPKvn/+rn/Gqn/Srn/Grn/Oqn/Gpn/Ksn/Ssn/GsoPKrn/KsnvSroPGsoPKqn/Gqn++roPOqn/Krn/Osn/Kqn/Ktn/Ksn/Kqn/Gvn++vn/Srn/JbcxfYAAAAKnRSTlMAEO+AvyDfQCDfcGB/n8+/EO8woI+QUG+Qn+9fz6+wMI/fz6+vYFDPIDCojy3sAAAACXBIWXMAAAsTAAALEwEAmpwYAAADhUlEQVR42u1b2XabMBAFsQghiFe81E7jNGnS6v8/sMeuHSMzwEgIzUO4jxxz7qC5szCMg2DChAkTJoyG7AwC3jmXp/cnoW4Q8Xu08WXIMi/vzBqeys3oTy5LprqQlssR2fNYIRDzceh5zBQSsXs1zAs0+wWF44ffm9GftZC5PHtlgXRJSn/GwUmis6Z3YsF8rQZhaDxu2TB+9SOjcX4tN4dkp3/F2vrxU+UGnPLxL1nZqt6myh2khfiVS6TGxx8rt+CEx2+hgq1yD5OqtB6BX0V07jeUYZaqcfAHKT82Er/KUfyH0fjVzzHkv5jNBHTxCFVlBH9hRj+7ZJelLlpxuZisbERgyF/d7ttBtT9q/H7jmF/c77yfgUgCyCyUCg35VVLrG6CqF7K2E3PDP6vfHENC2xmFQTEote4gjo+HOz6d8uuSkpBViUEy3g4s8DcR/K5fDPGJYKPGMCB4vMVt/t9ABnS6QLmtf1pU59eLJWRVnwGW9VfrsZ4xYdhmgG3/UXvfykBlpDgDCjX8fWsPncsW1xNtHbz4H6CxUMZQBmRDWowCeob1f9dw1p283TSA6UnKE2sMKXMJjhKhWrBXHlE5FKCjrjTzyt/siOapXwNevLyBdaAxf/HM/0nsgEYU+nbAYxBkvvkfZyS+HfDYkBXeD0CvBBlTtBLYe+fX05B/BdbfJAd0YQNQQu8xZEGYEnuA4gBK4gPQYoDiADQP/CIwQBK2AZc6kNAmQU2CBElQm2cB47tvEIMJsQRL4jqsHUDAiA/gwz//IiH2QETbCz90Qn+JFfg1zqNywNc4j8gB/oNQjwCrQsScDmXM8zCqf39Dfy421qDA1M6ozcq3xlBqZdzMxxidMfTyTmwcQwyjM/zykGE7+tT85ADqjKGXl17NBJAgVBu1PNcKXJ5SpnPFXgNW4IeJ1nUJ4yTKe50ERrdoW5lRppNljltS04N1EbXurhkJEPzupcd5CLTaHfQmIhRhf/GoT9+T1XllYXGseOfm3qtBAPSmLtxKiF01vi8BtIpAWC3o7Uz5W5NnZbcjKY35g4Q5e3zgczYmhy8bWzKLPLAGoho1cmiiK2cmgwGQVutOfCVuC0L50F1x0eP+l7YP3JzzpYtF9e7cWoXB6Nj17UWNjrbcJmTgCWCfOdsE/tDYMxMVD/wikc/XfbvFcZ9T/EPqkhZp/pw1YcKECd8b/wAmxbf79RWRdAAAAABJRU5ErkJggg=="
+      },
+      "level": "very high",
+      "access": {
+        "score": 77,
+        "level": "very high",
+        "raw": 147,
+        "parts": [
+          {
+            "category": "sites",
+            "severity": "critical",
+            "points": 53,
+            "share": 28
+          },
+          {
+            "category": "combinations",
+            "severity": "high",
+            "points": 40,
+            "share": 21
+          },
+          {
+            "category": "permissions",
+            "severity": "medium",
+            "points": 34,
+            "share": 18
+          },
+          {
+            "category": "content-scripts",
+            "severity": "medium",
+            "points": 18,
+            "share": 9
+          },
+          {
+            "category": "surface",
+            "severity": "low",
+            "points": 2,
+            "share": 1
+          }
+        ]
+      },
+      "code": {
+        "score": 21,
+        "level": "low",
+        "raw": 24,
+        "parts": [
+          {
+            "category": "network",
+            "severity": "medium",
+            "points": 14,
+            "share": 12
+          },
+          {
+            "category": "behaviour",
+            "severity": "low",
+            "points": 8,
+            "share": 7
+          },
+          {
+            "category": "remote-code",
+            "severity": "low",
+            "points": 2,
+            "share": 2
+          }
+        ]
+      },
+      "decision": null,
+      "signature": {
+        "status": "store",
+        "signedBy": "Chrome Web Store",
+        "summary": "Signatures verified. Published through Chrome Web Store and unchanged since."
+      },
+      "source": {
+        "name": "bfnaelmomeimhlpmgjnjophhpkkoljpa.crx",
+        "kind": "crx",
+        "size": 19416029,
+        "sha256": "173b12434774dd23745cf37c779dac19d63827a371f82e9524f44f051b3bdaba"
+      },
+      "listing": {
+        "store": "chrome",
+        "url": "https://chromewebstore.google.com/detail/bfnaelmomeimhlpmgjnjophhpkkoljpa",
+        "name": "Phantom",
+        "publisher": null,
+        "users": "4,000,000",
+        "rating": "2.6",
+        "updated": null
+      },
+      "capabilities": [
+        "Read and change the pages you visit, on every site",
+        "Request OAuth tokens for the signed-in account",
+        "Run code inside pages on the sites it can reach",
+        "See the address and title of every open tab",
+        "Watch network requests for the sites it can reach"
+      ],
+      "findings": [
+        {
+          "id": "sites-all",
+          "axis": "access",
+          "category": "sites",
+          "severity": "critical",
+          "points": 45,
+          "title": "Can reach every site you visit",
+          "detail": "This is standing access. The extension can read and change pages, and send requests with your sign-in cookies, on any matching site without asking again. A hijacked update would inherit it.",
+          "api": null,
+          "attack": null,
+          "count": 2,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 21,
+              "column": 10,
+              "offset": 458,
+              "length": 10,
+              "excerpt": "\"http://*/*\","
+            },
+            {
+              "path": "manifest.json",
+              "line": 22,
+              "column": 10,
+              "offset": 480,
+              "length": 11,
+              "excerpt": "\"https://*/*\""
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "combo-webrequest",
+          "axis": "access",
+          "category": "combinations",
+          "severity": "high",
+          "points": 20,
+          "title": "Can watch web traffic on every site",
+          "detail": "webRequest plus every site exposes the addresses, headers and submitted form data of nearly all browsing.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 73,
+              "column": 5,
+              "offset": 1534,
+              "length": 12,
+              "excerpt": "\"webRequest\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "combo-scripting",
+          "axis": "access",
+          "category": "combinations",
+          "severity": "high",
+          "points": 20,
+          "title": "Can run code in any page on demand",
+          "detail": "The extension can inject scripts into any open page at any time, not only the scripts listed in its manifest.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 70,
+              "column": 5,
+              "offset": 1481,
+              "length": 11,
+              "excerpt": "\"scripting\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "sites-file",
+          "axis": "access",
+          "category": "sites",
+          "severity": "medium",
+          "points": 8,
+          "title": "Asks for access to local files",
+          "detail": "File access also needs a switch on the extension's settings page, which is off unless the user turns it on.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 20,
+              "column": 10,
+              "offset": 436,
+              "length": 7,
+              "excerpt": "\"file://*/*\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:identity",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can request OAuth tokens for the signed-in account",
+          "detail": "Request OAuth tokens for the signed-in account.",
+          "api": "identity",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 68,
+              "column": 5,
+              "offset": 1450,
+              "length": 10,
+              "excerpt": "\"identity\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:scripting",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can run code inside pages on the sites it can reach",
+          "detail": "Run code inside pages on the sites it can reach.",
+          "api": "scripting",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 70,
+              "column": 5,
+              "offset": 1481,
+              "length": 11,
+              "excerpt": "\"scripting\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:tabs",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can see the address and title of every open tab",
+          "detail": "See the address and title of every open tab.",
+          "api": "tabs",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 71,
+              "column": 5,
+              "offset": 1498,
+              "length": 6,
+              "excerpt": "\"tabs\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:webRequest",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can watch network requests",
+          "detail": "Watch network requests for the sites it can reach.",
+          "api": "webRequest",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 73,
+              "column": 5,
+              "offset": 1534,
+              "length": 12,
+              "excerpt": "\"webRequest\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "content-all",
+          "axis": "access",
+          "category": "content-scripts",
+          "severity": "medium",
+          "points": 8,
+          "title": "Runs its own code on every page",
+          "detail": "Content scripts load automatically on each matching page and can read what is shown and typed there.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 17,
+              "column": 3,
+              "offset": 381,
+              "length": 17,
+              "excerpt": "\"content_scripts\": ["
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "content-main",
+          "axis": "access",
+          "category": "content-scripts",
+          "severity": "medium",
+          "points": 8,
+          "title": "Shares the page's own JavaScript environment",
+          "detail": "Scripts in the MAIN world can replace built-in functions such as fetch, and see data the page handles.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 30,
+              "column": 16,
+              "offset": 642,
+              "length": 6,
+              "excerpt": "\"world\": \"MAIN\""
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "network-paste",
+          "axis": "code",
+          "category": "network",
+          "severity": "medium",
+          "points": 8,
+          "title": "Refers to a paste or raw file host",
+          "detail": "Content on these hosts can change at any time and is sometimes used to deliver settings or code. Found: raw.githubusercontent.com.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "chunk-VTGIJEZD.js",
+              "line": 3,
+              "column": 191414,
+              "offset": 655605,
+              "length": 132,
+              "excerpt": "https://raw.githubusercontent.com/solana-labs/token-list/main/assets/mainnet/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v/logo.png"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:activeTab",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "low",
+          "points": 2,
+          "title": "Can reach the current tab when you click the extension",
+          "detail": "Reach the current tab when you click the extension.",
+          "api": "activeTab",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 66,
+              "column": 5,
+              "offset": 1419,
+              "length": 11,
+              "excerpt": "\"activeTab\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "content-early",
+          "axis": "access",
+          "category": "content-scripts",
+          "severity": "low",
+          "points": 2,
+          "title": "Runs before the page loads, in every frame",
+          "detail": "The scripts start first and also run inside embedded frames, such as payment and sign-in forms.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 28,
+              "column": 17,
+              "offset": 583,
+              "length": 16,
+              "excerpt": "\"run_at\": \"document_start\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "exposed-files",
+          "axis": "access",
+          "category": "surface",
+          "severity": "low",
+          "points": 2,
+          "title": "Any website can load some of its files",
+          "detail": "Pages can open solana.js, evmAsk.js, evmPhantom.js, evmMetamask.js and 2 more. That reveals the extension is installed, and framing an exposed page can trick users into clicking in it.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 46,
+              "column": 3,
+              "offset": 905,
+              "length": 26,
+              "excerpt": "\"web_accessible_resources\": ["
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "request-headers",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Reads or changes request headers",
+          "detail": "Headers can carry sign-in tokens.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "background/serviceWorker.js",
+              "line": 1225,
+              "column": 132875,
+              "offset": 488545,
+              "length": 112,
+              "excerpt": "…fault.windows.onRemoved.addListener(J_),Xe.default.webRequest.onBeforeSendHeaders.addListener(j_,{urls:[\"http://*/*\",\"https://*/*\"]},[\"requestHeaders\"]),Xe.default.storage.onChange…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "eval",
+          "axis": "code",
+          "category": "remote-code",
+          "severity": "low",
+          "points": 2,
+          "title": "Runs text as code",
+          "detail": "eval or the Function constructor turns a string into running code. If that string can come from a server or a page, so can the behaviour. This extension's policy blocks it on its own pages, so these are probably unused library fallbacks.",
+          "api": null,
+          "attack": null,
+          "count": 5,
+          "evidence": [
+            {
+              "path": "chunk-5DPDRGQP.js",
+              "line": 2,
+              "column": 251495,
+              "offset": 273835,
+              "length": 70,
+              "excerpt": "…AtTime,scoped_bm_rt,expression_function=eval(\"[function _expression_function(){\"+val+\";scoped_bm_rt=$bm_rt}]\")[0],numKeys=property.kf?data.k.length:0,active=!this.data||this.data.h…"
+            },
+            {
+              "path": "chunk-BKUZ2ZSA.js",
+              "line": 2,
+              "column": 8172,
+              "offset": 10494,
+              "length": 20,
+              "excerpt": "…09b1af0c481d7b\");function Ve(e,t){let r=new Function(l(e,t));return c(r)}n(Ve,\"__wbg_newnoargs_c62ea9419c21fbac\");function Ge(e){let t=_(e).next;return c(t)}n(Ge,\"__wbg_next_9b877f…"
+            },
+            {
+              "path": "chunk-RBGJBZL5.js",
+              "line": 8,
+              "column": 62284,
+              "offset": 478410,
+              "length": 93,
+              "excerpt": "…ength),c=[],u=0;u<a;u++)c[u]=\"$\"+u;if(i=Function(\"binder\",\"return function (\"+rcr(c,\",\")+\"){ return binder.apply(this,arguments); }\")(s),r.prototype){var d=o(function(){},\"Empty\");…"
+            },
+            {
+              "path": "chunk-RBGJBZL5.js",
+              "line": 124,
+              "column": 39282,
+              "offset": 2453437,
+              "length": 33,
+              "excerpt": "…(function(){if(!L7t)return!1;try{return Function(\"return function*() {}\")()}catch{}},\"getGeneratorFunc\"),hke;U7t.exports=o(function(t){if(typeof t!=\"function\")return!1;if(Xen.test(…"
+            },
+            {
+              "path": "chunk-XRM3I5CB.js",
+              "line": 1,
+              "column": 1443,
+              "offset": 1442,
+              "length": 43,
+              "excerpt": "…,\"functionThis\");function s(){try{return(0,eval)(\"(function() { return this; })()\")}catch{}}a(s,\"indirectEvalThis\");function l(){return i()||s()}a(l,\"sloppyModeThis\")})(function(e,…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "key-listener",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Listens for key presses",
+          "detail": "Most often used for keyboard shortcuts. It matters more in a script that runs on every page.",
+          "api": null,
+          "attack": null,
+          "count": 11,
+          "evidence": [
+            {
+              "path": "chunk-5DPDRGQP.js",
+              "line": 2,
+              "column": 320065,
+              "offset": 342405,
+              "length": 34,
+              "excerpt": "…ey===\"Escape\"&&i()},\"onKeyDown\");return self.addEventListener(\"keydown\",h),()=>self.removeEventListener(\"keydown\",h)},\"t1\"),o=[s,i],t[5]=i,t[6]=s,t[7]=n,t[8]=o):(n=t[7],o=t[8]),(0,…"
+            },
+            {
+              "path": "chunk-E6ZB4D44.js",
+              "line": 16,
+              "column": 170791,
+              "offset": 327986,
+              "length": 31,
+              "excerpt": "…}),a=r(()=>yb(o,\"cancel\"),\"handleBlur\");o.addEventListener(\"keyup\",i,e),o.addEventListener(\"blur\",a,e)});o.addEventListener(\"keydown\",n,e),o.addEventListener(\"blur\",()=>o.removeEve…"
+            },
+            {
+              "path": "chunk-E6ZB4D44.js",
+              "line": 16,
+              "column": 170856,
+              "offset": 328051,
+              "length": 33,
+              "excerpt": "…\",i,e),o.addEventListener(\"blur\",a,e)});o.addEventListener(\"keydown\",n,e),o.addEventListener(\"blur\",()=>o.removeEventListener(\"keydown\",n),e)},\"enableKeyboardPress\");function MT(t)…"
+            },
+            {
+              "path": "chunk-RBGJBZL5.js",
+              "line": 32,
+              "column": 10730,
+              "offset": 1168667,
+              "length": 45,
+              "excerpt": "…document.addEventListener(\"click\",t,!1),er.document.addEventListener(\"keypress\",t,!1),[\"EventTarget\",\"Node\"].forEach(r=>{let i=er[r],s=i&&i.prototype;!s||!s.hasOwnProperty||!s.hasO…"
+            },
+            {
+              "path": "chunk-SPIIITXB.js",
+              "line": 1,
+              "column": 5059,
+              "offset": 5058,
+              "length": 31,
+              "excerpt": "…own\"),(0,J.useEffect)(function(){return n.addEventListener(\"keydown\",a),function(){n.removeEventListener(\"keydown\",a)}},[]);function o(){var d=(0,ee.default)(n),v=d&&t.current?d.in…"
+            },
+            {
+              "path": "chunk-U452GUAA.js",
+              "line": 32,
+              "column": 8133,
+              "offset": 16160,
+              "length": 31,
+              "excerpt": "…ctWithKeyboard})}return n($,\"listener\"),V.addEventListener(\"keydown\",$),function(){return V.removeEventListener(\"keydown\",$)}},[]),Cr({disabled:y,isVisible:S,ref:E});function z(V,$…"
+            },
+            {
+              "path": "chunk-UDYATGMA.js",
+              "line": 56,
+              "column": 99722,
+              "offset": 861722,
+              "length": 31,
+              "excerpt": "…}),A=o(()=>iD(r,\"cancel\"),\"handleBlur\");r.addEventListener(\"keyup\",a,e),r.addEventListener(\"blur\",A,e)});r.addEventListener(\"keydown\",n,e),r.addEventListener(\"blur\",()=>r.removeEve…"
+            },
+            {
+              "path": "chunk-UDYATGMA.js",
+              "line": 56,
+              "column": 99787,
+              "offset": 861787,
+              "length": 33,
+              "excerpt": "…\",a,e),r.addEventListener(\"blur\",A,e)});r.addEventListener(\"keydown\",n,e),r.addEventListener(\"blur\",()=>r.removeEventListener(\"keydown\",n),e)},\"enableKeyboardPress\");function cT(t)…"
+            },
+            {
+              "path": "chunk-UDYATGMA.js",
+              "line": 71,
+              "column": 10902,
+              "offset": 3008993,
+              "length": 55,
+              "excerpt": "…:\"componentDidMount\",value:o(function(){document.addEventListener(\"keydown\",this.handleKeyDown),this.updateBBox()},\"componentDidMount\")},{key:\"componentWillUnmount\",value:o(functio…"
+            },
+            {
+              "path": "chunk-WKFHTDXS.js",
+              "line": 1,
+              "column": 16892,
+              "offset": 16891,
+              "length": 31,
+              "excerpt": "…)}a(n,\"handleKeyDown\"),W.useEffect(()=>(r.addEventListener(\"keydown\",n),()=>{r.removeEventListener(\"keydown\",n)}),[]);function o(){let s=j(r),l=s&&t.current?s.indexOf(t.current):-1…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "html-sink",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Writes HTML built at run time",
+          "detail": "If page or server content reaches innerHTML unfiltered, it can lead to script injection. Common in ordinary code, so treat this as a pointer for manual review.",
+          "api": null,
+          "attack": null,
+          "count": 7,
+          "evidence": [
+            {
+              "path": "chunk-F7RMOBK2.js",
+              "line": 9,
+              "column": 1864,
+              "offset": 163959,
+              "length": 13,
+              "excerpt": "…{if(d.children!=null)throw Error(j(60));e.innerHTML=u}}break;case\"multiple\":e.multiple=i&&typeof i!=\"function\"&&typeof i!=\"symbol\";break;case\"muted\":e.muted=i&&typeof i!=\"function\"…"
+            },
+            {
+              "path": "chunk-F7RMOBK2.js",
+              "line": 9,
+              "column": 4749,
+              "offset": 166844,
+              "length": 13,
+              "excerpt": "…{if(d.children!=null)throw Error(j(60));e.innerHTML=u}}break;case\"children\":typeof i==\"string\"?Rf(e,i):(typeof i==\"number\"||typeof i==\"bigint\")&&Rf(e,\"\"+i);break;case\"onScroll\":i!=…"
+            },
+            {
+              "path": "chunk-F7RMOBK2.js",
+              "line": 167,
+              "column": 12422,
+              "offset": 447872,
+              "length": 13,
+              "excerpt": "….ownerDocument.createElement(t.tagName),t.innerHTML=l,t.innerHTML}o(yE,\"normalizeHTML\");function qu(t){return Mr(t)&&(console.error(\"The provided HTML markup uses a value of unsupp…"
+            },
+            {
+              "path": "chunk-F7RMOBK2.js",
+              "line": 168,
+              "column": 4447,
+              "offset": 452590,
+              "length": 13,
+              "excerpt": "…` or `props.dangerouslySetInnerHTML`.\");t.innerHTML=a}}break;case\"multiple\":t.multiple=c&&typeof c!=\"function\"&&typeof c!=\"symbol\";break;case\"muted\":t.muted=c&&typeof c!=\"function\"…"
+            },
+            {
+              "path": "chunk-F7RMOBK2.js",
+              "line": 168,
+              "column": 7897,
+              "offset": 456040,
+              "length": 13,
+              "excerpt": "…` or `props.dangerouslySetInnerHTML`.\");t.innerHTML=a}}break;case\"children\":typeof c==\"string\"?kf(t,c):(typeof c==\"number\"||typeof c==\"bigint\")&&kf(t,\"\"+c);break;case\"onScroll\":c!=…"
+            },
+            {
+              "path": "chunk-UDYATGMA.js",
+              "line": 27,
+              "column": 9467,
+              "offset": 97444,
+              "length": 38,
+              "excerpt": "….innerHTML=\"RIVE FPS\",le=o(function(fe){te.innerHTML=\"RIVE FPS \"+fe.toFixed(1)},\"g\"),document.body.appendChild(te)),Y=new function(){let fe=0,me=0;this.Tb=function(){var de=perform…"
+            },
+            {
+              "path": "model-viewer-N7XBW3OH.js",
+              "line": 3142,
+              "column": 2268,
+              "offset": 497725,
+              "length": 13,
+              "excerpt": "…t n=Ir.createElement(\"template\");return n.innerHTML=e,n}};function Cr(o,e,t=o,n){var i,s,r,a;if(e===Ms)return e;let l=n!==void 0?(i=t._$Co)===null||i===void 0?void 0:i[n]:t._$Cl,c=…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "message-no-origin",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Accepts window messages without an obvious origin check",
+          "detail": "Any page or frame can post a message. The handler doesn't appear to check who sent it.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "model-viewer-N7XBW3OH.js",
+              "line": 3555,
+              "column": 2190,
+              "offset": 622631,
+              "length": 517,
+              "excerpt": "…rmat,i=_TranscoderFormat,s=_BasisFormat;self.addEventListener(\"message\",function(g){let A=g.data;switch(A.type){case\"init\":o=A.config,r(A.transcoderBinary);break;case\"transcode\":e.…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "network-insecure",
+          "axis": "code",
+          "category": "network",
+          "severity": "low",
+          "points": 2,
+          "title": "Has unencrypted web addresses",
+          "detail": "Anything loaded over http:// can be read or changed in transit. Some may be plain links. Found: meyerweb.com, api.devnet.solana.com, api.testnet.solana.com and api.mainnet-beta.solana.com.",
+          "api": null,
+          "attack": null,
+          "count": 4,
+          "evidence": [
+            {
+              "path": "chunk-AKDPDB7Y.js",
+              "line": 1,
+              "column": 1899,
+              "offset": 1898,
+              "length": 600,
+              "excerpt": "http://meyerweb.com/eric/tools/css/reset/"
+            },
+            {
+              "path": "chunk-RBGJBZL5.js",
+              "line": 70,
+              "column": 37118,
+              "offset": 2086871,
+              "length": 30,
+              "excerpt": "http://api.devnet.solana.com/"
+            },
+            {
+              "path": "chunk-RBGJBZL5.js",
+              "line": 70,
+              "column": 37157,
+              "offset": 2086910,
+              "length": 31,
+              "excerpt": "http://api.testnet.solana.com/"
+            },
+            {
+              "path": "chunk-RBGJBZL5.js",
+              "line": 70,
+              "column": 37204,
+              "offset": 2086957,
+              "length": 37,
+              "excerpt": "http://api.mainnet-beta.solana.com/"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "network-analytics",
+          "axis": "code",
+          "category": "network",
+          "severity": "low",
+          "points": 2,
+          "title": "Includes analytics or error reporting",
+          "detail": "Usage data is likely sent to a third party. Found: docs.datadoghq.com, docs.sentry.io, statsigapi.net and sentry-intake.datadoghq.com.",
+          "api": null,
+          "attack": null,
+          "count": 4,
+          "evidence": [
+            {
+              "path": "chunk-MXLN3NJ7.js",
+              "line": 1,
+              "column": 392,
+              "offset": 391,
+              "length": 28,
+              "excerpt": "https://docs.datadoghq.com/"
+            },
+            {
+              "path": "chunk-RBGJBZL5.js",
+              "line": 32,
+              "column": 27828,
+              "offset": 1185765,
+              "length": 151,
+              "excerpt": "https://docs.sentry.io/platforms/javascript/best-practices/browser-extensions/"
+            },
+            {
+              "path": "chunk-RBGJBZL5.js",
+              "line": 59,
+              "column": 65396,
+              "offset": 1276204,
+              "length": 41,
+              "excerpt": "https://statsigapi.net/v1/sdk_exception"
+            },
+            {
+              "path": "chunk-VXBA4U3M.js",
+              "line": 14,
+              "column": 13393,
+              "offset": 20494,
+              "length": 75,
+              "excerpt": "https://sentry-intake.datadoghq.com/1"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "network-listed",
+          "axis": "code",
+          "category": "network",
+          "severity": "low",
+          "points": 2,
+          "title": "Filter lists include bare IP, tunnel or paste addresses",
+          "detail": "Normal in an ad blocker's lists of sites to block. In anything else, check that the code doesn't contact them. Found: raw.githubusercontent.com.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "chunk-YQFH53IQ.js",
+              "line": 2,
+              "column": 10529,
+              "offset": 55194,
+              "length": 131,
+              "excerpt": "https://raw.githubusercontent.com/solana-labs/token-list/main/assets/mainnet/So11111111111111111111111111111111111111112/logo.png"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "missing",
+          "axis": "code",
+          "category": "integrity",
+          "severity": "info",
+          "points": 0,
+          "title": "Refers to scripts that aren't in the package",
+          "detail": "Either the package is incomplete, or something about it is being read differently here than in a browser.",
+          "api": null,
+          "attack": null,
+          "count": 4,
+          "evidence": [
+            {
+              "path": "preview/popup.html",
+              "line": null,
+              "column": null,
+              "offset": null,
+              "length": null,
+              "excerpt": "Asks for preview/entries/popup.js"
+            },
+            {
+              "path": "preview/onboarding.html",
+              "line": null,
+              "column": null,
+              "offset": null,
+              "length": null,
+              "excerpt": "Asks for preview/entries/onboarding.js"
+            },
+            {
+              "path": "preview/index.html",
+              "line": null,
+              "column": null,
+              "offset": null,
+              "length": null,
+              "excerpt": "Asks for preview/entries/main.js"
+            },
+            {
+              "path": "social-wallet.html",
+              "line": null,
+              "column": null,
+              "offset": null,
+              "length": null,
+              "excerpt": "Asks for SocialWallet.js"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "wasm",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "info",
+          "points": 0,
+          "title": "Runs WebAssembly",
+          "detail": "Compiled code is much harder to review than JavaScript, and Fossick does not analyse it.",
+          "api": null,
+          "attack": null,
+          "count": 5,
+          "evidence": [
+            {
+              "path": "chunk-P4VC4SYG.js",
+              "line": 1,
+              "column": 67328,
+              "offset": 67327,
+              "length": 70,
+              "excerpt": "…./juicebox-sdk_bg-HHNIF3YC.js\"),j=await WebAssembly.instantiateStreaming(fetch(o6),{\"./juicebox-sdk_bg.js\":A});A.__wbg_set_wasm(j.instance.exports),nr=!0},\"initWasm\");function Er(A…"
+            },
+            {
+              "path": "chunk-UDYATGMA.js",
+              "line": 40,
+              "column": 13310,
+              "offset": 115072,
+              "length": 28,
+              "excerpt": "…);function x(m,v,P){return Z(m).then(X=>WebAssembly.instantiate(X,v)).then(X=>X).then(P,X=>{O(\"failed to asynchronously prepare wasm: \"+X),Ee(X)})}o(x,\"Wa\");function W(m,v){var P=Y…"
+            },
+            {
+              "path": "chunk-UDYATGMA.js",
+              "line": 40,
+              "column": 13626,
+              "offset": 115388,
+              "length": 37,
+              "excerpt": "…(P,{credentials:\"same-origin\"}).then(X=>WebAssembly.instantiateStreaming(X,m).then(v,function(Y){return O(\"wasm streaming compile failed: \"+Y),O(\"falling back to ArrayBuffer instan…"
+            },
+            {
+              "path": "model-viewer-N7XBW3OH.js",
+              "line": 3554,
+              "column": 51542,
+              "offset": 579176,
+              "length": 52,
+              "excerpt": "…bly.instantiate(e,Id)).then(this._init):WebAssembly.instantiate(Buffer.from(Um,\"base64\"),Id).then(this._init),bd)}_init(e){bi=e.instance,Id.env.emscripten_notify_memory_growth(0)}d…"
+            },
+            {
+              "path": "model-viewer-N7XBW3OH.js",
+              "line": 3554,
+              "column": 51494,
+              "offset": 579128,
+              "length": 29,
+              "excerpt": "…,\"+Um).then(e=>e.arrayBuffer()).then(e=>WebAssembly.instantiate(e,Id)).then(this._init):WebAssembly.instantiate(Buffer.from(Um,\"base64\"),Id).then(this._init),bd)}_init(e){bi=e.inst…"
+            }
+          ],
+          "links": []
+        }
+      ],
+      "permissions": [
+        {
+          "name": "identity",
+          "severity": "medium",
+          "summary": "Request OAuth tokens for the signed-in account.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "scripting",
+          "severity": "medium",
+          "summary": "Run code inside pages on the sites it can reach.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "tabs",
+          "severity": "medium",
+          "summary": "See the address and title of every open tab.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        },
+        {
+          "name": "webRequest",
+          "severity": "medium",
+          "summary": "Watch network requests for the sites it can reach.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "activeTab",
+          "severity": "low",
+          "summary": "Reach the current tab when you click the extension.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        },
+        {
+          "name": "alarms",
+          "severity": "info",
+          "summary": "Run code on a timer.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "sidePanel",
+          "severity": "info",
+          "summary": "Show a side panel.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        },
+        {
+          "name": "storage",
+          "severity": "info",
+          "summary": "Save its own settings.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        },
+        {
+          "name": "unlimitedStorage",
+          "severity": "info",
+          "summary": "Save more of its own data than the usual limit.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        }
+      ],
+      "hosts": [
+        {
+          "pattern": "http://*/*",
+          "scope": "all",
+          "host": "every site",
+          "sensitive": null,
+          "from": "host permission"
+        },
+        {
+          "pattern": "https://*/*",
+          "scope": "all",
+          "host": "every site",
+          "sensitive": null,
+          "from": "host permission"
+        },
+        {
+          "pattern": "file://*/*",
+          "scope": "file",
+          "host": "local files",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "http://*/*",
+          "scope": "all",
+          "host": "every site",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "https://*/*",
+          "scope": "all",
+          "host": "every site",
+          "sensitive": null,
+          "from": "content script"
+        }
+      ],
+      "contentScripts": [
+        {
+          "matches": [
+            "file://*/*",
+            "http://*/*",
+            "https://*/*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "solana.js",
+            "phantom.js"
+          ],
+          "css": [],
+          "runAt": "document_start",
+          "allFrames": true,
+          "world": "MAIN",
+          "scope": "all"
+        },
+        {
+          "matches": [
+            "file://*/*",
+            "http://*/*",
+            "https://*/*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "contentScript.js"
+          ],
+          "css": [],
+          "runAt": "document_start",
+          "allFrames": true,
+          "world": "ISOLATED",
+          "scope": "all"
+        }
+      ],
+      "csp": [
+        {
+          "scope": "extension pages",
+          "declared": true,
+          "raw": "script-src 'self' 'wasm-unsafe-eval'; script-src-elem http://127.0.0.1:53099 'self' 'wasm-unsafe-eval'; object-src 'none'; worker-src 'self'",
+          "directives": [
+            {
+              "name": "script-src",
+              "values": [
+                "'self'",
+                "'wasm-unsafe-eval'"
+              ]
+            },
+            {
+              "name": "script-src-elem",
+              "values": [
+                "http://127.0.0.1:53099",
+                "'self'",
+                "'wasm-unsafe-eval'"
+              ]
+            },
+            {
+              "name": "object-src",
+              "values": [
+                "'none'"
+              ]
+            },
+            {
+              "name": "worker-src",
+              "values": [
+                "'self'"
+              ]
+            }
+          ]
+        }
+      ],
+      "endpoints": [
+        {
+          "host": "explorer-api.mayan.finance",
+          "called": true,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://explorer-api.mayan.finance/v3",
+            "https://explorer-api.mayan.finance/v3/submit/jito-bundle"
+          ],
+          "files": [
+            "chunk-VTGIJEZD.js"
+          ]
+        },
+        {
+          "host": "abitype.dev",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://abitype.dev/"
+          ],
+          "files": [
+            "chunk-XXGVCR2E.js",
+            "chunk-YDBTNW6N.js"
+          ]
+        },
+        {
+          "host": "accounts.google.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://accounts.google.com/"
+          ],
+          "files": [
+            "chunk-RBGJBZL5.js"
+          ]
+        },
+        {
+          "host": "api-amoy.polygonscan.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://api-amoy.polygonscan.com/"
+          ],
+          "files": [
+            "chunk-VTGIJEZD.js",
+            "chunk-XRM3I5CB.js"
+          ]
+        },
+        {
+          "host": "api-goerli-optimistic.etherscan.io",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://api-goerli-optimistic.etherscan.io/"
+          ],
+          "files": [
+            "chunk-VTGIJEZD.js",
+            "chunk-XRM3I5CB.js"
+          ]
+        },
+        {
+          "host": "api-goerli.arbiscan.io",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://api-goerli.arbiscan.io/"
+          ],
+          "files": [
+            "chunk-VTGIJEZD.js",
+            "chunk-XRM3I5CB.js"
+          ]
+        },
+        {
+          "host": "api-goerli.etherscan.io",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://api-goerli.etherscan.io/"
+          ],
+          "files": [
+            "chunk-VTGIJEZD.js",
+            "chunk-XRM3I5CB.js"
+          ]
+        },
+        {
+          "host": "api-holesky.etherscan.io",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://api-holesky.etherscan.io/"
+          ],
+          "files": [
+            "chunk-VTGIJEZD.js",
+            "chunk-XRM3I5CB.js"
+          ]
+        },
+        {
+          "host": "api-optimistic.etherscan.io",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://api-optimistic.etherscan.io/"
+          ],
+          "files": [
+            "chunk-VTGIJEZD.js",
+            "chunk-XRM3I5CB.js"
+          ]
+        },
+        {
+          "host": "api-sepolia.basescan.org",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://api-sepolia.basescan.org/"
+          ],
+          "files": [
+            "chunk-VTGIJEZD.js",
+            "chunk-XRM3I5CB.js"
+          ]
+        },
+        {
+          "host": "api-sepolia.etherscan.io",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://api-sepolia.etherscan.io/"
+          ],
+          "files": [
+            "chunk-VTGIJEZD.js",
+            "chunk-XRM3I5CB.js"
+          ]
+        },
+        {
+          "host": "api-testnet.bscscan.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://api-testnet.bscscan.com/"
+          ],
+          "files": [
+            "chunk-VTGIJEZD.js",
+            "chunk-XRM3I5CB.js"
+          ]
+        },
+        {
+          "host": "api-testnet.polygonscan.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://api-testnet.polygonscan.com/"
+          ],
+          "files": [
+            "chunk-VTGIJEZD.js",
+            "chunk-XRM3I5CB.js"
+          ]
+        },
+        {
+          "host": "api.arbiscan.io",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://api.arbiscan.io/"
+          ],
+          "files": [
+            "chunk-VTGIJEZD.js",
+            "chunk-XRM3I5CB.js"
+          ]
+        },
+        {
+          "host": "api.basescan.org",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://api.basescan.org/"
+          ],
+          "files": [
+            "chunk-VTGIJEZD.js",
+            "chunk-XRM3I5CB.js"
+          ]
+        },
+        {
+          "host": "api.bscscan.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://api.bscscan.com/"
+          ],
+          "files": [
+            "chunk-VTGIJEZD.js",
+            "chunk-XRM3I5CB.js"
+          ]
+        },
+        {
+          "host": "api.devnet.solana.com",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "insecure"
+          ],
+          "urls": [
+            "https://api.devnet.solana.com/",
+            "http://api.devnet.solana.com/"
+          ],
+          "files": [
+            "chunk-RBGJBZL5.js"
+          ]
+        },
+        {
+          "host": "api.etherscan.io",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://api.etherscan.io/",
+            "https://api.etherscan.io/v2/api?chainid=",
+            "https://api.etherscan.io/api"
+          ],
+          "files": [
+            "chunk-VTGIJEZD.js",
+            "chunk-XRM3I5CB.js",
+            "chunk-YDBTNW6N.js"
+          ]
+        },
+        {
+          "host": "api.mainnet-beta.solana.com",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "insecure"
+          ],
+          "urls": [
+            "http://api.mainnet-beta.solana.com/",
+            "https://api.mainnet-beta.solana.com/"
+          ],
+          "files": [
+            "chunk-RBGJBZL5.js"
+          ]
+        },
+        {
+          "host": "api.phantom.app",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://api.phantom.app/",
+            "https://api.phantom.app/oauth2/auth",
+            "https://api.phantom.app/image-proxy/"
+          ],
+          "files": [
+            "Onboarding.js",
+            "background/serviceWorker.js",
+            "chunk-5GPAHXXJ.js"
+          ]
+        },
+        {
+          "host": "api.polygonscan.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://api.polygonscan.com/"
+          ],
+          "files": [
+            "chunk-VTGIJEZD.js",
+            "chunk-XRM3I5CB.js"
+          ]
+        },
+        {
+          "host": "api.statsigcdn.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://api.statsigcdn.com/v1"
+          ],
+          "files": [
+            "chunk-RBGJBZL5.js"
+          ]
+        },
+        {
+          "host": "api.testnet.solana.com",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "insecure"
+          ],
+          "urls": [
+            "https://api.testnet.solana.com/",
+            "http://api.testnet.solana.com/"
+          ],
+          "files": [
+            "chunk-RBGJBZL5.js"
+          ]
+        },
+        {
+          "host": "app.debridge.finance",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://app.debridge.finance/order?orderId="
+          ],
+          "files": [
+            "chunk-BD43YYKY.js"
+          ]
+        },
+        {
+          "host": "app.drift.trade",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://app.drift.trade/"
+          ],
+          "files": [
+            "background/serviceWorker.js"
+          ]
+        },
+        {
+          "host": "app.lulo.fi",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://app.lulo.fi/"
+          ],
+          "files": [
+            "background/serviceWorker.js"
+          ]
+        },
+        {
+          "host": "appleid.apple.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://appleid.apple.com/"
+          ],
+          "files": [
+            "chunk-RBGJBZL5.js"
+          ]
+        },
+        {
+          "host": "arbitrum.blockscout.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://arbitrum.blockscout.com/api/eth-rpc"
+          ],
+          "files": [
+            "chunk-VTGIJEZD.js",
+            "chunk-XRM3I5CB.js"
+          ]
+        },
+        {
+          "host": "arweave.net",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://arweave.net/"
+          ],
+          "files": [
+            "chunk-YDBTNW6N.js"
+          ]
+        },
+        {
+          "host": "assets.coingecko.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://assets.coingecko.com/coins/images/51281/standard/GDN_USDG_Token_200x200.png?1730484111",
+            "https://assets.coingecko.com/coins/images/6319/large/USD_Coin_icon.png?1547042389"
+          ],
+          "files": [
+            "chunk-VTGIJEZD.js"
+          ]
+        },
+        {
+          "host": "assets.phantom.app",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://assets.phantom.app/assets/phemojis/variant",
+            "https://assets.phantom.app/assets/nux-illustration-gm.webp",
+            "https://assets.phantom.app/assets/arbitrum.png",
+            "https://assets.phantom.app/assets/base.png",
+            "https://assets.phantom.app/assets/arc.svg"
+          ],
+          "files": [
+            "chunk-E6ZB4D44.js",
+            "chunk-LA6WNNKK.js",
+            "chunk-RBGJBZL5.js"
+          ]
+        },
+        {
+          "host": "auth.phantom.app",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://auth.phantom.app/"
+          ],
+          "files": [
+            "chunk-QTPKYTCI.js"
+          ]
+        },
+        {
+          "host": "base-sepolia.blockscout.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://base-sepolia.blockscout.com/api/eth-rpc"
+          ],
+          "files": [
+            "chunk-VTGIJEZD.js",
+            "chunk-XRM3I5CB.js"
+          ]
+        },
+        {
+          "host": "base.blockscout.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://base.blockscout.com/api/eth-rpc"
+          ],
+          "files": [
+            "chunk-VTGIJEZD.js",
+            "chunk-XRM3I5CB.js"
+          ]
+        },
+        {
+          "host": "bit.ly",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://bit.ly/3cXEKWf"
+          ],
+          "files": [
+            "chunk-RBGJBZL5.js"
+          ]
+        },
+        {
+          "host": "blind-signing.api.ledger.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://blind-signing.api.ledger.com/ingest"
+          ],
+          "files": [
+            "chunk-XRM3I5CB.js"
+          ]
+        },
+        {
+          "host": "blowfish-blocklist-proxy.phantom.app",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://blowfish-blocklist-proxy.phantom.app/"
+          ],
+          "files": [
+            "chunk-VTGIJEZD.js"
+          ]
+        },
+        {
+          "host": "btc-mainnet.phantom.app",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://btc-mainnet.phantom.app/"
+          ],
+          "files": [
+            "chunk-RBGJBZL5.js"
+          ]
+        },
+        {
+          "host": "btc-mainnet.phantom.dev",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://btc-mainnet.phantom.dev/"
+          ],
+          "files": [
+            "chunk-RBGJBZL5.js"
+          ]
+        },
+        {
+          "host": "cdn.jsdelivr.net",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://cdn.jsdelivr.net/npm/",
+            "https://cdn.jsdelivr.net/gh/solana-labs/token-list@main/assets/mainnet/So11111111111111111111111111111111111111112/logo.png",
+            "https://cdn.jsdelivr.net/gh/trustwallet/assets@master/blockchains/ethereum/assets/0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2/logo.png",
+            "https://cdn.jsdelivr.net/npm/three@0.149.0/examples/jsm/loaders/LottieLoader.js"
+          ],
+          "files": [
+            "chunk-UDYATGMA.js",
+            "chunk-VTGIJEZD.js",
+            "chunk-YQFH53IQ.js"
+          ]
+        },
+        {
+          "host": "cloudflare-dns.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://cloudflare-dns.com/dns-query"
+          ],
+          "files": [
+            "chunk-RBGJBZL5.js"
+          ]
+        },
+        {
+          "host": "cloudflare-eth.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://cloudflare-eth.com/"
+          ],
+          "files": [
+            "chunk-VTGIJEZD.js",
+            "chunk-XRM3I5CB.js"
+          ]
+        },
+        {
+          "host": "connect.phantom.app",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://connect.phantom.app/"
+          ],
+          "files": [
+            "chunk-QTPKYTCI.js"
+          ]
+        },
+        {
+          "host": "d20xtzwzcl0ceb.cloudfront.net",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://d20xtzwzcl0ceb.cloudfront.net/"
+          ],
+          "files": [
+            "chunk-MXLN3NJ7.js"
+          ]
+        },
+        {
+          "host": "d3uc069fcn7uxw.cloudfront.net",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://d3uc069fcn7uxw.cloudfront.net/"
+          ],
+          "files": [
+            "chunk-MXLN3NJ7.js"
+          ]
+        },
+        {
+          "host": "data.phantom.app",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://data.phantom.app/"
+          ],
+          "files": [
+            "chunk-RBGJBZL5.js"
+          ]
+        },
+        {
+          "host": "development-juicebox.phantom.app",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://development-juicebox.phantom.app/"
+          ],
+          "files": [
+            "chunk-P4VC4SYG.js"
+          ]
+        },
+        {
+          "host": "development-juicebox.phantom.dev",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://development-juicebox.phantom.dev/"
+          ],
+          "files": [
+            "chunk-P4VC4SYG.js"
+          ]
+        },
+        {
+          "host": "device-mock-server.aws.ldg-ps-default.ldg-tech.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://device-mock-server.aws.ldg-ps-default.ldg-tech.com/"
+          ],
+          "files": [
+            "chunk-XRM3I5CB.js"
+          ]
+        },
+        {
+          "host": "dhc7eusqrdwa0.cloudfront.net",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://dhc7eusqrdwa0.cloudfront.net/assets/phantom.png",
+            "https://dhc7eusqrdwa0.cloudfront.net/assets/pumpfun.svg"
+          ],
+          "files": [
+            "chunk-I6E2OFIR.js",
+            "chunk-VTGIJEZD.js"
+          ]
+        },
+        {
+          "host": "docs.datadoghq.com",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "analytics"
+          ],
+          "urls": [
+            "https://docs.datadoghq.com/"
+          ],
+          "files": [
+            "chunk-MXLN3NJ7.js"
+          ]
+        },
+        {
+          "host": "docs.ethers.org",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://docs.ethers.org/api-keys/"
+          ],
+          "files": [
+            "chunk-VTGIJEZD.js",
+            "chunk-XRM3I5CB.js"
+          ]
+        },
+        {
+          "host": "docs.sentry.io",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "analytics"
+          ],
+          "urls": [
+            "https://docs.sentry.io/platforms/javascript/best-practices/browser-extensions/"
+          ],
+          "files": [
+            "chunk-RBGJBZL5.js"
+          ]
+        },
+        {
+          "host": "docs.soliditylang.org",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://docs.soliditylang.org/en/latest/cheatsheet.html"
+          ],
+          "files": [
+            "chunk-XXGVCR2E.js",
+            "chunk-YDBTNW6N.js"
+          ]
+        },
+        {
+          "host": "docs.statsig.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://docs.statsig.com/client/javascript-sdk/"
+          ],
+          "files": [
+            "chunk-RBGJBZL5.js"
+          ]
+        },
+        {
+          "host": "easings.net",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://easings.net/"
+          ],
+          "files": [
+            "chunk-WDV7U6XC.js"
+          ]
+        },
+        {
+          "host": "edge-api.phantom.app",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://edge-api.phantom.app/"
+          ],
+          "files": [
+            "chunk-GQHSHUYC.js"
+          ]
+        },
+        {
+          "host": "edge-api.staging.phantom.app",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://edge-api.staging.phantom.app/"
+          ],
+          "files": [
+            "chunk-GQHSHUYC.js"
+          ]
+        },
+        {
+          "host": "eips.ethereum.org",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://eips.ethereum.org/EIPS/eip-4361"
+          ],
+          "files": [
+            "background/serviceWorker.js"
+          ]
+        },
+        {
+          "host": "eppo-proxy.phantom.app",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://eppo-proxy.phantom.app/api"
+          ],
+          "files": [
+            "chunk-RBGJBZL5.js"
+          ]
+        },
+        {
+          "host": "etc.blockscout.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://etc.blockscout.com/api/eth-rpc"
+          ],
+          "files": [
+            "chunk-VTGIJEZD.js",
+            "chunk-XRM3I5CB.js"
+          ]
+        },
+        {
+          "host": "eth-holesky.blockscout.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://eth-holesky.blockscout.com/api/eth-rpc"
+          ],
+          "files": [
+            "chunk-VTGIJEZD.js",
+            "chunk-XRM3I5CB.js"
+          ]
+        },
+        {
+          "host": "eth-sepolia.blockscout.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://eth-sepolia.blockscout.com/api/eth-rpc"
+          ],
+          "files": [
+            "chunk-VTGIJEZD.js",
+            "chunk-XRM3I5CB.js"
+          ]
+        },
+        {
+          "host": "eth.blockscout.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://eth.blockscout.com/api/eth-rpc"
+          ],
+          "files": [
+            "chunk-VTGIJEZD.js",
+            "chunk-XRM3I5CB.js"
+          ]
+        },
+        {
+          "host": "eth.merkle.io",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://eth.merkle.io/"
+          ],
+          "files": [
+            "chunk-YDBTNW6N.js"
+          ]
+        },
+        {
+          "host": "etherscan.io",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://etherscan.io/"
+          ],
+          "files": [
+            "chunk-YDBTNW6N.js"
+          ]
+        },
+        {
+          "host": "explorer.li.fi",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://explorer.li.fi/tx/"
+          ],
+          "files": [
+            "chunk-BD43YYKY.js"
+          ]
+        },
+        {
+          "host": "featureassets.org",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://featureassets.org/v1",
+            "https://featureassets.org/v1/initialize"
+          ],
+          "files": [
+            "chunk-RBGJBZL5.js"
+          ]
+        },
+        {
+          "host": "fs-edge-assignment.eppo.cloud",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://fs-edge-assignment.eppo.cloud/"
+          ],
+          "files": [
+            "chunk-RBGJBZL5.js"
+          ]
+        },
+        {
+          "host": "fscdn.eppo.cloud",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://fscdn.eppo.cloud/api"
+          ],
+          "files": [
+            "chunk-RBGJBZL5.js"
+          ]
+        },
+        {
+          "host": "gas-estimate.mayan.finance",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://gas-estimate.mayan.finance/v2"
+          ],
+          "files": [
+            "chunk-VTGIJEZD.js"
+          ]
+        },
+        {
+          "host": "gas-price-oracle.phantom",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://gas-price-oracle.phantom/"
+          ],
+          "files": [
+            "chunk-5GPAHXXJ.js"
+          ]
+        },
+        {
+          "host": "gas-price-oracle.phantom.app",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://gas-price-oracle.phantom.app/",
+            "https://gas-price-oracle.phantom.app/?chainId=",
+            "https://gas-price-oracle.phantom.app/time_to_mine?chainId="
+          ],
+          "files": [
+            "chunk-5GPAHXXJ.js",
+            "chunk-YDBTNW6N.js"
+          ]
+        },
+        {
+          "host": "gas-price-oracle.phantom.dev",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://gas-price-oracle.phantom.dev/"
+          ],
+          "files": [
+            "chunk-5GPAHXXJ.js"
+          ]
+        },
+        {
+          "host": "gasstation-testnet.polygon.technology",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://gasstation-testnet.polygon.technology/v2"
+          ],
+          "files": [
+            "chunk-VTGIJEZD.js",
+            "chunk-XRM3I5CB.js"
+          ]
+        },
+        {
+          "host": "gasstation.polygon.technology",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://gasstation.polygon.technology/v2"
+          ],
+          "files": [
+            "chunk-VTGIJEZD.js",
+            "chunk-XRM3I5CB.js"
+          ]
+        },
+        {
+          "host": "gateway.ipfs.io",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://gateway.ipfs.io/ipfs/"
+          ],
+          "files": [
+            "chunk-5GPAHXXJ.js",
+            "chunk-VTGIJEZD.js",
+            "chunk-XRM3I5CB.js"
+          ]
+        },
+        {
+          "host": "git.new",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://git.new/pathToRegexpError"
+          ],
+          "files": [
+            "chunk-ONVRSHQ3.js"
+          ]
+        },
+        {
+          "host": "github.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://github.com/ChainAgnostic/CAIPs/blob/master/CAIPs/caip-2.md",
+            "https://github.com/ChainAgnostic/CAIPs/blob/master/CAIPs/caip-10.md",
+            "https://github.com/solana-labs/wallet-standard/blob/master/packages/core/chains/src/index.ts",
+            "https://github.com/ChainAgnostic/CAIPs/blob/master/CAIPs/caip-122.md",
+            "https://github.com/WICG/webcrypto-secure-curves/issues/20"
+          ],
+          "files": [
+            "background/serviceWorker.js",
+            "btc.js",
+            "chunk-E6ZB4D44.js"
+          ]
+        },
+        {
+          "host": "global.api.prd.ledger.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://global.api.prd.ledger.com/cal/v1",
+            "https://global.api.prd.ledger.com/transaction-checks/v3"
+          ],
+          "files": [
+            "chunk-XRM3I5CB.js"
+          ]
+        },
+        {
+          "host": "gnosis.blockscout.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://gnosis.blockscout.com/api/eth-rpc"
+          ],
+          "files": [
+            "chunk-VTGIJEZD.js",
+            "chunk-XRM3I5CB.js"
+          ]
+        },
+        {
+          "host": "help.phantom.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://help.phantom.com/hc/en-us/articles/53467684967443",
+            "https://help.phantom.com/hc/en-us/articles/44063915243283-How-to-trade-tokenized-equities-in-Phantom",
+            "https://help.phantom.com/hc/en-us/articles/43483612411411-Why-am-I-seeing-a-warning-when-interacting-with-this-app",
+            "https://help.phantom.com/hc/en-us/articles/27085326202515",
+            "https://help.phantom.com/articles/this-account-might-be-malicious-do-not-send-or-deposit-funds-into-it-please-proceed-with-caution-39776532231571"
+          ],
+          "files": [
+            "GaslessNoticeModal-XTXPKIQI.js",
+            "chunk-5GPAHXXJ.js",
+            "chunk-APAD3UER.js"
+          ]
+        },
+        {
+          "host": "ipfs.io",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://ipfs.io/"
+          ],
+          "files": [
+            "chunk-YDBTNW6N.js"
+          ]
+        },
+        {
+          "host": "juicebox.rpcpool.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://juicebox.rpcpool.com/"
+          ],
+          "files": [
+            "chunk-P4VC4SYG.js"
+          ]
+        },
+        {
+          "host": "jwt.io",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://jwt.io/"
+          ],
+          "files": [
+            "chunk-5DPDRGQP.js"
+          ]
+        },
+        {
+          "host": "links.ethers.org",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://links.ethers.org/v5-errors-"
+          ],
+          "files": [
+            "btc.js",
+            "chunk-RBGJBZL5.js",
+            "evmAsk.js"
+          ]
+        },
+        {
+          "host": "manager.api.live.ledger.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://manager.api.live.ledger.com/api"
+          ],
+          "files": [
+            "chunk-XRM3I5CB.js"
+          ]
+        },
+        {
+          "host": "mayan-jito.mayan.finance",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://mayan-jito.mayan.finance/v1/bundles"
+          ],
+          "files": [
+            "chunk-VTGIJEZD.js"
+          ]
+        },
+        {
+          "host": "mempool.space",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://mempool.space/address/",
+            "https://mempool.space/"
+          ],
+          "files": [
+            "chunk-APAD3UER.js",
+            "chunk-I6E2OFIR.js"
+          ]
+        },
+        {
+          "host": "meyerweb.com",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "insecure"
+          ],
+          "urls": [
+            "http://meyerweb.com/eric/tools/css/reset/"
+          ],
+          "files": [
+            "chunk-AKDPDB7Y.js"
+          ]
+        },
+        {
+          "host": "nft.api.live.ledger.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://nft.api.live.ledger.com/"
+          ],
+          "files": [
+            "chunk-XRM3I5CB.js"
+          ]
+        },
+        {
+          "host": "node-proxy.phantom.app",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://node-proxy.phantom.app/",
+            "https://node-proxy.phantom.app/v1/chain/arbitrum/network/mainnet",
+            "https://node-proxy.phantom.app/v1/chain/arbitrum/network/sepolia",
+            "https://node-proxy.phantom.app/v1/chain/base/network/mainnet",
+            "https://node-proxy.phantom.app/v1/chain/base/network/sepolia"
+          ],
+          "files": [
+            "chunk-5GPAHXXJ.js",
+            "chunk-I6E2OFIR.js",
+            "chunk-RBGJBZL5.js"
+          ]
+        },
+        {
+          "host": "node-proxy.phantom.dev",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://node-proxy.phantom.dev/v1/chain/hypercore/network/mainnet",
+            "https://node-proxy.phantom.dev/v1/chain/hypercore/network/testnet",
+            "https://node-proxy.phantom.dev/v1/chain/sui/network/mainnet",
+            "https://node-proxy.phantom.dev/v1/chain/sui/network/testnet"
+          ],
+          "files": [
+            "chunk-RBGJBZL5.js"
+          ]
+        },
+        {
+          "host": "openchain.xyz",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://openchain.xyz/signatures?query="
+          ],
+          "files": [
+            "chunk-XXGVCR2E.js"
+          ]
+        },
+        {
+          "host": "optimism-sepolia.blockscout.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://optimism-sepolia.blockscout.com/api/eth-rpc"
+          ],
+          "files": [
+            "chunk-VTGIJEZD.js",
+            "chunk-XRM3I5CB.js"
+          ]
+        },
+        {
+          "host": "optimism.blockscout.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://optimism.blockscout.com/api/eth-rpc"
+          ],
+          "files": [
+            "chunk-VTGIJEZD.js",
+            "chunk-XRM3I5CB.js"
+          ]
+        },
+        {
+          "host": "ordinals.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://ordinals.com/inscription/"
+          ],
+          "files": [
+            "chunk-BD43YYKY.js"
+          ]
+        },
+        {
+          "host": "oxlib.sh",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://oxlib.sh/"
+          ],
+          "files": [
+            "chunk-XXGVCR2E.js"
+          ]
+        },
+        {
+          "host": "phantom-wallet.zendesk.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://phantom-wallet.zendesk.com/hc/en-us/articles/33478025712531",
+            "https://phantom-wallet.zendesk.com/hc/en-us/articles/32775281256851"
+          ],
+          "files": [
+            "chunk-JFA243PN.js",
+            "chunk-P4VC4SYG.js"
+          ]
+        },
+        {
+          "host": "phantom.app",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://phantom.app/"
+          ],
+          "files": [
+            "chunk-5GPAHXXJ.js",
+            "chunk-I6E2OFIR.js",
+            "chunk-RBGJBZL5.js"
+          ]
+        },
+        {
+          "host": "phantom.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://phantom.com/",
+            "https://phantom.com/terms",
+            "https://phantom.com/privacy",
+            "https://phantom.com/terms-and-privacy-update",
+            "https://phantom.com/en-GB/uk-risk-summary"
+          ],
+          "files": [
+            "chunk-5GPAHXXJ.js",
+            "chunk-E6ZB4D44.js",
+            "chunk-QTPKYTCI.js"
+          ]
+        },
+        {
+          "host": "polyfill.io",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://polyfill.io/v3/"
+          ],
+          "files": [
+            "chunk-IGSDUZ77.js"
+          ]
+        },
+        {
+          "host": "polygon-rpc.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://polygon-rpc.com/"
+          ],
+          "files": [
+            "chunk-VTGIJEZD.js",
+            "chunk-XRM3I5CB.js"
+          ]
+        },
+        {
+          "host": "polygon.blockscout.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://polygon.blockscout.com/api/eth-rpc"
+          ],
+          "files": [
+            "chunk-VTGIJEZD.js",
+            "chunk-XRM3I5CB.js"
+          ]
+        },
+        {
+          "host": "price-api.mayan.finance",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://price-api.mayan.finance/v3"
+          ],
+          "files": [
+            "chunk-VTGIJEZD.js"
+          ]
+        },
+        {
+          "host": "prodregistryv2.org",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://prodregistryv2.org/v1",
+            "https://prodregistryv2.org/v1/rgstr"
+          ],
+          "files": [
+            "chunk-RBGJBZL5.js"
+          ]
+        },
+        {
+          "host": "production-juicebox.phantom.app",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://production-juicebox.phantom.app/"
+          ],
+          "files": [
+            "chunk-P4VC4SYG.js"
+          ]
+        },
+        {
+          "host": "production-juicebox.phantom.dev",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://production-juicebox.phantom.dev/"
+          ],
+          "files": [
+            "chunk-P4VC4SYG.js"
+          ]
+        },
+        {
+          "host": "raw.githubusercontent.com",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "paste"
+          ],
+          "urls": [
+            "https://raw.githubusercontent.com/solana-labs/token-list/main/assets/mainnet/EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v/logo.png",
+            "https://raw.githubusercontent.com/solana-labs/token-list/main/assets/mainnet/So11111111111111111111111111111111111111112/logo.png"
+          ],
+          "files": [
+            "chunk-VTGIJEZD.js",
+            "chunk-YQFH53IQ.js"
+          ]
+        },
+        {
+          "host": "reach.tech",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://reach.tech/rect"
+          ],
+          "files": [
+            "chunk-U452GUAA.js",
+            "chunk-WKFHTDXS.js"
+          ]
+        },
+        {
+          "host": "reactrouter.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://reactrouter.com/routers/picking-a-router"
+          ],
+          "files": [
+            "chunk-IGSDUZ77.js"
+          ]
+        },
+        {
+          "host": "relayer-api.mayan.finance",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://relayer-api.mayan.finance/v3"
+          ],
+          "files": [
+            "chunk-VTGIJEZD.js"
+          ]
+        },
+        {
+          "host": "rive.app",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://rive.app/"
+          ],
+          "files": [
+            "chunk-UDYATGMA.js"
+          ]
+        },
+        {
+          "host": "rpc-amoy.polygon.technology",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://rpc-amoy.polygon.technology/"
+          ],
+          "files": [
+            "chunk-VTGIJEZD.js",
+            "chunk-XRM3I5CB.js"
+          ]
+        },
+        {
+          "host": "rpc.ankr.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://rpc.ankr.com/solana"
+          ],
+          "files": [
+            "chunk-VTGIJEZD.js"
+          ]
+        },
+        {
+          "host": "rt.phantom.app",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://rt.phantom.app/s"
+          ],
+          "files": [
+            "chunk-ZETNWJOV.js"
+          ]
+        },
+        {
+          "host": "s-c.sh",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://s-c.sh/2BAXzed"
+          ],
+          "files": [
+            "chunk-EVVEIDHY.js"
+          ]
+        },
+        {
+          "host": "sanity-proxy-v2.phantom.app",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://sanity-proxy-v2.phantom.app/"
+          ],
+          "files": [
+            "background/serviceWorker.js"
+          ]
+        },
+        {
+          "host": "scriptrunner.api.live.ledger.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "wss://scriptrunner.api.live.ledger.com/update"
+          ],
+          "files": [
+            "chunk-XRM3I5CB.js"
+          ]
+        },
+        {
+          "host": "sentry-intake.datadoghq.com",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "analytics"
+          ],
+          "urls": [
+            "https://sentry-intake.datadoghq.com/1"
+          ],
+          "files": [
+            "chunk-VXBA4U3M.js"
+          ]
+        },
+        {
+          "host": "sola.na",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://sola.na/web3invariant"
+          ],
+          "files": [
+            "btc.js",
+            "chunk-RBGJBZL5.js",
+            "evmAsk.js"
+          ]
+        },
+        {
+          "host": "solana-mainnet.phantom.app",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://solana-mainnet.phantom.app/YBPpkkN4g91xDiAnTE9r0RcMkjg0sKUIWvAfoFVJ?advancedTxSubmission=true"
+          ],
+          "files": [
+            "chunk-RBGJBZL5.js"
+          ]
+        },
+        {
+          "host": "staging-api.phantom.app",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://staging-api.phantom.app/"
+          ],
+          "files": [
+            "background/serviceWorker.js",
+            "chunk-5GPAHXXJ.js",
+            "chunk-APAD3UER.js"
+          ]
+        },
+        {
+          "host": "staging-auth.phantom.app",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://staging-auth.phantom.app/"
+          ],
+          "files": [
+            "chunk-QTPKYTCI.js"
+          ]
+        },
+        {
+          "host": "staging-connect.phantom.app",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://staging-connect.phantom.app/"
+          ],
+          "files": [
+            "chunk-QTPKYTCI.js"
+          ]
+        },
+        {
+          "host": "stats-api.dln.trade",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://stats-api.dln.trade/api/Transaction/"
+          ],
+          "files": [
+            "chunk-BD43YYKY.js"
+          ]
+        },
+        {
+          "host": "statsig-proxy.phantom.app",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://statsig-proxy.phantom.app/"
+          ],
+          "files": [
+            "chunk-RBGJBZL5.js"
+          ]
+        },
+        {
+          "host": "statsigapi.net",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "analytics"
+          ],
+          "urls": [
+            "https://statsigapi.net/v1/sdk_exception"
+          ],
+          "files": [
+            "chunk-RBGJBZL5.js"
+          ]
+        },
+        {
+          "host": "styled-components.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://styled-components.com/docs/basics"
+          ],
+          "files": [
+            "chunk-EVVEIDHY.js"
+          ]
+        },
+        {
+          "host": "sui-mainnet.mystenlabs.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://sui-mainnet.mystenlabs.com/graphql"
+          ],
+          "files": [
+            "background/serviceWorker.js",
+            "chunk-RBGJBZL5.js"
+          ]
+        },
+        {
+          "host": "swift-relayer-api.mayan.finance",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://swift-relayer-api.mayan.finance/v3"
+          ],
+          "files": [
+            "chunk-VTGIJEZD.js"
+          ]
+        },
+        {
+          "host": "tanstack.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://tanstack.com/query/latest/docs/react/guides/migrating-to-v5",
+            "https://tanstack.com/query/latest/docs/framework/react/guides/default-query-function"
+          ],
+          "files": [
+            "chunk-RBGJBZL5.js"
+          ]
+        },
+        {
+          "host": "time.phantom.app",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://time.phantom.app/utc"
+          ],
+          "files": [
+            "chunk-RBGJBZL5.js"
+          ]
+        },
+        {
+          "host": "trade.phantom.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://trade.phantom.com/"
+          ],
+          "files": [
+            "chunk-5GPAHXXJ.js",
+            "chunk-I6E2OFIR.js"
+          ]
+        },
+        {
+          "host": "ui.reach.tech",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://ui.reach.tech/styling"
+          ],
+          "files": [
+            "chunk-U452GUAA.js"
+          ]
+        },
+        {
+          "host": "unisat.io",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://unisat.io/brc20?q="
+          ],
+          "files": [
+            "chunk-YDBTNW6N.js"
+          ]
+        },
+        {
+          "host": "unpkg.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://unpkg.com/"
+          ],
+          "files": [
+            "chunk-UDYATGMA.js"
+          ]
+        },
+        {
+          "host": "viem.sh",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://viem.sh/"
+          ],
+          "files": [
+            "chunk-XXGVCR2E.js"
+          ]
+        },
+        {
+          "host": "wallet-asset.matic.network",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://wallet-asset.matic.network/img/tokens/matic.svg",
+            "https://wallet-asset.matic.network/img/tokens/usdc.svg"
+          ],
+          "files": [
+            "chunk-VTGIJEZD.js"
+          ]
+        },
+        {
+          "host": "www.datad0g-browser-agent.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.datad0g-browser-agent.com/"
+          ],
+          "files": [
+            "chunk-MXLN3NJ7.js"
+          ]
+        },
+        {
+          "host": "www.datadoghq-browser-agent.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.datadoghq-browser-agent.com/"
+          ],
+          "files": [
+            "chunk-MXLN3NJ7.js"
+          ]
+        },
+        {
+          "host": "www.donmccurdy.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.donmccurdy.com/2022/11/28/converting-gltf-pbr-materials-from-specgloss-to-metalrough/"
+          ],
+          "files": [
+            "model-viewer-N7XBW3OH.js"
+          ]
+        },
+        {
+          "host": "www.ethercluster.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.ethercluster.com/mordor",
+            "https://www.ethercluster.com/etc",
+            "https://www.ethercluster.com/kotti"
+          ],
+          "files": [
+            "chunk-5GPAHXXJ.js"
+          ]
+        },
+        {
+          "host": "www.google.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.google.com/search",
+            "https://www.google.com/s2/favicons?domain="
+          ],
+          "files": [
+            "chunk-6N4APUOI.js",
+            "chunk-ONVRSHQ3.js"
+          ]
+        },
+        {
+          "host": "www.gstatic.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.gstatic.com/draco/versioned/decoders/1.5.6/",
+            "https://www.gstatic.com/basis-universal/versioned/2021-04-15-ba1c3e4/"
+          ],
+          "files": [
+            "model-viewer-N7XBW3OH.js"
+          ]
+        },
+        {
+          "host": "www.rfc-editor.org",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.rfc-editor.org/rfc/rfc5234",
+            "https://www.rfc-editor.org/rfc/rfc3339",
+            "https://www.rfc-editor.org/rfc/rfc3986",
+            "https://www.rfc-editor.org/rfc/rfc4501.html"
+          ],
+          "files": [
+            "background/serviceWorker.js"
+          ]
+        },
+        {
+          "host": "www.styled-components.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.styled-components.com/docs/api",
+            "https://www.styled-components.com/docs/advanced",
+            "https://www.styled-components.com/docs/basics"
+          ],
+          "files": [
+            "chunk-EVVEIDHY.js"
+          ]
+        },
+        {
+          "host": "www.example.com",
+          "called": true,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "http://www.example.com/"
+          ],
+          "files": [
+            "chunk-RBGJBZL5.js"
+          ]
+        },
+        {
+          "host": "developer.mozilla.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "https://developer.mozilla.org/en-US/docs/Glossary/Forbidden_header_name",
+            "https://developer.mozilla.org/en-US/docs/Web/Security/Secure_Contexts"
+          ],
+          "files": [
+            "btc.js",
+            "chunk-RBGJBZL5.js",
+            "evmAsk.js"
+          ]
+        },
+        {
+          "host": "fb.me",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "https://fb.me/react-controlled-components",
+            "https://fb.me/react-warning-dont-call-proptypes",
+            "http://fb.me/use-check-prop-types",
+            "https://fb.me/react-async-component-lifecycle-hooks"
+          ],
+          "files": [
+            "chunk-U452GUAA.js",
+            "chunk-UDYATGMA.js"
+          ]
+        },
+        {
+          "host": "json-schema.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "http://json-schema.org/draft-04/schema",
+            "http://json-schema.org/draft-07/schema",
+            "https://json-schema.org/draft/2020-12/schema"
+          ],
+          "files": [
+            "chunk-QTPKYTCI.js",
+            "contentScript.js",
+            "evmAsk.js"
+          ]
+        },
+        {
+          "host": "react.dev",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "https://react.dev/errors/",
+            "https://react.dev/link/rules-of-hooks",
+            "https://react.dev/link/react-devtools",
+            "https://react.dev/link/controlled-components",
+            "https://react.dev/link/invalid-aria-props"
+          ],
+          "files": [
+            "chunk-F7RMOBK2.js",
+            "chunk-UDYATGMA.js"
+          ]
+        },
+        {
+          "host": "reactjs.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "https://reactjs.org/docs/forwarding-refs.html",
+            "https://reactjs.org/link/react-polyfills"
+          ],
+          "files": [
+            "chunk-U452GUAA.js",
+            "chunk-UDYATGMA.js",
+            "chunk-WKFHTDXS.js"
+          ]
+        },
+        {
+          "host": "schema.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "http://schema.org/"
+          ],
+          "files": [
+            "model-viewer-N7XBW3OH.js"
+          ]
+        },
+        {
+          "host": "www.w3.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "http://www.w3.org/2000/svg",
+            "http://www.w3.org/1999/xlink",
+            "http://www.w3.org/XML/1998/namespace",
+            "http://www.w3.org/1998/Math/MathML",
+            "http://www.w3.org/1999/xhtml"
+          ],
+          "files": [
+            "images/base/onboarding.svg",
+            "GaslessNoticeModal-XTXPKIQI.js",
+            "Onboarding.js"
+          ]
+        },
+        {
+          "host": "app.hyperliquid.xyz",
+          "called": false,
+          "listed": true,
+          "flags": [],
+          "urls": [
+            "https://app.hyperliquid.xyz/explorer/"
+          ],
+          "files": [
+            "chunk-I6E2OFIR.js"
+          ]
+        },
+        {
+          "host": "docs.solana.com",
+          "called": false,
+          "listed": true,
+          "flags": [],
+          "urls": [
+            "https://docs.solana.com/staking"
+          ],
+          "files": [
+            "chunk-YQFH53IQ.js"
+          ]
+        },
+        {
+          "host": "explorer.arc.io",
+          "called": false,
+          "listed": true,
+          "flags": [],
+          "urls": [
+            "https://explorer.arc.io/"
+          ],
+          "files": [
+            "chunk-I6E2OFIR.js"
+          ]
+        },
+        {
+          "host": "explorer.solana.com",
+          "called": false,
+          "listed": true,
+          "flags": [],
+          "urls": [
+            "https://explorer.solana.com/"
+          ],
+          "files": [
+            "chunk-I6E2OFIR.js"
+          ]
+        },
+        {
+          "host": "hyperevmscan.io",
+          "called": false,
+          "listed": true,
+          "flags": [],
+          "urls": [
+            "https://hyperevmscan.io/"
+          ],
+          "files": [
+            "chunk-I6E2OFIR.js"
+          ]
+        },
+        {
+          "host": "kamino.com",
+          "called": false,
+          "listed": true,
+          "flags": [],
+          "urls": [
+            "https://kamino.com/borrow/reserve/7u3HeHxYDLhnCoErrtycNokbQYbWGzLs6JSDqGAv5PfF/HV9KsS5mB4b9CFhDJVKdfxWBAomYfUk5PeUsdgMQsUrB"
+          ],
+          "files": [
+            "chunk-YQFH53IQ.js"
+          ]
+        },
+        {
+          "host": "keybase.io",
+          "called": false,
+          "listed": true,
+          "flags": [],
+          "urls": [
+            "https://keybase.io/_/api/1.0/user/pic_url.json"
+          ],
+          "files": [
+            "chunk-YQFH53IQ.js"
+          ]
+        },
+        {
+          "host": "orb.helius.dev",
+          "called": false,
+          "listed": true,
+          "flags": [],
+          "urls": [
+            "https://orb.helius.dev/"
+          ],
+          "files": [
+            "chunk-I6E2OFIR.js"
+          ]
+        },
+        {
+          "host": "picsum.photos",
+          "called": false,
+          "listed": true,
+          "flags": [],
+          "urls": [
+            "https://picsum.photos/seed/phantom-perps/208/240",
+            "https://picsum.photos/seed/phantom-cash/208/240",
+            "https://picsum.photos/seed/phantom-security/208/240",
+            "https://picsum.photos/seed/phantom-swap/208/240",
+            "https://picsum.photos/seed/phantom-trending/208/240"
+          ],
+          "files": [
+            "chunk-YQFH53IQ.js"
+          ]
+        },
+        {
+          "host": "robinhoodchain.blockscout.com",
+          "called": false,
+          "listed": true,
+          "flags": [],
+          "urls": [
+            "https://robinhoodchain.blockscout.com/"
+          ],
+          "files": [
+            "chunk-I6E2OFIR.js"
+          ]
+        },
+        {
+          "host": "solana.fm",
+          "called": false,
+          "listed": true,
+          "flags": [],
+          "urls": [
+            "https://solana.fm/"
+          ],
+          "files": [
+            "chunk-I6E2OFIR.js"
+          ]
+        },
+        {
+          "host": "solanabeach.io",
+          "called": false,
+          "listed": true,
+          "flags": [],
+          "urls": [
+            "https://solanabeach.io/"
+          ],
+          "files": [
+            "chunk-I6E2OFIR.js"
+          ]
+        },
+        {
+          "host": "solscan.io",
+          "called": false,
+          "listed": true,
+          "flags": [],
+          "urls": [
+            "https://solscan.io/"
+          ],
+          "files": [
+            "chunk-I6E2OFIR.js"
+          ]
+        },
+        {
+          "host": "storage.googleapis.com",
+          "called": false,
+          "listed": true,
+          "flags": [],
+          "urls": [
+            "https://storage.googleapis.com/token-metadata/JitoSOL-256.png",
+            "https://storage.googleapis.com/token-metadata/PSOL-256.png"
+          ],
+          "files": [
+            "chunk-YQFH53IQ.js"
+          ]
+        },
+        {
+          "host": "suiscan.xyz",
+          "called": false,
+          "listed": true,
+          "flags": [],
+          "urls": [
+            "https://suiscan.xyz/"
+          ],
+          "files": [
+            "chunk-I6E2OFIR.js"
+          ]
+        },
+        {
+          "host": "testnet.arcscan.app",
+          "called": false,
+          "listed": true,
+          "flags": [],
+          "urls": [
+            "https://testnet.arcscan.app/"
+          ],
+          "files": [
+            "chunk-I6E2OFIR.js"
+          ]
+        },
+        {
+          "host": "www.jito.network",
+          "called": false,
+          "listed": true,
+          "flags": [],
+          "urls": [
+            "https://www.jito.network/staking/?mode=unstake",
+            "https://www.jito.network/blog/reward-bearing-vs-rebasing-solana-liquid-staking-tokens/",
+            "https://www.jito.network/defi/"
+          ],
+          "files": [
+            "chunk-YQFH53IQ.js"
+          ]
+        },
+        {
+          "host": "xray.helius.xyz",
+          "called": false,
+          "listed": true,
+          "flags": [],
+          "urls": [
+            "https://xray.helius.xyz/"
+          ],
+          "files": [
+            "chunk-I6E2OFIR.js"
+          ]
+        }
+      ],
+      "libraries": [
+        {
+          "name": "react-dom",
+          "version": "19.2.6",
+          "path": "chunk-F7RMOBK2.js",
+          "detectedBy": "file content",
+          "vulnerabilities": []
+        }
+      ],
+      "files": [
+        {
+          "path": "_metadata/verified_contents.json",
+          "size": 49281,
+          "sha256": "554b70509fab878cd5abfc6c0c09989a581c7dbec7eda833883d7a92ff485ece"
+        },
+        {
+          "path": "ActivityItemDetail-FR2IFYKG.css",
+          "size": 349954,
+          "sha256": "b1b5e1830fb4a9eeb9a54d10b116771bab2805677a9bbcc7d3c211b5a6cd2568"
+        },
+        {
+          "path": "ActivityItemDetail-HMT376BX.js",
+          "size": 24500,
+          "sha256": "9b5062ee86dd927a47675f7cc8a6e69306b3310c39baff76d7ef622d11747ace"
+        },
+        {
+          "path": "AdditionalPermissions-267GG4QE.js",
+          "size": 1932,
+          "sha256": "37dab129df20283e2346831bfd7dc2933ce49838356930fb9781323acf670d58"
+        },
+        {
+          "path": "AdditionalPermissions-S25VW5LG.css",
+          "size": 349957,
+          "sha256": "7eb8f9a85a6d785abdbd9335d14d7afcdb1283befffde0d12a91b7835718e518"
+        },
+        {
+          "path": "ApproveUnwrapFungible-NGBL4BQE.js",
+          "size": 10570,
+          "sha256": "6a2ddaa4a8034aad76eb19a964090bc9a44e33ccf87aee12b83bd12728da4803"
+        },
+        {
+          "path": "ApproveUnwrapFungible-RLN6RGJY.css",
+          "size": 349957,
+          "sha256": "3578159ae0a06cf41f2efc73f211779f4f3e6e90f428b9b88dbe2dcba5754084"
+        },
+        {
+          "path": "authRepository-6XEVK5CM.js",
+          "size": 1097,
+          "sha256": "0708c5ff89c8c9ee60e4bd1013158b76ab0699bd56e40dc6c3684ff50820db3f"
+        },
+        {
+          "path": "authRepository-7I4HI5UB.css",
+          "size": 346191,
+          "sha256": "671abbd70d4915184ea12906e5a8d7ee66caef843a2eaad630bc2edd3def9ff9"
+        },
+        {
+          "path": "AutoSlippageOptIn-4BNVRW2R.js",
+          "size": 5707,
+          "sha256": "64029463305b781e44dc0fa9d67f53016fe3b743f8760ef261f30024513fb302"
+        },
+        {
+          "path": "AutoSlippageOptIn-RWQCXRWW.css",
+          "size": 349953,
+          "sha256": "f1a16859a690ccbfc93e650c3621a0c8d1359b0c6db593b857aadfe3b8ab4ccd"
+        },
+        {
+          "path": "background/serviceWorker.css",
+          "size": 346181,
+          "sha256": "9cdc13ef62a8b3472b09351623ab0ea40df32f194117356c5b5eb514417d25fe"
+        },
+        {
+          "path": "background/serviceWorker.js",
+          "size": 498546,
+          "sha256": "cd1f251b10ff0647726ea9e8bf3e9103c12c10b3907d51a0c186605253f88f3b"
+        },
+        {
+          "path": "BitcoinAddressTypes-Q6UTHXVZ.css",
+          "size": 349955,
+          "sha256": "d97c2e30d9b34174d018edf2bcf4fbb01a68392974fd9d55d46f178096770286"
+        },
+        {
+          "path": "BitcoinAddressTypes-QXLSWUOB.js",
+          "size": 4509,
+          "sha256": "f926b4085f19b50ce4552c5f6c1a6c18a55d314c7cb233503155fe9af2a985a1"
+        },
+        {
+          "path": "BitcoinSellWarning-6P7CJ4QX.css",
+          "size": 349954,
+          "sha256": "ba0b62e4b76e89eaa9905db277f39530b42e8f712532c94be96a3165c34fbbae"
+        },
+        {
+          "path": "BitcoinSellWarning-CCXHXSI7.js",
+          "size": 4991,
+          "sha256": "600aa7a31d5410b68c5b613ced00c0a9250bef2d0b2a56b971bfd35fecc12969"
+        },
+        {
+          "path": "browser-ponyfill-H46AO5C4.js",
+          "size": 11039,
+          "sha256": "56cc1a63f6c30245bda4111fda917331b00077405f7cb8d6fe6cffdc128b8d84"
+        },
+        {
+          "path": "btc.js",
+          "size": 509152,
+          "sha256": "1378f07ea7c2eb8691d427266cfca235d6861c4695a1b6e5114e8332e2147ed3"
+        },
+        {
+          "path": "ccip-M3ANQBHD.js",
+          "size": 265,
+          "sha256": "4580c1be2b0df718cbc57d45f7d8157469e89d905e906587313f5ccc0b9b942e"
+        },
+        {
+          "path": "chunk-362RKJUD.js",
+          "size": 1197,
+          "sha256": "d1325b165c82ec731d654a4b62e39f8fb70c79e78e6c0fe67299c263f3b945ab"
+        },
+        {
+          "path": "chunk-36VCXLEZ.js",
+          "size": 35875,
+          "sha256": "09585896697f6bf9c72b385118b41cb41fadb9d74a313c35dba87b5045536582"
+        },
+        {
+          "path": "chunk-37RX7WLI.js",
+          "size": 10306,
+          "sha256": "df385a19116e376e79071ae6bbde0790b3b3ac87054d4d9af5e73d0a83e34a5d"
+        },
+        {
+          "path": "chunk-3K4Y37BA.js",
+          "size": 2986,
+          "sha256": "fd2243924023b645447f8084da88dc43b69172a05aece7efa73e06c108b7162f"
+        },
+        {
+          "path": "chunk-44LJI5Q7.js",
+          "size": 708,
+          "sha256": "7110e6484134f33da88a5619819ef3bb91a1a6a2c91eac137edd6b294be161de"
+        },
+        {
+          "path": "chunk-46ENLGHM.js",
+          "size": 19750,
+          "sha256": "5d0a9016b7a9e555e19c70e9f471e4a0219d88bced58cffae3fba272f61b8e9a"
+        },
+        {
+          "path": "chunk-4NVTC3Z2.js",
+          "size": 549,
+          "sha256": "0afab436f50cdeacc16a857836a9dbbc2b7a8cb513c0b305a64d7e8736dc9614"
+        },
+        {
+          "path": "chunk-4UUITEO5.js",
+          "size": 1732,
+          "sha256": "ecf200d7b793e4fe29b1ed10556b5942454baf9dad3489c9e1fc6281f573fc56"
+        },
+        {
+          "path": "chunk-5DPDRGQP.js",
+          "size": 439566,
+          "sha256": "a585b782bcf3012384630b29189e00276a66a76ef78d0ff2c431c72010fb3a00"
+        },
+        {
+          "path": "chunk-5GPAHXXJ.js",
+          "size": 1712033,
+          "sha256": "bc92a884f67fb59c326e515d76f84ced859719d653f65c76d9b796289489b832"
+        },
+        {
+          "path": "chunk-6C26ZIZR.js",
+          "size": 5399,
+          "sha256": "6517c8a70cf036ba88d557a9ab7f9da0c07974f236283591f23155926116615a"
+        },
+        {
+          "path": "chunk-6N4APUOI.js",
+          "size": 44836,
+          "sha256": "df9b9159756714717f8c0d1001cbac66dfe9d70990067e088859aeac65a87c12"
+        },
+        {
+          "path": "chunk-6ZS3664F.js",
+          "size": 754,
+          "sha256": "1ad53ca0019ea772ded9c025322fc85b04eca5950f3c6087be65ad56ca6bcc08"
+        },
+        {
+          "path": "chunk-7A2RFDOC.js",
+          "size": 43800,
+          "sha256": "f3d2e59f9fb00f4c878a81819db5bfa04fb8be78bd690eb417bb45a3dbb9d2f4"
+        },
+        {
+          "path": "chunk-7A3CIX7J.js",
+          "size": 10194,
+          "sha256": "d87a991c5d8273c509984d86a8ebce4db59a09623cb41f355ec329eaa778acf7"
+        },
+        {
+          "path": "chunk-7DKF5GKU.js",
+          "size": 4855,
+          "sha256": "d030f3a5ff4e2871c8a04a111789e2154514d96e27bf11a89b69482503c34c65"
+        },
+        {
+          "path": "chunk-7E5IRKDN.js",
+          "size": 3699,
+          "sha256": "c60bcd8abd1196a26cb8b02d642f0382b6b5e354d4478c376aca3aae37680a47"
+        },
+        {
+          "path": "chunk-7PDWG2VF.js",
+          "size": 22403,
+          "sha256": "d3ea95f77d90b141a789488e994ca183a3495a8d15776d7683a2c4c50ee067ad"
+        },
+        {
+          "path": "chunk-7RSN4RKG.js",
+          "size": 47593,
+          "sha256": "251ae5f630fd36489a7b2b6d5e829fc7b42dc452028bed8b42eeca192f0bc4dd"
+        },
+        {
+          "path": "chunk-A65KF3UF.js",
+          "size": 5422,
+          "sha256": "09db119b33c8feab872aba5cdc18a351f8895111f6763279fc93a48c5e1cef1e"
+        },
+        {
+          "path": "chunk-A6S3GHEK.js",
+          "size": 1260,
+          "sha256": "05fd27c475af84277a51765e5ce309895a2bec962a946ee99bec23619095bb34"
+        },
+        {
+          "path": "chunk-ACCO64B4.js",
+          "size": 9993,
+          "sha256": "41849d27d4f641c31e5bf3e532440b480325ef586415b05c550f926b8e79b24e"
+        },
+        {
+          "path": "chunk-AHGZKHXU.js",
+          "size": 370,
+          "sha256": "378705e3b5d404899f9386710db12224211f5d2bbb269e12a50b6edd7f5526ca"
+        },
+        {
+          "path": "chunk-AJRBMPZI.js",
+          "size": 4071,
+          "sha256": "3f4c7b31845ead732e7b1bdb0673d7f41481389422ab9347e700c9faae795048"
+        },
+        {
+          "path": "chunk-AKDPDB7Y.js",
+          "size": 5717,
+          "sha256": "703d1674165b6fdb39b2bd457c403ce16fcca12301cc9ec057432903da46c12e"
+        },
+        {
+          "path": "chunk-APAD3UER.js",
+          "size": 866882,
+          "sha256": "818127a6bc6cc4e192ce814acc5fdb7b1743005eac35d40db764b1376414d087"
+        },
+        {
+          "path": "chunk-B44PTHLZ.js",
+          "size": 1146,
+          "sha256": "264f45410a032770c3fccfe8ed269001fd9464f5229607812f17c3e021aa7c81"
+        },
+        {
+          "path": "chunk-B4ZTDA5O.js",
+          "size": 166,
+          "sha256": "6e0f94bcdf43d60329647616ee4e86a02d7f1d2cbcddd295a86b40d7909f2e5b"
+        },
+        {
+          "path": "chunk-B5672SZQ.js",
+          "size": 3209,
+          "sha256": "7044a4aa865e3017859cf7be40938776820ac8f3702845442e695a401e1da580"
+        },
+        {
+          "path": "chunk-B6QBI5VQ.js",
+          "size": 7140,
+          "sha256": "4448d9a649fd96d16f36e14150d8a992ac1dc8dbda04443476d579316d7afd3e"
+        },
+        {
+          "path": "chunk-BD43YYKY.js",
+          "size": 256678,
+          "sha256": "3595acbb202629ac93b6fe0b2f7e3bef05b3d38a1dadaff6c836dd2a5f202e90"
+        },
+        {
+          "path": "chunk-BKUZ2ZSA.js",
+          "size": 15152,
+          "sha256": "7140b8feb2d64521d6299707814465164f02e78b05a218739e9d85f03c3e5440"
+        },
+        {
+          "path": "chunk-BNL5L7BI.js",
+          "size": 43,
+          "sha256": "49ef57f34988c5df6b97c64e8b3a6d0f4438e01e9187c7cae80c0b0757836654"
+        },
+        {
+          "path": "chunk-C5BGNWIJ.js",
+          "size": 32799,
+          "sha256": "97c8bf44e02ddff835e42b13cd29ab90501ce94383bab588375ed2749b56c8d5"
+        },
+        {
+          "path": "chunk-C6LVF3NF.js",
+          "size": 693,
+          "sha256": "237c85516ebbfacba4a693109e41efa1ec08a1c9cfa4c8e79479874e2bce1451"
+        },
+        {
+          "path": "chunk-CAYWGYL5.js",
+          "size": 101495,
+          "sha256": "6ec6705f1ed2262b0ffdcfacdc6d6abac8be12e84d31d2b1d0ba14dbbab678ff"
+        },
+        {
+          "path": "chunk-CKYTN3X3.js",
+          "size": 1360,
+          "sha256": "51b430e41637c747ab62b1af9fdc1040cbebf4bc4f048e9c8c3d3ba7372f4f59"
+        },
+        {
+          "path": "chunk-CP2BZ4BE.js",
+          "size": 2911,
+          "sha256": "3fd105ee742dbcb2becc41998a6428a171114a020302283e5fc5dfb3f8fb100f"
+        },
+        {
+          "path": "chunk-CR54TPRP.js",
+          "size": 12520,
+          "sha256": "bcb92f7a7527dc7b456ff0d0140b9f2b3d3b519872d8e7d8a04bfc2fcda9bd4d"
+        },
+        {
+          "path": "chunk-CWLH6WSW.js",
+          "size": 4583,
+          "sha256": "a883bbc97681cad3e19a82f1dfdda4592378e12339766d69e6166034292f1099"
+        },
+        {
+          "path": "chunk-D3EAXCRW.js",
+          "size": 12624,
+          "sha256": "eaf58bf4d4e9298314453d5f4107847382d9192b504b4dd8d5781cf77d0a7b01"
+        },
+        {
+          "path": "chunk-DKRJUPE5.js",
+          "size": 203,
+          "sha256": "c1b372205bbfc5a528c4bbc082bc6f6d18020d02b50a89791862987ec8ca0db9"
+        },
+        {
+          "path": "chunk-DKSTP7J5.js",
+          "size": 2414,
+          "sha256": "a1642df92c82f1c7453f8ee100712cb41da8c028131207d00ea9a14ab2e57da0"
+        },
+        {
+          "path": "chunk-DNHKBF57.js",
+          "size": 4176,
+          "sha256": "1c6722afbc78df3a6aad96b1fd6f4f73101bd06707e765e480c2dfffb527d6e6"
+        },
+        {
+          "path": "chunk-E2BR5SXG.js",
+          "size": 1154,
+          "sha256": "4b4c25e5979c53782ee6f0cb6ca5668a9cb992a879a117e237e4fef35e7cf833"
+        },
+        {
+          "path": "chunk-E6ZB4D44.js",
+          "size": 723195,
+          "sha256": "12f025258ea26dbdf491b6c3452ce6ecb21b28dc00b4c443b01596eed749c0d2"
+        },
+        {
+          "path": "chunk-EDB3RK3K.js",
+          "size": 57880,
+          "sha256": "aebe490809fc7ce309f9aa55b72c89994172ac36c651314d3f972d63fc1e5481"
+        },
+        {
+          "path": "chunk-EINLLOML.js",
+          "size": 234,
+          "sha256": "4a34211d52d7cbc16ed6ac1603fa92facdf9fa33cbbf10bf0e99a73f2b125d56"
+        },
+        {
+          "path": "chunk-EJONY5B6.js",
+          "size": 4221,
+          "sha256": "ccc7b8c1e25ed29f761cbff358c42f53b1ae58b1dbd597252abd977c219721c8"
+        },
+        {
+          "path": "chunk-EVVEIDHY.js",
+          "size": 39320,
+          "sha256": "3204686549354e92914063f959d8542e921dc1ce24c8cdd8d601370e031e8356"
+        },
+        {
+          "path": "chunk-EZXCN7O7.js",
+          "size": 1809,
+          "sha256": "c0e314f276a630e2f7a1cb898b8b3ceb2df89484e338626eba572b5c4c501a1a"
+        },
+        {
+          "path": "chunk-F5HJFJEY.js",
+          "size": 9737,
+          "sha256": "3d1969f27ec3e872f40b590b2666063d7c17c0f87cf1fc1c0f5908e3815fc189"
+        },
+        {
+          "path": "chunk-F7RMOBK2.js",
+          "size": 581157,
+          "sha256": "0dae612ad80199f480e264f945261e4575a09b00e241c36b3fd3df23685cbb62"
+        },
+        {
+          "path": "chunk-FCXV5TFA.js",
+          "size": 1245,
+          "sha256": "b038e879a8b500132425fc9ad2ea9dfd930b18483afb27c24d41397e12b59c03"
+        },
+        {
+          "path": "chunk-FIZFE3YV.js",
+          "size": 4991,
+          "sha256": "47dd08debe40c0ef95a91f8f613ab7bd0cb397923f102fe534e9d78d24cd9253"
+        },
+        {
+          "path": "chunk-FKQXIJC7.js",
+          "size": 2825,
+          "sha256": "21d268b672cbc64931fb85d3762fc7740b6a9abd08d3735f4dabc31cecaefa74"
+        },
+        {
+          "path": "chunk-FVPJZBQS.js",
+          "size": 1239,
+          "sha256": "c04697bca703c22ed8b2f2098fc784f77a77f18ba5c498e69984f4d3863cd7f3"
+        },
+        {
+          "path": "chunk-FXTUTB6T.js",
+          "size": 3606,
+          "sha256": "11ddeec5ae21c9993d05c46964cc607e6f87f6e0b1ec9b86ef8b84337e86727a"
+        },
+        {
+          "path": "chunk-GFWBJA6G.js",
+          "size": 3984,
+          "sha256": "f0ed60e2c51e061dab1b32928409c0c91e5426344e3cbd86d7fb54da8649b430"
+        },
+        {
+          "path": "chunk-GQHSHUYC.js",
+          "size": 49543,
+          "sha256": "773b917f4eccdaaf2e0d26781ac88f237186dd08c90cc54e280f3673d701b11c"
+        },
+        {
+          "path": "chunk-GSHO6TOU.js",
+          "size": 820076,
+          "sha256": "56da12ca526ce0cbdec347c2507636b212527373624dcaebf4cdb219d8d85e9d"
+        },
+        {
+          "path": "chunk-GTPWFLTR.js",
+          "size": 2086,
+          "sha256": "994b2d7b58cfed2c62b0a20da624db087b1a4928c07bc578db7c2f6b1402fe19"
+        },
+        {
+          "path": "chunk-HBAOLDS7.js",
+          "size": 9811,
+          "sha256": "e04262507fc01388ea601948217c199f78484f685071d8c0c4dc87c76f307a31"
+        },
+        {
+          "path": "chunk-HBVSE2UI.js",
+          "size": 1281,
+          "sha256": "128957e0d48ac28bf955f77477be19f576aa0f0fd108211166b682a679384b2b"
+        },
+        {
+          "path": "chunk-HF7SVIE5.js",
+          "size": 5886,
+          "sha256": "aee5ddc254ec93d9c38034c26bd4060c18dcfa9e39adb34bf3ddad8c38c108e4"
+        },
+        {
+          "path": "chunk-I3NDMQB3.js",
+          "size": 3883,
+          "sha256": "375c78f323bebdafe50b982e88b5a2556070d1d2de5d8b807e9f4c9d87d36f8a"
+        },
+        {
+          "path": "chunk-I6E2OFIR.js",
+          "size": 336078,
+          "sha256": "9639c40c67789b62eee5b568d923e18cadbd97bc08893a8dc1aac037dbc8f5ff"
+        },
+        {
+          "path": "chunk-IAPXZK25.js",
+          "size": 984,
+          "sha256": "42ad1e087c4d9ea7732346028535979daf9c0714ef7b012447ce88a4bf0ab495"
+        },
+        {
+          "path": "chunk-IGSDUZ77.js",
+          "size": 253400,
+          "sha256": "078aa5f967c53d411bc331df4d779d39bf651f939cf88ca13cf31fc145d7c4fd"
+        },
+        {
+          "path": "chunk-IT4IPOO7.js",
+          "size": 10302,
+          "sha256": "a7fea0773fed3cf8ca4389a4c3eafa23696cc51933766f839f85c7c5f1df6457"
+        },
+        {
+          "path": "chunk-IV266Q4Q.js",
+          "size": 2602,
+          "sha256": "45e94303be96b226d1e0e0cb17afcdb4c998077867eb67c34ec9f509df752c70"
+        },
+        {
+          "path": "chunk-JFA243PN.js",
+          "size": 378,
+          "sha256": "ffb40ca52653c7e2e3b6cd21140f18c8e9f5860b2cea0049194df2d0430e8da7"
+        },
+        {
+          "path": "chunk-JLJS77Z7.js",
+          "size": 5491,
+          "sha256": "f2db00c6a339ffd115c4ef943856818029d3d99a19b6e5c574e7c53a9e5645b1"
+        },
+        {
+          "path": "chunk-KKFNN2GE.js",
+          "size": 400,
+          "sha256": "da486696bf058a173efaa98f861fed4829d40a0921b825f40f2575b05cd27f98"
+        },
+        {
+          "path": "chunk-KNJ2BJSU.js",
+          "size": 435,
+          "sha256": "d7b7ae940b975fbeccfab80ef1806035a02994852149c82ae7fc02ced182da0c"
+        },
+        {
+          "path": "chunk-KR2UPHH5.js",
+          "size": 5405,
+          "sha256": "423465d336f3e3d6a6da32567df9c1791d94868c6f3a3850622da4cff48cb815"
+        },
+        {
+          "path": "chunk-LA6WNNKK.js",
+          "size": 76607,
+          "sha256": "874733f36f37a657889b3b55fedc6462210125cd8cb86b6466c2ada2be17dfc0"
+        },
+        {
+          "path": "chunk-LDWJ4M2Y.js",
+          "size": 942,
+          "sha256": "ed9d26a622d50e0d73d2755ac007a76468bc262d36f69fdad88358173b69fa28"
+        },
+        {
+          "path": "chunk-LQDSKDH6.js",
+          "size": 900,
+          "sha256": "f6a1ada9fcc63bff021acd10133c27912c0ebe86094fdd140c3ae12ac5604d3d"
+        },
+        {
+          "path": "chunk-LRKOOUTX.js",
+          "size": 572,
+          "sha256": "01459363eee0f2d76b86db9580ff0a5970139094c1cb9e3e76af43c3145ca97d"
+        },
+        {
+          "path": "chunk-LS7YJDYW.js",
+          "size": 1292,
+          "sha256": "cc703eac119746219705fb4156a3d81549e56ae647eea59201365185536cb1d4"
+        },
+        {
+          "path": "chunk-LX5P7TWZ.js",
+          "size": 999,
+          "sha256": "c22dc358164803552911befccec29b94fc956958d5baf07b7c5e79d45862e602"
+        },
+        {
+          "path": "chunk-LYOH2FKG.js",
+          "size": 972,
+          "sha256": "a6d5c127a164b2da3b23ddd57a308de6e1b398221d770c7a1f407ca408b681fc"
+        },
+        {
+          "path": "chunk-M2FZJSU2.js",
+          "size": 6135,
+          "sha256": "fc1015661b27dd64f1391b60923057fcdb3751dcafc35fdef9519a6bcdeba165"
+        },
+        {
+          "path": "chunk-MXLN3NJ7.js",
+          "size": 135913,
+          "sha256": "fb98c1074674133e168b2b289f1cbfd0a9f50d165a0738c2deb6d2d9739765a1"
+        },
+        {
+          "path": "chunk-N3N3QHYT.js",
+          "size": 512,
+          "sha256": "7b0845ec4f58271cf8d8958e414d2cb91725dd8f9c2d99ad909a671f71c075eb"
+        },
+        {
+          "path": "chunk-N6VOJK2F.js",
+          "size": 1018,
+          "sha256": "5011aacb586c59235587f96827b13ef6631f353b8716795fab8ab8d68bd2e265"
+        },
+        {
+          "path": "chunk-NBBAAW4F.js",
+          "size": 1560,
+          "sha256": "af7e7f1473bf0164839cdfa96670c5f185aa8935f690d2737a3845627ef8f776"
+        },
+        {
+          "path": "chunk-NJZVZ5GB.js",
+          "size": 5914,
+          "sha256": "a33537c829bbb19ad459ee642cd6642b64dca9e01d159d8c98f1ea638d7c227b"
+        },
+        {
+          "path": "chunk-NU76PEGZ.js",
+          "size": 4428,
+          "sha256": "239c413affb822c8ebeaa758de68a05807e9c76774602c96d48d052d2deacb1d"
+        },
+        {
+          "path": "chunk-OFNHSFQ6.js",
+          "size": 5508,
+          "sha256": "65a89bfd34757c6f6d70b38bea3f561f2ad41d201ccb1159217d145e484b97b0"
+        },
+        {
+          "path": "chunk-ONVRSHQ3.js",
+          "size": 35221,
+          "sha256": "03c7b626cb3af38af5a805461d239b530b047637b05f5e1d1ffa10c44d55d11f"
+        },
+        {
+          "path": "chunk-P4VC4SYG.js",
+          "size": 68142,
+          "sha256": "3c7582f3dca0dfdf175f3751bc9742ec2288249349136c53463a92df8b047376"
+        },
+        {
+          "path": "chunk-P6SBMDCQ.js",
+          "size": 9688,
+          "sha256": "a25508471f1feed60abad250f2ca4d71ae240d8da9cdd5969f880cc791451a0e"
+        },
+        {
+          "path": "chunk-PTJPF3SV.js",
+          "size": 25479,
+          "sha256": "0af79da7e293589d84ed33488ee138445016d4ecaedad38b5aa81eb8ba5d1ce0"
+        },
+        {
+          "path": "chunk-QMTBIHU6.js",
+          "size": 4813,
+          "sha256": "a6a70926d8feba083fc91f604868e53402502d4252a272b070c20704d6d040dc"
+        },
+        {
+          "path": "chunk-QTPKYTCI.js",
+          "size": 505290,
+          "sha256": "0cefba124d8e894c92e865ea1b91f1aadb1992c32982c07ebb2dbf1dc905a781"
+        },
+        {
+          "path": "chunk-R25DPY5C.js",
+          "size": 13011,
+          "sha256": "1a4048bfeeeada3910f49ab04adfb6f522e57964b0f772983b646fb033bba976"
+        },
+        {
+          "path": "chunk-R5X7MPUT.js",
+          "size": 23036,
+          "sha256": "b492d234d26332f7120aff6c9562a3de275412052958021dd58c3e46b4a00308"
+        },
+        {
+          "path": "chunk-RA6SPGEE.js",
+          "size": 2162,
+          "sha256": "72b467f4b935de7bf16a610ae73e232dfaad8aa472d59c3dadcabc2f4460d6e7"
+        },
+        {
+          "path": "chunk-RBGJBZL5.js",
+          "size": 3398061,
+          "sha256": "30f6a5c8e813114eccfcbf819470dda7453eb4204bcf5317de9e9ada4c414e69"
+        },
+        {
+          "path": "chunk-RBMVQKAH.js",
+          "size": 4444,
+          "sha256": "1509486f23aed0fb5a8753e7ae251eedf912a9281f0d6ec94a6c8e2348fcb429"
+        },
+        {
+          "path": "chunk-RFSNSFOJ.js",
+          "size": 464,
+          "sha256": "4fc3f67678b9d4c6705c1ade3c2afa952f6563d827add18d6b9f9190b827f7bb"
+        },
+        {
+          "path": "chunk-RKLZFISI.js",
+          "size": 607,
+          "sha256": "4afbe6694012436ea55430a3bc472ffb168e961cbcf8bc484b313606375339c6"
+        },
+        {
+          "path": "chunk-RYHXN3RB.js",
+          "size": 288,
+          "sha256": "bda620aa7640fbedfdff5bdab50b95f92119fae402feb92d55fb1f59935a3d1a"
+        },
+        {
+          "path": "chunk-S5CMSUVA.js",
+          "size": 2000,
+          "sha256": "426f0ddf39a09e816652d6572de89512bc4732abe5ea8731654837862e20e0f2"
+        },
+        {
+          "path": "chunk-S7JGGFPZ.js",
+          "size": 1939,
+          "sha256": "a94762787adbfdc5384ddfed6febe7558268c181e3a985f729440516bc7c6fdc"
+        },
+        {
+          "path": "chunk-SIMBEJA5.js",
+          "size": 40113,
+          "sha256": "df850e94efd36ee699cfc3a3c42d8f9daacc44e81cbc5d786e8dd60ea5f695c8"
+        },
+        {
+          "path": "chunk-SOQETWYN.js",
+          "size": 3298,
+          "sha256": "a09559fa60f111e28e307e56f659b9e5389dae0be9472ceebfbe472bcadd6535"
+        },
+        {
+          "path": "chunk-SPIIITXB.js",
+          "size": 34420,
+          "sha256": "f00fb24bacf8346e0e2f362ec2125df963b4aaf3101815554b7c859fa0c7e6b7"
+        },
+        {
+          "path": "chunk-SPTHCAOR.js",
+          "size": 1695,
+          "sha256": "27a534cff6a48e6ff5d71e3891d0aaf46159a61ff25061ab94f18d6c31c594f9"
+        },
+        {
+          "path": "chunk-SY2LVF2N.js",
+          "size": 2284,
+          "sha256": "c09c80e592c5ffa089633a5afe62602060438c22c842b986316f82fac55afa6a"
+        },
+        {
+          "path": "chunk-T75NPMAR.js",
+          "size": 250,
+          "sha256": "3f16ace2b2f1e6e1808ae6960a8a5d1e44a3ed9b4441a33de97a385146c74cef"
+        },
+        {
+          "path": "chunk-TYV3U5CO.js",
+          "size": 720,
+          "sha256": "72fb9515da7b6605dfd65395537776caaf8dd5e2def14075fa3ef6b6dc4104a1"
+        },
+        {
+          "path": "chunk-U3USF64W.js",
+          "size": 1384,
+          "sha256": "9058bfe1946b9d6887138e9a131702949008afbf0ea0ec45048b956eccde9254"
+        },
+        {
+          "path": "chunk-U452GUAA.js",
+          "size": 50758,
+          "sha256": "2985deb2ad470bc7a0a88ca086583e8b74f7b14d98e01bdd5ea353d2fbaffce7"
+        },
+        {
+          "path": "chunk-U5KGQLLW.js",
+          "size": 13552,
+          "sha256": "73139c78f46b04953444f707a95699af2bb0d19452bd702f66956b30d3d28a25"
+        },
+        {
+          "path": "chunk-UBQ6N72R.js",
+          "size": 2197,
+          "sha256": "a1acf14f80abe0ae8fcd1649b379d6b069ca8c564bed53251276f86e43e39772"
+        },
+        {
+          "path": "chunk-UDYATGMA.js",
+          "size": 3345904,
+          "sha256": "8e5811b15693762e091bd5a43d784f936e16d43f138f0de7d608d5e3f5508126"
+        },
+        {
+          "path": "chunk-UIC65HAT.js",
+          "size": 9349,
+          "sha256": "bdef3790ae9976fc1e999da6e90feff59001270655bad80ab60592e31cff559f"
+        },
+        {
+          "path": "chunk-VFCEL6SI.js",
+          "size": 4651,
+          "sha256": "2d3cd6789026edb5bf0d69415638c4a771315a2b45480446c1f25082ff2a08a7"
+        },
+        {
+          "path": "chunk-VP4ZMX2C.js",
+          "size": 1812,
+          "sha256": "13f93470b5d84ca1a898bf34d0d3fb33768e16d58383cc9de6decb2a2ee211c7"
+        },
+        {
+          "path": "chunk-VTGIJEZD.js",
+          "size": 2267197,
+          "sha256": "f8fbc8c1f21d39cfcf67ef1f611298ce06fef17d50db0e0be3c3d2ed0a54c63b"
+        },
+        {
+          "path": "chunk-VXBA4U3M.js",
+          "size": 23329,
+          "sha256": "386567971fe40e5eea27a04c3cc3128581d755365836d93f482750e5a4a33290"
+        },
+        {
+          "path": "chunk-VXS3J6UT.js",
+          "size": 1590,
+          "sha256": "d094404b790bb784b0a04d794f6971ad748619b49d6ef7e91a9bc62b80f1b468"
+        },
+        {
+          "path": "chunk-VZ6Y2WXE.js",
+          "size": 502,
+          "sha256": "46e296729bbd3b18f69f6d179808982d17f4db47099525bbec37d5cbe5fc8004"
+        },
+        {
+          "path": "chunk-W53LKMXI.js",
+          "size": 3601,
+          "sha256": "b42e743eb65749e5b09e3a558028ab1e9bcd298164b9c6b604da5e7c40d19949"
+        },
+        {
+          "path": "chunk-WDV7U6XC.js",
+          "size": 144107,
+          "sha256": "0d0206d0761d02fdfd4d043e1d718098d05244235434daf3ef1f289cdf9e9653"
+        },
+        {
+          "path": "chunk-WKFHTDXS.js",
+          "size": 38665,
+          "sha256": "c6af5ba48bf5467b084c84c0b04f0b24eabe7f2d6deb1c6d5d441adc30d38eb6"
+        },
+        {
+          "path": "chunk-WLKNL44H.js",
+          "size": 4005,
+          "sha256": "5d045cfee99628eb405824e76f4a09da2e1336cae30d24d4bf09cc967fbcdfe5"
+        },
+        {
+          "path": "chunk-WSEUOTFC.js",
+          "size": 43,
+          "sha256": "2293ab6b25812bdf34ca56bf6aec4b7d6b40b235c985272256d17f06737c13f3"
+        },
+        {
+          "path": "chunk-WT2TSQOI.js",
+          "size": 841,
+          "sha256": "fb87acd50110381e74b68e5c0b29b3f6cdad5953c68b4d170505a50a9fbbd5d2"
+        },
+        {
+          "path": "chunk-WVFPUH2K.js",
+          "size": 4264,
+          "sha256": "d88cd629a533c695f0ab4ce95d589034aae712f33d47477020995a0d630f4d78"
+        },
+        {
+          "path": "chunk-X4ADFFJ6.js",
+          "size": 6439,
+          "sha256": "742f4b40e2f444bc4fe3c9c816beba33473d4acdcaf66a8e5fe6893ebb89470a"
+        },
+        {
+          "path": "chunk-XOMIBMRJ.js",
+          "size": 114010,
+          "sha256": "c751d83d01db78bb5f062c3f39a49e648a99d2b15a88976232bed7a2cc510b53"
+        },
+        {
+          "path": "chunk-XRM3I5CB.js",
+          "size": 1260117,
+          "sha256": "7d7682a9acc214cc91d498a049d820131ea800cd47bf95a626127e351d0f55fd"
+        },
+        {
+          "path": "chunk-XXGVCR2E.js",
+          "size": 108087,
+          "sha256": "52ce23eecde3663dd1599f5d37ee278e36de4c0581e05941b2c9d56e898837c2"
+        },
+        {
+          "path": "chunk-XZY2MS67.js",
+          "size": 370,
+          "sha256": "e875952f32601adbb99fd3b8dc7c174ca91f67a614cbeb38242e18f3ae432619"
+        },
+        {
+          "path": "chunk-YDBTNW6N.js",
+          "size": 578398,
+          "sha256": "d9e10c90837822b545afee9cec64c232d12b3b149298d3a3a48b949f0c5335ee"
+        },
+        {
+          "path": "chunk-YGZCYXBU.js",
+          "size": 88076,
+          "sha256": "e7d13f4a6d90707a918f4cf98ac1130d600dec363108bbf759a913c65e962605"
+        },
+        {
+          "path": "chunk-YQFH53IQ.js",
+          "size": 207636,
+          "sha256": "9d05bbb4fdc6354be878e8e5d2e9b150b26e302edd36e27ac0301e70ffd65196"
+        },
+        {
+          "path": "chunk-ZETNWJOV.js",
+          "size": 32005,
+          "sha256": "6eb7fa1a2fe56b4939747c3fcf891d58c900e201730108b246f75771433bdc3f"
+        },
+        {
+          "path": "chunk-ZF7HKQCM.js",
+          "size": 657,
+          "sha256": "09e695c451eb38fed3fede4f4b21cc2aabf5f3da6fdd762e5a8d4c64c1f65721"
+        },
+        {
+          "path": "chunk-ZHY4KCAF.js",
+          "size": 2611,
+          "sha256": "b08a3d2191425f398155eb6852aef5430e384f26dc93b7f273d3f67ce56a5ba2"
+        },
+        {
+          "path": "chunk-ZLVQYMGP.js",
+          "size": 1569,
+          "sha256": "52e2c1ba05d0c66944f863bb3dec1f2cd5b8d32dfe0e0cd8e9cb6d3e2f7bfdfe"
+        },
+        {
+          "path": "chunk-ZQNIILXQ.js",
+          "size": 313,
+          "sha256": "a34c3b53021009851c1a3ea59aa128cde09ad1c1d4a922156d05199e307ab84d"
+        },
+        {
+          "path": "chunk-ZTUC2PQ7.js",
+          "size": 227,
+          "sha256": "de2a5fabdc803c4df461d4b585451e490ed67f1dbe2100ec8034ac020e7bb109"
+        },
+        {
+          "path": "CollectiblesVisibilityPage-3BGGQ6OU.js",
+          "size": 9054,
+          "sha256": "047e4b5d0b3c16f2d64dc6a8224a079756896c12f16a01ce9b44c825c8b6429d"
+        },
+        {
+          "path": "CollectiblesVisibilityPage-A5YVAGR3.css",
+          "size": 349962,
+          "sha256": "8d227336d60f129fa1adb4909ff734f4e7c449dd63ec3ad823f8bd8f63fc8e64"
+        },
+        {
+          "path": "connect_hardware.html",
+          "size": 548,
+          "sha256": "e156914de4c9c43c0285f3885d34d4e41ae00478f1b5acbadebb9cda3081b459"
+        },
+        {
+          "path": "ConnectHardware.css",
+          "size": 350569,
+          "sha256": "3abced2bfee65a3afdc4c30ee45144c79c9c8f013c1d04d159c3c719856f59f8"
+        },
+        {
+          "path": "ConnectHardware.js",
+          "size": 2958,
+          "sha256": "b37b88cd2011876c82ec15f0dcc6180708a70015d58d5092412a2692f8f88ce5"
+        },
+        {
+          "path": "contentScript.js",
+          "size": 499566,
+          "sha256": "9d3650c9b3a81581fab63382a675d5eccb84eceb1ca89b93a124225cb653f3fa"
+        },
+        {
+          "path": "ConvertStakeAccountListPage-2YOIWICQ.js",
+          "size": 8568,
+          "sha256": "ef2e1c284deb504d1b5735d7641faf67800097ccc6acda5bb6a1c03a23e65848"
+        },
+        {
+          "path": "ConvertStakeAccountListPage-QANIUTME.css",
+          "size": 349963,
+          "sha256": "b299be6235bc74759fd1ea5963976f9c358a7c51dcb1958bce69380a2b21ed1b"
+        },
+        {
+          "path": "ConvertStakeAccountStatusPage-GHQGM2CP.css",
+          "size": 349965,
+          "sha256": "8b007f772b8cc3732e40f1fc9afc6c8870edb81df46afb83a9109b246946fe94"
+        },
+        {
+          "path": "ConvertStakeAccountStatusPage-NCFES4D5.js",
+          "size": 2916,
+          "sha256": "5271ae2e6045398238eb84846285b0f7dc618d3ed4f52859318f9ebf2038ee95"
+        },
+        {
+          "path": "ConvertToPSOLInfoPage-R3R4QZNM.js",
+          "size": 5023,
+          "sha256": "a2d3143dcdb2e2620d08013df8aec917496c4287eac4cd5b323c6d45d8979174"
+        },
+        {
+          "path": "ConvertToPSOLInfoPage-RPIBINXP.css",
+          "size": 349957,
+          "sha256": "7c316566862d3f74da21b5debeb24de2d0f87a3deed7cb0b01d2e2c7eb5d3f78"
+        },
+        {
+          "path": "CreateUsernamePage-MOKC773A.css",
+          "size": 349954,
+          "sha256": "f33109f2429590863d7d814834961a7c9c25c1aab128f60adf3bd078efdd44a9"
+        },
+        {
+          "path": "CreateUsernamePage-Y7NKGEZP.js",
+          "size": 4012,
+          "sha256": "ffb57363f7e908e86f7bec763233005b4aeac2d388b21ac010005987e49596a7"
+        },
+        {
+          "path": "DepositAddressPage-VZ6KTDPU.css",
+          "size": 346866,
+          "sha256": "b82393119eacf3d88f9896a1c26239fc1baf75c218b03c9fbcb310edcc3f9ecb"
+        },
+        {
+          "path": "DepositAddressPage-YN66KJT7.js",
+          "size": 6003,
+          "sha256": "350c8d04f8fb822efb577cd9524be7fd7bfef23c497d09d16bbaaf58abee98c1"
+        },
+        {
+          "path": "EthSelectWallet-3HORNH7C.js",
+          "size": 4478,
+          "sha256": "0bcad175d445280a86c29299046c8712e3887a7c7509f99768f365d021b4c2ca"
+        },
+        {
+          "path": "EthSelectWallet-HQREROTK.css",
+          "size": 346192,
+          "sha256": "ce5c93fb9a9f0f8b5febdca45f587e1410a51855ec338c9b4e1c5673a5008431"
+        },
+        {
+          "path": "evmAsk.js",
+          "size": 1027705,
+          "sha256": "5fa20db5cc9f1777a03ea60c5a43161525c9009d811c12ce00a7247a098b3de8"
+        },
+        {
+          "path": "evmMetamask.js",
+          "size": 1027710,
+          "sha256": "fffcbc1d238f0618ce0302a4deb3aae1171f2e6a1f5e042a8a441e25c59d47be"
+        },
+        {
+          "path": "evmPhantom.js",
+          "size": 1027709,
+          "sha256": "8535f24d15007e654963131385b9748f3f72396984feeccca8a5318f5c47e586"
+        },
+        {
+          "path": "ExplorePerps-NAZXUWFC.js",
+          "size": 4729,
+          "sha256": "be24a0b6aab428e24d23e438f18326e91328749a242af00237af07a5be4652d2"
+        },
+        {
+          "path": "ExplorePerps-NYGOBBSL.css",
+          "size": 347122,
+          "sha256": "42d517a34e83a87bfb8819344ca24b82b06cef7a90a42899a70775c512011058"
+        },
+        {
+          "path": "ExploreTabPage-2YHMYGJK.css",
+          "size": 349950,
+          "sha256": "26b222a42af8140bc66f6d84528fada7fbc94778d1d89be353c4401f1ad3ab61"
+        },
+        {
+          "path": "ExploreTabPage-T3B2J6ZD.js",
+          "size": 15385,
+          "sha256": "ef42d8692f4d152e655ad3872fc8e4f8f75c267bf3f4229c3bb5337314f20c91"
+        },
+        {
+          "path": "ExternalLinkWarning-HBFEBRNY.css",
+          "size": 346867,
+          "sha256": "8aaf55930ab17bce32a93c94db3fd867260d8d104bfcb82fbb243b0403ad8b20"
+        },
+        {
+          "path": "ExternalLinkWarning-I6XNV2ES.js",
+          "size": 2747,
+          "sha256": "c211beba0c4e8744049626a767207f4e0fa7c1c3c0ab2d682ceb8fe1b2cf032c"
+        },
+        {
+          "path": "FiatRampStart-2RU6AXHP.js",
+          "size": 2834,
+          "sha256": "31fcf524ebdfe45bcd4f5b3e0f7b7cfe46ac7f3c91736d1376f7e08d96d1660a"
+        },
+        {
+          "path": "FiatRampStart-CVEON2ZL.css",
+          "size": 349949,
+          "sha256": "4c7b6dc0154a0160c6fec906f33f79da4cb01f9e7411ccc57eb6289bc69a83f9"
+        },
+        {
+          "path": "fonts.css",
+          "size": 1114,
+          "sha256": "8ba61a8cff8837d53a8186f749dca181dac9a1fa6e6153b807ec5e3c17eb6876"
+        },
+        {
+          "path": "fonts/Inter-Black.woff",
+          "size": 138628,
+          "sha256": "95201f343a7ec66dbf5f9316a1e1a16ae65bec02b4243f5b645cc6d484e42267"
+        },
+        {
+          "path": "fonts/Inter-BlackItalic.woff",
+          "size": 145612,
+          "sha256": "2fe3222f09beabf2b439877821f9d038bc671a59c972676b12fdd7abc2cd69e0"
+        },
+        {
+          "path": "fonts/Inter-Bold.woff",
+          "size": 143100,
+          "sha256": "57027b1c72507c75cf9fc21dcbbbd4366f01901b598764cb8703dfa4988a60ca"
+        },
+        {
+          "path": "fonts/Inter-BoldItalic.woff",
+          "size": 149808,
+          "sha256": "133ac2ded104fcb51673192344d2717cfb28dfaee043e1b61a6af5469549a99c"
+        },
+        {
+          "path": "fonts/Inter-Italic.woff",
+          "size": 143188,
+          "sha256": "ff7cc334aef6e4a491d8c58dac87d537957ef7628e69d410119804a2ad86cc5c"
+        },
+        {
+          "path": "fonts/Inter-Medium.woff",
+          "size": 142340,
+          "sha256": "68d52e74e8171ddb2c94ca60a2596dc8a46407320449881fd09369dbc317624c"
+        },
+        {
+          "path": "fonts/Inter-MediumItalic.woff",
+          "size": 149704,
+          "sha256": "47d7b2a0439690e01cc6c4a2c2774c606149c064fc82bc2fa955b83cf25a6d07"
+        },
+        {
+          "path": "fonts/Inter-Regular.woff",
+          "size": 133856,
+          "sha256": "3710e2ce073ec0eb39274decc63768b52091a27e35f5c28d6abb7a5fcef0b7fc"
+        },
+        {
+          "path": "fonts/Inter-SemiBold.woff",
+          "size": 142760,
+          "sha256": "807d56b95fcc04cd1c26fca043ddf19e300c8ae156747458bd025a2b21cf54b4"
+        },
+        {
+          "path": "fonts/Inter-SemiBoldItalic.woff",
+          "size": 149776,
+          "sha256": "2b3b5b787876a37363a2e0f9794f6ff11f956ee116aa5fb72d9fe67a03424d18"
+        },
+        {
+          "path": "ForceUpgrade-IAJIUC3D.css",
+          "size": 349948,
+          "sha256": "d49ee4636b52182bf998b3561ca5fa60338fb9d59e7b5cdeab3fae991c49c232"
+        },
+        {
+          "path": "ForceUpgrade-TQ6EW2D5.js",
+          "size": 1861,
+          "sha256": "839b2176b357087c38360be744254ea62c09e910744c3f41c2b86254da170b78"
+        },
+        {
+          "path": "FungibleVisibilityPage-7SIER5TX.js",
+          "size": 10790,
+          "sha256": "2d8b0f4b986a1f27f6c345ae17fb3da727c859d6cba85420fbb6c5ab3105f2f3"
+        },
+        {
+          "path": "FungibleVisibilityPage-F2NLHVVC.css",
+          "size": 349958,
+          "sha256": "4b5961e08e590abf7c351669f590884e8c5c09f6cd618fe6f02466c3edf619e3"
+        },
+        {
+          "path": "GaslessNoticeModal-KY23HK5L.css",
+          "size": 349954,
+          "sha256": "ec874de2c948698af7a6b988bd966a10f1390f46cb0a6ecfa213a502e7eb6b33"
+        },
+        {
+          "path": "GaslessNoticeModal-XTXPKIQI.js",
+          "size": 6936,
+          "sha256": "3f79692cb75c599e1ca7ad7f1e73942a5609070075b3d3a92deee58ae57a2f47"
+        },
+        {
+          "path": "grey_logo.png",
+          "size": 722,
+          "sha256": "ae9eca28372502fc28e04ef018d743b0ba0288d79239738120014b6e3cd6394a"
+        },
+        {
+          "path": "HomeHeaderRightButtons-64KOVR7X.js",
+          "size": 1972,
+          "sha256": "2190c548a8a10bbb6ea830701f48205d8fa669dbd3f4712500787599e4a4218c"
+        },
+        {
+          "path": "HomeHeaderRightButtons-7GKKT7DG.css",
+          "size": 349958,
+          "sha256": "db2dec4192305a57c460c73bbd84e4ce40f358c917eb4f0cf65a29468e23dc53"
+        },
+        {
+          "path": "icon128.png",
+          "size": 1174,
+          "sha256": "7491efc73965b5681eb91f0aaed49b51dca0161bc77060ec1a0fca08f365a317"
+        },
+        {
+          "path": "icon16.png",
+          "size": 424,
+          "sha256": "770a46b94af2621d567a1406a1b40513375e2ee9439304abdeaceda65d5ac6a6"
+        },
+        {
+          "path": "icon48.png",
+          "size": 572,
+          "sha256": "2e96d0bbed6f98d37d00b82da1aa5988cbd796e189635044352f653fa756356a"
+        },
+        {
+          "path": "icon512.png",
+          "size": 4159,
+          "sha256": "9de2bbc6537c4e239203ffde5c12f615b7d5743b0b3c7ceadc4de75a9f40d13d"
+        },
+        {
+          "path": "images/additional-permissions/interstitial.webp",
+          "size": 19358,
+          "sha256": "77db5a0ca1423ca127de20a4c609cda265bae88aeafa7a81b14ca9a22cbd5251"
+        },
+        {
+          "path": "images/additional-permissions/onboarding.webp",
+          "size": 17842,
+          "sha256": "8d95139efe6e9194a3388f01358ece0e7f8df19e59b3e30f4045a08f910ef6e6"
+        },
+        {
+          "path": "images/base/onboarding.svg",
+          "size": 6337,
+          "sha256": "3012db9cf1cf3b1bcf88a2094a8082fda27267c8250faf759dd7de03754e7f17"
+        },
+        {
+          "path": "images/bitcoin/btc-address-types.png",
+          "size": 7219,
+          "sha256": "3c13fc87ac1c41f6b0ba40b93abe6a9066332b1a3dcfbad6e6f280fbde604edf"
+        },
+        {
+          "path": "images/multichain/multichain-disable-evm.webp",
+          "size": 2462,
+          "sha256": "05973b06517b93f506ecb8d0c4b48bc3c1490f407db602e7be1ab661276b3943"
+        },
+        {
+          "path": "images/multichain/multichain-enable-evm.webp",
+          "size": 2528,
+          "sha256": "bb54eb5c7631883fedf6192c4b4c7cbfb1fa6672bc1670a1a65d8a0ddadf8dc1"
+        },
+        {
+          "path": "images/multichain/multichain-swap.webp",
+          "size": 15660,
+          "sha256": "d5a91887bbc5886a926062122aaee15a0ddd25fc932fcc0c528e0c373f377e00"
+        },
+        {
+          "path": "images/multichain/multichain.webp",
+          "size": 10024,
+          "sha256": "2d3cd5774cd06e2606a2a80c51b78db1901c28446cc76c9613413e8bb6b08f7e"
+        },
+        {
+          "path": "images/multichain/password-multi-chain.webp",
+          "size": 10078,
+          "sha256": "ab53e58e88412de18fbd5dde75d7c52263b5a2271a5c633011e99eab22d05bef"
+        },
+        {
+          "path": "images/social-login/google-icon.webp",
+          "size": 366,
+          "sha256": "ea9de11f65ef9de7d8b3bc47c5e6a0a0c28612c8e2824bb8faa4576193d83b61"
+        },
+        {
+          "path": "images/staking/p_sol.webp",
+          "size": 4998,
+          "sha256": "25af6948f0c6c8c68295cf241df971f32210130e5dbd9ab7a591da7319b83874"
+        },
+        {
+          "path": "images/staking/staking-graph.webp",
+          "size": 34638,
+          "sha256": "f6644c7c2f63890e682681e7c5e5b41593be0da301e5edd3f4d7be7508bb3163"
+        },
+        {
+          "path": "InsufficientBalance-6FJWTKKN.js",
+          "size": 4374,
+          "sha256": "b60564f811ff8dd817e5edef30b910803cb0c5f65182290a9be7556fccb2354a"
+        },
+        {
+          "path": "InsufficientBalance-QGTIH56T.css",
+          "size": 349955,
+          "sha256": "1c2c914d0d064fe2d3af6f265b2d0e9a0dbcc162b76c1d8664ae1004a8c11f4a"
+        },
+        {
+          "path": "juicebox-sdk_bg-HHNIF3YC.js",
+          "size": 3432,
+          "sha256": "bf76ee96ee05e3db700594338563d08e92ec4853bdabb6a0658d35a136215e29"
+        },
+        {
+          "path": "juicebox-sdk_bg-LUYFYBUJ.wasm",
+          "size": 2947180,
+          "sha256": "223205e63ead9c1ab6a72598811c2c6d62758281ce005596e1f490b65b3b18c5"
+        },
+        {
+          "path": "locales/am/translation.json",
+          "size": 605196,
+          "sha256": "9485ea478864fd6e96ee275d9bd9c0c48e44195031fd47bd085d3581cd87b54b"
+        },
+        {
+          "path": "locales/ar/translation.json",
+          "size": 586289,
+          "sha256": "6a9958d797265c478e32347d8bd930d73af90ede45db754a956e218f017c1bae"
+        },
+        {
+          "path": "locales/bn/translation.json",
+          "size": 816281,
+          "sha256": "cb9e06f49f73df733507d7402984b0d8ea77730cea1d3191f6d868ae70e22705"
+        },
+        {
+          "path": "locales/de-DE/translation.json",
+          "size": 53062,
+          "sha256": "a17d71a6485b04c27c0a8a7ad0cba0d0c7829c247b311aa748c56652ed544255"
+        },
+        {
+          "path": "locales/de/translation.json",
+          "size": 496145,
+          "sha256": "8dc2265f9ce6c1f010cff5cde0129d7b220b75a0384c282dbfa51be6911b512c"
+        },
+        {
+          "path": "locales/en/translation.json",
+          "size": 665792,
+          "sha256": "aeafb48483ce337715502d2262ffad4f59c291f9e1e537b13dcf2c000a5c4b20"
+        },
+        {
+          "path": "locales/es/translation.json",
+          "size": 483925,
+          "sha256": "79308c7adb49d86828fd058ce8f81ce5395cb99ad7adfe330243579bfc969de5"
+        },
+        {
+          "path": "locales/fil/translation.json",
+          "size": 486013,
+          "sha256": "3b2292a934b534e43e1e886382c222e8b7acf2fec15f1340ce3b7222cd00951c"
+        },
+        {
+          "path": "locales/fr/translation.json",
+          "size": 500480,
+          "sha256": "e6618297e9f4c02a55d40b10c7af44ffd66474e3d41017482ec969a091bc031e"
+        },
+        {
+          "path": "locales/gu/translation.json",
+          "size": 776767,
+          "sha256": "8abb7cd607065a42e1be839756f2daf45d9ecab90685a8c31f09d1cae81bfbda"
+        },
+        {
+          "path": "locales/ha/translation.json",
+          "size": 455731,
+          "sha256": "84fc8d75424d81216a7cd8a4ed874e5a288124272d3b4fd89d006619c6ca5df2"
+        },
+        {
+          "path": "locales/hi/translation.json",
+          "size": 772988,
+          "sha256": "7407dcab5dc3793e7c8236f845dfdf89093bfd06759a41ad093c0d385e253312"
+        },
+        {
+          "path": "locales/id/translation.json",
+          "size": 462457,
+          "sha256": "b0a87b30d61dc3e12bdb03810dc5107cbb9848aa83502a6114334c8c82f09108"
+        },
+        {
+          "path": "locales/ig-NG/translation.json",
+          "size": 47820,
+          "sha256": "f38639c03fa6e9e0dd099543ffff172eb02adaaaa463c71fe50af531719b4d1c"
+        },
+        {
+          "path": "locales/ig/translation.json",
+          "size": 511909,
+          "sha256": "f69b69e60592967fefa4135cdb52690906002c3cddd01703f44dc9881fbc7688"
+        },
+        {
+          "path": "locales/it-IT/translation.json",
+          "size": 50745,
+          "sha256": "6896a85a9188c4a5146d063d30c965d08ce9e1eb84ea698f5d15aee357fed889"
+        },
+        {
+          "path": "locales/it/translation.json",
+          "size": 478133,
+          "sha256": "ae800b9ed50adc15d12ca68578e4492569497d9a0fc4919c17be4da6ab218489"
+        },
+        {
+          "path": "locales/ja/translation.json",
+          "size": 542783,
+          "sha256": "3a3181aed0ce6b754c52cbf8514dd74a7968d46725212bbb3f2c2a61da9b19c9"
+        },
+        {
+          "path": "locales/ko/translation.json",
+          "size": 493376,
+          "sha256": "a24ad510bfaf177d920d65fdfed38b6b53dec4be1d45ac9f6e335a9adfd04960"
+        },
+        {
+          "path": "locales/ms/translation.json",
+          "size": 468882,
+          "sha256": "940920235b199e5c609a3872d1da78a9bd04be6f3393750001763313e4953394"
+        },
+        {
+          "path": "locales/my/translation.json",
+          "size": 984513,
+          "sha256": "46078cb78b47d151051f99c0cd37210acf4a7f3a9bb8e09d36fb86bb3332dda8"
+        },
+        {
+          "path": "locales/nl-NL/translation.json",
+          "size": 462759,
+          "sha256": "26842233b9513026d114bee066fd482cf4528e661f75550341089700d5dd7e59"
+        },
+        {
+          "path": "locales/pa/translation.json",
+          "size": 787509,
+          "sha256": "a29b4b9f9c7f7721ea4df93893cb23306e43e99662f15ef951190cf2604a0cb6"
+        },
+        {
+          "path": "locales/pt-BR/translation.json",
+          "size": 462759,
+          "sha256": "26842233b9513026d114bee066fd482cf4528e661f75550341089700d5dd7e59"
+        },
+        {
+          "path": "locales/pt/translation.json",
+          "size": 479652,
+          "sha256": "9395e0c5efed0652f952a77e8e2319248830455a6054272af73da06f85ac1d97"
+        },
+        {
+          "path": "locales/ru/translation.json",
+          "size": 653584,
+          "sha256": "2377db4830edbc61670c1cbeee6435216d25ad855d5b46062bf77284f6a14dc8"
+        },
+        {
+          "path": "locales/sw/translation.json",
+          "size": 459079,
+          "sha256": "fe194173e95f0c2fccbbd3298e000488e4840c8d0743c3ac2b80326c868b18e2"
+        },
+        {
+          "path": "locales/ta/translation.json",
+          "size": 900545,
+          "sha256": "53409773b2889039f23fd7d1537806d10de00fba9df78780e04750430f23faed"
+        },
+        {
+          "path": "locales/te/translation.json",
+          "size": 850166,
+          "sha256": "dd4f40587f5a5c154ecf4ff30e4d42ef8ea65c2cf972474dedf796fb18b8b47c"
+        },
+        {
+          "path": "locales/th/translation.json",
+          "size": 778889,
+          "sha256": "2abb37e9aaba25328da1fa807ebd27f6c576a31f18bc2a954166a7d164ef2343"
+        },
+        {
+          "path": "locales/tr/translation.json",
+          "size": 476792,
+          "sha256": "daab4dac398dd605fdbced825a03a6959a9581aeee632aec8dfbccab839efb13"
+        },
+        {
+          "path": "locales/vi/translation.json",
+          "size": 533978,
+          "sha256": "211704142a43c6e61dfb56c45e27c70a7ad05cb124bd45be8678542f2bc0d789"
+        },
+        {
+          "path": "locales/yo/translation.json",
+          "size": 565202,
+          "sha256": "db36656906a7d8a603608d8aa4689fd536ee2e23247ca157fb97bbd515d96ee0"
+        },
+        {
+          "path": "locales/zh-CN/translation.json",
+          "size": 430337,
+          "sha256": "efeb72d598b01912815826bcde5ba8510e208635a303028a6503fc758335b5a8"
+        },
+        {
+          "path": "locales/zh-TW/translation.json",
+          "size": 432581,
+          "sha256": "d3acfb2307540743edd821fd27750b63ba8b9feb1fc08f4b0b805661b0f086c4"
+        },
+        {
+          "path": "main-LBLU3BRJ.js",
+          "size": 125,
+          "sha256": "f3827716ba09a87887e148679efb8b4be9278b34c6764fe76996e7c3a7c3558d"
+        },
+        {
+          "path": "manifest.json",
+          "size": 2443,
+          "sha256": "eea3a6c85f4ddf289e4e9b48a1327189a9be48133998002da30d647c16a73a9b"
+        },
+        {
+          "path": "MessageOverlay-L64K3MYZ.css",
+          "size": 349950,
+          "sha256": "bb50ec420cca31e16703b85e405a7efff891473ce422cad4c15051acbc74ad61"
+        },
+        {
+          "path": "MessageOverlay-N52B3EEJ.js",
+          "size": 3004,
+          "sha256": "07778108bc909c25f9649ab85d9447773545f04769cd4fc325809d78254d1968"
+        },
+        {
+          "path": "MintJitoSOLInfoPage-67ZWDBAY.css",
+          "size": 349955,
+          "sha256": "beaee767772f636fcfc1333b02dd0ee9284fc33ae125d63ad1c2c8dcd4e4c201"
+        },
+        {
+          "path": "MintJitoSOLInfoPage-IH4Q46WT.js",
+          "size": 4277,
+          "sha256": "6628a375a941a4c46f11ea35cf249aa6107fce83eef9970d37de06f032dcd15c"
+        },
+        {
+          "path": "MintLiquidStakeAmountPage-Q3UGNW7W.js",
+          "size": 8831,
+          "sha256": "d5a08e357816cd0ef7046517f7fa2167f00aeb4a51fc356cb40b108294505c1c"
+        },
+        {
+          "path": "MintLiquidStakeAmountPage-YMIW2E6G.css",
+          "size": 349961,
+          "sha256": "05d1c837bfc3c3b318c4678cb10cce4fa2e1ddbb65069dc2d96f94a5f16acaac"
+        },
+        {
+          "path": "MintLiquidStakeStatusPage-LPJ4XZTN.js",
+          "size": 2786,
+          "sha256": "2378f4dd3cc83ce8a5836782cab12dd685ccdb919d24dbfa55bf93c81b970ad2"
+        },
+        {
+          "path": "MintLiquidStakeStatusPage-SW3CKE5N.css",
+          "size": 349961,
+          "sha256": "33ac32d966a423e6d86025bce840b2276828c13b40a61ff41563be894c1de302"
+        },
+        {
+          "path": "MintPSOLInfoPage-NUN6VDEQ.css",
+          "size": 349952,
+          "sha256": "b478ddeee9e44057a70c0840cd5025d76350ae4027395b26ff56d28baa0644f3"
+        },
+        {
+          "path": "MintPSOLInfoPage-TK4ZBDXI.js",
+          "size": 6393,
+          "sha256": "d6d4051eb93e9375dcb149a6dfc63f977bfa6e8ad4ecfcb75e118f71d65d4c33"
+        },
+        {
+          "path": "MintPSOLUKInfoPage-6EEWJWIQ.css",
+          "size": 349954,
+          "sha256": "e0d7432be147a257d67710b887cacb202f1b4563b4761596a52bda33b02bdeca"
+        },
+        {
+          "path": "MintPSOLUKInfoPage-MHHZUL4A.js",
+          "size": 3759,
+          "sha256": "8ebdaaaa73b626ef327f3d57dc404aa75a9de6d4d1090abea047b017a8a79736"
+        },
+        {
+          "path": "Modal-SZY3DCYB.css",
+          "size": 346182,
+          "sha256": "63cf357b1c8aabb460823bfad46e55434d7d800b633a78581d66de679f2d9e37"
+        },
+        {
+          "path": "Modal-W5YFTJD5.js",
+          "size": 4339,
+          "sha256": "714ffba7719f9209e4edb581dcfa7d7c04189f8057142393301f2c9fb5631c0d"
+        },
+        {
+          "path": "model-viewer-N7XBW3OH.js",
+          "size": 869051,
+          "sha256": "4bcc58b492a09c9899793af0f91e9f4f4a45259d6cf45f486a78db158a6b9f1e"
+        },
+        {
+          "path": "native-LZWPDLVJ.js",
+          "size": 401,
+          "sha256": "c01a9aa10f052401384175ab1339fdb4e9bd25445d2a3936fe28a051e7ea7f8b"
+        },
+        {
+          "path": "NetworkHealth-G5KNP753.css",
+          "size": 349949,
+          "sha256": "a3c27e29d79ff37db7fc6334613c894109ec5ef4bc4e4f4b8ae8eeb35fedcc40"
+        },
+        {
+          "path": "NetworkHealth-YNM7RR5I.js",
+          "size": 3867,
+          "sha256": "efff8e6a3531779dbabc7beafec5638ffe546ae70df9eedd82dc7776404b2580"
+        },
+        {
+          "path": "Notification.css",
+          "size": 351927,
+          "sha256": "53c6025c80ec0b403e48551dc6d1dc1da8dfe34f3a60fa781d6672779541c0d4"
+        },
+        {
+          "path": "notification.html",
+          "size": 777,
+          "sha256": "ae69f4b4d2397269334fc4f9835ecd27d46cd23265ae040fd615198586bb6a23"
+        },
+        {
+          "path": "Notification.js",
+          "size": 3150,
+          "sha256": "bacc0b583535675753f19c1e469bc4124405f2ef8d2bea376efb0739f95cb918"
+        },
+        {
+          "path": "Onboarding.css",
+          "size": 351362,
+          "sha256": "c0d07aeff75fb18358d12e311f48fa1939ea8269c6d8af9b9abe628afd8489d1"
+        },
+        {
+          "path": "onboarding.html",
+          "size": 538,
+          "sha256": "47b93f5f28bebe59e468bc8c2c9f5e3882676b1228280539a719fb41e26524af"
+        },
+        {
+          "path": "Onboarding.js",
+          "size": 173120,
+          "sha256": "b8dfe19d3abd76fa430359414b37e72547bd2b7a8598d09e75aaed808d5af311"
+        },
+        {
+          "path": "PendingTransactionDetail-ACZGAIA4.css",
+          "size": 349960,
+          "sha256": "d3ff7e25ab93576ae0b173a84370933d3beaeacea3c077b0067af04713214870"
+        },
+        {
+          "path": "PendingTransactionDetail-SFJBHTXG.js",
+          "size": 13813,
+          "sha256": "29778564896dd7db4f917e1778e2af02c8d6279d1cfc85c43703e7a9c184d2b1"
+        },
+        {
+          "path": "phantom.js",
+          "size": 1027677,
+          "sha256": "ef1993f54852dc9f3f6f9110f8dd6d79f370fa25d019b25e97d4bb17eea71a15"
+        },
+        {
+          "path": "Phishing.css",
+          "size": 346176,
+          "sha256": "f0c8ff0d86201728e25f136eb7ff2bfcbf0252f1d6711fbbca25312598ef1ed9"
+        },
+        {
+          "path": "phishing.html",
+          "size": 534,
+          "sha256": "dbd30cd2c9f200f90a45766ee42a53e7c5faae8bffd6ae97b6a02d506ae05c7b"
+        },
+        {
+          "path": "Phishing.js",
+          "size": 5870,
+          "sha256": "11d5a6a9ace88bcfa3dfcb352c4dc9d8012c70bc0e020d1501b3831f613a8870"
+        },
+        {
+          "path": "Popup.css",
+          "size": 352751,
+          "sha256": "b10cd43e5da8f3dee6edecbdebd41f6b54f94ce33757115b0a8971cf5722bc20"
+        },
+        {
+          "path": "Popup.entrypoint.css",
+          "size": 352762,
+          "sha256": "ef9039cba987ef12c87225e1c771b26ab1f3e18d5b34064d3c64a440df324851"
+        },
+        {
+          "path": "Popup.entrypoint.js",
+          "size": 117,
+          "sha256": "9a89cb2c282c47f129d2d8da518ab412160f1978a1f60e920d9d2c804e2145d3"
+        },
+        {
+          "path": "popup.html",
+          "size": 740,
+          "sha256": "6d5b3b3201fc09cdeb2ff7e8699756adb8add9d609c56de0676e923b9d2a3c41"
+        },
+        {
+          "path": "Popup.js",
+          "size": 40812,
+          "sha256": "817c1a43835c106e55bad6b72e10c21a6ec7f766e2a0cf2414e0044202a623b9"
+        },
+        {
+          "path": "PortfolioHomeTabPage-EYSBLEL6.js",
+          "size": 72531,
+          "sha256": "1bff60e5237ee549b79eeaefae4f2a2344f11808a49408c24ae855cfc57a9d7e"
+        },
+        {
+          "path": "PortfolioHomeTabPage-MSP42TNW.css",
+          "size": 349956,
+          "sha256": "67c3cf658232f7e2a07fa7a5d23b9886ea4a94bc609a1937a81039e742fbf700"
+        },
+        {
+          "path": "preview/index.html",
+          "size": 498,
+          "sha256": "e75dd16b3353b031893fa2e4f88e38f5b4a44747ed5c3d7882a40c163e55c3f4"
+        },
+        {
+          "path": "preview/onboarding.html",
+          "size": 516,
+          "sha256": "180ca88d94e36d3d477cce6da7f0e881df561604a07ff605c14899a1a49c3034"
+        },
+        {
+          "path": "preview/popup.html",
+          "size": 660,
+          "sha256": "79bb3dfb167fa29cb9abb2409210426196f7d97656fa72f567af87b8c631c093"
+        },
+        {
+          "path": "profiler-MI4NHHJJ.js",
+          "size": 5796,
+          "sha256": "f4bdc6e0ce4e240b651fe9ed4f107b606bff823f33c40c5b101386866b32d5c9"
+        },
+        {
+          "path": "PSOLMarketingPage-EORVN2RG.js",
+          "size": 4189,
+          "sha256": "75b0bc36b8f19f6d8071737c5f9453f1ddd465ae3f5f6c18070677a85555bc22"
+        },
+        {
+          "path": "PSOLMarketingPage-Z2WXCXSN.css",
+          "size": 349953,
+          "sha256": "7ec0420f279559bfbdc0d4596c8bca8ad5df4318516afde76924f65d1b3a89b8"
+        },
+        {
+          "path": "ReceivePage-OPDW435L.css",
+          "size": 346859,
+          "sha256": "c918026aa2d1ae5898a1dfeed94b36773c2bb1ba6d7f0088038d653db7991775"
+        },
+        {
+          "path": "ReceivePage-TVLMDMF5.js",
+          "size": 2590,
+          "sha256": "23c480d78ec6462c32d1b894b765ba65c36f5811516ede9b695bf6dfeca02e42"
+        },
+        {
+          "path": "RecentActivity-NEQ5S6QZ.js",
+          "size": 2227,
+          "sha256": "0ee42f899801f2b1a9e716736249d7ec87739c67b07ccaa5de54139dcdb0ad7e"
+        },
+        {
+          "path": "RecentActivity-PNKX4QJ7.css",
+          "size": 349950,
+          "sha256": "3ab939da93e6f80b98f3d532ad2cb6aa6def5d0337568b4caf0fca2f7f93dd44"
+        },
+        {
+          "path": "resetApp-QHBB3T53.js",
+          "size": 1177,
+          "sha256": "007c45e504129b88ebfbd4b9670d6d19c18f192042f2b166cd38efcd95943aac"
+        },
+        {
+          "path": "resetApp-YO4TKSHU.css",
+          "size": 346185,
+          "sha256": "212c3e404dbb1a1b774ac71af6b9d25cca00545ef861e5875a20f10f00758a13"
+        },
+        {
+          "path": "rive-AI73FSNU.wasm",
+          "size": 1396011,
+          "sha256": "d9044355a4687cab53ecd95bf7b06467d543e720a0de5a355843a064dd31c89d"
+        },
+        {
+          "path": "SearchPage-66EP6HAL.js",
+          "size": 7143,
+          "sha256": "7a41dc594c6608bb7d5b188c42602fd67106b3bcfd1d048a012716d6dbd30e26"
+        },
+        {
+          "path": "SearchPage-P7O7KAKT.css",
+          "size": 349946,
+          "sha256": "6982acbc291330e682a41e17180ebfd2396824710f8950a6566128f2329cd365"
+        },
+        {
+          "path": "secp256k1-OBP4QEK3.js",
+          "size": 269,
+          "sha256": "472a061e61f6a55de142fa384235623c4bdcd9439eaacb3c4547eebebc979c40"
+        },
+        {
+          "path": "SendCollectibleFormPage-BWJERU5G.css",
+          "size": 349959,
+          "sha256": "3c4523cca5c56d4290cc052e1ed8ec4a9341521f173f0a55ff1fad5ee0cd93ac"
+        },
+        {
+          "path": "SendCollectibleFormPage-WDEIOXTW.js",
+          "size": 27529,
+          "sha256": "9e53604f0135622115a61447f0f648d2679cbdd18f722120a9a3b36d3966d12c"
+        },
+        {
+          "path": "SendFungibleFormPage-2KZJD4XQ.js",
+          "size": 2047,
+          "sha256": "9239ca63d5bdaa47076f746636ffb96f7515617deeef5fb312c4ca972354b0ee"
+        },
+        {
+          "path": "SendFungibleFormPage-JSB6MH7T.css",
+          "size": 349956,
+          "sha256": "9c358c0eac046809d9b1794b17d9e1c6d023373853a364ade91896b2781c2d2b"
+        },
+        {
+          "path": "SendFungibleSelectPage-3GCRK4NG.js",
+          "size": 6812,
+          "sha256": "a76549c506858fb649743dd03c8d20be895539caee2fef3146120bbbb6295b9e"
+        },
+        {
+          "path": "SendFungibleSelectPage-4FEKWRA2.css",
+          "size": 349958,
+          "sha256": "8e8b10763bb5c469f0cddebbf59db88435ca5e8093f47e4b72ac4b23821d8f1f"
+        },
+        {
+          "path": "SettingsConnectHardware-JJBGCW6R.css",
+          "size": 350586,
+          "sha256": "9a28448f5a39a4f18ef8a99eada6776dd487faa4889058342dcfdf863054b96b"
+        },
+        {
+          "path": "SettingsConnectHardware-WGXCLY36.js",
+          "size": 5434,
+          "sha256": "1f7ba8de0f42fef5f4610a58ee3d6ef9a2b1ff8f705c001ff45e89663f25018e"
+        },
+        {
+          "path": "Sha256SeedCorruptionModal-CGQJLMLV.css",
+          "size": 346202,
+          "sha256": "3934b0ed3846b4a5e31c662083343eefcbcdcfd19d606429dea30cc43924f829"
+        },
+        {
+          "path": "Sha256SeedCorruptionModal-KL2ZLHN7.js",
+          "size": 2572,
+          "sha256": "80d584a09d368595d8fc5fab5807348abe81267d60a727e702f07fec8efefbaf"
+        },
+        {
+          "path": "ShortcutsModal-2SAZMVOU.css",
+          "size": 346191,
+          "sha256": "3d2f6716bde7441b2ce89bfaea682bf733ac28b2908d564ea08e4c285c174f25"
+        },
+        {
+          "path": "ShortcutsModal-B7U6LJO5.js",
+          "size": 3530,
+          "sha256": "80ffa6c28ad79af2118645f63fdb62cba3fe31e67fcc14dbb921fee2e5747f19"
+        },
+        {
+          "path": "social-wallet.html",
+          "size": 542,
+          "sha256": "8a3c224cba4fb86f2182f99dcc729bd4aa700b588a50f1d3dc91f94163f47e94"
+        },
+        {
+          "path": "solana.js",
+          "size": 1027702,
+          "sha256": "dc14871fa37027585833b2ee02076c26a64af2cf58b87bb06e73b95aba7cb506"
+        },
+        {
+          "path": "src-Q6ZGLQZZ.js",
+          "size": 2264,
+          "sha256": "8e529909321cc224f8172c82d933f2076f07a9f4720ed985f47fe74df7c13bf9"
+        },
+        {
+          "path": "StakeAccountCreateAndDelegateStatusPage-2GMB6XAT.css",
+          "size": 346887,
+          "sha256": "e45679f5f73c34a05eaed47e3dfd46d9e0c98bb6885e6292b085fba827dcae3f"
+        },
+        {
+          "path": "StakeAccountCreateAndDelegateStatusPage-KJCANTFQ.js",
+          "size": 6361,
+          "sha256": "57937f58219eb6b5d11fff3de8216531c22283c69ea817be4301f4de06987041"
+        },
+        {
+          "path": "StakeAccountDeactivateStakeStatusPage-2W33SSXH.css",
+          "size": 346885,
+          "sha256": "93134362f8d59576c0269e1c25cab14c49b81dc43b3ec3fa22553a3d8c18117d"
+        },
+        {
+          "path": "StakeAccountDeactivateStakeStatusPage-EQEPA3RD.js",
+          "size": 6349,
+          "sha256": "e99cb84da17819a8e90072f1b39894265781adc95019e72ac16af6c58d92a1be"
+        },
+        {
+          "path": "StakeAccountDelegateStakeStatusPage-ANMHI6T6.css",
+          "size": 346883,
+          "sha256": "bab159d7cbba41015524fed45ed40d147bdc96e409d376593e9e83c7629d85a3"
+        },
+        {
+          "path": "StakeAccountDelegateStakeStatusPage-RDDUWBHN.js",
+          "size": 6410,
+          "sha256": "e3a786396de4b89d17892ff758160078281ebc37a5257887bb829928681e8843"
+        },
+        {
+          "path": "StakeAccountDetailPage-SJZXZXN7.js",
+          "size": 16191,
+          "sha256": "1c1b4c7b288129beca17f797c0d4e6d5e9267f30dc22d3f14576674bc1f4c9c6"
+        },
+        {
+          "path": "StakeAccountDetailPage-TPGE4NQJ.css",
+          "size": 349958,
+          "sha256": "a3d2383013fc996db0cbffdc11f0991e742f545684a790b37f7a5af85c9159df"
+        },
+        {
+          "path": "StakeAccountWithdrawStakeStatusPage-JVSLWLRJ.css",
+          "size": 346883,
+          "sha256": "9be0dee6cfeea40d6042315aa58eb82c981e1197d13b701caae37782179914df"
+        },
+        {
+          "path": "StakeAccountWithdrawStakeStatusPage-TI4BF5G2.js",
+          "size": 6374,
+          "sha256": "030b2ec93a62d69388867a0bf2ebbe54eff7d8c2145e98514464ff57afc0f32a"
+        },
+        {
+          "path": "StakeAmountPage-OID7QDXB.js",
+          "size": 1057,
+          "sha256": "de629fea019469ff71cac3c49e7cba6ae3c28a0bb377d78c47222bf5e852f64c"
+        },
+        {
+          "path": "StakeAmountPage-XKLFJWDC.css",
+          "size": 346863,
+          "sha256": "c3435a175b8731b406d0431fa339531d231b7d70234845a8632b7afdeab33ca7"
+        },
+        {
+          "path": "StakingMethodSelectionPage-EYZIM3RV.css",
+          "size": 349962,
+          "sha256": "0a310ec3309b8802dc4bb8e04e757cba63d7064ea79eecd9d8cedf293ec80d91"
+        },
+        {
+          "path": "StakingMethodSelectionPage-V6M35QUO.js",
+          "size": 7159,
+          "sha256": "04c29a71c10eb98b54ddcad6f83669900ad7cc7d14c8f6edddc01c160de4fb25"
+        },
+        {
+          "path": "startRecording-ED3WQDYS.js",
+          "size": 23097,
+          "sha256": "484adb0b668e04e786daafcace22adb54d40cf2d7328dee9f7d5500635b01042"
+        },
+        {
+          "path": "sui.js",
+          "size": 1027702,
+          "sha256": "7c3656e85c871f045eb71b67343717438834c619cbd0bdacebcfd39dcaf137d6"
+        },
+        {
+          "path": "SwapConfirmationPage-567GQGYA.js",
+          "size": 6073,
+          "sha256": "d0a08bfe35a07cf78ac85f33fff7f480500e15f9d6fee938c9f4b2c973ad35b5"
+        },
+        {
+          "path": "SwapConfirmationPage-DIV3QFPA.css",
+          "size": 349956,
+          "sha256": "0b171569819cb7c59d8c92b4e9677d0bb8f7e8bd0904067ad469b86b97904382"
+        },
+        {
+          "path": "SwapLedgerSigningStatus-5SJKJNVL.js",
+          "size": 3700,
+          "sha256": "2a443884e5d4b9b81313be6a929e7856a9908371b5e2ecff217990cd5c69efca"
+        },
+        {
+          "path": "SwapLedgerSigningStatus-AJQXGEVA.css",
+          "size": 349959,
+          "sha256": "917f91dd94e9ee22d3dff0cd6d9ed1de06d586ed050dd84c55c875646352eece"
+        },
+        {
+          "path": "SwapperSDKSwapConfirmationPage-MBDVWCXY.css",
+          "size": 349966,
+          "sha256": "f6101c4bb2b79570267b287e949d231581ad2c486b1fd31825e33c95accdf8a9"
+        },
+        {
+          "path": "SwapperSDKSwapConfirmationPage-TTXWF52W.js",
+          "size": 5253,
+          "sha256": "5faea62e8c34982ac3dcaeff213eb21b7c6a94a8e534b41d811146767286a879"
+        },
+        {
+          "path": "SwapPricing-MNOJHAG7.css",
+          "size": 349947,
+          "sha256": "5bd6dfcd6c36a28787f26bcc80498f68ef1b2811b54e85436ff28ba989532097"
+        },
+        {
+          "path": "SwapPricing-NMLXLHBG.js",
+          "size": 7339,
+          "sha256": "115dac7837d0b8a1986d38bf735e78b77d735e4e7f5cbcc0787c8d594a817d81"
+        },
+        {
+          "path": "SwapPricing-Z4WQ66LW.js",
+          "size": 7147,
+          "sha256": "489fc856724d526e8941896c450714edb98909c2e0ba8cc1a6222f8178ab7d38"
+        },
+        {
+          "path": "SwapProvidersPage-LWENWNYY.js",
+          "size": 8555,
+          "sha256": "725530c805bc391e4f9170c2795a373fd1c95ae190e01a62342f64ff540e7a4c"
+        },
+        {
+          "path": "SwapProvidersPage-ZMBNVFUS.css",
+          "size": 349953,
+          "sha256": "ec4d5787d76a53651001301508f978ad488cdda542c54db14724c4b145c2e39d"
+        },
+        {
+          "path": "SwapQuoteWarning-4U7RSBSA.js",
+          "size": 4244,
+          "sha256": "2b344c734184d9b24294a615cc1dae81e6b5a8b2dbc177d879ce0da41d7adb71"
+        },
+        {
+          "path": "SwapQuoteWarning-ARWYM4PT.css",
+          "size": 349952,
+          "sha256": "a3411df6c0f8b8b2f30813a487ebff9fe2ea532142a8531a2ca329ad195e49d3"
+        },
+        {
+          "path": "SwapSettings-6KUET6RH.js",
+          "size": 29531,
+          "sha256": "e8ffefa3ecd54df6bb70a33691bb953f91bf9914c013324febfdf3e851cf4792"
+        },
+        {
+          "path": "SwapSettings-XCJ6GBIF.css",
+          "size": 349948,
+          "sha256": "897b458207cb8ed98d3d655f64b6e51d3ee5d0a322d6a24a157f4f259759fee2"
+        },
+        {
+          "path": "SwapSettingsButton-DZAHQWUH.js",
+          "size": 3257,
+          "sha256": "5223bdc2d8a7e27a44293b08cf6066a43e5d0624ae75267c2d6cbcded45257f0"
+        },
+        {
+          "path": "SwapSettingsButton-P4L6DBDO.css",
+          "size": 349954,
+          "sha256": "33f472d28e732e148126b29540f23afda0b9a057cff13e48848a0e8825553fff"
+        },
+        {
+          "path": "SwapTabPage-FWR34OEB.css",
+          "size": 350573,
+          "sha256": "1b44049421a3bdf13aa8b86e41c20754e9687a086dd1ddd0e7debe2d5e0a0861"
+        },
+        {
+          "path": "SwapTabPage-MDTTXZBX.js",
+          "size": 53765,
+          "sha256": "b9c878f16ec90bb73c790d7774295c424bc47504be69f5264b67e511973234a2"
+        },
+        {
+          "path": "SwapTermsOfServicePage-3FN62HOW.css",
+          "size": 349958,
+          "sha256": "1efe7f695fc844ff8fcf105de8443d6b5e56df948e61af501f1c600ad8e46757"
+        },
+        {
+          "path": "SwapTermsOfServicePage-M6NIRTRL.js",
+          "size": 6035,
+          "sha256": "61583f8bd4d10c8ed3b56a89d48fd2311111a3f6ff158e2076d6e6d8e2a88b65"
+        },
+        {
+          "path": "TradeButton-IHT4CIIZ.js",
+          "size": 1509,
+          "sha256": "1c3c8f211254a3fabc45729a7d21e0d9e0c50b5827f036a37d435b5b490a1e5b"
+        },
+        {
+          "path": "TradeButton-UFGMGLKR.css",
+          "size": 346188,
+          "sha256": "86fddbca2e08525b0e2e985a075bc666d80d29c87636a57db8a97b01c305736c"
+        },
+        {
+          "path": "UGCTradeWarning-MITTYJQQ.css",
+          "size": 349951,
+          "sha256": "1f9973e221602d8fdf3c1aeee1b5a78bc085b647779cf34eeecded0fbf59ec9a"
+        },
+        {
+          "path": "UGCTradeWarning-OU3WEH7J.js",
+          "size": 4739,
+          "sha256": "43d8c3fcd61f6d7d5899904394417c32b5f2a304b53acdf692e2fb715767a997"
+        },
+        {
+          "path": "ValidatorListPage-IG56Z2UB.js",
+          "size": 7902,
+          "sha256": "5cbd83fb9bf2f48dd03b2f18c15e2f3f5760aa47becfd939a5a3a37937cedd78"
+        },
+        {
+          "path": "ValidatorListPage-YBR23PTS.css",
+          "size": 347097,
+          "sha256": "ffa6c742534a65cf44b46f61cfa0f175977bdef27f9351ba81df1bb4f2e42985"
+        },
+        {
+          "path": "WarningInfoModal-5ENSETHE.css",
+          "size": 346193,
+          "sha256": "4a4a1a25228bfb18161437904b750df98eab6863319812e886527ebf580dd87c"
+        },
+        {
+          "path": "WarningInfoModal-OY3ZFS2A.js",
+          "size": 2017,
+          "sha256": "6076f1282612772ddb9cbf6a6c0b9d2f8d8a4709e94f90fff561b092d5977393"
+        }
+      ],
+      "manifest": "{\n\"update_url\": \"https://clients2.google.com/service/update2/crx\",\n\n  \"manifest_version\": 3,\n  \"name\": \"Phantom\",\n  \"description\": \"A crypto wallet reimagined for DeFi & NFTs\",\n  \"action\": {\n    \"default_popup\": \"popup.html\",\n    \"default_title\": \"Phantom\"\n  },\n  \"icons\": {\n    \"16\": \"icon16.png\",\n    \"48\": \"icon48.png\",\n    \"128\": \"icon128.png\",\n    \"512\": \"icon512.png\"\n  },\n  \"content_scripts\": [\n    {\n      \"matches\": [\n        \"file://*/*\",\n        \"http://*/*\",\n        \"https://*/*\"\n      ],\n      \"js\": [\n        \"solana.js\",\n        \"phantom.js\"\n      ],\n      \"run_at\": \"document_start\",\n      \"all_frames\": true,\n      \"world\": \"MAIN\"\n    },\n    {\n      \"matches\": [\n        \"file://*/*\",\n        \"http://*/*\",\n        \"https://*/*\"\n      ],\n      \"js\": [\n        \"contentScript.js\"\n      ],\n      \"run_at\": \"document_start\",\n      \"all_frames\": true,\n      \"world\": \"ISOLATED\"\n    }\n  ],\n  \"web_accessible_resources\": [\n    {\n      \"matches\": [\n        \"<all_urls>\"\n      ],\n      \"resources\": [\n        \"solana.js\",\n        \"evmAsk.js\",\n        \"evmPhantom.js\",\n        \"evmMetamask.js\",\n        \"sui.js\",\n        \"phantom.js\"\n      ],\n      \"use_dynamic_url\": false\n    }\n  ],\n  \"content_security_policy\": {\n    \"extension_pages\": \"script-src 'self' 'wasm-unsafe-eval'; script-src-elem http://127.0.0.1:53099 'self' 'wasm-unsafe-eval'; object-src 'none'; worker-src 'self'\"\n  },\n  \"permissions\": [\n    \"activeTab\",\n    \"alarms\",\n    \"identity\",\n    \"storage\",\n    \"scripting\",\n    \"tabs\",\n    \"unlimitedStorage\",\n    \"webRequest\",\n    \"sidePanel\"\n  ],\n  \"host_permissions\": [\n    \"http://*/*\",\n    \"https://*/*\"\n  ],\n  \"background\": {\n    \"service_worker\": \"background/serviceWorker.js\",\n    \"type\": \"module\"\n  },\n  \"commands\": {\n    \"_execute_action\": {\n      \"suggested_key\": {\n        \"windows\": \"Alt+Shift+P\",\n        \"mac\": \"Alt+Shift+P\",\n        \"chromeos\": \"Alt+Shift+P\",\n        \"linux\": \"Alt+Shift+P\"\n      }\n    }\n  },\n  \"side_panel\": {\n    \"default_path\": \"popup.html?sidePanel=1\"\n  },\n  \"version\": \"26.49.0\",\n  \"key\": \"MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAjcmb0xbGzvg9N2018hVht6y7J6bJjiYtYuw2Mtxrr2vcKXKImxmrryTY9ksBV/00PdqWCHr0DOF6H9gofmTCyOIFGJ37+XejfmWjbkB6qWJHCH1zxiKGCG7TAoGN/Ony4jgsseIZlOmLDOR1+iiNz8dqdth7twRZ4dp+HqjG7e6M7Nj0tRnUscYSdxJCa0pz8V9F442QbzEh/41O3zAo/gP0dqVk3LYqX7xalXPNsTUm9MG1wZcL1jQHi96Oc5nUPQY32gAMDv+CrBr5ylAsDB36cgQSEKdQzFXgVRDq0DJ+Z93CAQ4tHcWNm8jd2YQtp0KuNmwgUec0cAM0UATW6QIDAQAB\"\n}",
+      "review": null,
+      "addresses": [],
+      "coverage": {
+        "scripts": 238,
+        "parsed": 238,
+        "textOnly": [],
+        "addressLists": [
+          "chunk-I6E2OFIR.js",
+          "chunk-YQFH53IQ.js"
+        ],
+        "skipped": [],
+        "libraryDataFrom": "2026-12-22"
+      }
+    }
+  ]
+}

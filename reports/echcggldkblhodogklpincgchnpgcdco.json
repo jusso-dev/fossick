@@ -1,0 +1,1199 @@
+{
+  "$schema": "https://fossick.middler.io/schema/results-1.json",
+  "schema": "fossick.results/1",
+  "tool": "Fossick 0.2.0",
+  "exported": "2026-12-23T04:22:52.396Z",
+  "count": 1,
+  "results": [
+    {
+      "schema": "fossick.report/1",
+      "tool": "Fossick 0.2.0",
+      "analysedAt": "2026-12-23T04:22:51.974Z",
+      "identity": {
+        "id": "echcggldkblhodogklpincgchnpgcdco",
+        "name": "Microsoft Purview Extension",
+        "version": "3.0.2604.200",
+        "description": "Protect your organization against sensitive data leaks.",
+        "author": "",
+        "homepage": null,
+        "manifestVersion": 3,
+        "browser": "chromium",
+        "icon": "data:image/png;base64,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"
+      },
+      "level": "very high",
+      "access": {
+        "score": 75,
+        "level": "very high",
+        "raw": 139,
+        "parts": [
+          {
+            "category": "sites",
+            "severity": "critical",
+            "points": 45,
+            "share": 24
+          },
+          {
+            "category": "permissions",
+            "severity": "high",
+            "points": 44,
+            "share": 24
+          },
+          {
+            "category": "combinations",
+            "severity": "high",
+            "points": 40,
+            "share": 22
+          },
+          {
+            "category": "content-scripts",
+            "severity": "medium",
+            "points": 8,
+            "share": 4
+          },
+          {
+            "category": "surface",
+            "severity": "low",
+            "points": 2,
+            "share": 1
+          }
+        ]
+      },
+      "code": {
+        "score": 26,
+        "level": "moderate",
+        "raw": 30,
+        "parts": [
+          {
+            "category": "libraries",
+            "severity": "high",
+            "points": 20,
+            "share": 17
+          },
+          {
+            "category": "behaviour",
+            "severity": "medium",
+            "points": 10,
+            "share": 9
+          }
+        ]
+      },
+      "decision": null,
+      "signature": {
+        "status": "store",
+        "signedBy": "Chrome Web Store",
+        "summary": "Signatures verified. Published through Chrome Web Store and unchanged since."
+      },
+      "source": {
+        "name": "echcggldkblhodogklpincgchnpgcdco.crx",
+        "kind": "crx",
+        "size": 290910,
+        "sha256": "0cfa45670ad4151afcb6e378d1b9b731162a35964186efe5720487054872e7e8"
+      },
+      "listing": {
+        "store": "chrome",
+        "url": "https://chromewebstore.google.com/detail/echcggldkblhodogklpincgchnpgcdco",
+        "name": "Microsoft Purview Extension",
+        "publisher": null,
+        "users": "12,000,000",
+        "rating": "1.6",
+        "updated": null
+      },
+      "capabilities": [
+        "Read and change the pages you visit, on every site",
+        "Exchange messages with a program installed on the computer, outside the browser sandbox",
+        "Start, watch and change downloads",
+        "See the address and title of every open tab",
+        "Watch network requests for the sites it can reach"
+      ],
+      "findings": [
+        {
+          "id": "sites-all",
+          "axis": "access",
+          "category": "sites",
+          "severity": "critical",
+          "points": 45,
+          "title": "Can reach every site you visit",
+          "detail": "This is standing access. The extension can read and change pages, and send requests with your sign-in cookies, on any matching site without asking again. A hijacked update would inherit it.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 36,
+              "column": 6,
+              "offset": 958,
+              "length": 10,
+              "excerpt": "\"<all_urls>\""
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:nativeMessaging",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "high",
+          "points": 20,
+          "title": "Can exchange messages with a program installed on the computer",
+          "detail": "Exchange messages with a program installed on the computer, outside the browser sandbox.",
+          "api": "nativeMessaging",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 29,
+              "column": 5,
+              "offset": 837,
+              "length": 17,
+              "excerpt": "\"nativeMessaging\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "combo-webrequest",
+          "axis": "access",
+          "category": "combinations",
+          "severity": "high",
+          "points": 20,
+          "title": "Can watch web traffic on every site",
+          "detail": "webRequest plus every site exposes the addresses, headers and submitted form data of nearly all browsing.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 33,
+              "column": 5,
+              "offset": 908,
+              "length": 12,
+              "excerpt": "\"webRequest\""
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "combo-native",
+          "axis": "access",
+          "category": "combinations",
+          "severity": "high",
+          "points": 20,
+          "title": "Links web pages to a program on the computer",
+          "detail": "Reaching every site and a local program gives web content a path out of the browser sandbox. Review the native program as well.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 29,
+              "column": 5,
+              "offset": 837,
+              "length": 17,
+              "excerpt": "\"nativeMessaging\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "library:DOMPurify@3.3.1",
+          "axis": "code",
+          "category": "libraries",
+          "severity": "high",
+          "points": 20,
+          "title": "DOMPurify 3.3.1 has 23 known vulnerabilities",
+          "detail": "DOMPurify IN_PLACE: hook that removes a parent or sibling leaves the detached subtree's event handlers armed (incomplete fix for GHSA-p98j-92pf-mc4p). Whether it can be exploited here depends on how the library is used.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "oss/dompurify/dist/purify.min.js",
+              "line": null,
+              "column": null,
+              "offset": null,
+              "length": null,
+              "excerpt": "Found by file content"
+            }
+          ],
+          "links": [
+            "https://github.com/cure53/DOMPurify/security/advisories/GHSA-mrv2-3pqr-j5jr",
+            "https://github.com/cure53/DOMPurify/pull/1672",
+            "https://github.com/cure53/DOMPurify/commit/a77a3e78b59f72fa4d1c83f22e121ad9cc7d3575",
+            "https://github.com/cure53/DOMPurify/security/advisories/GHSA-hrxw-jjj6-2g2j",
+            "https://github.com/cure53/DOMPurify/pull/1744"
+          ]
+        },
+        {
+          "id": "permission:downloads",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can start, watch and change downloads",
+          "detail": "Start, watch and change downloads.",
+          "api": "downloads",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 31,
+              "column": 5,
+              "offset": 874,
+              "length": 11,
+              "excerpt": "\"downloads\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:tabs",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can see the address and title of every open tab",
+          "detail": "See the address and title of every open tab.",
+          "api": "tabs",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 30,
+              "column": 5,
+              "offset": 861,
+              "length": 6,
+              "excerpt": "\"tabs\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:webRequest",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can watch network requests",
+          "detail": "Watch network requests for the sites it can reach.",
+          "api": "webRequest",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 33,
+              "column": 5,
+              "offset": 908,
+              "length": 12,
+              "excerpt": "\"webRequest\""
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "content-all",
+          "axis": "access",
+          "category": "content-scripts",
+          "severity": "medium",
+          "points": 8,
+          "title": "Runs its own code on every page",
+          "detail": "Content scripts load automatically on each matching page and can read what is shown and typed there.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 38,
+              "column": 3,
+              "offset": 979,
+              "length": 17,
+              "excerpt": "\"content_scripts\": ["
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "native-message",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "medium",
+          "points": 8,
+          "title": "Talks to a program on the computer",
+          "detail": "Find out which program this is and review it as well. Fossick can only see the extension's side.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "services/NativeMessagingHost.js",
+              "line": 1,
+              "column": 2867,
+              "offset": 2866,
+              "length": 43,
+              "excerpt": "…to Native Messaging host ==\"),this.port=chrome.runtime.connectNative(this.hostname),this.port.onMessage.addListener(this.onNativeMessageCallback),this.port.onDisconnect.addListener…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "exposed-files",
+          "axis": "access",
+          "category": "surface",
+          "severity": "low",
+          "points": 2,
+          "title": "Any website can load some of its files",
+          "detail": "Pages can open pages/redirectionLandingPage.html. That reveals the extension is installed, and framing an exposed page can trick users into clicking in it.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 53,
+              "column": 3,
+              "offset": 1254,
+              "length": 26,
+              "excerpt": "\"web_accessible_resources\": ["
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "html-sink",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Writes HTML built at run time",
+          "detail": "If page or server content reaches innerHTML unfiltered, it can lead to script injection. Common in ordinary code, so treat this as a pointer for manual review.",
+          "api": null,
+          "attack": null,
+          "count": 2,
+          "evidence": [
+            {
+              "path": "js/redirectionLandingPage.js",
+              "line": 1,
+              "column": 271,
+              "offset": 270,
+              "length": 13,
+              "excerpt": "…L.toString(),r=DOMPurify.sanitize(e(o));i.innerHTML=r}},e=function(n){return n.replace(/__MSG_(\\w+)__/g,function(n,e){return e?chrome.i18n.getMessage(e):\"\"})};"
+            },
+            {
+              "path": "oss/dompurify/dist/purify.min.js",
+              "line": 2,
+              "column": 16064,
+              "offset": 16251,
+              "length": 35,
+              "excerpt": "….createDocument(rt,\"template\",null);try{t.documentElement.innerHTML=it?ce:o}catch(e){}}const i=t.body||t.documentElement;return e&&n&&i.insertBefore(r.createTextNode(n),i.childNode…"
+            }
+          ],
+          "links": []
+        }
+      ],
+      "permissions": [
+        {
+          "name": "nativeMessaging",
+          "severity": "high",
+          "summary": "Exchange messages with a program installed on the computer, outside the browser sandbox.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "downloads",
+          "severity": "medium",
+          "summary": "Start, watch and change downloads.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "tabs",
+          "severity": "medium",
+          "summary": "See the address and title of every open tab.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        },
+        {
+          "name": "webRequest",
+          "severity": "medium",
+          "summary": "Watch network requests for the sites it can reach.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "storage",
+          "severity": "info",
+          "summary": "Save its own settings.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        }
+      ],
+      "hosts": [
+        {
+          "pattern": "<all_urls>",
+          "scope": "all",
+          "host": "every site",
+          "sensitive": null,
+          "from": "host permission"
+        },
+        {
+          "pattern": "http://*/*",
+          "scope": "all",
+          "host": "every site",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "https://*/*",
+          "scope": "all",
+          "host": "every site",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "*://*/",
+          "scope": "all",
+          "host": "every site",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "<all_urls>",
+          "scope": "all",
+          "host": "every site",
+          "sensitive": null,
+          "from": "content script"
+        }
+      ],
+      "contentScripts": [
+        {
+          "matches": [
+            "http://*/*",
+            "https://*/*",
+            "*://*/",
+            "<all_urls>"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "contentscript.js"
+          ],
+          "css": [],
+          "runAt": "document_idle",
+          "allFrames": true,
+          "world": "ISOLATED",
+          "scope": "all"
+        }
+      ],
+      "csp": [
+        {
+          "scope": "extension pages",
+          "declared": false,
+          "raw": "script-src 'self'; object-src 'self'",
+          "directives": [
+            {
+              "name": "script-src",
+              "values": [
+                "'self'"
+              ]
+            },
+            {
+              "name": "object-src",
+              "values": [
+                "'self'"
+              ]
+            }
+          ]
+        }
+      ],
+      "endpoints": [
+        {
+          "host": "www.w3.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "http://www.w3.org/1998/Math/MathML",
+            "http://www.w3.org/2000/svg",
+            "http://www.w3.org/1999/xhtml"
+          ],
+          "files": [
+            "oss/dompurify/dist/purify.min.js"
+          ]
+        }
+      ],
+      "libraries": [
+        {
+          "name": "DOMPurify",
+          "version": "3.3.1",
+          "path": "oss/dompurify/dist/purify.min.js",
+          "detectedBy": "file content",
+          "vulnerabilities": [
+            {
+              "severity": "high",
+              "summary": "DOMPurify IN_PLACE: hook that removes a parent or sibling leaves the detached subtree's event handlers armed (incomplete fix for GHSA-p98j-92pf-mc4p)",
+              "ids": [
+                "CVE-2026-116803",
+                "GHSA-mrv2-3pqr-j5jr"
+              ],
+              "links": [
+                "https://github.com/cure53/DOMPurify/security/advisories/GHSA-mrv2-3pqr-j5jr",
+                "https://github.com/cure53/DOMPurify/pull/1672",
+                "https://github.com/cure53/DOMPurify/commit/a77a3e78b59f72fa4d1c83f22e121ad9cc7d3575"
+              ],
+              "below": "3.4.17"
+            },
+            {
+              "severity": "high",
+              "summary": "DOMPurify SAFE_FOR_TEMPLATES bypass: nested <form> makes a template expression reassemble when sanitized output is reparsed",
+              "ids": [
+                "CVE-2026-144292",
+                "GHSA-hrxw-jjj6-2g2j"
+              ],
+              "links": [
+                "https://github.com/cure53/DOMPurify/security/advisories/GHSA-hrxw-jjj6-2g2j",
+                "https://github.com/cure53/DOMPurify/pull/1744",
+                "https://github.com/cure53/DOMPurify/commit/d05b24333a25f6f2e949493749523563f15230e2"
+              ],
+              "below": "3.5.0"
+            },
+            {
+              "severity": "medium",
+              "summary": "When USE_PROFILES is enabled, DOMPurify rebuilds ALLOWED_ATTR as a plain array whose properties are looked up by name, making it susceptible to prototype pollution. If Array.prototype has been polluted with an event handler attribute name (e.g. onclick), DOMPurify will allow that event handler to survive sanitization, resulting in DOM-based XSS.",
+              "ids": [
+                "CVE-2026-65913",
+                "GHSA-cj63-jhhr-wcxv"
+              ],
+              "links": [
+                "https://github.com/cure53/DOMPurify/security/advisories/GHSA-cj63-jhhr-wcxv",
+                "https://github.com/cure53/DOMPurify/releases/tag/3.3.2"
+              ],
+              "below": "3.3.2"
+            },
+            {
+              "severity": "medium",
+              "summary": "DOMPurify's ADD_ATTR predicate function mechanism (via EXTRA_ELEMENT_HANDLING.attributeCheck) short-circuits URI validation when the predicate returns true. This allows unsafe protocols such as javascript: to survive sanitization in href and similar attributes, enabling DOM-based XSS when such links are activated.",
+              "ids": [
+                "CVE-2026-65912",
+                "GHSA-cjmm-f4jc-qw8r"
+              ],
+              "links": [
+                "https://github.com/cure53/DOMPurify/security/advisories/GHSA-cjmm-f4jc-qw8r",
+                "https://github.com/cure53/DOMPurify/releases/tag/3.3.2"
+              ],
+              "below": "3.3.2"
+            },
+            {
+              "severity": "medium",
+              "summary": "DOMPurify is vulnerable to mutation-XSS (mXSS) when sanitized HTML is embedded into special raw-text wrapper elements such as xmp, script, iframe, noembed, noframes, or noscript before being assigned via innerHTML. Attacker-controlled sequences like </xmp> inside attribute values close the raw-text context during the second parse, causing the sanitized output to mutate into executable markup.",
+              "ids": [
+                "CVE-2026-65914",
+                "GHSA-h8r8-wccr-v5f2"
+              ],
+              "links": [
+                "https://github.com/cure53/DOMPurify/security/advisories/GHSA-h8r8-wccr-v5f2",
+                "https://github.com/cure53/DOMPurify/releases/tag/3.3.2"
+              ],
+              "below": "3.3.2"
+            },
+            {
+              "severity": "medium",
+              "summary": "DOMPurify 3.1.3-3.3.1 and 2.5.3-2.5.8 contain a cross-site scripting vulnerability allowing bypass of attribute sanitization via five missing rawtext elements in the SAFE_FOR_XML regex.",
+              "ids": [
+                "CVE-2026-0540",
+                "GHSA-v2wj-7wpq-c8vv"
+              ],
+              "links": [
+                "https://github.com/cure53/DOMPurify/commit/fca0a938b4261ddc9c0293a289935a9029c049f5",
+                "https://www.vulncheck.com/advisories/dompurify-xss-via-missing-rawtext-elements-in-safe-for-xml",
+                "https://www.vulncheck.com/advisories/dompurify-xss-via-missing-rawtext-elements-in-safeforxml"
+              ],
+              "below": "3.3.2"
+            },
+            {
+              "severity": "medium",
+              "summary": "DOMPurify has a logic inconsistency where FORBID_TAGS is not checked when a function-based ADD_TAGS (tagCheck) returns true. Due to short-circuit evaluation, the FORBID_TAGS check is never evaluated, allowing explicitly forbidden elements to pass through sanitization when EXTRA_ELEMENT_HANDLING.tagCheck is configured.",
+              "ids": [
+                "CVE-2026-65903",
+                "GHSA-39q2-94rc-95cp"
+              ],
+              "links": [
+                "https://github.com/cure53/DOMPurify/security/advisories/GHSA-39q2-94rc-95cp"
+              ],
+              "below": "3.4.0"
+            },
+            {
+              "severity": "medium",
+              "summary": "DOMPurify has an asymmetric security inconsistency where FORBID_TAGS does not win over a function-based ADD_TAGS predicate, while FORBID_ATTR correctly wins over ADD_ATTR. When ADD_TAGS is provided as a function that returns true, explicitly forbidden tags such as iframe and form pass through sanitization with their attributes intact.",
+              "ids": [
+                "CVE-2026-41240",
+                "GHSA-h7mw-gpvr-xq4m"
+              ],
+              "links": [
+                "https://github.com/cure53/DOMPurify/security/advisories/GHSA-h7mw-gpvr-xq4m",
+                "https://github.com/cure53/DOMPurify/releases/tag/3.4.0"
+              ],
+              "below": "3.4.0"
+            },
+            {
+              "severity": "medium",
+              "summary": "DOMPurify's SAFE_FOR_TEMPLATES feature fails to strip Mustache/template expressions when RETURN_DOM or RETURN_DOM_FRAGMENT is used. The final string-scrubbing pass that removes expressions like {{...}} is skipped in DOM-return mode, and split text nodes (e.g. from removed intermediate tags) can rejoin to form a complete expression that template-evaluating frameworks like Vue 2 will execute.",
+              "ids": [
+                "CVE-2026-41239",
+                "GHSA-crv5-9vww-q3g8"
+              ],
+              "links": [
+                "https://github.com/cure53/DOMPurify/security/advisories/GHSA-crv5-9vww-q3g8",
+                "https://github.com/cure53/DOMPurify/releases/tag/3.4.0"
+              ],
+              "below": "3.4.0"
+            },
+            {
+              "severity": "medium",
+              "summary": "DOMPurify versions 3.0.1 through 3.3.3 are vulnerable to an XSS bypass via prototype pollution. When no CUSTOM_ELEMENT_HANDLING is specified, the fallback plain object inherits from Object.prototype; if an attacker has polluted Object.prototype.tagNameCheck and Object.prototype.attributeNameCheck with permissive regexes, DOMPurify allows arbitrary custom elements with event handler attributes through sanitization.",
+              "ids": [
+                "CVE-2026-41238",
+                "GHSA-v9jr-rg53-9pgp"
+              ],
+              "links": [
+                "https://github.com/cure53/DOMPurify/security/advisories/GHSA-v9jr-rg53-9pgp",
+                "https://github.com/cure53/DOMPurify/releases/tag/3.4.0"
+              ],
+              "below": "3.4.0"
+            },
+            {
+              "severity": "medium",
+              "summary": "DOMPurify: Cross-realm IN_PLACE sanitization leaves executable markup intact via realm-bound `instanceof` checks",
+              "ids": [
+                "CVE-2026-49458",
+                "GHSA-hpcv-96wg-7vj8"
+              ],
+              "links": [
+                "https://github.com/cure53/DOMPurify/security/advisories/GHSA-hpcv-96wg-7vj8"
+              ],
+              "below": "3.4.6"
+            },
+            {
+              "severity": "medium",
+              "summary": "DOMPurify: IN_PLACE mode preserves attributes of a clobbered root element, allowing XSS via attacker-controlled root DOM",
+              "ids": [
+                "CVE-2026-49459",
+                "GHSA-r47g-fvhr-h676"
+              ],
+              "links": [
+                "https://github.com/cure53/DOMPurify/security/advisories/GHSA-r47g-fvhr-h676"
+              ],
+              "below": "3.4.6"
+            },
+            {
+              "severity": "medium",
+              "summary": "DOMPurify: Hook mutation of `data.allowedTags` / `data.allowedAttributes` permanently pollutes `DEFAULT_ALLOWED_TAGS` / `DEFAULT_ALLOWED_ATTR`",
+              "ids": [
+                "CVE-2026-65902",
+                "GHSA-76mc-f452-cxcm"
+              ],
+              "links": [
+                "https://github.com/cure53/DOMPurify/security/advisories/GHSA-76mc-f452-cxcm"
+              ],
+              "below": "3.4.7"
+            },
+            {
+              "severity": "medium",
+              "summary": "DOMPurify IN_PLACE Sanitization Bypass via Attached Shadow Root Inside <template>.content",
+              "ids": [
+                "CVE-2026-49978",
+                "GHSA-rp9w-3fw7-7cwq"
+              ],
+              "links": [
+                "https://github.com/cure53/DOMPurify/security/advisories/GHSA-rp9w-3fw7-7cwq"
+              ],
+              "below": "3.4.7"
+            },
+            {
+              "severity": "medium",
+              "summary": "DOMPurify: Permanent `ALLOWED_ATTR` pollution via `setConfig()` bypassing the hook clone-guard (incomplete fix of the 3.4.7 hook-pollution patch)",
+              "ids": [
+                "CVE-2026-65898",
+                "GHSA-cmwh-pvxp-8882"
+              ],
+              "links": [
+                "https://github.com/cure53/DOMPurify/security/advisories/GHSA-cmwh-pvxp-8882"
+              ],
+              "below": "3.4.11"
+            },
+            {
+              "severity": "medium",
+              "summary": "DOMPurify: IN_PLACE hook removal leaves a detached subtree executable, causing XSS",
+              "ids": [
+                "CVE-2026-75838",
+                "GHSA-55q2-fjhq-7xh7"
+              ],
+              "links": [
+                "https://github.com/cure53/DOMPurify/security/advisories/GHSA-55q2-fjhq-7xh7",
+                "https://github.com/cure53/DOMPurify/pull/1557",
+                "https://github.com/cure53/DOMPurify/commit/3067f7746769"
+              ],
+              "below": "3.4.13"
+            },
+            {
+              "severity": "medium",
+              "summary": "DOMPurify: SAFE_FOR_TEMPLATES bypass: template expressions reassemble when sanitized output is reparsed (nested <form> and orphaned end tags)",
+              "ids": [
+                "CVE-2026-140391",
+                "GHSA-qm7q-q8h9-jg8q"
+              ],
+              "links": [
+                "https://github.com/cure53/DOMPurify/security/advisories/GHSA-qm7q-q8h9-jg8q",
+                "https://www.vulncheck.com/advisories/dompurify-before-3.4.18-safe-for-templates-bypass-leading-to-xss"
+              ],
+              "below": "3.4.18"
+            },
+            {
+              "severity": "low",
+              "summary": "DOMPurify: `IN_PLACE` mode trusts attacker-controlled `nodeName` on live non-form nodes, allowing script retention and XSS via attacker-supplied DOM objects",
+              "ids": [
+                "CVE-2026-65901",
+                "GHSA-x4vx-rjvf-j5p4"
+              ],
+              "links": [
+                "https://github.com/cure53/DOMPurify/security/advisories/GHSA-x4vx-rjvf-j5p4"
+              ],
+              "below": "3.4.7"
+            },
+            {
+              "severity": "low",
+              "summary": "DOMPurify: SAFE_FOR_TEMPLATES bypass - template expressions survive sanitization inside <template> content when using DOM output modes",
+              "ids": [
+                "CVE-2026-65900",
+                "GHSA-gvmj-g25r-r7wr"
+              ],
+              "links": [
+                "https://github.com/cure53/DOMPurify/security/advisories/GHSA-gvmj-g25r-r7wr"
+              ],
+              "below": "3.4.8"
+            },
+            {
+              "severity": "low",
+              "summary": "DOMPurify: Trusted Types policy survives `clearConfig()` and can poison later `RETURN_TRUSTED_TYPE` output",
+              "ids": [
+                "CVE-2026-65899",
+                "GHSA-vxr8-fq34-vvx9"
+              ],
+              "links": [
+                "https://github.com/cure53/DOMPurify/security/advisories/GHSA-vxr8-fq34-vvx9"
+              ],
+              "below": "3.4.9"
+            },
+            {
+              "severity": "low",
+              "summary": "DOMPurify: `CUSTOM_ELEMENT_HANDLING` bypasses `afterSanitizeElements` for allowed custom elements.",
+              "ids": [
+                "CVE-2026-66010",
+                "GHSA-c2j3-45gr-mqc4"
+              ],
+              "links": [
+                "https://github.com/cure53/DOMPurify/security/advisories/GHSA-c2j3-45gr-mqc4",
+                "https://github.com/cure53/DOMPurify/pull/1537",
+                "https://github.com/cure53/DOMPurify/commit/a9ca1e537422319a557a9a2aa61f003b23b4a197"
+              ],
+              "below": "3.4.12"
+            },
+            {
+              "severity": "low",
+              "summary": "DOMPurify: IN_PLACE returns a force-removed rawtext root whose text carries attacker markup — pure HTML reparse executes",
+              "ids": [
+                "CVE-2026-109345",
+                "GHSA-6688-9rhm-gjv2"
+              ],
+              "links": [
+                "https://github.com/cure53/DOMPurify/security/advisories/GHSA-6688-9rhm-gjv2",
+                "https://github.com/cure53/DOMPurify/pull/1636",
+                "https://github.com/cure53/DOMPurify/commit/b9b9d80f7e401771c2ccaef5f45def7eec8f27d7"
+              ],
+              "below": "3.4.16"
+            },
+            {
+              "severity": "low",
+              "summary": "DOMPurify: SMIL attributeName=href guard is skipped when PARSER_MEDIA_TYPE is application/xhtml+xml",
+              "ids": [
+                "CVE-2026-116802",
+                "GHSA-c6gr-qvv4-5v3f"
+              ],
+              "links": [
+                "https://github.com/cure53/DOMPurify/security/advisories/GHSA-c6gr-qvv4-5v3f",
+                "https://github.com/cure53/DOMPurify/pull/1672",
+                "https://github.com/cure53/DOMPurify/commit/a77a3e78b59f72fa4d1c83f22e121ad9cc7d3575"
+              ],
+              "below": "3.4.17"
+            }
+          ]
+        }
+      ],
+      "files": [
+        {
+          "path": "_locales/ar/messages.json",
+          "size": 1503,
+          "sha256": "c132fdb79336f905cd9ec55cfdf4e5a344d0d76fe267c94f56f2eab5fc80423a"
+        },
+        {
+          "path": "_locales/bg/messages.json",
+          "size": 1759,
+          "sha256": "c6bd0aafb4b7c6300fe12d89f268b4a5b812432c72cf10bcc2dff0b5287a6ca3"
+        },
+        {
+          "path": "_locales/cs/messages.json",
+          "size": 1304,
+          "sha256": "fb59e1e4a4efb1fac6de09a5a213bf7864a569070521392c418d91d0f0ed361a"
+        },
+        {
+          "path": "_locales/cultureMapping.json",
+          "size": 781,
+          "sha256": "74a959408178329bcf4814ee914e789920be0d37d0e2e099acf37b8a2b1fdfb2"
+        },
+        {
+          "path": "_locales/da/messages.json",
+          "size": 1283,
+          "sha256": "5088fefbad1d2ca9149ac7f7fb8c9aecc7af3cdd2bc13558058aa570f98cfa36"
+        },
+        {
+          "path": "_locales/de/messages.json",
+          "size": 1317,
+          "sha256": "dcf19bda2e8341e6fef48693262566c946afd78697e9b127dea3d2414f9bb420"
+        },
+        {
+          "path": "_locales/el/messages.json",
+          "size": 1747,
+          "sha256": "a42b1e510ddabd1db0cacfe3fca89df902f807ca02b6ed0e21e6102a0cb3da8f"
+        },
+        {
+          "path": "_locales/en/messages.json",
+          "size": 1992,
+          "sha256": "d3643539c2ace00ef4f4f06942b00e5f9ec26454f5f481d02653d14466a5da68"
+        },
+        {
+          "path": "_locales/es/messages.json",
+          "size": 1354,
+          "sha256": "3b6d28d42a9cd02e1b35abbb2b7630cc158a0e7ca97e74e99706021869549b75"
+        },
+        {
+          "path": "_locales/et/messages.json",
+          "size": 1294,
+          "sha256": "31da39ac70f6554f5cf33f98e568b60917543cfb56bc2e50f15851f68f94e0de"
+        },
+        {
+          "path": "_locales/fi/messages.json",
+          "size": 1312,
+          "sha256": "464201fde3b4981b7883830f6b4f83705104b5fd2743aca884363ffda0fb993a"
+        },
+        {
+          "path": "_locales/fr/messages.json",
+          "size": 1362,
+          "sha256": "c9026176495ba1fcd9bb92dc7f24c6587fbba6a77523cc0bc35b19bb9c34d7af"
+        },
+        {
+          "path": "_locales/he/messages.json",
+          "size": 1372,
+          "sha256": "04674a7634bc6c7ed366fff6c94ff62cd9506bd794ff23e41c8d53dee59bdc3f"
+        },
+        {
+          "path": "_locales/hr/messages.json",
+          "size": 1352,
+          "sha256": "0260fc9874757ccad17f3ff94945e41fb9cb23d611dcf2dc83841d8789b24d24"
+        },
+        {
+          "path": "_locales/hu/messages.json",
+          "size": 1347,
+          "sha256": "34682b770965b812b74ce362ea68cf454a231295cfb65a10798c5afcd652ae8e"
+        },
+        {
+          "path": "_locales/id/messages.json",
+          "size": 1238,
+          "sha256": "3280d0a89e956c27a4f4de33ca0c9df17ae89f5f8a47093944ca0c4c4fceb15d"
+        },
+        {
+          "path": "_locales/it/messages.json",
+          "size": 1291,
+          "sha256": "eed78fe6343c3b4e9c416da2fe4c42871c55d42867df8ec0fe28503063fcbd6d"
+        },
+        {
+          "path": "_locales/ja/messages.json",
+          "size": 1410,
+          "sha256": "ec4515fb6978cf5b03608f4fd39715624d35412fc4c61732baa6046cc124fe4f"
+        },
+        {
+          "path": "_locales/ko/messages.json",
+          "size": 1286,
+          "sha256": "01ac31b335d7316a612bdc63de8c67a99ae30b1aca751eb61b508f17130c99b4"
+        },
+        {
+          "path": "_locales/lt/messages.json",
+          "size": 1451,
+          "sha256": "fdcb626e76fa3be84e1c79c1d72cdb0b8dd50fe5df7cc41fe0a835c7573421b9"
+        },
+        {
+          "path": "_locales/lv/messages.json",
+          "size": 1345,
+          "sha256": "463060fd24f8e8ad1e8a6ba6644dc5d237cc570e5ab5523f17b8ad6930480beb"
+        },
+        {
+          "path": "_locales/nl/messages.json",
+          "size": 1279,
+          "sha256": "d318ce3ed7a46e2eeb8207afc1a409511534747c9ef1faac9981c51172399a4b"
+        },
+        {
+          "path": "_locales/no/messages.json",
+          "size": 1318,
+          "sha256": "bb9a17d0a98b0d017fe24e4ba3c62eef1596e9a2099772b28847114036b97766"
+        },
+        {
+          "path": "_locales/pl/messages.json",
+          "size": 1370,
+          "sha256": "e3d25e0c853d7d07a2e29e503f7a701be5a772fe2560729bdd30475586534b11"
+        },
+        {
+          "path": "_locales/pt_BR/messages.json",
+          "size": 1341,
+          "sha256": "4da1451181aad2c1e6f370ea1517c1daf86f61ac5290411785db0a763faa9f7d"
+        },
+        {
+          "path": "_locales/pt_PT/messages.json",
+          "size": 1321,
+          "sha256": "0d2db72eec083069f30ae64bfbadd7b7aaa6c62ed408246fde95d1c6d829034d"
+        },
+        {
+          "path": "_locales/ro/messages.json",
+          "size": 1343,
+          "sha256": "0b1bd39fe10c501b84c9e0c64cba99b65f0b073f16f686698041494bb01db476"
+        },
+        {
+          "path": "_locales/ru/messages.json",
+          "size": 1706,
+          "sha256": "7986b3bca237001050bc05037f309060b00dda09cefdfd8bee74f9eea34d0b0c"
+        },
+        {
+          "path": "_locales/sk/messages.json",
+          "size": 1306,
+          "sha256": "e4af4a843fb5ee954ec8dbb5f788c43591d7796ab4b66bd22be11858ef279b7a"
+        },
+        {
+          "path": "_locales/sl/messages.json",
+          "size": 1337,
+          "sha256": "e9d00244a1ab8a7a01dba180ecf3e447aadcaa0c5b8e24d62f3132719e047e31"
+        },
+        {
+          "path": "_locales/sr/messages.json",
+          "size": 1300,
+          "sha256": "4b50f6aa51a9307b4ca6abc3f98acb222e5eb89c08d69045e23780850a704959"
+        },
+        {
+          "path": "_locales/sv/messages.json",
+          "size": 1271,
+          "sha256": "91499398ede0815290ab4821d82cf4f96ebf517052415304764020da30809f8b"
+        },
+        {
+          "path": "_locales/th/messages.json",
+          "size": 1980,
+          "sha256": "1139cd60ffdc3848d7df15a1582817264507952cc8f276d9d86426e713a73e03"
+        },
+        {
+          "path": "_locales/tr/messages.json",
+          "size": 1292,
+          "sha256": "797a76c7764819637e7ac8b2bbeca1be97b443ce3e1254c6c46be9e89b9e7a68"
+        },
+        {
+          "path": "_locales/uk/messages.json",
+          "size": 1746,
+          "sha256": "70cf2aa0569f4aa95edf7efa24a58ded1fc775c0ab9a1c647a060fe93ca2158a"
+        },
+        {
+          "path": "_locales/vi/messages.json",
+          "size": 1412,
+          "sha256": "3c12f868ac0ba4c339fd65a2affb4bf9291822b3775d9975bab90e19becd2c28"
+        },
+        {
+          "path": "_locales/zh_CN/messages.json",
+          "size": 1184,
+          "sha256": "b9600e03145e8d8601c40eae1bb2469c974e0b247ea1d6dff55c1051441b61c4"
+        },
+        {
+          "path": "_locales/zh_TW/messages.json",
+          "size": 1194,
+          "sha256": "c59aab3c2536297cca9953889d4ef19de078b7d9485e7ffff55afdbbf6b5bd4f"
+        },
+        {
+          "path": "_metadata/verified_contents.json",
+          "size": 9772,
+          "sha256": "18f36814d2d4eae8e34e6e8480ad088ee194f0c7785c43a1cd55b969edbe9315"
+        },
+        {
+          "path": "assets/defender_icon.png",
+          "size": 9195,
+          "sha256": "7593e4fdbffd7a0e3033c5b133bb430047b1b2d23b3360fc890596c3577fcbde"
+        },
+        {
+          "path": "assets/dlpirm_blue_128px.png",
+          "size": 10690,
+          "sha256": "956d006a28abc19fbf40b1c4264136772e2367d75a0a922d77e951f404c54a29"
+        },
+        {
+          "path": "assets/dlpirm_blue_16px.png",
+          "size": 2879,
+          "sha256": "e55845b605e36ac1fafcb38f321c34be1f69908b429d6429d00f95fbfc5b254c"
+        },
+        {
+          "path": "assets/dlpirm_blue_32px.png",
+          "size": 2491,
+          "sha256": "ae57de87047a674efdb9c31fc62294e2d536bad408f7ca5b91f5ac84c6b55d25"
+        },
+        {
+          "path": "assets/dlpirm_blue_48px.png",
+          "size": 3724,
+          "sha256": "93247e27392c51e24b2edc37680f247010b89899168482cc6db4e1fac11e6158"
+        },
+        {
+          "path": "assets/dlpirm_gray_128px.png",
+          "size": 22759,
+          "sha256": "6299a5fd1988eedc0f6b666797cf0e4ff8c72070659b1eec766d625e9052340a"
+        },
+        {
+          "path": "assets/dlpirm_gray_16px.png",
+          "size": 2619,
+          "sha256": "d9de76308396016b679fa5d100c18a476b583c10f7ec90db6d1e24a925c2a7e9"
+        },
+        {
+          "path": "assets/dlpirm_gray_32px.png",
+          "size": 5163,
+          "sha256": "eb459cb3a33aadd13634e3edb394792dc403bec41e4d53f15de9968c21ebbad8"
+        },
+        {
+          "path": "assets/dlpirm_gray_48px.png",
+          "size": 7936,
+          "sha256": "a6480c4d470525e0ec21b964f55438b974b29a4bf971d007f70138ae8fc4b846"
+        },
+        {
+          "path": "background.html",
+          "size": 170,
+          "sha256": "27b639eea1c180466dcb58e654e8edcdf453515fdb655128ecb796a1e9bbbc1f"
+        },
+        {
+          "path": "background.js",
+          "size": 17987,
+          "sha256": "eb7ffbcf93af54ad1c0d298fbf69645455d715ec428a9a25a2a8c1ac8d4d9ea2"
+        },
+        {
+          "path": "contentscript.js",
+          "size": 20087,
+          "sha256": "ad63b359346019d2703facccd802cf34bc12b33fef648b6e241d7f595d0b736c"
+        },
+        {
+          "path": "js/redirectionLandingPage.js",
+          "size": 18207,
+          "sha256": "0d2ca3d6ae2cd0fe753b1c69af69ae675e1b666d0799d301e8d7d5e8c295bd1b"
+        },
+        {
+          "path": "manifest.json",
+          "size": 1435,
+          "sha256": "7c3e657a4caf9ec19bf00fcb933c39cfac408ea2afa04dc043a65f4b8ceff925"
+        },
+        {
+          "path": "models/NativeProtocol.js",
+          "size": 20027,
+          "sha256": "db90fc7d15d87bd3f12be886c3d9eb11cef4ec7499fe69c7e8cdcf7af5d28ccd"
+        },
+        {
+          "path": "oss/dompurify/dist/purify.min.js",
+          "size": 40947,
+          "sha256": "b740e9fb0ed43f22a4e8ff457f9654d40d2ddda9facf7777d65def0c241b57c9"
+        },
+        {
+          "path": "oss/dompurify/dist/purify.min.js.map",
+          "size": 108594,
+          "sha256": "4b01a4e7f1edcf85e8a88b1d33d2e0cf0934c744236793f6dece84978dd89639"
+        },
+        {
+          "path": "oss/dompurify/LICENSE",
+          "size": 27729,
+          "sha256": "1b02e03c3fb4f87d476c128f0eb9def1f5a1709d28b180465228bd41574623b7"
+        },
+        {
+          "path": "oss/msReadme.txt",
+          "size": 172,
+          "sha256": "9628297e7cbf8cc0fd439fbb3e171867a5a22b7c303b8d3cff9baea7e5b85504"
+        },
+        {
+          "path": "pages/redirectionLandingPage.html",
+          "size": 1754,
+          "sha256": "7acb85d99e57d6b7d344d34bcac6dde08282fe82aa246969962eed0a91636512"
+        },
+        {
+          "path": "services/ActivityTracker.js",
+          "size": 19105,
+          "sha256": "cfafbf8573d5c7bcb90b96eee493e7bbd5d3433293b2997be252d47f11e81b76"
+        },
+        {
+          "path": "services/ContentScriptMessageReceiver.js",
+          "size": 18279,
+          "sha256": "ef66696adc449f83c04312a2b131d96897443b5da92229a1ffecf400ca397303"
+        },
+        {
+          "path": "services/InitializeExtension.js",
+          "size": 19017,
+          "sha256": "c1abc11266774b7f29a5011e05d46d0696cbca5733f246ac8aa56687f29f6870"
+        },
+        {
+          "path": "services/NativeHostRequestHandler.js",
+          "size": 18463,
+          "sha256": "fd60d07cc4b05cdb0c993752a5c0a1065a7e16084fee1d3d7fab9e7743dec53a"
+        },
+        {
+          "path": "services/NativeMessagingHost.js",
+          "size": 21911,
+          "sha256": "d70c55d08b8abcf826a47ca0b95064ba8fc3f9fede3e794c0e232519219f983b"
+        },
+        {
+          "path": "services/SaveAsAndDownloadTracker.js",
+          "size": 19207,
+          "sha256": "e71de2143d69560576f04da8947120f5e20623ea6425348440f6928109afc2fb"
+        },
+        {
+          "path": "services/UrlSensitivityTracker.js",
+          "size": 18697,
+          "sha256": "ff47664eaadb70993602ac05f4f34dc8b0f2ddfe6057c68e133f3ff3618b2a52"
+        },
+        {
+          "path": "services/UrlUpdateTracker.js",
+          "size": 18528,
+          "sha256": "ffa61b425e213b6021f40ab91530c1f211b8958c1812575f64112e4262503648"
+        },
+        {
+          "path": "services/Utility.js",
+          "size": 18785,
+          "sha256": "473d5486d292508de40ed11e08ab90e3cc4ab8655b34977fcf37925bc7105cd4"
+        }
+      ],
+      "manifest": "{\n\"update_url\": \"https://clients2.google.com/service/update2/crx\",\n\r\n  \"short_name\": \"__MSG_shortNameOfChromeExtension__\",\r\n  \"name\": \"__MSG_nameOfChromeExtension__\",\r\n  \"description\": \"__MSG_descriptionOfChromeExtension__\",\r\n  \"manifest_version\": 3,\r\n  \"version\": \"3.0.2604.200\",\r\n  \"default_locale\": \"en\",\r\n  \"background\": {\r\n    \"service_worker\": \"background.js\",\r\n    \"type\": \"module\"\r\n  },\r\n  \"action\": {\r\n    \"default_icon\": {\r\n      \"16\": \"assets/dlpirm_blue_16px.png\",\r\n      \"32\": \"assets/dlpirm_blue_32px.png\",\r\n      \"48\": \"assets/dlpirm_blue_48px.png\",\r\n      \"128\": \"assets/dlpirm_blue_128px.png\"\r\n    }\r\n  },\r\n  \"icons\": {\r\n    \"16\": \"assets/dlpirm_blue_16px.png\",\r\n    \"32\": \"assets/dlpirm_blue_32px.png\",\r\n    \"48\": \"assets/dlpirm_blue_48px.png\",\r\n    \"128\": \"assets/dlpirm_blue_128px.png\"\r\n  },\r\n  \"permissions\": [\r\n    \"nativeMessaging\",\r\n    \"tabs\",\r\n    \"downloads\",\r\n    \"storage\",\r\n    \"webRequest\"\r\n  ],\r\n  \"host_permissions\": [\r\n    \"<all_urls>\"\r\n  ],\r\n  \"content_scripts\": [\r\n    {\r\n      \"all_frames\": true,\r\n      \"matches\": [\r\n        \"http://*/*\",\r\n        \"https://*/*\",\r\n        \"*://*/\",\r\n        \"<all_urls>\"\r\n      ],\r\n      \"js\": [\r\n        \"contentscript.js\"\r\n      ],\r\n      \"run_at\": \"document_idle\"\r\n    }\r\n  ],\r\n  \"web_accessible_resources\": [\r\n    {\r\n      \"resources\": [\r\n        \"pages/redirectionLandingPage.html\"\r\n      ],\r\n      \"matches\": [\r\n        \"<all_urls>\"\r\n      ]\r\n    }\r\n  ]\r\n}\r\n",
+      "review": null,
+      "addresses": [],
+      "coverage": {
+        "scripts": 14,
+        "parsed": 14,
+        "textOnly": [],
+        "addressLists": [],
+        "skipped": [],
+        "libraryDataFrom": "2026-12-22"
+      }
+    }
+  ]
+}

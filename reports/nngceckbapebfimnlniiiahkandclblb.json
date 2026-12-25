@@ -1,0 +1,3474 @@
+{
+  "$schema": "https://fossick.middler.io/schema/results-1.json",
+  "schema": "fossick.results/1",
+  "tool": "Fossick 0.2.0",
+  "exported": "2026-12-23T04:24:24.161Z",
+  "count": 1,
+  "results": [
+    {
+      "schema": "fossick.report/1",
+      "tool": "Fossick 0.2.0",
+      "analysedAt": "2026-12-23T04:24:04.686Z",
+      "identity": {
+        "id": "nngceckbapebfimnlniiiahkandclblb",
+        "name": "Bitwarden Password Manager",
+        "version": "2026.11.2",
+        "description": "At home, at work, or on the go, Bitwarden easily secures all your passwords, passkeys, and sensitive information",
+        "author": "Bitwarden Inc.",
+        "homepage": "https://bitwarden.com",
+        "manifestVersion": 3,
+        "browser": "chromium",
+        "icon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAACACAYAAADDPmHLAAAACXBIWXMAAAsTAAALEwEAmpwYAAAMm2lUWHRYTUw6Y29tLmFkb2JlLnhtcAAAAAAAPD94cGFja2V0IGJlZ2luPSLvu78iIGlkPSJXNU0wTXBDZWhpSHpyZVN6TlRjemtjOWQiPz4gPHg6eG1wbWV0YSB4bWxuczp4PSJhZG9iZTpuczptZXRhLyIgeDp4bXB0az0iQWRvYmUgWE1QIENvcmUgNS42LWMxNDUgNzkuMTYzNDk5LCAyMDE4LzA4LzEzLTE2OjQwOjIyICAgICAgICAiPiA8cmRmOlJERiB4bWxuczpyZGY9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkvMDIvMjItcmRmLXN5bnRheC1ucyMiPiA8cmRmOkRlc2NyaXB0aW9uIHJkZjphYm91dD0iIiB4bWxuczp4bXA9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC8iIHhtbG5zOmRjPSJodHRwOi8vcHVybC5vcmcvZGMvZWxlbWVudHMvMS4xLyIgeG1sbnM6cGhvdG9zaG9wPSJodHRwOi8vbnMuYWRvYmUuY29tL3Bob3Rvc2hvcC8xLjAvIiB4bWxuczp4bXBNTT0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wL21tLyIgeG1sbnM6c3RFdnQ9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9zVHlwZS9SZXNvdXJjZUV2ZW50IyIgeG1sbnM6c3RSZWY9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9zVHlwZS9SZXNvdXJjZVJlZiMiIHhtbG5zOnRpZmY9Imh0dHA6Ly9ucy5hZG9iZS5jb20vdGlmZi8xLjAvIiB4bWxuczpleGlmPSJodHRwOi8vbnMuYWRvYmUuY29tL2V4aWYvMS4wLyIgeG1wOkNyZWF0b3JUb29sPSJBZG9iZSBQaG90b3Nob3AgQ0MgMjAxOSAoTWFjaW50b3NoKSIgeG1wOkNyZWF0ZURhdGU9IjIwMjAtMDItMjRUMDQ6MzgtMDc6MDAiIHhtcDpNb2RpZnlEYXRlPSIyMDIwLTA1LTIyVDEzOjU4OjA1LTA2OjAwIiB4bXA6TWV0YWRhdGFEYXRlPSIyMDIwLTA1LTIyVDEzOjU4OjA1LTA2OjAwIiBkYzpmb3JtYXQ9ImltYWdlL3BuZyIgcGhvdG9zaG9wOkNvbG9yTW9kZT0iMyIgcGhvdG9zaG9wOklDQ1Byb2ZpbGU9InNSR0IgSUVDNjE5NjYtMi4xIiB4bXBNTTpJbnN0YW5jZUlEPSJ4bXAuaWlkOmM2OTg1MmM1LWJjNTUtNGI2OS05ZTk4LTkwZDcyNDZhZDkwYSIgeG1wTU06RG9jdW1lbnRJRD0iYWRvYmU6ZG9jaWQ6cGhvdG9zaG9wOmVkNDk5OTU0LTA5MDMtNGY0Yy1hN2Y2LTEyZjYyMDk0MDVkOCIgeG1wTU06T3JpZ2luYWxEb2N1bWVudElEPSJ4bXAuZGlkOmU2ODM5NWE5LTAyNTYtNGNjMC1hMTlmLWFiMzFhMDkyNDg0YSIgdGlmZjpPcmllbnRhdGlvbj0iMSIgdGlmZjpYUmVzb2x1dGlvbj0iNzIwMDAwLzEwMDAwIiB0aWZmOllSZXNvbHV0aW9uPSI3MjAwMDAvMTAwMDAiIHRpZmY6UmVzb2x1dGlvblVuaXQ9IjIiIGV4aWY6Q29sb3JTcGFjZT0iMSIgZXhpZjpQaXhlbFhEaW1lbnNpb249IjEyOCIgZXhpZjpQaXhlbFlEaW1lbnNpb249IjEyOCI+IDxwaG90b3Nob3A6RG9jdW1lbnRBbmNlc3RvcnM+IDxyZGY6QmFnPiA8cmRmOmxpPnhtcC5kaWQ6MjMzODI0ODgtYTllYS00YWJlLTk1M2QtZjI3N2FhZDZmZGQ1PC9yZGY6bGk+IDxyZGY6bGk+eG1wLmRpZDo0ODNlNTNmZi05MzdiLTQ2YjQtODA4OS01YTFiNzE2ZmQ4OGY8L3JkZjpsaT4gPHJkZjpsaT54bXAuZGlkOjZhMGY2MzIxLTdkOGUtNGFkOS04YTUyLWNmYzMxOTlkYzMyMzwvcmRmOmxpPiA8cmRmOmxpPnhtcC5kaWQ6NzVmOGIzZGItNTM0Ny00MjRhLThjNDctYWExOWEzOTEwNWIyPC9yZGY6bGk+IDxyZGY6bGk+eG1wLmRpZDpmNTQ0MjMyNi05ZTllLTQ0YTUtYmU0MS1jNjVlZmE5NjgyZjY8L3JkZjpsaT4gPC9yZGY6QmFnPiA8L3Bob3Rvc2hvcDpEb2N1bWVudEFuY2VzdG9ycz4gPHhtcE1NOkhpc3Rvcnk+IDxyZGY6U2VxPiA8cmRmOmxpIHN0RXZ0OmFjdGlvbj0iY3JlYXRlZCIgc3RFdnQ6aW5zdGFuY2VJRD0ieG1wLmlpZDplNjgzOTVhOS0wMjU2LTRjYzAtYTE5Zi1hYjMxYTA5MjQ4NGEiIHN0RXZ0OndoZW49IjIwMjAtMDItMjRUMDQ6MzgtMDc6MDAiIHN0RXZ0OnNvZnR3YXJlQWdlbnQ9IkFkb2JlIFBob3Rvc2hvcCBDQyAyMDE5IChNYWNpbnRvc2gpIi8+IDxyZGY6bGkgc3RFdnQ6YWN0aW9uPSJjb252ZXJ0ZWQiIHN0RXZ0OnBhcmFtZXRlcnM9ImZyb20gaW1hZ2UvcG5nIHRvIGFwcGxpY2F0aW9uL3ZuZC5hZG9iZS5waG90b3Nob3AiLz4gPHJkZjpsaSBzdEV2dDphY3Rpb249InNhdmVkIiBzdEV2dDppbnN0YW5jZUlEPSJ4bXAuaWlkOjQ5ZDE4NTVhLWFmNGItNDBmNy04YTg3LTZiMDUxOGVkZWY2MyIgc3RFdnQ6d2hlbj0iMjAyMC0wNS0xM1QxODo0NzoxNi0wNjowMCIgc3RFdnQ6c29mdHdhcmVBZ2VudD0iQWRvYmUgUGhvdG9zaG9wIENDIDIwMTkgKE1hY2ludG9zaCkiIHN0RXZ0OmNoYW5nZWQ9Ii8iLz4gPHJkZjpsaSBzdEV2dDphY3Rpb249InNhdmVkIiBzdEV2dDppbnN0YW5jZUlEPSJ4bXAuaWlkOjgxM2ZmZWRjLTEzYWEtNDc4OC05NjhkLWQ0NzFiYjE2YjUyZCIgc3RFdnQ6d2hlbj0iMjAyMC0wNS0yMlQxMzo1ODowNS0wNjowMCIgc3RFdnQ6c29mdHdhcmVBZ2VudD0iQWRvYmUgUGhvdG9zaG9wIENDIDIwMTkgKE1hY2ludG9zaCkiIHN0RXZ0OmNoYW5nZWQ9Ii8iLz4gPHJkZjpsaSBzdEV2dDphY3Rpb249ImNvbnZlcnRlZCIgc3RFdnQ6cGFyYW1ldGVycz0iZnJvbSBhcHBsaWNhdGlvbi92bmQuYWRvYmUucGhvdG9zaG9wIHRvIGltYWdlL3BuZyIvPiA8cmRmOmxpIHN0RXZ0OmFjdGlvbj0iZGVyaXZlZCIgc3RFdnQ6cGFyYW1ldGVycz0iY29udmVydGVkIGZyb20gYXBwbGljYXRpb24vdm5kLmFkb2JlLnBob3Rvc2hvcCB0byBpbWFnZS9wbmciLz4gPHJkZjpsaSBzdEV2dDphY3Rpb249InNhdmVkIiBzdEV2dDppbnN0YW5jZUlEPSJ4bXAuaWlkOmM2OTg1MmM1LWJjNTUtNGI2OS05ZTk4LTkwZDcyNDZhZDkwYSIgc3RFdnQ6d2hlbj0iMjAyMC0wNS0yMlQxMzo1ODowNS0wNjowMCIgc3RFdnQ6c29mdHdhcmVBZ2VudD0iQWRvYmUgUGhvdG9zaG9wIENDIDIwMTkgKE1hY2ludG9zaCkiIHN0RXZ0OmNoYW5nZWQ9Ii8iLz4gPC9yZGY6U2VxPiA8L3htcE1NOkhpc3Rvcnk+IDx4bXBNTTpEZXJpdmVkRnJvbSBzdFJlZjppbnN0YW5jZUlEPSJ4bXAuaWlkOjgxM2ZmZWRjLTEzYWEtNDc4OC05NjhkLWQ0NzFiYjE2YjUyZCIgc3RSZWY6ZG9jdW1lbnRJRD0iYWRvYmU6ZG9jaWQ6cGhvdG9zaG9wOjBlZmNmMzA4LTMzMjAtNGM0Yy1hNzMxLWVmZjVkM2E5ZGVmNCIgc3RSZWY6b3JpZ2luYWxEb2N1bWVudElEPSJ4bXAuZGlkOmU2ODM5NWE5LTAyNTYtNGNjMC1hMTlmLWFiMzFhMDkyNDg0YSIvPiA8L3JkZjpEZXNjcmlwdGlvbj4gPC9yZGY6UkRGPiA8L3g6eG1wbWV0YT4gPD94cGFja2V0IGVuZD0iciI/Ptyh88cAAAmOSURBVHic7Z1tUFTXGcd/yy4IBuVFYEExkRGLTkvygbYxTlObTDOJ0pna1MZWB4sx6thIZmqnTcRMlDQvk8RYjUkd7dBmwocaNcFo27FGp3HM+NY6anHGpiwYK8iKvMiw8raw2w8XDCLIvcuee+/uOb+Z+4G9L+fhPP97Xp7z3Hsd7iIPYyAXeALIBwqATGDKWC6oGJV6wAucAaqAg0DITnSFcE4qsAZYDOSFWrAiZKb0bwWDfvMAFcC7QIuRi8UYODYBWA/UAmUo59uJXDSf1KL5KEHviXoFUNx/8VeAJIPGKcwjCc1HtWg+G5XRBJAI7AH+hNa/KyKDTDSf7UHz4YjcTQCZwHFgYfjsUpjMQjQfjnjzjiSATOAY2uheEdnko/kyfbidwwkgCTiENrBQRAe5aN1B3NAdwwlgB+rOj0bmAtuG/jhUAMuBRaaYo7CClWg+vsVgAaQCb5pqjsIK3kTzNXC7AF4avEMRtaSi+Rr4SgCZaM2DQg5W0j81HBDAagyEDxURTwL9N/yAAIqss0VhEcWgCSAfyLHUFIUV5AD5LuBR0SXFuhw8+LV4ctyxxLkcoouLeHp6g1y65ufUf7vw9wZFFvWoi9vXlcNOSqKTytLJzMy+IwilGIX/1PXwo9eu0urrE1VEQQyCQ76vL01Tzg+RmdlxvL40TWQRuTEI7v8Lv3WPyMtHPYLrLyeGUdaLx0qsU/X5Y0Fw/SUKFYBD+T4sCKzHRCM5gYooRAlAcpQAJEcJQHJCeTAkqqhr6uVKk9/0cqe5Y8lKsb76rbfAYnYda2dTpaGHacLCb5ekseJx6x+xUF2A5CgBSI4SgOQoAUiOEoDkKAFIjhKA5CgBSI4SgOQoAUiOEoDkKAFIjhKA5CgBSI4SgOQoAUiOEoDkKAFIjhKA5CgBSI4SgOQoAUiOEoDkKAFIjhKA5CgBSI4SgOQoAUiOEoDkKAFIjhKA5CgBSI4SgOQoAUiOEoDkKAFIjhKA5CgBSI4SgOQoAUiOEoDkCBVAUOj3jiIbp4GaF1mPqgWwiMQEe1S9cCtUKzA87mR9r2kWXX/CBXC1pVd0ERHJ9MxYXceJrj/hAqjxmv8qdruTkeQkO01fCyC6/oQLoPpqj+giIo7v5Y/Xfazo+hMugH9Wd4kuIuJYMFv/h9pE159wARy/2Cm6iIhiyiQXc7+hvwUQXX/CBdDY1sfFK6obGGD5Y0m6YwAXr/TQ2Cbsu8GASXGAj0+0m1GM7XEnO1n2ff2fiTGj3kwRwP7TN80oxvb85slUEuL0fwbUjHozRQCXG/0cvSD3WOCbufEsnjtR9/FHL3RyuVH8FNq0eGT5p21mFWU7EuIcbF2RYegbwGbVl2kCOHzuJrWSBoXKlqQxPUtf5A+g1uvn8Dlzuk3TBBAIwlsWfJ/Pap76zgSWPqK/6QfYVNlCwKQ1FFOXpD456ZMqMliQG8+mp9MNnVN9tYd9J32CLLoTUwUQCMLGPzebWaRl5LhjqfhlJnEuAx0/ULar2bS7HyzIBzhyvoNDZ6N7WpiV6mLXr7NIneA0dN6hszc5fK5DkFXDY0lWQmlFE76ugBVFCycr1UVl6WTuy9A/6APwdQUorWgSZNXIWCKAuqZeSj8w/58VzbSMWCpLJzPNoPMBSj9ooq7J/NwJy/KSdn/ebupgRzR5U+KoXB+a8/ed9LH7c2vC5ZYmpq0tvx4VC0Wz8xL45MUpZKXoS/IYzMUrPawtvy7AKn1YKoCO7gDFW720tItd8RLJT787gT0vZJF8j/GqbGnvo3irl45u68ZDlqemXm70s/R3Xrp6Iit71BkDG342iS3PZBDrNDbVA+jqCfLzLV5T4v13w3IBAPzL08XK966ZOv8dCxlJTva+MJnV85JDOj8QhJXvXbNFtpQtBADaHLhkh/1FMGdWAkdemcpDMxNCOj8QhJId12wTCzE+ahHIR8e1WcG2VW5ijLeqQol1Onj+x6k8W5hsaFVvMAPOH/g/7YCtBACaCHp64ferQ+tbRZCbFcv21W7yp40L+Rr+viC/2N7IgdP2cT7YUAAAB0776OgOUF6SSbyBDJpw43I6eLYwmV8tSDEc0x9MV0+Q5du8HDlvbphXD7YZAwzlyPkOfvhqPc0WTRHzp43jbxumsG5h6pic39zex4LX6m3pfLCxAADOX+qmsKyemgbzpkoTEmJ4eUkaBzdmc/8YmnyAmgY/hWX1nKvtDpN14cfWAgD4stHP/LI64TmFMQ5YPHciJ966l5WP60/dHomjFzqZX1bHlxbP80fD9gIAaOsIsOTtBnYcvCHk+rPzEvh7WTabl6eTNtHYEu5w7Dh4gyVvN9DWYf8VT4e7yGPzmfftLJidyObl6YwfFx7ttvr6SEkcu9NBC22vLb8eUYtcEScA0B6t3rkmk6/fG2e1Kbe48L9uVr17LeKeho6ILmAoNV4/8zbW8c6BVssjh4EgbN3fyvyN9RHnfIjQFmAwBbnxvLMiw1DadbioafDz3B8aOeOxPqYfKhEvAIBxsVqYdtUTyWMeveuhL6AN9N74qIVuf2RXn8Nd5GkH9D+wbmNmTY3jjeJ0vj0jXlgZp6u7eP796EhkAXwOd5GnAci02pJw4XDAoocn8NKiSYazcu9GS3sfL3/YzIfH2qPpxVdeh7vIcxx4yGpLwk3S+BjWLkjh6ceSxrSo5O8L8sdP29i8rzUi5vUGOeFMfOC5ucADVlsSbrr9QT6r6mT/KR9T01xMzzI+ZTx09ibLtnj5+IQv4vv6EfjM4S7yrAG2WW2JaB7Mi2f9U5N0jQ9OV3fx6u5mTn0RuaN7nZQ43EWefODfVltiFo/kj6fkB8nMmXVnRs/xi51s+8sN/lFlz5U7AdzvcBd5AKqBXIuNMZXsNBcF0+NJSXTS6uvjTE2XJQ9mWIgHmDGQEFIBlFlojOnUNfVS1xQ5MXsBVMBXoeCdgNzvcJGLTjSf3xKAFyi3zByF2byP5vPbFoM2APK9wkM+WoAXB/6IGbJjnenmKMxmHYNu9KFLJzuBvaaaozCTnf3bLYZbO3sGqDLFHIWZHAVKhv44nADagHlo80RFdOABfgLcsYQ50up5PfAwqiWIBqrQfDnsSwjulj7hBeYAlQKMUpjDXjQfekc6YLT8GR/wJNq4YMSLKGyHF1iG1uzfNdypN4GqHJiBFiuQOn5qc3xoPpqBFuwZlYHFICOkA6uBYiDH6MkKIVxCc/h2RujrRyIUAQwmDygE8vu3XED/FxEUodCGNqqv6t/+CnwR6sX+Dz8ZiqJ0M1JfAAAAAElFTkSuQmCC"
+      },
+      "level": "very high",
+      "access": {
+        "score": 86,
+        "level": "very high",
+        "raw": 199,
+        "parts": [
+          {
+            "category": "sites",
+            "severity": "critical",
+            "points": 53,
+            "share": 23
+          },
+          {
+            "category": "permissions",
+            "severity": "high",
+            "points": 96,
+            "share": 42
+          },
+          {
+            "category": "combinations",
+            "severity": "high",
+            "points": 40,
+            "share": 17
+          },
+          {
+            "category": "content-scripts",
+            "severity": "medium",
+            "points": 10,
+            "share": 4
+          }
+        ]
+      },
+      "code": {
+        "score": 47,
+        "level": "moderate",
+        "raw": 64,
+        "parts": [
+          {
+            "category": "behaviour",
+            "severity": "medium",
+            "points": 34,
+            "share": 25
+          },
+          {
+            "category": "network",
+            "severity": "medium",
+            "points": 12,
+            "share": 9
+          },
+          {
+            "category": "remote-code",
+            "severity": "medium",
+            "points": 10,
+            "share": 7
+          },
+          {
+            "category": "libraries",
+            "severity": "medium",
+            "points": 8,
+            "share": 6
+          }
+        ]
+      },
+      "decision": null,
+      "signature": {
+        "status": "store",
+        "signedBy": "Chrome Web Store",
+        "summary": "Signatures verified. Published through Chrome Web Store and unchanged since."
+      },
+      "source": {
+        "name": "nngceckbapebfimnlniiiahkandclblb.crx",
+        "kind": "crx",
+        "size": 34949722,
+        "sha256": "d6a45622bbfc74831db3975435f4ffe75bddbf3edd0c79453b0186866819bce7"
+      },
+      "listing": {
+        "store": "chrome",
+        "url": "https://chromewebstore.google.com/detail/nngceckbapebfimnlniiiahkandclblb",
+        "name": "Bitwarden Password Manager",
+        "publisher": null,
+        "users": "7,000,000",
+        "rating": "2.7",
+        "updated": null
+      },
+      "capabilities": [
+        "Read and change the pages you visit, on every site",
+        "Read whatever has been copied, such as passwords and tokens",
+        "Answer HTTP and proxy sign-in prompts",
+        "Run code inside pages on the sites it can reach",
+        "See the address and title of every open tab",
+        "See every page visit as it happens",
+        "Watch network requests for the sites it can reach"
+      ],
+      "findings": [
+        {
+          "id": "sites-all",
+          "axis": "access",
+          "category": "sites",
+          "severity": "critical",
+          "points": 45,
+          "title": "Can reach every site you visit",
+          "detail": "This is standing access. The extension can read and change pages, and send requests with your sign-in cookies, on any matching site without asking again. A hijacked update would inherit it.",
+          "api": null,
+          "attack": null,
+          "count": 2,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 89,
+              "column": 6,
+              "offset": 1868,
+              "length": 11,
+              "excerpt": "\"https://*/*\","
+            },
+            {
+              "path": "manifest.json",
+              "line": 90,
+              "column": 6,
+              "offset": 1887,
+              "length": 10,
+              "excerpt": "\"http://*/*\""
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:clipboardRead",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "high",
+          "points": 20,
+          "title": "Can read whatever has been copied",
+          "detail": "Read whatever has been copied, such as passwords and tokens.",
+          "api": "clipboardRead",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 69,
+              "column": 5,
+              "offset": 1502,
+              "length": 15,
+              "excerpt": "\"clipboardRead\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:webRequestAuthProvider",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "high",
+          "points": 20,
+          "title": "Can answer HTTP and proxy sign-in prompts",
+          "detail": "Answer HTTP and proxy sign-in prompts.",
+          "api": "webRequestAuthProvider",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 81,
+              "column": 5,
+              "offset": 1718,
+              "length": 24,
+              "excerpt": "\"webRequestAuthProvider\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "combo-webrequest",
+          "axis": "access",
+          "category": "combinations",
+          "severity": "high",
+          "points": 20,
+          "title": "Can watch web traffic on every site",
+          "detail": "webRequest plus every site exposes the addresses, headers and submitted form data of nearly all browsing.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 80,
+              "column": 5,
+              "offset": 1700,
+              "length": 12,
+              "excerpt": "\"webRequest\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "combo-scripting",
+          "axis": "access",
+          "category": "combinations",
+          "severity": "high",
+          "points": 20,
+          "title": "Can run code in any page on demand",
+          "detail": "The extension can inject scripts into any open page at any time, not only the scripts listed in its manifest.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 74,
+              "column": 5,
+              "offset": 1594,
+              "length": 11,
+              "excerpt": "\"scripting\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:nativeMessaging",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "high",
+          "points": 10,
+          "title": "Can exchange messages with a program installed on the computer, if you agree later",
+          "detail": "Exchange messages with a program installed on the computer, outside the browser sandbox. The browser asks before granting it.",
+          "api": "nativeMessaging",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 85,
+              "column": 5,
+              "offset": 1801,
+              "length": 17,
+              "excerpt": "\"nativeMessaging\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "sites-file",
+          "axis": "access",
+          "category": "sites",
+          "severity": "medium",
+          "points": 8,
+          "title": "Asks for access to local files",
+          "detail": "File access also needs a switch on the extension's settings page, which is off unless the user turns it on.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 28,
+              "column": 10,
+              "offset": 694,
+              "length": 7,
+              "excerpt": "\"file:///*\""
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:scripting",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can run code inside pages on the sites it can reach",
+          "detail": "Run code inside pages on the sites it can reach.",
+          "api": "scripting",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 74,
+              "column": 5,
+              "offset": 1594,
+              "length": 11,
+              "excerpt": "\"scripting\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:tabs",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can see the address and title of every open tab",
+          "detail": "See the address and title of every open tab.",
+          "api": "tabs",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 77,
+              "column": 5,
+              "offset": 1643,
+              "length": 6,
+              "excerpt": "\"tabs\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:webNavigation",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can see every page visit as it happens",
+          "detail": "See every page visit as it happens.",
+          "api": "webNavigation",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 79,
+              "column": 5,
+              "offset": 1679,
+              "length": 15,
+              "excerpt": "\"webNavigation\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:webRequest",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can watch network requests",
+          "detail": "Watch network requests for the sites it can reach.",
+          "api": "webRequest",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 80,
+              "column": 5,
+              "offset": 1700,
+              "length": 12,
+              "excerpt": "\"webRequest\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "content-all",
+          "axis": "access",
+          "category": "content-scripts",
+          "severity": "medium",
+          "points": 8,
+          "title": "Runs its own code on every page",
+          "detail": "Content scripts load automatically on each matching page and can read what is shown and typed there.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 20,
+              "column": 3,
+              "offset": 525,
+              "length": 17,
+              "excerpt": "\"content_scripts\": ["
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "clipboard-read",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "medium",
+          "points": 8,
+          "title": "Reads the clipboard",
+          "detail": "Copied text often includes passwords and tokens.",
+          "api": null,
+          "attack": null,
+          "count": 7,
+          "evidence": [
+            {
+              "path": "background.js",
+              "line": 2,
+              "column": 3064093,
+              "offset": 3064160,
+              "length": 31,
+              "excerpt": "…ody.appendChild(t),t.focus();try{return e.document.execCommand(\"paste\")?t.value:\"\"}catch(e){YU.consoleLogService.warning(`Error reading from clipboard: ${e}`)}finally{e.document.bo…"
+            },
+            {
+              "path": "content/bootstrap-autofill-overlay-notifications.js",
+              "line": 3824,
+              "column": 20,
+              "offset": 374855,
+              "length": 43,
+              "excerpt": "return globalContext.document.execCommand(\"paste\") ? textareaElement.value : \"\";"
+            },
+            {
+              "path": "content/bootstrap-autofill-overlay-menu.js",
+              "line": 4562,
+              "column": 20,
+              "offset": 405496,
+              "length": 43,
+              "excerpt": "return globalContext.document.execCommand(\"paste\") ? textareaElement.value : \"\";"
+            },
+            {
+              "path": "content/bootstrap-autofill-overlay.js",
+              "line": 4562,
+              "column": 20,
+              "offset": 405496,
+              "length": 43,
+              "excerpt": "return globalContext.document.execCommand(\"paste\") ? textareaElement.value : \"\";"
+            },
+            {
+              "path": "overlay/menu.js",
+              "line": 1742,
+              "column": 20,
+              "offset": 120269,
+              "length": 43,
+              "excerpt": "return globalContext.document.execCommand(\"paste\") ? textareaElement.value : \"\";"
+            },
+            {
+              "path": "assets/popup/app.js",
+              "line": 692,
+              "column": 1201276,
+              "offset": 4607099,
+              "length": 31,
+              "excerpt": "…ody.appendChild(t),t.focus();try{return e.document.execCommand(\"paste\")?t.value:\"\"}catch(e){s.consoleLogService.warning(`Error reading from clipboard: ${e}`)}finally{e.document.bod…"
+            },
+            {
+              "path": "offscreen-document/offscreen-document.js",
+              "line": 2,
+              "column": 37426,
+              "offset": 37501,
+              "length": 31,
+              "excerpt": "…ody.appendChild(t),t.focus();try{return e.document.execCommand(\"paste\")?t.value:\"\"}catch(e){ee.consoleLogService.warning(`Error reading from clipboard: ${e}`)}finally{e.document.bo…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "inject-code-string",
+          "axis": "code",
+          "category": "remote-code",
+          "severity": "medium",
+          "points": 8,
+          "title": "Builds code as text and injects it into pages",
+          "detail": "tabs.executeScript is called with code assembled at run time instead of a file from the package. Check where the text comes from.",
+          "api": null,
+          "attack": null,
+          "count": 7,
+          "evidence": [
+            {
+              "path": "background.js",
+              "line": 2,
+              "column": 3088958,
+              "offset": 3089025,
+              "length": 83,
+              "excerpt": "…?void 0:i.result}return new Promise(i=>{chrome.tabs.executeScript(e,{code:`(${t.toString()})()`},e=>i(null==e?void 0:e[0]))})})}static browserAutofillSettingsOverridden(){return aF…"
+            },
+            {
+              "path": "content/bootstrap-autofill-overlay-notifications.js",
+              "line": 5422,
+              "column": 17,
+              "offset": 447175,
+              "length": 152,
+              "excerpt": "chrome.tabs.executeScript(tabId, { code: `(${func.toString()})()` }, (results) => resolve(results === null || results === void 0 ? void 0 :…"
+            },
+            {
+              "path": "content/bootstrap-autofill-overlay-menu.js",
+              "line": 6160,
+              "column": 17,
+              "offset": 477816,
+              "length": 152,
+              "excerpt": "chrome.tabs.executeScript(tabId, { code: `(${func.toString()})()` }, (results) => resolve(results === null || results === void 0 ? void 0 :…"
+            },
+            {
+              "path": "content/bootstrap-autofill-overlay.js",
+              "line": 6160,
+              "column": 17,
+              "offset": 477816,
+              "length": 152,
+              "excerpt": "chrome.tabs.executeScript(tabId, { code: `(${func.toString()})()` }, (results) => resolve(results === null || results === void 0 ? void 0 :…"
+            },
+            {
+              "path": "overlay/menu.js",
+              "line": 3340,
+              "column": 17,
+              "offset": 192589,
+              "length": 152,
+              "excerpt": "chrome.tabs.executeScript(tabId, { code: `(${func.toString()})()` }, (results) => resolve(results === null || results === void 0 ? void 0 :…"
+            },
+            {
+              "path": "assets/popup/app.js",
+              "line": 692,
+              "column": 1190266,
+              "offset": 4596089,
+              "length": 83,
+              "excerpt": "…?void 0:i.result}return new Promise(i=>{chrome.tabs.executeScript(e,{code:`(${t.toString()})()`},e=>i(null==e?void 0:e[0]))})})}static browserAutofillSettingsOverridden(){return u(…"
+            },
+            {
+              "path": "offscreen-document/offscreen-document.js",
+              "line": 2,
+              "column": 62445,
+              "offset": 62520,
+              "length": 83,
+              "excerpt": "…?void 0:r.result}return new Promise(r=>{chrome.tabs.executeScript(e,{code:`(${t.toString()})()`},e=>r(null==e?void 0:e[0]))})})}static browserAutofillSettingsOverridden(){return ce…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "native-message",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "medium",
+          "points": 8,
+          "title": "Talks to a program on the computer",
+          "detail": "Find out which program this is and review it as well. Fossick can only see the extension's side.",
+          "api": null,
+          "attack": null,
+          "count": 28,
+          "evidence": [
+            {
+              "path": "background.js",
+              "line": 2,
+              "column": 3061621,
+              "offset": 3061688,
+              "length": 89,
+              "excerpt": "…(Math.random()*Number.MAX_SAFE_INTEGER);browser.runtime.sendNativeMessage(GU,{id:r,command:e,data:t,responseData:null},e=>{i(e)})}):Promise.resolve(null)}static sendBiometricsComma…"
+            },
+            {
+              "path": "background.js",
+              "line": 2,
+              "column": 3061873,
+              "offset": 3061940,
+              "length": 93,
+              "excerpt": "…turn null;const r=yield new Promise(i=>{browser.runtime.sendNativeMessage(GU,{command:e,userId:t,messageId:0,timestamp:Date.now()},i)});return null!==(i=null==r?void 0:r.message)&&…"
+            },
+            {
+              "path": "background.js",
+              "line": 2,
+              "column": 3087150,
+              "offset": 3087217,
+              "length": 31,
+              "excerpt": "…runtime.connectNative(e):sF.isChromeApi?chrome.runtime.connectNative(e):void 0}static requestPermission(e){return sF.isWebExtensionsApi?browser.permissions.request(e):new Promise(t…"
+            },
+            {
+              "path": "background.js",
+              "line": 2,
+              "column": 3087102,
+              "offset": 3087169,
+              "length": 32,
+              "excerpt": "…tNative(e){return sF.isWebExtensionsApi?browser.runtime.connectNative(e):sF.isChromeApi?chrome.runtime.connectNative(e):void 0}static requestPermission(e){return sF.isWebExtensions…"
+            },
+            {
+              "path": "content/bootstrap-autofill-overlay-notifications.js",
+              "line": 3283,
+              "column": 13,
+              "offset": 354323,
+              "length": 270,
+              "excerpt": "browser.runtime.sendNativeMessage(SafariNativeApplication, {"
+            },
+            {
+              "path": "content/bootstrap-autofill-overlay-notifications.js",
+              "line": 3307,
+              "column": 17,
+              "offset": 355288,
+              "length": 239,
+              "excerpt": "browser.runtime.sendNativeMessage(SafariNativeApplication,"
+            },
+            {
+              "path": "content/bootstrap-autofill-overlay-notifications.js",
+              "line": 5292,
+              "column": 20,
+              "offset": 441462,
+              "length": 41,
+              "excerpt": "return chrome.runtime.connectNative(application);"
+            },
+            {
+              "path": "content/bootstrap-autofill-overlay-notifications.js",
+              "line": 5289,
+              "column": 20,
+              "offset": 441346,
+              "length": 42,
+              "excerpt": "return browser.runtime.connectNative(application);"
+            },
+            {
+              "path": "content/bootstrap-autofill-overlay-menu.js",
+              "line": 4428,
+              "column": 13,
+              "offset": 399419,
+              "length": 270,
+              "excerpt": "browser.runtime.sendNativeMessage(SafariNativeApplication, {"
+            },
+            {
+              "path": "content/bootstrap-autofill-overlay-menu.js",
+              "line": 4452,
+              "column": 17,
+              "offset": 400384,
+              "length": 239,
+              "excerpt": "browser.runtime.sendNativeMessage(SafariNativeApplication,"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "screen-capture",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "medium",
+          "points": 8,
+          "title": "Captures what is on screen",
+          "detail": "Screenshots or recordings of tabs can include anything visible. Check when it happens and where the image goes.",
+          "api": null,
+          "attack": null,
+          "count": 7,
+          "evidence": [
+            {
+              "path": "background.js",
+              "line": 2,
+              "column": 3088201,
+              "offset": 3088268,
+              "length": 52,
+              "excerpt": "…tureVisibleTab(){return new Promise(e=>{chrome.tabs.captureVisibleTab(null,{format:\"png\"},e)})}static executeScriptInTab(e,t,i){if(sF.isManifestVersion(3)){let r;return r=\"number\"=…"
+            },
+            {
+              "path": "content/bootstrap-autofill-overlay-notifications.js",
+              "line": 5367,
+              "column": 13,
+              "offset": 444500,
+              "length": 63,
+              "excerpt": "chrome.tabs.captureVisibleTab(null, { format: \"png\" }, resolve);"
+            },
+            {
+              "path": "content/bootstrap-autofill-overlay-menu.js",
+              "line": 6105,
+              "column": 13,
+              "offset": 475141,
+              "length": 63,
+              "excerpt": "chrome.tabs.captureVisibleTab(null, { format: \"png\" }, resolve);"
+            },
+            {
+              "path": "content/bootstrap-autofill-overlay.js",
+              "line": 6105,
+              "column": 13,
+              "offset": 475141,
+              "length": 63,
+              "excerpt": "chrome.tabs.captureVisibleTab(null, { format: \"png\" }, resolve);"
+            },
+            {
+              "path": "overlay/menu.js",
+              "line": 3285,
+              "column": 13,
+              "offset": 189914,
+              "length": 63,
+              "excerpt": "chrome.tabs.captureVisibleTab(null, { format: \"png\" }, resolve);"
+            },
+            {
+              "path": "assets/popup/app.js",
+              "line": 692,
+              "column": 1189512,
+              "offset": 4595335,
+              "length": 52,
+              "excerpt": "…tureVisibleTab(){return new Promise(e=>{chrome.tabs.captureVisibleTab(null,{format:\"png\"},e)})}static executeScriptInTab(e,t,i){if(d.isManifestVersion(3)){let n;return n=\"number\"==…"
+            },
+            {
+              "path": "offscreen-document/offscreen-document.js",
+              "line": 2,
+              "column": 61688,
+              "offset": 61763,
+              "length": 52,
+              "excerpt": "…tureVisibleTab(){return new Promise(e=>{chrome.tabs.captureVisibleTab(null,{format:\"png\"},e)})}static executeScriptInTab(e,t,r){if(ue.isManifestVersion(3)){let n;return n=\"number\"=…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "network-paste",
+          "axis": "code",
+          "category": "network",
+          "severity": "medium",
+          "points": 8,
+          "title": "Refers to a paste or raw file host",
+          "detail": "Content on these hosts can change at any time and is sometimes used to deliver settings or code. Found: raw.githubusercontent.com.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "background.js",
+              "line": 2,
+              "column": 3366925,
+              "offset": 3366992,
+              "length": 111,
+              "excerpt": "https://raw.githubusercontent.com/Phishing-Database/checksums/refs/heads/master/phishing-links-ACTIVE.txt.md5"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "library:@angular/core@21.2.17",
+          "axis": "code",
+          "category": "libraries",
+          "severity": "medium",
+          "points": 8,
+          "title": "@angular/core 21.2.17 has 1 known vulnerability",
+          "detail": "Angular: Sanitization bypass via directive host bindings on concrete host elements in @angular/core and @angular/compiler. Whether it can be exploited here depends on how the library is used.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "assets/popup/vendor-angular.js",
+              "line": null,
+              "column": null,
+              "offset": null,
+              "length": null,
+              "excerpt": "Found by file content"
+            }
+          ],
+          "links": [
+            "https://github.com/angular/angular/security/advisories/GHSA-hh8m-fm6v-7cvg",
+            "https://github.com/angular/angular/issues/69550",
+            "https://github.com/angular/angular/pull/69558"
+          ]
+        },
+        {
+          "id": "permission:privacy",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 4,
+          "title": "Can change browser privacy settings, if you agree later",
+          "detail": "Change browser privacy settings, such as Safe Browsing and password saving. The browser asks before granting it.",
+          "api": "privacy",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 86,
+              "column": 5,
+              "offset": 1824,
+              "length": 9,
+              "excerpt": "\"privacy\""
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:activeTab",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "low",
+          "points": 2,
+          "title": "Can reach the current tab when you click the extension",
+          "detail": "Reach the current tab when you click the extension.",
+          "api": "activeTab",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 67,
+              "column": 5,
+              "offset": 1471,
+              "length": 11,
+              "excerpt": "\"activeTab\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:clipboardWrite",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "low",
+          "points": 2,
+          "title": "Can replace what is on the clipboard",
+          "detail": "Replace what is on the clipboard.",
+          "api": "clipboardWrite",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 70,
+              "column": 5,
+              "offset": 1523,
+              "length": 16,
+              "excerpt": "\"clipboardWrite\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:idle",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "low",
+          "points": 2,
+          "title": "Can see when the computer is idle or locked",
+          "detail": "See when the computer is idle or locked.",
+          "api": "idle",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 72,
+              "column": 5,
+              "offset": 1565,
+              "length": 6,
+              "excerpt": "\"idle\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:notifications",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "low",
+          "points": 2,
+          "title": "Can show desktop notifications",
+          "detail": "Show desktop notifications.",
+          "api": "notifications",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 82,
+              "column": 5,
+              "offset": 1748,
+              "length": 15,
+              "excerpt": "\"notifications\""
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:offscreen",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "low",
+          "points": 2,
+          "title": "Can run hidden pages in the background",
+          "detail": "Run hidden pages in the background.",
+          "api": "offscreen",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 73,
+              "column": 5,
+              "offset": 1577,
+              "length": 11,
+              "excerpt": "\"offscreen\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "content-early",
+          "axis": "access",
+          "category": "content-scripts",
+          "severity": "low",
+          "points": 2,
+          "title": "Runs before the page loads, in every frame",
+          "detail": "The scripts start first and also run inside embedded frames, such as payment and sign-in forms.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 34,
+              "column": 17,
+              "offset": 815,
+              "length": 16,
+              "excerpt": "\"run_at\": \"document_start\""
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "look-alike",
+          "axis": "code",
+          "category": "network",
+          "severity": "low",
+          "points": 2,
+          "title": "Outside address that resembles the extension's own name",
+          "detail": "Attackers register names like the developer's to blend in. Check that these belong to the developer: api.bitwarden-gov.com, api.bitwarden.eu, events.bitwarden-gov.com, events.bitwarden.eu, icons.bitwarden-gov.com, icons.bitwarden.eu and 9 more.",
+          "api": null,
+          "attack": null,
+          "count": 15,
+          "evidence": [
+            {
+              "path": "background.js",
+              "line": null,
+              "column": null,
+              "offset": null,
+              "length": null,
+              "excerpt": "https://api.bitwarden-gov.com/"
+            },
+            {
+              "path": "background.js",
+              "line": null,
+              "column": null,
+              "offset": null,
+              "length": null,
+              "excerpt": "https://api.bitwarden.eu/"
+            },
+            {
+              "path": "background.js",
+              "line": null,
+              "column": null,
+              "offset": null,
+              "length": null,
+              "excerpt": "https://events.bitwarden-gov.com/"
+            },
+            {
+              "path": "background.js",
+              "line": null,
+              "column": null,
+              "offset": null,
+              "length": null,
+              "excerpt": "https://events.bitwarden.eu/"
+            },
+            {
+              "path": "background.js",
+              "line": null,
+              "column": null,
+              "offset": null,
+              "length": null,
+              "excerpt": "https://icons.bitwarden-gov.com/"
+            },
+            {
+              "path": "background.js",
+              "line": null,
+              "column": null,
+              "offset": null,
+              "length": null,
+              "excerpt": "https://icons.bitwarden.eu/"
+            },
+            {
+              "path": "background.js",
+              "line": null,
+              "column": null,
+              "offset": null,
+              "length": null,
+              "excerpt": "https://icons.bitwarden.net/"
+            },
+            {
+              "path": "background.js",
+              "line": null,
+              "column": null,
+              "offset": null,
+              "length": null,
+              "excerpt": "https://identity.bitwarden-gov.com/"
+            },
+            {
+              "path": "background.js",
+              "line": null,
+              "column": null,
+              "offset": null,
+              "length": null,
+              "excerpt": "https://identity.bitwarden.eu/"
+            },
+            {
+              "path": "background.js",
+              "line": null,
+              "column": null,
+              "offset": null,
+              "length": null,
+              "excerpt": "https://notifications.bitwarden-gov.com/"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "eval",
+          "axis": "code",
+          "category": "remote-code",
+          "severity": "low",
+          "points": 2,
+          "title": "Runs text as code",
+          "detail": "eval or the Function constructor turns a string into running code. If that string can come from a server or a page, so can the behaviour. This extension's policy blocks it on its own pages, so these are probably unused library fallbacks.",
+          "api": null,
+          "attack": null,
+          "count": 5,
+          "evidence": [
+            {
+              "path": "background.js",
+              "line": 2,
+              "column": 212088,
+              "offset": 212155,
+              "length": 171,
+              "excerpt": "…ength),l=[],c=0;c<o;c++)l[c]=\"$\"+c;if(a=Function(\"binder\",\"return function (\"+function(e){for(var t=\"\",i=0;i<e.length;i+=1)t+=e[i],i+1<e.length&&(t+=\",\");return t}(l)+\"){ return bi…"
+            },
+            {
+              "path": "content/bootstrap-autofill-overlay-notifications.js",
+              "line": 342,
+              "column": 1136,
+              "offset": 75579,
+              "length": 103,
+              "excerpt": "…ndLength;i++){boundArgs[i]='$'+i;}bound=Function('binder','return function ('+joiny(boundArgs,',')+'){ return binder.apply(this,arguments); }')(binder);if(target.prototype){var Emp…"
+            },
+            {
+              "path": "content/bootstrap-autofill-overlay-menu.js",
+              "line": 342,
+              "column": 1136,
+              "offset": 75579,
+              "length": 103,
+              "excerpt": "…ndLength;i++){boundArgs[i]='$'+i;}bound=Function('binder','return function ('+joiny(boundArgs,',')+'){ return binder.apply(this,arguments); }')(binder);if(target.prototype){var Emp…"
+            },
+            {
+              "path": "content/bootstrap-autofill-overlay.js",
+              "line": 342,
+              "column": 1136,
+              "offset": 75579,
+              "length": 103,
+              "excerpt": "…ndLength;i++){boundArgs[i]='$'+i;}bound=Function('binder','return function ('+joiny(boundArgs,',')+'){ return binder.apply(this,arguments); }')(binder);if(target.prototype){var Emp…"
+            },
+            {
+              "path": "assets/popup/vendor.js",
+              "line": 2,
+              "column": 305859,
+              "offset": 305922,
+              "length": 175,
+              "excerpt": "…ength),l=[],c=0;c<s;c++)l[c]=\"$\"+c;if(i=Function(\"binder\",\"return function (\"+function(e,t){for(var a=\"\",r=0;r<e.length;r+=1)a+=e[r],r+1<e.length&&(a+=t);return a}(l,\",\")+\"){ retur…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "message-no-origin",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Accepts window messages without an obvious origin check",
+          "detail": "Any page or frame can post a message. The handler doesn't appear to check who sent it.",
+          "api": null,
+          "attack": null,
+          "count": 4,
+          "evidence": [
+            {
+              "path": "background.js",
+              "line": 2,
+              "column": 495463,
+              "offset": 495530,
+              "length": 162,
+              "excerpt": "…on(e){e===self?t.seedFile=function(e,t){self.addEventListener(\"message\",function e(i){var r=i.data;r.forge&&r.forge.prng&&(self.removeEventListener(\"message\",e),t(r.forge.prng.err,…"
+            },
+            {
+              "path": "background.js",
+              "line": 2,
+              "column": 593965,
+              "offset": 594032,
+              "length": 117,
+              "excerpt": "…reateObjectURL(new Blob([\"(\",function(){self.addEventListener(\"message\",function(e){for(var t=Date.now(),i=t+4;Date.now()<i;);self.postMessage({st:t,et:i})})}.toString(),\")()\"],{ty…"
+            },
+            {
+              "path": "assets/popup/vendor.js",
+              "line": 2,
+              "column": 720410,
+              "offset": 720473,
+              "length": 162,
+              "excerpt": "…e){if(e===self)t.seedFile=function(e,t){self.addEventListener(\"message\",function e(a){var r=a.data;r.forge&&r.forge.prng&&(self.removeEventListener(\"message\",e),t(r.forge.prng.err,…"
+            },
+            {
+              "path": "assets/popup/vendor.js",
+              "line": 2,
+              "column": 819060,
+              "offset": 819123,
+              "length": 117,
+              "excerpt": "…reateObjectURL(new Blob([\"(\",function(){self.addEventListener(\"message\",function(e){for(var t=Date.now(),a=t+4;Date.now()<a;);self.postMessage({st:t,et:a})})}.toString(),\")()\"],{ty…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "request-headers",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Reads or changes request headers",
+          "detail": "Headers can carry sign-in tokens.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "background.js",
+              "line": 2,
+              "column": 3259792,
+              "offset": 3259859,
+              "length": 148,
+              "excerpt": "…dersReceived=e=>{this.recordHeaders(e)},this.webRequest.onHeadersReceived.addListener(this.handleHeadersReceived,{urls:[\"<all_urls>\"],types:[\"main_frame\",\"sub_frame\"]},[\"responseHe…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "html-sink",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Writes HTML built at run time",
+          "detail": "If page or server content reaches innerHTML unfiltered, it can lead to script injection. Common in ordinary code, so treat this as a pointer for manual review.",
+          "api": null,
+          "attack": null,
+          "count": 10,
+          "evidence": [
+            {
+              "path": "content/bootstrap-autofill-overlay-notifications.js",
+              "line": 16,
+              "column": 14614,
+              "offset": 15248,
+              "length": 13,
+              "excerpt": "…t,this.namespaceURI,this.localName);for(k.innerHTML=e;0<h.childNodes.length;)u.call(h,h.childNodes[0]);for(e=g?k.content:k;0<e.childNodes.length;)r.call(h,e.childNodes[0]);}});});E…"
+            },
+            {
+              "path": "content/bootstrap-autofill-overlay-menu.js",
+              "line": 16,
+              "column": 14614,
+              "offset": 15248,
+              "length": 13,
+              "excerpt": "…t,this.namespaceURI,this.localName);for(k.innerHTML=e;0<h.childNodes.length;)u.call(h,h.childNodes[0]);for(e=g?k.content:k;0<e.childNodes.length;)r.call(h,e.childNodes[0]);}});});E…"
+            },
+            {
+              "path": "content/bootstrap-autofill-overlay.js",
+              "line": 16,
+              "column": 14614,
+              "offset": 15248,
+              "length": 13,
+              "excerpt": "…t,this.namespaceURI,this.localName);for(k.innerHTML=e;0<h.childNodes.length;)u.call(h,h.childNodes[0]);for(e=g?k.content:k;0<e.childNodes.length;)r.call(h,e.childNodes[0]);}});});E…"
+            },
+            {
+              "path": "overlay/menu-list.js",
+              "line": 16,
+              "column": 14614,
+              "offset": 15248,
+              "length": 13,
+              "excerpt": "…t,this.namespaceURI,this.localName);for(k.innerHTML=e;0<h.childNodes.length;)u.call(h,h.childNodes[0]);for(e=g?k.content:k;0<e.childNodes.length;)r.call(h,e.childNodes[0]);}});});E…"
+            },
+            {
+              "path": "overlay/menu-list.js",
+              "line": 145,
+              "column": 3183,
+              "offset": 56933,
+              "length": 13,
+              "excerpt": "…html_l.createElement(\"template\");return s.innerHTML=t,s;}}function M(t,i,s=t,e){if(i===E)return i;let h=void 0!==e?s._$Co?.[e]:s._$Cl;const o=lit_html_a(i)?void 0:i._$litDirective$…"
+            },
+            {
+              "path": "overlay/menu-button.js",
+              "line": 16,
+              "column": 14614,
+              "offset": 15248,
+              "length": 13,
+              "excerpt": "…t,this.namespaceURI,this.localName);for(k.innerHTML=e;0<h.childNodes.length;)u.call(h,h.childNodes[0]);for(e=g?k.content:k;0<e.childNodes.length;)r.call(h,e.childNodes[0]);}});});E…"
+            },
+            {
+              "path": "assets/popup/vendor.js",
+              "line": 2,
+              "column": 1973013,
+              "offset": 1973076,
+              "length": 129,
+              "excerpt": "…cape=(0,r.hFB)(!0),(0,i.QZP)(()=>{var e;this.element.nativeElement.innerHTML=this.escape()?(e=this.ngItemLabel())&&ue.test(e)?e.replace(ce,e=>de[e]):e:this.ngItemLabel()})}static{t…"
+            },
+            {
+              "path": "assets/popup/vendor-angular.js",
+              "line": 2,
+              "column": 174910,
+              "offset": 174981,
+              "length": 20,
+              "excerpt": "…t,e,n){const i=n.sanitize(r.WPN.HTML,e);t.innerHTML=o(i||\"\")}},4335:function(t,e,n){n.d(e,{yg:function(){return F},uv:function(){return B},Gj:function(){return q},E$:function(){ret…"
+            },
+            {
+              "path": "assets/popup/vendor-angular.js",
+              "line": 2,
+              "column": 288735,
+              "offset": 288806,
+              "length": 17,
+              "excerpt": "…cument.createElement(\"template\");return e.innerHTML=nn(t),e}}const Dn=/^(?!javascript:)(?:[a-z0-9+.-]+:|[^&:\\/?#]*(?:[\\/?#]|$))/i;function En(t){return(t=String(t)).match(Dn)?t:\"un…"
+            },
+            {
+              "path": "notification/bar.js",
+              "line": 102,
+              "column": 3183,
+              "offset": 32998,
+              "length": 13,
+              "excerpt": "…html_l.createElement(\"template\");return s.innerHTML=t,s;}}function M(t,i,s=t,e){if(i===E)return i;let h=void 0!==e?s._$Co?.[e]:s._$Cl;const o=lit_html_a(i)?void 0:i._$litDirective$…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "password-field",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Looks for password fields",
+          "detail": "Expected in a password manager. Worth a close look in anything else.",
+          "api": null,
+          "attack": null,
+          "count": 5,
+          "evidence": [
+            {
+              "path": "content/bootstrap-autofill-overlay-notifications.js",
+              "line": 27467,
+              "column": 89,
+              "offset": 1713626,
+              "length": 22,
+              "excerpt": "…y(globalThis.document.documentElement, `input[type=\"password\"]`, (element) => elementIsInputElement(element) && element.type === \"password\")) === null || _a === void 0 ? void 0 : _…"
+            },
+            {
+              "path": "content/bootstrap-autofill-overlay-menu.js",
+              "line": 28670,
+              "column": 89,
+              "offset": 1764660,
+              "length": 22,
+              "excerpt": "…y(globalThis.document.documentElement, `input[type=\"password\"]`, (element) => elementIsInputElement(element) && element.type === \"password\")) === null || _a === void 0 ? void 0 : _…"
+            },
+            {
+              "path": "content/bootstrap-autofill-overlay.js",
+              "line": 28998,
+              "column": 89,
+              "offset": 1780108,
+              "length": 22,
+              "excerpt": "…y(globalThis.document.documentElement, `input[type=\"password\"]`, (element) => elementIsInputElement(element) && element.type === \"password\")) === null || _a === void 0 ? void 0 : _…"
+            },
+            {
+              "path": "content/bootstrap-autofill.js",
+              "line": 4826,
+              "column": 89,
+              "offset": 193054,
+              "length": 22,
+              "excerpt": "…y(globalThis.document.documentElement, `input[type=\"password\"]`, (element) => elementIsInputElement(element) && element.type === \"password\")) === null || _a === void 0 ? void 0 : _…"
+            },
+            {
+              "path": "content/auto-submit-login.js",
+              "line": 4164,
+              "column": 89,
+              "offset": 162807,
+              "length": 22,
+              "excerpt": "…y(globalThis.document.documentElement, `input[type=\"password\"]`, (element) => elementIsInputElement(element) && element.type === \"password\")) === null || _a === void 0 ? void 0 : _…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "key-listener",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Listens for key presses",
+          "detail": "Most often used for keyboard shortcuts. It matters more in a script that runs on every page.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "assets/popup/app.js",
+              "line": 686,
+              "column": 269609,
+              "offset": 2953505,
+              "length": 107,
+              "excerpt": "…or(e){this.injector=e,this.modalList=[],document.addEventListener(\"keyup\",e=>{\"Escape\"===e.key&&this.modalCount>0&&this.topModal.instance.close()})}get modalCount(){return this.mod…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "network-insecure",
+          "axis": "code",
+          "category": "network",
+          "severity": "low",
+          "points": 2,
+          "title": "Has unencrypted web addresses",
+          "detail": "Anything loaded over http:// can be read or changed in transit. Some may be plain links. Found: phishing.testcategory.com.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "background.js",
+              "line": 2,
+              "column": 3375921,
+              "offset": 3375988,
+              "length": 34,
+              "excerpt": "http://phishing.testcategory.com/"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "wasm",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "info",
+          "points": 0,
+          "title": "Runs WebAssembly",
+          "detail": "Compiled code is much harder to review than JavaScript, and Fossick does not analyse it.",
+          "api": null,
+          "attack": null,
+          "count": 4,
+          "evidence": [
+            {
+              "path": "background.js",
+              "line": 2,
+              "column": 1557656,
+              "offset": 1557723,
+              "length": 28,
+              "excerpt": "…=()=>a.then(e=>e.arrayBuffer()).then(e=>WebAssembly.instantiate(e,n)).then(t=>Object.assign(e,t.instance.exports));return a.then(t=>\"function\"==typeof WebAssembly.instantiateStream…"
+            },
+            {
+              "path": "background.js",
+              "line": 2,
+              "column": 1557800,
+              "offset": 1557867,
+              "length": 37,
+              "excerpt": "…typeof WebAssembly.instantiateStreaming?WebAssembly.instantiateStreaming(t,n).then(t=>Object.assign(e,t.instance.exports),e=>{if(\"application/wasm\"!==t.headers.get(\"Content-Type\"))…"
+            },
+            {
+              "path": "popup/main.js",
+              "line": 1,
+              "column": 2582,
+              "offset": 2581,
+              "length": 28,
+              "excerpt": "…arrayBuffer()}).then(function(e){return WebAssembly.instantiate(e,r)}).then(function(t){return Object.assign(e,t.instance.exports)})};return i.then(function(t){return\"function\"==ty…"
+            },
+            {
+              "path": "popup/main.js",
+              "line": 1,
+              "column": 2760,
+              "offset": 2759,
+              "length": 37,
+              "excerpt": "…typeof WebAssembly.instantiateStreaming?WebAssembly.instantiateStreaming(t,r).then(function(t){return Object.assign(e,t.instance.exports)},function(e){if(\"application/wasm\"!==t.hea…"
+            }
+          ],
+          "links": []
+        }
+      ],
+      "permissions": [
+        {
+          "name": "clipboardRead",
+          "severity": "high",
+          "summary": "Read whatever has been copied, such as passwords and tokens.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "nativeMessaging",
+          "severity": "high",
+          "summary": "Exchange messages with a program installed on the computer, outside the browser sandbox.",
+          "optional": true,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "webRequestAuthProvider",
+          "severity": "high",
+          "summary": "Answer HTTP and proxy sign-in prompts.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "privacy",
+          "severity": "medium",
+          "summary": "Change browser privacy settings, such as Safe Browsing and password saving.",
+          "optional": true,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "scripting",
+          "severity": "medium",
+          "summary": "Run code inside pages on the sites it can reach.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "tabs",
+          "severity": "medium",
+          "summary": "See the address and title of every open tab.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        },
+        {
+          "name": "webNavigation",
+          "severity": "medium",
+          "summary": "See every page visit as it happens.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "webRequest",
+          "severity": "medium",
+          "summary": "Watch network requests for the sites it can reach.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "activeTab",
+          "severity": "low",
+          "summary": "Reach the current tab when you click the extension.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        },
+        {
+          "name": "clipboardWrite",
+          "severity": "low",
+          "summary": "Replace what is on the clipboard.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        },
+        {
+          "name": "idle",
+          "severity": "low",
+          "summary": "See when the computer is idle or locked.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "notifications",
+          "severity": "low",
+          "summary": "Show desktop notifications.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "offscreen",
+          "severity": "low",
+          "summary": "Run hidden pages in the background.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "alarms",
+          "severity": "info",
+          "summary": "Run code on a timer.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "contextMenus",
+          "severity": "info",
+          "summary": "Add items to the right-click menu.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "sidePanel",
+          "severity": "info",
+          "summary": "Show a side panel.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        },
+        {
+          "name": "storage",
+          "severity": "info",
+          "summary": "Save its own settings.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        },
+        {
+          "name": "unlimitedStorage",
+          "severity": "info",
+          "summary": "Save more of its own data than the usual limit.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        }
+      ],
+      "hosts": [
+        {
+          "pattern": "https://*/*",
+          "scope": "all",
+          "host": "every site",
+          "sensitive": null,
+          "from": "host permission"
+        },
+        {
+          "pattern": "http://*/*",
+          "scope": "all",
+          "host": "every site",
+          "sensitive": null,
+          "from": "host permission"
+        },
+        {
+          "pattern": "*://*/*",
+          "scope": "all",
+          "host": "every site",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "file:///*",
+          "scope": "file",
+          "host": "local files",
+          "sensitive": null,
+          "from": "content script"
+        }
+      ],
+      "contentScripts": [
+        {
+          "matches": [
+            "*://*/*",
+            "file:///*"
+          ],
+          "excludeMatches": [
+            "*://*/*.xml*",
+            "file:///*.xml*"
+          ],
+          "js": [
+            "content/content-message-handler.js"
+          ],
+          "css": [],
+          "runAt": "document_start",
+          "allFrames": false,
+          "world": "ISOLATED",
+          "scope": "all"
+        },
+        {
+          "matches": [
+            "*://*/*",
+            "file:///*"
+          ],
+          "excludeMatches": [
+            "*://*/*.xml*",
+            "file:///*.xml*"
+          ],
+          "js": [
+            "content/trigger-autofill-script-injection.js"
+          ],
+          "css": [
+            "content/autofill.css"
+          ],
+          "runAt": "document_start",
+          "allFrames": true,
+          "world": "ISOLATED",
+          "scope": "all"
+        }
+      ],
+      "csp": [
+        {
+          "scope": "extension pages",
+          "declared": true,
+          "raw": "script-src 'self' 'wasm-unsafe-eval'; object-src 'self'",
+          "directives": [
+            {
+              "name": "script-src",
+              "values": [
+                "'self'",
+                "'wasm-unsafe-eval'"
+              ]
+            },
+            {
+              "name": "object-src",
+              "values": [
+                "'self'"
+              ]
+            }
+          ]
+        },
+        {
+          "scope": "sandboxed pages",
+          "declared": true,
+          "raw": "sandbox allow-scripts; script-src 'self'",
+          "directives": [
+            {
+              "name": "sandbox",
+              "values": [
+                "allow-scripts"
+              ]
+            },
+            {
+              "name": "script-src",
+              "values": [
+                "'self'"
+              ]
+            }
+          ]
+        }
+      ],
+      "endpoints": [
+        {
+          "host": "api.pwnedpasswords.com",
+          "called": true,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://api.pwnedpasswords.com/range/"
+          ],
+          "files": [
+            "background.js",
+            "assets/popup/app.js"
+          ]
+        },
+        {
+          "host": "addons.mozilla.org",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://addons.mozilla.org/en-US/firefox/addon/bitwarden-password-manager/"
+          ],
+          "files": [
+            "assets/popup/app.js"
+          ]
+        },
+        {
+          "host": "addons.opera.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://addons.opera.com/en/extensions/details/bitwarden-free-password-manager/"
+          ],
+          "files": [
+            "assets/popup/app.js"
+          ]
+        },
+        {
+          "host": "aka.ms",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://aka.ms/signalr-core-differences"
+          ],
+          "files": [
+            "background.js",
+            "assets/popup/vendor.js"
+          ]
+        },
+        {
+          "host": "api.bitwarden-gov.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://api.bitwarden-gov.com/"
+          ],
+          "files": [
+            "background.js",
+            "assets/popup/app.js"
+          ]
+        },
+        {
+          "host": "api.bitwarden.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://api.bitwarden.com/"
+          ],
+          "files": [
+            "background.js",
+            "assets/popup/app.js"
+          ]
+        },
+        {
+          "host": "api.bitwarden.eu",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://api.bitwarden.eu/"
+          ],
+          "files": [
+            "background.js",
+            "assets/popup/app.js"
+          ]
+        },
+        {
+          "host": "api.fastmail.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://api.fastmail.com/"
+          ],
+          "files": [
+            "background.js",
+            "assets/popup/app.js"
+          ]
+        },
+        {
+          "host": "api.forwardemail.net",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://api.forwardemail.net/"
+          ],
+          "files": [
+            "background.js",
+            "assets/popup/app.js"
+          ]
+        },
+        {
+          "host": "app.addy.io",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://app.addy.io/"
+          ],
+          "files": [
+            "background.js",
+            "assets/popup/app.js"
+          ]
+        },
+        {
+          "host": "app.simplelogin.io",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://app.simplelogin.io/"
+          ],
+          "files": [
+            "background.js",
+            "assets/popup/app.js"
+          ]
+        },
+        {
+          "host": "apps.apple.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://apps.apple.com/app/bitwarden/id1352778147",
+            "https://apps.apple.com/app/bitwarden-password-manager/id1137397744"
+          ],
+          "files": [
+            "assets/popup/app.js"
+          ]
+        },
+        {
+          "host": "assets.bitwarden.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://assets.bitwarden.com/security/v1/link-blocklist.txt",
+            "https://assets.bitwarden.com/security/v1/manifest.json",
+            "https://assets.bitwarden.com/security/v1/"
+          ],
+          "files": [
+            "background.js"
+          ]
+        },
+        {
+          "host": "bitwarden.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://bitwarden.com/help/export-your-data/",
+            "https://bitwarden.com/help/import-from-chrome/",
+            "https://bitwarden.com/help/import-from-1password/",
+            "https://bitwarden.com/help/import-from-firefox/",
+            "https://bitwarden.com/help/import-from-keeper/"
+          ],
+          "files": [
+            "background.js",
+            "content/fido2-content-script.js",
+            "content/autofiller.js"
+          ]
+        },
+        {
+          "host": "bitwarden.github.io",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://bitwarden.github.io/phishing-test-page/inf-load/"
+          ],
+          "files": [
+            "background.js"
+          ]
+        },
+        {
+          "host": "chromewebstore.google.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://chromewebstore.google.com/detail/bitwarden-free-password-m/nngceckbapebfimnlniiiahkandclblb/reviews"
+          ],
+          "files": [
+            "assets/popup/app.js"
+          ]
+        },
+        {
+          "host": "content.googleapis.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://content.googleapis.com/"
+          ],
+          "files": [
+            "assets/popup/app.js"
+          ]
+        },
+        {
+          "host": "events.bitwarden-gov.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://events.bitwarden-gov.com/"
+          ],
+          "files": [
+            "background.js",
+            "assets/popup/app.js"
+          ]
+        },
+        {
+          "host": "events.bitwarden.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://events.bitwarden.com/"
+          ],
+          "files": [
+            "background.js",
+            "assets/popup/app.js"
+          ]
+        },
+        {
+          "host": "events.bitwarden.eu",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://events.bitwarden.eu/"
+          ],
+          "files": [
+            "background.js",
+            "assets/popup/app.js"
+          ]
+        },
+        {
+          "host": "fillassist.bitwarden.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://fillassist.bitwarden.com/"
+          ],
+          "files": [
+            "background.js",
+            "content/fido2-content-script.js",
+            "content/autofiller.js"
+          ]
+        },
+        {
+          "host": "github.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://github.com/zloirock/core-js/blob/v3.51.0/LICENSE",
+            "https://github.com/zloirock/core-js",
+            "https://github.com/bitwarden/map-the-web/releases/latest/download",
+            "https://github.com/fregante/content-scripts-register-polyfill",
+            "https://github.com/spookylukey/gnome-keyring-import-export"
+          ],
+          "files": [
+            "background.js",
+            "content/fido2-content-script.js",
+            "content/autofiller.js"
+          ]
+        },
+        {
+          "host": "google.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://google.com/"
+          ],
+          "files": [
+            "background.js",
+            "assets/popup/app.js"
+          ]
+        },
+        {
+          "host": "graph.microsoft.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://graph.microsoft.com/"
+          ],
+          "files": [
+            "assets/popup/app.js"
+          ]
+        },
+        {
+          "host": "icons.bitwarden-gov.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://icons.bitwarden-gov.com/"
+          ],
+          "files": [
+            "background.js",
+            "assets/popup/app.js"
+          ]
+        },
+        {
+          "host": "icons.bitwarden.eu",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://icons.bitwarden.eu/"
+          ],
+          "files": [
+            "background.js",
+            "assets/popup/app.js"
+          ]
+        },
+        {
+          "host": "icons.bitwarden.net",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://icons.bitwarden.net/"
+          ],
+          "files": [
+            "background.js",
+            "assets/popup/app.js"
+          ]
+        },
+        {
+          "host": "identity.bitwarden-gov.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://identity.bitwarden-gov.com/"
+          ],
+          "files": [
+            "background.js",
+            "assets/popup/app.js"
+          ]
+        },
+        {
+          "host": "identity.bitwarden.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://identity.bitwarden.com/"
+          ],
+          "files": [
+            "background.js",
+            "assets/popup/app.js"
+          ]
+        },
+        {
+          "host": "identity.bitwarden.eu",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://identity.bitwarden.eu/"
+          ],
+          "files": [
+            "background.js",
+            "assets/popup/app.js"
+          ]
+        },
+        {
+          "host": "lastpass.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://lastpass.com/"
+          ],
+          "files": [
+            "assets/popup/app.js"
+          ]
+        },
+        {
+          "host": "learn.microsoft.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://learn.microsoft.com/aspnet/core/signalr/javascript-client"
+          ],
+          "files": [
+            "background.js",
+            "assets/popup/vendor.js"
+          ]
+        },
+        {
+          "host": "microsoftedge.microsoft.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://microsoftedge.microsoft.com/addons/detail/jbkfoedolllekgbhcbcoahefnbanhhlh"
+          ],
+          "files": [
+            "assets/popup/app.js"
+          ]
+        },
+        {
+          "host": "notifications.bitwarden-gov.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://notifications.bitwarden-gov.com/"
+          ],
+          "files": [
+            "background.js",
+            "assets/popup/app.js"
+          ]
+        },
+        {
+          "host": "notifications.bitwarden.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://notifications.bitwarden.com/"
+          ],
+          "files": [
+            "background.js",
+            "assets/popup/app.js"
+          ]
+        },
+        {
+          "host": "notifications.bitwarden.eu",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://notifications.bitwarden.eu/"
+          ],
+          "files": [
+            "background.js",
+            "assets/popup/app.js"
+          ]
+        },
+        {
+          "host": "phishing.testcategory.com",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "insecure"
+          ],
+          "urls": [
+            "http://phishing.testcategory.com/",
+            "https://phishing.testcategory.com/",
+            "https://phishing.testcategory.com/block"
+          ],
+          "files": [
+            "background.js"
+          ]
+        },
+        {
+          "host": "play.google.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://play.google.com/store/apps/details?id=com.x8bit.bitwarden"
+          ],
+          "files": [
+            "assets/popup/app.js"
+          ]
+        },
+        {
+          "host": "push.services",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "wss://push.services/"
+          ],
+          "files": [
+            "assets/popup/app.js"
+          ]
+        },
+        {
+          "host": "quack.duckduckgo.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://quack.duckduckgo.com/api"
+          ],
+          "files": [
+            "background.js",
+            "assets/popup/app.js"
+          ]
+        },
+        {
+          "host": "raw.githubusercontent.com",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "paste"
+          ],
+          "urls": [
+            "https://raw.githubusercontent.com/Phishing-Database/checksums/refs/heads/master/phishing-links-ACTIVE.txt.md5"
+          ],
+          "files": [
+            "background.js"
+          ]
+        },
+        {
+          "host": "relay.firefox.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://relay.firefox.com/api"
+          ],
+          "files": [
+            "background.js",
+            "assets/popup/app.js"
+          ]
+        },
+        {
+          "host": "scim.bitwarden-gov.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://scim.bitwarden-gov.com/"
+          ],
+          "files": [
+            "background.js",
+            "assets/popup/app.js"
+          ]
+        },
+        {
+          "host": "scim.bitwarden.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://scim.bitwarden.com/"
+          ],
+          "files": [
+            "background.js",
+            "assets/popup/app.js"
+          ]
+        },
+        {
+          "host": "scim.bitwarden.eu",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://scim.bitwarden.eu/"
+          ],
+          "files": [
+            "background.js",
+            "assets/popup/app.js"
+          ]
+        },
+        {
+          "host": "send.bitwarden.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://send.bitwarden.com/"
+          ],
+          "files": [
+            "background.js",
+            "assets/popup/app.js"
+          ]
+        },
+        {
+          "host": "stuk.github.io",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://stuk.github.io/jszip/documentation/howto/read_zip.html"
+          ],
+          "files": [
+            "background.js",
+            "assets/popup/vendor.js"
+          ]
+        },
+        {
+          "host": "vault.bitwarden-gov.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://vault.bitwarden-gov.com/"
+          ],
+          "files": [
+            "background.js",
+            "assets/popup/app.js"
+          ]
+        },
+        {
+          "host": "vault.bitwarden.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://vault.bitwarden.com/"
+          ],
+          "files": [
+            "background.js",
+            "assets/popup/app.js"
+          ]
+        },
+        {
+          "host": "vault.bitwarden.eu",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://vault.bitwarden.eu/"
+          ],
+          "files": [
+            "background.js",
+            "assets/popup/app.js"
+          ]
+        },
+        {
+          "host": "vecta.io",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://vecta.io/nano"
+          ],
+          "files": [
+            "images/close.svg"
+          ]
+        },
+        {
+          "host": "www.fastmail.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.fastmail.com/dev/maskedemail"
+          ],
+          "files": [
+            "background.js",
+            "assets/popup/app.js"
+          ]
+        },
+        {
+          "host": "www.googleapis.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.googleapis.com/"
+          ],
+          "files": [
+            "assets/popup/app.js"
+          ]
+        },
+        {
+          "host": "angular.dev",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "https://angular.dev/best-practices/security"
+          ],
+          "files": [
+            "assets/popup/vendor-angular.js"
+          ]
+        },
+        {
+          "host": "www.w3.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "http://www.w3.org/2000/svg",
+            "http://www.w3.org/1999/xhtml",
+            "http://www.w3.org/1999/xlink",
+            "http://www.w3.org/1998/Math/MathML",
+            "http://www.w3.org/XML/1998/namespace"
+          ],
+          "files": [
+            "popup/fonts/bwi-font.db5928d5442707ff2c32.svg",
+            "popup/images/search-desktop-dark.svg",
+            "popup/images/search-desktop-light.svg"
+          ]
+        }
+      ],
+      "libraries": [
+        {
+          "name": "@angular/core",
+          "version": "21.2.17",
+          "path": "assets/popup/vendor-angular.js",
+          "detectedBy": "file content",
+          "vulnerabilities": [
+            {
+              "severity": "medium",
+              "summary": "Angular: Sanitization bypass via directive host bindings on concrete host elements in @angular/core and @angular/compiler",
+              "ids": [
+                "CVE-2026-88057",
+                "GHSA-hh8m-fm6v-7cvg"
+              ],
+              "links": [
+                "https://github.com/angular/angular/security/advisories/GHSA-hh8m-fm6v-7cvg",
+                "https://github.com/angular/angular/issues/69550",
+                "https://github.com/angular/angular/pull/69558"
+              ],
+              "below": "21.2.20"
+            }
+          ]
+        }
+      ],
+      "files": [
+        {
+          "path": "_locales/ar/messages.json",
+          "size": 342114,
+          "sha256": "22300d18b828c94a904db25eab1592aef712ce7d7d705a0873322009498db760"
+        },
+        {
+          "path": "_locales/az/messages.json",
+          "size": 315888,
+          "sha256": "f176fb50d697fef0a875dec73b93e88ba11c423af61459c1a8feaca255222ba1"
+        },
+        {
+          "path": "_locales/be/messages.json",
+          "size": 377048,
+          "sha256": "20c7ac3b2bb22c8115aae7e2309e1cefc6b6062a616d1e6c021539d7aa65fdd9"
+        },
+        {
+          "path": "_locales/bg/messages.json",
+          "size": 403291,
+          "sha256": "8ce55a0ff85eeca430bd7ead469b6a58db3e3fd8be5301e12e5f5bf8f05eb872"
+        },
+        {
+          "path": "_locales/bn/messages.json",
+          "size": 429339,
+          "sha256": "d4ac5f64d697a892ae0b3face0dcefff5d80c847c1ca9452474a62653b31c329"
+        },
+        {
+          "path": "_locales/bs/messages.json",
+          "size": 301105,
+          "sha256": "ec6c2802ec212679d3cebbbebcf13a99bbf5b5f98b4dc6ae16cb8e69d265479d"
+        },
+        {
+          "path": "_locales/ca/messages.json",
+          "size": 312402,
+          "sha256": "ef10b8ef3df91cb01c98840e855c21c9c82570eb04a6e307e5af6a7c50229be1"
+        },
+        {
+          "path": "_locales/cs/messages.json",
+          "size": 309251,
+          "sha256": "56e58d7c9fffd6dcbddda72dbc58174f57c278ae9f35d00dda8f9a385457f0c1"
+        },
+        {
+          "path": "_locales/cy/messages.json",
+          "size": 300454,
+          "sha256": "ca66369dd4d560eda4727670107cf7dd42bbbf8e5b72e52283f4e1169f7946cb"
+        },
+        {
+          "path": "_locales/da/messages.json",
+          "size": 296580,
+          "sha256": "1e362150c6c6eedffbc583d2357a203db4ed2fe1bd1bd6a05434512ed501767d"
+        },
+        {
+          "path": "_locales/de/messages.json",
+          "size": 316024,
+          "sha256": "ede0d44869afc1e1ffa936a5789f12e7deceec7e952b77b10cd87485ae86dcc2"
+        },
+        {
+          "path": "_locales/el/messages.json",
+          "size": 405175,
+          "sha256": "69fd79aa97d3066cacc81f8951bdca8fd5ea39c28c232d8b4ad00ac28a888fc4"
+        },
+        {
+          "path": "_locales/en_GB/messages.json",
+          "size": 291168,
+          "sha256": "72bc1c526b592532de70d9e7c8af348ea18cd10f6d5a1ed95a29f2617d87101d"
+        },
+        {
+          "path": "_locales/en_IN/messages.json",
+          "size": 291428,
+          "sha256": "642754c373c82b207ac93db1491d93ecf38e3d0ea457e7eb3fa8bce519051929"
+        },
+        {
+          "path": "_locales/en/messages.json",
+          "size": 291113,
+          "sha256": "125493ccd966b431e24190bdfa0f3045425ee7d10614911f65e30de224c1f968"
+        },
+        {
+          "path": "_locales/es/messages.json",
+          "size": 313067,
+          "sha256": "a4a5233746a0e3dc5a17e7bd49d23b80e8ccdda809083c32cadf1d54f2a37bae"
+        },
+        {
+          "path": "_locales/et/messages.json",
+          "size": 298349,
+          "sha256": "35aade453f928ff57454572191c339e823726271e07b46d036936b53d0e20351"
+        },
+        {
+          "path": "_locales/eu/messages.json",
+          "size": 303241,
+          "sha256": "750fbe929684339291415669553ed79ba3af7c9c0faaf6ab71bc0f65a822dead"
+        },
+        {
+          "path": "_locales/fa/messages.json",
+          "size": 359484,
+          "sha256": "53eb2e8c201b89edd3c07c0d70d0cd014362dbff83f3c6ee0a5619e575a4fae3"
+        },
+        {
+          "path": "_locales/fi/messages.json",
+          "size": 302564,
+          "sha256": "b95959a368ad9bc92aa116a6346c04676b639cf9f68393c6e261e8a18e972b79"
+        },
+        {
+          "path": "_locales/fil/messages.json",
+          "size": 310628,
+          "sha256": "18824e74d9e3262b26c1ac028c0517355710c674d8322eb80ae7043d30383d73"
+        },
+        {
+          "path": "_locales/fr/messages.json",
+          "size": 320907,
+          "sha256": "2472fb9a3dbf721daed0660d3adc663044a37d5c8cdfc7f9f6fad548327af894"
+        },
+        {
+          "path": "_locales/gl/messages.json",
+          "size": 306277,
+          "sha256": "4d22e35edd1f8cc50a8978c8063a9361e6c66400e2804557817932d79730b408"
+        },
+        {
+          "path": "_locales/he/messages.json",
+          "size": 325832,
+          "sha256": "0b7ef8ab9cafda0f2b46f24c471d92cc9b9828501dea4a62112d549d59719dc7"
+        },
+        {
+          "path": "_locales/hi/messages.json",
+          "size": 414190,
+          "sha256": "97af07404fe5b88a2d1adbafa3570dea53c6aee5d1baa8cb1c0d349e6a8bb660"
+        },
+        {
+          "path": "_locales/hr/messages.json",
+          "size": 298016,
+          "sha256": "a3082de4571af336faef2d1818df659bede729c39bdf2da469afd03ef3c51560"
+        },
+        {
+          "path": "_locales/hu/messages.json",
+          "size": 318969,
+          "sha256": "99cfff62f3eae5cfc037919bda0d7c2a6fca798cb572c52c02a0798259746a4e"
+        },
+        {
+          "path": "_locales/id/messages.json",
+          "size": 299766,
+          "sha256": "2d28ed2e64b0cef36bf4332fd1d5adf2fbc37a5c418b6a9f7f62ab8e3c2cd369"
+        },
+        {
+          "path": "_locales/it/messages.json",
+          "size": 306568,
+          "sha256": "6df03fff6aac60a6298bfa361d376a6950eb23ae3d95e355263200193b50a7cc"
+        },
+        {
+          "path": "_locales/ja/messages.json",
+          "size": 341172,
+          "sha256": "1eae14e32769a43b501a4be768bd249c2b7c52693e3a3eb319282aed82899e7f"
+        },
+        {
+          "path": "_locales/ka/messages.json",
+          "size": 446406,
+          "sha256": "83a4af0026ec8e582000a7a35138bee5f7d460dae29885352d0c6ce36108c6b8"
+        },
+        {
+          "path": "_locales/km/messages.json",
+          "size": 436628,
+          "sha256": "6f4b69c704620b38f2aae66d7478de9c11311a2c356ea27e4517f1529d72fbd3"
+        },
+        {
+          "path": "_locales/kn/messages.json",
+          "size": 444405,
+          "sha256": "00217f8aef78ffe6584d7b200412ff6dcb46d36f10c8e2ca6606a0a354f79d8a"
+        },
+        {
+          "path": "_locales/ko/messages.json",
+          "size": 312278,
+          "sha256": "c506f38d3b4727027074c4631406c2796414a7ba3fa07e89f0330ba40d8f44bf"
+        },
+        {
+          "path": "_locales/ky/messages.json",
+          "size": 367774,
+          "sha256": "1912a2ef41b0a365d355286a312822bbb9dff8924eaf006d89966320f5f6e253"
+        },
+        {
+          "path": "_locales/lb/messages.json",
+          "size": 291112,
+          "sha256": "866ed8f40f63b6bddc7b4a88617f9a6ef4c9efcad41897d4ab8f6b961635c14b"
+        },
+        {
+          "path": "_locales/lt/messages.json",
+          "size": 312514,
+          "sha256": "338ebd94e8cee81b1d16e023db194d2f37b8b79eab9d66349e9bf0dc5e46f9f3"
+        },
+        {
+          "path": "_locales/lv/messages.json",
+          "size": 309118,
+          "sha256": "515b7787dbfae3cfa53451100762e14f8527db3892256a2c812831712863f1ba"
+        },
+        {
+          "path": "_locales/ml/messages.json",
+          "size": 465530,
+          "sha256": "270551ff277b782c30f883e0dc6baa00d86d4a105d6d7f141ebb54e3b7265e47"
+        },
+        {
+          "path": "_locales/mr/messages.json",
+          "size": 415522,
+          "sha256": "2e53e8a5a517f17953252b0aa5ed937e2f2514662841fcb28139a95611fc74af"
+        },
+        {
+          "path": "_locales/my/messages.json",
+          "size": 464973,
+          "sha256": "b585eb9e7015ad4b6f1ec4ab69cbf4348cb01e30ec9bc58bd26d6c8a7a31f446"
+        },
+        {
+          "path": "_locales/nb/messages.json",
+          "size": 299387,
+          "sha256": "cd82bad1bc481ee933d7c414f4a6622b686bd68b4e1b4b0f96972b6f26a5be55"
+        },
+        {
+          "path": "_locales/ne/messages.json",
+          "size": 438235,
+          "sha256": "0b95d76135352a228c916d2f7312f89effddc2ce5500796ec5cf7401dbe8b3ab"
+        },
+        {
+          "path": "_locales/nl/messages.json",
+          "size": 304453,
+          "sha256": "fcf0f914eac73d32179ba6f4127d4888b3c0d9f638e0e112e582fbdadd1c0a31"
+        },
+        {
+          "path": "_locales/nn/messages.json",
+          "size": 296530,
+          "sha256": "65167ff3060e23a0a500b84581f42087ede399bd580cf48ace71eb0b8ebdcab0"
+        },
+        {
+          "path": "_locales/or/messages.json",
+          "size": 442996,
+          "sha256": "512372e0291cb6b1212b0d499f6ba7ea6ee9d7721261c13a82732bae77b752d4"
+        },
+        {
+          "path": "_locales/pl/messages.json",
+          "size": 301913,
+          "sha256": "98467063571a105f93129d7ebea6dd68c851feb2a546b8ea8ed62417aaf1b417"
+        },
+        {
+          "path": "_locales/pt_BR/messages.json",
+          "size": 306046,
+          "sha256": "be2590925336b619da4fe9661ede1c801e1551a237fe98eb89e75166619da36a"
+        },
+        {
+          "path": "_locales/pt_PT/messages.json",
+          "size": 315100,
+          "sha256": "1136e41d09c99dd19df7381a1cfec72a7f729b508c4967f453f332f0c1d70d75"
+        },
+        {
+          "path": "_locales/ro/messages.json",
+          "size": 310626,
+          "sha256": "ab5042cf6b709dc2d6b08d8f3df6313721630944f8ab9187fb5b277d47c125ca"
+        },
+        {
+          "path": "_locales/ru/messages.json",
+          "size": 390163,
+          "sha256": "14832062863b061195ad66161211764fcac4d1277f99906f3780963ee78f559f"
+        },
+        {
+          "path": "_locales/si/messages.json",
+          "size": 420184,
+          "sha256": "ea8e19cc0bbeccfa6a0a79c00cef6300b566a68cdf3998bd6444a610615753d1"
+        },
+        {
+          "path": "_locales/sk/messages.json",
+          "size": 312514,
+          "sha256": "4cbabe8f01dfbc1a7bd26fbfbc3ed7a58b9512196a6cd62b3a860bab5ca8ccf7"
+        },
+        {
+          "path": "_locales/sl/messages.json",
+          "size": 300139,
+          "sha256": "82e5346704121aab88467ef376ecbb030acd6a582faba2278ec0c1f1b968284c"
+        },
+        {
+          "path": "_locales/sr/messages.json",
+          "size": 362270,
+          "sha256": "41fd4571d1ca69a6d2a61993015160d5df61a689bc3372840b7268e7640fdd79"
+        },
+        {
+          "path": "_locales/sv/messages.json",
+          "size": 302222,
+          "sha256": "6ba2af0357df505faf7d0e919fe9ab6971db2c88bc2bff9bdf6042ad7310f0a2"
+        },
+        {
+          "path": "_locales/ta/messages.json",
+          "size": 477551,
+          "sha256": "9c78891720755313818aff732307199c28238f891dd9afb49cf818fe8fc7b4cf"
+        },
+        {
+          "path": "_locales/te/messages.json",
+          "size": 444107,
+          "sha256": "597a04cbd6bb7ba2130f16f4340f51bdfc2199128f5a1119ff5979765be6fda7"
+        },
+        {
+          "path": "_locales/th/messages.json",
+          "size": 417333,
+          "sha256": "c07e3c43d7bbefcb672c9ee811f0179e0ab148657d8c2619716cec5e2f9f7587"
+        },
+        {
+          "path": "_locales/tr/messages.json",
+          "size": 309140,
+          "sha256": "de9072e87e4952af21f9310444a6b0adda4e585c6e7ff162ec4a3528e39319a4"
+        },
+        {
+          "path": "_locales/uk/messages.json",
+          "size": 387299,
+          "sha256": "5418f35b3db44dbbf79bb0640f259c780e2ead6099a6b4a540a6103cdfd2c24e"
+        },
+        {
+          "path": "_locales/vi/messages.json",
+          "size": 324181,
+          "sha256": "88839d3bf3ff191ae8e53a9df3cc340fedfee716f1b53ff652ebf511aee9295a"
+        },
+        {
+          "path": "_locales/zh_CN/messages.json",
+          "size": 287962,
+          "sha256": "2af6b55f87d8f22588e19c82e0e295a7741267fb35e0a944ee895df70827b25b"
+        },
+        {
+          "path": "_locales/zh_TW/messages.json",
+          "size": 289178,
+          "sha256": "52a2c2d12177b833b9d305bd339b162d4b164ccd5bda993b05f9042c40e9ae54"
+        },
+        {
+          "path": "_metadata/verified_contents.json",
+          "size": 28645,
+          "sha256": "fcadb798fd8020194de417377cce843c352e5fbb618510331bbd9b34e8286691"
+        },
+        {
+          "path": "550b2f5ee6804397e84a.module.wasm",
+          "size": 9252203,
+          "sha256": "458310fa1c0f570cd56e67beb64d395e83dd11ad76f833d8f2abb62b6b5b5219"
+        },
+        {
+          "path": "685.background.js",
+          "size": 14743,
+          "sha256": "5043a0de88573f57b2e48c0b3bdd40db06de0aa79e0afaed31225a16cffd578e"
+        },
+        {
+          "path": "692dfdd5961f8e13335a.module.wasm",
+          "size": 9123509,
+          "sha256": "0c4c369677309a8226b82b74657e7f04b10b8fba54d7cda24a3c966e8af856a9"
+        },
+        {
+          "path": "916.background.js",
+          "size": 14743,
+          "sha256": "ce419e1330a78fc92c1c905b7f7975f2994c88690520547146a3b184edbf1d82"
+        },
+        {
+          "path": "assets/0d0d365088438eb12e1c.wasm",
+          "size": 9123509,
+          "sha256": "0c4c369677309a8226b82b74657e7f04b10b8fba54d7cda24a3c966e8af856a9"
+        },
+        {
+          "path": "assets/25.js",
+          "size": 8685,
+          "sha256": "c7384dda54d1ca959547fdf7fb2144630ae1b812dc09b225efbe27b3dfd10000"
+        },
+        {
+          "path": "assets/25.js.map",
+          "size": 22322,
+          "sha256": "324b8c9f0813a41090f46bf9902a5a960039d167eb3153324967acc4c53685a2"
+        },
+        {
+          "path": "assets/419.js",
+          "size": 89495,
+          "sha256": "cb312f275dbd400e232fe727fb85ec76177dcfc2d4a6dfbf1ec48590a4b734bf"
+        },
+        {
+          "path": "assets/419.js.map",
+          "size": 251786,
+          "sha256": "38e3c01bd98966b6c1d3297b8b8944274af17e4c69cea41c16b066fa2146270a"
+        },
+        {
+          "path": "assets/50.js",
+          "size": 24400,
+          "sha256": "378acbf3054061b2928a6843b35035c518308221c601f2783265e1fc977442f7"
+        },
+        {
+          "path": "assets/50.js.map",
+          "size": 70369,
+          "sha256": "b2bbd851a18a058391a5e38f09fdaf9c0b1c08164c269d623183f377cc3fa815"
+        },
+        {
+          "path": "assets/665.js",
+          "size": 8267,
+          "sha256": "a19ec27c890155e765e9ed48b14c4e9a10a915eda05c2b827ec3b881adeb3c08"
+        },
+        {
+          "path": "assets/665.js.map",
+          "size": 36277,
+          "sha256": "dccfbf6ff7259ed125eace8b6ef9b8e31945e681fcf866a9d88af582f3456289"
+        },
+        {
+          "path": "assets/685.js",
+          "size": 14754,
+          "sha256": "78677ac08d1fe16e65558ef291ad996ebd6cd3a6bb606987be4adb250e899ba6"
+        },
+        {
+          "path": "assets/724.js",
+          "size": 22662,
+          "sha256": "c355ab587c582a6e73dd5faa14312c09c9510b62e81c1e2c3009c601c28e4da3"
+        },
+        {
+          "path": "assets/724.js.map",
+          "size": 32171,
+          "sha256": "fd7062f937f13cb72c6d342f021666611c3dfb2f5e496b6e2066a4d85dcddb65"
+        },
+        {
+          "path": "assets/832.js",
+          "size": 273076,
+          "sha256": "be1c40ed991c7543d5508ef9917ea99154a31f1d386971384f9119a5ced260db"
+        },
+        {
+          "path": "assets/832.js.map",
+          "size": 306649,
+          "sha256": "f3ceca943de6888b3348f5c334892eb6499be974f0c6b372efb4eb6bee87b5f1"
+        },
+        {
+          "path": "assets/916.js",
+          "size": 14754,
+          "sha256": "6a36aa1fdb325ec0b0ad7060b99602f088d98751b9a22fed311881b8bc083605"
+        },
+        {
+          "path": "assets/a503b959a12070ac32de.wasm",
+          "size": 9252203,
+          "sha256": "458310fa1c0f570cd56e67beb64d395e83dd11ad76f833d8f2abb62b6b5b5219"
+        },
+        {
+          "path": "assets/popup/app.js",
+          "size": 4617240,
+          "sha256": "53cb3ecbe6b06c097f8a37316bcb86fcf0906708f24e3eee83b4325593afdab3"
+        },
+        {
+          "path": "assets/popup/app.js.map",
+          "size": 14889152,
+          "sha256": "af6d08d65a9ed385b8dc3ec3ad3790f3e04a3b21b1d3e7e2bdae67e6108cd07e"
+        },
+        {
+          "path": "assets/popup/vendor-angular.js",
+          "size": 855729,
+          "sha256": "102e9821f4355045e8a0713e1bf473bb31dba2990b7d46cb27b617128c1da94d"
+        },
+        {
+          "path": "assets/popup/vendor-angular.js.LICENSE.txt",
+          "size": 307,
+          "sha256": "5774c7dc2368e0f0604e2bac01bc8a56c5e717c8b7361b59591e5fa9c6315b57"
+        },
+        {
+          "path": "assets/popup/vendor-angular.js.map",
+          "size": 5975422,
+          "sha256": "c5fadbaa0f4138b9ada540d73af4a1805c38abe68f161994b4aaf1654c8a9e8d"
+        },
+        {
+          "path": "assets/popup/vendor.js",
+          "size": 2155239,
+          "sha256": "1790b634f61f4f2600999c85809e91227e3a56a6dc0a5ed706cbf5eceb6949c2"
+        },
+        {
+          "path": "assets/popup/vendor.js.LICENSE.txt",
+          "size": 1648,
+          "sha256": "213d61c5017944e2c17a26dbaf305aee292990726f35f490efcbe14c99e9b2a6"
+        },
+        {
+          "path": "assets/popup/vendor.js.map",
+          "size": 4752366,
+          "sha256": "4fcb070024e6823020eb78159f8eb4ce1a21fb6d712a207c411ba07fe7de3cd9"
+        },
+        {
+          "path": "background.js",
+          "size": 3526908,
+          "sha256": "78e8338793f42d4753491d78cd2f24fcf1f0bc74d7ee97ca3b56cd7b84daf8fa"
+        },
+        {
+          "path": "background.js.LICENSE.txt",
+          "size": 1648,
+          "sha256": "213d61c5017944e2c17a26dbaf305aee292990726f35f490efcbe14c99e9b2a6"
+        },
+        {
+          "path": "background.js.map",
+          "size": 11222975,
+          "sha256": "7a68739d9419f60bdb12fea3a8f91fb9a26eb15837e241e56c097a62bb11dcc2"
+        },
+        {
+          "path": "content/auto-submit-login.js",
+          "size": 229925,
+          "sha256": "4715cb850facfac9a426a2a4f65a268b6f014a43ceec106f282161a352eb36fa"
+        },
+        {
+          "path": "content/autofill.css",
+          "size": 725,
+          "sha256": "93efeed58d6314171d2c86d6ad9cba89cd3ba2edaca737399c61948cbdd82649"
+        },
+        {
+          "path": "content/autofiller.js",
+          "size": 30918,
+          "sha256": "4a814b59a4f16f14a5146c4513bbc4de9ffd6c13bf402b70159b3ec6b31264b4"
+        },
+        {
+          "path": "content/bootstrap-autofill-overlay-menu.js",
+          "size": 1813059,
+          "sha256": "eee41a63ca11c69f27a5accbcd76c042dfe778a49cfc39fd43aa3642ecad376f"
+        },
+        {
+          "path": "content/bootstrap-autofill-overlay-notifications.js",
+          "size": 1762027,
+          "sha256": "ae41cfa355134edd458697ad1cd6f29ef2b6487e38598763524656e157ad0365"
+        },
+        {
+          "path": "content/bootstrap-autofill-overlay.js",
+          "size": 1828678,
+          "sha256": "890c2aec5b5c4bdf0d1f79ed007d296ececb5a47a82dc9d913b2d3e3180a0317"
+        },
+        {
+          "path": "content/bootstrap-autofill.js",
+          "size": 240158,
+          "sha256": "ec77fdda1ad0e9d4ea68ff2e20fce51fc606501b3167d5ceed517bacea937878"
+        },
+        {
+          "path": "content/content-message-handler.js",
+          "size": 7957,
+          "sha256": "c47412b422a7c2cbdf08e9adcb26d5eb5bad84b1d2bbcd22d4e74668f6236b9f"
+        },
+        {
+          "path": "content/contextMenuHandler.js",
+          "size": 16248,
+          "sha256": "8da1e6f29c9a68a3e0d066a428829adf103ce1d5654a1a6a0d46a69d1ea63511"
+        },
+        {
+          "path": "content/fido2-content-script.js",
+          "size": 47585,
+          "sha256": "5aa78d9e0a21e683bf92446117dbad0ec86ec7825e2d17e3062b8e307d459ee3"
+        },
+        {
+          "path": "content/fido2-page-script.js",
+          "size": 59753,
+          "sha256": "7c330eb16d567ac71a8eab0ec4695b6198f27466ebae65df05b6dddfc54391d4"
+        },
+        {
+          "path": "content/ipc-content-script.js",
+          "size": 5921,
+          "sha256": "a596bc6326ba33cc41a6ffff831587f30e9db3dab45bad7d189560b53b975b3d"
+        },
+        {
+          "path": "content/send-on-installed-message.js",
+          "size": 634,
+          "sha256": "74bc8128aa7de59853de6c5d356daa83c802665b3c55099dfe43a8eb27bb7602"
+        },
+        {
+          "path": "content/send-popup-open-message.js",
+          "size": 687,
+          "sha256": "3fe8a8834656ba18a75bdc3ff0ce5ddf8b7de61b853f2b70a02e1cf439c0fe2a"
+        },
+        {
+          "path": "content/trigger-autofill-script-injection.js",
+          "size": 164,
+          "sha256": "f9ee66911f90adbd3dacd215f99a3d7599119399597acc578463b9d6ca76bc84"
+        },
+        {
+          "path": "images/app-store.png",
+          "size": 13450,
+          "sha256": "c4b4373b9f4ad65efeeb59cae3e9b649fb75d17cc333b45d242aae649f9e14f6"
+        },
+        {
+          "path": "images/at-risk-password-carousel/generate_password.dark.png",
+          "size": 33421,
+          "sha256": "78cd1b82b33ea66d6dd8d81547e0fba9aa325cc4b737ee208141660f61c7fd55"
+        },
+        {
+          "path": "images/at-risk-password-carousel/generate_password.light.png",
+          "size": 33116,
+          "sha256": "5ba67fd24740f702e770864c2c9aa62e05447c5c929b2409ff75345e27cba879"
+        },
+        {
+          "path": "images/at-risk-password-carousel/review_at-risk_logins.dark.png",
+          "size": 28260,
+          "sha256": "332ce4ef9a198887a7c0bd3b1816002dbfd720a59bc6177ee3cd7693be3aa753"
+        },
+        {
+          "path": "images/at-risk-password-carousel/review_at-risk_logins.light.png",
+          "size": 27051,
+          "sha256": "65b656f2e99b7d40ef5066c83379a6aef8f8be89b4f2586408ed8d1a2825cbaa"
+        },
+        {
+          "path": "images/at-risk-password-carousel/update_login.dark.png",
+          "size": 25466,
+          "sha256": "5fe53ca6f8e836a359f979bc723cf8de7b4fca9475823f33cff7cb5ce5ec6af3"
+        },
+        {
+          "path": "images/at-risk-password-carousel/update_login.light.png",
+          "size": 25759,
+          "sha256": "e80af45dcea38dfa3d2217b36135ad24c84c3a5dc950c2e110e4bc6eee4d28d1"
+        },
+        {
+          "path": "images/berry19.png",
+          "size": 1702,
+          "sha256": "6254b027077b0e91b1e1a761e5a025e794c1e5069467580683712550eaca0b8b"
+        },
+        {
+          "path": "images/berry38.png",
+          "size": 1244,
+          "sha256": "1b2b97d04a1b8c8fab9c66c71b3cd3df11758c57ba83c081dd114a037a826a96"
+        },
+        {
+          "path": "images/close.svg",
+          "size": 743,
+          "sha256": "0a8418767e6ca4fc8bf4563a7e306dbd53a0eaea1e3a40033cd1de2755182c96"
+        },
+        {
+          "path": "images/download-qr.png",
+          "size": 39556,
+          "sha256": "fc1306d4eb6c2f8f73fc52aed528805c1f176c04dfe09ec396bee85f8ac3ac15"
+        },
+        {
+          "path": "images/google-play.png",
+          "size": 14353,
+          "sha256": "0301aa88ff7ed9af82b8878c69da230d103ad1d6b625231947e89a86d14dce3e"
+        },
+        {
+          "path": "images/health-tab/health_intro_bg_dark.png",
+          "size": 157105,
+          "sha256": "15c1dfac49f1a92869dfc651858151047ae91cd741b76acda3d027b694523b12"
+        },
+        {
+          "path": "images/health-tab/health_intro_bg_light.png",
+          "size": 74447,
+          "sha256": "840422b858c0d2ddd280132e2e1a7cf12d080f7f0e1359d327c04c10f0053022"
+        },
+        {
+          "path": "images/health-tab/health_intro_dark.png",
+          "size": 117056,
+          "sha256": "be9b1670fad4a0f36c9596f13b70d27730e6910d71c95fd47663ac4bf19b7b39"
+        },
+        {
+          "path": "images/health-tab/health_intro.png",
+          "size": 105607,
+          "sha256": "12f757560189e45a21dcce8c8d50884cb29c7832ec29874d0b0755b223f6389c"
+        },
+        {
+          "path": "images/icon128_gray.png",
+          "size": 5792,
+          "sha256": "92de563dfe722aab1fdeacd45a1b64a6b1fcb2ad991cf4a46fa9b35a5d738523"
+        },
+        {
+          "path": "images/icon128.png",
+          "size": 5763,
+          "sha256": "98c340b8ab05ae178c69ee7255e61aa52ca260489504679e82e23d40e28ce1f5"
+        },
+        {
+          "path": "images/icon16_gray.png",
+          "size": 3220,
+          "sha256": "5e046056debb332f289ad48eeee115d9457b9c3a2303968a0209ddc78524fbe7"
+        },
+        {
+          "path": "images/icon16.png",
+          "size": 3245,
+          "sha256": "f4572ad871b56841081f3a43d8104a220b6bbf17014bb9d7550bd4e1bce0dce4"
+        },
+        {
+          "path": "images/icon18_safari_locked.png",
+          "size": 385,
+          "sha256": "112e597b0a6ce736dc7305464daa31b7cb1ae687c8d41254ca586f232d54e69b"
+        },
+        {
+          "path": "images/icon18_safari_locked@2x.png",
+          "size": 645,
+          "sha256": "6e181ac29eed3f9719eb43cba2cd08790316137323d106f2bc9ba33a9646e4af"
+        },
+        {
+          "path": "images/icon18_safari.png",
+          "size": 3113,
+          "sha256": "5e9a36d1a0f96f7bf7a6f8c804d69a02e4e766db6b68e48e290be0598f371891"
+        },
+        {
+          "path": "images/icon18_safari@2x.png",
+          "size": 3269,
+          "sha256": "788fa3b51af7f784b5d6470db342c9d78d467a35627944206d62211c69cdf19a"
+        },
+        {
+          "path": "images/icon19_gray.png",
+          "size": 3489,
+          "sha256": "0632ad3e18ad6d768e170db18e7ab37908a0f8e58c355c02154b7936ed3eace0"
+        },
+        {
+          "path": "images/icon19_locked.png",
+          "size": 553,
+          "sha256": "4a4ca162f1bf2d1c0f184572c9bf7cd084f92693dc8f6ad9c6973def58401744"
+        },
+        {
+          "path": "images/icon19.png",
+          "size": 3515,
+          "sha256": "cbd88df794c426c4aca90e28001de18f1e32f304ee241b626519f157bf60d00e"
+        },
+        {
+          "path": "images/icon32_gray.png",
+          "size": 3629,
+          "sha256": "392bab82e93489daefc9c41cbe85f100addb62d49e606a06612f215163eca4a8"
+        },
+        {
+          "path": "images/icon32.png",
+          "size": 3653,
+          "sha256": "c7d317bf20c4a3c2e69f05f643d59b6f8bed7af112034934a9eb9178aeb5294b"
+        },
+        {
+          "path": "images/icon38_gray.png",
+          "size": 3755,
+          "sha256": "ffa39dca78a748675f95da2485707a1a95a30916c9f46467aab6351f34534654"
+        },
+        {
+          "path": "images/icon38_locked.png",
+          "size": 921,
+          "sha256": "d0bc8ecf7beb7ed2e59715b3c77ca20b80c1d28030c0392b2a4458766a2d7b97"
+        },
+        {
+          "path": "images/icon38.png",
+          "size": 3908,
+          "sha256": "99b6464d69d5b6dc72acfa809684a149395feb591494b460ba0697ef5ef180c7"
+        },
+        {
+          "path": "images/icon48_gray.png",
+          "size": 4042,
+          "sha256": "f3fa137086651941d81cf49bbdedbdef1b29e0c068aa66ab870839de1b34c323"
+        },
+        {
+          "path": "images/icon48.png",
+          "size": 4231,
+          "sha256": "a71166b99f7737be57560fe6e2dc4d00846b745bda33e00aa4682325beca8fbd"
+        },
+        {
+          "path": "images/icon96_gray.png",
+          "size": 5137,
+          "sha256": "3e37b503f6234c882edd61b3152f02c53fb083fd2912545b120bed05cae6edd3"
+        },
+        {
+          "path": "images/icon96.png",
+          "size": 5108,
+          "sha256": "b82270052e1c2fe6a92dc7c1e0c8d096bc4df017d98800fc7059d444c0214bb8"
+        },
+        {
+          "path": "images/new-experience/new-experience.dark.png",
+          "size": 188272,
+          "sha256": "5e695148b15e0e96fbedd0f234033e866cc666264921eb77a7542cfb399164c7"
+        },
+        {
+          "path": "images/new-experience/new-experience.light.png",
+          "size": 176599,
+          "sha256": "b0b097f3d7ec5c5ce4b4e861eb93a4b1befa0d0aed63d902360a2f399b7fbad9"
+        },
+        {
+          "path": "managed_schema.json",
+          "size": 509,
+          "sha256": "aebb2aad367d5ed69aba69b5b09d28b89e02e93afba98233ecd622335b45a020"
+        },
+        {
+          "path": "manifest.json",
+          "size": 3512,
+          "sha256": "db06a88ba48847085014cb7df56df9695f1046e8f43dc7162ebbc42662450403"
+        },
+        {
+          "path": "notification/bar.css",
+          "size": 875,
+          "sha256": "078e5c5eaa32af27ba5dc64c7b368ffc2f4d41d2fd3475739c18fc36cb656ef5"
+        },
+        {
+          "path": "notification/bar.html",
+          "size": 215,
+          "sha256": "0c489d088b551c8853b0f8c022b53755adfcd25419d7fb1751538b66ae79cb0c"
+        },
+        {
+          "path": "notification/bar.js",
+          "size": 729572,
+          "sha256": "291a10e27a849d25ffe816299dcee1c5fd70cf274e04a406c5a3b648048a103f"
+        },
+        {
+          "path": "offscreen-document/index.html",
+          "size": 382,
+          "sha256": "b97d19440445447a0d17e97faf9fcda9f74d54b4414cddbbf0efaf2c67857bb2"
+        },
+        {
+          "path": "offscreen-document/offscreen-document.js",
+          "size": 66317,
+          "sha256": "d7b75f1d5b25317d16489882db1d43b41edcf5e21e964eb8559edea1d09fa5aa"
+        },
+        {
+          "path": "offscreen-document/offscreen-document.js.LICENSE.txt",
+          "size": 81,
+          "sha256": "11619f6db11e9cbff77a99de6c2887f7498a66d9cf7127ef3dbfdb0e4321c4ce"
+        },
+        {
+          "path": "offscreen-document/offscreen-document.js.map",
+          "size": 241018,
+          "sha256": "a5800fec2b4ec11b4bdb6a9bd0e2581c7430bcf3230e531a1deea775d15953fc"
+        },
+        {
+          "path": "overlay/menu-button.css",
+          "size": 505,
+          "sha256": "36cf3d1e43e5eb90b6e5004b77570559be8163b5d245ae5db6901c10ba256c2e"
+        },
+        {
+          "path": "overlay/menu-button.html",
+          "size": 377,
+          "sha256": "1a944d536f3b215148d11f3195c29abd27dce3a8ca52430ced5f616eaaf0eacb"
+        },
+        {
+          "path": "overlay/menu-button.js",
+          "size": 76963,
+          "sha256": "41e142d2d82a98f3fb9da27d3baee16d945f98442cf183847bec47b6f153a876"
+        },
+        {
+          "path": "overlay/menu-list.css",
+          "size": 411206,
+          "sha256": "9085402b154c52eb3b8daa4caa710c1a21ed9a0eb3a76ac529e5a267abb210c5"
+        },
+        {
+          "path": "overlay/menu-list.html",
+          "size": 400,
+          "sha256": "423d803973d051ca8b5ac4a95d34ffec14232ff35f704cf3c9efc9a635e711d3"
+        },
+        {
+          "path": "overlay/menu-list.js",
+          "size": 352465,
+          "sha256": "a84374d4c1b447155085acb8021583316d4720507f165ededc5ce8bb7076963b"
+        },
+        {
+          "path": "overlay/menu.css",
+          "size": 911,
+          "sha256": "f5b2c8065010b18ec9bc40da130bc5abd464b4e0ebb05401a68bbab5b89d02d8"
+        },
+        {
+          "path": "overlay/menu.html",
+          "size": 297,
+          "sha256": "6c9d1a5c1ff9711ec26fd44a3c600bdd515ad945b2b33f340b5e9e62fd7548f7"
+        },
+        {
+          "path": "overlay/menu.js",
+          "size": 226784,
+          "sha256": "a417a4d70c0026ea5e0e472673b204ddcc3c7770975f8861846a2f6195481221"
+        },
+        {
+          "path": "popup/fonts/bwi-font.68db43ff94a97d3d2dba.woff",
+          "size": 13900,
+          "sha256": "ca07587d7118b4136888ed15808cc4a6cbf68b5da25c74144f20b94ac48db144"
+        },
+        {
+          "path": "popup/fonts/bwi-font.9ae6e12297499bbf04d1.ttf",
+          "size": 26552,
+          "sha256": "70cb2ae62156d639046b4035104775c8d84852e5ed587e810ebd0298331b5203"
+        },
+        {
+          "path": "popup/fonts/bwi-font.ba3c47f27559256c8878.woff2",
+          "size": 11372,
+          "sha256": "0029fbc360276037cd99b6f5586be800cab6d69b068529856696abc2bde3baf4"
+        },
+        {
+          "path": "popup/fonts/bwi-font.db5928d5442707ff2c32.svg",
+          "size": 427070,
+          "sha256": "8b21e4c7cff6ce2801d660f38604df010111cd43364e9e4ec2f124d335f80a7c"
+        },
+        {
+          "path": "popup/fonts/inter.c504db5c06caaf7cdfba.woff2",
+          "size": 352240,
+          "sha256": "693b77d4f32ee9b8bfc995589b5fad5e99adf2832738661f5402f9978429a8e3"
+        },
+        {
+          "path": "popup/images/amex-dark.png",
+          "size": 773,
+          "sha256": "83bf974daa26b1130c2374dd108d479e358a5d07d721d996a9711e5456c6c27c"
+        },
+        {
+          "path": "popup/images/amex-light.png",
+          "size": 773,
+          "sha256": "83bf974daa26b1130c2374dd108d479e358a5d07d721d996a9711e5456c6c27c"
+        },
+        {
+          "path": "popup/images/bwi-globe.png",
+          "size": 500,
+          "sha256": "aaa64871332ad5b7d28fe8874efb19c2d9cc2f1e6de75d52b080b438225a0783"
+        },
+        {
+          "path": "popup/images/bwi-passkey.png",
+          "size": 1078,
+          "sha256": "a0ae1aa8578641daa00ef8ae6323d51c0ff2f9b9cd69788265b6388937e8a162"
+        },
+        {
+          "path": "popup/images/close-button-white.svg",
+          "size": 634,
+          "sha256": "1f9882f3d4a6ea060f60bba9280565af17438ff2f8c67e692e7639e83c5631fa"
+        },
+        {
+          "path": "popup/images/close-button.svg",
+          "size": 573,
+          "sha256": "8edba4195d945ecb2f1c50936794330282ae60c93c2824cccd6a824ff6fc7c21"
+        },
+        {
+          "path": "popup/images/diners_club-dark.png",
+          "size": 783,
+          "sha256": "109fd65c746c3520922340cdcfe5f23b0f85d338a97e368436ce96eb89188765"
+        },
+        {
+          "path": "popup/images/diners_club-light.png",
+          "size": 713,
+          "sha256": "021e2722fdb858782ebfd8e69aebb186e3f273e89dfe8f7e20902e7362c68ac0"
+        },
+        {
+          "path": "popup/images/discover-dark.png",
+          "size": 808,
+          "sha256": "d9476354151de1fe16540b6272c08828ddeab569d2c4a62f50a4d1584266d3d9"
+        },
+        {
+          "path": "popup/images/discover-light.png",
+          "size": 830,
+          "sha256": "a7a30020f3501beeedc1901cc8752495d6333807d763e8a16648bc3139d05678"
+        },
+        {
+          "path": "popup/images/jcb-dark.png",
+          "size": 836,
+          "sha256": "eb5c72a0649643ec246484ee47794a4b99e674e1ead7e4022d4194a0dee39892"
+        },
+        {
+          "path": "popup/images/jcb-light.png",
+          "size": 798,
+          "sha256": "449707877ac6132c1174f36d2e11f3469f07e9afa02829f96849da37329de016"
+        },
+        {
+          "path": "popup/images/loading.svg",
+          "size": 287,
+          "sha256": "bf8013ba8c1136927073e8d6625496aff47acc47bf8b6fd801d0319d88da49f9"
+        },
+        {
+          "path": "popup/images/logo-dark@2x.png",
+          "size": 10275,
+          "sha256": "e53450c73d2b6d1e2e1e1cd6d4f51334aced74eaac6b12a342ffa06e944e5c81"
+        },
+        {
+          "path": "popup/images/logo-white@2x.png",
+          "size": 10497,
+          "sha256": "9f8a7b03e98dbe82224cf2faccbd3db2f89bb2f597d9a4fa24e9739f87db8c8c"
+        },
+        {
+          "path": "popup/images/maestro-dark.png",
+          "size": 752,
+          "sha256": "3781b3113df575270d4940157fd7a46a27b0c9ca08178fbd23139158bf7e18b8"
+        },
+        {
+          "path": "popup/images/maestro-light.png",
+          "size": 820,
+          "sha256": "5e46cb211a380c9fce9d315bd9584bb30b5e8c98c7adcdb6282f93e639547f44"
+        },
+        {
+          "path": "popup/images/mastercard-dark.png",
+          "size": 737,
+          "sha256": "b5caf488c096de56d1bb5198fc78fa3034b00f132e141b5a2291ee1d19402fdc"
+        },
+        {
+          "path": "popup/images/mastercard-light.png",
+          "size": 757,
+          "sha256": "1bd2ef53333ecc9824ed7267fed8736ad3786626a8e27962d5d98a658cf37330"
+        },
+        {
+          "path": "popup/images/premium/premium-nudge-totp-dark.png",
+          "size": 43594,
+          "sha256": "7a88d6a1137e08d376699069760139d5544ab35bafc71804025b367fd2720667"
+        },
+        {
+          "path": "popup/images/premium/premium-nudge-totp-light.png",
+          "size": 39721,
+          "sha256": "10175dd6a312448bccb190df5b8d3442e6156b0f32acf3f86b8e51eda8e027f3"
+        },
+        {
+          "path": "popup/images/ru_pay-dark.png",
+          "size": 797,
+          "sha256": "5f3de381e3913e307a21e28a0d44c8719fbdf04b7fb3c8681bf6da4cf20a9943"
+        },
+        {
+          "path": "popup/images/ru_pay-light.png",
+          "size": 874,
+          "sha256": "e85c3a18002a223029f60cf7247512889d6693e35d219b6ca942342764509736"
+        },
+        {
+          "path": "popup/images/search-desktop-dark.svg",
+          "size": 3881,
+          "sha256": "a3b1faf3d201861a76599ad9c31ec1a714702aecaf65e38d9a66881981480b37"
+        },
+        {
+          "path": "popup/images/search-desktop-light.svg",
+          "size": 3881,
+          "sha256": "0d1e57d4f899a7515838b6a36851410c42304ca99eb83eaa1f8236283adaafb3"
+        },
+        {
+          "path": "popup/images/search-desktop-solarized.svg",
+          "size": 3881,
+          "sha256": "f5646a200df3b584766b2bf8c6ba2f1f007035cb4e9986bfc9c7f9d5be957997"
+        },
+        {
+          "path": "popup/images/u2fkey.jpg",
+          "size": 178171,
+          "sha256": "59a011d70c888c12a8285e9bd6df363e5ec41b771827e6b3398c068de4867938"
+        },
+        {
+          "path": "popup/images/union_pay-dark.png",
+          "size": 1255,
+          "sha256": "be61373d41545f0db3bfd4ff6e03388615e57cf5ef57d992a4685ed49180d28f"
+        },
+        {
+          "path": "popup/images/union_pay-light.png",
+          "size": 1245,
+          "sha256": "32de72d6aff97fff0f1a1d708ac65b7252a834c52723f5de999264b1e5742f03"
+        },
+        {
+          "path": "popup/images/visa-dark.png",
+          "size": 548,
+          "sha256": "c3649e1ff893587f093b439cf239706ce52dce11fc2586ea2e0da061e6dd2971"
+        },
+        {
+          "path": "popup/images/visa-light.png",
+          "size": 590,
+          "sha256": "6d35379ada7d653fd7e12e11c99b1a984e639ac31a32d440cf9885e26f93c00f"
+        },
+        {
+          "path": "popup/images/yubikey.jpg",
+          "size": 28186,
+          "sha256": "8d01b4a303549a1ce7c9e6cf1d7cd9375801664e96ccdd46e23e44d8d2623f6e"
+        },
+        {
+          "path": "popup/index.html",
+          "size": 479,
+          "sha256": "be1331acd6e83753b32eeefbfdf2bbb4b503dab2b455cf3e2ca0b24e0f68344d"
+        },
+        {
+          "path": "popup/main.css",
+          "size": 255361,
+          "sha256": "396a4ceab7b588776d2fc27306daf45fdc24c701d77a8a60f64c1cd8fc0ecf85"
+        },
+        {
+          "path": "popup/main.css.map",
+          "size": 136691,
+          "sha256": "2b20372d193642c309d01e12545849766cfaba6a19171189138d00e0f44fafd7"
+        },
+        {
+          "path": "popup/main.js",
+          "size": 5186,
+          "sha256": "a4cc02ae86c9012efc91de7d1a253712276fddf70198deba4efafe506f354638"
+        },
+        {
+          "path": "popup/main.js.map",
+          "size": 23294,
+          "sha256": "8547b25af9a7e8b3f2cfa48154dc8c3eeddb38754118de4749b1b5ac67b5930c"
+        },
+        {
+          "path": "popup/polyfills.js",
+          "size": 35082,
+          "sha256": "ba5b44fe33b058331e99dfdb3eebcd5a5be3dbfac447703125d6dbfa88d01231"
+        },
+        {
+          "path": "popup/polyfills.js.LICENSE.txt",
+          "size": 104,
+          "sha256": "df2d01cf06135040d1a4da2b039ed92aec3ceef09ebb25e7941f9f9bd9d7197f"
+        },
+        {
+          "path": "popup/polyfills.js.map",
+          "size": 194871,
+          "sha256": "c4f2666522eba090f0c03996f69dba4c98c298977398c9c4465b6a304beefc3e"
+        },
+        {
+          "path": "sidepanel-disabled.html",
+          "size": 111,
+          "sha256": "5ffeecaa616c7baf8144308c1ffa160449178b557048bdbeb0d760277a996c55"
+        }
+      ],
+      "manifest": "{\n\"update_url\": \"https://clients2.google.com/service/update2/crx\",\n\n  \"manifest_version\": 3,\n  \"minimum_chrome_version\": \"134.0\",\n  \"name\": \"__MSG_extName__\",\n  \"short_name\": \"Bitwarden\",\n  \"version\": \"2026.11.2\",\n  \"description\": \"__MSG_extDesc__\",\n  \"default_locale\": \"en\",\n  \"author\": \"Bitwarden Inc.\",\n  \"homepage_url\": \"https://bitwarden.com\",\n  \"icons\": {\n    \"16\": \"images/icon16.png\",\n    \"32\": \"images/icon32.png\",\n    \"48\": \"images/icon48.png\",\n    \"96\": \"images/icon96.png\",\n    \"128\": \"images/icon128.png\"\n  },\n  \"content_scripts\": [\n    {\n      \"all_frames\": false,\n      \"js\": [\n        \"content/content-message-handler.js\"\n      ],\n      \"matches\": [\n        \"*://*/*\",\n        \"file:///*\"\n      ],\n      \"exclude_matches\": [\n        \"*://*/*.xml*\",\n        \"file:///*.xml*\"\n      ],\n      \"run_at\": \"document_start\"\n    },\n    {\n      \"all_frames\": true,\n      \"css\": [\n        \"content/autofill.css\"\n      ],\n      \"js\": [\n        \"content/trigger-autofill-script-injection.js\"\n      ],\n      \"matches\": [\n        \"*://*/*\",\n        \"file:///*\"\n      ],\n      \"exclude_matches\": [\n        \"*://*/*.xml*\",\n        \"file:///*.xml*\"\n      ],\n      \"run_at\": \"document_start\"\n    }\n  ],\n  \"background\": {\n    \"service_worker\": \"background.js\"\n  },\n  \"action\": {\n    \"default_icon\": {\n      \"19\": \"images/icon19.png\",\n      \"38\": \"images/icon38.png\"\n    },\n    \"default_title\": \"Bitwarden\",\n    \"default_popup\": \"popup/index.html\"\n  },\n  \"permissions\": [\n    \"activeTab\",\n    \"alarms\",\n    \"clipboardRead\",\n    \"clipboardWrite\",\n    \"contextMenus\",\n    \"idle\",\n    \"offscreen\",\n    \"scripting\",\n    \"sidePanel\",\n    \"storage\",\n    \"tabs\",\n    \"unlimitedStorage\",\n    \"webNavigation\",\n    \"webRequest\",\n    \"webRequestAuthProvider\",\n    \"notifications\"\n  ],\n  \"optional_permissions\": [\n    \"nativeMessaging\",\n    \"privacy\"\n  ],\n  \"host_permissions\": [\n    \"https://*/*\",\n    \"http://*/*\"\n  ],\n  \"content_security_policy\": {\n    \"extension_pages\": \"script-src 'self' 'wasm-unsafe-eval'; object-src 'self'\",\n    \"sandbox\": \"sandbox allow-scripts; script-src 'self'\"\n  },\n  \"sandbox\": {\n    \"pages\": [\n      \"overlay/menu-button.html\",\n      \"overlay/menu-list.html\"\n    ]\n  },\n  \"side_panel\": {\n    \"default_path\": \"sidepanel-disabled.html\"\n  },\n  \"commands\": {\n    \"_execute_action\": {\n      \"suggested_key\": {\n        \"default\": \"Ctrl+Shift+Y\",\n        \"linux\": \"Ctrl+Shift+U\"\n      },\n      \"description\": \"__MSG_commandOpenPopup__\"\n    },\n    \"autofill_login\": {\n      \"suggested_key\": {\n        \"default\": \"Ctrl+Shift+L\"\n      },\n      \"description\": \"__MSG_commandAutofillLoginDesc__\"\n    },\n    \"autofill_card\": {\n      \"description\": \"__MSG_commandAutofillCardDesc__\"\n    },\n    \"autofill_identity\": {\n      \"description\": \"__MSG_commandAutofillIdentityDesc__\"\n    },\n    \"generate_password\": {\n      \"suggested_key\": {\n        \"default\": \"Ctrl+Shift+9\"\n      },\n      \"description\": \"__MSG_commandGeneratePasswordDesc__\"\n    },\n    \"lock_vault\": {\n      \"description\": \"__MSG_commandLockVaultDesc__\"\n    }\n  },\n  \"web_accessible_resources\": [\n    {\n      \"resources\": [\n        \"content/fido2-page-script.js\",\n        \"notification/bar.html\",\n        \"images/icon38.png\",\n        \"images/icon38_locked.png\",\n        \"overlay/menu-button.html\",\n        \"overlay/menu-list.html\",\n        \"overlay/menu.html\",\n        \"popup/fonts/*\"\n      ],\n      \"matches\": [\n        \"<all_urls>\"\n      ],\n      \"use_dynamic_url\": true\n    }\n  ],\n  \"storage\": {\n    \"managed_schema\": \"managed_schema.json\"\n  }\n}",
+      "review": null,
+      "addresses": [],
+      "coverage": {
+        "scripts": 35,
+        "parsed": 35,
+        "textOnly": [],
+        "addressLists": [],
+        "skipped": [],
+        "libraryDataFrom": "2026-12-22"
+      }
+    }
+  ]
+}

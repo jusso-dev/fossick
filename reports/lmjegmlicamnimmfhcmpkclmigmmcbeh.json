@@ -1,0 +1,753 @@
+{
+  "$schema": "https://fossick.middler.io/schema/results-1.json",
+  "schema": "fossick.results/1",
+  "tool": "Fossick 0.2.0",
+  "exported": "2026-12-23T04:21:37.461Z",
+  "count": 1,
+  "results": [
+    {
+      "schema": "fossick.report/1",
+      "tool": "Fossick 0.2.0",
+      "analysedAt": "2026-12-23T04:21:36.895Z",
+      "identity": {
+        "id": "lmjegmlicamnimmfhcmpkclmigmmcbeh",
+        "name": "Application Launcher For Drive (by Google)",
+        "version": "3.10",
+        "description": "Open Drive files directly from your browser in compatible applications installed on your computer.",
+        "author": "drive-desktop-client-extensions@google.com",
+        "homepage": null,
+        "manifestVersion": 3,
+        "browser": "chromium",
+        "icon": "data:image/png;base64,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"
+      },
+      "level": "moderate",
+      "access": {
+        "score": 36,
+        "level": "moderate",
+        "raw": 44,
+        "parts": [
+          {
+            "category": "permissions",
+            "severity": "high",
+            "points": 22,
+            "share": 18
+          },
+          {
+            "category": "sites",
+            "severity": "high",
+            "points": 20,
+            "share": 16
+          },
+          {
+            "category": "surface",
+            "severity": "low",
+            "points": 2,
+            "share": 2
+          }
+        ]
+      },
+      "code": {
+        "score": 10,
+        "level": "low",
+        "raw": 10,
+        "parts": [
+          {
+            "category": "behaviour",
+            "severity": "medium",
+            "points": 10,
+            "share": 10
+          }
+        ]
+      },
+      "decision": null,
+      "signature": {
+        "status": "store",
+        "signedBy": "Chrome Web Store",
+        "summary": "Signatures verified. Published through Chrome Web Store and unchanged since."
+      },
+      "source": {
+        "name": "lmjegmlicamnimmfhcmpkclmigmmcbeh.crx",
+        "kind": "crx",
+        "size": 88738,
+        "sha256": "4e877fc061d40e120e15f384214b949aa5adeab6cd46f1f3359d01f3eddb5ea1"
+      },
+      "listing": {
+        "store": "chrome",
+        "url": "https://chromewebstore.google.com/detail/lmjegmlicamnimmfhcmpkclmigmmcbeh",
+        "name": "Application Launcher For Drive (by Google)",
+        "publisher": null,
+        "users": "101,000,000",
+        "rating": "2.7",
+        "updated": null
+      },
+      "capabilities": [
+        "Read and change pages on docs.google.com and drive.google.com",
+        "Exchange messages with a program installed on the computer, outside the browser sandbox"
+      ],
+      "findings": [
+        {
+          "id": "sites-sensitive",
+          "axis": "access",
+          "category": "sites",
+          "severity": "high",
+          "points": 20,
+          "title": "Has access to Google Docs and Google Drive",
+          "detail": "These sites hold mail, files, money, code or sign-in details. Confirm the extension needs them for what it says it does.",
+          "api": null,
+          "attack": null,
+          "count": 2,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 1,
+              "column": 430,
+              "offset": 429,
+              "length": 25,
+              "excerpt": "…\"externally_connectable\": {\"matches\": [\"https://docs.google.com/*\", \"https://drive.google.com/*\"]}, \"host_permissions\": [\"https://docs.google.com/*\", \"https://drive.google.com/*\"],…"
+            },
+            {
+              "path": "manifest.json",
+              "line": 1,
+              "column": 459,
+              "offset": 458,
+              "length": 26,
+              "excerpt": "…atches\": [\"https://docs.google.com/*\", \"https://drive.google.com/*\"]}, \"host_permissions\": [\"https://docs.google.com/*\", \"https://drive.google.com/*\"], \"icons\": {\"16\": \"images/driv…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:nativeMessaging",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "high",
+          "points": 20,
+          "title": "Can exchange messages with a program installed on the computer",
+          "detail": "Exchange messages with a program installed on the computer, outside the browser sandbox.",
+          "api": "nativeMessaging",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 1,
+              "column": 848,
+              "offset": 847,
+              "length": 17,
+              "excerpt": "…le.drive.nativeproxy\"], \"permissions\": [\"nativeMessaging\", \"offscreen\"], \"short_name\": \"__MSG_extensionShortName__\", \"version\": \"3.10\", \"update_url\": \"https://clients2.google.com/s…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "native-message",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "medium",
+          "points": 8,
+          "title": "Talks to a program on the computer",
+          "detail": "Find out which program this is and review it as well. Fossick can only see the extension's side.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "background_compiled.js",
+              "line": 27,
+              "column": 135,
+              "offset": 9489,
+              "length": 36,
+              "excerpt": "…nection to native host: \"+a.name);var b=chrome.runtime.connectNative(a.name);b.onDisconnect.addListener(function(){var c,e=(null==(c=chrome.runtime.lastError)?void 0:c.message)||\"\"…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:offscreen",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "low",
+          "points": 2,
+          "title": "Can run hidden pages in the background",
+          "detail": "Run hidden pages in the background.",
+          "api": "offscreen",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 1,
+              "column": 867,
+              "offset": 866,
+              "length": 11,
+              "excerpt": "…y\"], \"permissions\": [\"nativeMessaging\", \"offscreen\"], \"short_name\": \"__MSG_extensionShortName__\", \"version\": \"3.10\", \"update_url\": \"https://clients2.google.com/service/update2/crx\"…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "external-connect",
+          "axis": "access",
+          "category": "surface",
+          "severity": "low",
+          "points": 2,
+          "title": "2 website patterns can send it messages",
+          "detail": "Pages on https://docs.google.com/* and https://drive.google.com/* can message the extension directly. A flaw on one of those sites could reach the extension's permissions.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 1,
+              "column": 390,
+              "offset": 389,
+              "length": 24,
+              "excerpt": "…ption\": \"__MSG_extensionDescription__\", \"externally_connectable\": {\"matches\": [\"https://docs.google.com/*\", \"https://drive.google.com/*\"]}, \"host_permissions\": [\"https://docs.googl…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "external-message",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Accepts messages from other extensions or sites",
+          "detail": "Check that the handler confirms who is calling before it acts.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "background_compiled.js",
+              "line": 34,
+              "column": 782,
+              "offset": 13256,
+              "length": 64,
+              "excerpt": "…)})();chrome.runtime.onConnectExternal&&chrome.runtime.onConnectExternal.addListener(function(a){sa(a)});"
+            }
+          ],
+          "links": []
+        }
+      ],
+      "permissions": [
+        {
+          "name": "nativeMessaging",
+          "severity": "high",
+          "summary": "Exchange messages with a program installed on the computer, outside the browser sandbox.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "offscreen",
+          "severity": "low",
+          "summary": "Run hidden pages in the background.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        }
+      ],
+      "hosts": [
+        {
+          "pattern": "https://docs.google.com/*",
+          "scope": "site",
+          "host": "docs.google.com",
+          "sensitive": "Google Docs",
+          "from": "host permission"
+        },
+        {
+          "pattern": "https://drive.google.com/*",
+          "scope": "site",
+          "host": "drive.google.com",
+          "sensitive": "Google Drive",
+          "from": "host permission"
+        }
+      ],
+      "contentScripts": [],
+      "csp": [
+        {
+          "scope": "extension pages",
+          "declared": true,
+          "raw": "script-src 'self'; object-src 'self'",
+          "directives": [
+            {
+              "name": "script-src",
+              "values": [
+                "'self'"
+              ]
+            },
+            {
+              "name": "object-src",
+              "values": [
+                "'self'"
+              ]
+            }
+          ]
+        }
+      ],
+      "endpoints": [
+        {
+          "host": "docs.google.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://docs.google.com/offline/iframeapi"
+          ],
+          "files": [
+            "offscreen_compiled.js"
+          ]
+        },
+        {
+          "host": "ssl.gstatic.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://ssl.gstatic.com/docs/common/netcheck.gif"
+          ],
+          "files": [
+            "offscreen_compiled.js"
+          ]
+        }
+      ],
+      "libraries": [],
+      "files": [
+        {
+          "path": "_locales/af/messages.json",
+          "size": 294,
+          "sha256": "463ca73b2c3ff589a1430dc9da5c93d15184559656f4ab7749ece4f1a7a81910"
+        },
+        {
+          "path": "_locales/am/messages.json",
+          "size": 602,
+          "sha256": "dc385963c4eca29548ab5c0c6913c9d23ee531f2945d90d99bd37215a70662cd"
+        },
+        {
+          "path": "_locales/ar/messages.json",
+          "size": 622,
+          "sha256": "7d1741374609fdc23176137bd405599ffb27ba6718776886e3d097874c110bbf"
+        },
+        {
+          "path": "_locales/az/messages.json",
+          "size": 475,
+          "sha256": "66e161c334f079f8a9e6e2f9d9f5345ecf872d8a87f53122c351997a11e178ce"
+        },
+        {
+          "path": "_locales/be/messages.json",
+          "size": 1132,
+          "sha256": "3fedf570b6a1d570f9fee9ada3dd9fc26774520a2d4d32b4b572ec516812c8e4"
+        },
+        {
+          "path": "_locales/bg/messages.json",
+          "size": 876,
+          "sha256": "764939494926b56f3480a32ebeaa8c01683d94dbb7e8a628763c3db568ccebd5"
+        },
+        {
+          "path": "_locales/bn/messages.json",
+          "size": 841,
+          "sha256": "5913a07568af4ec0fd8be52b459d3ac74777a999d47f9fa600d93602f7c62bcc"
+        },
+        {
+          "path": "_locales/ca/messages.json",
+          "size": 325,
+          "sha256": "913dbc6c1facfb64d7300322821ac10e40912a12f07f1b3e3dc5ad850e44f1e0"
+        },
+        {
+          "path": "_locales/cs/messages.json",
+          "size": 408,
+          "sha256": "b2425cb5b0b7a0a654b8eecb79802b235f1a99f847f1154cb5ed2b806bdc5d10"
+        },
+        {
+          "path": "_locales/cy/messages.json",
+          "size": 272,
+          "sha256": "fdee61acc0207e09f0cf77ab486720d6277322a0e0ec20addc51139b035a0781"
+        },
+        {
+          "path": "_locales/da/messages.json",
+          "size": 272,
+          "sha256": "3227d49e7e75455522b43eda6c7ec246e7e9c0640f155072bbb35b497d5b2786"
+        },
+        {
+          "path": "_locales/de/messages.json",
+          "size": 319,
+          "sha256": "d85c3e3da96a731399f12403b53c78bf27dd6516aa8501c0c2defe2318819e04"
+        },
+        {
+          "path": "_locales/el/messages.json",
+          "size": 1148,
+          "sha256": "ca185e4fe56b468cc6b86043b9a0048ab63a17c0b0c7d2efae6e4ecb159fde3e"
+        },
+        {
+          "path": "_locales/en_CA/messages.json",
+          "size": 272,
+          "sha256": "26533c4ddde42e9462312d3315b90af06b5a3d71016f45e9b59ab1ad23fac2a4"
+        },
+        {
+          "path": "_locales/en_GB/messages.json",
+          "size": 272,
+          "sha256": "8348b229884f4fa4c0f301ba4c1aa5e1949a4876db2e0645d10296431d04b066"
+        },
+        {
+          "path": "_locales/en_US/messages.json",
+          "size": 505,
+          "sha256": "68c3264373aab9e63b2d5ab4e906b29b26275e6b57f0845a867c4371e89c79b6"
+        },
+        {
+          "path": "_locales/en/messages.json",
+          "size": 272,
+          "sha256": "26533c4ddde42e9462312d3315b90af06b5a3d71016f45e9b59ab1ad23fac2a4"
+        },
+        {
+          "path": "_locales/es_419/messages.json",
+          "size": 324,
+          "sha256": "219f870cb5fbdb5ceb1db2ea6322edad8dc5b31843685e78376ad926052a7299"
+        },
+        {
+          "path": "_locales/es/messages.json",
+          "size": 319,
+          "sha256": "128992fda4c7bb5be4831efbd4932d815e93f0233446cbd4516644799b86badf"
+        },
+        {
+          "path": "_locales/et/messages.json",
+          "size": 312,
+          "sha256": "e12ce02a9526511a547cac774ba6509d56b332c7f520830905adbfcafde7af48"
+        },
+        {
+          "path": "_locales/eu/messages.json",
+          "size": 319,
+          "sha256": "f074b00bd438e3f9d198abb893fb4a2b8eb87c93bdfd544139bb7d02f08e794c"
+        },
+        {
+          "path": "_locales/fa/messages.json",
+          "size": 851,
+          "sha256": "c719ba8a01bd3b90f647d6382b9857c7c1faa8b7bc04aa9d248fa1dc03d9d7c2"
+        },
+        {
+          "path": "_locales/fi/messages.json",
+          "size": 266,
+          "sha256": "a7ef1666d68ef021ca6d42b7339f794e34415fd951000c0f03ecd6af9a0a62f6"
+        },
+        {
+          "path": "_locales/fil/messages.json",
+          "size": 315,
+          "sha256": "5c540e48612adf681903a3a64f4dfeac208cb7ed6c337faed0750af3deb8e3b7"
+        },
+        {
+          "path": "_locales/fr_CA/messages.json",
+          "size": 334,
+          "sha256": "aef7b6c88504f4e5e8bf939a9c9fdefb84924d6b2f4480504484fae80e7ac8c3"
+        },
+        {
+          "path": "_locales/fr/messages.json",
+          "size": 331,
+          "sha256": "3caa119a83036bf6d14c057b6f12cc72d73966b3e1f1c68781c77f839e5b874c"
+        },
+        {
+          "path": "_locales/gl/messages.json",
+          "size": 329,
+          "sha256": "71f4a34b860653db859813affe3c45dd7e8558d8cdf97db90ce7ca4faf884a51"
+        },
+        {
+          "path": "_locales/gu/messages.json",
+          "size": 903,
+          "sha256": "e2622f9615ab2f4f8cdb9a3a3bef27017a4625f0269835a45213fa32b1bc3389"
+        },
+        {
+          "path": "_locales/hi/messages.json",
+          "size": 765,
+          "sha256": "1172ea1b1e1d18677a56c70ac5b8350185a1b513fe74f3d63634239a8edf9cbf"
+        },
+        {
+          "path": "_locales/hr/messages.json",
+          "size": 303,
+          "sha256": "a9c2b1e1846cd66e9101079b918f74c96694cbde2eca2c89ee63f13f024a14a8"
+        },
+        {
+          "path": "_locales/hu/messages.json",
+          "size": 382,
+          "sha256": "e08d2264fa08fdaa36ce33817b6bcd4486f8e7fda72aff04f8d34953efed76d3"
+        },
+        {
+          "path": "_locales/hy/messages.json",
+          "size": 905,
+          "sha256": "7a9ada928d373f0355644adc3fddcf8b05687aa448c58291fc05eb10ff29abc7"
+        },
+        {
+          "path": "_locales/id/messages.json",
+          "size": 273,
+          "sha256": "55ce24c0e6741fd7009fa521769bb8eeae0e54db2048d80c9bbeec9ed41a7036"
+        },
+        {
+          "path": "_locales/is/messages.json",
+          "size": 312,
+          "sha256": "e56b01632adc60a503ab1d2546233eaa67d96c339c3f3396c63888021320c682"
+        },
+        {
+          "path": "_locales/it/messages.json",
+          "size": 280,
+          "sha256": "2bf22bc98c83134d576603f6b7fc783964c8b073c8b1323816a94a73bf7f02ee"
+        },
+        {
+          "path": "_locales/iw/messages.json",
+          "size": 684,
+          "sha256": "4ae9331b50684ebe25851ed875e7c7b71ac103e277496a8615c21c548354e7b2"
+        },
+        {
+          "path": "_locales/ja/messages.json",
+          "size": 699,
+          "sha256": "6621711575916ec0e70561997ac408b69018fea5720813e23d0b97baac299603"
+        },
+        {
+          "path": "_locales/ka/messages.json",
+          "size": 1005,
+          "sha256": "11f4c1f3d40644d8df1b1f8c5c64ccae6580298099f88628baa9bb7ac39968ef"
+        },
+        {
+          "path": "_locales/kk/messages.json",
+          "size": 783,
+          "sha256": "06d90d483bb6332691cd70b0757059b6b5773ecd69326be8c6cad98de860d938"
+        },
+        {
+          "path": "_locales/km/messages.json",
+          "size": 1283,
+          "sha256": "bdc8280ba892a1739772e1db0af9a08365f050984597a5346a00bbe023af40af"
+        },
+        {
+          "path": "_locales/kn/messages.json",
+          "size": 1160,
+          "sha256": "0a5d7ed3204435180110ea2e42178523517ce9c18da797ad96cf9b661efa3c67"
+        },
+        {
+          "path": "_locales/ko/messages.json",
+          "size": 453,
+          "sha256": "b8769d34b9f6e772ac60c153b5f60a6db7be60a5585826bf54b8f95309d841dc"
+        },
+        {
+          "path": "_locales/lo/messages.json",
+          "size": 1002,
+          "sha256": "2567aacf62220925ce7a9f0f66c340f6fd5c6e9f9a878d8bc1aa4d37443f9f5b"
+        },
+        {
+          "path": "_locales/lt/messages.json",
+          "size": 371,
+          "sha256": "e64a59762001f62ae09dd6a7c30d350a212c64401c84bf76d24f11a78162b7fc"
+        },
+        {
+          "path": "_locales/lv/messages.json",
+          "size": 347,
+          "sha256": "feaf03b74138613c060680d23b43609bf6472d868274138161a1bb1daa498c1a"
+        },
+        {
+          "path": "_locales/ml/messages.json",
+          "size": 943,
+          "sha256": "8facc1542a7bbaa6d4e0b396d8e1526c9023b1a638f07d8048e73900d5c50f8a"
+        },
+        {
+          "path": "_locales/mn/messages.json",
+          "size": 999,
+          "sha256": "eba341156e8a2c5c61541c69cb911a522b57face7bccceef6bf9419ddd84c0bd"
+        },
+        {
+          "path": "_locales/mr/messages.json",
+          "size": 852,
+          "sha256": "965d61fb4acd3226f078013d3bd6af3309cfdbc871fc43063b0cc716cd7ad8f2"
+        },
+        {
+          "path": "_locales/ms/messages.json",
+          "size": 281,
+          "sha256": "45ebdef84ad53db64294c32b69c1df14f29009a769f0adb5f47c0e14979ef611"
+        },
+        {
+          "path": "_locales/my/messages.json",
+          "size": 840,
+          "sha256": "b1ae40b4abc63c09df71328f2cb34d699392eaaa046af2f7d412c523e9f37233"
+        },
+        {
+          "path": "_locales/ne/messages.json",
+          "size": 861,
+          "sha256": "777cc98881cf8c51fdcebe1c90252b96e379f0d7d26c0e6519ff89d4c398b969"
+        },
+        {
+          "path": "_locales/nl/messages.json",
+          "size": 289,
+          "sha256": "183c0664f32827e62bd659bcc8c23853d7a922fa34b0afbc79c4170f35df01c7"
+        },
+        {
+          "path": "_locales/no/messages.json",
+          "size": 286,
+          "sha256": "f3f84613e284656881740ce1d1fd938f67ff97625ac139ead944fa9163b6cd9a"
+        },
+        {
+          "path": "_locales/pa/messages.json",
+          "size": 795,
+          "sha256": "f15ad2c1d0f6ddacb9512f823ff619860025f481c140e4fbc1935506d7f6d1fc"
+        },
+        {
+          "path": "_locales/pl/messages.json",
+          "size": 368,
+          "sha256": "7ba4f9aac7eea757eb3a6c09b9bdae3f93b6c264b98c88f191e1c698384626f4"
+        },
+        {
+          "path": "_locales/pt_BR/messages.json",
+          "size": 307,
+          "sha256": "f4eed7a99f9edc2399a1acf903ae7410771cec6d583bf973245a4a64f6688129"
+        },
+        {
+          "path": "_locales/pt_PT/messages.json",
+          "size": 320,
+          "sha256": "7a9a31d908736b660788ab7ca9c1075f938615316fe2aee53e9aeb5281a991ce"
+        },
+        {
+          "path": "_locales/ro/messages.json",
+          "size": 316,
+          "sha256": "155191481a79b1f81192cf1fac71d5f13d75a8c7b9e8394f0d132807f2270b2c"
+        },
+        {
+          "path": "_locales/ru/messages.json",
+          "size": 1207,
+          "sha256": "eb867654a9aa84607ff115f010c7fe6c769b2cad08f75a6c397fe2f666bda3e5"
+        },
+        {
+          "path": "_locales/si/messages.json",
+          "size": 849,
+          "sha256": "881377f704b1e8b7e9eca54f8a10cac716c1c4fa370b1ccb66469e6eba066d95"
+        },
+        {
+          "path": "_locales/sk/messages.json",
+          "size": 423,
+          "sha256": "1275da1e997a3193e09f278d914063dc4aee7ef64797e64a4d382cd4ed162073"
+        },
+        {
+          "path": "_locales/sl/messages.json",
+          "size": 299,
+          "sha256": "e665aa4e96e9569498f6a5bcbc538778e7ee88c2d0427fc757022902a6ad04c6"
+        },
+        {
+          "path": "_locales/sr/messages.json",
+          "size": 976,
+          "sha256": "274746c4658e99c8139038804a841062ee3453c3cfdcee694e45f85f659b651c"
+        },
+        {
+          "path": "_locales/sv/messages.json",
+          "size": 306,
+          "sha256": "ece27b3494e8a2781a26a123fac6c6bf76d5d828409710190cd2db8044d16201"
+        },
+        {
+          "path": "_locales/sw/messages.json",
+          "size": 329,
+          "sha256": "e43803d264bb2c1cfa9f2c06e30962a9713094f49a73165a21c667725e740891"
+        },
+        {
+          "path": "_locales/ta/messages.json",
+          "size": 940,
+          "sha256": "8fef541db5d86164eb46550f896c73082a89c71ee0bb5fbcc0365e0a8c3cb412"
+        },
+        {
+          "path": "_locales/te/messages.json",
+          "size": 848,
+          "sha256": "7f42ccadc413129ccd8556bf38f49449c81ba3cb7b06f27bea2c2827c1c94a43"
+        },
+        {
+          "path": "_locales/th/messages.json",
+          "size": 995,
+          "sha256": "07f0a799d6adb64d57bd323b8f3787a28ba157dccf439fa0aa2bec5f6e779e14"
+        },
+        {
+          "path": "_locales/tr/messages.json",
+          "size": 346,
+          "sha256": "18317bb81073b8255d06bd3555c04b74d7388c23ebd568a2fbcf2f547e352ea8"
+        },
+        {
+          "path": "_locales/uk/messages.json",
+          "size": 986,
+          "sha256": "44b394251cb124bab35eccde6e70c4acb97b2ae421cd1974bc850faccff5ab94"
+        },
+        {
+          "path": "_locales/ur/messages.json",
+          "size": 795,
+          "sha256": "d42262f7a613a070c5fa5757a022dd5224cddb6f266088c61c4909f8e770f079"
+        },
+        {
+          "path": "_locales/vi/messages.json",
+          "size": 470,
+          "sha256": "308da2dc518d794ed4ff3cbfdea04c61445f578fbf99c9c2e29ae7f0816535cb"
+        },
+        {
+          "path": "_locales/zh_CN/messages.json",
+          "size": 434,
+          "sha256": "8c29a642e4a24bd078812df2f4c7defd7aa082f067eda343dd2e29dc85c1b5d3"
+        },
+        {
+          "path": "_locales/zh_HK/messages.json",
+          "size": 485,
+          "sha256": "f9e2a5c0c3e50aa667efc62ccb012018855f001e19577e26d22f72a8eec21f89"
+        },
+        {
+          "path": "_locales/zh_TW/messages.json",
+          "size": 455,
+          "sha256": "b002ad1a30377f2684a695e1114487e66f978774001f6024fb566884d80d8abe"
+        },
+        {
+          "path": "_locales/zu/messages.json",
+          "size": 341,
+          "sha256": "3704455334f788d825120a42bc62aa4270818bd8956cc1cff1db66a1dc084761"
+        },
+        {
+          "path": "background_compiled.js",
+          "size": 13322,
+          "sha256": "e25f226838625bb001b404af822ee7a4b1d1555092750d26bcacc0bfc85c512a"
+        },
+        {
+          "path": "images/drive-sync128.png",
+          "size": 2856,
+          "sha256": "dec61bc191fb74f283a241e650a6ca18ac9ec60e90825114460b066a3d8969c3"
+        },
+        {
+          "path": "images/drive-sync16.png",
+          "size": 711,
+          "sha256": "71a6922d846adc347b7de37065f2381102ea03bae04b22e45ed591e9cd00264e"
+        },
+        {
+          "path": "images/drive-sync256.png",
+          "size": 12425,
+          "sha256": "6d72d0ab5d7ab82c16c717e9e186473d40fb1971b7438d882f531b0fda55ca2d"
+        },
+        {
+          "path": "images/drive-sync64.png",
+          "size": 2871,
+          "sha256": "46148c00e3b3bfbabc8d56785245a05787c85e8236da54f05eb7b8fc703115ae"
+        },
+        {
+          "path": "manifest.json",
+          "size": 1074,
+          "sha256": "fc6ca2b893165044e706444c5debc1cc41cbf4e07d130856527cfb21ce866acf"
+        },
+        {
+          "path": "offscreen_compiled.js",
+          "size": 77275,
+          "sha256": "1c99553f057d826a90a22085b1fb75d3e348d1f393c989ebe80a313d50292328"
+        },
+        {
+          "path": "offscreen.html",
+          "size": 121,
+          "sha256": "6320f0d19ce9002f9281973ce7d542bf7dad75c0ed9631dc75368687845626f1"
+        }
+      ],
+      "manifest": "{\"action\": {\"default_icon\": {\"16\": \"images/drive-sync16.png\", \"64\": \"images/drive-sync64.png\", \"128\": \"images/drive-sync128.png\", \"256\": \"images/drive-sync256.png\"}}, \"background\": {\"service_worker\": \"background_compiled.js\"}, \"content_security_policy\": {\"extension_pages\": \"script-src 'self'; object-src 'self'\"}, \"default_locale\": \"en_US\", \"description\": \"__MSG_extensionDescription__\", \"externally_connectable\": {\"matches\": [\"https://docs.google.com/*\", \"https://drive.google.com/*\"]}, \"host_permissions\": [\"https://docs.google.com/*\", \"https://drive.google.com/*\"], \"icons\": {\"16\": \"images/drive-sync16.png\", \"64\": \"images/drive-sync64.png\", \"128\": \"images/drive-sync128.png\", \"256\": \"images/drive-sync256.png\"}, \"manifest_version\": 3, \"name\": \"__MSG_extensionName__\", \"natively_connectable\": [\"com.google.drive.nativeproxy\"], \"permissions\": [\"nativeMessaging\", \"offscreen\"], \"short_name\": \"__MSG_extensionShortName__\", \"version\": \"3.10\", \"update_url\": \"https://clients2.google.com/service/update2/crx\", \"author\": {\"email\": \"drive-desktop-client-extensions@google.com\"}}",
+      "review": null,
+      "addresses": [],
+      "coverage": {
+        "scripts": 2,
+        "parsed": 2,
+        "textOnly": [],
+        "addressLists": [],
+        "skipped": [],
+        "libraryDataFrom": "2026-12-22"
+      }
+    }
+  ]
+}

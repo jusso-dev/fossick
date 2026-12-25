@@ -1,0 +1,1349 @@
+{
+  "$schema": "https://fossick.middler.io/schema/results-1.json",
+  "schema": "fossick.results/1",
+  "tool": "Fossick 0.2.0",
+  "exported": "2026-12-23T04:24:09.889Z",
+  "count": 1,
+  "results": [
+    {
+      "schema": "fossick.report/1",
+      "tool": "Fossick 0.2.0",
+      "analysedAt": "2026-12-23T04:24:08.509Z",
+      "identity": {
+        "id": "gmbmikajjgmnabiglmofipeabaddhgne",
+        "name": "Save to Google Drive",
+        "version": "3.0.9",
+        "description": "Save web content or screen capture directly to Google Drive.",
+        "author": "drive-web-fe-eng@google.com",
+        "homepage": null,
+        "manifestVersion": 3,
+        "browser": "chromium",
+        "icon": "data:image/png;base64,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"
+      },
+      "level": "high",
+      "access": {
+        "score": 74,
+        "level": "high",
+        "raw": 135,
+        "parts": [
+          {
+            "category": "sites",
+            "severity": "critical",
+            "points": 45,
+            "share": 25
+          },
+          {
+            "category": "combinations",
+            "severity": "high",
+            "points": 40,
+            "share": 22
+          },
+          {
+            "category": "permissions",
+            "severity": "medium",
+            "points": 50,
+            "share": 27
+          }
+        ]
+      },
+      "code": {
+        "score": 15,
+        "level": "low",
+        "raw": 16,
+        "parts": [
+          {
+            "category": "behaviour",
+            "severity": "medium",
+            "points": 12,
+            "share": 11
+          },
+          {
+            "category": "remote-code",
+            "severity": "low",
+            "points": 2,
+            "share": 2
+          },
+          {
+            "category": "network",
+            "severity": "low",
+            "points": 2,
+            "share": 2
+          }
+        ]
+      },
+      "decision": null,
+      "signature": {
+        "status": "store",
+        "signedBy": "Chrome Web Store",
+        "summary": "Signatures verified. Published through Chrome Web Store and unchanged since."
+      },
+      "source": {
+        "name": "gmbmikajjgmnabiglmofipeabaddhgne.crx",
+        "kind": "crx",
+        "size": 490471,
+        "sha256": "958036004cc28d1fa6fa29bb83eac721aa70ea7236974ccb257eb154e37f5dc2"
+      },
+      "listing": {
+        "store": "chrome",
+        "url": "https://chromewebstore.google.com/detail/gmbmikajjgmnabiglmofipeabaddhgne",
+        "name": "Save to Google Drive",
+        "publisher": null,
+        "users": "7,000,000",
+        "rating": "3.1",
+        "updated": null
+      },
+      "capabilities": [
+        "Read and change the pages you visit, on every site",
+        "Request OAuth tokens for the signed-in account",
+        "Save complete copies of pages",
+        "Act as a printer, which receives the documents being printed",
+        "Run code inside pages on the sites it can reach",
+        "See the address and title of every open tab",
+        "Watch network requests for the sites it can reach"
+      ],
+      "findings": [
+        {
+          "id": "sites-all",
+          "axis": "access",
+          "category": "sites",
+          "severity": "critical",
+          "points": 45,
+          "title": "Can reach every site you visit",
+          "detail": "This is standing access. The extension can read and change pages, and send requests with your sign-in cookies, on any matching site without asking again. A hijacked update would inherit it.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 1,
+              "column": 251,
+              "offset": 250,
+              "length": 10,
+              "excerpt": "…T_DESCRIPTION__\", \"host_permissions\": [\"<all_urls>\"], \"icons\": {\"128\": \"images/driveicon128.png\", \"16\": \"images/driveicon16.png\", \"32\": \"images/driveicon32.png\", \"48\": \"images/driv…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "combo-webrequest",
+          "axis": "access",
+          "category": "combinations",
+          "severity": "high",
+          "points": 20,
+          "title": "Can watch web traffic on every site",
+          "detail": "webRequest plus every site exposes the addresses, headers and submitted form data of nearly all browsing.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 1,
+              "column": 825,
+              "offset": 824,
+              "length": 12,
+              "excerpt": "…ons\", \"pageCapture\", \"storage\", \"tabs\", \"webRequest\", \"scripting\"], \"version\": \"3.0.9\", \"update_url\": \"https://clients2.google.com/service/update2/crx\", \"author\": {\"email\": \"drive-…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "combo-scripting",
+          "axis": "access",
+          "category": "combinations",
+          "severity": "high",
+          "points": 20,
+          "title": "Can run code in any page on demand",
+          "detail": "The extension can inject scripts into any open page at any time, not only the scripts listed in its manifest.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 1,
+              "column": 839,
+              "offset": 838,
+              "length": 11,
+              "excerpt": "…ture\", \"storage\", \"tabs\", \"webRequest\", \"scripting\"], \"version\": \"3.0.9\", \"update_url\": \"https://clients2.google.com/service/update2/crx\", \"author\": {\"email\": \"drive-web-fe-eng@goo…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:identity",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can request OAuth tokens for the signed-in account",
+          "detail": "Request OAuth tokens for the signed-in account.",
+          "api": "identity",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 1,
+              "column": 743,
+              "offset": 742,
+              "length": 10,
+              "excerpt": "….html\", \"permissions\": [\"contextMenus\", \"identity\", \"printerProvider\", \"notifications\", \"pageCapture\", \"storage\", \"tabs\", \"webRequest\", \"scripting\"], \"version\": \"3.0.9\", \"update_ur…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:pageCapture",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can save complete copies of pages",
+          "detail": "Save complete copies of pages.",
+          "api": "pageCapture",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 1,
+              "column": 791,
+              "offset": 790,
+              "length": 13,
+              "excerpt": "…y\", \"printerProvider\", \"notifications\", \"pageCapture\", \"storage\", \"tabs\", \"webRequest\", \"scripting\"], \"version\": \"3.0.9\", \"update_url\": \"https://clients2.google.com/service/update2…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:printerProvider",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can act as a printer",
+          "detail": "Act as a printer, which receives the documents being printed.",
+          "api": "printerProvider",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 1,
+              "column": 755,
+              "offset": 754,
+              "length": 17,
+              "excerpt": "…missions\": [\"contextMenus\", \"identity\", \"printerProvider\", \"notifications\", \"pageCapture\", \"storage\", \"tabs\", \"webRequest\", \"scripting\"], \"version\": \"3.0.9\", \"update_url\": \"https:/…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:scripting",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can run code inside pages on the sites it can reach",
+          "detail": "Run code inside pages on the sites it can reach.",
+          "api": "scripting",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 1,
+              "column": 839,
+              "offset": 838,
+              "length": 11,
+              "excerpt": "…ture\", \"storage\", \"tabs\", \"webRequest\", \"scripting\"], \"version\": \"3.0.9\", \"update_url\": \"https://clients2.google.com/service/update2/crx\", \"author\": {\"email\": \"drive-web-fe-eng@goo…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:tabs",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can see the address and title of every open tab",
+          "detail": "See the address and title of every open tab.",
+          "api": "tabs",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 1,
+              "column": 817,
+              "offset": 816,
+              "length": 6,
+              "excerpt": "…tifications\", \"pageCapture\", \"storage\", \"tabs\", \"webRequest\", \"scripting\"], \"version\": \"3.0.9\", \"update_url\": \"https://clients2.google.com/service/update2/crx\", \"author\": {\"email\":…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:webRequest",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can watch network requests",
+          "detail": "Watch network requests for the sites it can reach.",
+          "api": "webRequest",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 1,
+              "column": 825,
+              "offset": 824,
+              "length": 12,
+              "excerpt": "…ons\", \"pageCapture\", \"storage\", \"tabs\", \"webRequest\", \"scripting\"], \"version\": \"3.0.9\", \"update_url\": \"https://clients2.google.com/service/update2/crx\", \"author\": {\"email\": \"drive-…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "screen-capture",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "medium",
+          "points": 8,
+          "title": "Captures what is on screen",
+          "detail": "Screenshots or recordings of tabs can include anything visible. Check when it happens and where the image goes.",
+          "api": null,
+          "attack": null,
+          "count": 4,
+          "evidence": [
+            {
+              "path": "js/uploadpagebootstrap.js",
+              "line": 1031,
+              "column": 531,
+              "offset": 493116,
+              "length": 93,
+              "excerpt": "…type.startCapture=function(){var a=this;chrome.tabs.captureVisibleTab(this.windowId_,{format:\"png\"},function(b){a.uploadImageUri(b)})};"
+            },
+            {
+              "path": "js/uploadpagebootstrap.js",
+              "line": 1040,
+              "column": 142,
+              "offset": 497456,
+              "length": 110,
+              "excerpt": "…=(0,goog.functions.throttle)(function(){chrome.tabs.captureVisibleTab(a.windowId,{format:\"png\"},function(d){return void c.stitchImageAndContinue_(d)})},1E3/(chrome.tabs.MAX_CAPTURE…"
+            },
+            {
+              "path": "js/uploadpagebootstrap.js",
+              "line": 1056,
+              "column": 376,
+              "offset": 505013,
+              "length": 361,
+              "excerpt": "…),chrome.windows.getCurrent(function(c){chrome.tabs.captureVisibleTab(c.id,{format:\"png\"},function(d){d?chrome.tabs.create({url:\"captureselect.html\",index:(0,goog.asserts.assert)(b…"
+            },
+            {
+              "path": "js/uploadpagebootstrap.js",
+              "line": 1058,
+              "column": 674,
+              "offset": 506112,
+              "length": 139,
+              "excerpt": "…pe.startCapture=function(){var a=this,b;chrome.pageCapture.saveAsMHTML({tabId:(0,goog.asserts.assert)((b=this.getTab())==null?void 0:b.id)},function(c){a.pageCapturedAsMhtml_(c)})}…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:notifications",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "low",
+          "points": 2,
+          "title": "Can show desktop notifications",
+          "detail": "Show desktop notifications.",
+          "api": "notifications",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 1,
+              "column": 774,
+              "offset": 773,
+              "length": 15,
+              "excerpt": "…tMenus\", \"identity\", \"printerProvider\", \"notifications\", \"pageCapture\", \"storage\", \"tabs\", \"webRequest\", \"scripting\"], \"version\": \"3.0.9\", \"update_url\": \"https://clients2.google.co…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "eval",
+          "axis": "code",
+          "category": "remote-code",
+          "severity": "low",
+          "points": 2,
+          "title": "Runs text as code",
+          "detail": "eval or the Function constructor turns a string into running code. If that string can come from a server or a page, so can the behaviour. This extension's policy blocks it on its own pages, so these are probably unused library fallbacks.",
+          "api": null,
+          "attack": null,
+          "count": 30,
+          "evidence": [
+            {
+              "path": "js/elementposition.js",
+              "line": 31,
+              "column": 375,
+              "offset": 10960,
+              "length": 61,
+              "excerpt": "…;goog.loadModuleFromSource_=function(a){eval(goog.CLOSURE_EVAL_PREFILTER_.createScript(arguments[1]));return a};"
+            },
+            {
+              "path": "js/elementposition.js",
+              "line": 37,
+              "column": 475,
+              "offset": 13445,
+              "length": 11,
+              "excerpt": "…Date.now()};goog.globalEval=function(a){(0,eval)(a)};"
+            },
+            {
+              "path": "js/elementposition.js",
+              "line": 70,
+              "column": 124,
+              "offset": 29628,
+              "length": 42,
+              "excerpt": "…PILED){var isChrome87=!1;try{isChrome87=eval(goog.global.trustedTypes.emptyScript)!==goog.global.trustedTypes.emptyScript}catch(a){}goog.CLOSURE_EVAL_PREFILTER_=goog.global.trusted…"
+            },
+            {
+              "path": "js/optionspagebootstrap.js",
+              "line": 89,
+              "column": 375,
+              "offset": 35703,
+              "length": 61,
+              "excerpt": "…;goog.loadModuleFromSource_=function(a){eval(goog.CLOSURE_EVAL_PREFILTER_.createScript(arguments[1]));return a};"
+            },
+            {
+              "path": "js/optionspagebootstrap.js",
+              "line": 95,
+              "column": 475,
+              "offset": 38188,
+              "length": 11,
+              "excerpt": "…Date.now()};goog.globalEval=function(a){(0,eval)(a)};"
+            },
+            {
+              "path": "js/optionspagebootstrap.js",
+              "line": 128,
+              "column": 124,
+              "offset": 54371,
+              "length": 42,
+              "excerpt": "…PILED){var isChrome87=!1;try{isChrome87=eval(goog.global.trustedTypes.emptyScript)!==goog.global.trustedTypes.emptyScript}catch(a){}goog.CLOSURE_EVAL_PREFILTER_=goog.global.trusted…"
+            },
+            {
+              "path": "js/uploadpagebootstrap.js",
+              "line": 91,
+              "column": 375,
+              "offset": 36558,
+              "length": 61,
+              "excerpt": "…;goog.loadModuleFromSource_=function(a){eval(goog.CLOSURE_EVAL_PREFILTER_.createScript(arguments[1]));return a};"
+            },
+            {
+              "path": "js/uploadpagebootstrap.js",
+              "line": 97,
+              "column": 475,
+              "offset": 39043,
+              "length": 11,
+              "excerpt": "…Date.now()};goog.globalEval=function(a){(0,eval)(a)};"
+            },
+            {
+              "path": "js/uploadpagebootstrap.js",
+              "line": 130,
+              "column": 124,
+              "offset": 55226,
+              "length": 42,
+              "excerpt": "…PILED){var isChrome87=!1;try{isChrome87=eval(goog.global.trustedTypes.emptyScript)!==goog.global.trustedTypes.emptyScript}catch(a){}goog.CLOSURE_EVAL_PREFILTER_=goog.global.trusted…"
+            },
+            {
+              "path": "js/contentscriptraw.js",
+              "line": 29,
+              "column": 375,
+              "offset": 10185,
+              "length": 61,
+              "excerpt": "…;goog.loadModuleFromSource_=function(a){eval(goog.CLOSURE_EVAL_PREFILTER_.createScript(arguments[1]));return a};"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "html-sink",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Writes HTML built at run time",
+          "detail": "If page or server content reaches innerHTML unfiltered, it can lead to script injection. Common in ordinary code, so treat this as a pointer for manual review.",
+          "api": null,
+          "attack": null,
+          "count": 9,
+          "evidence": [
+            {
+              "path": "js/optionspagebootstrap.js",
+              "line": 356,
+              "column": 310,
+              "offset": 161040,
+              "length": 106,
+              "excerpt": "…lements$element_throwIfScriptOrStyle(a);a.innerHTML=(0,module$exports$google3$third_party$javascript$safevalues$internals$html_impl.unwrapHtml)(b)}"
+            },
+            {
+              "path": "js/optionspagebootstrap.js",
+              "line": 358,
+              "column": 249,
+              "offset": 161594,
+              "length": 106,
+              "excerpt": "…lements$element_throwIfScriptOrStyle(c);a.outerHTML=(0,module$exports$google3$third_party$javascript$safevalues$internals$html_impl.unwrapHtml)(b)}module$exports$google3$third_part…"
+            },
+            {
+              "path": "js/optionspagebootstrap.js",
+              "line": 359,
+              "column": 293,
+              "offset": 162191,
+              "length": 118,
+              "excerpt": "…lements$element_throwIfScriptOrStyle(d);a.insertAdjacentHTML(b,(0,module$exports$google3$third_party$javascript$safevalues$internals$html_impl.unwrapHtml)(c))}"
+            },
+            {
+              "path": "js/uploadpagebootstrap.js",
+              "line": 383,
+              "column": 310,
+              "offset": 176362,
+              "length": 106,
+              "excerpt": "…lements$element_throwIfScriptOrStyle(a);a.innerHTML=(0,module$exports$google3$third_party$javascript$safevalues$internals$html_impl.unwrapHtml)(b)}"
+            },
+            {
+              "path": "js/uploadpagebootstrap.js",
+              "line": 385,
+              "column": 249,
+              "offset": 176916,
+              "length": 106,
+              "excerpt": "…lements$element_throwIfScriptOrStyle(c);a.outerHTML=(0,module$exports$google3$third_party$javascript$safevalues$internals$html_impl.unwrapHtml)(b)}module$exports$google3$third_part…"
+            },
+            {
+              "path": "js/uploadpagebootstrap.js",
+              "line": 386,
+              "column": 293,
+              "offset": 177513,
+              "length": 118,
+              "excerpt": "…lements$element_throwIfScriptOrStyle(d);a.insertAdjacentHTML(b,(0,module$exports$google3$third_party$javascript$safevalues$internals$html_impl.unwrapHtml)(c))}"
+            },
+            {
+              "path": "js/backgroundpagebootstrap.js",
+              "line": 356,
+              "column": 310,
+              "offset": 161781,
+              "length": 106,
+              "excerpt": "…lements$element_throwIfScriptOrStyle(a);a.innerHTML=(0,module$exports$google3$third_party$javascript$safevalues$internals$html_impl.unwrapHtml)(b)}"
+            },
+            {
+              "path": "js/backgroundpagebootstrap.js",
+              "line": 358,
+              "column": 249,
+              "offset": 162335,
+              "length": 106,
+              "excerpt": "…lements$element_throwIfScriptOrStyle(c);a.outerHTML=(0,module$exports$google3$third_party$javascript$safevalues$internals$html_impl.unwrapHtml)(b)}module$exports$google3$third_part…"
+            },
+            {
+              "path": "js/backgroundpagebootstrap.js",
+              "line": 359,
+              "column": 293,
+              "offset": 162932,
+              "length": 118,
+              "excerpt": "…lements$element_throwIfScriptOrStyle(d);a.insertAdjacentHTML(b,(0,module$exports$google3$third_party$javascript$safevalues$internals$html_impl.unwrapHtml)(c))}"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "key-listener",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Listens for key presses",
+          "detail": "Most often used for keyboard shortcuts. It matters more in a script that runs on every page.",
+          "api": null,
+          "attack": null,
+          "count": 4,
+          "evidence": [
+            {
+              "path": "js/uploadpagebootstrap.js",
+              "line": 968,
+              "column": 290,
+              "offset": 464137,
+              "length": 92,
+              "excerpt": "…etHtmlElementByIdAssert(\"rename-input\");this.renameInputEl_.addEventListener(\"keyup\",function(d){c.handleRenameInputChanged_(d)},!1);this.cancelButtonEl_=this.setupDivButton_(\"canc…"
+            },
+            {
+              "path": "js/uploadpagebootstrap.js",
+              "line": 970,
+              "column": 332,
+              "offset": 465206,
+              "length": 72,
+              "excerpt": "…hrome.i18n.getMessage(\"RENAME_PROMPT\"));window.addEventListener(\"keyup\",function(d){c.handleDialogKeyUp_(d)},!1);(this.uploadParams_=b)||this.fatal(chrome.i18n.getMessage(\"DOWNLOAD…"
+            },
+            {
+              "path": "js/uploadpagebootstrap.js",
+              "line": 973,
+              "column": 330,
+              "offset": 466248,
+              "length": 188,
+              "excerpt": "…ge_JFK_BUTTON_DISABLED_CLASS)||c()},!1);d.addEventListener(\"keyup\",function(e){module$exports$gdocs$UploadPage.UploadPage.isApply_(e)&&(d.classList.contains(module$contents$gdocs$U…"
+            },
+            {
+              "path": "js/captureselectpagebootstrap.js",
+              "line": 359,
+              "column": 102,
+              "offset": 162763,
+              "length": 100,
+              "excerpt": "…eUp_(new goog.events.BrowserEvent(c))});window.addEventListener(\"keydown\",function(c){return b.onKeyDown_(new goog.events.BrowserEvent(c))});this.resizeCanvas_();window.addEventLis…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "network-insecure",
+          "axis": "code",
+          "category": "network",
+          "severity": "low",
+          "points": 2,
+          "title": "Has unencrypted web addresses",
+          "detail": "Anything loaded over http:// can be read or changed in transit. Some may be plain links. Found: support.google.com.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "js/optionspagebootstrap.js",
+              "line": 213,
+              "column": 70,
+              "offset": 92444,
+              "length": 35,
+              "excerpt": "http://support.google.com/drive/"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "missing",
+          "axis": "code",
+          "category": "integrity",
+          "severity": "info",
+          "points": 0,
+          "title": "Refers to scripts that aren't in the package",
+          "detail": "Either the package is incomplete, or something about it is being read differently here than in a browser.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "captureselect.html",
+              "line": null,
+              "column": null,
+              "offset": null,
+              "length": null,
+              "excerpt": "Asks for js/captureselectboostrap.js"
+            }
+          ],
+          "links": []
+        }
+      ],
+      "permissions": [
+        {
+          "name": "identity",
+          "severity": "medium",
+          "summary": "Request OAuth tokens for the signed-in account.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "pageCapture",
+          "severity": "medium",
+          "summary": "Save complete copies of pages.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "printerProvider",
+          "severity": "medium",
+          "summary": "Act as a printer, which receives the documents being printed.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        },
+        {
+          "name": "scripting",
+          "severity": "medium",
+          "summary": "Run code inside pages on the sites it can reach.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "tabs",
+          "severity": "medium",
+          "summary": "See the address and title of every open tab.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        },
+        {
+          "name": "webRequest",
+          "severity": "medium",
+          "summary": "Watch network requests for the sites it can reach.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "notifications",
+          "severity": "low",
+          "summary": "Show desktop notifications.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "contextMenus",
+          "severity": "info",
+          "summary": "Add items to the right-click menu.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "storage",
+          "severity": "info",
+          "summary": "Save its own settings.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        }
+      ],
+      "hosts": [
+        {
+          "pattern": "<all_urls>",
+          "scope": "all",
+          "host": "every site",
+          "sensitive": null,
+          "from": "host permission"
+        }
+      ],
+      "contentScripts": [],
+      "csp": [
+        {
+          "scope": "extension pages",
+          "declared": false,
+          "raw": "script-src 'self'; object-src 'self'",
+          "directives": [
+            {
+              "name": "script-src",
+              "values": [
+                "'self'"
+              ]
+            },
+            {
+              "name": "object-src",
+              "values": [
+                "'self'"
+              ]
+            }
+          ]
+        }
+      ],
+      "endpoints": [
+        {
+          "host": "chrome.google.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://chrome.google.com/webstore/support/",
+            "https://chrome.google.com/webstore/"
+          ],
+          "files": [
+            "js/optionspagebootstrap.js",
+            "js/backgroundpagebootstrap.js"
+          ]
+        },
+        {
+          "host": "csp.withgoogle.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://csp.withgoogle.com/csp/lcreport/"
+          ],
+          "files": [
+            "js/uploadpagebootstrap.js"
+          ]
+        },
+        {
+          "host": "drive.google.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://drive.google.com/",
+            "https://drive.google.com/drive/my-drive",
+            "https://drive.google.com/drive/folders/"
+          ],
+          "files": [
+            "js/optionspagebootstrap.js",
+            "js/uploadpagebootstrap.js",
+            "js/backgroundpagebootstrap.js"
+          ]
+        },
+        {
+          "host": "github.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://github.com/google/closure-library/wiki/goog.module:-an-ES6-module-like-alternative-to-goog.provide",
+            "https://github.com/google/safevalues/issues"
+          ],
+          "files": [
+            "js/elementposition.js",
+            "js/optionspagebootstrap.js",
+            "js/uploadpagebootstrap.js"
+          ]
+        },
+        {
+          "host": "myaccount.google.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://myaccount.google.com/privacypolicy"
+          ],
+          "files": [
+            "options.html"
+          ]
+        },
+        {
+          "host": "support.google.com",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "insecure"
+          ],
+          "urls": [
+            "http://support.google.com/drive/"
+          ],
+          "files": [
+            "js/optionspagebootstrap.js"
+          ]
+        },
+        {
+          "host": "www.googleapis.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.googleapis.com/drive/v2/about",
+            "https://www.googleapis.com/drive/v2/files",
+            "https://www.googleapis.com/upload/drive/v2/files",
+            "https://www.googleapis.com/userinfo/v2/me"
+          ],
+          "files": [
+            "js/optionspagebootstrap.js",
+            "js/uploadpagebootstrap.js",
+            "js/backgroundpagebootstrap.js"
+          ]
+        },
+        {
+          "host": "www.w3.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "http://www.w3.org/1999/xhtml",
+            "http://www.w3.org/1998/Math/MathML",
+            "http://www.w3.org/2000/svg"
+          ],
+          "files": [
+            "js/optionspagebootstrap.js",
+            "js/uploadpagebootstrap.js",
+            "js/backgroundpagebootstrap.js"
+          ]
+        }
+      ],
+      "libraries": [],
+      "files": [
+        {
+          "path": "_locales/af/messages.json",
+          "size": 6338,
+          "sha256": "e887555d6e82c099e303a292414e24abd197aa3dea3e2e54821c0fa92f3058da"
+        },
+        {
+          "path": "_locales/am/messages.json",
+          "size": 11101,
+          "sha256": "d6f181ae614269f2ae56994cdd75ebbd8d8bb85ce24e38d4e8781a6ffe749e7c"
+        },
+        {
+          "path": "_locales/ar/messages.json",
+          "size": 13438,
+          "sha256": "daf6f84a9ff88e281ab565418cfc92ac4c2fb909ed3515822c707a5cbc04fd71"
+        },
+        {
+          "path": "_locales/bg/messages.json",
+          "size": 17987,
+          "sha256": "5920feee9459aa31787fa3a9ca6b28c4ea42e5894d07257e80ec4a6d344f90bb"
+        },
+        {
+          "path": "_locales/bn/messages.json",
+          "size": 15296,
+          "sha256": "07d04d26f36fd1e6574489a357f9ebef588fba55c47d40afc0f69e719f48afe0"
+        },
+        {
+          "path": "_locales/ca/messages.json",
+          "size": 6955,
+          "sha256": "33e69f0c6158524da4f30c2fd8c3d20ddf4733460f737e258a46e9a052c629b7"
+        },
+        {
+          "path": "_locales/cs/messages.json",
+          "size": 7890,
+          "sha256": "1018e877ab74c83551083d9162d9448d6fd30e8e3e5811f39a5dbf222319c726"
+        },
+        {
+          "path": "_locales/da/messages.json",
+          "size": 6464,
+          "sha256": "507f75990088ead8ee8c6d8c85bbe23133b4ce756000b9bbb4b740ddcc445ca6"
+        },
+        {
+          "path": "_locales/de/messages.json",
+          "size": 6915,
+          "sha256": "36e200714d778a34eb13bdb813aad5353c95b623573969d9d9b247fc6262ff22"
+        },
+        {
+          "path": "_locales/el/messages.json",
+          "size": 17908,
+          "sha256": "2e81d5934d4a59653a176191ff33950d3e42bedb142a9717d62076dad9e4f4e1"
+        },
+        {
+          "path": "_locales/en_GB/messages.json",
+          "size": 6101,
+          "sha256": "da6cc9001b19f753799393f32c103eaecb4347d9b1527da89810d289b00b5a40"
+        },
+        {
+          "path": "_locales/en/messages.json",
+          "size": 6101,
+          "sha256": "a420df308a2910db28d5248397922d511708782dc91ab3e891ca955210058806"
+        },
+        {
+          "path": "_locales/es_419/messages.json",
+          "size": 6895,
+          "sha256": "3245e61bc8b1940a0b41ec5d9aef6390cac4b586070771ec6e32da94bc4375ad"
+        },
+        {
+          "path": "_locales/es/messages.json",
+          "size": 6889,
+          "sha256": "678a2323ce25bc3bf7bf431c6b41ad5ff5980f5e3606b91a4eea57eb023c0788"
+        },
+        {
+          "path": "_locales/et/messages.json",
+          "size": 6863,
+          "sha256": "cc11e42830e4c1ee0ef55a0b1dcbf893f7cd3b5e0e517e5f8c1fa897ee790e9d"
+        },
+        {
+          "path": "_locales/eu/messages.json",
+          "size": 6581,
+          "sha256": "91c971cc338ade251de02398e7a3ec8667fff0aa9561d4767032d7d76d260a03"
+        },
+        {
+          "path": "_locales/fa/messages.json",
+          "size": 14106,
+          "sha256": "26308d188ba7336a81be180202daad75025a736a1c8e357e762ae759c33f2709"
+        },
+        {
+          "path": "_locales/fi/messages.json",
+          "size": 6943,
+          "sha256": "31bbc05b6c5c853114f95d341ce598c29192fe7485818b9963cce214e3652e44"
+        },
+        {
+          "path": "_locales/fil/messages.json",
+          "size": 6757,
+          "sha256": "26be093faf35abc3d8f633c9d3aefb71637d3950c8e5e3d57060e30f89966340"
+        },
+        {
+          "path": "_locales/fr_CA/messages.json",
+          "size": 7503,
+          "sha256": "08b17a09266eb73bd216b354646a29b4fa5cb4babc687cba63325be0b6f96114"
+        },
+        {
+          "path": "_locales/fr/messages.json",
+          "size": 7322,
+          "sha256": "48ee00eaf90545cf523e00e2fd4d232a9bc26d51f20722f18adbdbbc72979271"
+        },
+        {
+          "path": "_locales/gl/messages.json",
+          "size": 6813,
+          "sha256": "2ee0b5e1f982d31575f27776b320db65a8cf01a39f5860d9f3c976b34c7ab882"
+        },
+        {
+          "path": "_locales/gu/messages.json",
+          "size": 14632,
+          "sha256": "869102e06e882469fdfd3b49252021560b847318ec48845db5306355924237c5"
+        },
+        {
+          "path": "_locales/he/messages.json",
+          "size": 13264,
+          "sha256": "2f33dff06e1ed803f38887f9f79bc9ea56193d2d44c4df2bd0bdb74f059fe433"
+        },
+        {
+          "path": "_locales/hi/messages.json",
+          "size": 14638,
+          "sha256": "e14c580ffe7c559f0e8a50b045bc0656f3818a822fa4e6ee62cb95df4908955c"
+        },
+        {
+          "path": "_locales/hr/messages.json",
+          "size": 6732,
+          "sha256": "2694cecb0b25a14bdff624f7cb230423012b6793ec5543e96bff57c4754f8b72"
+        },
+        {
+          "path": "_locales/hu/messages.json",
+          "size": 7904,
+          "sha256": "819f217eab1837d4887d294fed3e047144a2ed41780401007d3c1811a060c0a4"
+        },
+        {
+          "path": "_locales/id/messages.json",
+          "size": 6333,
+          "sha256": "fc3c6748cd4a5e9aa3bf261a5a1db8f3034129e662a560a222ab4b043f0852e2"
+        },
+        {
+          "path": "_locales/is/messages.json",
+          "size": 7422,
+          "sha256": "abe288dfe513d4a0e0b7b2679d4a00e6b94f5c58d14ad5b43b4f571f9a432162"
+        },
+        {
+          "path": "_locales/it/messages.json",
+          "size": 6629,
+          "sha256": "8a887063cbe4a4efe907267e179f80cc7ded8006bdd3e9ff441e95fddcce5209"
+        },
+        {
+          "path": "_locales/ja/messages.json",
+          "size": 10861,
+          "sha256": "6a14796dbe53fe5ef3321b58ca87c82d6dd1d7a25f16b18353d782007bb8e14f"
+        },
+        {
+          "path": "_locales/km/messages.json",
+          "size": 16585,
+          "sha256": "2706bb02f0e2e4d8c90dbd8e434938e542048f6ad91c098c5523b0e591dcf79f"
+        },
+        {
+          "path": "_locales/kn/messages.json",
+          "size": 16862,
+          "sha256": "86e33a566949c132c8b60514e607b1b46766f5a278a45742761fb6b393721340"
+        },
+        {
+          "path": "_locales/ko/messages.json",
+          "size": 9020,
+          "sha256": "837edcb1b3d3b79fc94d92050424a5aa6633aa2f4142f52be346f800a9fd9e70"
+        },
+        {
+          "path": "_locales/lo/messages.json",
+          "size": 14331,
+          "sha256": "ebf5876b3bcfd30249bb02e0652b26341e99baddef76e9eaa080aebec8e723a8"
+        },
+        {
+          "path": "_locales/lt/messages.json",
+          "size": 7641,
+          "sha256": "8e9b0d1c418dfb49023a8f5c6a9efbcfb5c3473756b84e8b3cb48a5916ada46f"
+        },
+        {
+          "path": "_locales/lv/messages.json",
+          "size": 7746,
+          "sha256": "8f1a5a940d4bd290ad0eae623827916bc18032e48551430379feccdebe741ef7"
+        },
+        {
+          "path": "_locales/ml/messages.json",
+          "size": 17688,
+          "sha256": "6bd67f5a6a5b71e52c234874c01b7c4ceed4d24f36d5a2f3e33d02458a532f16"
+        },
+        {
+          "path": "_locales/mr/messages.json",
+          "size": 14968,
+          "sha256": "d7e8a19e55ec5f05d3415337bd19ee4054afbcc871cd0e04c788b19c4af55078"
+        },
+        {
+          "path": "_locales/ms/messages.json",
+          "size": 6440,
+          "sha256": "bf4e21b228fae92213a3c3f178ac78b1b8d3d6345b865d3619faf545675ac466"
+        },
+        {
+          "path": "_locales/nb/messages.json",
+          "size": 6536,
+          "sha256": "6e56a64cf10da200345979db59189f3eed91b48120d1c4c1849c52d6fee768ae"
+        },
+        {
+          "path": "_locales/ne/messages.json",
+          "size": 16515,
+          "sha256": "1820e0b843d9568ceabc0dc9e3a1b67ab00125af6159b697372359d91f732133"
+        },
+        {
+          "path": "_locales/nl/messages.json",
+          "size": 6489,
+          "sha256": "fe10d0e45360520cdd5ac2509e6aca511cdf928bc61d320e007134f21069c38f"
+        },
+        {
+          "path": "_locales/pl/messages.json",
+          "size": 7209,
+          "sha256": "231e4c842908a610005bf364339335ca87a17e758b441de6c5c45166e3a22039"
+        },
+        {
+          "path": "_locales/pt_BR/messages.json",
+          "size": 6864,
+          "sha256": "2fcb485aa30e810b0300ad2ddc4497a33656d97d18d61715b19ed22e1672e628"
+        },
+        {
+          "path": "_locales/pt_PT/messages.json",
+          "size": 6984,
+          "sha256": "dbd9e95079169f180abc0834ffc8d125c8cf4e74a8dfc6f5e66fbf0f6f2b93b5"
+        },
+        {
+          "path": "_locales/ro/messages.json",
+          "size": 7518,
+          "sha256": "d0f94a7258b9e6d4e87e4b0a1d3c59c6c84cfa1f1246798504151b3640eb1473"
+        },
+        {
+          "path": "_locales/ru/messages.json",
+          "size": 17399,
+          "sha256": "a759ff6fa45a1b68f0e6bd4d7c624fea26a81b9e23c7367ce9c55254e222882f"
+        },
+        {
+          "path": "_locales/si/messages.json",
+          "size": 14835,
+          "sha256": "eb7db16df4ca870771884a6e78c1af897dff0eba802b28ade6904e1cc55ca5c3"
+        },
+        {
+          "path": "_locales/sk/messages.json",
+          "size": 7814,
+          "sha256": "32cc2425148e88f5a021544c28c6dfc8a086452c9a4cd4117f9e4880aeda180a"
+        },
+        {
+          "path": "_locales/sl/messages.json",
+          "size": 6910,
+          "sha256": "76f04c031907db3082cce3e0ba69fba6388b8f68d2ac9f819d9d368430b0fabf"
+        },
+        {
+          "path": "_locales/sr/messages.json",
+          "size": 16077,
+          "sha256": "47002bd3d89b15dfa15aa4b0b61684273b553a481913b910093bdf0428f9771d"
+        },
+        {
+          "path": "_locales/sv/messages.json",
+          "size": 6727,
+          "sha256": "d725502079fd41be8f3339b314c6d9b0defc3b90473a3b9a1623b4f3b7eeb6bf"
+        },
+        {
+          "path": "_locales/sw/messages.json",
+          "size": 6674,
+          "sha256": "ef05e0e07241acfb5da9de9f7fc74579f8e2c35eedb7e374dcd1b00775cf337e"
+        },
+        {
+          "path": "_locales/ta/messages.json",
+          "size": 16758,
+          "sha256": "45a7dba774dceec208d5c5cd961994fd0bc3f2f7433c612509a67dbd4fc1301b"
+        },
+        {
+          "path": "_locales/te/messages.json",
+          "size": 16458,
+          "sha256": "73f2b19e52408a6b65b0b76037188570e1675e86b238d0e178b06ed965faefb4"
+        },
+        {
+          "path": "_locales/th/messages.json",
+          "size": 15675,
+          "sha256": "692e6360c30060546afb88081152bb7804f555530ffdea419313114b9d0ce75c"
+        },
+        {
+          "path": "_locales/tr/messages.json",
+          "size": 7522,
+          "sha256": "d6b68688569c9966cd2045cba5650e385f70ca3a79de85e06dc7a561f57e985b"
+        },
+        {
+          "path": "_locales/uk/messages.json",
+          "size": 16823,
+          "sha256": "6ccef00031429a240e7c70250043cb23320dbee81678ee8abe160a11eac415d7"
+        },
+        {
+          "path": "_locales/ur/messages.json",
+          "size": 14723,
+          "sha256": "cdcbef968cad6cb94a70ae1010ae065821b3ededf8a9e0a0d8f0876afea8a80a"
+        },
+        {
+          "path": "_locales/vi/messages.json",
+          "size": 9019,
+          "sha256": "7dc382d56214f212e1190f966033254a5c6c8968d22e6bd97751c634cec46911"
+        },
+        {
+          "path": "_locales/zh_CN/messages.json",
+          "size": 8469,
+          "sha256": "c261146c13ae88eb2ee79ff04180e1f24a2fb5b24086d8abd7bddc3fbc4ee9a0"
+        },
+        {
+          "path": "_locales/zh_HK/messages.json",
+          "size": 8531,
+          "sha256": "202352b22ec55cb253f48c36dbc28d4d433d0f70b29d5295596c19758eeea825"
+        },
+        {
+          "path": "_locales/zh_TW/messages.json",
+          "size": 8496,
+          "sha256": "6e410226ea3743d13d4b9bfb6ab120628027d9cf093e1941ce182ec0f5029659"
+        },
+        {
+          "path": "_locales/zu/messages.json",
+          "size": 6776,
+          "sha256": "d8370af04e9ed0c0adf31fa624d9493b327c9113ead483b1f54df2b188dda6b1"
+        },
+        {
+          "path": "captureselect.html",
+          "size": 493,
+          "sha256": "21dbfdf6fd89386022d38ec1e4257d3d1f0219adb9047fd1701cced323ea728e"
+        },
+        {
+          "path": "css/captureselect.css",
+          "size": 119,
+          "sha256": "45404781f7b572b920d4161fe8ec00236a15f4ed2ca32026c02b01b901399805"
+        },
+        {
+          "path": "css/optionsstyle.css",
+          "size": 1493,
+          "sha256": "1f57495a7f290b965a5c949b08a15fc9c66e4a60386cf3ed04004878ce7aa69d"
+        },
+        {
+          "path": "css/picker.css",
+          "size": 771,
+          "sha256": "816969b8367207127d8e773c5d623ab291b37852ccbb5862e1790662220030fc"
+        },
+        {
+          "path": "css/uploadstyle.css",
+          "size": 15970,
+          "sha256": "43d8bdf28a68f29cb9a9dd63a6bb3dc79b017193a2b6adee729d3ca7a334111d"
+        },
+        {
+          "path": "images/driveicon128.png",
+          "size": 2895,
+          "sha256": "11d3364e146a17cedd74c6a76d70f0b33b1d74a9136525e042d86d53acc56918"
+        },
+        {
+          "path": "images/driveicon16.png",
+          "size": 462,
+          "sha256": "ad3cad2669f3c9f2a36d02a9f72089d61420ab7e344212599ec26d8d1961d1bb"
+        },
+        {
+          "path": "images/driveicon19.png",
+          "size": 643,
+          "sha256": "c3bbb72cce2ab276284b7bddbec356be9bd6edd21637da16496b8872b56c6363"
+        },
+        {
+          "path": "images/driveicon32.png",
+          "size": 831,
+          "sha256": "358e814139d3ed8469b36935a071be6696ccad7dd9bdbfdb80c052b068ae2a50"
+        },
+        {
+          "path": "images/driveicon38.png",
+          "size": 1081,
+          "sha256": "f86865474d2d835f487a704c91a430aed2c7d29318df86226382f9ce0aabc1ab"
+        },
+        {
+          "path": "images/driveicon48.png",
+          "size": 1150,
+          "sha256": "cd0ffac602fa720b3ab346af26b327a4d4c7fc352f1fd634a27c06c25728d9d0"
+        },
+        {
+          "path": "images/savearrow.png",
+          "size": 2851,
+          "sha256": "78ddad09a5077ccff49d0e10f98eec7ef78c62afa9f449233cb37c01443eac9b"
+        },
+        {
+          "path": "js/backgroundpagebootstrap.js",
+          "size": 307309,
+          "sha256": "958ae3f1c54c4476a83936ccffaabc76365c22c0d861add2cdaa72e17824116c"
+        },
+        {
+          "path": "js/captureselectpagebootstrap.js",
+          "size": 172804,
+          "sha256": "889fb5eb014877aebd23525b4ff5d3d57e89c6a287bf11d515bf0da00d15be95"
+        },
+        {
+          "path": "js/closuresetup.js",
+          "size": 33377,
+          "sha256": "dc7e7ece8ac34a7861a17373f6f900972eceeca104ef0d3a8cf670fe8a2008dc"
+        },
+        {
+          "path": "js/contentscriptexpand.js",
+          "size": 35733,
+          "sha256": "fc38df42fa8ed8f4f619ac793603742fe32a74ba0c64b9ce476796cdd202fcaf"
+        },
+        {
+          "path": "js/contentscriptraw.js",
+          "size": 33896,
+          "sha256": "c175c244603e98157cad79c6dc83ce1e33f1ceece3e644a4775a4247e1c7208d"
+        },
+        {
+          "path": "js/contentscriptscroll.js",
+          "size": 41951,
+          "sha256": "74177ce514af0d09bf9705254ca22e6d4dae23e7fc895ed8424c99d201a46b67"
+        },
+        {
+          "path": "js/elementposition.js",
+          "size": 34095,
+          "sha256": "8ea5a5baf7ce9aa61405b693b3948e17da18486a5f28aca9dbd713321f7c31e2"
+        },
+        {
+          "path": "js/optionspagebootstrap.js",
+          "size": 303539,
+          "sha256": "026281cc778eac3348127aaf1d579c8d4ee1fd36dd9626d587ed33390900ad43"
+        },
+        {
+          "path": "js/rpc.js.compiled",
+          "size": 23329,
+          "sha256": "d35667ad21bb992f8de57d873304c3450e024bbbfb29668756dc6e697f6ff514"
+        },
+        {
+          "path": "js/uploadpagebootstrap.js",
+          "size": 551960,
+          "sha256": "0dace018852094c949cd9d84711afbb39f7cde4647ff384bc899cc6ac4e4ef85"
+        },
+        {
+          "path": "manifest.json",
+          "size": 988,
+          "sha256": "959510ba9d47778919cd26855492142a6fbe5da85373d405ca02bb097ca4afba"
+        },
+        {
+          "path": "options.html",
+          "size": 4232,
+          "sha256": "3396504ca1749da138f7ed4d16fae4eae1087af9d5b916f4dfee8982f2322ee7"
+        },
+        {
+          "path": "upload.html",
+          "size": 2186,
+          "sha256": "5ee7eba57808c8f931d1d9648174afc4e554e15d9621fd26666dcf848eeadbe9"
+        }
+      ],
+      "manifest": "{\"action\": {\"default_icon\": {\"19\": \"images/driveicon19.png\", \"38\": \"images/driveicon38.png\"}}, \"background\": {\"service_worker\": \"js/backgroundpagebootstrap.js\"}, \"default_locale\": \"en\", \"description\": \"__MSG_EXT_DESCRIPTION__\", \"host_permissions\": [\"<all_urls>\"], \"icons\": {\"128\": \"images/driveicon128.png\", \"16\": \"images/driveicon16.png\", \"32\": \"images/driveicon32.png\", \"48\": \"images/driveicon48.png\"}, \"manifest_version\": 3, \"name\": \"__MSG_CHROME_EXTENSION_NAME__\", \"oauth2\": {\"client_id\": \"351861205747-jdceupirmv7o77ne1a3b4qh1klct94ck.apps.googleusercontent.com\", \"scopes\": [\"https://www.googleapis.com/auth/drive.file\", \"https://www.googleapis.com/auth/userinfo.email\"]}, \"options_page\": \"options.html\", \"permissions\": [\"contextMenus\", \"identity\", \"printerProvider\", \"notifications\", \"pageCapture\", \"storage\", \"tabs\", \"webRequest\", \"scripting\"], \"version\": \"3.0.9\", \"update_url\": \"https://clients2.google.com/service/update2/crx\", \"author\": {\"email\": \"drive-web-fe-eng@google.com\"}}",
+      "review": null,
+      "addresses": [],
+      "coverage": {
+        "scripts": 10,
+        "parsed": 10,
+        "textOnly": [],
+        "addressLists": [],
+        "skipped": [],
+        "libraryDataFrom": "2026-12-22"
+      }
+    }
+  ]
+}

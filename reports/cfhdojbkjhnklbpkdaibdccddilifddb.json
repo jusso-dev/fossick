@@ -1,0 +1,4208 @@
+{
+  "$schema": "https://fossick.middler.io/schema/results-1.json",
+  "schema": "fossick.results/1",
+  "tool": "Fossick 0.2.0",
+  "exported": "2026-12-23T04:22:01.966Z",
+  "count": 1,
+  "results": [
+    {
+      "schema": "fossick.report/1",
+      "tool": "Fossick 0.2.0",
+      "analysedAt": "2026-12-23T04:21:47.090Z",
+      "identity": {
+        "id": "cfhdojbkjhnklbpkdaibdccddilifddb",
+        "name": "Adblock Plus - free ad blocker",
+        "version": "4.56.1",
+        "description": "Remove ads on YouTube and everywhere else you browse.",
+        "author": "eyeo GmbH",
+        "homepage": null,
+        "manifestVersion": 3,
+        "browser": "chromium",
+        "icon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAACACAMAAAD04JH5AAADAFBMVEVHcEzZ2dnY2dnf39/Z2dnHx8f////Y2dnY2dnX19fZ2trY2trZ2trY2dnY2dnZ2trb29vZ2dnZ2trY2dn////X2NjZ2trY2dnY2dnM2dnX19fY2dnZ2dnY2NjX2dna2trY2dna2trT2trY2trY2dnc3NzY2trZ2dnZ2dnY2dnZ29vY2NjV3t7Y2dnY2dnY2Nje3t7Z2trY2Nja2trZ2dnX19fY2dnf39/Z2trY29va2trZ2trY2dnY2dnZ2dnZ2dnX2dnc3NzZ2dnZ2dnY2dn////tHkXY2dn39/fb3Nz++PnxUW/+8PLvMlbs7Ozr7OztIEb6xc/vMFT6x9HxSWj5rLvuKk/+9vj+/v70fZTtIEf0e5L//v7//f3tH0b4+Pj++fro6en70NjuMVXa29vuJkzZ2tr//f7wR2f8/Pzh4uL1eZDtJEr//Pz/+vv//P3/+Prc3d3x8vLtIUftIUj+9fb/+fr809vuKE3uL1PtH0XxT27f39/i4uL5+fnh4eH5r73xUnD70truIkn+7/Hg4OD94Ob+7fD4qLf82+H4rLvv8PDwSWnyVXL7z9f+8vXuLFH+6+/uJUv93+XuLVL/9/jxTWz0eI/o6Oj3mqz94+fvOVv+7/L2h5z9/f3Z2dnw8fH6wcz0cYn6wMvxSGjwRWbwQWLvNlnvN1r1g5nxU3HyW3j+8fPzbofzYXzyWHX95+v1hpv81d3//v/2jqL5t8T4qbj6u8f96ez5tMHvNFj95OjvMVXwQGDxSmr4o7P81t393uT3mKr2kKP0c4v3k6b4rbv2kqX4q7n+9PXyWXbza4X5sb/82d/vM1fwRGX2ip782uD96u32jKDtJkz83OLzZYDwPV/1fpX4prb3obLxVnPzZoD0dIz3nK395er6xtD8197xUXD+8PP3lqj7ztb0bYfzZoH3na/zaIL7y9T1fJP5s8D1gZfwO13yXXn0do3/+vr1hZr7yNH6vsnyXXr6vcn81937xc/1f5b82uH9/v73+Pjz8/P6xM7r6+tPU+FqAAAARXRSTlMAB/4IUAIB8/ZT/fXw9PyJDrZ8uAP1f4LvCip5SU6GS0hFD3ZyJrke1dciDQzg8doThhqE6kbmEOJ3Kfa8t7u6uxbb3um/6yBmAAALHElEQVR42r2beVwTZxrHE9yAq+KJNyheH1sPPLpae9jDNu8o6C61XdSQRI1EWEkQ1wRD0AqIFVw0GKmoyLoFBRUQ8QK1HnhSLWpV1Fpbr7oeVWu7PbbXbid535nMhMw94fcPJJmZ9zvv+zzP730nbxQKHgocFPZH4QofrJBLA8e2xYSrdZcW8jQfOLBDq9kTBCsOi+jSXhaAHmNbxa0dL1i/LcJat1PK0P7wl9vOnvk3tXBNX4q91E/yKAQO6BQwe+YvajF6d/HGoBHPSwQY0KFtnKj7d2n8Iqzzc5L6IHAkHv+i28f7YCEW0bO7hPZ7vIbHH7xWsuEtAbpZp4NxsGhjy3bi68HITmT8pSw/OFmAPqzaiUZhMda6o8hRCBzUAW//n+7rmLNnAUGKTsjRoUjE2nTtKwrgRVf8wfYj02OAQOmjVsajUcDrgZg+GP5q29lrYf+b07cAwZqfVofqwUIsWHg9COzxCp7/U+H4Z9uAGG3ORKOwaGPrdkJHYdBYSvxNEtU+0GQYUCTOEepMbv9B7Zv37rcDkQQJq7VEPWjTUYgz9ejUNm7tVBR/l4B4rVmp80Qi/4r0+mtk/yed3CKhfaCJaiCdqWXPFkL8B+ZfUnY+kCR9wo860pmee56//8D2k0+mAonS316pFeZMr3ci/cecXgYkS7NmNelMQdzOhPtPQNxM5D/1l4Ac2mQg60HLdly5MJDqP/tlaR+vBwv4OhPdfybZ5QHAnakR+sK7S7E2XfpyzD/F+w+z7Gn8nGn4K9L8h82ZGklnas3kTIEvvkrxnxggq+wJC1AkztkYzOBM7vGH958s1n9Y4oB0JnwUurbwNf/0tG+u32+XGwBoNlGdaXDT/Pf4T3L6JeAPsTrTSKr/lPmlfaC5/SOKxMXezhQ4YGwrj/+kAj9Jn9BAOlMEzZko/hN5Mh/4TfhM1eNMIzx9MBz3H//kP6Mz4fUgqJ+SiL+XSf9J2XsJ+FcJHmd6CTnTwLHy+w+bM2V6nMk1U6XNP+XzHxaCzXWkM0XgzjTI5T+/IP+xgeZQGrUeKHr7y39YnCkqh5ypdlP8AZsw3j/+w1YPkDP9GWtJAiQvnwWaTbgzab0BDKVesWKLIWTyPt8ZQ5XNZjRZ9IxnE4doaJ9f/8Yb4G0vA972sxXJcVXjBfCplSJH7fq7j06cOWSkZfsO6iHWVXUr06svH6TcSVQkB4D+aTL5pGe5d3D8tenToOTGw2nzPUe8M7HpIVMM687xB7B96jmzsZAbQK2ee+FiDCsAnmc7puXxBTjb4DlPV8UHAL/+0VR2ALwXDufxBMhNopx2kR+A2hFr4QBQzzim4QdwnnrWSgs/APWqg1wA6g2VGj4A+g+oJ124whNAXcQJoC4p4wNQeAC2XOv+Yy32DbAsPTs7e29NjkNHXP2hhQ6gvZGJ68jqZdZ4Mgwe8AE443Cf/mif+5z4wyafAAZYPC1f1xAR894TOsCMWLgqKLyXXkEQ7OMBoDlqdk8Pi065/6rf2sIGgHcYmvOrd6zxCYAr7zxBcEHDDVAGQ8Baftnq/qf2M3YAEEtc/DMmAGCs16JsLeUGSIMhULH/SRYcg9hodoA09E7tbUYA8L0ZlZWvOQHslfDYnzUW5NzpJnaAQ+id9QeZAVJTEEAxJ4DlJDy0HoB61LV57ACXiXdMzAAADqc6PpETwLQeHvoYgKvwv11R7ACH0TtHATOAnT/AOzBpk7bhg4sSbDcbgKVqB6rFm1gA8oghqOQE+Ba5IF4An6AguOlkBNDPOn4EBnjSfSMLwGkiCE9zAVhq4JE1+PVT98D/6zb7ANhxqqjo/Jf1b29A4/SwFDADRK8j0vAKF8A5eNfaE0twmN1wOByf+/KCeFzaXehF5H8LATOAZvsBdNwBPRfAGXhHHx13vah0QJovnOxmpDVcLATMAJbtmQToXq5SbDoFb/pAhrvEoNXkzTJ2AOv5UltTgKTqD3GVJRx/VEseuJ0L4CyyYsNk16v8h/DVnTVcdmzdV24DnHas3TOJC+DcBXjox+7yq1+Ozizgng/UHo3hBFh2T88FUIyiNRG+TERn7mkKoE1KSUlJ0lFmhcvzOQCSXJHNAUDccgKaHRJGZ2sCcONYdXV10bF1exrnErONIhMrwIx07knpEhR1umvr3LqGOmTKCqZKOH/yuWMfobd2lrIBpBwu456Wb7P6hp97isULLMVZqBhNYwaYcvffdh4Lk2+TGIavJoYZAOR/R51w+QLYUFJwRcNjZWTbt4sB4JNDLADgPAqD1TSA+JwPcJXsyd59+WAqdYnJDLD5CFMCWSv1LADFyGqszPMBwAtgewXjjP5LEwvAccLrlkgDMJ1g3g9hSGUBOIbKgVkvDSDmJqox1omkrEQiljIDpJYQqzOJQ7AFmp8660wCKSLF1E+Z0/A4mhOo70oEqETXqaNYW2odUY31vgGizyauIgNFIgDxXKKGulIlurdxFh3gk/I1uKoenCpx0M1WPED+LXShaurRFwkn204HMFfgEXLHYTV7zPaH/dIAqpAVa2lrsdOEle3WcCzPsx7opQFsjUTWR3ssVHiHqLP5HADXjEASQN7H6EI/0L61yP8fEZqbWAGse21AGkDpTmKF46Q9mLxP2Ol1NgDH7rNAIkD5FDTD/txOf2hIOOR9OxPA3KySciOQCkDU4fUr6IdX3UAf5Gh8AZgnNnz3xQrqAloswPfToM54fXE2uRJ9AJ/DnZ5GVWzx9fJNs+gP0iY/RZ9t5g3wHxeAPhpK3+QBO/ogmv6K4WhXcWT5zKWMJgCryzXN97geGIvM3gC6W7n6ZmvfFLuK8oVF3G+o0m+b30ztO3+Cj+KnzsQBRgVjc+B3NvGGjGZqP3EZbP/v87AxiiEdu2FLp0MDeC+3OeLA9BjOHab+Y17AsN4KhbJnZ2zxeLSsWOF/AmMB6v9/xWHDQlUKhWJwr87YHNgHugW5fr//AmS4eP+/2Vvl/u5W2T8CWzgd1cA0/0aic+v7qP/jAp7po0Lfniu7BhGRqM3c5s9sNCZWoPibgI0ZFUJ+f9+3SwS2eDpay+RG++/+r65C4z8v4I0wFWUHg7JfMLYURWKD3+qB8StP/D0brqLtIeneC68Hv8JIzEzzU/yhubMr/98MD/HaxTLkhW5EJGrXH/JHH5i2OlD8TQh4NlTVZCORsiMZiepMP9QDY4EV3X8cNi40xMdOqvauXED14EiuXfb+v0D2/+gwlc+9XMr+nbGFqA/qMuQdBefjZCL/sWdGqRh20ylHdCbrgSFDzj5wJmaR+T+6Twjjfr72FGeqk9GZTI+zSP8ZF6Zi2dFIdaYjK+bLVv8o+R+qYt1TOoTiTJmH5PWfqRT/YVb3/m1kdibTViuZ/8zxRxkFmjNFy9D/DjL+hoaH8NjZ3LdrG8KZdA2SZ6rOrzz+MzRMxWtvt6seEM6UI9GZjFcp+R+u4rm7vnsvsh7ES3MmJ9V/RoXw3t8/pCfFmSTUA9PWCo//9FYJ+IWDsiPZB+oFop3JWPA+xX9Ugn5j0n6Epx7szJWe/6PDVAJ/5aLsH4Qt/BVtSxDlTDT/6SO0fXo9MIiYqToTN3j8R0D8+XSm+EbBkWj6aRmZ/+PCVAoxUr4QTDrTLYHOZIzl7z9szhTscaZ7UQKUUUTJ/9AQhVh170eumbTfRAoRenjqyv9wlUK8lF08M1XhcuX/G+EhCinq25VcMwlvH4+/MWEqhTRRnUlg+6zzTwEEHmcS2P94/PUJUUjXYNyZlv7/L0K11vX8Q6WQQy5nEqNhofK0j9fEXn8KEq6hvO7/d4I2zSZky4UtAAAAAElFTkSuQmCC"
+      },
+      "level": "very high",
+      "access": {
+        "score": 80,
+        "level": "very high",
+        "raw": 161,
+        "parts": [
+          {
+            "category": "sites",
+            "severity": "critical",
+            "points": 45,
+            "share": 22
+          },
+          {
+            "category": "permissions",
+            "severity": "high",
+            "points": 56,
+            "share": 28
+          },
+          {
+            "category": "combinations",
+            "severity": "high",
+            "points": 40,
+            "share": 20
+          },
+          {
+            "category": "content-scripts",
+            "severity": "medium",
+            "points": 18,
+            "share": 9
+          },
+          {
+            "category": "surface",
+            "severity": "low",
+            "points": 2,
+            "share": 1
+          }
+        ]
+      },
+      "code": {
+        "score": 23,
+        "level": "low",
+        "raw": 26,
+        "parts": [
+          {
+            "category": "behaviour",
+            "severity": "medium",
+            "points": 20,
+            "share": 18
+          },
+          {
+            "category": "network",
+            "severity": "low",
+            "points": 4,
+            "share": 3
+          },
+          {
+            "category": "remote-code",
+            "severity": "low",
+            "points": 2,
+            "share": 2
+          }
+        ]
+      },
+      "decision": null,
+      "signature": {
+        "status": "store",
+        "signedBy": "Chrome Web Store",
+        "summary": "Signatures verified. Published through Chrome Web Store and unchanged since."
+      },
+      "source": {
+        "name": "cfhdojbkjhnklbpkdaibdccddilifddb.crx",
+        "kind": "crx",
+        "size": 81069849,
+        "sha256": "2e71d803ac908dd7e264ab7f6cf53c26d7bbe5eeabd1726c41dfbd908403094e"
+      },
+      "listing": {
+        "store": "chrome",
+        "url": "https://chromewebstore.google.com/detail/cfhdojbkjhnklbpkdaibdccddilifddb",
+        "name": "Adblock Plus - free ad blocker",
+        "publisher": null,
+        "users": "40,000,000",
+        "rating": "3.9",
+        "updated": null
+      },
+      "capabilities": [
+        "Read and change the pages you visit, on every site",
+        "Block, redirect or change requests on sites it can reach, using rules",
+        "Run code inside pages on the sites it can reach",
+        "See the address and title of every open tab",
+        "See every page visit as it happens",
+        "Watch network requests for the sites it can reach"
+      ],
+      "findings": [
+        {
+          "id": "sites-all",
+          "axis": "access",
+          "category": "sites",
+          "severity": "critical",
+          "points": 45,
+          "title": "Can reach every site you visit",
+          "detail": "This is standing access. The extension can read and change pages, and send requests with your sign-in cookies, on any matching site without asking again. A hijacked update would inherit it.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 538,
+              "column": 6,
+              "offset": 15468,
+              "length": 10,
+              "excerpt": "\"<all_urls>\""
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "combo-webrequest",
+          "axis": "access",
+          "category": "combinations",
+          "severity": "high",
+          "points": 20,
+          "title": "Can watch web traffic on every site",
+          "detail": "webRequest plus every site exposes the addresses, headers and submitted form data of nearly all browsing.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 535,
+              "column": 5,
+              "offset": 15421,
+              "length": 12,
+              "excerpt": "\"webRequest\""
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "combo-scripting",
+          "axis": "access",
+          "category": "combinations",
+          "severity": "high",
+          "points": 20,
+          "title": "Can run code in any page on demand",
+          "detail": "The extension can inject scripts into any open page at any time, not only the scripts listed in its manifest.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 530,
+              "column": 5,
+              "offset": 15332,
+              "length": 11,
+              "excerpt": "\"scripting\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:management",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "high",
+          "points": 10,
+          "title": "Can list, disable or remove other extensions, if you agree later",
+          "detail": "List, disable or remove other extensions, including security tools. The browser asks before granting it.",
+          "api": "management",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 195,
+              "column": 5,
+              "offset": 4467,
+              "length": 12,
+              "excerpt": "\"management\""
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:declarativeNetRequestWithHostAccess",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can block, redirect or change requests on sites it can reach",
+          "detail": "Block, redirect or change requests on sites it can reach, using rules.",
+          "api": "declarativeNetRequestWithHostAccess",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 528,
+              "column": 5,
+              "offset": 15268,
+              "length": 37,
+              "excerpt": "\"declarativeNetRequestWithHostAccess\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:scripting",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can run code inside pages on the sites it can reach",
+          "detail": "Run code inside pages on the sites it can reach.",
+          "api": "scripting",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 530,
+              "column": 5,
+              "offset": 15332,
+              "length": 11,
+              "excerpt": "\"scripting\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:tabs",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can see the address and title of every open tab",
+          "detail": "See the address and title of every open tab.",
+          "api": "tabs",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 532,
+              "column": 5,
+              "offset": 15364,
+              "length": 6,
+              "excerpt": "\"tabs\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:webNavigation",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can see every page visit as it happens",
+          "detail": "See every page visit as it happens.",
+          "api": "webNavigation",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 534,
+              "column": 5,
+              "offset": 15400,
+              "length": 15,
+              "excerpt": "\"webNavigation\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:webRequest",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can watch network requests",
+          "detail": "Watch network requests for the sites it can reach.",
+          "api": "webRequest",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 535,
+              "column": 5,
+              "offset": 15421,
+              "length": 12,
+              "excerpt": "\"webRequest\""
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "content-all",
+          "axis": "access",
+          "category": "content-scripts",
+          "severity": "medium",
+          "points": 8,
+          "title": "Runs its own code on every page",
+          "detail": "Content scripts load automatically on each matching page and can read what is shown and typed there.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 5,
+              "column": 3,
+              "offset": 95,
+              "length": 17,
+              "excerpt": "\"content_scripts\": ["
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "content-main",
+          "axis": "access",
+          "category": "content-scripts",
+          "severity": "medium",
+          "points": 8,
+          "title": "Shares the page's own JavaScript environment",
+          "detail": "Scripts in the MAIN world can replace built-in functions such as fetch, and see data the page handles.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 31,
+              "column": 16,
+              "offset": 705,
+              "length": 6,
+              "excerpt": "\"world\": \"MAIN\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "screen-capture",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "medium",
+          "points": 8,
+          "title": "Captures what is on screen",
+          "detail": "Screenshots or recordings of tabs can include anything visible. Check when it happens and where the image goes.",
+          "api": null,
+          "attack": null,
+          "count": 2,
+          "evidence": [
+            {
+              "path": "issue-reporter.js",
+              "line": 7227,
+              "column": 30,
+              "offset": 315595,
+              "length": 67,
+              "excerpt": "const screenshot = await browser.tabs.captureVisibleTab(null, {"
+            },
+            {
+              "path": "issue-reporter-redesign.js",
+              "line": 7842,
+              "column": 30,
+              "offset": 341477,
+              "length": 67,
+              "excerpt": "const screenshot = await browser.tabs.captureVisibleTab(null, {"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:contentSettings",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 4,
+          "title": "Can change per-site settings for cookies, JavaScript, camera and more, if you agree later",
+          "detail": "Change per-site settings for cookies, JavaScript, camera and more. The browser asks before granting it.",
+          "api": "contentSettings",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 194,
+              "column": 5,
+              "offset": 4444,
+              "length": 17,
+              "excerpt": "\"contentSettings\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:notifications",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "low",
+          "points": 2,
+          "title": "Can show desktop notifications",
+          "detail": "Show desktop notifications.",
+          "api": "notifications",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 529,
+              "column": 5,
+              "offset": 15311,
+              "length": 15,
+              "excerpt": "\"notifications\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "content-early",
+          "axis": "access",
+          "category": "content-scripts",
+          "severity": "low",
+          "points": 2,
+          "title": "Runs before the page loads, in every frame",
+          "detail": "The scripts start first and also run inside embedded frames, such as payment and sign-in forms.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 19,
+              "column": 17,
+              "offset": 438,
+              "length": 16,
+              "excerpt": "\"run_at\": \"document_start\""
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "devtools",
+          "axis": "access",
+          "category": "surface",
+          "severity": "low",
+          "points": 2,
+          "title": "Adds a developer tools panel",
+          "detail": "While developer tools are open, it can inspect the page being debugged.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 172,
+              "column": 3,
+              "offset": 3856,
+              "length": 15,
+              "excerpt": "\"devtools_page\": \"devtools.html\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "key-listener",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Listens for key presses",
+          "detail": "Most often used for keyboard shortcuts. It matters more in a script that runs on every page.",
+          "api": null,
+          "attack": null,
+          "count": 12,
+          "evidence": [
+            {
+              "path": "vendor/@eyeo/webext-ad-filtering-solution/content.js",
+              "line": 18,
+              "column": 114812,
+              "offset": 131923,
+              "length": 43,
+              "excerpt": "…),document.addEventListener(\"click\",Qe),document.addEventListener(\"keypress\",Qe,!0))}function nt(e){\"object\"==typeof e&&null!=e&&e.type&&\"ewe:apply-content-features\"==e.type&&(!asy…"
+            },
+            {
+              "path": "vendor/@eyeo/webext-ad-filtering-solution/content-main.js",
+              "line": 112,
+              "column": 99747,
+              "offset": 104108,
+              "length": 318,
+              "excerpt": "…of[\"click\",\"wheel\"])n(r,n=>{t(n)&&e()});cc.addEventListener(\"keydown\",t=>{try{const n=t.key,r=cc.activeElement;if(\"m\"===n||\"M\"===n){const t=r&&r.tagName?r.tagName:\"\";if(\"INPUT\"===t…"
+            },
+            {
+              "path": "background.js",
+              "line": 30053,
+              "column": 17,
+              "offset": 1410093,
+              "length": 80,
+              "excerpt": "types_WINDOW.document.addEventListener('keypress', globalDOMEventHandler, false);"
+            },
+            {
+              "path": "composer.js",
+              "line": 1320,
+              "column": 5,
+              "offset": 43733,
+              "length": 52,
+              "excerpt": "window.addEventListener(\"keydown\", onKeyDown, false);"
+            },
+            {
+              "path": "composer.preload.js",
+              "line": 535,
+              "column": 5,
+              "offset": 17044,
+              "length": 51,
+              "excerpt": "document.addEventListener(\"keydown\", keyDown, true);"
+            },
+            {
+              "path": "desktop-options.js",
+              "line": 2967,
+              "column": 5,
+              "offset": 150909,
+              "length": 51,
+              "excerpt": "wrapper.addEventListener(\"keydown\", filtersKeydown);"
+            },
+            {
+              "path": "desktop-options.js",
+              "line": 2971,
+              "column": 5,
+              "offset": 151149,
+              "length": 46,
+              "excerpt": "opener.addEventListener(\"keydown\", openerKeys);"
+            },
+            {
+              "path": "desktop-options.js",
+              "line": 2973,
+              "column": 5,
+              "offset": 151252,
+              "length": 45,
+              "excerpt": "input.addEventListener(\"keyup\", checkIfValid);"
+            },
+            {
+              "path": "desktop-options.js",
+              "line": 8756,
+              "column": 5,
+              "offset": 346673,
+              "length": 600,
+              "excerpt": "$(\"#dialog\").addEventListener(\"keydown\", function (event) {"
+            },
+            {
+              "path": "desktop-options.js",
+              "line": 9105,
+              "column": 5,
+              "offset": 361250,
+              "length": 55,
+              "excerpt": "document.body.addEventListener(\"keyup\", onKeyUp, false);"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "message-no-origin",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Accepts window messages without an obvious origin check",
+          "detail": "Any page or frame can post a message. The handler doesn't appear to check who sent it.",
+          "api": null,
+          "attack": null,
+          "count": 3,
+          "evidence": [
+            {
+              "path": "vendor/@eyeo/webext-ad-filtering-solution/content.js",
+              "line": 18,
+              "column": 114996,
+              "offset": 132107,
+              "length": 228,
+              "excerpt": "…unction(){Ge&&Ge.disconnect()}(),tt(e))}window.addEventListener(\"message\",(e=>{if(e.isTrusted)return e&&e.data&&\"ewe:safari-onhistorystateupdated-content\"===e.data.type?s(i.runtime…"
+            },
+            {
+              "path": "devtools-panel.js",
+              "line": 1855,
+              "column": 5,
+              "offset": 70226,
+              "length": 409,
+              "excerpt": "window.addEventListener(\"message\", (event) => {"
+            },
+            {
+              "path": "onpage-dialog-ui.preload.js",
+              "line": 521,
+              "column": 5,
+              "offset": 399102,
+              "length": 94,
+              "excerpt": "window.addEventListener(\"message\", (event) => {"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "strip-headers",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Mentions browser security headers",
+          "detail": "The code refers to headers that stop sites being framed or running injected scripts. Check whether it removes them.",
+          "api": null,
+          "attack": null,
+          "count": 4,
+          "evidence": [
+            {
+              "path": "background.js",
+              "line": 19468,
+              "column": 53,
+              "offset": 869395,
+              "length": 25,
+              "excerpt": "…header: \"Content-Security-Policy\","
+            },
+            {
+              "path": "background.js",
+              "line": 21906,
+              "column": 21,
+              "offset": 997787,
+              "length": 17,
+              "excerpt": "\"x-frame-options\","
+            },
+            {
+              "path": "background.js",
+              "line": 46272,
+              "column": 58,
+              "offset": 2571069,
+              "length": 25,
+              "excerpt": "…responseHeaders.push({ name: \"Content-Security-Policy\", value: filter.csp });"
+            },
+            {
+              "path": "background.js",
+              "line": 46689,
+              "column": 65,
+              "offset": 2593730,
+              "length": 25,
+              "excerpt": "…return header.name.toLowerCase() == \"content-security-policy\" &&"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "eval",
+          "axis": "code",
+          "category": "remote-code",
+          "severity": "low",
+          "points": 2,
+          "title": "Runs text as code",
+          "detail": "eval or the Function constructor turns a string into running code. If that string can come from a server or a page, so can the behaviour. This extension's policy blocks it on its own pages, so these are probably unused library fallbacks.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "background.js",
+              "line": 27242,
+              "column": 32,
+              "offset": 1262884,
+              "length": 27,
+              "excerpt": "return new Function(...keys, code)(...values);"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "request-headers",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Reads or changes request headers",
+          "detail": "Headers can carry sign-in tokens.",
+          "api": null,
+          "attack": null,
+          "count": 3,
+          "evidence": [
+            {
+              "path": "background.js",
+              "line": 37412,
+              "column": 21,
+              "offset": 1774421,
+              "length": 234,
+              "excerpt": "browser_polyfill.webRequest.onHeadersReceived.addListener(this._authListener, {"
+            },
+            {
+              "path": "background.js",
+              "line": 38843,
+              "column": 21,
+              "offset": 1842182,
+              "length": 246,
+              "excerpt": "background_browser.A.webRequest.onHeadersReceived.addListener(onHeadersReceived, {"
+            },
+            {
+              "path": "background.js",
+              "line": 46727,
+              "column": 17,
+              "offset": 2595679,
+              "length": 241,
+              "excerpt": "browser_polyfill.webRequest.onSendHeaders.addListener(onSendHeaders, eventArgs, [\"requestHeaders\", \"extraHeaders\"].filter(option => Object.v…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "external-message",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Accepts messages from other extensions or sites",
+          "detail": "Check that the handler confirms who is calling before it acts.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "background.js",
+              "line": 58144,
+              "column": 5,
+              "offset": 3110326,
+              "length": 262,
+              "excerpt": "browser_polyfill.runtime.onMessageExternal.addListener(function (message, sender, sendResponse) {"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "html-sink",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Writes HTML built at run time",
+          "detail": "If page or server content reaches innerHTML unfiltered, it can lead to script injection. Common in ordinary code, so treat this as a pointer for manual review.",
+          "api": null,
+          "attack": null,
+          "count": 33,
+          "evidence": [
+            {
+              "path": "desktop-options.js",
+              "line": 4457,
+              "column": 17,
+              "offset": 197606,
+              "length": 25,
+              "excerpt": "template.innerHTML = html;"
+            },
+            {
+              "path": "desktop-options.js",
+              "line": 4453,
+              "column": 17,
+              "offset": 197439,
+              "length": 50,
+              "excerpt": "template.innerHTML = '<table>' + html + '</table>';"
+            },
+            {
+              "path": "desktop-options.js",
+              "line": 4444,
+              "column": 13,
+              "offset": 197071,
+              "length": 25,
+              "excerpt": "template.innerHTML = html;"
+            },
+            {
+              "path": "desktop-options.js",
+              "line": 4479,
+              "column": 9,
+              "offset": 198374,
+              "length": 80,
+              "excerpt": "template.innerHTML = '<svg xmlns=\"http://www.w3.org/2000/svg\">' + svg + '</svg>';"
+            },
+            {
+              "path": "desktop-options.js",
+              "line": 4587,
+              "column": 41,
+              "offset": 202776,
+              "length": 61,
+              "excerpt": "return content in template && ((template.innerHTML = '<p ' + tabindex + '=\"' + UID + '\"></p>'),"
+            },
+            {
+              "path": "devtools-panel.js",
+              "line": 1611,
+              "column": 9,
+              "offset": 60510,
+              "length": 140,
+              "excerpt": "filterStyleElem.innerHTML +="
+            },
+            {
+              "path": "issue-reporter.js",
+              "line": 5151,
+              "column": 17,
+              "offset": 244792,
+              "length": 25,
+              "excerpt": "template.innerHTML = html;"
+            },
+            {
+              "path": "issue-reporter.js",
+              "line": 5147,
+              "column": 17,
+              "offset": 244625,
+              "length": 50,
+              "excerpt": "template.innerHTML = '<table>' + html + '</table>';"
+            },
+            {
+              "path": "issue-reporter.js",
+              "line": 5138,
+              "column": 13,
+              "offset": 244257,
+              "length": 25,
+              "excerpt": "template.innerHTML = html;"
+            },
+            {
+              "path": "issue-reporter.js",
+              "line": 5173,
+              "column": 9,
+              "offset": 245560,
+              "length": 80,
+              "excerpt": "template.innerHTML = '<svg xmlns=\"http://www.w3.org/2000/svg\">' + svg + '</svg>';"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "network-insecure",
+          "axis": "code",
+          "category": "network",
+          "severity": "low",
+          "points": 2,
+          "title": "Has unencrypted web addresses",
+          "detail": "Anything loaded over http:// can be read or changed in transit. Some may be plain links. Found: fontoxml.com, abpindo.blogspot.com, abpvn.com and www.gnu.org.",
+          "api": null,
+          "attack": null,
+          "count": 4,
+          "evidence": [
+            {
+              "path": "vendor/@eyeo/webext-ad-filtering-solution/heavy-dependencies.js",
+              "line": 18,
+              "column": 167510,
+              "offset": 168430,
+              "length": 32,
+              "excerpt": "http://fontoxml.com/fontoxpath"
+            },
+            {
+              "path": "background.js",
+              "line": 27930,
+              "column": 45,
+              "offset": 1304757,
+              "length": 600,
+              "excerpt": "http://abpindo.blogspot.com/"
+            },
+            {
+              "path": "background.js",
+              "line": 27930,
+              "column": 45,
+              "offset": 1304757,
+              "length": 600,
+              "excerpt": "http://abpvn.com/"
+            },
+            {
+              "path": "composer.js",
+              "line": 1392,
+              "column": 43,
+              "offset": 47274,
+              "length": 600,
+              "excerpt": "http://www.gnu.org/licenses/"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "network-analytics",
+          "axis": "code",
+          "category": "network",
+          "severity": "low",
+          "points": 2,
+          "title": "Includes analytics or error reporting",
+          "detail": "Usage data is likely sent to a third party. Found: docs.sentry.io and o526868.ingest.us.sentry.io.",
+          "api": null,
+          "attack": null,
+          "count": 2,
+          "evidence": [
+            {
+              "path": "background.js",
+              "line": 33003,
+              "column": 39,
+              "offset": 1546759,
+              "length": 151,
+              "excerpt": "https://docs.sentry.io/platforms/javascript/best-practices/browser-extensions/"
+            },
+            {
+              "path": "background.js",
+              "line": 60370,
+              "column": 35,
+              "offset": 3188643,
+              "length": 87,
+              "excerpt": "https://o526868.ingest.us.sentry.io/4507293721493504"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "missing",
+          "axis": "code",
+          "category": "integrity",
+          "severity": "info",
+          "points": 0,
+          "title": "Refers to scripts that aren't in the package",
+          "detail": "Either the package is incomplete, or something about it is being read differently here than in a browser.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "mobile-options.html",
+              "line": null,
+              "column": null,
+              "offset": null,
+              "length": null,
+              "excerpt": "Asks for mobile-options.js"
+            }
+          ],
+          "links": []
+        }
+      ],
+      "permissions": [
+        {
+          "name": "management",
+          "severity": "high",
+          "summary": "List, disable or remove other extensions, including security tools.",
+          "optional": true,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "contentSettings",
+          "severity": "medium",
+          "summary": "Change per-site settings for cookies, JavaScript, camera and more.",
+          "optional": true,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "declarativeNetRequestWithHostAccess",
+          "severity": "medium",
+          "summary": "Block, redirect or change requests on sites it can reach, using rules.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "scripting",
+          "severity": "medium",
+          "summary": "Run code inside pages on the sites it can reach.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "tabs",
+          "severity": "medium",
+          "summary": "See the address and title of every open tab.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        },
+        {
+          "name": "webNavigation",
+          "severity": "medium",
+          "summary": "See every page visit as it happens.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "webRequest",
+          "severity": "medium",
+          "summary": "Watch network requests for the sites it can reach.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "notifications",
+          "severity": "low",
+          "summary": "Show desktop notifications.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "alarms",
+          "severity": "info",
+          "summary": "Run code on a timer.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "contextMenus",
+          "severity": "info",
+          "summary": "Add items to the right-click menu.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "storage",
+          "severity": "info",
+          "summary": "Save its own settings.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        },
+        {
+          "name": "unlimitedStorage",
+          "severity": "info",
+          "summary": "Save more of its own data than the usual limit.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        }
+      ],
+      "hosts": [
+        {
+          "pattern": "<all_urls>",
+          "scope": "all",
+          "host": "every site",
+          "sensitive": null,
+          "from": "host permission"
+        },
+        {
+          "pattern": "http://*/*",
+          "scope": "all",
+          "host": "every site",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "https://*/*",
+          "scope": "all",
+          "host": "every site",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "*://*.youtube.com/*",
+          "scope": "site",
+          "host": "*.youtube.com",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "https://youtube.com/*",
+          "scope": "site",
+          "host": "youtube.com",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "https://www.youtube.com/*",
+          "scope": "site",
+          "host": "www.youtube.com",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "https://accounts.adblockplus.org/*",
+          "scope": "site",
+          "host": "accounts.adblockplus.org",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "https://*.myaccount.adblockplus.org/*",
+          "scope": "site",
+          "host": "*.myaccount.adblockplus.org",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "https://adblockplus.org/*",
+          "scope": "site",
+          "host": "adblockplus.org",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "https://new.adblockplus.org/*",
+          "scope": "site",
+          "host": "new.adblockplus.org",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "https://welcome.adblockplus.org/*",
+          "scope": "site",
+          "host": "welcome.adblockplus.org",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "https://getadblock.com/*",
+          "scope": "site",
+          "host": "getadblock.com",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "https://vpn.getadblock.com/*",
+          "scope": "site",
+          "host": "vpn.getadblock.com",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "https://*.myaccount.getadblock.com/*",
+          "scope": "site",
+          "host": "*.myaccount.getadblock.com",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "https://btloader.com/trustedIframe.html?o=*",
+          "scope": "site",
+          "host": "btloader.com",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "*://*.facebook.com/*",
+          "scope": "site",
+          "host": "*.facebook.com",
+          "sensitive": "Facebook",
+          "from": "content script"
+        }
+      ],
+      "contentScripts": [
+        {
+          "matches": [
+            "http://*/*",
+            "https://*/*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "vendor/@eyeo/webext-ad-filtering-solution/content.js",
+            "polyfill.js",
+            "composer.preload.js",
+            "bypass.preload.js"
+          ],
+          "css": [],
+          "runAt": "document_start",
+          "allFrames": true,
+          "world": "ISOLATED",
+          "scope": "all"
+        },
+        {
+          "matches": [
+            "http://*/*",
+            "https://*/*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "vendor/@eyeo/webext-ad-filtering-solution/content-main.js"
+          ],
+          "css": [],
+          "runAt": "document_start",
+          "allFrames": true,
+          "world": "MAIN",
+          "scope": "all"
+        },
+        {
+          "matches": [
+            "http://*/*",
+            "https://*/*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "polyfill.js",
+            "onpage-dialog.preload.js"
+          ],
+          "css": [],
+          "runAt": "document_start",
+          "allFrames": false,
+          "world": "ISOLATED",
+          "scope": "all"
+        },
+        {
+          "matches": [
+            "http://*/*",
+            "https://*/*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "polyfill.js",
+            "onpage-dialog-ui.preload.js"
+          ],
+          "css": [],
+          "runAt": "document_start",
+          "allFrames": true,
+          "world": "ISOLATED",
+          "scope": "all"
+        },
+        {
+          "matches": [
+            "*://*.youtube.com/*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "polyfill.js",
+            "yt-auto-allowlist.preload.js"
+          ],
+          "css": [],
+          "runAt": "document_start",
+          "allFrames": false,
+          "world": "ISOLATED",
+          "scope": "site"
+        },
+        {
+          "matches": [
+            "https://youtube.com/*",
+            "https://www.youtube.com/*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "polyfill.js",
+            "reverse-trial.preload.js"
+          ],
+          "css": [],
+          "runAt": "document_start",
+          "allFrames": false,
+          "world": "ISOLATED",
+          "scope": "site"
+        },
+        {
+          "matches": [
+            "https://accounts.adblockplus.org/*",
+            "https://*.myaccount.adblockplus.org/*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "polyfill.js",
+            "premium-onboarding.preload.js"
+          ],
+          "css": [],
+          "runAt": "document_start",
+          "allFrames": false,
+          "world": "ISOLATED",
+          "scope": "site"
+        },
+        {
+          "matches": [
+            "https://adblockplus.org/*",
+            "https://new.adblockplus.org/*",
+            "https://welcome.adblockplus.org/*",
+            "https://accounts.adblockplus.org/*",
+            "https://*.myaccount.adblockplus.org/*",
+            "https://getadblock.com/*",
+            "https://vpn.getadblock.com/*",
+            "https://*.myaccount.getadblock.com/*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "polyfill.js",
+            "info-injector.preload.js"
+          ],
+          "css": [],
+          "runAt": "document_start",
+          "allFrames": false,
+          "world": "ISOLATED",
+          "scope": "site"
+        },
+        {
+          "matches": [
+            "https://adblockplus.org/*",
+            "https://new.adblockplus.org/*",
+            "https://welcome.adblockplus.org/*",
+            "https://accounts.adblockplus.org/*",
+            "https://*.myaccount.adblockplus.org/*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "polyfill.js",
+            "close-tab.preload.js"
+          ],
+          "css": [],
+          "runAt": "document_idle",
+          "allFrames": false,
+          "world": "ISOLATED",
+          "scope": "site"
+        },
+        {
+          "matches": [
+            "https://adblockplus.org/*",
+            "https://welcome.adblockplus.org/*",
+            "https://*.myaccount.adblockplus.org/*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "polyfill.js",
+            "options.preload.js"
+          ],
+          "css": [],
+          "runAt": "document_idle",
+          "allFrames": false,
+          "world": "ISOLATED",
+          "scope": "site"
+        },
+        {
+          "matches": [
+            "https://btloader.com/trustedIframe.html?o=*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "polyfill.js",
+            "public-api.preload.js"
+          ],
+          "css": [],
+          "runAt": "document_start",
+          "allFrames": true,
+          "world": "ISOLATED",
+          "scope": "site"
+        },
+        {
+          "matches": [
+            "*://*.youtube.com/*",
+            "*://*.facebook.com/*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "polyfill.js",
+            "conflict-detection.preload.js"
+          ],
+          "css": [],
+          "runAt": "document_start",
+          "allFrames": false,
+          "world": "ISOLATED",
+          "scope": "site"
+        },
+        {
+          "matches": [
+            "http://*/*",
+            "https://*/*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "polyfill.js",
+            "cookie-banner-detection.preload.js"
+          ],
+          "css": [],
+          "runAt": "document_start",
+          "allFrames": true,
+          "world": "ISOLATED",
+          "scope": "all"
+        }
+      ],
+      "csp": [
+        {
+          "scope": "extension pages",
+          "declared": false,
+          "raw": "script-src 'self'; object-src 'self'",
+          "directives": [
+            {
+              "name": "script-src",
+              "values": [
+                "'self'"
+              ]
+            },
+            {
+              "name": "object-src",
+              "values": [
+                "'self'"
+              ]
+            }
+          ]
+        }
+      ],
+      "endpoints": [
+        {
+          "host": "abp.telemetry.adblockplus.org",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://abp.telemetry.adblockplus.org/topic/cdp_activeping_noipc/version/6",
+            "https://abp.telemetry.adblockplus.org/pubkey/rsa/2048"
+          ],
+          "files": [
+            "background.js"
+          ]
+        },
+        {
+          "host": "abpindo.blogspot.com",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "insecure"
+          ],
+          "urls": [
+            "http://abpindo.blogspot.com/"
+          ],
+          "files": [
+            "background.js"
+          ]
+        },
+        {
+          "host": "abpvn.com",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "insecure"
+          ],
+          "urls": [
+            "http://abpvn.com/",
+            "https://abpvn.com/"
+          ],
+          "files": [
+            "background.js"
+          ]
+        },
+        {
+          "host": "acceptableads.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://acceptableads.com/"
+          ],
+          "files": [
+            "background.js"
+          ]
+        },
+        {
+          "host": "accounts.adblockplus.org",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://accounts.adblockplus.org/%LANG%/premium?an=%ADDON_NAME%&av=%ADDON_VERSION%&ap=%APPLICATION_NAME%&apv=%APPLICATION_VERSION%&p=%PLATFORM_NAME%&pv=%PLATFORM_VERSION%&s=%SOURCE%",
+            "https://accounts.adblockplus.org/"
+          ],
+          "files": [
+            "background.js"
+          ]
+        },
+        {
+          "host": "adblock.sk",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://adblock.sk/"
+          ],
+          "files": [
+            "background.js"
+          ]
+        },
+        {
+          "host": "adblockplus.org",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://adblockplus.org/crumbs/abp-v2/?utm_source=abp_settings&utm_campaign=crumbs-settings-banner",
+            "https://adblockplus.org/redirect?link=%LINK%&lang=%LANG%",
+            "https://adblockplus.org/",
+            "https://adblockplus.org/%LANG%/update?an=%ADDON_NAME%&av=%ADDON_VERSION%&ap=%APPLICATION_NAME%&apv=%APPLICATION_VERSION%&p=%PLATFORM_NAME%&pv=%PLATFORM_VERSION%",
+            "https://adblockplus.org/getSubscription?version=%VERSION%&url=%SUBSCRIPTION%&downloadURL=%URL%&error=%ERROR%&responseStatus=%RESPONSESTATUS%"
+          ],
+          "files": [
+            "desktop-options.html",
+            "background.js",
+            "composer.js"
+          ]
+        },
+        {
+          "host": "adblockplus.telemetry.eyeo.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://adblockplus.telemetry.eyeo.com/topic/webextension_activeping/version/4",
+            "https://adblockplus.telemetry.eyeo.com/topic/webextension_eventlogging/version/2"
+          ],
+          "files": [
+            "background.js"
+          ]
+        },
+        {
+          "host": "api.ua.eyeo.it",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://api.ua.eyeo.it/v1"
+          ],
+          "files": [
+            "background.js"
+          ]
+        },
+        {
+          "host": "blog.adblockplus.org",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://blog.adblockplus.org/"
+          ],
+          "files": [
+            "background.js"
+          ]
+        },
+        {
+          "host": "btloader.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://btloader.com/trustedIframe.html"
+          ],
+          "files": [
+            "background.js",
+            "public-api.preload.js"
+          ]
+        },
+        {
+          "host": "bugs.webkit.org",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://bugs.webkit.org/show_bug.cgi?id=201297",
+            "https://bugs.webkit.org/show_bug.cgi?id=195016"
+          ],
+          "files": [
+            "desktop-options.js"
+          ]
+        },
+        {
+          "host": "cdn.adblockcdn.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://cdn.adblockcdn.com/filters/distraction-control-free.txt"
+          ],
+          "files": [
+            "background.js"
+          ]
+        },
+        {
+          "host": "code.google.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://code.google.com/p/liste-ar-adblock/"
+          ],
+          "files": [
+            "background.js"
+          ]
+        },
+        {
+          "host": "docs.sentry.io",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "analytics"
+          ],
+          "urls": [
+            "https://docs.sentry.io/platforms/javascript/best-practices/browser-extensions/"
+          ],
+          "files": [
+            "background.js"
+          ]
+        },
+        {
+          "host": "easylist-downloads.adblockplus.org",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://easylist-downloads.adblockplus.org/v3/full/abpindo+easylist.txt",
+            "https://easylist-downloads.adblockplus.org/abpindo+easylist.txt",
+            "https://easylist-downloads.adblockplus.org/v3/full/abpvn+easylist.txt",
+            "https://easylist-downloads.adblockplus.org/abpvn+easylist.txt",
+            "https://easylist-downloads.adblockplus.org/v3/full/bulgarian_list+easylist.txt"
+          ],
+          "files": [
+            "background.js"
+          ]
+        },
+        {
+          "host": "easylist.to",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://easylist.to/"
+          ],
+          "files": [
+            "background.js"
+          ]
+        },
+        {
+          "host": "eyeo.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://eyeo.com/remoteConfigSchema"
+          ],
+          "files": [
+            "background.js"
+          ]
+        },
+        {
+          "host": "fontoxml.com",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "insecure"
+          ],
+          "urls": [
+            "http://fontoxml.com/fontoxpath"
+          ],
+          "files": [
+            "vendor/@eyeo/webext-ad-filtering-solution/heavy-dependencies.js",
+            "background.js"
+          ]
+        },
+        {
+          "host": "forums.lanik.us",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://forums.lanik.us/viewforum.php?f=99-latvian-list",
+            "https://forums.lanik.us/viewforum.php?f=98",
+            "https://forums.lanik.us/viewforum.php?f=102",
+            "https://forums.lanik.us/viewforum.php?f=91",
+            "https://forums.lanik.us/viewforum.php?f=111"
+          ],
+          "files": [
+            "background.js"
+          ]
+        },
+        {
+          "host": "github.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://github.com/uuidjs/uuid",
+            "https://github.com/DandelionSprout/adfilt",
+            "https://github.com/easylist/easylistchina/",
+            "https://github.com/easylist/EasyListHebrew",
+            "https://github.com/EasyList-Lithuania/easylist_lithuania"
+          ],
+          "files": [
+            "vendor/@eyeo/webext-ad-filtering-solution/content.js",
+            "vendor/@eyeo/webext-ad-filtering-solution/content-main.js",
+            "background.js"
+          ]
+        },
+        {
+          "host": "gitlab.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://gitlab.com/eyeo/filterlists/globalfilters",
+            "https://gitlab.com/eyeo/filterlists/japanesefilters",
+            "https://gitlab.com/eyeo/filterlists/turkishfilters",
+            "https://gitlab.com/eyeo/filterlists/ai-search-summaries",
+            "https://gitlab.com/eyeo/anti-cv/abp-filters-anti-cv"
+          ],
+          "files": [
+            "background.js",
+            "desktop-options.js",
+            "popup.js"
+          ]
+        },
+        {
+          "host": "help.adblockplus.org",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://help.adblockplus.org/"
+          ],
+          "files": [
+            "background.js"
+          ]
+        },
+        {
+          "host": "help.getadblock.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://help.getadblock.com/support/home"
+          ],
+          "files": [
+            "background.js"
+          ]
+        },
+        {
+          "host": "issue-report.adblockplus.org",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://issue-report.adblockplus.org/api/v1/issue-report"
+          ],
+          "files": [
+            "issue-reporter-redesign.js"
+          ]
+        },
+        {
+          "host": "issues.adblockplus.org",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://issues.adblockplus.org/ticket/7175"
+          ],
+          "files": [
+            "popup.js"
+          ]
+        },
+        {
+          "host": "myaccount.adblockplus.org",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://myaccount.adblockplus.org/?lang=%LANG%&av=%ADDON_VERSION%&ref=%SOURCE%&premium=%HAS_PREMIUM%",
+            "https://myaccount.adblockplus.org/api/auth/ext-login*",
+            "https://myaccount.adblockplus.org/"
+          ],
+          "files": [
+            "background.js"
+          ]
+        },
+        {
+          "host": "myadblock.licensing.adblockplus.dev",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://myadblock.licensing.adblockplus.dev/license"
+          ],
+          "files": [
+            "background.js"
+          ]
+        },
+        {
+          "host": "new.adblockplus.org",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://new.adblockplus.org/"
+          ],
+          "files": [
+            "background.js"
+          ]
+        },
+        {
+          "host": "notification.adblockplus.org",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://notification.adblockplus.org/notification.json"
+          ],
+          "files": [
+            "background.js"
+          ]
+        },
+        {
+          "host": "o526868.ingest.us.sentry.io",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "analytics"
+          ],
+          "urls": [
+            "https://o526868.ingest.us.sentry.io/4507293721493504"
+          ],
+          "files": [
+            "background.js"
+          ]
+        },
+        {
+          "host": "reports.adblockplus.org",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://reports.adblockplus.org/submitReport"
+          ],
+          "files": [
+            "issue-reporter.js"
+          ]
+        },
+        {
+          "host": "stanev.org",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://stanev.org/abp/"
+          ],
+          "files": [
+            "background.js"
+          ]
+        },
+        {
+          "host": "tailwindcss.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://tailwindcss.com/"
+          ],
+          "files": [
+            "desktop-options.js"
+          ]
+        },
+        {
+          "host": "welcome.adblockplus.org",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://welcome.adblockplus.org/%LANG%/installed?an=%ADDON_NAME%&av=%ADDON_VERSION%&ap=%APPLICATION_NAME%&apv=%APPLICATION_VERSION%&p=%PLATFORM_NAME%&pv=%PLATFORM_VERSION%",
+            "https://welcome.adblockplus.org/"
+          ],
+          "files": [
+            "background.js"
+          ]
+        },
+        {
+          "host": "www.gnu.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "insecure"
+          ],
+          "urls": [
+            "http://www.gnu.org/licenses/"
+          ],
+          "files": [
+            "composer.js",
+            "desktop-options.js",
+            "devtools-panel.js"
+          ]
+        },
+        {
+          "host": "www.youtube-nocookie.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.youtube-nocookie.com/"
+          ],
+          "files": [
+            "background.js"
+          ]
+        },
+        {
+          "host": "www.youtube.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.youtube.com/"
+          ],
+          "files": [
+            "background.js"
+          ]
+        },
+        {
+          "host": "youtube-nocookie.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://youtube-nocookie.com/"
+          ],
+          "files": [
+            "background.js"
+          ]
+        },
+        {
+          "host": "youtube.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://youtube.com/"
+          ],
+          "files": [
+            "background.js"
+          ]
+        },
+        {
+          "host": "zoso.ro",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://zoso.ro/rolist/"
+          ],
+          "files": [
+            "background.js"
+          ]
+        },
+        {
+          "host": "www.example.com",
+          "called": true,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "http://www.example.com/"
+          ],
+          "files": [
+            "background.js"
+          ]
+        },
+        {
+          "host": "bugs.chromium.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "https://bugs.chromium.org/p/chromium/issues/detail?id=999088",
+            "https://bugs.chromium.org/p/chromium/issues/detail?id=935729"
+          ],
+          "files": [
+            "desktop-options.js"
+          ]
+        },
+        {
+          "host": "bugzilla.mozilla.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "https://bugzilla.mozilla.org/show_bug.cgi?id=190655"
+          ],
+          "files": [
+            "desktop-options.js"
+          ]
+        },
+        {
+          "host": "developer.mozilla.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "https://developer.mozilla.org/en-US/docs/Mozilla/Firefox/Releases/57"
+          ],
+          "files": [
+            "desktop-options.js"
+          ]
+        },
+        {
+          "host": "json-schema.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "http://json-schema.org/draft-06/schema"
+          ],
+          "files": [
+            "background.js"
+          ]
+        },
+        {
+          "host": "www.w3.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "http://www.w3.org/2000/svg",
+            "http://www.w3.org/1999/xlink",
+            "http://www.w3.org/1999/xhtml",
+            "http://www.w3.org/2005/xpath-functions/array",
+            "http://www.w3.org/2005/xpath-functions/map"
+          ],
+          "files": [
+            "skin/backgrounds/appstore.svg",
+            "skin/backgrounds/googleplay.svg",
+            "skin/icons/ai-summaries.svg"
+          ]
+        }
+      ],
+      "libraries": [],
+      "files": [
+        {
+          "path": "_locales/af/messages.json",
+          "size": 4357,
+          "sha256": "5c05532a05b7c4de14599952b374064556f970b08d7f53495cc1353164d8cbdf"
+        },
+        {
+          "path": "_locales/am/messages.json",
+          "size": 2189,
+          "sha256": "7473c3196014513546b366ebb285fd301162214a1e30bd9a2f694e9eb672071a"
+        },
+        {
+          "path": "_locales/ar/messages.json",
+          "size": 65551,
+          "sha256": "d47fd1d94741b96703fd5d6e6993027589817ea06860dd1d3d67c17fbe283396"
+        },
+        {
+          "path": "_locales/as/messages.json",
+          "size": 16953,
+          "sha256": "b26762108d4d460882321a58808ee96305062eccd75ea9fcbe21a705fccf426a"
+        },
+        {
+          "path": "_locales/ast/messages.json",
+          "size": 642,
+          "sha256": "1ac04ea5166720f2027cb0691f1469e808d9a94f1e010810c171ac4a0ecc1ca5"
+        },
+        {
+          "path": "_locales/az/messages.json",
+          "size": 10011,
+          "sha256": "931dc03994268c7878707f2067d97cb2d17515597b72ecde831624fb34bc64b6"
+        },
+        {
+          "path": "_locales/be/messages.json",
+          "size": 28934,
+          "sha256": "32b8e0e81eacd358932a7bd173fd16292a977bd680329d2144c6b85aa5370906"
+        },
+        {
+          "path": "_locales/bg/messages.json",
+          "size": 26433,
+          "sha256": "1329bad47b756dd84b25c3f05c09dacd2b2480cd67a36a2c2d51b36f3f291a89"
+        },
+        {
+          "path": "_locales/bn/messages.json",
+          "size": 30883,
+          "sha256": "2cc38f977a7cfecb76baccf8f37380870c19298f5c1880d91b117d50b06c62b7"
+        },
+        {
+          "path": "_locales/br/messages.json",
+          "size": 20260,
+          "sha256": "b287995b5afe8aa60e180ecebf367eab05cebbeacb98d83c2e41e3abaa7f6b8e"
+        },
+        {
+          "path": "_locales/bs/messages.json",
+          "size": 1372,
+          "sha256": "ad57fb47112b77c477a2304a92f43b8b868cdd374c2a7d4f8f32b1025edd8bf8"
+        },
+        {
+          "path": "_locales/ca/messages.json",
+          "size": 25951,
+          "sha256": "afa6fde2166797cf18c714cfbcae902d93573eb4c2978f6c5ea6d2d834826341"
+        },
+        {
+          "path": "_locales/cs/messages.json",
+          "size": 15774,
+          "sha256": "92e771fa049685e0c952dd50f66ad7968b79049885cf59294a42d19b41f8d6be"
+        },
+        {
+          "path": "_locales/cy/messages.json",
+          "size": 5199,
+          "sha256": "81197394fe341f7b4b0857a62b33d821c57558876a862e1133944cf2c6072a4b"
+        },
+        {
+          "path": "_locales/da/messages.json",
+          "size": 24838,
+          "sha256": "a16e99df88136a5d62adb3787742f6850a428ac907b72b8ccad88c7993c435ae"
+        },
+        {
+          "path": "_locales/de/messages.json",
+          "size": 55443,
+          "sha256": "cf53f34a63ec0d8031d8f6ffa2ade4f36d67a6d2a98f90033c150adaa72614e1"
+        },
+        {
+          "path": "_locales/dsb/messages.json",
+          "size": 4612,
+          "sha256": "880be34bb5775b5683946aa9d206138634857f4ca910bfeefa67f7c46e9d1edd"
+        },
+        {
+          "path": "_locales/el/messages.json",
+          "size": 71660,
+          "sha256": "943242151364de80908a47d4b6988a6cdd6171e9c6c930251abf60e9d554feb8"
+        },
+        {
+          "path": "_locales/en_GB/messages.json",
+          "size": 23705,
+          "sha256": "c46a01710e0ca9539fc8c418792f9093c936b9461a8013533a650902c8c2d4e5"
+        },
+        {
+          "path": "_locales/en_US/messages.json",
+          "size": 89100,
+          "sha256": "1f35abb516bd5846e157f607d0ab48dbe4c74c3fb8f96d6151c7bd69a3405993"
+        },
+        {
+          "path": "_locales/eo/messages.json",
+          "size": 4505,
+          "sha256": "4ec7fd89958ddc37f28648f09cb41e3f614b5de8306218d1b66ef8420b84b04f"
+        },
+        {
+          "path": "_locales/es_419/messages.json",
+          "size": 16399,
+          "sha256": "b1fedcb40445f487a294de7557cc79fcd2f678c41ff3328e7e79aef02445199b"
+        },
+        {
+          "path": "_locales/es/messages.json",
+          "size": 55768,
+          "sha256": "4b80d869fea2f2df9f0cf43ed1588d0924b28da5ec7313825bb25e4b135c4d96"
+        },
+        {
+          "path": "_locales/et/messages.json",
+          "size": 19051,
+          "sha256": "149a6ca764c0df02d157a27597d5b4a7d265995889cd07ef455789582ca3165f"
+        },
+        {
+          "path": "_locales/eu/messages.json",
+          "size": 8048,
+          "sha256": "bbb005c32146cf2c7ea1739d979ecb6f8afdec921f9f70c01d797ceae0b38396"
+        },
+        {
+          "path": "_locales/fa/messages.json",
+          "size": 16029,
+          "sha256": "30b7daf23d4e5d64611c59f780e8f6ea71f9da8c5da2667b3f13936b40cbcde3"
+        },
+        {
+          "path": "_locales/fi/messages.json",
+          "size": 24405,
+          "sha256": "7f13974f234ec5fff3192ea54bba9c6c5d68659bba8e96248f2cae8b6b3a261a"
+        },
+        {
+          "path": "_locales/fil/messages.json",
+          "size": 3528,
+          "sha256": "4f7c6819953c5b3b10040884da2feb43995cb18a4bc075c3170902103d0c1b83"
+        },
+        {
+          "path": "_locales/fr/messages.json",
+          "size": 57655,
+          "sha256": "d0843b03f3ae20d36817ccd7ef769db422cd463eaa4240fedb77959894c7aeb8"
+        },
+        {
+          "path": "_locales/fy/messages.json",
+          "size": 25369,
+          "sha256": "467dfa98299e609ba4ebf60ba647cb41053a29b8ac6b3a28f81c2399e8d1ea04"
+        },
+        {
+          "path": "_locales/gl/messages.json",
+          "size": 6048,
+          "sha256": "6c3d432d51963e63968915cb81a7ca86851176f64fe4d3c48dbb4a84b8f54b2d"
+        },
+        {
+          "path": "_locales/gu/messages.json",
+          "size": 20260,
+          "sha256": "f49dc1d377d179a943fb8a18158ffd4f25a534150f66731a92463b5bfa8a62fc"
+        },
+        {
+          "path": "_locales/he/messages.json",
+          "size": 27837,
+          "sha256": "5ca9ae12a4c4d28277a5bf0d7a6c0994bc80fcad948282f41d801fa2f66a8637"
+        },
+        {
+          "path": "_locales/hi/messages.json",
+          "size": 6243,
+          "sha256": "52d1acdd5142ee940a80c83c27ef6d38b216869e2a4de9805448f4986acd2d0f"
+        },
+        {
+          "path": "_locales/hr/messages.json",
+          "size": 10986,
+          "sha256": "640fc5c71c2d2434f61453e03c9ad37be25a1171438a3dded00d593508e014e4"
+        },
+        {
+          "path": "_locales/hsb/messages.json",
+          "size": 4554,
+          "sha256": "c37eca06b94edbdd0b61e276a8c8b67a167bc575a4a9b095bf002b73796c93c2"
+        },
+        {
+          "path": "_locales/hu/messages.json",
+          "size": 56309,
+          "sha256": "f93802748e778f3bae720415ee93689a82eae920a396c043d48088aa13c452da"
+        },
+        {
+          "path": "_locales/hy/messages.json",
+          "size": 13582,
+          "sha256": "f7417eb058817f1ead184aad6e16bae46bb0267b006168d4663036910fd04c48"
+        },
+        {
+          "path": "_locales/id/messages.json",
+          "size": 24880,
+          "sha256": "3a70aef6f2c7d77654e269aebb599bda0639dc4b0c95a8fda0a6a77a05f5cf04"
+        },
+        {
+          "path": "_locales/is/messages.json",
+          "size": 4671,
+          "sha256": "a8ca7d3dffe46722e2670a95000f5ca1eec9c771b36b01440b7564ed247a88ba"
+        },
+        {
+          "path": "_locales/it/messages.json",
+          "size": 54338,
+          "sha256": "42652bdea956cc04fde226d0b9a693186b1a93a8c7212d3ed723e0df3a22c56e"
+        },
+        {
+          "path": "_locales/ja/messages.json",
+          "size": 59231,
+          "sha256": "1358953044e269cc18439b87bc23c0089c96796478a2f9ee693b799b8bec03cc"
+        },
+        {
+          "path": "_locales/ka/messages.json",
+          "size": 41096,
+          "sha256": "00019ed1e42d584f1ca78ed07ab1836a4bc6490904b6df9f5914b50c3e712924"
+        },
+        {
+          "path": "_locales/kab/messages.json",
+          "size": 8273,
+          "sha256": "bef6c901eed49730da3c3616f1eac6def483412f6e29918d4c88ea583ba93c31"
+        },
+        {
+          "path": "_locales/kk/messages.json",
+          "size": 5574,
+          "sha256": "80655f4723e450f571cb5df6044806735f07eef36a81f95a1440b6949444999c"
+        },
+        {
+          "path": "_locales/kn/messages.json",
+          "size": 3193,
+          "sha256": "031b83a771f0575ebedfa97498c727c5ab915cbd3a49a40bb8c71f21ac27462e"
+        },
+        {
+          "path": "_locales/ko/messages.json",
+          "size": 55373,
+          "sha256": "1ebeee347d2f212c575ede18e1a32fc41a3d5c50a701458128b25ebd9f5185c5"
+        },
+        {
+          "path": "_locales/lt/messages.json",
+          "size": 15584,
+          "sha256": "117203a7b48ce856d374a4f7ef9fbe6c661119379626bc17d35864f094b49ecc"
+        },
+        {
+          "path": "_locales/lv/messages.json",
+          "size": 18265,
+          "sha256": "2382988ad9cc75efc506a654af58dd0d5359d0754fc90ba057b3ff9d9383cbdf"
+        },
+        {
+          "path": "_locales/mg/messages.json",
+          "size": 613,
+          "sha256": "84e29b1a6813592f2f4b2340b028b0020f5ac53e09f6c40b92b1ee3472918e22"
+        },
+        {
+          "path": "_locales/mk/messages.json",
+          "size": 3063,
+          "sha256": "64200902585f1f1187a33b8b03d5347f71c09cd79bb1f3c53b28a9852fd93f70"
+        },
+        {
+          "path": "_locales/ml/messages.json",
+          "size": 3282,
+          "sha256": "76c79969e42aaf20634c21c53e2274993ca73034f8c19c3a9624a75575b2c929"
+        },
+        {
+          "path": "_locales/mr/messages.json",
+          "size": 2275,
+          "sha256": "79b3311d04ec19be33096c213644cd65a056525975913c9e324071002e2d8da6"
+        },
+        {
+          "path": "_locales/ms/messages.json",
+          "size": 25292,
+          "sha256": "f4d5aa6c6e27f8e0a27ee10422e6598fc96f4e2867d00f8f8462f55d98ac84ee"
+        },
+        {
+          "path": "_locales/nb/messages.json",
+          "size": 21801,
+          "sha256": "4e066940051008df949a9e20237dfae17b0c544d81ba299c1a2160f466d0baf4"
+        },
+        {
+          "path": "_locales/nl/messages.json",
+          "size": 53717,
+          "sha256": "327bc8a5cd6bcc4c26ef8e1a9467dc5b7eb3293c17da23ea485d3be4e703d99b"
+        },
+        {
+          "path": "_locales/nn/messages.json",
+          "size": 1865,
+          "sha256": "79d4a4f5dee31cc74a351b360c353a2b675c8a3324ebb399e7ff73eeb5ca73bf"
+        },
+        {
+          "path": "_locales/pl/messages.json",
+          "size": 54575,
+          "sha256": "8f406141d34b8d7a0afdb760cd974516fee7b49c2f5881c0f5f06006b96987fd"
+        },
+        {
+          "path": "_locales/pt_BR/messages.json",
+          "size": 54387,
+          "sha256": "91058c0d454fdde3f1a7bcc951abc8bf368c4bf25be0bef30caaf37381963b19"
+        },
+        {
+          "path": "_locales/pt_PT/messages.json",
+          "size": 16543,
+          "sha256": "f0f1859fca2ffdf7ee366edac4b39947c9f235852496b4d554a8b38d854a06a7"
+        },
+        {
+          "path": "_locales/rm/messages.json",
+          "size": 924,
+          "sha256": "4f0aebd9932e9261578e3d162e45cf52340de7fa27c6bc741c924a7524178315"
+        },
+        {
+          "path": "_locales/ro/messages.json",
+          "size": 25529,
+          "sha256": "a5782e33e10d328f98a9b7e7383a503552d2f9b7dfa97fc0cb37b33776411c40"
+        },
+        {
+          "path": "_locales/ru/messages.json",
+          "size": 74524,
+          "sha256": "bed84774ab3a14713505a17d6e981d91eb09f8990df8fc1737b9272c05a23f59"
+        },
+        {
+          "path": "_locales/si/messages.json",
+          "size": 6675,
+          "sha256": "1f7bf58e5659b68bd40a646eb817e2e44462a5d3584dfc2edc058123c3c9bbfa"
+        },
+        {
+          "path": "_locales/sk/messages.json",
+          "size": 15265,
+          "sha256": "9ee02ca1de0a4877898bc653ae9bfa01369923991041d2c1f9e814c4bc489177"
+        },
+        {
+          "path": "_locales/sl/messages.json",
+          "size": 20635,
+          "sha256": "21dd9e67bab5865d4c5a539473fdcd3bb325e97133a4415129301d099285d63c"
+        },
+        {
+          "path": "_locales/sq/messages.json",
+          "size": 4400,
+          "sha256": "54da45a654713c091fd9690e38fe3fb12958cf794ce5f9ab8f61c15721e9e3e4"
+        },
+        {
+          "path": "_locales/sr/messages.json",
+          "size": 16878,
+          "sha256": "02f9e96d602acd86309b08345d4797eec7563f456a7a6320d2cd96889a5598cb"
+        },
+        {
+          "path": "_locales/sv/messages.json",
+          "size": 22605,
+          "sha256": "a7e63c985d3a3aa9fb68d591ba0aa59b4fc4f3d11302295bb65d3c6a8195f769"
+        },
+        {
+          "path": "_locales/sw/messages.json",
+          "size": 1550,
+          "sha256": "f6316ea7bf1730b877b6c9bbf470588ee46b2ff5a88386537d3f2210377ddc72"
+        },
+        {
+          "path": "_locales/ta/messages.json",
+          "size": 19758,
+          "sha256": "57b54763ebf94cacdbb6405bc0c55c41968c2a2d012d9baf9df8c72c7cf17998"
+        },
+        {
+          "path": "_locales/te/messages.json",
+          "size": 2176,
+          "sha256": "ae920e85c07ef67ab001e6679888209dea06adaf42cc82fd2e32ac6db8957546"
+        },
+        {
+          "path": "_locales/th/messages.json",
+          "size": 22121,
+          "sha256": "4c34ff1931f22ef5b12836dd011284575e3c9dc68ee67db933ec02ae881f0f3f"
+        },
+        {
+          "path": "_locales/tr/messages.json",
+          "size": 55370,
+          "sha256": "d30be2a4bca20cd96dc935d5ddfd5fd8125646bcdd78ba4fb65027be2f41f78c"
+        },
+        {
+          "path": "_locales/uk/messages.json",
+          "size": 33330,
+          "sha256": "5abe8abbd39f7f8dde91f59275cd9cef6e8dd5eb32b7a9244db1d70efa8a7d9a"
+        },
+        {
+          "path": "_locales/ur/messages.json",
+          "size": 1821,
+          "sha256": "d81e1513d96c45bc0a09078c6aa7b8e505d38243580f89b6923866387db8e6ce"
+        },
+        {
+          "path": "_locales/uz/messages.json",
+          "size": 2454,
+          "sha256": "7d514952ea4fb07ab7bd31cb6464505cbf0a6e584ad94749fcc1098baaf634b0"
+        },
+        {
+          "path": "_locales/vi/messages.json",
+          "size": 24277,
+          "sha256": "132b2f3861aec43cf1a770a3be7bd47e51e7cbf83b18bd5db5b1fcbc5a3ace62"
+        },
+        {
+          "path": "_locales/zh_CN/messages.json",
+          "size": 48882,
+          "sha256": "d193e4991a9c64e8b1307da9802567a95fe8a8a3c2a11211dcf11178671cfe2e"
+        },
+        {
+          "path": "_locales/zh_TW/messages.json",
+          "size": 15528,
+          "sha256": "0f5c36d5ad8ca4e18c8d71184342ab1c2eda098868481c22daf512385d3c932d"
+        },
+        {
+          "path": "_metadata/verified_contents.json",
+          "size": 61696,
+          "sha256": "31471f5dfc5585c0b328ad6a53ccd31e72a764a20a50642770d1f6bc50342f10"
+        },
+        {
+          "path": "background.js",
+          "size": 3192565,
+          "sha256": "72419e6391802e82b6d2697c74d262d93daf97e59cd64d071a01e80d2ad85930"
+        },
+        {
+          "path": "background.js.map",
+          "size": 3671423,
+          "sha256": "4dc649907b857ed0eec6889c9b9c058e1029e44e4580f4a57815cbd031c62421"
+        },
+        {
+          "path": "bypass.preload.js",
+          "size": 25439,
+          "sha256": "35f1f3f1836c4a4a5bd353d0e12182f8ab1570794b49b4a02e2244d5c100bdd5"
+        },
+        {
+          "path": "bypass.preload.js.map",
+          "size": 21436,
+          "sha256": "b9471aa8fb61ebda29275bad5fa34d9ca0d0204da7e865f9884de7c4cb00b965"
+        },
+        {
+          "path": "close-tab.preload.js",
+          "size": 26698,
+          "sha256": "59ca0944d30a2b8b9d85a3d2f83f5c0a69b8d0985c30e3246ad810ffcfd0cc6d"
+        },
+        {
+          "path": "close-tab.preload.js.map",
+          "size": 21885,
+          "sha256": "b0b6cb244029d5753b00ba90efdaee27b98022c0b6724cf9d3de0b96fe3283b8"
+        },
+        {
+          "path": "composer.html",
+          "size": 2099,
+          "sha256": "4a7dca608db0daac1d8622d66af53f06088a117a83fda55fd33216ba7cdde82a"
+        },
+        {
+          "path": "composer.js",
+          "size": 76711,
+          "sha256": "335c6aee2934b5d8f83dbba0f080a53632cfe46959dd3aee1bc2affd5b6fe173"
+        },
+        {
+          "path": "composer.js.map",
+          "size": 82628,
+          "sha256": "2d1aa581da98cf42c85da0a23f2237310c4a5512c8a90b27f7a1ffa46d650a0b"
+        },
+        {
+          "path": "composer.preload.js",
+          "size": 23950,
+          "sha256": "228eba585ab05e6598054b41eac0260fc2ec73c3e4bec6ed556074ffdd5189cc"
+        },
+        {
+          "path": "composer.preload.js.map",
+          "size": 30023,
+          "sha256": "28ebc7e5a4841da22235eedc0addb1924f38b1d0efbe51bbdfeb8c8717bbbff0"
+        },
+        {
+          "path": "conflict-detection.preload.js",
+          "size": 21347,
+          "sha256": "3f05d7180011216944256e66a0247036c9cca63e22e0b204a0b81f1088d7459a"
+        },
+        {
+          "path": "conflict-detection.preload.js.map",
+          "size": 17239,
+          "sha256": "daf8233c8527a42fb31e3d5a453577a4b97a28144f45ec45f21e5e4ad83ec101"
+        },
+        {
+          "path": "cookie-banner-detection.preload.js",
+          "size": 21481,
+          "sha256": "156c6ff55a26f4c362e05b8853020c2ea71b2843d8807b5bb84ca98ff8dea578"
+        },
+        {
+          "path": "cookie-banner-detection.preload.js.map",
+          "size": 17395,
+          "sha256": "a342f55e408bb3c9ae66497d57d916d03b4df76493077a6b4872abd67f835e10"
+        },
+        {
+          "path": "COPYING",
+          "size": 35149,
+          "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+        },
+        {
+          "path": "data/locales.json",
+          "size": 2354,
+          "sha256": "70aedf8e39b9eba273207b300e41878cd821085509279362142fc726ddd11edf"
+        },
+        {
+          "path": "data/popup-footer.json",
+          "size": 1725,
+          "sha256": "603b2ef7eb126d20de5541b20ca62325a7ed3aa3293368ddbcec0d9f8e033b3a"
+        },
+        {
+          "path": "data/rules/abp/02F537E7-0B47-4DBA-BFFA-AE4182E4C31C",
+          "size": 24541,
+          "sha256": "8844eaa08bc0a38bd429fd95c41d142ad2305fdb3f5a003e590a017099565ea9"
+        },
+        {
+          "path": "data/rules/abp/03648752-31EE-4FD0-85C1-20B07C5551C3",
+          "size": 46368,
+          "sha256": "f58bbad07695de55883521df4a42711a2966521197fc805eb8a4362feb739152"
+        },
+        {
+          "path": "data/rules/abp/07549D8B-F06F-4D9D-A567-929AA59E9D1D",
+          "size": 2399418,
+          "sha256": "c2e7ba057efb92d3374e69cc7426ff03a09a7b509d48729dd6b09d79383c6933"
+        },
+        {
+          "path": "data/rules/abp/0798B6A2-94A4-4ADF-89ED-BEC112FC4C7F",
+          "size": 18327147,
+          "sha256": "dac3a437dc2e83b8ede534873db7bae8a3d026174073dc5039cf0577bf85bebe"
+        },
+        {
+          "path": "data/rules/abp/0A679439-445F-4DE7-84B9-88341F6DA520",
+          "size": 407929,
+          "sha256": "24e04ee00547e3b49104f66e0a517ec20d1c95cc6e702ed61d5dbccfc04c8de6"
+        },
+        {
+          "path": "data/rules/abp/0CD3D105-D3B3-4652-8489-94163DE9A08F",
+          "size": 2475383,
+          "sha256": "568ea56ca967c70f77f37efcfbcbeee5de96eb570153144be56521cda8425191"
+        },
+        {
+          "path": "data/rules/abp/14DF7BE6-9675-4E07-987A-D8A1000F9FEF",
+          "size": 2267937,
+          "sha256": "ed8e859bb501291ca394c446b581b731b5bf0c1b71dc665a5c14e9ab23a56ff8"
+        },
+        {
+          "path": "data/rules/abp/1638B159-F64A-4307-84E7-16AB08ED409E",
+          "size": 52173,
+          "sha256": "70d4ac86ac1daf44f561ed4c11f5c709ce3e3772973d39d48b4fd1f9af6a297f"
+        },
+        {
+          "path": "data/rules/abp/19EE0193-A63B-48AF-B216-5671DF4FCD2D",
+          "size": 2569,
+          "sha256": "4aa8d394dc3fb6e4c9cd2346c017d597ce48d3f2fcb5b7d94229abb79303fb75"
+        },
+        {
+          "path": "data/rules/abp/1B5F78CA-8B30-4BDF-B0A3-451CB2202984",
+          "size": 3295961,
+          "sha256": "6f684855a96ce24c3c3165634601a90d16811563285d77937ecf91653f590269"
+        },
+        {
+          "path": "data/rules/abp/1C571EC7-6E52-47CC-B04A-4B3008D0AEBE",
+          "size": 2238512,
+          "sha256": "e64d0a91ec5c4f70757a80f001f2d33ee5c4535648873acedbfdca7fe434d5b2"
+        },
+        {
+          "path": "data/rules/abp/1D7F590C-B752-4BA0-9473-6A26DE1326B1",
+          "size": 502535,
+          "sha256": "b7ccc7e2216733da77b0b01d0c7178622bad7a9fcdfa6ad10582c1b867b2f9f5"
+        },
+        {
+          "path": "data/rules/abp/25A31255-AB36-48A4-9086-06192DE71119",
+          "size": 2862078,
+          "sha256": "d2bd969dcbeb554cfddaf221e419bd5c4823ba199c8e308be7666bafac66bb56"
+        },
+        {
+          "path": "data/rules/abp/2708BCB7-2E45-41BC-B517-1730CF532F89",
+          "size": 2238869,
+          "sha256": "ab1e4e7b24b7e0ad0d6942057931be6e46f4a53007818e946e2f060407ef455e"
+        },
+        {
+          "path": "data/rules/abp/294D21F0-B3DC-11EF-9B01-F73C7F3A4DB5",
+          "size": 25737,
+          "sha256": "6eec0209d5c96f13a2f3bd4e93f867caef2056bd8c43ac827df0a9dab0f92061"
+        },
+        {
+          "path": "data/rules/abp/2CEA1481-C29C-44F1-A084-A2A019533797",
+          "size": 2636402,
+          "sha256": "bf889df9734a988577b4969ba9d0582160773200bc9fb606314cc7e33fe0f00a"
+        },
+        {
+          "path": "data/rules/abp/2D8C4D88-34A0-4259-9098-30D28BA674BC",
+          "size": 22308,
+          "sha256": "cf6a57a8ce945c4bc0011c7cce82b61474f0848f1acb49dc4ddfd7cf92a7dfef"
+        },
+        {
+          "path": "data/rules/abp/2F0A4F0D-DF16-40D0-B0E0-5EB6791EC119",
+          "size": 190643,
+          "sha256": "83af8d96f11069b9c188aa9f9fe1afb21f75b460640f1535bdea4b2f135ef7db"
+        },
+        {
+          "path": "data/rules/abp/361001BD-8F57-4736-97B1-F332C3D79E5D",
+          "size": 2209151,
+          "sha256": "2adc00f397befcb21bb0bcbba9b3eba749d02bed2d99de7edc99d72c7c910cae"
+        },
+        {
+          "path": "data/rules/abp/3D2C09D0-DF1C-4C8E-9947-A23DCEAF8F8B",
+          "size": 2391078,
+          "sha256": "7919412e4b47292b1ffd3c8987c72676e7cbcdb79826fb1ed386ea21a7ca4ae1"
+        },
+        {
+          "path": "data/rules/abp/3D60E303-1141-4775-B800-834177922876",
+          "size": 62119,
+          "sha256": "8dfd6e9335a619651f6bba1948a3b2a883212149d6cf128ecbbbacb9dfd3da53"
+        },
+        {
+          "path": "data/rules/abp/4337FB2B-A95C-44D5-B78D-11AD40F7711B",
+          "size": 283236,
+          "sha256": "397ce526858092fdf10a8f915e0cd7defc87ec55ef95227100dfa38e0295cb29"
+        },
+        {
+          "path": "data/rules/abp/4B6CE485-30AB-4213-AD17-504B3F2D2825",
+          "size": 2214466,
+          "sha256": "645ed9b9df67b9c97b47e6a06a846ed2b48215eccd4fa5d074fa6ec70b0902f5"
+        },
+        {
+          "path": "data/rules/abp/51893C6C-F39E-43C5-A2EF-9545E388A2CE",
+          "size": 16769,
+          "sha256": "b14a84c6baff12c1f4af20ec57fa6aee08387c7c6cd95b6204aa976aaec1c409"
+        },
+        {
+          "path": "data/rules/abp/588470E8-E163-4CD9-A909-521B2A3BE73F",
+          "size": 468408,
+          "sha256": "41948b6e2edae062112e9f3792b97bbf07e7cfc227ab4ab9cee4ac4ed589fd69"
+        },
+        {
+          "path": "data/rules/abp/5BD2BB73-459D-4A74-AF9D-A10157268350",
+          "size": 56776,
+          "sha256": "f47a2ef7fcb279256d463930bd5ccf8cfb1ff67bcf24bdca4cfcc0e6d9500f78"
+        },
+        {
+          "path": "data/rules/abp/684A25C6-6B5D-458A-8A2B-BAC0A12B0B15",
+          "size": 2698163,
+          "sha256": "b8f32988c214f6e06cc165be06e67b4c781d61c627606827fa8584f2d48d28ed"
+        },
+        {
+          "path": "data/rules/abp/6D489E8D-E61C-444C-BBC5-44741773ADC2",
+          "size": 400358,
+          "sha256": "92712a4ff88f4de0c5d52495bee885ec2acd758c39dbcf30304a9a5b2ef68720"
+        },
+        {
+          "path": "data/rules/abp/7FCD16F0-6505-4A59-90CD-B49849481B0B",
+          "size": 16996,
+          "sha256": "4489e42da03a387e9d351ea132b15d8bedae73368524b48d1eadca21dda8d162"
+        },
+        {
+          "path": "data/rules/abp/879ECB9D-8935-4506-939E-5BBB7DD09402",
+          "size": 1103882,
+          "sha256": "290b5e0423af805fab8f2eb78bc8aa942d8d73cf8e2fa1e5af45e01f0079d685"
+        },
+        {
+          "path": "data/rules/abp/88D3F7EA-D99E-43C6-92E0-D89C8A0E7EA9",
+          "size": 2249311,
+          "sha256": "9d21bb28ac34eb2d73a1f770faead94343a168baaf760536ad8873148a1f41bb"
+        },
+        {
+          "path": "data/rules/abp/8C13E995-8F06-4927-BEA7-6C845FB7EEBF",
+          "size": 2192446,
+          "sha256": "211959b7220d6c79bf92a70be375a5f1b34f8ed90c7b63dc9e8bbae05193b2f7"
+        },
+        {
+          "path": "data/rules/abp/8D421590-1A68-4B68-BE50-04E17C09460E",
+          "size": 444279,
+          "sha256": "7402c6ff51808a1a965273921fef6a94c8a464c82dc0e59143a6a3752237d0b5"
+        },
+        {
+          "path": "data/rules/abp/950C88EA-2DD1-42E3-B2A2-2DF2ED15563A",
+          "size": 2208919,
+          "sha256": "ad012b08ce827245fd4dc2040075ab6238a0742343f352bd3af0db1b37de475d"
+        },
+        {
+          "path": "data/rules/abp/96932CD9-6DDF-4D97-B92F-FDF747B6FAA2",
+          "size": 2592529,
+          "sha256": "d98def121b169dae62527703644337a8a0ef550c65dca163c1e8629217d7257d"
+        },
+        {
+          "path": "data/rules/abp/99166908-5FDA-4F9E-8C4C-70BB4DEEFC08",
+          "size": 26552,
+          "sha256": "dc627156fae9e0c5338f1c6eab8f40513e7a8ee28e04ca63e736002630c84a51"
+        },
+        {
+          "path": "data/rules/abp/9BD3EA2F-889D-4CC3-B680-CF484F2BD1B9",
+          "size": 2694681,
+          "sha256": "bcb7ef3453df8a95d65dc395e12fe5f696c38af66a62bbcb153c914970d9c6de"
+        },
+        {
+          "path": "data/rules/abp/9F743FCD-801B-41D0-830F-5A4EA995216E",
+          "size": 198958,
+          "sha256": "3e88f07d131062b80715633cf696fd45f063d2de783b2b7b2c1636988d85f076"
+        },
+        {
+          "path": "data/rules/abp/9FAA2906-CD5C-4520-BDC4-4E098B7EA228",
+          "size": 669929,
+          "sha256": "e338be50b995b6c56f825a58ce23ed4c7157acc4677a204e645771604e34137f"
+        },
+        {
+          "path": "data/rules/abp/A41441EE-BF7C-4A48-9A43-42CCEA2B2A1D",
+          "size": 75813,
+          "sha256": "cdaa4fa55526d97c26256b2a19ccd2979fa50cbcca274cbcfb7a1a959228fed8"
+        },
+        {
+          "path": "data/rules/abp/A4A32212-E6BD-45F6-AD0F-E0FD18E8537B",
+          "size": 323790,
+          "sha256": "12eeb82831a91202114096b9225f45e1989657ae0eb80e7f470041ae5c2b333a"
+        },
+        {
+          "path": "data/rules/abp/A4B88FB6-E5E5-417F-8A49-20B8244995FD",
+          "size": 2261741,
+          "sha256": "00bd218a97cefefdb0adeae221dea9c9b18b16b01ca40e6f5503492f9c70b8cf"
+        },
+        {
+          "path": "data/rules/abp/AE0D9320-665E-407D-B692-1A85AE481F34",
+          "size": 207269,
+          "sha256": "672f4a7cce46f22653003a8a5e5c58aa3a309ea77d19ce2fd0b102af36b5cd7a"
+        },
+        {
+          "path": "data/rules/abp/B7D76369-DD19-4602-80E8-2E32DDB490AC",
+          "size": 2515936,
+          "sha256": "262048b1358b80c576455073dcb4bdcc3ed712beb13d872322364368c03099d6"
+        },
+        {
+          "path": "data/rules/abp/BBC07C05-66F1-42EC-BD4D-7AD495FAC84B",
+          "size": 2382785,
+          "sha256": "52c731882de3ae7442a886b8ce27e6130440a232574289cde3ec5dfc5e429326"
+        },
+        {
+          "path": "data/rules/abp/BCE2062F-0D99-4861-A1F7-E3DFEA6DAB69",
+          "size": 46720,
+          "sha256": "d8bfdb49e04362e3283cca95eb737e00969ac1b0e25cd53f4a6c8f1400e341d7"
+        },
+        {
+          "path": "data/rules/abp/C3D13A19-3E8D-41F5-AD64-0F3B36DDE128",
+          "size": 2320952,
+          "sha256": "22cd5a6b2fbf3d13b7fd42ebf1ccb9b02a2f6579801ecf239e99fdd1bbdbe379"
+        },
+        {
+          "path": "data/rules/abp/C5238877-8B59-4CC5-AE7F-F8714A5452D1",
+          "size": 25577,
+          "sha256": "35fb36273014e1acdcc82fcbca8ddc321f8879ecc07202af15f8906caab9ce46"
+        },
+        {
+          "path": "data/rules/abp/C8C1AA76-15B4-4CA3-8A9C-AD38D6AFCAEC",
+          "size": 128798,
+          "sha256": "aceccfff4ecf5a5268f167d74b84876ac537ec9eba40c916ca42e57b42eb9a20"
+        },
+        {
+          "path": "data/rules/abp/CB94E27D-6CD1-4DB9-83D9-6B7F1A3555F6",
+          "size": 69589,
+          "sha256": "8f0c837d23ff6737e994623ab083d3636203313f5f178dc875c303d86bca3901"
+        },
+        {
+          "path": "data/rules/abp/CBE50FA2-DE3F-480C-B1D7-04289391C033",
+          "size": 2246727,
+          "sha256": "a26733de4a819059be2f4ecfafd5cb1bfbefaa321ee8ca2aa90c00f0994585f3"
+        },
+        {
+          "path": "data/rules/abp/CDAD4CF5-2706-42CB-B404-F5B9B61B8CAA",
+          "size": 138932,
+          "sha256": "56c62b691c98822b68574ff32afb8164cd27ac4f0f78f4937aeff9c1ed08e697"
+        },
+        {
+          "path": "data/rules/abp/D4028CDD-3D39-4624-ACC7-8140F4EC3238",
+          "size": 733865,
+          "sha256": "375b291d52228abdad154a38c4473378fd5b8f288600b35f44646af8a579ac0e"
+        },
+        {
+          "path": "data/rules/abp/D72B6F06-52B2-4FED-96A2-1BF59CDD7AEC",
+          "size": 1458174,
+          "sha256": "b86e43ee30ea707304542022314f5bccc82ee6b28afc83fce5a3cecb3a382c39"
+        },
+        {
+          "path": "data/rules/abp/D99D3350-7F11-43E1-87CB-FDE0C78E8CD6",
+          "size": 2217731,
+          "sha256": "a7e502475a28ef5cae9c36cb4d054ff57e92207ae90e5a62782418971032c6dc"
+        },
+        {
+          "path": "data/rules/abp/E22C3B40-DC90-49D7-8BF5-E60904AB159A",
+          "size": 2244326,
+          "sha256": "faff1fa8cb110b1f6d9593cd35edb0f18556ab80d9ff30a0d35c6df2dc99c2ac"
+        },
+        {
+          "path": "data/rules/abp/E89B3C08-2DED-40EA-8EE1-339B90D7B451",
+          "size": 54571,
+          "sha256": "0ca6efc3be0b000fb849b1a4c10efafb5645f4a785289334d17d69430b1afdef"
+        },
+        {
+          "path": "data/rules/abp/EEEF75EC-B2B4-49F4-BC49-17B08266F334",
+          "size": 2218693,
+          "sha256": "c3348e541904d31359650b052ffb88ca37c1940dd65672e31f9016550ed34d48"
+        },
+        {
+          "path": "data/rules/abp/EF6F4884-47DB-46A5-AAF8-8EB819D8D4D8",
+          "size": 2216694,
+          "sha256": "6ba58480328697825ee945594eecff520a7247071fa98dcab89472a2001e4bbe"
+        },
+        {
+          "path": "data/rules/abp/EFA20F90-0490-46A4-B105-BD173F7950AA",
+          "size": 57164,
+          "sha256": "07856e9ccf420394d3c9f7d13a18307e5f8bf5572aa5256e3a49c7fd8ae18ff6"
+        },
+        {
+          "path": "data/rules/abp/F12E0801-A00B-49DE-B1E3-52C9C4F90C8C",
+          "size": 38237,
+          "sha256": "8fb77607b54d56c7bb81e6cd5b9ab93c7cc5729b78c5f6808a392cf9dd0f921f"
+        },
+        {
+          "path": "data/rules/dnr/02F537E7-0B47-4DBA-BFFA-AE4182E4C31C",
+          "size": 34382,
+          "sha256": "3edc3f3582469861a51be7be020f3d54108ed19d10b15e358e7dedec5aaf94be"
+        },
+        {
+          "path": "data/rules/dnr/02F537E7-0B47-4DBA-BFFA-AE4182E4C31C.map",
+          "size": 5448,
+          "sha256": "0ffcfc0f7f5a725bba3fa61856e13af752ce8b1f05320c93948b752727b7cbf6"
+        },
+        {
+          "path": "data/rules/dnr/03648752-31EE-4FD0-85C1-20B07C5551C3",
+          "size": 57505,
+          "sha256": "c7dae7e213b8d2c8f6113c6fc6f8b3ea3c04195e493c7e41b1d3b86792a510ff"
+        },
+        {
+          "path": "data/rules/dnr/03648752-31EE-4FD0-85C1-20B07C5551C3.map",
+          "size": 20605,
+          "sha256": "0f6e3b710ac901b36e23c27b343464868b7e2c83b620b467e56f0be0cf8eaf81"
+        },
+        {
+          "path": "data/rules/dnr/07549D8B-F06F-4D9D-A567-929AA59E9D1D",
+          "size": 6018834,
+          "sha256": "94963fe8d3fb1fdb091ef97bdaf5b4037a6d584a4899766aa59febe42cf3b5bc"
+        },
+        {
+          "path": "data/rules/dnr/07549D8B-F06F-4D9D-A567-929AA59E9D1D.map",
+          "size": 1976207,
+          "sha256": "e525145950ca2ed358a425cb9cda0749a82ae50af6144adf37dddaf88ba7f4e3"
+        },
+        {
+          "path": "data/rules/dnr/0798B6A2-94A4-4ADF-89ED-BEC112FC4C7F",
+          "size": 8914397,
+          "sha256": "132bd5efa2ceb9ac75938dcb660fa86e0b3349f6f7440490c9303b51455eb01e"
+        },
+        {
+          "path": "data/rules/dnr/0798B6A2-94A4-4ADF-89ED-BEC112FC4C7F.map",
+          "size": 6565899,
+          "sha256": "305808a57194519f6fb9955e69bcdbedd5acb1c729a200e6d93c2074e05f1d51"
+        },
+        {
+          "path": "data/rules/dnr/0A679439-445F-4DE7-84B9-88341F6DA520",
+          "size": 79821,
+          "sha256": "7b41e364913e932fe9112011a4054c7f63bb57bcedd58558c3ef2ec5ea7b93d9"
+        },
+        {
+          "path": "data/rules/dnr/0A679439-445F-4DE7-84B9-88341F6DA520.map",
+          "size": 27878,
+          "sha256": "d7d8c64005a77308ac5f715ba4227ff535a6c4161d4698408fc9ac6b2f348ab0"
+        },
+        {
+          "path": "data/rules/dnr/0CD3D105-D3B3-4652-8489-94163DE9A08F",
+          "size": 6283017,
+          "sha256": "0961027c6bf6b01cc6686400652e9dedfbad71080d6687179feafa845122e64b"
+        },
+        {
+          "path": "data/rules/dnr/0CD3D105-D3B3-4652-8489-94163DE9A08F.map",
+          "size": 2095780,
+          "sha256": "0cee6132742321178c81557e00e4072efea86dcf2ffc9a99067bcf35d75cce2c"
+        },
+        {
+          "path": "data/rules/dnr/14DF7BE6-9675-4E07-987A-D8A1000F9FEF",
+          "size": 6066543,
+          "sha256": "9bfb639616fc304b7e74444750b54c244b2aa862dcc9bb8a4a2b77aae4b8c9ad"
+        },
+        {
+          "path": "data/rules/dnr/14DF7BE6-9675-4E07-987A-D8A1000F9FEF.map",
+          "size": 2031794,
+          "sha256": "7bb8740757bc3323a806d0735687fe25248078995b5668505d9e3a43a460ed98"
+        },
+        {
+          "path": "data/rules/dnr/1638B159-F64A-4307-84E7-16AB08ED409E",
+          "size": 94609,
+          "sha256": "20e509190a4644ea3b1be1a7d86447515758e61b49ce2417291673ce282022cb"
+        },
+        {
+          "path": "data/rules/dnr/1638B159-F64A-4307-84E7-16AB08ED409E.map",
+          "size": 44109,
+          "sha256": "f6d1fe0ce1d5a75d67d6f08a858ede192d105b69367103d5f0dbc8d36276bc10"
+        },
+        {
+          "path": "data/rules/dnr/19EE0193-A63B-48AF-B216-5671DF4FCD2D",
+          "size": 453,
+          "sha256": "922ca77058802fc667344275e0b83fbf13c30ec74d14195387e9e68145dd1a54"
+        },
+        {
+          "path": "data/rules/dnr/19EE0193-A63B-48AF-B216-5671DF4FCD2D.map",
+          "size": 180,
+          "sha256": "bda14a6a6ebe6efca68d6f39b382c74c4da50f247168a2deac542b0606543096"
+        },
+        {
+          "path": "data/rules/dnr/1B5F78CA-8B30-4BDF-B0A3-451CB2202984",
+          "size": 7952878,
+          "sha256": "17eb40c7cc30c5e52428ab97ae6996882b6b5b8f37baf25d18c6ab7882d40594"
+        },
+        {
+          "path": "data/rules/dnr/1B5F78CA-8B30-4BDF-B0A3-451CB2202984.map",
+          "size": 2692265,
+          "sha256": "3416fd5574d86d0ff0d75a1a413220965133285508adf393116eb51c7f1cf987"
+        },
+        {
+          "path": "data/rules/dnr/1C571EC7-6E52-47CC-B04A-4B3008D0AEBE",
+          "size": 6084202,
+          "sha256": "8fd53d96094aca192f600c1d17ca6b2c19c7af4ea10a5894ffb4401fea16edcf"
+        },
+        {
+          "path": "data/rules/dnr/1C571EC7-6E52-47CC-B04A-4B3008D0AEBE.map",
+          "size": 2036633,
+          "sha256": "1c82219c32d147f48d934ea6095d7ad553c372f986f411daff6bb1932e663291"
+        },
+        {
+          "path": "data/rules/dnr/1D7F590C-B752-4BA0-9473-6A26DE1326B1",
+          "size": 1270561,
+          "sha256": "8aa069e1136217dad5f73eeb4562de3b330fc5a46ae40249a94bb5e41f2330d2"
+        },
+        {
+          "path": "data/rules/dnr/1D7F590C-B752-4BA0-9473-6A26DE1326B1.map",
+          "size": 431492,
+          "sha256": "4805fbac925fd61015af121c7b5b07903f78dc610f8beaaa2121b8f7d9ea21ba"
+        },
+        {
+          "path": "data/rules/dnr/25A31255-AB36-48A4-9086-06192DE71119",
+          "size": 6839931,
+          "sha256": "76c849a3994ef7158f8242d38506803a4ac36c1a06f4ae59ada42492f0b4f944"
+        },
+        {
+          "path": "data/rules/dnr/25A31255-AB36-48A4-9086-06192DE71119.map",
+          "size": 2430055,
+          "sha256": "bbd44baf914b6053e221f3df0f360c7260449b9dccc181eefb724f78c590d39b"
+        },
+        {
+          "path": "data/rules/dnr/2708BCB7-2E45-41BC-B517-1730CF532F89",
+          "size": 6110858,
+          "sha256": "c897b411a11b77c3409ec5485416bec5233c24f13175953d1d638f21d5deff5c"
+        },
+        {
+          "path": "data/rules/dnr/2708BCB7-2E45-41BC-B517-1730CF532F89.map",
+          "size": 2046784,
+          "sha256": "b4a238b4a74268effa103fb67b97fb869a05b7c89732c00c5fd0e33b40b1661d"
+        },
+        {
+          "path": "data/rules/dnr/294D21F0-B3DC-11EF-9B01-F73C7F3A4DB5",
+          "size": 4225,
+          "sha256": "95b29f7c73d6a8f8130d2378871ea3e1c7da90bac7e50fca1818b8b7881cfedd"
+        },
+        {
+          "path": "data/rules/dnr/294D21F0-B3DC-11EF-9B01-F73C7F3A4DB5.map",
+          "size": 1672,
+          "sha256": "26398a9189a3f51d2b7ac301aa852bd27537f3ffa9e521a666a1aaf8b0d6b562"
+        },
+        {
+          "path": "data/rules/dnr/2CEA1481-C29C-44F1-A084-A2A019533797",
+          "size": 7228604,
+          "sha256": "caa9182cf1138de8a53a8f81f88de87a21ddad21de851ed7f4d87b45550206ca"
+        },
+        {
+          "path": "data/rules/dnr/2CEA1481-C29C-44F1-A084-A2A019533797.map",
+          "size": 2448864,
+          "sha256": "59e23869da750f22677bba0c96593c1b40fb5d710ea1eee2e1a765c9b1de349c"
+        },
+        {
+          "path": "data/rules/dnr/2D8C4D88-34A0-4259-9098-30D28BA674BC",
+          "size": 28370,
+          "sha256": "42fb9d99e2e1acc6d19cb3a3fb84c719585c6830a0ecc749208f3f216f39c342"
+        },
+        {
+          "path": "data/rules/dnr/2D8C4D88-34A0-4259-9098-30D28BA674BC.map",
+          "size": 10395,
+          "sha256": "ec24ae2011e7321e826ba0b4868ab837f4a2d65f03842acc5b180348b1bc3ab6"
+        },
+        {
+          "path": "data/rules/dnr/2F0A4F0D-DF16-40D0-B0E0-5EB6791EC119",
+          "size": 145325,
+          "sha256": "54989938b649756b93e19cd9252f6637be2db718a53092d5d1110bdc4532864d"
+        },
+        {
+          "path": "data/rules/dnr/2F0A4F0D-DF16-40D0-B0E0-5EB6791EC119.map",
+          "size": 60469,
+          "sha256": "3c36a8480d503f65407b1942fb166a9d3ab68923e8faac2a15173c9d204162c5"
+        },
+        {
+          "path": "data/rules/dnr/361001BD-8F57-4736-97B1-F332C3D79E5D",
+          "size": 6034077,
+          "sha256": "df465e8384e3e8ce71e1104c9398ca28e11ae563104f45a19f66932e73e71297"
+        },
+        {
+          "path": "data/rules/dnr/361001BD-8F57-4736-97B1-F332C3D79E5D.map",
+          "size": 2018095,
+          "sha256": "cb03b0003019bc3a71add044be6b8adeb42ca148156d7428f6dabd60b10e063c"
+        },
+        {
+          "path": "data/rules/dnr/3D2C09D0-DF1C-4C8E-9947-A23DCEAF8F8B",
+          "size": 6147605,
+          "sha256": "85dd75cb7c8ca611658ec0fd1dd1ac67728adadfc1dc35fc85733cbd886327e1"
+        },
+        {
+          "path": "data/rules/dnr/3D2C09D0-DF1C-4C8E-9947-A23DCEAF8F8B.map",
+          "size": 2079830,
+          "sha256": "ca6ac9d28c97cc24de4a675ee1fb7b3d3fc595c410a08e7ec32785bbb430fe86"
+        },
+        {
+          "path": "data/rules/dnr/3D60E303-1141-4775-B800-834177922876",
+          "size": 121290,
+          "sha256": "c3712062f8e9eec96a4dcb770073b054fd0ecff46beb028520239175219f4228"
+        },
+        {
+          "path": "data/rules/dnr/3D60E303-1141-4775-B800-834177922876.map",
+          "size": 50907,
+          "sha256": "234cdecd87a36d5dd5dd6b20a2a1676208df05bda8eda4467a695da40311f364"
+        },
+        {
+          "path": "data/rules/dnr/4337FB2B-A95C-44D5-B78D-11AD40F7711B",
+          "size": 292537,
+          "sha256": "62bdf4827220405c564278d193e706b0f5b7ad191b7572922f44e04a668eb18b"
+        },
+        {
+          "path": "data/rules/dnr/4337FB2B-A95C-44D5-B78D-11AD40F7711B.map",
+          "size": 115969,
+          "sha256": "a65466d6c5fb1748c220e66d5d67869b2f674bdfc679bcfe45375ed591f6fef5"
+        },
+        {
+          "path": "data/rules/dnr/4B6CE485-30AB-4213-AD17-504B3F2D2825",
+          "size": 6053924,
+          "sha256": "ea06e648ce947303ae29f1d0a3dda3ba6ca0ccbd62df3e68ef757c3a7aff174b"
+        },
+        {
+          "path": "data/rules/dnr/4B6CE485-30AB-4213-AD17-504B3F2D2825.map",
+          "size": 2025280,
+          "sha256": "781c9af57a7c4930945265d94ed5ba63ad5342feb39987613c85ed9e356899a9"
+        },
+        {
+          "path": "data/rules/dnr/51893C6C-F39E-43C5-A2EF-9545E388A2CE",
+          "size": 23573,
+          "sha256": "052b88761749a7e3fb5abd9fc600c754d90449418c08ff3c943105a82b3e2c6b"
+        },
+        {
+          "path": "data/rules/dnr/51893C6C-F39E-43C5-A2EF-9545E388A2CE.map",
+          "size": 8467,
+          "sha256": "1a4f97c0a3e276527bc1792da317414ccf303d1037652df47bb0e0bc91ee1751"
+        },
+        {
+          "path": "data/rules/dnr/588470E8-E163-4CD9-A909-521B2A3BE73F",
+          "size": 54716,
+          "sha256": "75a9301dc426b541c5fc07a1ced477772a35a9a11e7a8f41297e47340d1b33df"
+        },
+        {
+          "path": "data/rules/dnr/588470E8-E163-4CD9-A909-521B2A3BE73F.map",
+          "size": 24664,
+          "sha256": "e5385829ca7d1d887e0070d2f41130897d325041f791d50e2663040632df6a04"
+        },
+        {
+          "path": "data/rules/dnr/5BD2BB73-459D-4A74-AF9D-A10157268350",
+          "size": 49392,
+          "sha256": "0cf48387d4bd37e434a5581ca3668eaef50a946008f3c4ae0eb189ae5f35ac34"
+        },
+        {
+          "path": "data/rules/dnr/5BD2BB73-459D-4A74-AF9D-A10157268350.map",
+          "size": 17405,
+          "sha256": "f874cef4c2af5afaa09569ac1ea0ca1185ae552c86b4cf4135b32467c648c914"
+        },
+        {
+          "path": "data/rules/dnr/684A25C6-6B5D-458A-8A2B-BAC0A12B0B15",
+          "size": 7349893,
+          "sha256": "1f6dec2d3396bd1eb7039c520a4452d13b968ff30e2254dd6dc4052d3f44c6b1"
+        },
+        {
+          "path": "data/rules/dnr/684A25C6-6B5D-458A-8A2B-BAC0A12B0B15.map",
+          "size": 2499770,
+          "sha256": "5bae9e68c585a40bd453401a55fe257f14f4689e0bb729e6bd424193c2bace81"
+        },
+        {
+          "path": "data/rules/dnr/6D489E8D-E61C-444C-BBC5-44741773ADC2",
+          "size": 358997,
+          "sha256": "00f4e7f050a593751ab028d057d41d99812c95e4e9577858b6f54e9700d67950"
+        },
+        {
+          "path": "data/rules/dnr/6D489E8D-E61C-444C-BBC5-44741773ADC2.map",
+          "size": 136974,
+          "sha256": "190e28d2cc38e71302bc0adac4ac15425ba1b35720198e476ca5d2d6c26074c5"
+        },
+        {
+          "path": "data/rules/dnr/7FCD16F0-6505-4A59-90CD-B49849481B0B",
+          "size": 8523,
+          "sha256": "654ea2a5e383b25ac014673b04fd09c28a4ee140242740d6a4230af45aabecc8"
+        },
+        {
+          "path": "data/rules/dnr/7FCD16F0-6505-4A59-90CD-B49849481B0B.map",
+          "size": 3210,
+          "sha256": "afc2647e73352e37b85cd45d1715d6f121201627ac6a3053a7a9b693ea1e91fb"
+        },
+        {
+          "path": "data/rules/dnr/879ECB9D-8935-4506-939E-5BBB7DD09402",
+          "size": 1927324,
+          "sha256": "dead9f16734bdb414e3ff7d789cae7725a564001afada73698f7398d4362f923"
+        },
+        {
+          "path": "data/rules/dnr/879ECB9D-8935-4506-939E-5BBB7DD09402.map",
+          "size": 677380,
+          "sha256": "3d7d5b79365af384d85aad798a6a40a8f230538d319aa2ab5111fff488374529"
+        },
+        {
+          "path": "data/rules/dnr/88D3F7EA-D99E-43C6-92E0-D89C8A0E7EA9",
+          "size": 6057198,
+          "sha256": "3f3a0fe2297c3766e891deb4e8a7ea8a6ef4835e53ae4e595d6a5b291fed51f7"
+        },
+        {
+          "path": "data/rules/dnr/88D3F7EA-D99E-43C6-92E0-D89C8A0E7EA9.map",
+          "size": 2026181,
+          "sha256": "51b44bf7e3ab174b6504c433e5c9fdfaeec8c11380e310b50592c298139b64c6"
+        },
+        {
+          "path": "data/rules/dnr/8C13E995-8F06-4927-BEA7-6C845FB7EEBF",
+          "size": 6025555,
+          "sha256": "f6dfaccd27855ad05812bb0fad50cdf1f5368eeb42f4e5ba6042a33dd6a3af2b"
+        },
+        {
+          "path": "data/rules/dnr/8C13E995-8F06-4927-BEA7-6C845FB7EEBF.map",
+          "size": 2014886,
+          "sha256": "300ce70154630f2d6c35950159aef07f647b24a785000a508fabd5600a166ec3"
+        },
+        {
+          "path": "data/rules/dnr/8D421590-1A68-4B68-BE50-04E17C09460E",
+          "size": 1203050,
+          "sha256": "17df0527154dec2427eb9bdc34787f92d8afbede209e89dfd29a73279acb6d92"
+        },
+        {
+          "path": "data/rules/dnr/8D421590-1A68-4B68-BE50-04E17C09460E.map",
+          "size": 433979,
+          "sha256": "2e7b42b32d56aece95a7b85f72848d1db2e0649401436ce188f1ee7064cadebc"
+        },
+        {
+          "path": "data/rules/dnr/950C88EA-2DD1-42E3-B2A2-2DF2ED15563A",
+          "size": 6049127,
+          "sha256": "0fd5ab5a1f58c696c6a66e5def2864d304fa4973281dfed6587a59da794e0aac"
+        },
+        {
+          "path": "data/rules/dnr/950C88EA-2DD1-42E3-B2A2-2DF2ED15563A.map",
+          "size": 2023352,
+          "sha256": "85a36694a9b63f691845de35716cd8fa1f138518d36956f3e612fa0a3803610d"
+        },
+        {
+          "path": "data/rules/dnr/96932CD9-6DDF-4D97-B92F-FDF747B6FAA2",
+          "size": 6384551,
+          "sha256": "68836eedbf942fa9c58da29750aa7a8c2c90b0316a8819c73a9ffb884541b4e3"
+        },
+        {
+          "path": "data/rules/dnr/96932CD9-6DDF-4D97-B92F-FDF747B6FAA2.map",
+          "size": 2151859,
+          "sha256": "fecc0cf6a8db471f7b9d03441dc024e5760c05ffb0be410d68f93d75435ee6b1"
+        },
+        {
+          "path": "data/rules/dnr/99166908-5FDA-4F9E-8C4C-70BB4DEEFC08",
+          "size": 41362,
+          "sha256": "588847131e40922cd570fb9d9448032990fa35cdd5c072ea0bdaa6f953509982"
+        },
+        {
+          "path": "data/rules/dnr/99166908-5FDA-4F9E-8C4C-70BB4DEEFC08.map",
+          "size": 17536,
+          "sha256": "1843a04e43614f22466f53021e29c381f1e00491e518489c65a448f10a174f05"
+        },
+        {
+          "path": "data/rules/dnr/9BD3EA2F-889D-4CC3-B680-CF484F2BD1B9",
+          "size": 7351019,
+          "sha256": "d5c03628f0877587955d3f44354ea517908de6064b7906af389e45fe92c16951"
+        },
+        {
+          "path": "data/rules/dnr/9BD3EA2F-889D-4CC3-B680-CF484F2BD1B9.map",
+          "size": 2501281,
+          "sha256": "f9796f6d71e76bf5158af5736fe6265c6f27839df34a8248e556cbe7e1a2b6e4"
+        },
+        {
+          "path": "data/rules/dnr/9F743FCD-801B-41D0-830F-5A4EA995216E",
+          "size": 122770,
+          "sha256": "fcf7a732e5334187d073882aa6c039472b6b8841a79c3cee9cea8e3d15cccf90"
+        },
+        {
+          "path": "data/rules/dnr/9F743FCD-801B-41D0-830F-5A4EA995216E.map",
+          "size": 65664,
+          "sha256": "a90982de1e602a0e3739670d6dfabfb0d3544d480a1c7cd4a00ac5d5ea1de07f"
+        },
+        {
+          "path": "data/rules/dnr/9FAA2906-CD5C-4520-BDC4-4E098B7EA228",
+          "size": 819893,
+          "sha256": "dae41d0ed616882b2a98ce31fc238987fc55eca87cdb2f4e016f7a363356e260"
+        },
+        {
+          "path": "data/rules/dnr/9FAA2906-CD5C-4520-BDC4-4E098B7EA228.map",
+          "size": 420686,
+          "sha256": "4966a8eaae199cb22d8f1e506a024ec8f8be063260e92ab1cd42753c39dfca3b"
+        },
+        {
+          "path": "data/rules/dnr/A41441EE-BF7C-4A48-9A43-42CCEA2B2A1D",
+          "size": 41295,
+          "sha256": "994836c7c83d56821a12cc5444c80e655f0f30ed37c568ca1bc409cb80f0d451"
+        },
+        {
+          "path": "data/rules/dnr/A41441EE-BF7C-4A48-9A43-42CCEA2B2A1D.map",
+          "size": 17215,
+          "sha256": "58334d6a7a8bdda3f969f77ebda99eaa712b0ca3fe8377d4c515fa502f549c53"
+        },
+        {
+          "path": "data/rules/dnr/A4A32212-E6BD-45F6-AD0F-E0FD18E8537B",
+          "size": 544218,
+          "sha256": "261191ec140406794d06d9d9daab728464da8feb461cdb636993cdfc5563345a"
+        },
+        {
+          "path": "data/rules/dnr/A4A32212-E6BD-45F6-AD0F-E0FD18E8537B.map",
+          "size": 159432,
+          "sha256": "3e749fc9527e4eccb3dd381c81ab4735577f551fa53c0e24b10c44f7d1ff7169"
+        },
+        {
+          "path": "data/rules/dnr/A4B88FB6-E5E5-417F-8A49-20B8244995FD",
+          "size": 6142811,
+          "sha256": "1368a5aaf132b0e48d7d514643f9cba6781e104fc8cac506262128c4c1ba1715"
+        },
+        {
+          "path": "data/rules/dnr/A4B88FB6-E5E5-417F-8A49-20B8244995FD.map",
+          "size": 2095209,
+          "sha256": "2087b9f220de533c39fedfd8cac5c35d1d15cae2a60ebe0ec557d02b9b973ee7"
+        },
+        {
+          "path": "data/rules/dnr/AE0D9320-665E-407D-B692-1A85AE481F34",
+          "size": 59219,
+          "sha256": "377efdc7bcdd2aee188fdbf973072facbf6669b314bebd560b844cd22f494905"
+        },
+        {
+          "path": "data/rules/dnr/AE0D9320-665E-407D-B692-1A85AE481F34.map",
+          "size": 27261,
+          "sha256": "078c4c7852ec5c115064141b6cdb9b49595baefb80ba436924d368a5b3b7f617"
+        },
+        {
+          "path": "data/rules/dnr/B7D76369-DD19-4602-80E8-2E32DDB490AC",
+          "size": 6625005,
+          "sha256": "4c50b1c83c67b003431dd49da74ce336e06b1c32f6d5203ef15c84ba4db2e9f3"
+        },
+        {
+          "path": "data/rules/dnr/B7D76369-DD19-4602-80E8-2E32DDB490AC.map",
+          "size": 2229550,
+          "sha256": "2562455823fef6102c889de1d965f2afb6bc175e7568685af2042253d978b95d"
+        },
+        {
+          "path": "data/rules/dnr/BBC07C05-66F1-42EC-BD4D-7AD495FAC84B",
+          "size": 6227246,
+          "sha256": "e653fa26b8dd1aaab6d7d611117eea9a872cf68b4da16f493ac2230ed62e3a3d"
+        },
+        {
+          "path": "data/rules/dnr/BBC07C05-66F1-42EC-BD4D-7AD495FAC84B.map",
+          "size": 2131721,
+          "sha256": "9aea6cbd561f732165b282395670a3c6bd0873e085193bef6205cb8e0b0263cc"
+        },
+        {
+          "path": "data/rules/dnr/BCE2062F-0D99-4861-A1F7-E3DFEA6DAB69",
+          "size": 85906,
+          "sha256": "20cc9652798e0264bee17051936e316f87a93c6e6b4500023d8a9ce6391d3de6"
+        },
+        {
+          "path": "data/rules/dnr/BCE2062F-0D99-4861-A1F7-E3DFEA6DAB69.map",
+          "size": 32501,
+          "sha256": "960b67246a3b37b105f16c7189ccd04b8b2e5d4534aa232d05d9763cbc6038b0"
+        },
+        {
+          "path": "data/rules/dnr/C3D13A19-3E8D-41F5-AD64-0F3B36DDE128",
+          "size": 6170043,
+          "sha256": "b74fa60e97c7577271ec3b458aacb5ba95e9012e91aa561fc80667c0a9189a77"
+        },
+        {
+          "path": "data/rules/dnr/C3D13A19-3E8D-41F5-AD64-0F3B36DDE128.map",
+          "size": 2110764,
+          "sha256": "664d2f280719c851561a21a141a9841effd5a44250d6166e3bb9916fbf7b516f"
+        },
+        {
+          "path": "data/rules/dnr/C5238877-8B59-4CC5-AE7F-F8714A5452D1",
+          "size": 25627,
+          "sha256": "b1040a0a0d7bca42bdf8f9c3e72830ce9c1ed5cbea303dd64cbee57bb1db0094"
+        },
+        {
+          "path": "data/rules/dnr/C5238877-8B59-4CC5-AE7F-F8714A5452D1.map",
+          "size": 5316,
+          "sha256": "62e7f1c06e0d55ef0e3f36b251a26219f37ec5f3e7576f836a73a98ffaf62348"
+        },
+        {
+          "path": "data/rules/dnr/C8C1AA76-15B4-4CA3-8A9C-AD38D6AFCAEC",
+          "size": 89256,
+          "sha256": "a2574f4688260004006548c91de8562bf955aa695a456579c2756edaaa877720"
+        },
+        {
+          "path": "data/rules/dnr/C8C1AA76-15B4-4CA3-8A9C-AD38D6AFCAEC.map",
+          "size": 40646,
+          "sha256": "68c382d655792e770ff8c02757cc0a8ba6cde25d936f3d5f950f6684d086c003"
+        },
+        {
+          "path": "data/rules/dnr/CB94E27D-6CD1-4DB9-83D9-6B7F1A3555F6",
+          "size": 62024,
+          "sha256": "55217640b71a821548f483a83c9531ecee8445e5b02b7e2e5cfc922ac576815f"
+        },
+        {
+          "path": "data/rules/dnr/CB94E27D-6CD1-4DB9-83D9-6B7F1A3555F6.map",
+          "size": 25091,
+          "sha256": "7ef94f8a1544955d42bb34ec550c5c1bc01013e73e8d8c53b524e647eaf486b7"
+        },
+        {
+          "path": "data/rules/dnr/CBE50FA2-DE3F-480C-B1D7-04289391C033",
+          "size": 6153712,
+          "sha256": "ab282aaeae9ab0ac3364468c952a253b06eab597b9e000f80d9db1d4296c171c"
+        },
+        {
+          "path": "data/rules/dnr/CBE50FA2-DE3F-480C-B1D7-04289391C033.map",
+          "size": 2101926,
+          "sha256": "3fcce4d4f3d76f93a9c0d740812ba5e7eab4e9c8b3f2c1c3d0dbfb52c524ea3a"
+        },
+        {
+          "path": "data/rules/dnr/CDAD4CF5-2706-42CB-B404-F5B9B61B8CAA",
+          "size": 61658,
+          "sha256": "92090f9991f6ce01294bda571c7adc9de2a7c6ff85cc2c1366e26cff951ab854"
+        },
+        {
+          "path": "data/rules/dnr/CDAD4CF5-2706-42CB-B404-F5B9B61B8CAA.map",
+          "size": 22593,
+          "sha256": "fb7f927d579c3326c9cb73c7d6e88c57967779e76276cb717c8921ecbc54efa7"
+        },
+        {
+          "path": "data/rules/dnr/D4028CDD-3D39-4624-ACC7-8140F4EC3238",
+          "size": 588248,
+          "sha256": "8e7082e47c36ecc218b0ec2cec6814d5ff136ee224c29e3679d664ea32ea1e49"
+        },
+        {
+          "path": "data/rules/dnr/D4028CDD-3D39-4624-ACC7-8140F4EC3238.map",
+          "size": 257289,
+          "sha256": "68d3d8489eb3bbcface543473b61648b5878fbb186da52e097022fd263afd1e5"
+        },
+        {
+          "path": "data/rules/dnr/D72B6F06-52B2-4FED-96A2-1BF59CDD7AEC",
+          "size": 6133354,
+          "sha256": "5d9522d80da1cfd20da9ee0a486ab0897a51f58795091bc27debdb489c555354"
+        },
+        {
+          "path": "data/rules/dnr/D72B6F06-52B2-4FED-96A2-1BF59CDD7AEC.map",
+          "size": 2195031,
+          "sha256": "304bd8ffb28d16e5c57c9472dfd84a30f72c4a2f218319e80f919bfe4a73c77b"
+        },
+        {
+          "path": "data/rules/dnr/D99D3350-7F11-43E1-87CB-FDE0C78E8CD6",
+          "size": 6106414,
+          "sha256": "c9db9bce397ffcef7a03ba7f14e390d036e76e858eda5eecb6fba0d5942f8dc3"
+        },
+        {
+          "path": "data/rules/dnr/D99D3350-7F11-43E1-87CB-FDE0C78E8CD6.map",
+          "size": 2075434,
+          "sha256": "32c797c67bddac9c3f2cac819d47106e66b5719967dd55d7ed102571887956ba"
+        },
+        {
+          "path": "data/rules/dnr/E22C3B40-DC90-49D7-8BF5-E60904AB159A",
+          "size": 6176100,
+          "sha256": "af83ad482574b0dabde07640f4cf426e7f32e878e372e9d8b8f81be3b24b5a70"
+        },
+        {
+          "path": "data/rules/dnr/E22C3B40-DC90-49D7-8BF5-E60904AB159A.map",
+          "size": 2114931,
+          "sha256": "d64903936a867032fc224401dc082aaeedfd76245dfb0c3955a2b031aac6530c"
+        },
+        {
+          "path": "data/rules/dnr/E89B3C08-2DED-40EA-8EE1-339B90D7B451",
+          "size": 72925,
+          "sha256": "915b88511a547ef1693133b3789b5bc6bad8dd3c21f4cdfa9fca6340f3337036"
+        },
+        {
+          "path": "data/rules/dnr/E89B3C08-2DED-40EA-8EE1-339B90D7B451.map",
+          "size": 31808,
+          "sha256": "c01bc7c6b63770cbeb9bbc19966eb84e602f24b794fd9913fabccfc51fa49a8f"
+        },
+        {
+          "path": "data/rules/dnr/EEEF75EC-B2B4-49F4-BC49-17B08266F334",
+          "size": 6122447,
+          "sha256": "bea76d22544828affa0a62123fa39390d19b612555535c8e7b688f8e41a2d855"
+        },
+        {
+          "path": "data/rules/dnr/EEEF75EC-B2B4-49F4-BC49-17B08266F334.map",
+          "size": 2087952,
+          "sha256": "ac63006c86629cd9bdac132fd0299112d46078b9af9b52c5e85ae6e118ce770b"
+        },
+        {
+          "path": "data/rules/dnr/EF6F4884-47DB-46A5-AAF8-8EB819D8D4D8",
+          "size": 6115693,
+          "sha256": "4f729b025d91ead59d66f3e13842b00307002d2841d1983728b1c366acde0456"
+        },
+        {
+          "path": "data/rules/dnr/EF6F4884-47DB-46A5-AAF8-8EB819D8D4D8.map",
+          "size": 2076090,
+          "sha256": "258200e3039fdd81f42757e495f2bc53dd74415cedb05b80aa8d6c5471ab114c"
+        },
+        {
+          "path": "data/rules/dnr/EFA20F90-0490-46A4-B105-BD173F7950AA",
+          "size": 31892,
+          "sha256": "a6e85ff3468f395df1f09252491ada15ea6fd709de72924c96eb3e6abeb68e36"
+        },
+        {
+          "path": "data/rules/dnr/EFA20F90-0490-46A4-B105-BD173F7950AA.map",
+          "size": 11544,
+          "sha256": "9d0203fdf90e20ac55fde5ad30bed92c3bd93909cfd47918468942fd50adc697"
+        },
+        {
+          "path": "data/rules/dnr/F12E0801-A00B-49DE-B1E3-52C9C4F90C8C",
+          "size": 24308,
+          "sha256": "a89c01e4f88eaeffbd5c50c7f665a1e584a3f8f3cb516a4e2d2f22f2c1e9b696"
+        },
+        {
+          "path": "data/rules/dnr/F12E0801-A00B-49DE-B1E3-52C9C4F90C8C.map",
+          "size": 15778,
+          "sha256": "1757c29624410c2d13c118850a67b71c39ccf1a99e070ed796bc5f2f978b1beb"
+        },
+        {
+          "path": "data/updates.json",
+          "size": 132,
+          "sha256": "7adb2687d26099702a1a56596d6d84e29c7b35433ae4aa50e42b496873262325"
+        },
+        {
+          "path": "desktop-options.html",
+          "size": 33591,
+          "sha256": "9ff798b58db69b3ddb96777dc016f33a52c42ed2f923d862f1383fe702f4651d"
+        },
+        {
+          "path": "desktop-options.js",
+          "size": 605737,
+          "sha256": "e4e2be11d195ffc98459d4a8679b7534718c0a87c3d415fbbac0f5016de993e6"
+        },
+        {
+          "path": "desktop-options.js.map",
+          "size": 731018,
+          "sha256": "c4eeaca1148d7858790825bd9eeda83d2a1d3f3a66a03d7eb99acfe81350c107"
+        },
+        {
+          "path": "devtools-panel.html",
+          "size": 3075,
+          "sha256": "a63e7679fb3fc0a960f144de58fc7eccd986a9adb29d1af45eb1e54aa4e327d7"
+        },
+        {
+          "path": "devtools-panel.js",
+          "size": 81016,
+          "sha256": "ce5a299b1055385f6a1a1d5e2b6d301b12ead89a3460195f902561f1bdfc91cb"
+        },
+        {
+          "path": "devtools-panel.js.map",
+          "size": 89222,
+          "sha256": "9a17e22e3c45d295c52f5b944b932ccabdac1926f4d13ae1148acdb61b2f9ef7"
+        },
+        {
+          "path": "devtools.html",
+          "size": 889,
+          "sha256": "235b04829eda63285bfa7b4b3625211b23f1e042350e06298ee9df55d8d826ef"
+        },
+        {
+          "path": "devtools.js",
+          "size": 9848,
+          "sha256": "3939e62fadf611641acecdf00cd52a91fbc217bf2870440a5ef407b116951870"
+        },
+        {
+          "path": "devtools.js.map",
+          "size": 13547,
+          "sha256": "7568d23bdc87b6ce690c7043e0436f347a2c9f3391d44cb994012a90f2b9d6a2"
+        },
+        {
+          "path": "first-run.html",
+          "size": 4665,
+          "sha256": "563c99130681b27efb87fd48e16a1a0ced3a24ebd1aee3d8c7b835511072bb3f"
+        },
+        {
+          "path": "first-run.js",
+          "size": 81673,
+          "sha256": "d47107a368a4794a1606783bb11849d645d8bd4572433d3f732e0743307e9655"
+        },
+        {
+          "path": "first-run.js.map",
+          "size": 90646,
+          "sha256": "74fe09800ee4e872dd91a3273af5c71bab4dea5005bd4eacd7b4b4bd63ddbea3"
+        },
+        {
+          "path": "icons/abp-16-allowlisted.png",
+          "size": 374,
+          "sha256": "649761fc1d82dbeb36fa9c59dc74c8bead353ca30291b219a398e5ac8191b49f"
+        },
+        {
+          "path": "icons/abp-16-notification.png",
+          "size": 302,
+          "sha256": "ff7f8b6a7f55967c23267bb6a24578e8a705f7897499205246ca434ad2fa973c"
+        },
+        {
+          "path": "icons/abp-16.png",
+          "size": 434,
+          "sha256": "523613bdefc258a289d7942c78a3c31257fdf7906dcddde7c64921d858565a98"
+        },
+        {
+          "path": "icons/abp-20-allowlisted.png",
+          "size": 447,
+          "sha256": "a02d6f2eb5dda96d2e14b2f25bb1153767afc0d231e1acab2473deefcc26f013"
+        },
+        {
+          "path": "icons/abp-20-notification.png",
+          "size": 363,
+          "sha256": "5b34973f0238a3b42197d6daa65d2f73bd4180a6a62fc044be77fc914460e7a8"
+        },
+        {
+          "path": "icons/abp-20.png",
+          "size": 508,
+          "sha256": "b238bacece7fcf954bd581ce98594db24ef21f8b14b26ca07ab65c4367164439"
+        },
+        {
+          "path": "icons/abp-32-allowlisted.png",
+          "size": 646,
+          "sha256": "db269bfb0eeb0c1ccadaf4211e064b6a9dc5415cfb6fb529aa3047d448c0c0f4"
+        },
+        {
+          "path": "icons/abp-32-notification.png",
+          "size": 464,
+          "sha256": "5887b3a723bd0d5748c8cda1aecd5ed46ed8c0d0fc5f3b18ef19434e653a779f"
+        },
+        {
+          "path": "icons/abp-32.png",
+          "size": 764,
+          "sha256": "9ec02b3fd4eb2dc19edc21fb54f3bd98bf526e1e0c35db42a2127409d88bee7a"
+        },
+        {
+          "path": "icons/abp-40-allowlisted.png",
+          "size": 787,
+          "sha256": "6d57c6cd4c964e80f1e3fa4009d8ff1ed86cd27a62d0105386e8849935113157"
+        },
+        {
+          "path": "icons/abp-40-notification.png",
+          "size": 575,
+          "sha256": "bcd49c0e76b9dbc2d58b606665743757505a4d5e5fe5fbaf5fab58c4ffde1013"
+        },
+        {
+          "path": "icons/abp-40.png",
+          "size": 929,
+          "sha256": "7bc1262cc5a14a366b15899b057d289e8a0dd30cfa14139fcc67687ddf5ef5a3"
+        },
+        {
+          "path": "icons/logo/abp-128.png",
+          "size": 3762,
+          "sha256": "3b2c21ac3a534dc1f6cf9f54387473198df9350a010a2e322d8eebeb4922df96"
+        },
+        {
+          "path": "icons/logo/abp-48.png",
+          "size": 1644,
+          "sha256": "d1ca4f34138dac64025a98bf4cb6824d31b40486ea6c1f2d9bc864f46c3ae2ff"
+        },
+        {
+          "path": "icons/logo/abp-64.png",
+          "size": 1912,
+          "sha256": "c3c8aeefaa114a3183afb67e7ee267977a089ec3d2859fea8fc0b93bc2206a2c"
+        },
+        {
+          "path": "info-injector.preload.js",
+          "size": 10442,
+          "sha256": "de064d905fa98bf9ca79fd24f5456bcf6c248cf568498e80d2c4f28574acab6d"
+        },
+        {
+          "path": "info-injector.preload.js.map",
+          "size": 14226,
+          "sha256": "6c876633be11d21f14bc5d12d45c1b3af1f615723fdf8eb1b5178eaf383d058e"
+        },
+        {
+          "path": "issue-reporter-redesign.html",
+          "size": 10190,
+          "sha256": "c135c0654c531b97d3bf8d28f87493876da6c92f1836c71e77abda45be8f9572"
+        },
+        {
+          "path": "issue-reporter-redesign.js",
+          "size": 362768,
+          "sha256": "eb0dc81814d087558963050f068c2985d4b631a0816f3f8bd60614b59a5be1b6"
+        },
+        {
+          "path": "issue-reporter-redesign.js.map",
+          "size": 429063,
+          "sha256": "6857bb320ea60664796cbe6ca361e502ef8eb1ca620253b7f71a52bc6048fde9"
+        },
+        {
+          "path": "issue-reporter.html",
+          "size": 5900,
+          "sha256": "3a90fb7bf3980631c0b3f60f122107e8f918894a709bb1bb8ad98ca37a34d841"
+        },
+        {
+          "path": "issue-reporter.js",
+          "size": 334422,
+          "sha256": "d912c75b4502d6103e37693a34ae286f3bb016c5f95a8a2d5617f077d4305de4"
+        },
+        {
+          "path": "issue-reporter.js.map",
+          "size": 390894,
+          "sha256": "a409032f0a780373b8035a4b7f89b10657a6f13897b38cf8bf0f4b2e98b54462"
+        },
+        {
+          "path": "LICENSE-THIRD-PARTY",
+          "size": 25334,
+          "sha256": "9fe93f5838b98bf4903ae14a726ebe96fe591a9f9f9e6de30687ac361df10f4b"
+        },
+        {
+          "path": "managed-storage-schema.json",
+          "size": 223,
+          "sha256": "26eafd8cbed5bf928e3989b4d2ad5a1d20f3581122cd2692744e62b62a9fbcd2"
+        },
+        {
+          "path": "manifest.json",
+          "size": 15508,
+          "sha256": "b519f0e434b05b78dd840efb6cfc1eb18c8cc0dcf76c97f0edcaf455b22e1d9c"
+        },
+        {
+          "path": "mobile-options.html",
+          "size": 4027,
+          "sha256": "251f42c2cab147ec284fe3f237ce93d550b100f61943609bb884076f1f6e337c"
+        },
+        {
+          "path": "onpage-dialog-ui.preload.js",
+          "size": 399324,
+          "sha256": "610a0e987b5f1e4ec3b73da4e55d42749d3a5b3a38952bcfab5e50b42ede5a2d"
+        },
+        {
+          "path": "onpage-dialog-ui.preload.js.map",
+          "size": 24270,
+          "sha256": "3340dd45862c84051c2a5f81ab28dee4d2f4cb3a12908dda9cc232e633052c2a"
+        },
+        {
+          "path": "onpage-dialog.preload.js",
+          "size": 12069,
+          "sha256": "d0d90fae22a006cadc28fc4933e921f634b5020fe92ff13d483a77d6e2c529ee"
+        },
+        {
+          "path": "onpage-dialog.preload.js.map",
+          "size": 16399,
+          "sha256": "92ff5fee1e953c975ff96bab78c0cdbfc31bf8242deee3c61ec83238e0ea1eeb"
+        },
+        {
+          "path": "options.html",
+          "size": 1435,
+          "sha256": "38acc88220d0f7dff0f893d67b517aa71e56ac9505a7205eeace8a231e197526"
+        },
+        {
+          "path": "options.js",
+          "size": 9753,
+          "sha256": "d6cfa95d73259adaee50ff6d5e971aedc938269700907f7d24d3defabb60a03c"
+        },
+        {
+          "path": "options.js.map",
+          "size": 13412,
+          "sha256": "b4f75b968c42ce25140fd7010ae72f41da2cbaa1bfe3b28d08696e90f6b4774c"
+        },
+        {
+          "path": "options.preload.js",
+          "size": 3954,
+          "sha256": "e64b76d5488f84ddf1a075dadfdebb0534595dcd4035e2535b64ce9576a326b3"
+        },
+        {
+          "path": "options.preload.js.map",
+          "size": 3594,
+          "sha256": "b35118d715dfa7a6ba75e438a95d86132eb4af042cd16720885d7940eec0885d"
+        },
+        {
+          "path": "polyfill.js",
+          "size": 23280,
+          "sha256": "963155049ec3fadc5b3e11999d66a143b0c01ba917b40148d2e90f4374db6fa7"
+        },
+        {
+          "path": "polyfill.js.map",
+          "size": 18685,
+          "sha256": "5cb512e82c6f672c6a0561c850667279439f7d6e76d1a099c0841b4219e00545"
+        },
+        {
+          "path": "popup.html",
+          "size": 7403,
+          "sha256": "91e4619ad81ad6688769948f9dd0f7b6f8698335e643a04e2d16e32259dfe6c1"
+        },
+        {
+          "path": "popup.js",
+          "size": 347037,
+          "sha256": "cb769ee88fa5a97ecc096adc299f1e94c328a890211415157eb70641c1b5fce2"
+        },
+        {
+          "path": "popup.js.map",
+          "size": 413058,
+          "sha256": "06100107cc8978138cefd2dee8b1bae189c5af912ba7f4091a3af7d32ac5be91"
+        },
+        {
+          "path": "premium-onboarding.html",
+          "size": 4289,
+          "sha256": "bed36d1791edd35d94d070102259d578136e6f95d587f44ab0371c34a797aa0a"
+        },
+        {
+          "path": "premium-onboarding.js",
+          "size": 155648,
+          "sha256": "e7fa765c5553609bcbea87e4a7ae9404ac3c02afa3a89d4fef9a9873f8016bad"
+        },
+        {
+          "path": "premium-onboarding.js.map",
+          "size": 181032,
+          "sha256": "334480b802ec17e0fa5b394105e48d376e3a7be90027bb11494428b9a624eda7"
+        },
+        {
+          "path": "premium-onboarding.preload.js",
+          "size": 9595,
+          "sha256": "85633d8c45147ef5e08e24b1c60ababb9e656301127b2d57ea5ee6ac8d1eb921"
+        },
+        {
+          "path": "premium-onboarding.preload.js.map",
+          "size": 13224,
+          "sha256": "0e6a65fbb631f1773eb889e7fb1fe805a4992e6e7292803bb059831f372d67d9"
+        },
+        {
+          "path": "problem.html",
+          "size": 3834,
+          "sha256": "69df48b574fe2248aa410431808246f03a5ad0f75b78d18dfb177c90e8495120"
+        },
+        {
+          "path": "problem.js",
+          "size": 92115,
+          "sha256": "07f9ec536ff3b45449fa21eebd79c8a00d3cffa3132dc38983e5a17afa19a554"
+        },
+        {
+          "path": "problem.js.map",
+          "size": 101529,
+          "sha256": "829fe1ff2b1ff91b8a339c469c4bdb1c7d7d9a10edfa535b0ce2c7d064851c8f"
+        },
+        {
+          "path": "proxy.html",
+          "size": 820,
+          "sha256": "598127c09588d4e8c2587b219d264de2ba93cce4b7649d5b5400ff41ff5d48e4"
+        },
+        {
+          "path": "public-api.preload.js",
+          "size": 23152,
+          "sha256": "e2c735e55d4dc930e1512c353252baf9bf923c866f22489d84eb125710cdc1e5"
+        },
+        {
+          "path": "public-api.preload.js.map",
+          "size": 19705,
+          "sha256": "b143d35346231798ac1280d3ac137f4c742302092c34c6ebd1a7d9a36f8e3186"
+        },
+        {
+          "path": "reverse-trial.preload.js",
+          "size": 34382,
+          "sha256": "0536008590c307afa8ee8cad3fbc9410d7f94cfc933b748435201204d58876a2"
+        },
+        {
+          "path": "reverse-trial.preload.js.map",
+          "size": 33889,
+          "sha256": "9f5961449d1ccfc5eb2d4570e2e24a1d5d9c5ba65549f1a943d2e204954a1820"
+        },
+        {
+          "path": "skin/backgrounds/appstore.svg",
+          "size": 5875,
+          "sha256": "69f08aabc49edeb6a26bec29104a2a34999461e4bec6d1b025314bbf5b6fe349"
+        },
+        {
+          "path": "skin/backgrounds/googleplay.svg",
+          "size": 19804,
+          "sha256": "2892c92653327e230b70612173406110448e247627c4f8238130303199058ea4"
+        },
+        {
+          "path": "skin/fonts/source-sans-pro-300.woff2",
+          "size": 88732,
+          "sha256": "324d48e48389c06f3dcd0a1e54f8b921abed9b64e1cec3085b4cc23442bb2ed9"
+        },
+        {
+          "path": "skin/fonts/source-sans-pro-400.woff2",
+          "size": 89676,
+          "sha256": "d3f2a7c124a4a987cbf255a3579b9866789cc3e561d3ab7cb2d09bee40b137e0"
+        },
+        {
+          "path": "skin/fonts/source-sans-pro-700.woff2",
+          "size": 89076,
+          "sha256": "01ea2e84c96e6ac16817f2a48598ec477399b8ff1741cc902919b6445ec1f9fa"
+        },
+        {
+          "path": "skin/icons/ai-summaries.svg",
+          "size": 228,
+          "sha256": "58f8c807ea6c974ffa2d581761e6c5a0622053d9bdf8a4f85352f19eab439528"
+        },
+        {
+          "path": "skin/icons/alert.svg",
+          "size": 1857,
+          "sha256": "e445873409c3ba959f0ae71ad5f89d992069aff1b5e9ea5e82f320b4947865e7"
+        },
+        {
+          "path": "skin/icons/android.svg",
+          "size": 2484,
+          "sha256": "417da1192bdf5d49a4b87e45406459b695c3bde6a06e9779cb8a2f048ba2d983"
+        },
+        {
+          "path": "skin/icons/apple.svg",
+          "size": 2057,
+          "sha256": "b6ce7d63c88512b1d21db2d14ddba0d64deae082af5c38c088f23953581ebeb9"
+        },
+        {
+          "path": "skin/icons/attention.svg",
+          "size": 491,
+          "sha256": "560a73e0aa0dfa64051fa34c51092e91418c51b6ac8bb2fa01a9527fdd789429"
+        },
+        {
+          "path": "skin/icons/block-element.svg",
+          "size": 387,
+          "sha256": "2579031c01c5438aa8acdb1d6ebecc60d2fff47d3a5939b443be7baa0a4ecff6"
+        },
+        {
+          "path": "skin/icons/cancel.svg",
+          "size": 248,
+          "sha256": "fcc8e0f20d7b8a4f0cf0ce52f7c5d4fd839f4949d4fa0ed0c51c777858cf22f3"
+        },
+        {
+          "path": "skin/icons/checkbox.svg",
+          "size": 955,
+          "sha256": "90c0cb7c6ff60c7e74ed523407e6cca57d528a2fb04289a3c2570035e4956ff8"
+        },
+        {
+          "path": "skin/icons/checkmark-green.svg",
+          "size": 347,
+          "sha256": "c0038b6fb3f97a41a2ba8c7616a9881e671f5bdaf0630b2833906028c56a8dec"
+        },
+        {
+          "path": "skin/icons/checkmark.svg",
+          "size": 411,
+          "sha256": "b5c1e5ece15a93bc5ee2389158a67f49729713a745bf2ab7f80ebb7fce25b34c"
+        },
+        {
+          "path": "skin/icons/close.svg",
+          "size": 2037,
+          "sha256": "1dec7a97378dc10ec721a8976d55bb48c6018efcdb96db3f3dd5e59ecf336bcf"
+        },
+        {
+          "path": "skin/icons/code.svg",
+          "size": 424,
+          "sha256": "f1504ca21eeca1a64a30a5be8de530d4418985d4c321453eb5add06e2b9a80e1"
+        },
+        {
+          "path": "skin/icons/copy.svg",
+          "size": 1477,
+          "sha256": "e6104aff7734463738eb1d3e12456ee18f1b87c74d8aa2c43aedeb374bc39259"
+        },
+        {
+          "path": "skin/icons/critical.svg",
+          "size": 1278,
+          "sha256": "bd4dbb76fd03a8d126328586b668ef3464ebd788de14f6f1cf2bf49bebdfe506"
+        },
+        {
+          "path": "skin/icons/crumbs-abp.svg",
+          "size": 32105,
+          "sha256": "bd0f09a4461f9a2c1f852b1309461ba20c6f9e363cb1a22db7d3f23abfef6a39"
+        },
+        {
+          "path": "skin/icons/crumbs-wordmark.svg",
+          "size": 2000,
+          "sha256": "128d4a383e0d233025635fb3750d7def0328ceae64a1e05784d262a3e0651ac4"
+        },
+        {
+          "path": "skin/icons/donate.svg",
+          "size": 1775,
+          "sha256": "f23d0421c991db66052899eadbc9aa6f4fc9ca3d94edffe35561bd52dc97f98f"
+        },
+        {
+          "path": "skin/icons/email-white.svg",
+          "size": 1105,
+          "sha256": "85363155814b0ec29bab1f6904a009f4d41f17e1881cf632b03dc28cb2eff702"
+        },
+        {
+          "path": "skin/icons/error-round.svg",
+          "size": 443,
+          "sha256": "93de1a00017e8e7247cb43b308cf5a44eaf1cc87f5675eab7a84692f50d5a4bd"
+        },
+        {
+          "path": "skin/icons/error.svg",
+          "size": 749,
+          "sha256": "a1d77fd5a1bab778b5a5f397f287c039287bdc91d38bb8a2df2bb155f60270ae"
+        },
+        {
+          "path": "skin/icons/facebook-white.svg",
+          "size": 233,
+          "sha256": "adf7c9eb9402ce623f3b486c132aba9d42e7ca2aa01b4ea464927c943dbf8b0a"
+        },
+        {
+          "path": "skin/icons/facebook.svg",
+          "size": 353,
+          "sha256": "b12a0100f71f520c4bd81f7a016d7f03c462d5e9392113763819574641088697"
+        },
+        {
+          "path": "skin/icons/feature-annoyances.svg",
+          "size": 7867,
+          "sha256": "6485e92b81645968985e97ee80501e5defd0355688f8d385c5bcd092a10ab5cb"
+        },
+        {
+          "path": "skin/icons/feature-cookies.svg",
+          "size": 10366,
+          "sha256": "886fdbd6358359febc335350e7dc470fb2affedf286e1bbb65f9c82e8cfb9dea"
+        },
+        {
+          "path": "skin/icons/feature-privacy.svg",
+          "size": 8042,
+          "sha256": "78a70e97459be6f150333447907c7db09cbee5fe8dafd8e1301cd6b4e5d956c0"
+        },
+        {
+          "path": "skin/icons/filter-list-title.svg",
+          "size": 270,
+          "sha256": "76ba072d125b10937157ee275b5e8c765a72a882d541a77f1949484df1a88c75"
+        },
+        {
+          "path": "skin/icons/filter-list-url.svg",
+          "size": 664,
+          "sha256": "33ebbe93a6b429c943b9c7052fafc4da788adc1ec8c8ca2d2e7cc2f7fc552e15"
+        },
+        {
+          "path": "skin/icons/first-run/checkmark-header.svg",
+          "size": 361,
+          "sha256": "4a00d456e72c725ee61914db0b3f728e3a30310c9b96d4923cd08a9aebe18dae"
+        },
+        {
+          "path": "skin/icons/first-run/checkmark.svg",
+          "size": 685,
+          "sha256": "89a5ddd939f1d3a7c9516aedd722f4159cf81dd88c4f790f7f7a3df1d670c12d"
+        },
+        {
+          "path": "skin/icons/first-run/lock.svg",
+          "size": 729,
+          "sha256": "f11ed17506d599e58e6a3425d12d4a74ee9a0a072ce9946df1c282abaf51c796"
+        },
+        {
+          "path": "skin/icons/first-run/rocket.svg",
+          "size": 1579,
+          "sha256": "b4e19a0795447060502ba31fc81b62a81bee7e376bded72f359c181854f316ca"
+        },
+        {
+          "path": "skin/icons/fixes.svg",
+          "size": 551,
+          "sha256": "c9724c2af04c129d880850f3a5b12bfc22f4a6581732557d65bd291f44e28865"
+        },
+        {
+          "path": "skin/icons/gear.svg",
+          "size": 2352,
+          "sha256": "e3e24030f724bbe21c8415ff92f25ff4b6c69eb4f90a8a9db436492b255a101e"
+        },
+        {
+          "path": "skin/icons/globe.svg",
+          "size": 1311,
+          "sha256": "d63c3e2776eab773aff5c32b4426bc7574d1218ceba6bc7677b74af9f5bce6ec"
+        },
+        {
+          "path": "skin/icons/heart.svg",
+          "size": 187,
+          "sha256": "38d4c6b48a0070601a0119fec6f2ebbc62abce0e66e0a69d66974c5bb9c0f04d"
+        },
+        {
+          "path": "skin/icons/hide.svg",
+          "size": 1448,
+          "sha256": "5f03c4610777cc1c6d82fbb05cc2382e622f046b7426c947547bf859f6827076"
+        },
+        {
+          "path": "skin/icons/highlight.svg",
+          "size": 941,
+          "sha256": "b175991c735a3ff4feff626508ef46f4b3c274ff780937c97131be330a333e00"
+        },
+        {
+          "path": "skin/icons/idle.svg",
+          "size": 34271,
+          "sha256": "61ba6479c29e05893c4e0bb07bf288540040fec7f1aed9432494de0a37150f3c"
+        },
+        {
+          "path": "skin/icons/improvements.svg",
+          "size": 490,
+          "sha256": "d31149748d721e5148444997ae2ad557996368daab8adb226c046cabbbcf18ee"
+        },
+        {
+          "path": "skin/icons/info-big.svg",
+          "size": 585,
+          "sha256": "dbae6cf4161f353a957f9e609983d108e995e0ad4cb49025247cda93514bde6b"
+        },
+        {
+          "path": "skin/icons/info.svg",
+          "size": 1278,
+          "sha256": "090987e661e61e568e99f2fc0766470faae1b7cc668ff34ac85ab7b851a9c42d"
+        },
+        {
+          "path": "skin/icons/logo/abp-full.svg",
+          "size": 7422,
+          "sha256": "6bcd2ef02d965b769e5b949d266dbd00da75cffab9f9c6341ec42dec6830b691"
+        },
+        {
+          "path": "skin/icons/logo/abp.svg",
+          "size": 2026,
+          "sha256": "1728b66e04e9f691f3c135c323d18b610a98c181bff41b36e82d09b296945d2a"
+        },
+        {
+          "path": "skin/icons/mac.svg",
+          "size": 766,
+          "sha256": "1706d12d839f28dc8f8fb2d1c859575b73ad83325b67a53ac5c057316966f561"
+        },
+        {
+          "path": "skin/icons/open-link.svg",
+          "size": 345,
+          "sha256": "24f26795b0c3fac5761c69a5f9abc87447fe7e61e344086ecb217d907a35c43b"
+        },
+        {
+          "path": "skin/icons/popup/logo.svg",
+          "size": 12003,
+          "sha256": "24d31b2218621095f089b2f92f272196258f1161712abb9911b4a52089a6bad7"
+        },
+        {
+          "path": "skin/icons/premium-crown.svg",
+          "size": 874,
+          "sha256": "d0e489b61296f2eb482e6fcbcd2028de752773b853201972ced1cd054e3a4072"
+        },
+        {
+          "path": "skin/icons/premium-lock.svg",
+          "size": 575,
+          "sha256": "f615095b0b9077cd0dc9c8eb4cb2e82edc4fbf5bdcc452fb1efa187febacfe35"
+        },
+        {
+          "path": "skin/icons/problem/data-corrupted.png",
+          "size": 34516,
+          "sha256": "7b2c5b4fa906de79b1bf1b27321c82c2e53ac0589623eb7e7ee567aa26968d8c"
+        },
+        {
+          "path": "skin/icons/radio.svg",
+          "size": 528,
+          "sha256": "73a90adcaa7b655e793c998add05a7a24dc6c684a6b2026ace02ccf9c14d9bec"
+        },
+        {
+          "path": "skin/icons/reload.svg",
+          "size": 155,
+          "sha256": "97f91383ca0a400dccb5ac403ed3cdc008ad159f2b705a51610f2982440e628c"
+        },
+        {
+          "path": "skin/icons/report-issue.svg",
+          "size": 261,
+          "sha256": "6da5fec75fb085d208fd8c3a0a50b5eb9e7ad9207360fc5630471361b0492f97"
+        },
+        {
+          "path": "skin/icons/share-on-facebook.svg",
+          "size": 273,
+          "sha256": "8e64d697e967fdcf0319d9b2277d7e888d042c0103430dde0b3ae6f7aa43b9a5"
+        },
+        {
+          "path": "skin/icons/share-on-twitter.svg",
+          "size": 311,
+          "sha256": "7fc2305e8d5d408177bc8c5a6098a9abc7bb47050d8f7ba3714adb09e90dec00"
+        },
+        {
+          "path": "skin/icons/share-on-weibo.svg",
+          "size": 1325,
+          "sha256": "763e5a4096c6c97b555d80fd6677dda43e2d7e0480082d907261bf8e47ce3c8b"
+        },
+        {
+          "path": "skin/icons/share.svg",
+          "size": 563,
+          "sha256": "80960d09864e391a4dd36a82e8a06cd5121af36894c286c2bc2c1a40d922a877"
+        },
+        {
+          "path": "skin/icons/toggle.svg",
+          "size": 594,
+          "sha256": "619fead3c36778ba69695d128c1e8fbf3ea0999cb4b7013c16e37d0b5310cae7"
+        },
+        {
+          "path": "skin/icons/tooltip.svg",
+          "size": 922,
+          "sha256": "7a99f837b3d5b9f844db33d155bd4185af4fd25d5ba0aaff111b831442657141"
+        },
+        {
+          "path": "skin/icons/trash.svg",
+          "size": 1507,
+          "sha256": "3573dec0418a879c35b19d1e47cccd376f082176f9cd3f281135cac806337511"
+        },
+        {
+          "path": "skin/icons/twitter-white.svg",
+          "size": 306,
+          "sha256": "40f78cd3389b9a4d95e92077adb02a6a5a152ef099338d318923b533ba7474c8"
+        },
+        {
+          "path": "skin/icons/twitter.svg",
+          "size": 399,
+          "sha256": "98f91b3f94d9e48a30cc85f8f7bb4a42926f31e2dcdf92ec01e2d1808168ac39"
+        },
+        {
+          "path": "skin/icons/update.svg",
+          "size": 308,
+          "sha256": "1b3bf346db3309c7cc80aa12953f03694c3489e76ec67f8d79976e73af27ca2c"
+        },
+        {
+          "path": "skin/icons/updates/panda.gif",
+          "size": 495263,
+          "sha256": "4ac918eb95db7ed030dfe03e384e101b30fb4309260a840a961b2f5561d2b407"
+        },
+        {
+          "path": "skin/icons/updates/smart-filter-lists.png",
+          "size": 15589,
+          "sha256": "9e92ac03d53d9ce806744fe272718f40f3b745f63b9900bf0ebca6e4998ac852"
+        },
+        {
+          "path": "skin/icons/warning.svg",
+          "size": 628,
+          "sha256": "37f9e4f05fc68dbdbe317f879ef5bb09f8196c8791c436588350f32af08384b8"
+        },
+        {
+          "path": "skin/icons/waving.svg",
+          "size": 1972,
+          "sha256": "0e48c47b0117fe2bd69a041ba19f67a87f2a1bf50b620544fada8f368a4c2b74"
+        },
+        {
+          "path": "skin/icons/windows.svg",
+          "size": 675,
+          "sha256": "938ab16c6bb5f7fb11f6a576e939779dd91cdfe26ba7bbfc9c8af69758eac84a"
+        },
+        {
+          "path": "skin/onpage-dialog.css",
+          "size": 1334,
+          "sha256": "879df193d8e02387f55612754757dafa1a1344f7139daf48d908a23206f7b090"
+        },
+        {
+          "path": "updates.html",
+          "size": 4254,
+          "sha256": "e77f41c43eb0d798b0633f787036bab49ed107a9b6f457dbec0bcf2b7c1c31a8"
+        },
+        {
+          "path": "updates.js",
+          "size": 166753,
+          "sha256": "d7f752ed735da759aae46e07fc9232fe5cc74f3f3f651111607d93aeaae3d63e"
+        },
+        {
+          "path": "updates.js.map",
+          "size": 194739,
+          "sha256": "fe11602110d061d2db8fa1ca148714b8b5a953197699877f667cd696b3d0486e"
+        },
+        {
+          "path": "vendor/@eyeo/webext-ad-filtering-solution/content-main.js",
+          "size": 140892,
+          "sha256": "3826ebc880ba06ea5a67e16eba72421d270d1289fdacfaf8610989995f238767"
+        },
+        {
+          "path": "vendor/@eyeo/webext-ad-filtering-solution/content.js",
+          "size": 134315,
+          "sha256": "bb0f747d750bb5c6a1b2bd3a9261c9c544a89b57df3d93f5d0b632bcec15e35a"
+        },
+        {
+          "path": "vendor/@eyeo/webext-ad-filtering-solution/heavy-dependencies.js",
+          "size": 368403,
+          "sha256": "3a50a90e34bccd271428a08484a0b1780ac8b06c3293078f4c84ac0b7a0e95af"
+        },
+        {
+          "path": "yt-auto-allowlist.preload.js",
+          "size": 27300,
+          "sha256": "5ebce47af43d3d7b1b207911546cba19a56a8fc2c97a9cce318267279620367b"
+        },
+        {
+          "path": "yt-auto-allowlist.preload.js.map",
+          "size": 24886,
+          "sha256": "43318f307938ea4bdc0c97ee759889d202a1ff578bcfd5ff5722c7efe2158951"
+        }
+      ],
+      "manifest": "{\n\"update_url\": \"https://clients2.google.com/service/update2/crx\",\n\n  \"author\": \"eyeo GmbH\",\n  \"content_scripts\": [\n    {\n      \"all_frames\": true,\n      \"js\": [\n        \"vendor/@eyeo/webext-ad-filtering-solution/content.js\",\n        \"polyfill.js\",\n        \"composer.preload.js\",\n        \"bypass.preload.js\"\n      ],\n      \"match_about_blank\": true,\n      \"matches\": [\n        \"http://*/*\",\n        \"https://*/*\"\n      ],\n      \"run_at\": \"document_start\"\n    },\n    {\n      \"all_frames\": true,\n      \"js\": [\n        \"vendor/@eyeo/webext-ad-filtering-solution/content-main.js\"\n      ],\n      \"match_about_blank\": true,\n      \"matches\": [\n        \"http://*/*\",\n        \"https://*/*\"\n      ],\n      \"world\": \"MAIN\",\n      \"run_at\": \"document_start\"\n    },\n    {\n      \"js\": [\n        \"polyfill.js\",\n        \"onpage-dialog.preload.js\"\n      ],\n      \"matches\": [\n        \"http://*/*\",\n        \"https://*/*\"\n      ],\n      \"run_at\": \"document_start\"\n    },\n    {\n      \"all_frames\": true,\n      \"js\": [\n        \"polyfill.js\",\n        \"onpage-dialog-ui.preload.js\"\n      ],\n      \"match_about_blank\": true,\n      \"matches\": [\n        \"http://*/*\",\n        \"https://*/*\"\n      ],\n      \"run_at\": \"document_start\"\n    },\n    {\n      \"js\": [\n        \"polyfill.js\",\n        \"yt-auto-allowlist.preload.js\"\n      ],\n      \"matches\": [\n        \"*://*.youtube.com/*\"\n      ],\n      \"run_at\": \"document_start\"\n    },\n    {\n      \"js\": [\n        \"polyfill.js\",\n        \"reverse-trial.preload.js\"\n      ],\n      \"matches\": [\n        \"https://youtube.com/*\",\n        \"https://www.youtube.com/*\"\n      ],\n      \"run_at\": \"document_start\"\n    },\n    {\n      \"js\": [\n        \"polyfill.js\",\n        \"premium-onboarding.preload.js\"\n      ],\n      \"matches\": [\n        \"https://accounts.adblockplus.org/*\",\n        \"https://*.myaccount.adblockplus.org/*\"\n      ],\n      \"run_at\": \"document_start\"\n    },\n    {\n      \"js\": [\n        \"polyfill.js\",\n        \"info-injector.preload.js\"\n      ],\n      \"matches\": [\n        \"https://adblockplus.org/*\",\n        \"https://new.adblockplus.org/*\",\n        \"https://welcome.adblockplus.org/*\",\n        \"https://accounts.adblockplus.org/*\",\n        \"https://*.myaccount.adblockplus.org/*\",\n        \"https://getadblock.com/*\",\n        \"https://vpn.getadblock.com/*\",\n        \"https://*.myaccount.getadblock.com/*\"\n      ],\n      \"run_at\": \"document_start\"\n    },\n    {\n      \"js\": [\n        \"polyfill.js\",\n        \"close-tab.preload.js\"\n      ],\n      \"matches\": [\n        \"https://adblockplus.org/*\",\n        \"https://new.adblockplus.org/*\",\n        \"https://welcome.adblockplus.org/*\",\n        \"https://accounts.adblockplus.org/*\",\n        \"https://*.myaccount.adblockplus.org/*\"\n      ],\n      \"run_at\": \"document_idle\"\n    },\n    {\n      \"js\": [\n        \"polyfill.js\",\n        \"options.preload.js\"\n      ],\n      \"matches\": [\n        \"https://adblockplus.org/*\",\n        \"https://welcome.adblockplus.org/*\",\n        \"https://*.myaccount.adblockplus.org/*\"\n      ],\n      \"run_at\": \"document_idle\"\n    },\n    {\n      \"all_frames\": true,\n      \"js\": [\n        \"polyfill.js\",\n        \"public-api.preload.js\"\n      ],\n      \"matches\": [\n        \"https://btloader.com/trustedIframe.html?o=*\"\n      ],\n      \"run_at\": \"document_start\"\n    },\n    {\n      \"js\": [\n        \"polyfill.js\",\n        \"conflict-detection.preload.js\"\n      ],\n      \"matches\": [\n        \"*://*.youtube.com/*\",\n        \"*://*.facebook.com/*\"\n      ],\n      \"run_at\": \"document_start\"\n    },\n    {\n      \"all_frames\": true,\n      \"js\": [\n        \"polyfill.js\",\n        \"cookie-banner-detection.preload.js\"\n      ],\n      \"matches\": [\n        \"http://*/*\",\n        \"https://*/*\"\n      ],\n      \"run_at\": \"document_start\"\n    }\n  ],\n  \"name\": \"__MSG_name_releasebuild__\",\n  \"short_name\": \"__MSG_name__\",\n  \"description\": \"__MSG_description__\",\n  \"default_locale\": \"en_US\",\n  \"devtools_page\": \"devtools.html\",\n  \"externally_connectable\": {\n    \"ids\": [\n      \"cfhdojbkjhnklbpkdaibdccddilifddb\",\n      \"gighmmpiobklfepjocnamgkkbiglidom\",\n      \"gmgoamodcdcjnbaobigkjelfplakmdhh\",\n      \"ndcileolkflehcjpmjnfbnaibdcgglog\",\n      \"oidhhegpmlfpoeialbgcdocjalghfpkp\"\n    ]\n  },\n  \"icons\": {\n    \"16\": \"icons/abp-16.png\",\n    \"32\": \"icons/abp-32.png\",\n    \"48\": \"icons/logo/abp-48.png\",\n    \"64\": \"icons/logo/abp-64.png\",\n    \"128\": \"icons/logo/abp-128.png\"\n  },\n  \"options_ui\": {\n    \"open_in_tab\": true,\n    \"page\": \"options.html\"\n  },\n  \"optional_permissions\": [\n    \"contentSettings\",\n    \"management\"\n  ],\n  \"storage\": {\n    \"managed_schema\": \"managed-storage-schema.json\"\n  },\n  \"manifest_version\": 3,\n  \"background\": {\n    \"service_worker\": \"background.js\"\n  },\n  \"action\": {\n    \"default_icon\": {\n      \"16\": \"icons/abp-16.png\",\n      \"20\": \"icons/abp-20.png\",\n      \"32\": \"icons/abp-32.png\",\n      \"40\": \"icons/abp-40.png\"\n    },\n    \"default_popup\": \"popup.html\",\n    \"default_title\": \"__MSG_name__\"\n  },\n  \"minimum_chrome_version\": \"127.0\",\n  \"minimum_opera_version\": \"113.0\",\n  \"declarative_net_request\": {\n    \"rule_resources\": [\n      {\n        \"id\": \"02F537E7-0B47-4DBA-BFFA-AE4182E4C31C\",\n        \"enabled\": false,\n        \"path\": \"data/rules/dnr/02F537E7-0B47-4DBA-BFFA-AE4182E4C31C\"\n      },\n      {\n        \"id\": \"03648752-31EE-4FD0-85C1-20B07C5551C3\",\n        \"enabled\": false,\n        \"path\": \"data/rules/dnr/03648752-31EE-4FD0-85C1-20B07C5551C3\"\n      },\n      {\n        \"id\": \"07549D8B-F06F-4D9D-A567-929AA59E9D1D\",\n        \"enabled\": false,\n        \"path\": \"data/rules/dnr/07549D8B-F06F-4D9D-A567-929AA59E9D1D\"\n      },\n      {\n        \"id\": \"0798B6A2-94A4-4ADF-89ED-BEC112FC4C7F\",\n        \"enabled\": true,\n        \"path\": \"data/rules/dnr/0798B6A2-94A4-4ADF-89ED-BEC112FC4C7F\"\n      },\n      {\n        \"id\": \"0A679439-445F-4DE7-84B9-88341F6DA520\",\n        \"enabled\": false,\n        \"path\": \"data/rules/dnr/0A679439-445F-4DE7-84B9-88341F6DA520\"\n      },\n      {\n        \"id\": \"0CD3D105-D3B3-4652-8489-94163DE9A08F\",\n        \"enabled\": false,\n        \"path\": \"data/rules/dnr/0CD3D105-D3B3-4652-8489-94163DE9A08F\"\n      },\n      {\n        \"id\": \"14DF7BE6-9675-4E07-987A-D8A1000F9FEF\",\n        \"enabled\": false,\n        \"path\": \"data/rules/dnr/14DF7BE6-9675-4E07-987A-D8A1000F9FEF\"\n      },\n      {\n        \"id\": \"1638B159-F64A-4307-84E7-16AB08ED409E\",\n        \"enabled\": false,\n        \"path\": \"data/rules/dnr/1638B159-F64A-4307-84E7-16AB08ED409E\"\n      },\n      {\n        \"id\": \"19EE0193-A63B-48AF-B216-5671DF4FCD2D\",\n        \"enabled\": false,\n        \"path\": \"data/rules/dnr/19EE0193-A63B-48AF-B216-5671DF4FCD2D\"\n      },\n      {\n        \"id\": \"1B5F78CA-8B30-4BDF-B0A3-451CB2202984\",\n        \"enabled\": false,\n        \"path\": \"data/rules/dnr/1B5F78CA-8B30-4BDF-B0A3-451CB2202984\"\n      },\n      {\n        \"id\": \"1C571EC7-6E52-47CC-B04A-4B3008D0AEBE\",\n        \"enabled\": false,\n        \"path\": \"data/rules/dnr/1C571EC7-6E52-47CC-B04A-4B3008D0AEBE\"\n      },\n      {\n        \"id\": \"1D7F590C-B752-4BA0-9473-6A26DE1326B1\",\n        \"enabled\": false,\n        \"path\": \"data/rules/dnr/1D7F590C-B752-4BA0-9473-6A26DE1326B1\"\n      },\n      {\n        \"id\": \"25A31255-AB36-48A4-9086-06192DE71119\",\n        \"enabled\": false,\n        \"path\": \"data/rules/dnr/25A31255-AB36-48A4-9086-06192DE71119\"\n      },\n      {\n        \"id\": \"2708BCB7-2E45-41BC-B517-1730CF532F89\",\n        \"enabled\": false,\n        \"path\": \"data/rules/dnr/2708BCB7-2E45-41BC-B517-1730CF532F89\"\n      },\n      {\n        \"id\": \"294D21F0-B3DC-11EF-9B01-F73C7F3A4DB5\",\n        \"enabled\": false,\n        \"path\": \"data/rules/dnr/294D21F0-B3DC-11EF-9B01-F73C7F3A4DB5\"\n      },\n      {\n        \"id\": \"2CEA1481-C29C-44F1-A084-A2A019533797\",\n        \"enabled\": false,\n        \"path\": \"data/rules/dnr/2CEA1481-C29C-44F1-A084-A2A019533797\"\n      },\n      {\n        \"id\": \"2D8C4D88-34A0-4259-9098-30D28BA674BC\",\n        \"enabled\": false,\n        \"path\": \"data/rules/dnr/2D8C4D88-34A0-4259-9098-30D28BA674BC\"\n      },\n      {\n        \"id\": \"2F0A4F0D-DF16-40D0-B0E0-5EB6791EC119\",\n        \"enabled\": false,\n        \"path\": \"data/rules/dnr/2F0A4F0D-DF16-40D0-B0E0-5EB6791EC119\"\n      },\n      {\n        \"id\": \"361001BD-8F57-4736-97B1-F332C3D79E5D\",\n        \"enabled\": false,\n        \"path\": \"data/rules/dnr/361001BD-8F57-4736-97B1-F332C3D79E5D\"\n      },\n      {\n        \"id\": \"3D2C09D0-DF1C-4C8E-9947-A23DCEAF8F8B\",\n        \"enabled\": false,\n        \"path\": \"data/rules/dnr/3D2C09D0-DF1C-4C8E-9947-A23DCEAF8F8B\"\n      },\n      {\n        \"id\": \"3D60E303-1141-4775-B800-834177922876\",\n        \"enabled\": false,\n        \"path\": \"data/rules/dnr/3D60E303-1141-4775-B800-834177922876\"\n      },\n      {\n        \"id\": \"4337FB2B-A95C-44D5-B78D-11AD40F7711B\",\n        \"enabled\": false,\n        \"path\": \"data/rules/dnr/4337FB2B-A95C-44D5-B78D-11AD40F7711B\"\n      },\n      {\n        \"id\": \"4B6CE485-30AB-4213-AD17-504B3F2D2825\",\n        \"enabled\": false,\n        \"path\": \"data/rules/dnr/4B6CE485-30AB-4213-AD17-504B3F2D2825\"\n      },\n      {\n        \"id\": \"51893C6C-F39E-43C5-A2EF-9545E388A2CE\",\n        \"enabled\": false,\n        \"path\": \"data/rules/dnr/51893C6C-F39E-43C5-A2EF-9545E388A2CE\"\n      },\n      {\n        \"id\": \"588470E8-E163-4CD9-A909-521B2A3BE73F\",\n        \"enabled\": false,\n        \"path\": \"data/rules/dnr/588470E8-E163-4CD9-A909-521B2A3BE73F\"\n      },\n      {\n        \"id\": \"5BD2BB73-459D-4A74-AF9D-A10157268350\",\n        \"enabled\": false,\n        \"path\": \"data/rules/dnr/5BD2BB73-459D-4A74-AF9D-A10157268350\"\n      },\n      {\n        \"id\": \"684A25C6-6B5D-458A-8A2B-BAC0A12B0B15\",\n        \"enabled\": false,\n        \"path\": \"data/rules/dnr/684A25C6-6B5D-458A-8A2B-BAC0A12B0B15\"\n      },\n      {\n        \"id\": \"6D489E8D-E61C-444C-BBC5-44741773ADC2\",\n        \"enabled\": false,\n        \"path\": \"data/rules/dnr/6D489E8D-E61C-444C-BBC5-44741773ADC2\"\n      },\n      {\n        \"id\": \"7FCD16F0-6505-4A59-90CD-B49849481B0B\",\n        \"enabled\": false,\n        \"path\": \"data/rules/dnr/7FCD16F0-6505-4A59-90CD-B49849481B0B\"\n      },\n      {\n        \"id\": \"879ECB9D-8935-4506-939E-5BBB7DD09402\",\n        \"enabled\": false,\n        \"path\": \"data/rules/dnr/879ECB9D-8935-4506-939E-5BBB7DD09402\"\n      },\n      {\n        \"id\": \"88D3F7EA-D99E-43C6-92E0-D89C8A0E7EA9\",\n        \"enabled\": false,\n        \"path\": \"data/rules/dnr/88D3F7EA-D99E-43C6-92E0-D89C8A0E7EA9\"\n      },\n      {\n        \"id\": \"8C13E995-8F06-4927-BEA7-6C845FB7EEBF\",\n        \"enabled\": true,\n        \"path\": \"data/rules/dnr/8C13E995-8F06-4927-BEA7-6C845FB7EEBF\"\n      },\n      {\n        \"id\": \"8D421590-1A68-4B68-BE50-04E17C09460E\",\n        \"enabled\": false,\n        \"path\": \"data/rules/dnr/8D421590-1A68-4B68-BE50-04E17C09460E\"\n      },\n      {\n        \"id\": \"950C88EA-2DD1-42E3-B2A2-2DF2ED15563A\",\n        \"enabled\": false,\n        \"path\": \"data/rules/dnr/950C88EA-2DD1-42E3-B2A2-2DF2ED15563A\"\n      },\n      {\n        \"id\": \"96932CD9-6DDF-4D97-B92F-FDF747B6FAA2\",\n        \"enabled\": false,\n        \"path\": \"data/rules/dnr/96932CD9-6DDF-4D97-B92F-FDF747B6FAA2\"\n      },\n      {\n        \"id\": \"99166908-5FDA-4F9E-8C4C-70BB4DEEFC08\",\n        \"enabled\": false,\n        \"path\": \"data/rules/dnr/99166908-5FDA-4F9E-8C4C-70BB4DEEFC08\"\n      },\n      {\n        \"id\": \"9BD3EA2F-889D-4CC3-B680-CF484F2BD1B9\",\n        \"enabled\": false,\n        \"path\": \"data/rules/dnr/9BD3EA2F-889D-4CC3-B680-CF484F2BD1B9\"\n      },\n      {\n        \"id\": \"9F743FCD-801B-41D0-830F-5A4EA995216E\",\n        \"enabled\": false,\n        \"path\": \"data/rules/dnr/9F743FCD-801B-41D0-830F-5A4EA995216E\"\n      },\n      {\n        \"id\": \"9FAA2906-CD5C-4520-BDC4-4E098B7EA228\",\n        \"enabled\": false,\n        \"path\": \"data/rules/dnr/9FAA2906-CD5C-4520-BDC4-4E098B7EA228\"\n      },\n      {\n        \"id\": \"A41441EE-BF7C-4A48-9A43-42CCEA2B2A1D\",\n        \"enabled\": false,\n        \"path\": \"data/rules/dnr/A41441EE-BF7C-4A48-9A43-42CCEA2B2A1D\"\n      },\n      {\n        \"id\": \"A4A32212-E6BD-45F6-AD0F-E0FD18E8537B\",\n        \"enabled\": false,\n        \"path\": \"data/rules/dnr/A4A32212-E6BD-45F6-AD0F-E0FD18E8537B\"\n      },\n      {\n        \"id\": \"A4B88FB6-E5E5-417F-8A49-20B8244995FD\",\n        \"enabled\": false,\n        \"path\": \"data/rules/dnr/A4B88FB6-E5E5-417F-8A49-20B8244995FD\"\n      },\n      {\n        \"id\": \"AE0D9320-665E-407D-B692-1A85AE481F34\",\n        \"enabled\": false,\n        \"path\": \"data/rules/dnr/AE0D9320-665E-407D-B692-1A85AE481F34\"\n      },\n      {\n        \"id\": \"B7D76369-DD19-4602-80E8-2E32DDB490AC\",\n        \"enabled\": false,\n        \"path\": \"data/rules/dnr/B7D76369-DD19-4602-80E8-2E32DDB490AC\"\n      },\n      {\n        \"id\": \"BBC07C05-66F1-42EC-BD4D-7AD495FAC84B\",\n        \"enabled\": false,\n        \"path\": \"data/rules/dnr/BBC07C05-66F1-42EC-BD4D-7AD495FAC84B\"\n      },\n      {\n        \"id\": \"BCE2062F-0D99-4861-A1F7-E3DFEA6DAB69\",\n        \"enabled\": false,\n        \"path\": \"data/rules/dnr/BCE2062F-0D99-4861-A1F7-E3DFEA6DAB69\"\n      },\n      {\n        \"id\": \"C3D13A19-3E8D-41F5-AD64-0F3B36DDE128\",\n        \"enabled\": false,\n        \"path\": \"data/rules/dnr/C3D13A19-3E8D-41F5-AD64-0F3B36DDE128\"\n      },\n      {\n        \"id\": \"C5238877-8B59-4CC5-AE7F-F8714A5452D1\",\n        \"enabled\": false,\n        \"path\": \"data/rules/dnr/C5238877-8B59-4CC5-AE7F-F8714A5452D1\"\n      },\n      {\n        \"id\": \"C8C1AA76-15B4-4CA3-8A9C-AD38D6AFCAEC\",\n        \"enabled\": false,\n        \"path\": \"data/rules/dnr/C8C1AA76-15B4-4CA3-8A9C-AD38D6AFCAEC\"\n      },\n      {\n        \"id\": \"CB94E27D-6CD1-4DB9-83D9-6B7F1A3555F6\",\n        \"enabled\": false,\n        \"path\": \"data/rules/dnr/CB94E27D-6CD1-4DB9-83D9-6B7F1A3555F6\"\n      },\n      {\n        \"id\": \"CBE50FA2-DE3F-480C-B1D7-04289391C033\",\n        \"enabled\": false,\n        \"path\": \"data/rules/dnr/CBE50FA2-DE3F-480C-B1D7-04289391C033\"\n      },\n      {\n        \"id\": \"CDAD4CF5-2706-42CB-B404-F5B9B61B8CAA\",\n        \"enabled\": false,\n        \"path\": \"data/rules/dnr/CDAD4CF5-2706-42CB-B404-F5B9B61B8CAA\"\n      },\n      {\n        \"id\": \"D4028CDD-3D39-4624-ACC7-8140F4EC3238\",\n        \"enabled\": true,\n        \"path\": \"data/rules/dnr/D4028CDD-3D39-4624-ACC7-8140F4EC3238\"\n      },\n      {\n        \"id\": \"D72B6F06-52B2-4FED-96A2-1BF59CDD7AEC\",\n        \"enabled\": false,\n        \"path\": \"data/rules/dnr/D72B6F06-52B2-4FED-96A2-1BF59CDD7AEC\"\n      },\n      {\n        \"id\": \"D99D3350-7F11-43E1-87CB-FDE0C78E8CD6\",\n        \"enabled\": false,\n        \"path\": \"data/rules/dnr/D99D3350-7F11-43E1-87CB-FDE0C78E8CD6\"\n      },\n      {\n        \"id\": \"E22C3B40-DC90-49D7-8BF5-E60904AB159A\",\n        \"enabled\": false,\n        \"path\": \"data/rules/dnr/E22C3B40-DC90-49D7-8BF5-E60904AB159A\"\n      },\n      {\n        \"id\": \"E89B3C08-2DED-40EA-8EE1-339B90D7B451\",\n        \"enabled\": false,\n        \"path\": \"data/rules/dnr/E89B3C08-2DED-40EA-8EE1-339B90D7B451\"\n      },\n      {\n        \"id\": \"EEEF75EC-B2B4-49F4-BC49-17B08266F334\",\n        \"enabled\": false,\n        \"path\": \"data/rules/dnr/EEEF75EC-B2B4-49F4-BC49-17B08266F334\"\n      },\n      {\n        \"id\": \"EF6F4884-47DB-46A5-AAF8-8EB819D8D4D8\",\n        \"enabled\": false,\n        \"path\": \"data/rules/dnr/EF6F4884-47DB-46A5-AAF8-8EB819D8D4D8\"\n      },\n      {\n        \"id\": \"EFA20F90-0490-46A4-B105-BD173F7950AA\",\n        \"enabled\": false,\n        \"path\": \"data/rules/dnr/EFA20F90-0490-46A4-B105-BD173F7950AA\"\n      },\n      {\n        \"id\": \"F12E0801-A00B-49DE-B1E3-52C9C4F90C8C\",\n        \"enabled\": false,\n        \"path\": \"data/rules/dnr/F12E0801-A00B-49DE-B1E3-52C9C4F90C8C\"\n      }\n    ]\n  },\n  \"permissions\": [\n    \"alarms\",\n    \"contextMenus\",\n    \"declarativeNetRequestWithHostAccess\",\n    \"notifications\",\n    \"scripting\",\n    \"storage\",\n    \"tabs\",\n    \"unlimitedStorage\",\n    \"webNavigation\",\n    \"webRequest\"\n  ],\n  \"host_permissions\": [\n    \"<all_urls>\"\n  ],\n  \"version\": \"4.56.1\"\n}",
+      "review": null,
+      "addresses": [],
+      "coverage": {
+        "scripts": 30,
+        "parsed": 30,
+        "textOnly": [],
+        "addressLists": [],
+        "skipped": [],
+        "libraryDataFrom": "2026-12-22"
+      }
+    }
+  ]
+}

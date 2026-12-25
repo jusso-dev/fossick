@@ -1,0 +1,871 @@
+{
+  "$schema": "https://fossick.middler.io/schema/results-1.json",
+  "schema": "fossick.results/1",
+  "tool": "Fossick 0.2.0",
+  "exported": "2026-12-23T04:24:03.875Z",
+  "count": 1,
+  "results": [
+    {
+      "schema": "fossick.report/1",
+      "tool": "Fossick 0.2.0",
+      "analysedAt": "2026-12-23T04:24:03.416Z",
+      "identity": {
+        "id": "jghecgabfgfdldnmbfkhmffcabddioke",
+        "name": "Volume Master",
+        "version": "2.4.0",
+        "description": "Up to 600% volume boost",
+        "author": "",
+        "homepage": null,
+        "manifestVersion": 3,
+        "browser": "chromium",
+        "icon": "data:image/png;base64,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"
+      },
+      "level": "moderate",
+      "access": {
+        "score": 27,
+        "level": "moderate",
+        "raw": 32,
+        "parts": [
+          {
+            "category": "permissions",
+            "severity": "high",
+            "points": 32,
+            "share": 27
+          }
+        ]
+      },
+      "code": {
+        "score": 11,
+        "level": "low",
+        "raw": 12,
+        "parts": [
+          {
+            "category": "behaviour",
+            "severity": "medium",
+            "points": 12,
+            "share": 11
+          }
+        ]
+      },
+      "decision": null,
+      "signature": {
+        "status": "store",
+        "signedBy": "Chrome Web Store",
+        "summary": "Signatures verified. Published through Chrome Web Store and unchanged since."
+      },
+      "source": {
+        "name": "jghecgabfgfdldnmbfkhmffcabddioke.crx",
+        "kind": "crx",
+        "size": 93214,
+        "sha256": "7522d2eca9bfe606dbd3bc446000803acf4405fbdb24696ac78ab0164295f795"
+      },
+      "listing": {
+        "store": "chrome",
+        "url": "https://chromewebstore.google.com/detail/jghecgabfgfdldnmbfkhmffcabddioke",
+        "name": "Volume Master",
+        "publisher": null,
+        "users": "7,000,000",
+        "rating": "4.8",
+        "updated": null
+      },
+      "capabilities": [
+        "Record the video and audio of a tab",
+        "See the address and title of every open tab"
+      ],
+      "findings": [
+        {
+          "id": "permission:tabCapture",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "high",
+          "points": 20,
+          "title": "Can record the video and audio of a tab",
+          "detail": "Record the video and audio of a tab.",
+          "api": "tabCapture",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 29,
+              "column": 3,
+              "offset": 628,
+              "length": 12,
+              "excerpt": "\"tabCapture\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:tabs",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can see the address and title of every open tab",
+          "detail": "See the address and title of every open tab.",
+          "api": "tabs",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 30,
+              "column": 3,
+              "offset": 644,
+              "length": 6,
+              "excerpt": "\"tabs\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "screen-capture",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "medium",
+          "points": 8,
+          "title": "Captures what is on screen",
+          "detail": "Screenshots or recordings of tabs can include anything visible. Check when it happens and where the image goes.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "js/service-worker.js",
+              "line": 5,
+              "column": 9951,
+              "offset": 10648,
+              "length": 57,
+              "excerpt": "…,tabId:a.tabId});let d=null;c||(d=await chrome.tabCapture.getMediaStreamId({targetTabId:a.tabId})),a.action===b.ACTION_POPUP_GAIN_CHANGE&&(await chrome.runtime.sendMessage({action:…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:activeTab",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "low",
+          "points": 2,
+          "title": "Can reach the current tab when you click the extension",
+          "detail": "Reach the current tab when you click the extension.",
+          "api": "activeTab",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 27,
+              "column": 3,
+              "offset": 598,
+              "length": 11,
+              "excerpt": "\"activeTab\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:offscreen",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "low",
+          "points": 2,
+          "title": "Can run hidden pages in the background",
+          "detail": "Run hidden pages in the background.",
+          "api": "offscreen",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 28,
+              "column": 3,
+              "offset": 613,
+              "length": 11,
+              "excerpt": "\"offscreen\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "html-sink",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Writes HTML built at run time",
+          "detail": "If page or server content reaches innerHTML unfiltered, it can lead to script injection. Common in ordinary code, so treat this as a pointer for manual review.",
+          "api": null,
+          "attack": null,
+          "count": 3,
+          "evidence": [
+            {
+              "path": "js/popup.js",
+              "line": 16,
+              "column": 62,
+              "offset": 18438,
+              "length": 13,
+              "excerpt": "…(a=>a.trim()).filter(a=>!!a).join(\"\\n\");g.innerHTML=k;const l=btoa(g.textContent).replace(/=+$/,\"\").split(\"\").reverse().join(\"\");h.textContent=l},j=()=>{f&&f.addEventListener(\"clic…"
+            },
+            {
+              "path": "js/popup.js",
+              "line": 16,
+              "column": 1633,
+              "offset": 20009,
+              "length": 67,
+              "excerpt": "…s-notification__close\").dataset.id=a.id,document.querySelector(\".js-notification__title\").innerHTML=a.title,document.querySelector(\".js-notification__message\").innerHTML=a.message}…"
+            },
+            {
+              "path": "js/popup.js",
+              "line": 16,
+              "column": 1701,
+              "offset": 20077,
+              "length": 71,
+              "excerpt": "…notification__title\").innerHTML=a.title,document.querySelector(\".js-notification__message\").innerHTML=a.message};b.exports={initNotificationsUI:async()=>{await c.initNotifications(…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "key-listener",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Listens for key presses",
+          "detail": "Most often used for keyboard shortcuts. It matters more in a script that runs on every page.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "js/popup.js",
+              "line": 16,
+              "column": 747,
+              "offset": 19123,
+              "length": 600,
+              "excerpt": "…);b.exports={initKeyboardShortcuts:()=>{document.documentElement.addEventListener(\"keypress\",a=>{if(a.target.classList.contains(\"js-support__code\"))return;a.preventDefault();const…"
+            }
+          ],
+          "links": []
+        }
+      ],
+      "permissions": [
+        {
+          "name": "tabCapture",
+          "severity": "high",
+          "summary": "Record the video and audio of a tab.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "tabs",
+          "severity": "medium",
+          "summary": "See the address and title of every open tab.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        },
+        {
+          "name": "activeTab",
+          "severity": "low",
+          "summary": "Reach the current tab when you click the extension.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        },
+        {
+          "name": "offscreen",
+          "severity": "low",
+          "summary": "Run hidden pages in the background.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "storage",
+          "severity": "info",
+          "summary": "Save its own settings.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        }
+      ],
+      "hosts": [],
+      "contentScripts": [],
+      "csp": [
+        {
+          "scope": "extension pages",
+          "declared": false,
+          "raw": "script-src 'self'; object-src 'self'",
+          "directives": [
+            {
+              "name": "script-src",
+              "values": [
+                "'self'"
+              ]
+            },
+            {
+              "name": "object-src",
+              "values": [
+                "'self'"
+              ]
+            }
+          ]
+        }
+      ],
+      "endpoints": [
+        {
+          "host": "chromewebstore.google.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://chromewebstore.google.com/detail/fflcgbahhodkmllfoeldoiaemngpiphj",
+            "https://chromewebstore.google.com/detail/",
+            "https://chromewebstore.google.com/detail/akannjhnhbfgceibnngofjbnncmelcjg",
+            "https://chromewebstore.google.com/detail/jkeollhjmejjhladkmblbcgbnibbnoko",
+            "https://chromewebstore.google.com/detail/ppaojnbmmaigjmlpjaldnkgnklhicppk"
+          ],
+          "files": [
+            "html/popup.html",
+            "js/offscreen.js",
+            "js/popup.js"
+          ]
+        },
+        {
+          "host": "microsoftedge.microsoft.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://microsoftedge.microsoft.com/addons/detail/"
+          ],
+          "files": [
+            "js/offscreen.js",
+            "js/popup.js",
+            "js/service-worker.js"
+          ]
+        },
+        {
+          "host": "petasittek.zendesk.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://petasittek.zendesk.com/hc/en-us/requests/new"
+          ],
+          "files": [
+            "html/popup.html"
+          ]
+        },
+        {
+          "host": "www.petasittek.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.petasittek.com/volume-master/pay-what-you-like/",
+            "https://www.petasittek.com/?utm_source=volume-master&utm_medium=browser-extension&utm_campaign=chrome&utm_content=footer",
+            "https://www.petasittek.com/"
+          ],
+          "files": [
+            "html/popup.html",
+            "js/offscreen.js",
+            "js/popup.js"
+          ]
+        },
+        {
+          "host": "www.w3.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "http://www.w3.org/2000/svg"
+          ],
+          "files": [
+            "html/popup.html"
+          ]
+        }
+      ],
+      "libraries": [],
+      "files": [
+        {
+          "path": "_locales/am/messages.json",
+          "size": 185,
+          "sha256": "efcc624e6619548d14b03b96909ecf960d17ec22cced47e762be44c6d84287dc"
+        },
+        {
+          "path": "_locales/ar/messages.json",
+          "size": 176,
+          "sha256": "c9156c458ce27d7f65c5e07a56821ce5179d3101d09c371882dc2e1563fbe671"
+        },
+        {
+          "path": "_locales/bg/messages.json",
+          "size": 202,
+          "sha256": "b17c3f5b48c7fe382dc4cd02a753a90943aa14bfeef04e608aa7a9687172938c"
+        },
+        {
+          "path": "_locales/bn/messages.json",
+          "size": 209,
+          "sha256": "a31f33fa7025d327d6a923ccda31893b3952e1aff624cae74d52119d2bbb9b42"
+        },
+        {
+          "path": "_locales/ca/messages.json",
+          "size": 156,
+          "sha256": "a632140c9d3973e0c1e3f32ae2b07eb08d1c7431814f1cfe5c19b17721bcd0b5"
+        },
+        {
+          "path": "_locales/cs/messages.json",
+          "size": 156,
+          "sha256": "41020d6d33b90314ae7e459711b37fd4c554a2e7eb1e8d02da7f042e7d652e99"
+        },
+        {
+          "path": "_locales/da/messages.json",
+          "size": 142,
+          "sha256": "de66fcdad367de129094fac10dd6f7baf10413cb05de76ec1d43a8c88801fa6a"
+        },
+        {
+          "path": "_locales/de/messages.json",
+          "size": 145,
+          "sha256": "b616a450bcb2b2e60e7acabb836890235c837dbbc4632b878baad7e7668a9e3b"
+        },
+        {
+          "path": "_locales/el/messages.json",
+          "size": 175,
+          "sha256": "b251b79d2dff155d996fb1825c76acf9aa3bf67908f1010ff6e47b7b10136bd6"
+        },
+        {
+          "path": "_locales/en_GB/messages.json",
+          "size": 124,
+          "sha256": "14dcf86df3c79056f98710d4f744e292b9f0c5c8e58d2bfe2b3a2824caa1448f"
+        },
+        {
+          "path": "_locales/en_US/messages.json",
+          "size": 124,
+          "sha256": "14dcf86df3c79056f98710d4f744e292b9f0c5c8e58d2bfe2b3a2824caa1448f"
+        },
+        {
+          "path": "_locales/en/messages.json",
+          "size": 124,
+          "sha256": "14dcf86df3c79056f98710d4f744e292b9f0c5c8e58d2bfe2b3a2824caa1448f"
+        },
+        {
+          "path": "_locales/es_419/messages.json",
+          "size": 158,
+          "sha256": "6293dae940a651a31fef9530afaba60d05b0145d7f70c1b1fd7710e5e6f9ff45"
+        },
+        {
+          "path": "_locales/es/messages.json",
+          "size": 158,
+          "sha256": "6293dae940a651a31fef9530afaba60d05b0145d7f70c1b1fd7710e5e6f9ff45"
+        },
+        {
+          "path": "_locales/et/messages.json",
+          "size": 154,
+          "sha256": "695b3ff56b7ef6e74f5451bb6827da0f7e6a6556bc3d7e47c32631dce7c9daf4"
+        },
+        {
+          "path": "_locales/fa/messages.json",
+          "size": 162,
+          "sha256": "a26adc74980ae8cec66bb932e566343575b718b4b70903b972c216d7dd6aa800"
+        },
+        {
+          "path": "_locales/fi/messages.json",
+          "size": 169,
+          "sha256": "8561fa45416bbf88f02b30f68698ca2560943e81269cee337ef74214f24a3583"
+        },
+        {
+          "path": "_locales/fil/messages.json",
+          "size": 162,
+          "sha256": "d13bcd7b8d62178da90a069edbf4d4009dca8b7b6fe38fdc0a6e8d7240a2096a"
+        },
+        {
+          "path": "_locales/fr/messages.json",
+          "size": 161,
+          "sha256": "a2c76325e7e1a1e088fecba18b15ace041f03a9ba1f729c8fc3c7916f3ccf961"
+        },
+        {
+          "path": "_locales/gu/messages.json",
+          "size": 205,
+          "sha256": "5e7892a1e3e9ce8f4d6bb280bc3680635ac2b1067730d938da9d3e6ac1f71dd6"
+        },
+        {
+          "path": "_locales/he/messages.json",
+          "size": 160,
+          "sha256": "d472f09abdcc265c5937cc9dda004ff083a9a2aca4aae54621530479c0efbc29"
+        },
+        {
+          "path": "_locales/hi/messages.json",
+          "size": 199,
+          "sha256": "f49bf4d9ba2db3ecd7f8c7560cdfffdef75dc9c1af318bbaa15e3a1f6428c0bc"
+        },
+        {
+          "path": "_locales/hr/messages.json",
+          "size": 150,
+          "sha256": "14d6e0f41665097c8ce79150a69ba21b9293fe9d09a6ce8ecf6f3ec4a2fbe74d"
+        },
+        {
+          "path": "_locales/hu/messages.json",
+          "size": 158,
+          "sha256": "8e9063008c0253208e747e653c0122c4653cb05c21233d62d36d050926f96f77"
+        },
+        {
+          "path": "_locales/id/messages.json",
+          "size": 151,
+          "sha256": "b371794e52d7566d6334e9f4eaf63c012619e327fa8d18d6a4a2492668d0cece"
+        },
+        {
+          "path": "_locales/it/messages.json",
+          "size": 156,
+          "sha256": "8badb74d48fbbc5ad59aaf9bcf3211270d6b12d96daba694a62dc13aeeb12968"
+        },
+        {
+          "path": "_locales/ja/messages.json",
+          "size": 182,
+          "sha256": "b56685b0ad861f9d72838683792426d92ed87bd0ea29ed26811f9aa10b376194"
+        },
+        {
+          "path": "_locales/kn/messages.json",
+          "size": 202,
+          "sha256": "f1f3935082454cff8fa87b9aff8336836c79ad9bc4f460eacce538e3157cfe62"
+        },
+        {
+          "path": "_locales/ko/messages.json",
+          "size": 149,
+          "sha256": "491b5ae4cb513401809a23516be038764761686cc3ea7ca61b57b29753c213ee"
+        },
+        {
+          "path": "_locales/lt/messages.json",
+          "size": 149,
+          "sha256": "00dc67f65fd75ffcbceaef95abb500635e7da6ae67054b5d4fcad54e144d19d5"
+        },
+        {
+          "path": "_locales/lv/messages.json",
+          "size": 157,
+          "sha256": "33272ef2ff8f9762ecb67860a3d3bf00c1c9886c9aee96e243aedf18c27d927b"
+        },
+        {
+          "path": "_locales/ml/messages.json",
+          "size": 208,
+          "sha256": "9b4a797101a5c77d27667fae28cf3f515d6b2df0052dd7894ed018c1d0157b73"
+        },
+        {
+          "path": "_locales/mr/messages.json",
+          "size": 223,
+          "sha256": "da9a6859fadc888d22ce22da01c3f75afe4548553becc86a8eff643a7b22546f"
+        },
+        {
+          "path": "_locales/ms/messages.json",
+          "size": 153,
+          "sha256": "f8ac279d82f26301f4c3333194237d07d1f5a034d722d6ff72cfb1693d05ca32"
+        },
+        {
+          "path": "_locales/nl/messages.json",
+          "size": 138,
+          "sha256": "32c31e0b3a4ac31179ff941de19ff8733423bb0df22f36c8cf7a1530dce20172"
+        },
+        {
+          "path": "_locales/no/messages.json",
+          "size": 141,
+          "sha256": "f6b5c281a2ab2ea2e3f718399f415aa860e1f889f5b57767ebe8f75a74c9d45a"
+        },
+        {
+          "path": "_locales/pl/messages.json",
+          "size": 164,
+          "sha256": "7042a4a1af0a13eaa04d4be4da012a1f70d4cbd4d441f3e4a29e7acd43859450"
+        },
+        {
+          "path": "_locales/pt_BR/messages.json",
+          "size": 155,
+          "sha256": "3e154859c8155f0bf41f28971a1d728894f79f440317bf08ec88772d90713e88"
+        },
+        {
+          "path": "_locales/pt_PT/messages.json",
+          "size": 155,
+          "sha256": "3e154859c8155f0bf41f28971a1d728894f79f440317bf08ec88772d90713e88"
+        },
+        {
+          "path": "_locales/ro/messages.json",
+          "size": 158,
+          "sha256": "f2f00f8e4edf66b9b450f62e6fe8d12598f66b5b5ad0c0c06b81826e3019003b"
+        },
+        {
+          "path": "_locales/ru/messages.json",
+          "size": 184,
+          "sha256": "f79ad8cb21cc6b07ddda0d0971f3402d072e23beed822f0e7c2d3fdb15874a51"
+        },
+        {
+          "path": "_locales/sk/messages.json",
+          "size": 157,
+          "sha256": "b2ed43e117c2c0f9e30514cdbde26f09f066e31c986401b140501683b5a963cf"
+        },
+        {
+          "path": "_locales/sl/messages.json",
+          "size": 151,
+          "sha256": "43b7c2c929371fb97ead51462fc1943d9380a85e1eff962b08526f9dc1a43c1a"
+        },
+        {
+          "path": "_locales/sr/messages.json",
+          "size": 185,
+          "sha256": "ef39b8ed4158532a50415f5d96b702fea95d2a101962094a0011217667a55bbd"
+        },
+        {
+          "path": "_locales/sv/messages.json",
+          "size": 143,
+          "sha256": "460823848d0a1a5e621e2f2d1d8ee8f4e3a5d3469bc09c085070a421b8db49fb"
+        },
+        {
+          "path": "_locales/sw/messages.json",
+          "size": 147,
+          "sha256": "70a9de0624c5ca3fcb7ac6f79ff0339969d6e222f093f502deba568f1b58a859"
+        },
+        {
+          "path": "_locales/ta/messages.json",
+          "size": 217,
+          "sha256": "5f947842cd779af1b2bab8641dcb2b957991ade709d6fa6a0bc321fc3d6b5303"
+        },
+        {
+          "path": "_locales/te/messages.json",
+          "size": 217,
+          "sha256": "ce30217ba477810b2538e3f93d7a0074fb783993b9f3ca85c335c2546aafdc0e"
+        },
+        {
+          "path": "_locales/th/messages.json",
+          "size": 238,
+          "sha256": "cfb94cc9b09c7527ae1e505f7fff2727cb95f47d9adcc9092471f0c7fe114574"
+        },
+        {
+          "path": "_locales/tr/messages.json",
+          "size": 150,
+          "sha256": "beab2ad3bd461e6197bb9f760f5885db9140078e2e163fa267a2fbdea209cf2d"
+        },
+        {
+          "path": "_locales/uk/messages.json",
+          "size": 186,
+          "sha256": "086c42515dd974b7dcb25ef703be2245b286d80ce681c4e180be4698d588770f"
+        },
+        {
+          "path": "_locales/vi/messages.json",
+          "size": 171,
+          "sha256": "cb48ba748ed31abf4df319fc564b87b4a7f217153dab0cb61c47f0d583762f42"
+        },
+        {
+          "path": "_locales/zh_CN/messages.json",
+          "size": 143,
+          "sha256": "9b01d6c71ff1cafcae108d403bf977cae34d1f1fe7424a66c7630f3ea16338f4"
+        },
+        {
+          "path": "_locales/zh_TW/messages.json",
+          "size": 143,
+          "sha256": "7ef1005f63e6de4d194885ce2124c4e99fd164220860f46a50890d8fa7426434"
+        },
+        {
+          "path": "_metadata/verified_contents.json",
+          "size": 12485,
+          "sha256": "474f135dfc76bcd603bc8448702f185b07f316a7f58863ab45a7d178a58412f4"
+        },
+        {
+          "path": "css/base.css",
+          "size": 334,
+          "sha256": "eef231ff5862fc2e0d6ec5411548d4939f86a78c95796750f1a30b62228b249c"
+        },
+        {
+          "path": "css/c-analyser.css",
+          "size": 403,
+          "sha256": "df2ba26148669001dcaac559ab1da742511d44323040d39696ad4a1db9a25864"
+        },
+        {
+          "path": "css/c-equalizer.css",
+          "size": 1076,
+          "sha256": "303627a3cd6b9c893b1b6b70c608501159195eb2f1c864ca205aadfa8d3e129d"
+        },
+        {
+          "path": "css/c-made-by.css",
+          "size": 29,
+          "sha256": "7b43bc7666535f9ce6aaf6c2482e34d1bc42405d2bbfecd537e374ec1c5e1df3"
+        },
+        {
+          "path": "css/c-promo.css",
+          "size": 2074,
+          "sha256": "8d7a3f31df43a1551755c9c4563c353063f1e7b766834860f4465ab60a2c72d1"
+        },
+        {
+          "path": "css/c-rating-and-made-by.css",
+          "size": 135,
+          "sha256": "7bf2c5d98c066e4ab70ee6337be77e3b99bce92c36495dfd2d3ad1b25f06e897"
+        },
+        {
+          "path": "css/c-rating.css",
+          "size": 873,
+          "sha256": "912782f5949ee70138bb074d88bf72d478d9e34b7da62f1861ab8f32ca220345"
+        },
+        {
+          "path": "css/c-settings-pane.css",
+          "size": 901,
+          "sha256": "f1d86a05ddb0c9affaa153caff51fa8d9062e53c255a9858eb90d72182bf98cd"
+        },
+        {
+          "path": "css/c-settings-switch.css",
+          "size": 175,
+          "sha256": "37a9d8de052b25f5c69c922bb662503706f527294954bbb7bbbcd97df3277e29"
+        },
+        {
+          "path": "css/c-support.css",
+          "size": 599,
+          "sha256": "58870c27ebc3f97544a499bd1af9b645678b42ee6d29c5de90fccf4335b186e0"
+        },
+        {
+          "path": "css/common.css",
+          "size": 142,
+          "sha256": "5c6eb4ee6570f90b603029da4ed86d60bb1d58bcd7550fb6a90d5ea48746c13e"
+        },
+        {
+          "path": "css/font/fa4.woff2",
+          "size": 3272,
+          "sha256": "eede6d1a3aadb95866d126bd8c5b89786f8f5f94f61285df3482e4e22bdeb813"
+        },
+        {
+          "path": "css/footer.css",
+          "size": 1086,
+          "sha256": "4e8d68342c8b0463d219a3f48fd44d7803b817994ab227825ee65226012050ba"
+        },
+        {
+          "path": "css/header.css",
+          "size": 597,
+          "sha256": "43d7a16851021ec835cc52f05b80d344c34510e8fd6442dcb7dae5925f8e0e07"
+        },
+        {
+          "path": "css/notification.css",
+          "size": 537,
+          "sha256": "162198950483e6620bcb11255d68192717fe236434997fba0a79f2e350aaf6f5"
+        },
+        {
+          "path": "css/outdated-browsers-manager.css",
+          "size": 335,
+          "sha256": "4680b685aee7f057efc43e2b865e788b7c0230d9bbd6294c2ac7154c840e9291"
+        },
+        {
+          "path": "css/popup.css",
+          "size": 12538,
+          "sha256": "713b0bb88265bea626b02a7d417be689c19d3953fcc30c7e169a2f749ea15459"
+        },
+        {
+          "path": "css/tab.css",
+          "size": 641,
+          "sha256": "543cf5e688ca7929e2eb483cc55b1977c63f5578a317a672757b84117ca21cb6"
+        },
+        {
+          "path": "css/tabs.css",
+          "size": 134,
+          "sha256": "e0f10f7a9efacacbeedfb2876c6a4e80a66bb25c85a61ab574a1a5d3ec8d825f"
+        },
+        {
+          "path": "css/volume-actions.css",
+          "size": 661,
+          "sha256": "9212a66b0ff1a040dbb7fff154ab4c431dac7fedfa28532cbe8ac470e607800b"
+        },
+        {
+          "path": "css/volume-info.css",
+          "size": 274,
+          "sha256": "ed9065da69e015be1dcf27c3248870ddf812622f09d9659788d5d14cb364a46b"
+        },
+        {
+          "path": "css/volume-slider.css",
+          "size": 126,
+          "sha256": "12d5aec1c7856ab697258dbffad7655e5aa742bb4fddf8e7715c35d008db5842"
+        },
+        {
+          "path": "html/offscreen.html",
+          "size": 157,
+          "sha256": "1dadaee57a30a3f27d26387d261d483cfa767c75aaeed814765ef90e5b66b016"
+        },
+        {
+          "path": "html/popup.html",
+          "size": 15761,
+          "sha256": "f392b5384bbf7cd7f6d8abb9f44d8658387cdb8c28889d9e612d35739e130467"
+        },
+        {
+          "path": "icon/browser-extensions/dark-mode-everywhere.png",
+          "size": 1465,
+          "sha256": "3c82c03752094d71e23f64d86fa846f78cab7912797b01877c1500330380e388"
+        },
+        {
+          "path": "icon/browser-extensions/site-inspector.png",
+          "size": 1505,
+          "sha256": "40e711021d5f0b9e7cf5797404fa84d3f4191f5fce4682d9d1c8b518025ccc08"
+        },
+        {
+          "path": "icon/browser-extensions/webtime-tracker.png",
+          "size": 5746,
+          "sha256": "d62d3c68abd710d5c6512a9c4138630bbf6e6eaa6981f583f546e2f04899c53e"
+        },
+        {
+          "path": "icon/icon-128.png",
+          "size": 2804,
+          "sha256": "81d07203b0452be9ffc7ceae19194a61765014b7fb5cfe08b05f19ad3789d20c"
+        },
+        {
+          "path": "icon/icon-16.png",
+          "size": 401,
+          "sha256": "94d6988b41b319a1db95c232e402c19061e1aa1e53b519e2a3ba9aaa4da09751"
+        },
+        {
+          "path": "icon/icon-19.png",
+          "size": 471,
+          "sha256": "98d33468bb493d9354868bf2e68c471baa27a1d5847c8ac432a9f81ec6800123"
+        },
+        {
+          "path": "icon/icon-32.png",
+          "size": 726,
+          "sha256": "d2ecb51c0020d34f152c81a3edc61be717c49d7914bb099fbc06c7736dc3a0f2"
+        },
+        {
+          "path": "icon/icon-38.png",
+          "size": 892,
+          "sha256": "b107376630a05df2c345ee8c229b2ec647505ec389b0a61dfa28378596085093"
+        },
+        {
+          "path": "icon/icon-48.png",
+          "size": 1071,
+          "sha256": "b8623c890c9720943a7875e7efd1dbd4ef7a2af98b2d458c86b9b5c9bfd36d97"
+        },
+        {
+          "path": "js/offscreen.js",
+          "size": 6223,
+          "sha256": "bc21b922680307b91e89ab23e6278df28dd9130ff62c09056f2a9840fd3fc9f0"
+        },
+        {
+          "path": "js/popup.js",
+          "size": 31090,
+          "sha256": "ed3c98ddc1ed6b9a659e4b8ff637e47e0a5b33e98c69ed18fc9910bf2a6f5030"
+        },
+        {
+          "path": "js/service-worker.js",
+          "size": 12094,
+          "sha256": "31b95d3ed45904cc4f5ecab24192e1b1f55136634762f6b7ca4a4bf79eafd61c"
+        },
+        {
+          "path": "manifest.json",
+          "size": 668,
+          "sha256": "67cdf5b4d63acc1dbe95e7722c75e277f9a68b8636644ce37264c6b66b4c556b"
+        }
+      ],
+      "manifest": "{\n\"update_url\": \"https://clients2.google.com/service/update2/crx\",\n\n\t\"manifest_version\": 3,\n\t\"name\": \"__MSG_app_name__\",\n\t\"description\": \"__MSG_app_description__\",\n\t\"default_locale\": \"en\",\n\t\"version\": \"2.4.0\",\n\t\"icons\": {\n\t\t\"16\": \"icon/icon-16.png\",\n\t\t\"32\": \"icon/icon-32.png\",\n\t\t\"48\": \"icon/icon-48.png\",\n\t\t\"128\": \"icon/icon-128.png\"\n\t},\n\t\"action\": {\n\t\t\"default_icon\": {\n\t\t\t\"19\": \"icon/icon-19.png\",\n\t\t\t\"38\": \"icon/icon-38.png\"\n\t\t},\n\t\t\"default_popup\": \"html/popup.html\",\n\t\t\"default_title\": \"__MSG_app_name__\"\n\t},\n\t\"background\": {\n\t\t\"service_worker\": \"js/service-worker.js\"\n\t},\n\t\"permissions\": [\n\t\t\"activeTab\",\n\t\t\"offscreen\",\n\t\t\"tabCapture\",\n\t\t\"tabs\",\n\t\t\"storage\"\n\t]\n}",
+      "review": null,
+      "addresses": [],
+      "coverage": {
+        "scripts": 3,
+        "parsed": 3,
+        "textOnly": [],
+        "addressLists": [],
+        "skipped": [],
+        "libraryDataFrom": "2026-12-22"
+      }
+    }
+  ]
+}

@@ -1,0 +1,296 @@
+{
+  "$schema": "https://fossick.middler.io/schema/results-1.json",
+  "schema": "fossick.results/1",
+  "tool": "Fossick 0.2.0",
+  "exported": "2026-12-23T04:22:00.787Z",
+  "count": 1,
+  "results": [
+    {
+      "schema": "fossick.report/1",
+      "tool": "Fossick 0.2.0",
+      "analysedAt": "2026-12-23T04:22:00.687Z",
+      "identity": {
+        "id": "ppnbnpeolgkicgegkbkbjmhlideopiji",
+        "name": "Microsoft Single Sign On",
+        "version": "1.0.11",
+        "description": "Sign in to supported websites with your Microsoft work or school accounts on Windows and macOS platforms.",
+        "author": "",
+        "homepage": null,
+        "manifestVersion": 3,
+        "browser": "chromium",
+        "icon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAACACAYAAADDPmHLAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAALEsAACxLAaU9lqkAAAKFSURBVHhe7d0vblRRAEbx+2AkhBpCSGpai+gu0BUExV66GVRV63CV9S2iScUIFkBSCSGXV9Gk/1bQ33nyjTrnnnyZO2aWm8P9OahnXr492R4sYzzgPjobm/l3bNf3u5KOVxJsrE8NFABeRQEUAG4Ax28BCgA3gOO3AAWAG8DxW4ACwA3g+C1AAeAGcPwWoABwAzh+C1AAuAEcvwUoANwAjt8CFABuAMdvAQoAN4DjtwAFgBvA8VuAAsAN4PgtQAHgBnD8FqAAcAM4fgtQALgBHL8FKADcAI7fAhQAbgDHbwEKADeA47cABYAbwPFbgALADeD4LUAB4AZw/BagAHADOH4LUAC4ARy/BSgA3ACO3wIUAG4Ax28BCgA3gOO3AAWAG8DxW4ACwA3g+C0AHsByc7h3ITlY5rh+c7r98vi/g4+Px+ufO+PH+vkHzMdYXVjP48O/o5/Tc2GdfLQZyEAGMpCBDNwZWMbR3FA6Po05vi7/nmOe601gvLe+CC7j++9fVABzXI1vO5/Hsl747j23hz/fjfP11UfJx20AD0S8ePg5LtcADp4EcDY288/YrlfE3Rfv4B5gvwRKp/0MawEUAG4Ax28BCgA3gOO3AAWAG8DxW4ACwA3g+C1AAeAGcPwWoABwAzh+C1AAuAEcvwUoANwAjt8CFABuAMdvAQoAN4DjtwAFgBvA8VuAAsAN4PgtQAHgBnD8FqAAcAM4fgtQALgBHL8FKADcAI7fAhQAbgDHbwEKADeA47cABYAbwPFbgALADeD4LUAB4AZw/BagAHADOH4LUAC4ARy/BSgA3ACO3wIUAG4Ax28BCgA3gOO3AAWAG8DxW4ACwA3g+C1AAeAGcPz/st81R4A7EQwAAAAASUVORK5CYII="
+      },
+      "level": "moderate",
+      "access": {
+        "score": 34,
+        "level": "moderate",
+        "raw": 42,
+        "parts": [
+          {
+            "category": "content-scripts",
+            "severity": "high",
+            "points": 22,
+            "share": 18
+          },
+          {
+            "category": "permissions",
+            "severity": "high",
+            "points": 20,
+            "share": 16
+          }
+        ]
+      },
+      "code": {
+        "score": 8,
+        "level": "low",
+        "raw": 8,
+        "parts": [
+          {
+            "category": "behaviour",
+            "severity": "medium",
+            "points": 8,
+            "share": 8
+          }
+        ]
+      },
+      "decision": null,
+      "signature": {
+        "status": "store",
+        "signedBy": "Chrome Web Store",
+        "summary": "Signatures verified. Published through Chrome Web Store and unchanged since."
+      },
+      "source": {
+        "name": "ppnbnpeolgkicgegkbkbjmhlideopiji.crx",
+        "kind": "crx",
+        "size": 8243,
+        "sha256": "ac38efde7d1126b0715db1cd7e799b5ab785aa1d90a39dc0661fee547e50424a"
+      },
+      "listing": {
+        "store": "chrome",
+        "url": "https://chromewebstore.google.com/detail/ppnbnpeolgkicgegkbkbjmhlideopiji",
+        "name": "Microsoft Single Sign On",
+        "publisher": null,
+        "users": "36,000,000",
+        "rating": "1.4",
+        "updated": null
+      },
+      "capabilities": [
+        "Run its own code on every page you visit",
+        "Exchange messages with a program installed on the computer, outside the browser sandbox"
+      ],
+      "findings": [
+        {
+          "id": "permission:nativeMessaging",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "high",
+          "points": 20,
+          "title": "Can exchange messages with a program installed on the computer",
+          "detail": "Exchange messages with a program installed on the computer, outside the browser sandbox.",
+          "api": "nativeMessaging",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 45,
+              "column": 21,
+              "offset": 1104,
+              "length": 17,
+              "excerpt": "\"permissions\": [\"nativeMessaging\"]"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "content-all",
+          "axis": "access",
+          "category": "content-scripts",
+          "severity": "high",
+          "points": 20,
+          "title": "Runs its own code on every page",
+          "detail": "Content scripts load automatically on each matching page and can read what is shown and typed there.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 25,
+              "column": 5,
+              "offset": 660,
+              "length": 17,
+              "excerpt": "\"content_scripts\": ["
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "native-message",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "medium",
+          "points": 8,
+          "title": "Talks to a program on the computer",
+          "detail": "Find out which program this is and review it as well. Fossick can only see the extension's side.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "background.js",
+              "line": 14,
+              "column": 13,
+              "offset": 562,
+              "length": 600,
+              "excerpt": "chrome.runtime.sendNativeMessage("
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "content-early",
+          "axis": "access",
+          "category": "content-scripts",
+          "severity": "low",
+          "points": 2,
+          "title": "Runs before the page loads, in every frame",
+          "detail": "The scripts start first and also run inside embedded frames, such as payment and sign-in forms.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 30,
+              "column": 23,
+              "offset": 819,
+              "length": 16,
+              "excerpt": "\"run_at\": \"document_start\""
+            }
+          ],
+          "links": []
+        }
+      ],
+      "permissions": [
+        {
+          "name": "nativeMessaging",
+          "severity": "high",
+          "summary": "Exchange messages with a program installed on the computer, outside the browser sandbox.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        }
+      ],
+      "hosts": [
+        {
+          "pattern": "https://*/*",
+          "scope": "all",
+          "host": "every site",
+          "sensitive": null,
+          "from": "content script"
+        }
+      ],
+      "contentScripts": [
+        {
+          "matches": [
+            "https://*/*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "content.js"
+          ],
+          "css": [],
+          "runAt": "document_start",
+          "allFrames": true,
+          "world": "ISOLATED",
+          "scope": "all"
+        }
+      ],
+      "csp": [
+        {
+          "scope": "extension pages",
+          "declared": false,
+          "raw": "script-src 'self'; object-src 'self'",
+          "directives": [
+            {
+              "name": "script-src",
+              "values": [
+                "'self'"
+              ]
+            },
+            {
+              "name": "object-src",
+              "values": [
+                "'self'"
+              ]
+            }
+          ]
+        }
+      ],
+      "endpoints": [
+        {
+          "host": "www.office.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.office.com/"
+          ],
+          "files": [
+            "background.js"
+          ]
+        }
+      ],
+      "libraries": [],
+      "files": [
+        {
+          "path": "_metadata/verified_contents.json",
+          "size": 1859,
+          "sha256": "ed02b76e33752ab9187819911e6db55ea070abb16079e8ad5d379c92d91dd3bb"
+        },
+        {
+          "path": "background.js",
+          "size": 2481,
+          "sha256": "2c5f3b7ad75735c1195e593ced2e85d48e47eb347ad8cd95163372526cfe1f08"
+        },
+        {
+          "path": "content.js",
+          "size": 7636,
+          "sha256": "e6a82f7dc894c417d01280595903a6318a0856ac147a9771543f2b4a55abf440"
+        },
+        {
+          "path": "manifest.json",
+          "size": 1125,
+          "sha256": "8e683935775bb2ec24b4641af61e00366f724edf7d183bc6c3b202224d546b83"
+        },
+        {
+          "path": "windows128.png",
+          "size": 752,
+          "sha256": "91239c83f73e3578e84f997585996fdf6fbb19b4092f70ab81ba447e1ef73714"
+        },
+        {
+          "path": "windows16.png",
+          "size": 217,
+          "sha256": "d2aa2feb8cddba55843a7a16ab350c7584e9c1e44420dbad25552294f85ae0ae"
+        },
+        {
+          "path": "windows48.png",
+          "size": 364,
+          "sha256": "3be21907b46f3f38449509ca228dc3b747bb74b537e19faab5e24553ea2592e7"
+        }
+      ],
+      "manifest": "{\n\"update_url\": \"https://clients2.google.com/service/update2/crx\",\n\n    \"manifest_version\": 3,\n\n    \"name\": \"Microsoft Single Sign On\",\n    \"description\": \"Sign in to supported websites with your Microsoft work or school accounts on Windows and macOS platforms.\",\n    \"version\": \"1.0.11\",\n\n    \"action\": {\n        \"default_icon\": {\n            \"16\": \"windows16.png\",\n            \"48\": \"windows48.png\",\n            \"128\": \"windows128.png\"\n        },\n        \"default_title\": \"Sign in to websites with accounts on Windows and macOS\"\n    },\n\n    \"icons\": {\n        \"16\": \"windows16.png\",\n        \"48\": \"windows48.png\",\n        \"128\": \"windows128.png\"\n    },\n\n    \"content_scripts\": [\n        {\n            \"matches\": [\"https://*/*\"],\n            \"all_frames\": true,\n            \"js\": [\"content.js\"],\n            \"run_at\": \"document_start\"\n        }\n    ],\n\n    \"content_security_policy\": {\n        \"default-src\": \"none\",\n        \"script-src\": \"self\",\n        \"base-uri\": \"none\",\n        \"form-action\": \"none\"\n    },\n\n    \"background\": {\n        \"service_worker\": \"background.js\"\n    },\n\n    \"permissions\": [\"nativeMessaging\"]\n}\n",
+      "review": null,
+      "addresses": [],
+      "coverage": {
+        "scripts": 2,
+        "parsed": 2,
+        "textOnly": [],
+        "addressLists": [],
+        "skipped": [],
+        "libraryDataFrom": "2026-12-22"
+      }
+    }
+  ]
+}

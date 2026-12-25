@@ -1,0 +1,2584 @@
+{
+  "$schema": "https://fossick.middler.io/schema/results-1.json",
+  "schema": "fossick.results/1",
+  "tool": "Fossick 0.2.0",
+  "exported": "2026-12-23T04:21:44.179Z",
+  "count": 1,
+  "results": [
+    {
+      "schema": "fossick.report/1",
+      "tool": "Fossick 0.2.0",
+      "analysedAt": "2026-12-23T04:21:37.948Z",
+      "identity": {
+        "id": "ncennffkjdiamlpmcbajkmaiiiddgioo",
+        "name": "迅雷下载助手",
+        "version": "4.1.9",
+        "description": "迅雷下载助手",
+        "author": "",
+        "homepage": null,
+        "manifestVersion": 3,
+        "browser": "chromium",
+        "icon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAYAAABXAvmHAAAACXBIWXMAACE4AAAhOAFFljFgAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAOdEVYdFNvZnR3YXJlAEZpZ21hnrGWYwAABHRJREFUeAHVmj1s01oUx8+13arte68qMCZDHnpvAAnoBEw0SFQCialsMEA2JCgNSyckWqkLLKQtSAxIwFC2MiEhUSQKE2XiQyoDCHlIRkoo0LQhvpf7d3DlFNvxdZy6/UlWYzt2zv+ej3uuXUYbyOS/9FGtc4SRyDJG/USsjxJFlIWg14Lz+8StefP2DtN9lrl3Mhe+5zWNriZvtDeCyBRcTJq3/i44x9YFZC5WrmqMj9E2gAsaM2/+NY7PtoD6yLMbtI3gXFyGJ5iM+YzGO59J/2Roe1HmevVfTbf07FY1/p9uRof+0+jYPt3rdJ9WM/IGF8ZZxgRtJWD04H6DTh3USVZCOnlt1fN7grEBQxrfT1sAjHZuQLcN35vW1o+PzqxRccl7gBmxfkP+TbRkOobnsh3U29NQ1WnunUWzC1bQ5X0GJURqJ6OREx106pC/CROzVWpGw9V7U0zeWKPFEqfSUnvyImjE3Uw+/ukbOm4aBCyWhNwse1SQQNife1ujhY+c4iA3YNClE8GGg9ISpykpIAxs9/APX5lwcS5r0NcVYYtYrtQrRK8cxaL8kdmFmoxTTt8qwSOFa64MdTYkZxBI3CaxH04ASMtYvTLUYVcHL4qfOZ2/s0bvS3/eBuEyctyg3NEOCsuyHIzTU6ue9/Oi6ZAgDs/fqdLd+Zrn+fQujR5c6qI9qcawwP6j0S4l4wG8e/h/PfT3w/lUMvGwSgsfLN8fhQhUFoBYfzDcJcUxUgVh6TdYXjQNITcIp+dj3b7nF4vcFqk66g5I3tNTa6Gqj0NoDwDc2M8LAEka1XgQtnS6URIAUInaAUInbOVxoyygt5tiR6Xub0RZQGqX8iVNiRI6DsrWpHeqV5YgSvaEqB46DkoC4jYefF0he5Yekq3LxrkkDErdaLENDR4qV73FqJuCmR1tC5I6TA+m3E5DRDs84YCZHRsaSkcMcsSvO1bOgbm30eNVFUfICzl5Xj/TuT7Tu4kgIPw0HxfwOlpwr8WPcgjBpRDh1522Atryl/L+xc/CXlS9+mjZn4OIZMXozE96lNY9XaoCWuaXsjUJa6wXSs2cGyw/0YGi5w+LM8JPZB49ldtypfWqFlkAQDVyt9HNwGifmV6jOGmpL0ByYfWEmh0GLFRSMZfglhsbiBidqdpbmCcZWGfHSWydGbxwZKxiCwlazw7u15Xyphmxt5YQcvJaxdcjWH7iSUdcxN8b/6YuZNVzfQsBcXmhbQIAyiQeBmz0RpxeaKsAB3gD1cotIi4vbIoAgGqFkHJ6qbi8sGkCAELK/ZAsDi9AQJk2GeQFFvHwwuC+lsawrAlirykBsEiBJ4LeDzSDEX+jMSGeU0LAE0hsPL2OgmWxexo3qnjrvelh5DDxMNrzIBk5JnF9XjMLO6TxbJwSAokd5QWKDJ9J83a3afvu03RPQR5JTIQyjI9/mq7/v0RDDds9vJKXR0ZIiAxtTWS0iHXjwR9FOJOvZHTLysqP52ScHaCEX8NKyozEG/lSe55rPQWzwBry9RfyI/padmeVaAAAAABJRU5ErkJggg=="
+      },
+      "level": "very high",
+      "access": {
+        "score": 82,
+        "level": "very high",
+        "raw": 169,
+        "parts": [
+          {
+            "category": "sites",
+            "severity": "critical",
+            "points": 45,
+            "share": 22
+          },
+          {
+            "category": "combinations",
+            "severity": "high",
+            "points": 60,
+            "share": 29
+          },
+          {
+            "category": "permissions",
+            "severity": "high",
+            "points": 52,
+            "share": 25
+          },
+          {
+            "category": "content-scripts",
+            "severity": "medium",
+            "points": 10,
+            "share": 5
+          },
+          {
+            "category": "surface",
+            "severity": "low",
+            "points": 2,
+            "share": 1
+          }
+        ]
+      },
+      "code": {
+        "score": 21,
+        "level": "low",
+        "raw": 24,
+        "parts": [
+          {
+            "category": "behaviour",
+            "severity": "medium",
+            "points": 22,
+            "share": 19
+          },
+          {
+            "category": "remote-code",
+            "severity": "low",
+            "points": 2,
+            "share": 2
+          }
+        ]
+      },
+      "decision": null,
+      "signature": {
+        "status": "store",
+        "signedBy": "Chrome Web Store",
+        "summary": "Signatures verified. Published through Chrome Web Store and unchanged since."
+      },
+      "source": {
+        "name": "ncennffkjdiamlpmcbajkmaiiiddgioo.crx",
+        "kind": "crx",
+        "size": 6209143,
+        "sha256": "864733cd9b8955c69514676ed0910494a6a45038e7e99072f164524bae5920b5"
+      },
+      "listing": {
+        "store": "chrome",
+        "url": "https://chromewebstore.google.com/detail/ncennffkjdiamlpmcbajkmaiiiddgioo",
+        "name": "迅雷下载助手",
+        "publisher": null,
+        "users": "92,000,000",
+        "rating": "4.6",
+        "updated": null
+      },
+      "capabilities": [
+        "Read and change the pages you visit, on every site",
+        "Exchange messages with a program installed on the computer, outside the browser sandbox",
+        "Read and change cookies, including sign-in sessions, for the sites it can reach",
+        "Start, watch and change downloads",
+        "See the address and title of every open tab",
+        "Watch network requests for the sites it can reach"
+      ],
+      "findings": [
+        {
+          "id": "sites-all",
+          "axis": "access",
+          "category": "sites",
+          "severity": "critical",
+          "points": 45,
+          "title": "Can reach every site you visit",
+          "detail": "This is standing access. The extension can read and change pages, and send requests with your sign-in cookies, on any matching site without asking again. A hijacked update would inherit it.",
+          "api": null,
+          "attack": null,
+          "count": 2,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 3,
+              "column": 207,
+              "offset": 273,
+              "length": 10,
+              "excerpt": "…lt_locale\":\"zh_CN\",\"host_permissions\":[\"http://*/*\",\"https://*/*\"],\"permissions\":[\"contextMenus\",\"cookies\",\"downloads\",\"nativeMessaging\",\"storage\",\"tabs\",\"webRequest\"],\"content_sec…"
+            },
+            {
+              "path": "manifest.json",
+              "line": 3,
+              "column": 220,
+              "offset": 286,
+              "length": 11,
+              "excerpt": "…h_CN\",\"host_permissions\":[\"http://*/*\",\"https://*/*\"],\"permissions\":[\"contextMenus\",\"cookies\",\"downloads\",\"nativeMessaging\",\"storage\",\"tabs\",\"webRequest\"],\"content_security_policy\"…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:nativeMessaging",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "high",
+          "points": 20,
+          "title": "Can exchange messages with a program installed on the computer",
+          "detail": "Exchange messages with a program installed on the computer, outside the browser sandbox.",
+          "api": "nativeMessaging",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 3,
+              "column": 286,
+              "offset": 352,
+              "length": 17,
+              "excerpt": "…\":[\"contextMenus\",\"cookies\",\"downloads\",\"nativeMessaging\",\"storage\",\"tabs\",\"webRequest\"],\"content_security_policy\":{\"extension_pages\":\"script-src 'self' 'wasm-unsafe-eval'; object-…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "combo-cookies",
+          "axis": "access",
+          "category": "combinations",
+          "severity": "high",
+          "points": 20,
+          "title": "Can copy signed-in sessions from any site",
+          "detail": "Cookies plus every site means session cookies can be read and reused elsewhere, which bypasses passwords and most multi-factor sign-in.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 3,
+              "column": 264,
+              "offset": 330,
+              "length": 9,
+              "excerpt": "…s://*/*\"],\"permissions\":[\"contextMenus\",\"cookies\",\"downloads\",\"nativeMessaging\",\"storage\",\"tabs\",\"webRequest\"],\"content_security_policy\":{\"extension_pages\":\"script-src 'self' 'wasm…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "combo-webrequest",
+          "axis": "access",
+          "category": "combinations",
+          "severity": "high",
+          "points": 20,
+          "title": "Can watch web traffic on every site",
+          "detail": "webRequest plus every site exposes the addresses, headers and submitted form data of nearly all browsing.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 3,
+              "column": 321,
+              "offset": 387,
+              "length": 12,
+              "excerpt": "…ads\",\"nativeMessaging\",\"storage\",\"tabs\",\"webRequest\"],\"content_security_policy\":{\"extension_pages\":\"script-src 'self' 'wasm-unsafe-eval'; object-src 'self';\"},\"action\":{\"default_ti…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "combo-native",
+          "axis": "access",
+          "category": "combinations",
+          "severity": "high",
+          "points": 20,
+          "title": "Links web pages to a program on the computer",
+          "detail": "Reaching every site and a local program gives web content a path out of the browser sandbox. Review the native program as well.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 3,
+              "column": 286,
+              "offset": 352,
+              "length": 17,
+              "excerpt": "…\":[\"contextMenus\",\"cookies\",\"downloads\",\"nativeMessaging\",\"storage\",\"tabs\",\"webRequest\"],\"content_security_policy\":{\"extension_pages\":\"script-src 'self' 'wasm-unsafe-eval'; object-…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:cookies",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can read and change cookies",
+          "detail": "Read and change cookies, including sign-in sessions, for the sites it can reach.",
+          "api": "cookies",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 3,
+              "column": 264,
+              "offset": 330,
+              "length": 9,
+              "excerpt": "…s://*/*\"],\"permissions\":[\"contextMenus\",\"cookies\",\"downloads\",\"nativeMessaging\",\"storage\",\"tabs\",\"webRequest\"],\"content_security_policy\":{\"extension_pages\":\"script-src 'self' 'wasm…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:downloads",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can start, watch and change downloads",
+          "detail": "Start, watch and change downloads.",
+          "api": "downloads",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 3,
+              "column": 274,
+              "offset": 340,
+              "length": 11,
+              "excerpt": "…\"permissions\":[\"contextMenus\",\"cookies\",\"downloads\",\"nativeMessaging\",\"storage\",\"tabs\",\"webRequest\"],\"content_security_policy\":{\"extension_pages\":\"script-src 'self' 'wasm-unsafe-ev…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:tabs",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can see the address and title of every open tab",
+          "detail": "See the address and title of every open tab.",
+          "api": "tabs",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 3,
+              "column": 314,
+              "offset": 380,
+              "length": 6,
+              "excerpt": "…\"downloads\",\"nativeMessaging\",\"storage\",\"tabs\",\"webRequest\"],\"content_security_policy\":{\"extension_pages\":\"script-src 'self' 'wasm-unsafe-eval'; object-src 'self';\"},\"action\":{\"def…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:webRequest",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can watch network requests",
+          "detail": "Watch network requests for the sites it can reach.",
+          "api": "webRequest",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 3,
+              "column": 321,
+              "offset": 387,
+              "length": 12,
+              "excerpt": "…ads\",\"nativeMessaging\",\"storage\",\"tabs\",\"webRequest\"],\"content_security_policy\":{\"extension_pages\":\"script-src 'self' 'wasm-unsafe-eval'; object-src 'self';\"},\"action\":{\"default_ti…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "content-all",
+          "axis": "access",
+          "category": "content-scripts",
+          "severity": "medium",
+          "points": 8,
+          "title": "Runs its own code on every page",
+          "detail": "Content scripts load automatically on each matching page and can read what is shown and typed there.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 3,
+              "column": 2490,
+              "offset": 2556,
+              "length": 17,
+              "excerpt": "…pen_in_tab\":true,\"page\":\"options.html\"},\"content_scripts\":[{\"matches\":[\"http://*/*\",\"https://*/*\"],\"all_frames\":false,\"run_at\":\"document_idle\",\"css\":[\"content-scripts/multi-select.…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "native-message",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "medium",
+          "points": 8,
+          "title": "Talks to a program on the computer",
+          "detail": "Find out which program this is and review it as well. Fossick can only see the extension's side.",
+          "api": null,
+          "attack": null,
+          "count": 3,
+          "evidence": [
+            {
+              "path": "background.js",
+              "line": 1,
+              "column": 259916,
+              "offset": 259915,
+              "length": 28,
+              "excerpt": "…{return new Promise((n,r)=>{let i;try{i=Ee.runtime.connectNative(ia)}catch(c){return void r(Ro(\"NATIVE_CONNECT_FAILED\",c instanceof Error?c.message:\"Failed to connect to Thunder Na…"
+            },
+            {
+              "path": "background.js",
+              "line": 1,
+              "column": 260778,
+              "offset": 260777,
+              "length": 28,
+              "excerpt": "…ort)return this.commandPort;try{const e=Ee.runtime.connectNative(ia);return e.onDisconnect.addListener(()=>{Ee.runtime.lastError,this.commandPort=void 0}),this.commandPort=e,e}catc…"
+            },
+            {
+              "path": "background.js",
+              "line": 1,
+              "column": 275850,
+              "offset": 275849,
+              "length": 37,
+              "excerpt": "…(this.port)return this.port;try{const e=Ee.runtime.connectNative(this.hostId);return e.onMessage.addListener(this.handleMessage),e.onDisconnect.addListener(this.handleDisconnect),t…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "cookies-bulk",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "medium",
+          "points": 8,
+          "title": "Reads cookies in bulk",
+          "detail": "cookies.getAll can return every cookie the extension can reach, including session cookies. Check the filter it passes and where the result goes.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "background.js",
+              "line": 1,
+              "column": 261117,
+              "offset": 261116,
+              "length": 46,
+              "excerpt": "…ps?:$/.test(new URL(e).protocol)?(await Ee.cookies.getAll({url:e,...n?{storeId:n}:{}})).map(({name:e,value:t})=>`${e}=${t}`).join(\"; \"):t}catch{return t}}var la=u(()=>{Oe()});async…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "content-early",
+          "axis": "access",
+          "category": "content-scripts",
+          "severity": "low",
+          "points": 2,
+          "title": "Runs before the page loads, in every frame",
+          "detail": "The scripts start first and also run inside embedded frames, such as payment and sign-in forms.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 3,
+              "column": 3444,
+              "offset": 3510,
+              "length": 16,
+              "excerpt": "…lei.com/*\"],\"all_frames\":false,\"run_at\":\"document_start\",\"js\":[\"content-scripts/media-sniffer-tutorial.js\"]},{\"matches\":[\"http://*/*\",\"https://*/*\"],\"all_frames\":true,\"run_at\":\"doc…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "exposed-files",
+          "axis": "access",
+          "category": "surface",
+          "severity": "low",
+          "points": 2,
+          "title": "Any website can load some of its files",
+          "detail": "Pages can open video-src-sniff.js, image-rule-executor.js, login-success.html, logout-success.html and 2 more. That reveals the extension is installed, and framing an exposed page can trick users into clicking in it.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 3,
+              "column": 594,
+              "offset": 660,
+              "length": 26,
+              "excerpt": "…/logo-32.png\",\"48\":\"icon/logo-48.png\"}},\"web_accessible_resources\":[{\"resources\":[\"video-src-sniff.js\",\"image-rule-executor.js\",\"login-success.html\",\"logout-success.html\"],\"matches…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "request-headers",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Reads or changes request headers",
+          "detail": "Headers can carry sign-in tokens.",
+          "api": null,
+          "attack": null,
+          "count": 2,
+          "evidence": [
+            {
+              "path": "background.js",
+              "line": 1,
+              "column": 426345,
+              "offset": 426344,
+              "length": 137,
+              "excerpt": "…s:[\"page\"]})}).catch(e=>{}),function(e){Ee.webRequest.onBeforeSendHeaders.addListener(t=>{const n=jd(t.requestId);Hd(e,e=>{e.onBeforeSendHeaders?.(t,n)})},Bd,[\"requestHeaders\"]),Ee…"
+            },
+            {
+              "path": "background.js",
+              "line": 1,
+              "column": 426483,
+              "offset": 426482,
+              "length": 225,
+              "excerpt": "…eaders?.(t,n)})},Bd,[\"requestHeaders\"]),Ee.webRequest.onHeadersReceived.addListener(t=>{const n=zs(t.responseHeaders,\"content-length\");if(void 0!==n&&/^0+$/.test(n.trim()))return;c…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "html-sink",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Writes HTML built at run time",
+          "detail": "If page or server content reaches innerHTML unfiltered, it can lead to script injection. Common in ordinary code, so treat this as a pointer for manual review.",
+          "api": null,
+          "attack": null,
+          "count": 18,
+          "evidence": [
+            {
+              "path": "content-scripts/ball.js",
+              "line": 1,
+              "column": 72692,
+              "offset": 72691,
+              "length": 79,
+              "excerpt": "…(!0),n),s!==o&&(s=s.nextSibling););else{Eo.innerHTML=So(\"svg\"===r?`<svg>${e}</svg>`:\"mathml\"===r?`<math>${e}</math>`:e);const s=Eo.content;if(\"svg\"===r||\"mathml\"===r){const e=s.fir…"
+            },
+            {
+              "path": "content-scripts/big-model.js",
+              "line": 1,
+              "column": 70392,
+              "offset": 70391,
+              "length": 79,
+              "excerpt": "…(!0),n),i!==s&&(i=i.nextSibling););else{gs.innerHTML=ms(\"svg\"===r?`<svg>${e}</svg>`:\"mathml\"===r?`<math>${e}</math>`:e);const i=gs.content;if(\"svg\"===r||\"mathml\"===r){const e=i.fir…"
+            },
+            {
+              "path": "content-scripts/image-preview.js",
+              "line": 1,
+              "column": 73246,
+              "offset": 73245,
+              "length": 79,
+              "excerpt": "…(!0),n),i!==o&&(i=i.nextSibling););else{Co.innerHTML=Eo(\"svg\"===r?`<svg>${e}</svg>`:\"mathml\"===r?`<math>${e}</math>`:e);const i=Co.content;if(\"svg\"===r||\"mathml\"===r){const e=i.fir…"
+            },
+            {
+              "path": "content-scripts/install-thunder-prompt.js",
+              "line": 1,
+              "column": 83611,
+              "offset": 83610,
+              "length": 79,
+              "excerpt": "…(!0),n),s!==o&&(s=s.nextSibling););else{Ro.innerHTML=jo(\"svg\"===r?`<svg>${e}</svg>`:\"mathml\"===r?`<math>${e}</math>`:e);const s=Ro.content;if(\"svg\"===r||\"mathml\"===r){const e=s.fir…"
+            },
+            {
+              "path": "content-scripts/link-badge.js",
+              "line": 1,
+              "column": 97923,
+              "offset": 97922,
+              "length": 79,
+              "excerpt": "…(!0),n),o!==i&&(o=o.nextSibling););else{ps.innerHTML=ds(\"svg\"===r?`<svg>${e}</svg>`:\"mathml\"===r?`<math>${e}</math>`:e);const o=ps.content;if(\"svg\"===r||\"mathml\"===r){const e=o.fir…"
+            },
+            {
+              "path": "content-scripts/native-download-error.js",
+              "line": 1,
+              "column": 82921,
+              "offset": 82920,
+              "length": 79,
+              "excerpt": "…(!0),n),s!==o&&(s=s.nextSibling););else{Po.innerHTML=Fo(\"svg\"===r?`<svg>${e}</svg>`:\"mathml\"===r?`<math>${e}</math>`:e);const s=Po.content;if(\"svg\"===r||\"mathml\"===r){const e=s.fir…"
+            },
+            {
+              "path": "content-scripts/online-video-fluent-play.js",
+              "line": 1,
+              "column": 94350,
+              "offset": 94349,
+              "length": 79,
+              "excerpt": "…(!0),n),r!==o&&(r=r.nextSibling););else{Ho.innerHTML=qo(\"svg\"===i?`<svg>${e}</svg>`:\"mathml\"===i?`<math>${e}</math>`:e);const r=Ho.content;if(\"svg\"===i||\"mathml\"===i){const e=r.fir…"
+            },
+            {
+              "path": "content-scripts/online-video-overlay.js",
+              "line": 1,
+              "column": 97977,
+              "offset": 97976,
+              "length": 79,
+              "excerpt": "…(!0),n),r!==s&&(r=r.nextSibling););else{fi.innerHTML=ui(\"svg\"===o?`<svg>${e}</svg>`:\"mathml\"===o?`<math>${e}</math>`:e);const r=fi.content;if(\"svg\"===o||\"mathml\"===o){const e=r.fir…"
+            },
+            {
+              "path": "content-scripts/page-toast.js",
+              "line": 1,
+              "column": 82619,
+              "offset": 82618,
+              "length": 79,
+              "excerpt": "…(!0),n),r!==o&&(r=r.nextSibling););else{jo.innerHTML=Oo(\"svg\"===s?`<svg>${e}</svg>`:\"mathml\"===s?`<math>${e}</math>`:e);const r=jo.content;if(\"svg\"===s||\"mathml\"===s){const e=r.fir…"
+            },
+            {
+              "path": "content-scripts/rate-us.js",
+              "line": 1,
+              "column": 82024,
+              "offset": 82023,
+              "length": 79,
+              "excerpt": "…(!0),n),s!==o&&(s=s.nextSibling););else{Co.innerHTML=So(\"svg\"===r?`<svg>${e}</svg>`:\"mathml\"===r?`<math>${e}</math>`:e);const s=Co.content;if(\"svg\"===r||\"mathml\"===r){const e=s.fir…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "key-listener",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Listens for key presses",
+          "detail": "Most often used for keyboard shortcuts. It matters more in a script that runs on every page.",
+          "api": null,
+          "attack": null,
+          "count": 8,
+          "evidence": [
+            {
+              "path": "content-scripts/image-preview.js",
+              "line": 1,
+              "column": 235124,
+              "offset": 235123,
+              "length": 40,
+              "excerpt": "…,window.addEventListener(\"click\",He,!0),window.addEventListener(\"keydown\",Xe,!0),window.addEventListener(\"keyup\",Xe,!0),window.addEventListener(\"blur\",Qe),window.addEventListener(\"…"
+            },
+            {
+              "path": "content-scripts/image-preview.js",
+              "line": 1,
+              "column": 235165,
+              "offset": 235164,
+              "length": 38,
+              "excerpt": "…indow.addEventListener(\"keydown\",Xe,!0),window.addEventListener(\"keyup\",Xe,!0),window.addEventListener(\"blur\",Qe),window.addEventListener(\"pagehide\",Qe),window.addEventListener(\"sc…"
+            },
+            {
+              "path": "content-scripts/multi-select.js",
+              "line": 1,
+              "column": 69693,
+              "offset": 69692,
+              "length": 61,
+              "excerpt": "…Listener(\"resize\",this.handlers.resize),document.addEventListener(\"keydown\",this.handlers.keydown,!0),document.addEventListener(\"wheel\",this.handlers.wheel,{capture:!0,passive:!1})…"
+            },
+            {
+              "path": "content-scripts/multi-select.js",
+              "line": 1,
+              "column": 87914,
+              "offset": 87913,
+              "length": 509,
+              "excerpt": "…\"pointerleave\",()=>{r=null},{signal:n}),document.addEventListener(\"keydown\",t=>{if(!t.shiftKey||t.ctrlKey||t.altKey||t.metaKey)return;const n=e.get(t.key.toLowerCase());n?.isEnable…"
+            },
+            {
+              "path": "content-scripts/source-list.js",
+              "line": 1,
+              "column": 27045,
+              "offset": 27044,
+              "length": 509,
+              "excerpt": "…\"pointerleave\",()=>{r=null},{signal:n}),document.addEventListener(\"keydown\",t=>{if(!t.shiftKey||t.ctrlKey||t.altKey||t.metaKey)return;const n=e.get(t.key.toLowerCase());n?.isEnable…"
+            },
+            {
+              "path": "chunks/xl-player-BVFOvr-C.js",
+              "line": 1,
+              "column": 823029,
+              "offset": 823028,
+              "length": 55,
+              "excerpt": "…ventListener(\"mouseleave\",this.dragEnd),document.addEventListener(\"keydown\",this.keydownHandle)},unbindEvent:function(){document.removeEventListener(\"touchmove\",this.dragMove),docu…"
+            },
+            {
+              "path": "chunks/xl-player-BVFOvr-C.js",
+              "line": 1,
+              "column": 850993,
+              "offset": 850992,
+              "length": 39,
+              "excerpt": "…er(\"dblclick\",()=>{te.value=!te.value}),document.addEventListener(\"keydown\",xt),document.addEventListener(\"keyup\",It),window.addEventListener(\"blur\",kt)});const Ht=(0,je.default)(f…"
+            },
+            {
+              "path": "chunks/xl-player-BVFOvr-C.js",
+              "line": 1,
+              "column": 851033,
+              "offset": 851032,
+              "length": 37,
+              "excerpt": "…document.addEventListener(\"keydown\",xt),document.addEventListener(\"keyup\",It),window.addEventListener(\"blur\",kt)});const Ht=(0,je.default)(function(){try{window.xl_pan_video_viewer…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "eval",
+          "axis": "code",
+          "category": "remote-code",
+          "severity": "low",
+          "points": 2,
+          "title": "Runs text as code",
+          "detail": "eval or the Function constructor turns a string into running code. If that string can come from a server or a page, so can the behaviour. This extension's policy blocks it on its own pages, so these are probably unused library fallbacks.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "chunks/xl-player-BVFOvr-C.js",
+              "line": 1,
+              "column": 787051,
+              "offset": 787050,
+              "length": 21,
+              "excerpt": "….get(e));const{code:u}=t.compile(e,l),c=new Function(\"Vue\",u)(a);return c._rc=!0,o[n]=c}n.registerRuntimeCompiler(l),e.compile=l,Object.keys(n).forEach(function(t){\"default\"===t||O…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "wasm",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "info",
+          "points": 0,
+          "title": "Runs WebAssembly",
+          "detail": "Compiled code is much harder to review than JavaScript, and Fossick does not analyse it.",
+          "api": null,
+          "attack": null,
+          "count": 4,
+          "evidence": [
+            {
+              "path": "assets/pages/xl-player/lib/TAppDecoderStatic.js",
+              "line": 1,
+              "column": 13090,
+              "offset": 13089,
+              "length": 28,
+              "excerpt": "…){return u()})).then(function(e){return WebAssembly.instantiate(e,t)}).then(e,function(e){err(\"failed to asynchronously prepare wasm: \"+e),abort(e)})}return Module.wasmBinary||\"fun…"
+            },
+            {
+              "path": "assets/pages/xl-player/lib/TAppDecoderStatic.js",
+              "line": 1,
+              "column": 13323,
+              "offset": 13322,
+              "length": 72,
+              "excerpt": "…taURI(r)||\"function\"!=typeof fetch?s(i):WebAssembly.instantiateStreaming(fetch(r,{credentials:\"same-origin\"}),t).then(i,function(e){err(\"wasm streaming compile failed: \"+e),err(\"fa…"
+            },
+            {
+              "path": "assets/pages/xl-player/lib/libffmpeg.js",
+              "line": 1,
+              "column": 12641,
+              "offset": 12640,
+              "length": 28,
+              "excerpt": "…BinaryPromise().then(function(e){return WebAssembly.instantiate(e,r)}).then(e,function(e){err(\"failed to asynchronously prepare wasm: \"+e),abort(e)})}if(addRunDependency(\"wasm-inst…"
+            },
+            {
+              "path": "assets/pages/xl-player/lib/libffmpeg.js",
+              "line": 1,
+              "column": 13157,
+              "offset": 13156,
+              "length": 37,
+              "excerpt": "…\"same-origin\"}).then(function(e){return WebAssembly.instantiateStreaming(e,r).then(t,function(e){err(\"wasm streaming compile failed: \"+e),err(\"falling back to ArrayBuffer instantia…"
+            }
+          ],
+          "links": []
+        }
+      ],
+      "permissions": [
+        {
+          "name": "nativeMessaging",
+          "severity": "high",
+          "summary": "Exchange messages with a program installed on the computer, outside the browser sandbox.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "cookies",
+          "severity": "medium",
+          "summary": "Read and change cookies, including sign-in sessions, for the sites it can reach.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "downloads",
+          "severity": "medium",
+          "summary": "Start, watch and change downloads.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "tabs",
+          "severity": "medium",
+          "summary": "See the address and title of every open tab.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        },
+        {
+          "name": "webRequest",
+          "severity": "medium",
+          "summary": "Watch network requests for the sites it can reach.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "contextMenus",
+          "severity": "info",
+          "summary": "Add items to the right-click menu.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "storage",
+          "severity": "info",
+          "summary": "Save its own settings.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        }
+      ],
+      "hosts": [
+        {
+          "pattern": "http://*/*",
+          "scope": "all",
+          "host": "every site",
+          "sensitive": null,
+          "from": "host permission"
+        },
+        {
+          "pattern": "https://*/*",
+          "scope": "all",
+          "host": "every site",
+          "sensitive": null,
+          "from": "host permission"
+        },
+        {
+          "pattern": "http://*/*",
+          "scope": "all",
+          "host": "every site",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "https://*/*",
+          "scope": "all",
+          "host": "every site",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "*://*.hf-mirror.com/*",
+          "scope": "site",
+          "host": "*.hf-mirror.com",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "*://*.huggingface.co/*",
+          "scope": "site",
+          "host": "*.huggingface.co",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "*://*.modelscope.cn/*",
+          "scope": "site",
+          "host": "*.modelscope.cn",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "*://*.pc.xunlei.com/*",
+          "scope": "site",
+          "host": "*.pc.xunlei.com",
+          "sensitive": null,
+          "from": "content script"
+        }
+      ],
+      "contentScripts": [
+        {
+          "matches": [
+            "http://*/*",
+            "https://*/*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "content-scripts/ball.js",
+            "content-scripts/install-thunder-prompt.js",
+            "content-scripts/link-badge.js",
+            "content-scripts/multi-select.js",
+            "content-scripts/native-download-error.js",
+            "content-scripts/online-video-fluent-play.js",
+            "content-scripts/page-toast.js",
+            "content-scripts/rate-us.js",
+            "content-scripts/resource-feedback.js",
+            "content-scripts/source-list.js"
+          ],
+          "css": [
+            "content-scripts/multi-select.css"
+          ],
+          "runAt": "document_idle",
+          "allFrames": false,
+          "world": "ISOLATED",
+          "scope": "all"
+        },
+        {
+          "matches": [
+            "*://*.hf-mirror.com/*",
+            "*://*.huggingface.co/*",
+            "*://*.modelscope.cn/*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "content-scripts/big-model.js"
+          ],
+          "css": [],
+          "runAt": "document_idle",
+          "allFrames": false,
+          "world": "ISOLATED",
+          "scope": "site"
+        },
+        {
+          "matches": [
+            "http://*/*",
+            "https://*/*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "content-scripts/image-preview.js",
+            "content-scripts/online-video-overlay.js",
+            "content-scripts/online-video-sniff.js"
+          ],
+          "css": [],
+          "runAt": "document_idle",
+          "allFrames": true,
+          "world": "ISOLATED",
+          "scope": "all"
+        },
+        {
+          "matches": [
+            "*://*.pc.xunlei.com/*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "content-scripts/media-sniffer-tutorial.js"
+          ],
+          "css": [],
+          "runAt": "document_start",
+          "allFrames": false,
+          "world": "ISOLATED",
+          "scope": "site"
+        },
+        {
+          "matches": [
+            "http://*/*",
+            "https://*/*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "content-scripts/sniff.js"
+          ],
+          "css": [],
+          "runAt": "document_start",
+          "allFrames": true,
+          "world": "ISOLATED",
+          "scope": "all"
+        },
+        {
+          "matches": [
+            "http://*/*",
+            "https://*/*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "content-scripts/takeover-toast.js"
+          ],
+          "css": [],
+          "runAt": "document_start",
+          "allFrames": false,
+          "world": "ISOLATED",
+          "scope": "all"
+        }
+      ],
+      "csp": [
+        {
+          "scope": "extension pages",
+          "declared": true,
+          "raw": "script-src 'self' 'wasm-unsafe-eval'; object-src 'self';",
+          "directives": [
+            {
+              "name": "script-src",
+              "values": [
+                "'self'",
+                "'wasm-unsafe-eval'"
+              ]
+            },
+            {
+              "name": "object-src",
+              "values": [
+                "'self'"
+              ]
+            }
+          ]
+        }
+      ],
+      "endpoints": [
+        {
+          "host": "api-risk-pan.xunlei.com",
+          "called": true,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://api-risk-pan.xunlei.com/risk/v1/check"
+          ],
+          "files": [
+            "background.js"
+          ]
+        },
+        {
+          "host": "feature-x-xluser.xunlei.com",
+          "called": true,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://feature-x-xluser.xunlei.com/v1/experiments"
+          ],
+          "files": [
+            "background.js"
+          ]
+        },
+        {
+          "host": "a.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://a.com/"
+          ],
+          "files": [
+            "chunks/xl-player-BVFOvr-C.js"
+          ]
+        },
+        {
+          "host": "chromewebstore.google.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://chromewebstore.google.com/detail/ncennffkjdiamlpmcbajkmaiiiddgioo"
+          ],
+          "files": [
+            "background.js",
+            "content-scripts/big-model.js",
+            "content-scripts/image-preview.js"
+          ]
+        },
+        {
+          "host": "client-version-quality.xunlei.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://client-version-quality.xunlei.com/ci/v1/public/versionManage/versionList"
+          ],
+          "files": [
+            "background.js"
+          ]
+        },
+        {
+          "host": "datatracker.ietf.org",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://datatracker.ietf.org/doc/html/draft-pantos-hls-rfc8216bis-09"
+          ],
+          "files": [
+            "chunks/xl-player-BVFOvr-C.js"
+          ]
+        },
+        {
+          "host": "down.sandai.net",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://down.sandai.net/mac/thunder.dmg",
+            "https://down.sandai.net/thunder11/XunLeiWebSetup_extrecall.exe"
+          ],
+          "files": [
+            "background.js",
+            "content-scripts/ball.js",
+            "content-scripts/big-model.js"
+          ]
+        },
+        {
+          "host": "edith.xiaohongshu.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://edith.xiaohongshu.com/api/sns/web/v1/feed"
+          ],
+          "files": [
+            "background.js",
+            "content-scripts/image-preview.js",
+            "chunks/useImagePreviewSettings-DvMeP_8L.js"
+          ]
+        },
+        {
+          "host": "ext.se.360.cn",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://ext.se.360.cn/"
+          ],
+          "files": [
+            "background.js",
+            "content-scripts/big-model.js",
+            "content-scripts/image-preview.js"
+          ]
+        },
+        {
+          "host": "git.io",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://git.io/vMpjB"
+          ],
+          "files": [
+            "chunks/xl-player-BVFOvr-C.js"
+          ]
+        },
+        {
+          "host": "github.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://github.com/wxt-dev/wxt/issues/371",
+            "https://github.com/videojs/video.js/issues/2617",
+            "https://github.com/mbebenita/Broadway/blob/master/Player/canvas.js"
+          ],
+          "files": [
+            "background.js",
+            "content-scripts/ball.js",
+            "content-scripts/big-model.js"
+          ]
+        },
+        {
+          "host": "huaban.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://huaban.com/v3/boards/%boardId%/pins",
+            "https://huaban.com/v3/search/scene"
+          ],
+          "files": [
+            "background.js",
+            "content-scripts/image-preview.js",
+            "chunks/useImagePreviewSettings-DvMeP_8L.js"
+          ]
+        },
+        {
+          "host": "i.pinimg.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://i.pinimg.com/736x/"
+          ],
+          "files": [
+            "background.js",
+            "content-scripts/image-preview.js",
+            "chunks/useImagePreviewSettings-DvMeP_8L.js"
+          ]
+        },
+        {
+          "host": "i.xunlei.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://i.xunlei.com/center/account/personal/oauth/"
+          ],
+          "files": [
+            "background.js",
+            "content-scripts/online-video-fluent-play.js",
+            "content-scripts/source-list.js"
+          ]
+        },
+        {
+          "host": "image-cdn.tuchong.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://image-cdn.tuchong.com/weili/smh/$1.jpeg"
+          ],
+          "files": [
+            "background.js",
+            "content-scripts/image-preview.js",
+            "chunks/useImagePreviewSettings-DvMeP_8L.js"
+          ]
+        },
+        {
+          "host": "img2.huashi6.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://img2.huashi6.com/$1"
+          ],
+          "files": [
+            "background.js",
+            "content-scripts/image-preview.js",
+            "chunks/useImagePreviewSettings-DvMeP_8L.js"
+          ]
+        },
+        {
+          "host": "m2cdn.playergo.top",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://m2cdn.playergo.top//playlist.m3u8?fanhao=&t=",
+            "https://m2cdn.playergo.top//playlist.m3u8?fanhao=",
+            "https://m2cdn.playergo.top/"
+          ],
+          "files": [
+            "video-src-sniff.js"
+          ]
+        },
+        {
+          "host": "microsoftedge.microsoft.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://microsoftedge.microsoft.com/addons/detail/popomkonnjgcdagdhgcpcekbdeoibglc"
+          ],
+          "files": [
+            "background.js",
+            "content-scripts/big-model.js",
+            "content-scripts/image-preview.js"
+          ]
+        },
+        {
+          "host": "new.xlkf.xunlei.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://new.xlkf.xunlei.com/live800/chatClient/chatbox.jsp?companyID=8950&configID=202&enterurl=&pagereferrer=BrowserPlugin.com&chatfrom=web&BrowserPlugin=BrowserPlugin"
+          ],
+          "files": [
+            "background.js",
+            "content-scripts/ball.js",
+            "content-scripts/big-model.js"
+          ]
+        },
+        {
+          "host": "pay.xunlei.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://pay.xunlei.com/pages/2020/web-pay-center/"
+          ],
+          "files": [
+            "content-scripts/online-video-fluent-play.js",
+            "chunks/xl-player-BVFOvr-C.js",
+            "chunks/auth-profile-C4kvkTDU.js"
+          ]
+        },
+        {
+          "host": "pc.xunlei.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://pc.xunlei.com/browser_extension_feedback",
+            "https://pc.xunlei.com/browser_extension_tutorial"
+          ],
+          "files": [
+            "background.js",
+            "content-scripts/ball.js",
+            "content-scripts/big-model.js"
+          ]
+        },
+        {
+          "host": "rcv-xldc.xunlei.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://rcv-xldc.xunlei.com/sync_data"
+          ],
+          "files": [
+            "background.js"
+          ]
+        },
+        {
+          "host": "rt.huashi6.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://rt.huashi6.com/front/works/detail"
+          ],
+          "files": [
+            "background.js",
+            "content-scripts/image-preview.js",
+            "chunks/useImagePreviewSettings-DvMeP_8L.js"
+          ]
+        },
+        {
+          "host": "static-xl.a.88cdn.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://static-xl.a.88cdn.com/json/xl_chrome_ext_config.json",
+            "https://static-xl.a.88cdn.com/json/xl_chrome_ext_image_preview.json"
+          ],
+          "files": [
+            "background.js",
+            "content-scripts/ball.js",
+            "content-scripts/big-model.js"
+          ]
+        },
+        {
+          "host": "stock.tuchong.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://stock.tuchong.com/api/topic"
+          ],
+          "files": [
+            "background.js",
+            "content-scripts/image-preview.js",
+            "chunks/useImagePreviewSettings-DvMeP_8L.js"
+          ]
+        },
+        {
+          "host": "test.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://test.com/"
+          ],
+          "files": [
+            "background.js",
+            "content-scripts/online-video-fluent-play.js",
+            "content-scripts/source-list.js"
+          ]
+        },
+        {
+          "host": "web-vod-xdrive.xunlei.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://web-vod-xdrive.xunlei.com/ts_downloader"
+          ],
+          "files": [
+            "chunks/xl-player-BVFOvr-C.js"
+          ]
+        },
+        {
+          "host": "www.pinterest.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.pinterest.com/resource/BoardFeedResource/get/"
+          ],
+          "files": [
+            "background.js",
+            "content-scripts/image-preview.js",
+            "chunks/useImagePreviewSettings-DvMeP_8L.js"
+          ]
+        },
+        {
+          "host": "www.pixiv.net",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.pixiv.net/ajax/illust/%illustId%/pages"
+          ],
+          "files": [
+            "background.js",
+            "content-scripts/image-preview.js",
+            "chunks/useImagePreviewSettings-DvMeP_8L.js"
+          ]
+        },
+        {
+          "host": "wxt.dev",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://wxt.dev/guide/go-further/testing.html"
+          ],
+          "files": [
+            "background.js",
+            "content-scripts/ball.js",
+            "content-scripts/big-model.js"
+          ]
+        },
+        {
+          "host": "x-api-pan.xunlei.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://x-api-pan.xunlei.com/drive/v1"
+          ],
+          "files": [
+            "background.js",
+            "content-scripts/ball.js",
+            "content-scripts/big-model.js"
+          ]
+        },
+        {
+          "host": "xluser-ssl.xunlei.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://xluser-ssl.xunlei.com/"
+          ],
+          "files": [
+            "background.js",
+            "content-scripts/online-video-fluent-play.js",
+            "content-scripts/source-list.js"
+          ]
+        },
+        {
+          "host": "xluser2-ssl.xunlei.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://xluser2-ssl.xunlei.com/"
+          ],
+          "files": [
+            "background.js",
+            "content-scripts/online-video-fluent-play.js",
+            "content-scripts/source-list.js"
+          ]
+        },
+        {
+          "host": "xluser3-ssl.xunlei.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://xluser3-ssl.xunlei.com/"
+          ],
+          "files": [
+            "background.js",
+            "content-scripts/online-video-fluent-play.js",
+            "content-scripts/source-list.js"
+          ]
+        },
+        {
+          "host": "developer.mozilla.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "https://developer.mozilla.org/en-US/docs/Web/API/Element/attachShadow"
+          ],
+          "files": [
+            "content-scripts/ball.js",
+            "content-scripts/big-model.js",
+            "content-scripts/image-preview.js"
+          ]
+        },
+        {
+          "host": "example.com",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "https://example.com/"
+          ],
+          "files": [
+            "chunks/xl-player-BVFOvr-C.js"
+          ]
+        },
+        {
+          "host": "tools.ietf.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "https://tools.ietf.org/html/draft-pantos-http-live-streaming-23"
+          ],
+          "files": [
+            "chunks/xl-player-BVFOvr-C.js"
+          ]
+        },
+        {
+          "host": "v3-migration.vuejs.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "https://v3-migration.vuejs.org/breaking-changes/custom-elements-interop.html",
+            "https://v3-migration.vuejs.org/breaking-changes/v-model.html",
+            "https://v3-migration.vuejs.org/breaking-changes/v-bind.html",
+            "https://v3-migration.vuejs.org/breaking-changes/v-on-native-modifier-removed.html",
+            "https://v3-migration.vuejs.org/breaking-changes/v-if-v-for.html"
+          ],
+          "files": [
+            "chunks/xl-player-BVFOvr-C.js"
+          ]
+        },
+        {
+          "host": "vuejs.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "https://vuejs.org/error-reference/"
+          ],
+          "files": [
+            "content-scripts/ball.js",
+            "content-scripts/big-model.js",
+            "content-scripts/image-preview.js"
+          ]
+        },
+        {
+          "host": "www.w3.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "http://www.w3.org/2000/svg",
+            "http://www.w3.org/1999/xhtml",
+            "http://www.w3.org/1999/xlink",
+            "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd",
+            "http://www.w3.org/1998/Math/MathML"
+          ],
+          "files": [
+            "assets/pages/connection-exception/status-warning.svg",
+            "assets/pages/connection-exception/tip-info.svg",
+            "assets/pages/options/add.svg"
+          ]
+        }
+      ],
+      "libraries": [
+        {
+          "name": "vue",
+          "version": "3.5.43",
+          "path": "content-scripts/ball.js",
+          "detectedBy": "file content",
+          "vulnerabilities": []
+        },
+        {
+          "name": "vue",
+          "version": "3.5.43",
+          "path": "content-scripts/big-model.js",
+          "detectedBy": "file content",
+          "vulnerabilities": []
+        },
+        {
+          "name": "vue",
+          "version": "3.5.43",
+          "path": "content-scripts/image-preview.js",
+          "detectedBy": "file content",
+          "vulnerabilities": []
+        },
+        {
+          "name": "vue",
+          "version": "3.5.43",
+          "path": "content-scripts/install-thunder-prompt.js",
+          "detectedBy": "file content",
+          "vulnerabilities": []
+        },
+        {
+          "name": "vue",
+          "version": "3.5.43",
+          "path": "content-scripts/link-badge.js",
+          "detectedBy": "file content",
+          "vulnerabilities": []
+        },
+        {
+          "name": "vue",
+          "version": "3.5.43",
+          "path": "content-scripts/native-download-error.js",
+          "detectedBy": "file content",
+          "vulnerabilities": []
+        },
+        {
+          "name": "vue",
+          "version": "3.5.43",
+          "path": "content-scripts/online-video-fluent-play.js",
+          "detectedBy": "file content",
+          "vulnerabilities": []
+        },
+        {
+          "name": "vue",
+          "version": "3.5.43",
+          "path": "content-scripts/online-video-overlay.js",
+          "detectedBy": "file content",
+          "vulnerabilities": []
+        },
+        {
+          "name": "vue",
+          "version": "3.5.43",
+          "path": "content-scripts/page-toast.js",
+          "detectedBy": "file content",
+          "vulnerabilities": []
+        },
+        {
+          "name": "vue",
+          "version": "3.5.43",
+          "path": "content-scripts/rate-us.js",
+          "detectedBy": "file content",
+          "vulnerabilities": []
+        },
+        {
+          "name": "vue",
+          "version": "3.5.43",
+          "path": "content-scripts/resource-feedback.js",
+          "detectedBy": "file content",
+          "vulnerabilities": []
+        },
+        {
+          "name": "vue",
+          "version": "3.5.43",
+          "path": "content-scripts/source-list.js",
+          "detectedBy": "file content",
+          "vulnerabilities": []
+        },
+        {
+          "name": "vue",
+          "version": "3.5.43",
+          "path": "content-scripts/takeover-toast.js",
+          "detectedBy": "file content",
+          "vulnerabilities": []
+        }
+      ],
+      "files": [
+        {
+          "path": "_locales/zh_CN/messages.json",
+          "size": 1012,
+          "sha256": "7dfb3265c26665397a3543ca624e89f57a76eb8d29db4cab23ad3f7509694f0e"
+        },
+        {
+          "path": "_locales/zh_TW/messages.json",
+          "size": 1011,
+          "sha256": "8089abc86945460d41f2697a40d6e4954a16fc45e6078d42a0b34dda8b685bce"
+        },
+        {
+          "path": "_metadata/verified_contents.json",
+          "size": 27826,
+          "sha256": "b9fa766d6eaa465c36281903aecbee2309094e350fbb084ac2f53f53eb6e61a3"
+        },
+        {
+          "path": "assets/connection-exception-Cc_0aSvW.css",
+          "size": 46730,
+          "sha256": "5459d132224fc9a6341e92f4c9294c8d3f4d438e58b6551978fe1da3882e7af9"
+        },
+        {
+          "path": "assets/content/ball/ball-close-default.svg",
+          "size": 1228,
+          "sha256": "2522959a7a8cb6d5af35d69b78d1d7a6cf41da263916ffdc1873e68fb4a4afa7"
+        },
+        {
+          "path": "assets/content/ball/ball-close-hover.svg",
+          "size": 1228,
+          "sha256": "dc1c231f147efe2930772194037ea7bdd9555e47c11ea4ef3a42bd9f0704cb24"
+        },
+        {
+          "path": "assets/content/ball/ball-sniff.svg",
+          "size": 2495,
+          "sha256": "3ae7017707d4a55681024fa87634a056851b4861ed06cf24011960fe3e3e192f"
+        },
+        {
+          "path": "assets/content/ball/ball-stick-left.svg",
+          "size": 2330,
+          "sha256": "524ee95ec965455ff8ed2cf2ee3b05e017ff0f9d78a0499ce95dac0d23ae23b5"
+        },
+        {
+          "path": "assets/content/ball/ball-stick-right.svg",
+          "size": 2317,
+          "sha256": "813d674a61bd4055c707e3f7be487154c059ac59a8ad3e2f06dbd890bbfa8f08"
+        },
+        {
+          "path": "assets/content/big-model/bird.svg",
+          "size": 1781,
+          "sha256": "5720250e4ae199aea436cf4eeb18c7adddee4d9d6557073dc6ebbb0cecf07a37"
+        },
+        {
+          "path": "assets/content/image-preview/icons/arror.svg",
+          "size": 343,
+          "sha256": "7cdc02330180d930d2ba842861047e0db84a7f66e5840ddbbadb81bef509028a"
+        },
+        {
+          "path": "assets/content/image-preview/icons/download.svg",
+          "size": 1145,
+          "sha256": "e4fb6d087bc59ab50f60aa47fd430c28ea525dcb479cfc66b071f51da03b03c3"
+        },
+        {
+          "path": "assets/content/image-preview/icons/preview-spinner.svg",
+          "size": 310,
+          "sha256": "073468d0c6c4f9f9674f849473db5fe360bf16b39f733e3f256571dbb005ed79"
+        },
+        {
+          "path": "assets/content/image-preview/image-preview.webm",
+          "size": 332897,
+          "sha256": "d88723db9f9c68c716e44d4bbe7d9d7c884601d042848c5719dd581d313a4580"
+        },
+        {
+          "path": "assets/content/install-thunder-prompt/background.png",
+          "size": 16559,
+          "sha256": "f369c3dfce821fc844382833d64123462a5f35ead80e0858f0f44787fbd9ee82"
+        },
+        {
+          "path": "assets/content/install-thunder-prompt/player.svg",
+          "size": 2295,
+          "sha256": "39fee2cdba373c492bf5efa946d0fd516f8a2be80071247eb9f777b93d020ff0"
+        },
+        {
+          "path": "assets/content/install-thunder-prompt/speedup.svg",
+          "size": 2620,
+          "sha256": "4c5532ef2bddd314ee598c071a4075296a6e57439919e9eb2d7dd5ba1061d25b"
+        },
+        {
+          "path": "assets/content/install-thunder-prompt/sync.svg",
+          "size": 3143,
+          "sha256": "4cf103d3e43f5dc1631614f5032487605247391af5b125777400143e6fd132e3"
+        },
+        {
+          "path": "assets/content/link-badge/play-icon.svg",
+          "size": 582,
+          "sha256": "dc64976ec9822498524b51ba2f00e33fa3c5f21035e43b6b37baaf88b7029b58"
+        },
+        {
+          "path": "assets/content/online-video/fluent-play/close.svg",
+          "size": 276,
+          "sha256": "4f466a9b7cb3cfbb5da7e8c90333c314df9327d8c20155940856983eac76ee37"
+        },
+        {
+          "path": "assets/content/online-video/fluent-play/fluent-play-halo.svg",
+          "size": 737,
+          "sha256": "4dcf9964f0b4933052a15028a63d13b4c9a95764b706dacc825c63467e4c5b80"
+        },
+        {
+          "path": "assets/content/online-video/fluent-play/fluent-play.svg",
+          "size": 630,
+          "sha256": "2b2f72d84e8844d0eeab81efe77a94718784bc8ad77b0711343d5fa463958293"
+        },
+        {
+          "path": "assets/content/online-video/fluent-play/fluent-video-icon.png",
+          "size": 1429,
+          "sha256": "342301fb0ac18a3b1b6ac0ce852e7fffed6f4e8a19492148efbf522a0d03c68c"
+        },
+        {
+          "path": "assets/content/online-video/fluent-play/info.svg",
+          "size": 972,
+          "sha256": "96db9e0bad2216b38f5b9d751700666224eef9c9e2e304acdcac36caed53d1e1"
+        },
+        {
+          "path": "assets/content/online-video/fluent-play/logo.svg",
+          "size": 3698,
+          "sha256": "44fe071ceca61e07c38bc6c7c1e0b0fe71da776671f18f6b0c979b15f7debc80"
+        },
+        {
+          "path": "assets/content/online-video/fluent-play/privilege-fluent-icon.png",
+          "size": 5866,
+          "sha256": "c58babf6c5df42e57448b3c62aa743581542c6cb4620921a1f539227c5306710"
+        },
+        {
+          "path": "assets/content/online-video/fluent-play/privilege-pan-icon.png",
+          "size": 2422,
+          "sha256": "386bdf33c8d6ce841b4b662a37631a937aab6ea9da94a85e027e99fe0a100cd2"
+        },
+        {
+          "path": "assets/content/online-video/fluent-play/success.svg",
+          "size": 885,
+          "sha256": "76db01b9e1826fbdb4a62252254d2873f2332188112e357d829f2d48bf3073ee"
+        },
+        {
+          "path": "assets/content/online-video/video-tag/screen-cast-icon.svg",
+          "size": 909,
+          "sha256": "82dca0bd456523bd43bae96874040c256124667a44d4deb41dc4d29ee25fbc0c"
+        },
+        {
+          "path": "assets/content/page-toast/info.png",
+          "size": 304,
+          "sha256": "d1e27e6e08ab8b1b6dbc21ee6450fc8bfd383a9e7c4a4d12a9f1ff4893abad94"
+        },
+        {
+          "path": "assets/content/resource-feedback/feedback-qrcode.png",
+          "size": 130278,
+          "sha256": "bce6f09aff69f7b509f1f36fe43ababe5f3533090735edfe4cddcca1f83c4d61"
+        },
+        {
+          "path": "assets/content/resource-feedback/icons/success-circle.svg",
+          "size": 522,
+          "sha256": "1037c342e3758a096b04507d7643f66bde1f146759ae1e8058c1cd57c48c8436"
+        },
+        {
+          "path": "assets/content/source-list/empty.svg",
+          "size": 1154409,
+          "sha256": "0c654159fb354891e3a10a66a29c929e89840540dea5390ab9ad5c889688084a"
+        },
+        {
+          "path": "assets/content/source-list/icons/arrow-down.svg",
+          "size": 573,
+          "sha256": "df5e3b45eff0180301ef0ab5d36ab8305af250eab2f42cca22770ac7cfa9abae"
+        },
+        {
+          "path": "assets/content/source-list/icons/arrow-left.svg",
+          "size": 446,
+          "sha256": "a2238b678a31513f4e3dd643ee7f7ab9b7acda948311cd4fad5b35a45545b496"
+        },
+        {
+          "path": "assets/content/source-list/icons/checked.svg",
+          "size": 737,
+          "sha256": "460d4efef519d08a6e87d7dcfcbfd2b905639195966a0429f44016d4b3363d56"
+        },
+        {
+          "path": "assets/content/source-list/icons/header-close.svg",
+          "size": 648,
+          "sha256": "1b5d12176b81052ad7357ca6c3f62f5bc5d6b80f12e7376392f165d13554fffc"
+        },
+        {
+          "path": "assets/content/source-list/icons/header-feedback.svg",
+          "size": 1390,
+          "sha256": "d5cb9ad6084e3cbbc193dcb4e8a4242f3389f22110e46ab448bc17d2712d7d07"
+        },
+        {
+          "path": "assets/content/source-list/icons/header-selection-download.svg",
+          "size": 2947,
+          "sha256": "f77abd81de225865495061f0f154428b9aecef46f9dae9a6613e1f85b032b4a2"
+        },
+        {
+          "path": "assets/content/source-list/icons/header-settings.svg",
+          "size": 1572,
+          "sha256": "d440e32a96517233fbb6d6a49952d5aacf6a450367ffbb3ba87c17ae1227353a"
+        },
+        {
+          "path": "assets/content/source-list/icons/header-title-arrow.svg",
+          "size": 905,
+          "sha256": "ce49c0cd7b9aee45ac61abeed7ef0f210a8b74dae796da4bd5a0b06b1615b480"
+        },
+        {
+          "path": "assets/content/source-list/icons/header-user.svg",
+          "size": 1393,
+          "sha256": "e0c5d7aaad975dbc2de4fecdf13b5da8d73ba1b3961fc46dce265b18af8e6363"
+        },
+        {
+          "path": "assets/content/source-list/icons/unchecked-all.svg",
+          "size": 556,
+          "sha256": "6923ee1dad4b5a634df9ae044fd595cdf82b99e47ab4b87a532d8b866a9f7c5b"
+        },
+        {
+          "path": "assets/content/source-list/icons/unchecked.svg",
+          "size": 426,
+          "sha256": "7b720656e26bf3c5dfaa6752aff47b036768ce5445fc278955546e4800470cf2"
+        },
+        {
+          "path": "assets/content/source-list/source-list-auto-takeover.png",
+          "size": 43643,
+          "sha256": "0f7d395187c5a61bd8507a553a58b6605878130071bf73e0b39dd7b1089783d4"
+        },
+        {
+          "path": "assets/content/source-list/source-list-selection-download.png",
+          "size": 31575,
+          "sha256": "0399eb56a647ca454b6701de2920d58e195e1c67deea4732e66bbfa71a08fbb9"
+        },
+        {
+          "path": "assets/content/source-list/source-list-sniffer.png",
+          "size": 44971,
+          "sha256": "21412bb17fc688e453c5c0467ddd04d5947a4e504f4cb06a603113dc526c7055"
+        },
+        {
+          "path": "assets/content/takeover-toast/icons/close.svg",
+          "size": 650,
+          "sha256": "f42baf8ee5b7605eeb7e018458a5c84ab703d8d856d685804025cda1787d4bbf"
+        },
+        {
+          "path": "assets/content/takeover-toast/icons/more.svg",
+          "size": 637,
+          "sha256": "5bdbd78f8f64b5ff75425fe9a5d100a8bb081ddd92d74c19c4b2796515497fac"
+        },
+        {
+          "path": "assets/content/takeover-toast/icons/mute.svg",
+          "size": 1659,
+          "sha256": "2c31a5e55e3a7fdc8a7fc7d8ceb6425cb62898bccf97414ec8f5929657dd7428"
+        },
+        {
+          "path": "assets/login-success-CMEhYmdE.css",
+          "size": 456,
+          "sha256": "170c218765cd70af1d32358a0b459fda0e1bdb92e14360eb1b2bce4905214101"
+        },
+        {
+          "path": "assets/options-DB3rdxiq.css",
+          "size": 46449,
+          "sha256": "9326b44b330101fb0c158ca3c402b2e73c156b6795df429caa122bd18d060439"
+        },
+        {
+          "path": "assets/pages/connection-exception/plugin-support-setting.png",
+          "size": 528079,
+          "sha256": "24e2e69bc289102c1e4a7ee3a9d0dda1eaa0f8a0c6ee3b3db22f7d8494150b7b"
+        },
+        {
+          "path": "assets/pages/connection-exception/status-warning.svg",
+          "size": 353,
+          "sha256": "995650b89ce922efd7053b94f8f821be0a0c52665469276782609d545bd28347"
+        },
+        {
+          "path": "assets/pages/connection-exception/support-contact.png",
+          "size": 403467,
+          "sha256": "e028727632e5bee12743231932738dc30e498637d19b28640c1dca1583b6052b"
+        },
+        {
+          "path": "assets/pages/connection-exception/tip-info.svg",
+          "size": 350,
+          "sha256": "349b4f10e3b7a0b4d7fb353edf3a3c5381d986dc73706792c724bcd1f5dbb045"
+        },
+        {
+          "path": "assets/pages/options/add.svg",
+          "size": 463,
+          "sha256": "989d8a2ab067c6ef7776ac1db153f672a79ddcdcfb37acef8962de42afd3dcd8"
+        },
+        {
+          "path": "assets/pages/options/close-full.svg",
+          "size": 513,
+          "sha256": "e530594bc971fb141f85762d0559022c33cdb4ec5c3fd43cbc2cd36c3af1361f"
+        },
+        {
+          "path": "assets/pages/options/close.svg",
+          "size": 782,
+          "sha256": "94f4e1647e7af8e60ba658004823e07b04348dc55dab48d96454d207b0f1a3ed"
+        },
+        {
+          "path": "assets/pages/options/edit.svg",
+          "size": 1193,
+          "sha256": "6532167a80374a063eb8de7b1d122cf2d452f3368f17fe4f12069317d5c01378"
+        },
+        {
+          "path": "assets/pages/options/help_feedback_group_qrcode.png",
+          "size": 403467,
+          "sha256": "e028727632e5bee12743231932738dc30e498637d19b28640c1dca1583b6052b"
+        },
+        {
+          "path": "assets/pages/options/image-preview.png",
+          "size": 135592,
+          "sha256": "804eb983c100b41540e0001528726ea432416e20e11f98b5ea8e1126f7da70ae"
+        },
+        {
+          "path": "assets/pages/options/link-download.png",
+          "size": 42250,
+          "sha256": "2af49d955e1403647a6e1936c6e8eabdaea73ac7c4540206e5b0f55a5f015652"
+        },
+        {
+          "path": "assets/pages/options/link-play.png",
+          "size": 42573,
+          "sha256": "c77e22986d49f712a5a0397765a2172b5988926453996748ca25eb3768484c4c"
+        },
+        {
+          "path": "assets/pages/options/online-video-download.png",
+          "size": 86397,
+          "sha256": "c56caa20b5fba7a59c5d5daca216c0ced8fb16815472124208713a47bfc1cf94"
+        },
+        {
+          "path": "assets/pages/options/online-video-play.png",
+          "size": 127189,
+          "sha256": "6743bb91794296c553b0e32c4befc91e5cb5983652d8cb9e23d9e66936357037"
+        },
+        {
+          "path": "assets/pages/options/plugset_sniffer_ball.png",
+          "size": 284465,
+          "sha256": "f324b11ce7f55349b78b649829873b58069f923103c3041a8f136c844bea3c58"
+        },
+        {
+          "path": "assets/pages/options/radio-checked.svg",
+          "size": 400,
+          "sha256": "fcca533bd2b97def216db80e81d277fc07136eba9399acbed95346d4711f0a9a"
+        },
+        {
+          "path": "assets/pages/options/radio-unchecked.svg",
+          "size": 362,
+          "sha256": "3ffa9198fda71f70f53fc4d8e8395c7e2af695b00ef829bbc4ca77455cf63976"
+        },
+        {
+          "path": "assets/pages/options/screen-cast.png",
+          "size": 94676,
+          "sha256": "8771d09e2c9578e5b01af3e0bb1d44efed094c7d14ce6162b1aeaa541fbae3a2"
+        },
+        {
+          "path": "assets/pages/options/source-list.png",
+          "size": 446028,
+          "sha256": "e918dd713432c91a583e7c6c4999082a98d0d263965b7fdfe5cc1992f002ab97"
+        },
+        {
+          "path": "assets/pages/popup/icons/popup-contact.svg",
+          "size": 1051,
+          "sha256": "abe8a5d7436d0c646a8dcc74fe3ee550296ee2c046520502374650a0b65e7294"
+        },
+        {
+          "path": "assets/pages/popup/icons/popup-info.svg",
+          "size": 933,
+          "sha256": "daa789549fd5ac21f67ff5a70f71d7c86db55c38837e47c13fbee8e230a8934a"
+        },
+        {
+          "path": "assets/pages/popup/icons/popup-question.svg",
+          "size": 1148,
+          "sha256": "59bbd2a50afbcdb353d2786d1162f57d825b7f592ec9da4adfac0b3e83054597"
+        },
+        {
+          "path": "assets/pages/popup/icons/popup-selection-download.svg",
+          "size": 3001,
+          "sha256": "c76b6ea875476a1cdd0509e3083becdbdaa04538ef03850253f0ddca1499c031"
+        },
+        {
+          "path": "assets/pages/popup/icons/popup-settings.svg",
+          "size": 1572,
+          "sha256": "c3e3c45d927b8e94b64178293ae0a9e437f9039e82e95588ea1618563d3182cf"
+        },
+        {
+          "path": "assets/pages/popup/icons/popup-source-list.svg",
+          "size": 1419,
+          "sha256": "b2200d8327ba3a35e3d7e86a59ca9842f7edf438c3d58e5c0286d35ecda1e8cf"
+        },
+        {
+          "path": "assets/pages/popup/icons/popup-success.svg",
+          "size": 920,
+          "sha256": "dfa7f6d3b7b68b8e4d46f28f51db67d3cb488231e53f780088c272bde1b301bc"
+        },
+        {
+          "path": "assets/pages/popup/icons/popup-user.svg",
+          "size": 1393,
+          "sha256": "833e3bc1d0969cf14c821cfea67df44d988370bfbce65c3baac51857d49e0d4c"
+        },
+        {
+          "path": "assets/pages/popup/icons/popup-warning.svg",
+          "size": 795,
+          "sha256": "8b60a82511919a98d089c449206107bab98a95e65e8823770e1fe9ba5b5307e0"
+        },
+        {
+          "path": "assets/pages/popup/logo-black.svg",
+          "size": 1242,
+          "sha256": "44f7c4db9e29252562e2bd304f22185a562e06ebf33866e3b9af9f60c9ce0e44"
+        },
+        {
+          "path": "assets/pages/xl-player/fonts/iconfont.svg",
+          "size": 115393,
+          "sha256": "73c725a35539c9ecc086f5b81be578bb13d93a92e02123fe463dcd0a86a4cb70"
+        },
+        {
+          "path": "assets/pages/xl-player/fonts/iconfont.woff",
+          "size": 17672,
+          "sha256": "041804ae42821298f99db044420475b058a6f0f17ab89e3c4f7ac563b2835545"
+        },
+        {
+          "path": "assets/pages/xl-player/fonts/xly-icons.woff",
+          "size": 10644,
+          "sha256": "265d6e13099c7a03e8068c84b0f05bb7cf862b7b17d88e8087e24ba11dcf7140"
+        },
+        {
+          "path": "assets/pages/xl-player/images/play.png",
+          "size": 1228,
+          "sha256": "ccbf582cc68e6197497e9850fe9ec1569d245e2ffc400a6fba2ed622512892ff"
+        },
+        {
+          "path": "assets/pages/xl-player/images/svip-label.png",
+          "size": 9717,
+          "sha256": "8bd6c00a01727592b2beb8c9bd6e1f6d5c72e79cc24500960399e6b742e6681b"
+        },
+        {
+          "path": "assets/pages/xl-player/images/svip-privilege-1.png",
+          "size": 4842,
+          "sha256": "54f57a09a35737d2f0d28a8cc7222848be4184965586ce9a0f11a68b8493f13e"
+        },
+        {
+          "path": "assets/pages/xl-player/images/svip-privilege-2.png",
+          "size": 4765,
+          "sha256": "758432035bb9de8160f47b58e8ebb7f147d5fb5ac0ac4c6c57552cf62aa0bd92"
+        },
+        {
+          "path": "assets/pages/xl-player/images/svip-privilege-3.png",
+          "size": 4949,
+          "sha256": "b1a71cb8c0de6f48f66e8a7102974073bc30c0c47799fa8f39169852c811010c"
+        },
+        {
+          "path": "assets/pages/xl-player/images/video-cover.png",
+          "size": 71200,
+          "sha256": "7c7c76e2ac8474a15bd0329a01cad3ecfb6b0d84cae2b46e5a771740d21f1e5c"
+        },
+        {
+          "path": "assets/pages/xl-player/images/video-loading-icon.png",
+          "size": 13855,
+          "sha256": "c13e9147b65021f27ef53b2441428396992e6ef26f12c0ffdffffd8987873f08"
+        },
+        {
+          "path": "assets/pages/xl-player/images/vip-label.png",
+          "size": 6195,
+          "sha256": "45918ca181e525d9e08ee1493e0799455d9d1bdf25e50f13059037be37be58a9"
+        },
+        {
+          "path": "assets/pages/xl-player/images/year-svip-label.png",
+          "size": 4432,
+          "sha256": "c38b93132e24e60a572c839261ef0311b1446d6a7b426c9e7030fe009e4d6a3c"
+        },
+        {
+          "path": "assets/pages/xl-player/images/yunpan-vip-label.png",
+          "size": 6235,
+          "sha256": "00021ef1e77dfdaf6dba94bd506c35df3ccccf915ee32ee5dfd7a0e42d150675"
+        },
+        {
+          "path": "assets/pages/xl-player/lib/libffmpeg.js",
+          "size": 82059,
+          "sha256": "179d52d14ce81105507b0c3ded647f4d30df5a7bc96128957a2085ce2aeca171"
+        },
+        {
+          "path": "assets/pages/xl-player/lib/libffmpeg.wasm",
+          "size": 759587,
+          "sha256": "b171671da7e65f1b6893ac979faf8a1b4336dbf94a4584a61a55e0f1ae7aaf92"
+        },
+        {
+          "path": "assets/pages/xl-player/lib/TAppDecoderStatic.js",
+          "size": 21627,
+          "sha256": "2664fa34068f5c2e2cec1e9097a4bcb1cdc00a4659b86257d31bc33762edcd9b"
+        },
+        {
+          "path": "assets/pages/xl-player/lib/TAppDecoderStatic.wasm",
+          "size": 779936,
+          "sha256": "7cd03f1294374cf888db3205212a51beb1a97b21f77e8d4bf994fbdfb94623a6"
+        },
+        {
+          "path": "assets/pages/xl-player/lib/ts-decode-worker.js",
+          "size": 9700,
+          "sha256": "b4b534a9f8d6775946b87462898ceb9e4fb29bb44c0444a1b33c3096d3270b37"
+        },
+        {
+          "path": "assets/pages/xl-player/lib/ts-demux-worker.js",
+          "size": 38023,
+          "sha256": "7e0173a60add719002c0be505964b250dc2798e414d839cf7d4a5acaf7f9de2a"
+        },
+        {
+          "path": "assets/pages/xl-player/lib/ts-http-worker.js",
+          "size": 4002,
+          "sha256": "e0ace7d95397a86b2186bc7d63cfb5f4e7d81724fdca35c762d46f815a49249d"
+        },
+        {
+          "path": "assets/pages/xl-player/ts-player.js",
+          "size": 117074,
+          "sha256": "8f344a92c533ea514ed3f90341d613f6c465938260eee4d36c7f44c1b2f8975d"
+        },
+        {
+          "path": "assets/popup-5bc-CDeS.css",
+          "size": 43512,
+          "sha256": "02684750ce2b3f972bd55cf891b4fc55d8d4c97b5761d346a1a8527bccc9d001"
+        },
+        {
+          "path": "assets/shared/auth/close.svg",
+          "size": 276,
+          "sha256": "4f466a9b7cb3cfbb5da7e8c90333c314df9327d8c20155940856983eac76ee37"
+        },
+        {
+          "path": "assets/shared/auth/svip.svg",
+          "size": 2655,
+          "sha256": "b04789234b4d5ed66ab0734ffda87d1c3907315d6ef933b2fcb8796f80f01eda"
+        },
+        {
+          "path": "assets/shared/auth/vip.png",
+          "size": 970,
+          "sha256": "291b9e9f45685a4d09352fd562f104d68671d153c8c7a1b981a47cfada4f3adb"
+        },
+        {
+          "path": "assets/shared/brand/logo.svg",
+          "size": 3698,
+          "sha256": "44fe071ceca61e07c38bc6c7c1e0b0fe71da776671f18f6b0c979b15f7debc80"
+        },
+        {
+          "path": "assets/shared/brand/new-logo.svg",
+          "size": 2130,
+          "sha256": "5fd72a38f9b68e4420919beb074de9daa82330bdc1661bdc3979004ab4548ef0"
+        },
+        {
+          "path": "assets/shared/file-icons/archive.svg",
+          "size": 4446,
+          "sha256": "f1fb033d0bd961d443a02c3c90aa26d6dac8c78fb4b71a721d8efaeca116a46c"
+        },
+        {
+          "path": "assets/shared/file-icons/audio.svg",
+          "size": 2344,
+          "sha256": "77d47e26172d483d4ecba74dbafa1a469f30228215c466d713fb89e6cc46241a"
+        },
+        {
+          "path": "assets/shared/file-icons/doc.svg",
+          "size": 1778,
+          "sha256": "097fefdf121e5114dc4b696da201462a47d0f092cc85dea749012f8ebef36e49"
+        },
+        {
+          "path": "assets/shared/file-icons/image.svg",
+          "size": 1467,
+          "sha256": "90ae6cf332f1da6640ca0da62fb6677c1bdb25844511c1b92b54cc75dd16162d"
+        },
+        {
+          "path": "assets/shared/file-icons/magnet.svg",
+          "size": 2450,
+          "sha256": "11396aabe80900610b07b1326032e780e2cb001e83bba970ad187e64593b54ed"
+        },
+        {
+          "path": "assets/shared/file-icons/pkg.svg",
+          "size": 3472,
+          "sha256": "eac7e19b813740a640bb9302bde2af700414f00ba619083a8e0550e141193fe9"
+        },
+        {
+          "path": "assets/shared/file-icons/unknown.svg",
+          "size": 1251,
+          "sha256": "f907eaf4df59761b4d20e57026cd69137e5f7f7a466433a9a89b9667e11703d1"
+        },
+        {
+          "path": "assets/shared/file-icons/video.svg",
+          "size": 1120,
+          "sha256": "36c9d3bb1548dd7a55403f663d927bed3bd11d5e6d93cfa41df981bf3a6a8046"
+        },
+        {
+          "path": "assets/shared/icons/arrow-right.svg",
+          "size": 446,
+          "sha256": "6bb80e9f484175e9d86183f67bfdc9edca30773e49c7055f00a9d4dd96811fc4"
+        },
+        {
+          "path": "assets/shared/icons/checkbox-checked.svg",
+          "size": 737,
+          "sha256": "460d4efef519d08a6e87d7dcfcbfd2b905639195966a0429f44016d4b3363d56"
+        },
+        {
+          "path": "assets/shared/icons/checkbox-unchecked.svg",
+          "size": 426,
+          "sha256": "7b720656e26bf3c5dfaa6752aff47b036768ce5445fc278955546e4800470cf2"
+        },
+        {
+          "path": "assets/shared/icons/close.svg",
+          "size": 276,
+          "sha256": "4f466a9b7cb3cfbb5da7e8c90333c314df9327d8c20155940856983eac76ee37"
+        },
+        {
+          "path": "assets/shared/icons/download.svg",
+          "size": 550,
+          "sha256": "b54dc9a64dcfaaaeeb0cb3ef8b3ec2f93d6f15d6a4eb976eea87245df32e6beb"
+        },
+        {
+          "path": "assets/shared/icons/toolbar-close-default.svg",
+          "size": 1232,
+          "sha256": "dd1fb75943a7bc181baa48fc1829e92d1780f6a4b7e18d68f9a92807e89291d7"
+        },
+        {
+          "path": "assets/shared/icons/toolbar-close-hover.svg",
+          "size": 1228,
+          "sha256": "2d7c32af96c2f0fb3f0ed42737204788286afd163f9d60ca86c03cdbdfc4e332"
+        },
+        {
+          "path": "assets/xl-player-DWXthmFI.css",
+          "size": 76335,
+          "sha256": "e1487acb18b07784dd6cd3188c8fa873346d5c2a9c8d44ac21bdf5f11a75ca76"
+        },
+        {
+          "path": "background.js",
+          "size": 431191,
+          "sha256": "420d95e769d946e8f22f9cc1d28fdaa5daca8147ff1a6b96d2e2dafccfec5d70"
+        },
+        {
+          "path": "chunks/_plugin-vue_export-helper-TX6IArW0.js",
+          "size": 126319,
+          "sha256": "df33c523d9264b41aeabdd1a4c101ca42b19f7e113c7740d1a4e0fbfb46894cc"
+        },
+        {
+          "path": "chunks/auth-5qt6f5RU.js",
+          "size": 3048,
+          "sha256": "ec5dce6b3f5dc15b16915409ca890e02c06fddb9a3de360a49a5f2470cfc7355"
+        },
+        {
+          "path": "chunks/auth-profile-C4kvkTDU.js",
+          "size": 2160,
+          "sha256": "b383380dba9ab2eebb57b11d2daa2678fbe1f6ce8ff4bb2071cc6a231b7eeed4"
+        },
+        {
+          "path": "chunks/auth-sso-urUynZYV.js",
+          "size": 198726,
+          "sha256": "c9dd7fa9c8b8527f859252538705aa26a4544873c869c25513801ab1497bb0cb"
+        },
+        {
+          "path": "chunks/browser-HjzNDvSW.js",
+          "size": 1689,
+          "sha256": "044b90f551dd9e5e805d2b1647845f5347024dfcca141fff9ed2a46c467d66c5"
+        },
+        {
+          "path": "chunks/connection-exception-BdBARk6-.js",
+          "size": 10579,
+          "sha256": "685f1011396257c4012af58ecdf4c494b7067adbbe7351ee1db973fccac2030e"
+        },
+        {
+          "path": "chunks/login-success-B_oAaLSF.js",
+          "size": 646,
+          "sha256": "8290dc6ddea147fb3cac676f752448c4a5c387b8bbf648d95b84c8687a9fd32e"
+        },
+        {
+          "path": "chunks/logout-success-BlOxF4HR.js",
+          "size": 201,
+          "sha256": "5baf419eb22016790c1a3a6ed51908deda91d7a82ee7b79482639de1ae78f563"
+        },
+        {
+          "path": "chunks/options-Cq4-JWmu.js",
+          "size": 49875,
+          "sha256": "fa3817545cdaf36d1eb22a5a0473107a35d3ba72faaceab5e8bcc0dcee14d0ea"
+        },
+        {
+          "path": "chunks/popup-CfOCVWAC.js",
+          "size": 19275,
+          "sha256": "568187b9434968bcefc300465043025ce4457f10312cdf121dc3c9d30a90a188"
+        },
+        {
+          "path": "chunks/useImagePreviewSettings-DvMeP_8L.js",
+          "size": 59125,
+          "sha256": "e8e12828beb05d8eb8a538f29eda4d7db0dbebc07e70bff9a4eebc0727a86475"
+        },
+        {
+          "path": "chunks/vip-entrance-track-D0fNCC16.js",
+          "size": 502,
+          "sha256": "5d51dcbd4d37d8c1892a963b0e37bc110a7501e89801f12812affb990e0f4b9f"
+        },
+        {
+          "path": "chunks/xl-player-BVFOvr-C.js",
+          "size": 863400,
+          "sha256": "9aa7b9b9ca0b53892c5f185c7383c2b89f0f5cee13284641e5f31652c8713562"
+        },
+        {
+          "path": "connection-exception.html",
+          "size": 686,
+          "sha256": "002882362a23a377ea18a66fd21b13a4e0cf7a532f72f4c6b26675c32f83a9bb"
+        },
+        {
+          "path": "content-scripts/ball.css",
+          "size": 46561,
+          "sha256": "d60d5a08f844965da8fe2b0046414bb69695eea48b9b2fd77cdacd72d38f8752"
+        },
+        {
+          "path": "content-scripts/ball.js",
+          "size": 126328,
+          "sha256": "8ebb9f1cabbf2152af839b66b941c73592357afb571fc1e8a096f085386eed89"
+        },
+        {
+          "path": "content-scripts/big-model.css",
+          "size": 41005,
+          "sha256": "d35c68611d80aa56cf6871d44acab11f16cc76f6b4ad700fff04ee6180c31847"
+        },
+        {
+          "path": "content-scripts/big-model.js",
+          "size": 146401,
+          "sha256": "58041a127ee3ad3c746e06e1e9aabec64ce3d075fba775744a1eca001814679f"
+        },
+        {
+          "path": "content-scripts/image-preview.css",
+          "size": 43917,
+          "sha256": "37b5939c8a81bcbaca5dbfd1e7f72cd7c7713c7d5fc651591d1d9593151bdb88"
+        },
+        {
+          "path": "content-scripts/image-preview.js",
+          "size": 248032,
+          "sha256": "b7db48528c1c151accfe539fb03a26bb98f1863bb679b736305cca61c0ea43be"
+        },
+        {
+          "path": "content-scripts/install-thunder-prompt.css",
+          "size": 41518,
+          "sha256": "8a3cd07afa668225691bf5c52eef064fe5e94e547d6bd81c3abce695d34620c4"
+        },
+        {
+          "path": "content-scripts/install-thunder-prompt.js",
+          "size": 114670,
+          "sha256": "223e57adb614bacdea8e8fe7581de524dfa7536c8c9b23930e76b4ff5b8014f8"
+        },
+        {
+          "path": "content-scripts/link-badge.css",
+          "size": 45425,
+          "sha256": "5e538f054a81b5d5ecdcd3b91b37216176b62aba49f87b0f5081fcf3c016e76b"
+        },
+        {
+          "path": "content-scripts/link-badge.js",
+          "size": 166406,
+          "sha256": "cc28ce44fd14eb77ef5e4885cbcd2013066fb66b195f1946c441f24c8b7d0def"
+        },
+        {
+          "path": "content-scripts/media-sniffer-tutorial.js",
+          "size": 22273,
+          "sha256": "da37a0cd12b446bbd91b4a6602603400e6bb5ea5dbab8d31166d136a32a8c8b6"
+        },
+        {
+          "path": "content-scripts/multi-select.css",
+          "size": 313,
+          "sha256": "0d60f1ab01195bf8770ab65e85b3a7a0fbb3ff83fe2f7c6538e373e5fd76b44f"
+        },
+        {
+          "path": "content-scripts/multi-select.js",
+          "size": 98953,
+          "sha256": "2a7a61dd5c096ddd6a27e31857cc3ebbe4f678e62d5e3053444f591b8c4cabe4"
+        },
+        {
+          "path": "content-scripts/native-download-error.css",
+          "size": 40988,
+          "sha256": "b1375929cc28ce51425a586432700099e7499b00706912ed28cd574f3ee5b299"
+        },
+        {
+          "path": "content-scripts/native-download-error.js",
+          "size": 93577,
+          "sha256": "c3c31ae913c281325fce5b6a494c622a410b50090e2eebe3985164d066090e9f"
+        },
+        {
+          "path": "content-scripts/online-video-fluent-play.css",
+          "size": 47336,
+          "sha256": "1e4a00b68ad7cd5d3ba2a6de0e579f3ad50e87ceb6c6a19d0d5a772524484cd4"
+        },
+        {
+          "path": "content-scripts/online-video-fluent-play.js",
+          "size": 315563,
+          "sha256": "6e2b72c9ef0ef66873ecb3865fb4fef25fc6fd80ed841cac337a29b09e1b0f85"
+        },
+        {
+          "path": "content-scripts/online-video-overlay.css",
+          "size": 50300,
+          "sha256": "e2e53721790a3260994b02076803f6dc3d9ecd6d641e1553dad3be819f67a927"
+        },
+        {
+          "path": "content-scripts/online-video-overlay.js",
+          "size": 152266,
+          "sha256": "2329a02d01aadbd01a1aa643d15bb7cf6775c30bc71cbf5e5aedafe95704ba32"
+        },
+        {
+          "path": "content-scripts/online-video-sniff.js",
+          "size": 32877,
+          "sha256": "701e3c200daeaefae89c5245b282d388d2a43303740b8173497dd145e0fbc355"
+        },
+        {
+          "path": "content-scripts/page-toast.css",
+          "size": 41459,
+          "sha256": "5e15d436763fc8b54453dcf19d86e35030ee3c621132da538eb9ed7b1591157a"
+        },
+        {
+          "path": "content-scripts/page-toast.js",
+          "size": 92595,
+          "sha256": "a884a2daf8e5f37c5dc222fce37d9170a49cc80e5d5b90261d74b9662a32177e"
+        },
+        {
+          "path": "content-scripts/rate-us.css",
+          "size": 41054,
+          "sha256": "0e19a926be1a1a1778050b4f6625a191bc78392e771f76b73a42dc0c1f5f3c55"
+        },
+        {
+          "path": "content-scripts/rate-us.js",
+          "size": 93274,
+          "sha256": "3261e663d6b350beaa113e0ad5b45072d1f88430dcc988e29de3dabc2c7f3896"
+        },
+        {
+          "path": "content-scripts/resource-feedback.css",
+          "size": 40949,
+          "sha256": "9ba960c658f157987da2e5e86c88eaf2e6023e8f14745e98a2b1991afd0947cd"
+        },
+        {
+          "path": "content-scripts/resource-feedback.js",
+          "size": 101571,
+          "sha256": "75df87758267bb6a6a1931bebeaba792c8cb0814e8c3862868191a96b8897ccc"
+        },
+        {
+          "path": "content-scripts/sniff.js",
+          "size": 42655,
+          "sha256": "cb67be9b923fc33498d7144777d0c9d42376fd01a049bf879c362563dc531749"
+        },
+        {
+          "path": "content-scripts/source-list.css",
+          "size": 43276,
+          "sha256": "469e2de616b3d884677878334e164b5abddd654b6cd8158693dc1a1516d0e972"
+        },
+        {
+          "path": "content-scripts/source-list.js",
+          "size": 370370,
+          "sha256": "cfac9649984539a797df9d9c139312230ddbc900a99b61e404300d7ee50e60dc"
+        },
+        {
+          "path": "content-scripts/takeover-toast.css",
+          "size": 44773,
+          "sha256": "a3f437c822dc5a5fdf29aa47337cdff8bc4dbb9f4f907c546b10f6f50267eba5"
+        },
+        {
+          "path": "content-scripts/takeover-toast.js",
+          "size": 119273,
+          "sha256": "7246e64da524bedfa77b507a6ae7dfb39fc55599dacda46b1016109d0447eff6"
+        },
+        {
+          "path": "icon/logo-16.png",
+          "size": 534,
+          "sha256": "f6059134906f4c5535dcf751263093f3c4af152c376d62acf53f5df1ccb07244"
+        },
+        {
+          "path": "icon/logo-32.png",
+          "size": 887,
+          "sha256": "4f8021b64bc6a22d3b80e4961bb765a8b6476a2a0a73c7adc46c465c6e69b021"
+        },
+        {
+          "path": "icon/logo-48.png",
+          "size": 1273,
+          "sha256": "c12d9ef284f7a1ed3c84c6076838ea2b83606b69e9687803ebf6fb35607a1918"
+        },
+        {
+          "path": "icon/logo-disabled-16.png",
+          "size": 640,
+          "sha256": "829f708f1811b45f11c54e26dd80ef303bda4baa81d7c472fa930056bcaf6517"
+        },
+        {
+          "path": "icon/logo-disabled-32.png",
+          "size": 1129,
+          "sha256": "f409b0b123a45abfa5bee72979dd39d89b7dff75ee55b9d6af39e3eed199a5c0"
+        },
+        {
+          "path": "icon/logo-disabled-48.png",
+          "size": 1612,
+          "sha256": "aa3922d013ed4c800af38928afe27b2882f8bad5a85e776bc55781bc0d611438"
+        },
+        {
+          "path": "icon/logo-warning-16.png",
+          "size": 544,
+          "sha256": "5cdd8d6e4e3ad1fa9c049bb15ee72943717a82f41bc10d123626bf85e7ae018a"
+        },
+        {
+          "path": "icon/logo-warning-32.png",
+          "size": 921,
+          "sha256": "a5f714ccfaede0b49cc4e98f5aa4abb068d4cbe273da660afd16882708062dff"
+        },
+        {
+          "path": "icon/logo-warning-48.png",
+          "size": 1349,
+          "sha256": "0ec1f249277b48a4b8d4efd14ca626d66fb986a98b975051ec38845b0caa9f30"
+        },
+        {
+          "path": "image-rule-executor.js",
+          "size": 17989,
+          "sha256": "9296f06cf9216d88e9657b861e18a1d117aa252fd3253ea1638ede833f50b0d8"
+        },
+        {
+          "path": "login-success.html",
+          "size": 722,
+          "sha256": "4868c7909ddd11d1b76ece8ed25fd6f0457ba03d82eb85578d1e3a86ff0d5543"
+        },
+        {
+          "path": "logout-success.html",
+          "size": 450,
+          "sha256": "791f701ec8541380ec1691607ed505c7b756436c9de6652d925063dfb7d23416"
+        },
+        {
+          "path": "manifest.json",
+          "size": 3864,
+          "sha256": "a79c1dcf439bbd06b176309f21d90bd789e5c3cd06f8b3d4d85bf21b3264c0f4"
+        },
+        {
+          "path": "options.html",
+          "size": 1066,
+          "sha256": "dc0a4d9f5bfdb98a32a128a608c884cd865d1bc0453d1cfb7e948cb56ebe3337"
+        },
+        {
+          "path": "popup.html",
+          "size": 960,
+          "sha256": "d2f50b5be2e341f6781c2980a7c475d503ef4ec9954d55358ec43e7160980f7b"
+        },
+        {
+          "path": "video-src-sniff.js",
+          "size": 49025,
+          "sha256": "a6cb3975328a1161e69e3099240c36edf371d6d01bb3ce32be60329f0eb420c4"
+        },
+        {
+          "path": "xl-player.html",
+          "size": 930,
+          "sha256": "6abb6dc470f77ccf008221f629d81f0a7f1cf1b1e7f94e20c4e58c40c5a940fc"
+        }
+      ],
+      "manifest": "{\n\"update_url\": \"https://clients2.google.com/service/update2/crx\",\n\"manifest_version\":3,\"name\":\"迅雷下载助手\",\"description\":\"迅雷下载助手\",\"version\":\"4.1.9\",\"icons\":{\"16\":\"icon/logo-16.png\",\"32\":\"icon/logo-32.png\",\"48\":\"icon/logo-48.png\"},\"default_locale\":\"zh_CN\",\"host_permissions\":[\"http://*/*\",\"https://*/*\"],\"permissions\":[\"contextMenus\",\"cookies\",\"downloads\",\"nativeMessaging\",\"storage\",\"tabs\",\"webRequest\"],\"content_security_policy\":{\"extension_pages\":\"script-src 'self' 'wasm-unsafe-eval'; object-src 'self';\"},\"action\":{\"default_title\":\"迅雷下载助手\",\"default_popup\":\"popup.html\",\"default_icon\":{\"16\":\"icon/logo-16.png\",\"32\":\"icon/logo-32.png\",\"48\":\"icon/logo-48.png\"}},\"web_accessible_resources\":[{\"resources\":[\"video-src-sniff.js\",\"image-rule-executor.js\",\"login-success.html\",\"logout-success.html\"],\"matches\":[\"<all_urls>\"]},{\"resources\":[\"assets/shared/*\",\"assets/content/*\"],\"matches\":[\"http://*/*\",\"https://*/*\"]},{\"resources\":[\"content-scripts/ball.css\"],\"use_dynamic_url\":true,\"matches\":[\"http://*/*\",\"https://*/*\"]},{\"resources\":[\"content-scripts/big-model.css\"],\"use_dynamic_url\":true,\"matches\":[\"*://*.hf-mirror.com/*\",\"*://*.huggingface.co/*\",\"*://*.modelscope.cn/*\"]},{\"resources\":[\"content-scripts/image-preview.css\"],\"use_dynamic_url\":true,\"matches\":[\"http://*/*\",\"https://*/*\"]},{\"resources\":[\"content-scripts/install-thunder-prompt.css\"],\"use_dynamic_url\":true,\"matches\":[\"http://*/*\",\"https://*/*\"]},{\"resources\":[\"content-scripts/link-badge.css\"],\"use_dynamic_url\":true,\"matches\":[\"http://*/*\",\"https://*/*\"]},{\"resources\":[\"content-scripts/native-download-error.css\"],\"use_dynamic_url\":true,\"matches\":[\"http://*/*\",\"https://*/*\"]},{\"resources\":[\"content-scripts/online-video-fluent-play.css\"],\"use_dynamic_url\":true,\"matches\":[\"http://*/*\",\"https://*/*\"]},{\"resources\":[\"content-scripts/online-video-overlay.css\"],\"use_dynamic_url\":true,\"matches\":[\"http://*/*\",\"https://*/*\"]},{\"resources\":[\"content-scripts/page-toast.css\"],\"use_dynamic_url\":true,\"matches\":[\"http://*/*\",\"https://*/*\"]},{\"resources\":[\"content-scripts/rate-us.css\"],\"use_dynamic_url\":true,\"matches\":[\"http://*/*\",\"https://*/*\"]},{\"resources\":[\"content-scripts/resource-feedback.css\"],\"use_dynamic_url\":true,\"matches\":[\"http://*/*\",\"https://*/*\"]},{\"resources\":[\"content-scripts/source-list.css\"],\"use_dynamic_url\":true,\"matches\":[\"http://*/*\",\"https://*/*\"]},{\"resources\":[\"content-scripts/takeover-toast.css\"],\"use_dynamic_url\":true,\"matches\":[\"http://*/*\",\"https://*/*\"]}],\"background\":{\"service_worker\":\"background.js\"},\"options_ui\":{\"open_in_tab\":true,\"page\":\"options.html\"},\"content_scripts\":[{\"matches\":[\"http://*/*\",\"https://*/*\"],\"all_frames\":false,\"run_at\":\"document_idle\",\"css\":[\"content-scripts/multi-select.css\"],\"js\":[\"content-scripts/ball.js\",\"content-scripts/install-thunder-prompt.js\",\"content-scripts/link-badge.js\",\"content-scripts/multi-select.js\",\"content-scripts/native-download-error.js\",\"content-scripts/online-video-fluent-play.js\",\"content-scripts/page-toast.js\",\"content-scripts/rate-us.js\",\"content-scripts/resource-feedback.js\",\"content-scripts/source-list.js\"]},{\"matches\":[\"*://*.hf-mirror.com/*\",\"*://*.huggingface.co/*\",\"*://*.modelscope.cn/*\"],\"all_frames\":false,\"run_at\":\"document_idle\",\"js\":[\"content-scripts/big-model.js\"]},{\"matches\":[\"http://*/*\",\"https://*/*\"],\"all_frames\":true,\"run_at\":\"document_idle\",\"js\":[\"content-scripts/image-preview.js\",\"content-scripts/online-video-overlay.js\",\"content-scripts/online-video-sniff.js\"]},{\"matches\":[\"*://*.pc.xunlei.com/*\"],\"all_frames\":false,\"run_at\":\"document_start\",\"js\":[\"content-scripts/media-sniffer-tutorial.js\"]},{\"matches\":[\"http://*/*\",\"https://*/*\"],\"all_frames\":true,\"run_at\":\"document_start\",\"js\":[\"content-scripts/sniff.js\"]},{\"matches\":[\"http://*/*\",\"https://*/*\"],\"all_frames\":false,\"run_at\":\"document_start\",\"js\":[\"content-scripts/takeover-toast.js\"]}]}",
+      "review": null,
+      "addresses": [],
+      "coverage": {
+        "scripts": 39,
+        "parsed": 39,
+        "textOnly": [],
+        "addressLists": [],
+        "skipped": [],
+        "libraryDataFrom": "2026-12-22"
+      }
+    }
+  ]
+}

@@ -1,0 +1,2557 @@
+{
+  "$schema": "https://fossick.middler.io/schema/results-1.json",
+  "schema": "fossick.results/1",
+  "tool": "Fossick 0.2.0",
+  "exported": "2026-12-23T04:25:21.261Z",
+  "count": 1,
+  "results": [
+    {
+      "schema": "fossick.report/1",
+      "tool": "Fossick 0.2.0",
+      "analysedAt": "2026-12-23T04:25:14.375Z",
+      "identity": {
+        "id": "glnpjglilkicbckjpbgcfkogebgllemb",
+        "name": "Okta Browser Plugin",
+        "version": "6.49.0",
+        "description": "Work outside the perimeter",
+        "author": "",
+        "homepage": null,
+        "manifestVersion": 3,
+        "browser": "chromium",
+        "icon": "data:image/png;base64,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"
+      },
+      "level": "very high",
+      "access": {
+        "score": 83,
+        "level": "very high",
+        "raw": 177,
+        "parts": [
+          {
+            "category": "sites",
+            "severity": "critical",
+            "points": 45,
+            "share": 21
+          },
+          {
+            "category": "permissions",
+            "severity": "high",
+            "points": 72,
+            "share": 34
+          },
+          {
+            "category": "combinations",
+            "severity": "high",
+            "points": 60,
+            "share": 28
+          }
+        ]
+      },
+      "code": {
+        "score": 45,
+        "level": "moderate",
+        "raw": 60,
+        "parts": [
+          {
+            "category": "libraries",
+            "severity": "high",
+            "points": 20,
+            "share": 15
+          },
+          {
+            "category": "behaviour",
+            "severity": "medium",
+            "points": 36,
+            "share": 27
+          },
+          {
+            "category": "remote-code",
+            "severity": "low",
+            "points": 2,
+            "share": 2
+          },
+          {
+            "category": "network",
+            "severity": "low",
+            "points": 2,
+            "share": 1
+          }
+        ]
+      },
+      "decision": null,
+      "signature": {
+        "status": "store",
+        "signedBy": "Chrome Web Store",
+        "summary": "Signatures verified. Published through Chrome Web Store and unchanged since."
+      },
+      "source": {
+        "name": "glnpjglilkicbckjpbgcfkogebgllemb.crx",
+        "kind": "crx",
+        "size": 3567007,
+        "sha256": "1f74742204c5180f5e09805a61497f607ed158983abf9d8f4de5640342e2e261"
+      },
+      "listing": {
+        "store": "chrome",
+        "url": "https://chromewebstore.google.com/detail/glnpjglilkicbckjpbgcfkogebgllemb",
+        "name": "Okta Browser Plugin",
+        "publisher": null,
+        "users": "5,000,000",
+        "rating": "4.5",
+        "updated": null
+      },
+      "capabilities": [
+        "Read and change the pages you visit, on every site",
+        "Answer HTTP and proxy sign-in prompts",
+        "Read and change cookies, including sign-in sessions, for the sites it can reach",
+        "Block, redirect or change requests on sites it can reach, using rules",
+        "Run code inside pages on the sites it can reach",
+        "See the address and title of every open tab",
+        "See every page visit as it happens",
+        "Watch network requests for the sites it can reach"
+      ],
+      "findings": [
+        {
+          "id": "sites-all",
+          "axis": "access",
+          "category": "sites",
+          "severity": "critical",
+          "points": 45,
+          "title": "Can reach every site you visit",
+          "detail": "This is standing access. The extension can read and change pages, and send requests with your sign-in cookies, on any matching site without asking again. A hijacked update would inherit it.",
+          "api": null,
+          "attack": null,
+          "count": 2,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 12,
+              "column": 6,
+              "offset": 290,
+              "length": 10,
+              "excerpt": "\"https://*/\","
+            },
+            {
+              "path": "manifest.json",
+              "line": 13,
+              "column": 6,
+              "offset": 308,
+              "length": 9,
+              "excerpt": "\"http://*/\""
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:webRequestAuthProvider",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "high",
+          "points": 20,
+          "title": "Can answer HTTP and proxy sign-in prompts",
+          "detail": "Answer HTTP and proxy sign-in prompts.",
+          "api": "webRequestAuthProvider",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 24,
+              "column": 5,
+              "offset": 512,
+              "length": 24,
+              "excerpt": "\"webRequestAuthProvider\""
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "combo-cookies",
+          "axis": "access",
+          "category": "combinations",
+          "severity": "high",
+          "points": 20,
+          "title": "Can copy signed-in sessions from any site",
+          "detail": "Cookies plus every site means session cookies can be read and reused elsewhere, which bypasses passwords and most multi-factor sign-in.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 17,
+              "column": 5,
+              "offset": 359,
+              "length": 9,
+              "excerpt": "\"cookies\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "combo-webrequest",
+          "axis": "access",
+          "category": "combinations",
+          "severity": "high",
+          "points": 20,
+          "title": "Can watch web traffic on every site",
+          "detail": "webRequest plus every site exposes the addresses, headers and submitted form data of nearly all browsing.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 20,
+              "column": 5,
+              "offset": 413,
+              "length": 12,
+              "excerpt": "\"webRequest\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "combo-scripting",
+          "axis": "access",
+          "category": "combinations",
+          "severity": "high",
+          "points": 20,
+          "title": "Can run code in any page on demand",
+          "detail": "The extension can inject scripts into any open page at any time, not only the scripts listed in its manifest.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 22,
+              "column": 5,
+              "offset": 452,
+              "length": 11,
+              "excerpt": "\"scripting\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "library:lodash@4.17.21",
+          "axis": "code",
+          "category": "libraries",
+          "severity": "high",
+          "points": 20,
+          "title": "lodash 4.17.21 has 2 known vulnerabilities",
+          "detail": "Lodash _.template is vulnerable to code injection via unsanitized options.imports key names. Untrusted key names are passed to the Function() constructor sink without validation, and the use of assignInWith (which enumerates inherited properties) also means that pre-existing prototype pollution on Object.prototype can flow into the Function() sink and execute arbitrary code at template compilation time.. Whether it can be exploited here depends on how the library is used.",
+          "api": null,
+          "attack": null,
+          "count": 3,
+          "evidence": [
+            {
+              "path": "future/plugin/popover.entry.js",
+              "line": null,
+              "column": null,
+              "offset": null,
+              "length": null,
+              "excerpt": "Found by file content"
+            },
+            {
+              "path": "future/plugin/background.entry.js",
+              "line": null,
+              "column": null,
+              "offset": null,
+              "length": null,
+              "excerpt": "Found by file content"
+            },
+            {
+              "path": "future/plugin/content.entry.js",
+              "line": null,
+              "column": null,
+              "offset": null,
+              "length": null,
+              "excerpt": "Found by file content"
+            }
+          ],
+          "links": [
+            "https://github.com/lodash/lodash/security/advisories/GHSA-r5fr-rjxr-66jc",
+            "https://github.com/lodash/lodash/commit/3469357cff396a26c363f8c1b5a91dde28ba4b1c",
+            "https://cna.openjsf.org/security-advisories.html",
+            "https://github.com/lodash/lodash/security/advisories/GHSA-xxjr-mmjv-4gpg",
+            "https://github.com/lodash/lodash/commit/edadd452146f7e4bad4ea684e955708931d84d81"
+          ]
+        },
+        {
+          "id": "permission:cookies",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can read and change cookies",
+          "detail": "Read and change cookies, including sign-in sessions, for the sites it can reach.",
+          "api": "cookies",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 17,
+              "column": 5,
+              "offset": 359,
+              "length": 9,
+              "excerpt": "\"cookies\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:declarativeNetRequestWithHostAccess",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can block, redirect or change requests on sites it can reach",
+          "detail": "Block, redirect or change requests on sites it can reach, using rules.",
+          "api": "declarativeNetRequestWithHostAccess",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 23,
+              "column": 5,
+              "offset": 469,
+              "length": 37,
+              "excerpt": "\"declarativeNetRequestWithHostAccess\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:scripting",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can run code inside pages on the sites it can reach",
+          "detail": "Run code inside pages on the sites it can reach.",
+          "api": "scripting",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 22,
+              "column": 5,
+              "offset": 452,
+              "length": 11,
+              "excerpt": "\"scripting\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:tabs",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can see the address and title of every open tab",
+          "detail": "See the address and title of every open tab.",
+          "api": "tabs",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 16,
+              "column": 5,
+              "offset": 347,
+              "length": 6,
+              "excerpt": "\"tabs\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:webNavigation",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can see every page visit as it happens",
+          "detail": "See every page visit as it happens.",
+          "api": "webNavigation",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 21,
+              "column": 5,
+              "offset": 431,
+              "length": 15,
+              "excerpt": "\"webNavigation\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:webRequest",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can watch network requests",
+          "detail": "Watch network requests for the sites it can reach.",
+          "api": "webRequest",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 20,
+              "column": 5,
+              "offset": 413,
+              "length": 12,
+              "excerpt": "\"webRequest\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "forged-origin",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "medium",
+          "points": 8,
+          "title": "Disguises where its requests come from",
+          "detail": "It changes the Origin or Referer header, which sites use to refuse requests that don't come from their own pages. With a signed-in session, that lets it act as the person.",
+          "api": null,
+          "attack": null,
+          "count": 4,
+          "evidence": [
+            {
+              "path": "js/webextension-shared.js",
+              "line": 1,
+              "column": 26298,
+              "offset": 26297,
+              "length": 48,
+              "excerpt": "…n:{type:\"modifyHeaders\",requestHeaders:[{header:\"Origin\",operation:\"set\",value:E.issuer},{header:\"Referer\",operation:\"set\",value:E.issuer}]},condition:x}]})})},f.initialize=functio…"
+            },
+            {
+              "path": "js/webextension-shared.js",
+              "line": 1,
+              "column": 26347,
+              "offset": 26346,
+              "length": 49,
+              "excerpt": "…Origin\",operation:\"set\",value:E.issuer},{header:\"Referer\",operation:\"set\",value:E.issuer}]},condition:x}]})})},f.initialize=function(){j(),c(T,Y),u.initialize(),te(),chrome.webRequ…"
+            },
+            {
+              "path": "shared/background.js",
+              "line": 14,
+              "column": 42912,
+              "offset": 131193,
+              "length": 44,
+              "excerpt": "…indow.location.origin}],requestHeaders:[{header:\"Origin\",operation:\"set\",value:T(K)},{header:\"Referer\",operation:\"set\",value:K}]},condition:{urlFilter:\"|\"+K+d().tokenUri,initiatorD…"
+            },
+            {
+              "path": "shared/background.js",
+              "line": 14,
+              "column": 42957,
+              "offset": 131238,
+              "length": 42,
+              "excerpt": "…er:\"Origin\",operation:\"set\",value:T(K)},{header:\"Referer\",operation:\"set\",value:K}]},condition:{urlFilter:\"|\"+K+d().tokenUri,initiatorDomains:[Okta.window.location.hostname],resour…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "cookies-bulk",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "medium",
+          "points": 8,
+          "title": "Reads cookies in bulk",
+          "detail": "cookies.getAll can return every cookie the extension can reach, including session cookies. Check the filter it passes and where the result goes.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "js/webextension-shared.js",
+              "line": 1,
+              "column": 2188,
+              "offset": 2187,
+              "length": 19,
+              "excerpt": "…xOf(d.name)>-1})}function u(r,c){return A.cookies.getAll(c).then(v(R,r))}function s(r,c){var d={url:r};return c?A.tabs.get(c).then(function(e){return e&&e.cookieStoreId&&(d.storeId…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "request-body",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "medium",
+          "points": 8,
+          "title": "Reads data submitted to websites",
+          "detail": "The requestBody option exposes form contents, which can include passwords and card numbers.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "js/oin-submission-tester-background-script.js",
+              "line": 4,
+              "column": 21956,
+              "offset": 27833,
+              "length": 93,
+              "excerpt": "…rHandlers(){let e={urls:[\"<all_urls>\"]};chrome.webRequest.onBeforeRequest.addListener(this.onBeforeRequestListener,e,[\"requestBody\"]),chrome.webRequest.onBeforeSendHeaders.addListe…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:privacy",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 4,
+          "title": "Can change browser privacy settings, if you agree later",
+          "detail": "Change browser privacy settings, such as Safe Browsing and password saving. The browser asks before granting it.",
+          "api": "privacy",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 27,
+              "column": 5,
+              "offset": 574,
+              "length": 9,
+              "excerpt": "\"privacy\""
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "request-headers",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Reads or changes request headers",
+          "detail": "Headers can carry sign-in tokens.",
+          "api": null,
+          "attack": null,
+          "count": 6,
+          "evidence": [
+            {
+              "path": "js/webextension-shared.js",
+              "line": 1,
+              "column": 23562,
+              "offset": 23561,
+              "length": 205,
+              "excerpt": "…terceptPluginAuthorizeRedirectLocation),chrome.webRequest.onHeadersReceived.addListener(f.interceptPluginAuthorizeRedirectLocation,{urls:[\"*://*/oauth2/v1/authorize?*\"],types:[\"xml…"
+            },
+            {
+              "path": "js/webextension-shared.js",
+              "line": 1,
+              "column": 26473,
+              "offset": 26472,
+              "length": 108,
+              "excerpt": "…nction(){j(),c(T,Y),u.initialize(),te(),chrome.webRequest.onBeforeSendHeaders.addListener(R,{urls:[\"<all_urls>\"]},[\"requestHeaders\",\"extraHeaders\"]);let C=100;chrome.declarativeNet…"
+            },
+            {
+              "path": "js/webextension-shared.js",
+              "line": 1,
+              "column": 34877,
+              "offset": 34876,
+              "length": 75,
+              "excerpt": "…ers already attached\");return}var a=I();chrome.webRequest.onSendHeaders.addListener(oe,{urls:a},[\"requestHeaders\"]),chrome.webRequest.onCompleted.addListener(q,{urls:a}),chrome.web…"
+            },
+            {
+              "path": "js/webextension-shared.js",
+              "line": 1,
+              "column": 35065,
+              "offset": 35064,
+              "length": 108,
+              "excerpt": "…onErrorOccurred.addListener(q,{urls:a}),chrome.webRequest.onSendHeaders.addListener(C,{urls:[\"<all_urls>\"],types:[\"main_frame\"]},[\"requestHeaders\"]),chrome.webRequest.onBeforeRedir…"
+            },
+            {
+              "path": "js/oin-submission-tester-background-script.js",
+              "line": 4,
+              "column": 22050,
+              "offset": 27927,
+              "length": 104,
+              "excerpt": "…eforeRequestListener,e,[\"requestBody\"]),chrome.webRequest.onBeforeSendHeaders.addListener(this.onBeforeSendHeadersListener,e,[\"requestHeaders\"]),chrome.webRequest.onHeadersReceived…"
+            },
+            {
+              "path": "js/oin-submission-tester-background-script.js",
+              "line": 4,
+              "column": 22155,
+              "offset": 28032,
+              "length": 101,
+              "excerpt": "…ndHeadersListener,e,[\"requestHeaders\"]),chrome.webRequest.onHeadersReceived.addListener(this.onHeadersReceivedListener,e,[\"responseHeaders\"]),chrome.webRequest.onCompleted.addListe…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "dynamic-rules",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Changes network rules while running",
+          "detail": "Rules added at run time are not visible in the package. They can block, redirect or change requests.",
+          "api": null,
+          "attack": null,
+          "count": 11,
+          "evidence": [
+            {
+              "path": "js/webextension-shared.js",
+              "line": 1,
+              "column": 24820,
+              "offset": 24819,
+              "length": 77,
+              "excerpt": "…r:z,resourceTypes:[\"main_frame\"]}}),C++}chrome.declarativeNetRequest.updateDynamicRules({removeRuleIds:x,addRules:F})}function Y(){let C=1,E=s().slice(),x=T.domains.val&&g(T.domain…"
+            },
+            {
+              "path": "js/webextension-shared.js",
+              "line": 1,
+              "column": 25235,
+              "offset": 25234,
+              "length": 77,
+              "excerpt": "…th;)a(r(E.splice(0,e)));x&&a(r([x]),!0),chrome.declarativeNetRequest.updateSessionRules({removeRuleIds:W,addRules:F})}function te(){let C={id:D,priority:1,action:{type:\"redirect\",r…"
+            },
+            {
+              "path": "js/webextension-shared.js",
+              "line": 1,
+              "column": 25499,
+              "offset": 25498,
+              "length": 81,
+              "excerpt": "…/launch\",resourceTypes:[\"main_frame\"]}};chrome.declarativeNetRequest.updateDynamicRules({addRules:[C],removeRuleIds:[D]})}f.getPluginAuthorizeResponseParams=u.getPluginAuthorizeRes…"
+            },
+            {
+              "path": "js/webextension-shared.js",
+              "line": 1,
+              "column": 26170,
+              "offset": 26169,
+              "length": 244,
+              "excerpt": "…n(F){if(A(F))return q>=200&&(q=100),q++,chrome.declarativeNetRequest.updateSessionRules({removeRuleIds:[q],addRules:[{id:q,action:{type:\"modifyHeaders\",requestHeaders:[{header:\"Ori…"
+            },
+            {
+              "path": "js/webextension-shared.js",
+              "line": 1,
+              "column": 26592,
+              "offset": 26591,
+              "length": 267,
+              "excerpt": "…uestHeaders\",\"extraHeaders\"]);let C=100;chrome.declarativeNetRequest.updateSessionRules({removeRuleIds:[C],addRules:[{id:C,action:{type:\"block\"},condition:{urlFilter:\"*/plugin/call…"
+            },
+            {
+              "path": "future/plugin/popover.entry.js",
+              "line": 49,
+              "column": 77979,
+              "offset": 281014,
+              "length": 600,
+              "excerpt": "…getManifest().manifest_version>=3)await chrome.declarativeNetRequest.updateSessionRules({removeRuleIds:[123456789],addRules:[{id:123456789,action:{type:chrome.declarativeNetRequest…"
+            },
+            {
+              "path": "future/plugin/popover.entry.js",
+              "line": 49,
+              "column": 78669,
+              "offset": 281704,
+              "length": 76,
+              "excerpt": "…ResourceType.XMLHTTPREQUEST]}}]}),l=()=>chrome.declarativeNetRequest.updateSessionRules({removeRuleIds:[123456789]});else{let w=e.attachWebExtensionEventListener(chrome.webRequest.…"
+            },
+            {
+              "path": "future/plugin/background.entry.js",
+              "line": 49,
+              "column": 77823,
+              "offset": 280858,
+              "length": 600,
+              "excerpt": "…getManifest().manifest_version>=3)await chrome.declarativeNetRequest.updateSessionRules({removeRuleIds:[123456789],addRules:[{id:123456789,action:{type:chrome.declarativeNetRequest…"
+            },
+            {
+              "path": "future/plugin/background.entry.js",
+              "line": 49,
+              "column": 78513,
+              "offset": 281548,
+              "length": 76,
+              "excerpt": "…ResourceType.XMLHTTPREQUEST]}}]}),l=()=>chrome.declarativeNetRequest.updateSessionRules({removeRuleIds:[123456789]});else{let _=e.attachWebExtensionEventListener(chrome.webRequest.…"
+            },
+            {
+              "path": "future/plugin/content.entry.js",
+              "line": 49,
+              "column": 78148,
+              "offset": 282657,
+              "length": 600,
+              "excerpt": "…getManifest().manifest_version>=3)await chrome.declarativeNetRequest.updateSessionRules({removeRuleIds:[123456789],addRules:[{id:123456789,action:{type:chrome.declarativeNetRequest…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "message-no-origin",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Accepts window messages without an obvious origin check",
+          "detail": "Any page or frame can post a message. The handler doesn't appear to check who sent it.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "future/plugin/passkeys.entry.js",
+              "line": 1,
+              "column": 2087,
+              "offset": 2086,
+              "length": 600,
+              "excerpt": "…await y.call(navigator.credentials,t)};window.addEventListener(\"message\",function(t){if(t.data.type===\"okta-personal-response-create-passkey\"){let e=t.data.error;e?e.type===\"NotAl…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "password-field",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Looks for password fields",
+          "detail": "Expected in a password manager. Worth a close look in anything else.",
+          "api": null,
+          "attack": null,
+          "count": 12,
+          "evidence": [
+            {
+              "path": "future/plugin/popover.entry.js",
+              "line": 59,
+              "column": 10917,
+              "offset": 355994,
+              "length": 22,
+              "excerpt": "…ld.isTextual(t)}}};a2={find:{selectors:[\"input[type=password]\",\"input[name^=pass]\",\"input[id^=pwd]\",\"input[title*=password i]\",\"input[placeholder*=password i]\",\"input[id*=password…"
+            },
+            {
+              "path": "future/plugin/popover.entry.js",
+              "line": 59,
+              "column": 11093,
+              "offset": 356170,
+              "length": 29,
+              "excerpt": "…ord i]\",\"input[aria-label*=password i]\",\".login input[type=password]\"],sort:[{criteria:\"regexp\",test:/type=\"password\"/,weight:10},{criteria:\"regexp\",test:/id=\"password\"/,weight:10}…"
+            },
+            {
+              "path": "future/plugin/background.entry.js",
+              "line": 59,
+              "column": 10917,
+              "offset": 355838,
+              "length": 22,
+              "excerpt": "…ld.isTextual(t)}}};aw={find:{selectors:[\"input[type=password]\",\"input[name^=pass]\",\"input[id^=pwd]\",\"input[title*=password i]\",\"input[placeholder*=password i]\",\"input[id*=password…"
+            },
+            {
+              "path": "future/plugin/background.entry.js",
+              "line": 59,
+              "column": 11093,
+              "offset": 356014,
+              "length": 29,
+              "excerpt": "…ord i]\",\"input[aria-label*=password i]\",\".login input[type=password]\"],sort:[{criteria:\"regexp\",test:/type=\"password\"/,weight:10},{criteria:\"regexp\",test:/id=\"password\"/,weight:10}…"
+            },
+            {
+              "path": "future/plugin/content.entry.js",
+              "line": 59,
+              "column": 12172,
+              "offset": 359239,
+              "length": 22,
+              "excerpt": "…ld.isTextual(t)}}};_N={find:{selectors:[\"input[type=password]\",\"input[name^=pass]\",\"input[id^=pwd]\",\"input[title*=password i]\",\"input[placeholder*=password i]\",\"input[id*=password…"
+            },
+            {
+              "path": "future/plugin/content.entry.js",
+              "line": 59,
+              "column": 12348,
+              "offset": 359415,
+              "length": 29,
+              "excerpt": "…ord i]\",\"input[aria-label*=password i]\",\".login input[type=password]\"],sort:[{criteria:\"regexp\",test:/type=\"password\"/,weight:10},{criteria:\"regexp\",test:/id=\"password\"/,weight:10}…"
+            },
+            {
+              "path": "shared/shared.js",
+              "line": 33,
+              "column": 19964,
+              "offset": 2325991,
+              "length": 331,
+              "excerpt": "…Suppress prompt for save password\"),K=p('<input style=\"position:absolute;top:-10000px\"                         id=\"okta_hidden_pass_1\" type=\"password\"                         autoc…"
+            },
+            {
+              "path": "shared/shared.js",
+              "line": 33,
+              "column": 19755,
+              "offset": 2325782,
+              "length": 65,
+              "excerpt": "…id=\"okta_hidden_pass_'+o+'_3\" type=\"password\"                       autocomplete=\"off\" />'),p(\"form[method = post]\").length&&(re=p(\"form[method = post]\"))):(Log.info…"
+            },
+            {
+              "path": "shared/shared.js",
+              "line": 33,
+              "column": 19391,
+              "offset": 2325418,
+              "length": 183,
+              "excerpt": "…id=\"okta_hidden_pass_'+o+'_2\" type=\"password\"                       autocomplete=\"off\" />                       <input style=\"opacity: 0; width: 0; height: 0;\"…"
+            },
+            {
+              "path": "shared/shared.js",
+              "line": 33,
+              "column": 19027,
+              "offset": 2325054,
+              "length": 183,
+              "excerpt": "…id=\"okta_hidden_pass_'+o+'_1\" type=\"password\"                       autocomplete=\"off\" />                       <input style=\"opacity: 0; width: 0; height: 0;\"…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "eval",
+          "axis": "code",
+          "category": "remote-code",
+          "severity": "low",
+          "points": 2,
+          "title": "Runs text as code",
+          "detail": "eval or the Function constructor turns a string into running code. If that string can come from a server or a page, so can the behaviour. This extension's policy blocks it on its own pages, so these are probably unused library fallbacks.",
+          "api": null,
+          "attack": null,
+          "count": 8,
+          "evidence": [
+            {
+              "path": "future/plugin/popover.entry.js",
+              "line": 60,
+              "column": 3723,
+              "offset": 478013,
+              "length": 20,
+              "excerpt": "…s_105ed471475aaf50=function(E,R){return new Function(m(E,R))},C.wbg.__wbg_newwithbyteoffsetandlength_d97e637ebe145a9a=function(E,R,B){return new Uint8Array(E,R>>>0,B>>>0)},C.wbg.__…"
+            },
+            {
+              "path": "future/plugin/background.entry.js",
+              "line": 60,
+              "column": 3723,
+              "offset": 477857,
+              "length": 20,
+              "excerpt": "…s_105ed471475aaf50=function(x,L){return new Function(m(x,L))},C.wbg.__wbg_newwithbyteoffsetandlength_d97e637ebe145a9a=function(x,L,R){return new Uint8Array(x,L>>>0,R>>>0)},C.wbg.__…"
+            },
+            {
+              "path": "future/plugin/content.entry.js",
+              "line": 60,
+              "column": 3738,
+              "offset": 481692,
+              "length": 20,
+              "excerpt": "…s_105ed471475aaf50=function(M,Z){return new Function(v(M,Z))},V.wbg.__wbg_newwithbyteoffsetandlength_d97e637ebe145a9a=function(M,Z,Y){return new Uint8Array(M,Z>>>0,Y>>>0)},V.wbg.__…"
+            },
+            {
+              "path": "shared/popover/main.js",
+              "line": 12,
+              "column": 14,
+              "offset": 15765,
+              "length": 37,
+              "excerpt": "`;try{var ae=new Function(f.variable||\"obj\",\"_\",H)}catch(P){throw P.source=H,P}var c=function(P){return ae.call(this,P,d)},b=f.variable||\"obj\";return c.s…"
+            },
+            {
+              "path": "shared/settings-page/main.js",
+              "line": 12,
+              "column": 13,
+              "offset": 15666,
+              "length": 37,
+              "excerpt": "`;try{var $=new Function(g.variable||\"obj\",\"_\",_)}catch(m){throw m.source=_,m}var p=function(m){return $.call(this,m,c)},k=g.variable||\"obj\";return p.so…"
+            },
+            {
+              "path": "shared/newtab/main.js",
+              "line": 12,
+              "column": 13,
+              "offset": 15650,
+              "length": 37,
+              "excerpt": "`;try{var Q=new Function(k.variable||\"obj\",\"_\",M)}catch(b){throw b.source=M,b}var l=function(b){return Q.call(this,b,d)},v=k.variable||\"obj\";return l.so…"
+            },
+            {
+              "path": "shared/background.js",
+              "line": 12,
+              "column": 13,
+              "offset": 15580,
+              "length": 37,
+              "excerpt": "`;try{var U=new Function(n.variable||\"obj\",\"_\",_)}catch(Q){throw Q.source=_,Q}var W=function(Q){return U.call(this,Q,t)},H=n.variable||\"obj\";return W.so…"
+            },
+            {
+              "path": "shared/shared.js",
+              "line": 14,
+              "column": 13,
+              "offset": 109276,
+              "length": 37,
+              "excerpt": "`;try{var G=new Function(E.variable||\"obj\",\"_\",W)}catch(le){throw le.source=W,le}var ge=function(le){return G.call(this,le,r)},ce=E.variable||\"obj\";retu…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "html-sink",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Writes HTML built at run time",
+          "detail": "If page or server content reaches innerHTML unfiltered, it can lead to script injection. Common in ordinary code, so treat this as a pointer for manual review.",
+          "api": null,
+          "attack": null,
+          "count": 20,
+          "evidence": [
+            {
+              "path": "future/plugin/content.entry.js",
+              "line": 69,
+              "column": 3766,
+              "offset": 572187,
+              "length": 52,
+              "excerpt": "…)){Bh=Bh||document.createElement(\"div\"),Bh.innerHTML=\"<svg>\"+i.valueOf().toString()+\"</svg>\";for(var u=Bh.firstChild;r.firstChild;)r.removeChild(r.firstChild);for(;u.firstChild;)r.…"
+            },
+            {
+              "path": "future/plugin/content.entry.js",
+              "line": 69,
+              "column": 3939,
+              "offset": 572360,
+              "length": 13,
+              "excerpt": "…ild;)r.appendChild(u.firstChild);return}r.innerHTML=i}),mr=1,Ja=3,wr=8,ks=9,Lh=11,Uh=function(r,i){if(i){var u=r.firstChild;if(u&&u===r.lastChild&&u.nodeType===Ja){u.nodeValue=i;re…"
+            },
+            {
+              "path": "future/plugin/content.entry.js",
+              "line": 69,
+              "column": 75625,
+              "offset": 644046,
+              "length": 13,
+              "excerpt": "…mentNS(r.namespaceURI,r.tagName);return u.innerHTML=i,u.innerHTML};var C6=/\\r\\n?/g,c0=/\\u0000|\\uFFFD/g;function Wg(r){_r(r);var i=typeof r==\"string\"?r:\"\"+r;return i.replace(C6,`"
+            },
+            {
+              "path": "future/plugin/content.entry.js",
+              "line": 194,
+              "column": 26978,
+              "offset": 1104050,
+              "length": 13,
+              "excerpt": "…css\"),o=document.createElement(\"style\");o.innerHTML=n,await DQ(t);let a=e.attachShadow({mode:\"closed\"});a.appendChild(o),document.body.appendChild(e),(0,iZ.createRoot)(a).render((0…"
+            },
+            {
+              "path": "shared/popover/main.js",
+              "line": 13,
+              "column": 11608,
+              "offset": 27536,
+              "length": 130,
+              "excerpt": "…rySelectorAll))&&(It(function(Q){var de;Ae.appendChild(Q).innerHTML=\"<a id='\"+He+\"'></a><select id='\"+He+\"-\\r\\\\' msallowcapture=''><option selected=''></option></select>\",Q.querySe…"
+            },
+            {
+              "path": "shared/popover/main.js",
+              "line": 13,
+              "column": 41565,
+              "offset": 57493,
+              "length": 40,
+              "excerpt": "…)[1].toLowerCase(),V=ht[D]||ht._default,y.innerHTML=V[1]+r.htmlPrefilter(v)+V[2],ne=V[0];ne--;)y=y.lastChild;r.merge(oe,y.childNodes),y=ve.firstChild,y.textContent=\"\"}for(ve.textCo…"
+            },
+            {
+              "path": "shared/popover/main.js",
+              "line": 13,
+              "column": 53513,
+              "offset": 69441,
+              "length": 13,
+              "excerpt": "…,i.nodeType===1&&(r.cleanData(vt(i,!1)),i.innerHTML=n);i=0}catch{}}i&&this.empty().append(n)},null,o,arguments.length)},replaceWith:function(){var o=[];return Ao(this,arguments,fun…"
+            },
+            {
+              "path": "shared/settings-page/main.js",
+              "line": 13,
+              "column": 11607,
+              "offset": 27435,
+              "length": 130,
+              "excerpt": "…rySelectorAll))&&(yo(function(G){var ie;we.appendChild(G).innerHTML=\"<a id='\"+Fe+\"'></a><select id='\"+Fe+\"-\\r\\\\' msallowcapture=''><option selected=''></option></select>\",G.querySe…"
+            },
+            {
+              "path": "shared/settings-page/main.js",
+              "line": 13,
+              "column": 41493,
+              "offset": 57321,
+              "length": 40,
+              "excerpt": "…)[1].toLowerCase(),N=ao[C]||ao._default,v.innerHTML=N[1]+t.htmlPrefilter(u)+N[2],Q=N[0];Q--;)v=v.lastChild;t.merge(Z,v.childNodes),v=ce.firstChild,v.textContent=\"\"}for(ce.textConte…"
+            },
+            {
+              "path": "shared/settings-page/main.js",
+              "line": 13,
+              "column": 53394,
+              "offset": 69222,
+              "length": 13,
+              "excerpt": "…,a.nodeType===1&&(t.cleanData(no(a,!1)),a.innerHTML=o);a=0}catch{}}a&&this.empty().append(o)},null,e,arguments.length)},replaceWith:function(){var e=[];return Go(this,arguments,fun…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "key-listener",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Listens for key presses",
+          "detail": "Most often used for keyboard shortcuts. It matters more in a script that runs on every page.",
+          "api": null,
+          "attack": null,
+          "count": 2,
+          "evidence": [
+            {
+              "path": "shared/shared.js",
+              "line": 28,
+              "column": 49570,
+              "offset": 177366,
+              "length": 74,
+              "excerpt": "…istener(\"touchend\",this._onTouchEnd,!0),this.containerOuter.element.addEventListener(\"keydown\",this._onKeyDown,!0),this.containerOuter.element.addEventListener(\"mousedown\",this._on…"
+            },
+            {
+              "path": "shared/shared.js",
+              "line": 28,
+              "column": 50113,
+              "offset": 177909,
+              "length": 71,
+              "excerpt": "…ener(\"blur\",this._onBlur,{passive:!0})),this.input.element.addEventListener(\"keyup\",this._onKeyUp,{passive:!0}),this.input.element.addEventListener(\"focus\",this._onFocus,{passive:!…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "network-analytics",
+          "axis": "code",
+          "category": "network",
+          "severity": "low",
+          "points": 2,
+          "title": "Includes analytics or error reporting",
+          "detail": "Usage data is likely sent to a third party. Found: api2.amplitude.com, api.eu.amplitude.com and www.docs.developers.amplitude.com.",
+          "api": null,
+          "attack": null,
+          "count": 3,
+          "evidence": [
+            {
+              "path": "future/plugin/popover.entry.js",
+              "line": 42,
+              "column": 40874,
+              "offset": 149386,
+              "length": 38,
+              "excerpt": "https://api2.amplitude.com/2/httpapi"
+            },
+            {
+              "path": "future/plugin/popover.entry.js",
+              "line": 42,
+              "column": 40916,
+              "offset": 149428,
+              "length": 40,
+              "excerpt": "https://api.eu.amplitude.com/2/httpapi"
+            },
+            {
+              "path": "future/plugin/popover.entry.js",
+              "line": 43,
+              "column": 37457,
+              "offset": 202577,
+              "length": 569,
+              "excerpt": "https://www.docs.developers.amplitude.com/data/sdks/browser-2/"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "wasm",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "info",
+          "points": 0,
+          "title": "Runs WebAssembly",
+          "detail": "Compiled code is much harder to review than JavaScript, and Fossick does not analyse it.",
+          "api": null,
+          "attack": null,
+          "count": 9,
+          "evidence": [
+            {
+              "path": "future/plugin/popover.entry.js",
+              "line": 60,
+              "column": 1133,
+              "offset": 475423,
+              "length": 28,
+              "excerpt": "…embly.instantiate(R,E)}else{let R=await WebAssembly.instantiate(C,E);return R instanceof WebAssembly.Instance?{instance:R,module:C}:R}}function ke(){let C={};return C.wbg={},C.wbg.…"
+            },
+            {
+              "path": "future/plugin/popover.entry.js",
+              "line": 60,
+              "column": 721,
+              "offset": 475011,
+              "length": 37,
+              "excerpt": "…eStreaming==\"function\")try{return await WebAssembly.instantiateStreaming(C,E)}catch(B){if(C.headers.get(\"Content-Type\")!=\"application/wasm\")console.warn(\"`WebAssembly.instantiateSt…"
+            },
+            {
+              "path": "future/plugin/popover.entry.js",
+              "line": 60,
+              "column": 1087,
+              "offset": 475377,
+              "length": 28,
+              "excerpt": "…et R=await C.arrayBuffer();return await WebAssembly.instantiate(R,E)}else{let R=await WebAssembly.instantiate(C,E);return R instanceof WebAssembly.Instance?{instance:R,module:C}:R}…"
+            },
+            {
+              "path": "future/plugin/background.entry.js",
+              "line": 60,
+              "column": 1133,
+              "offset": 475267,
+              "length": 28,
+              "excerpt": "…embly.instantiate(L,x)}else{let L=await WebAssembly.instantiate(C,x);return L instanceof WebAssembly.Instance?{instance:L,module:C}:L}}function Pe(){let C={};return C.wbg={},C.wbg.…"
+            },
+            {
+              "path": "future/plugin/background.entry.js",
+              "line": 60,
+              "column": 721,
+              "offset": 474855,
+              "length": 37,
+              "excerpt": "…eStreaming==\"function\")try{return await WebAssembly.instantiateStreaming(C,x)}catch(R){if(C.headers.get(\"Content-Type\")!=\"application/wasm\")console.warn(\"`WebAssembly.instantiateSt…"
+            },
+            {
+              "path": "future/plugin/background.entry.js",
+              "line": 60,
+              "column": 1087,
+              "offset": 475221,
+              "length": 28,
+              "excerpt": "…et L=await C.arrayBuffer();return await WebAssembly.instantiate(L,x)}else{let L=await WebAssembly.instantiate(C,x);return L instanceof WebAssembly.Instance?{instance:L,module:C}:L}…"
+            },
+            {
+              "path": "future/plugin/content.entry.js",
+              "line": 60,
+              "column": 1138,
+              "offset": 479092,
+              "length": 28,
+              "excerpt": "…embly.instantiate(Z,M)}else{let Z=await WebAssembly.instantiate(V,M);return Z instanceof WebAssembly.Instance?{instance:Z,module:V}:Z}}function Be(){let V={};return V.wbg={},V.wbg.…"
+            },
+            {
+              "path": "future/plugin/content.entry.js",
+              "line": 60,
+              "column": 726,
+              "offset": 478680,
+              "length": 37,
+              "excerpt": "…eStreaming==\"function\")try{return await WebAssembly.instantiateStreaming(V,M)}catch(Y){if(V.headers.get(\"Content-Type\")!=\"application/wasm\")console.warn(\"`WebAssembly.instantiateSt…"
+            },
+            {
+              "path": "future/plugin/content.entry.js",
+              "line": 60,
+              "column": 1092,
+              "offset": 479046,
+              "length": 28,
+              "excerpt": "…et Z=await V.arrayBuffer();return await WebAssembly.instantiate(Z,M)}else{let Z=await WebAssembly.instantiate(V,M);return Z instanceof WebAssembly.Instance?{instance:Z,module:V}:Z}…"
+            }
+          ],
+          "links": []
+        }
+      ],
+      "permissions": [
+        {
+          "name": "webRequestAuthProvider",
+          "severity": "high",
+          "summary": "Answer HTTP and proxy sign-in prompts.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "cookies",
+          "severity": "medium",
+          "summary": "Read and change cookies, including sign-in sessions, for the sites it can reach.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "declarativeNetRequestWithHostAccess",
+          "severity": "medium",
+          "summary": "Block, redirect or change requests on sites it can reach, using rules.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "privacy",
+          "severity": "medium",
+          "summary": "Change browser privacy settings, such as Safe Browsing and password saving.",
+          "optional": true,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "scripting",
+          "severity": "medium",
+          "summary": "Run code inside pages on the sites it can reach.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "tabs",
+          "severity": "medium",
+          "summary": "See the address and title of every open tab.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        },
+        {
+          "name": "webNavigation",
+          "severity": "medium",
+          "summary": "See every page visit as it happens.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "webRequest",
+          "severity": "medium",
+          "summary": "Watch network requests for the sites it can reach.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "storage",
+          "severity": "info",
+          "summary": "Save its own settings.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        },
+        {
+          "name": "unlimitedStorage",
+          "severity": "info",
+          "summary": "Save more of its own data than the usual limit.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        }
+      ],
+      "hosts": [
+        {
+          "pattern": "https://*/",
+          "scope": "all",
+          "host": "every site",
+          "sensitive": null,
+          "from": "host permission"
+        },
+        {
+          "pattern": "http://*/",
+          "scope": "all",
+          "host": "every site",
+          "sensitive": null,
+          "from": "host permission"
+        }
+      ],
+      "contentScripts": [],
+      "csp": [
+        {
+          "scope": "extension pages",
+          "declared": true,
+          "raw": "object-src 'self';script-src 'self' 'wasm-unsafe-eval';img-src https://*.oktacdn.com https://system.okta.com https://*.cloudareanet.com https://*.clouditude.com https://*.hioktane.com https://*.lowoktane.com https://*.openalloy.com https://*.okta.com https://*.okta1.com https://*.okta-emea.com https://*.oktapreview.com https://*.perfcloud.org https://*.primeapp.com https://*.trexcloud.com https://*.widerock.com https://*.okta.ninja https://*.okta.mil https://*.okta-miltest.com https://*.okta-gov.com https://*.trex-gov.com;style-src 'unsafe-inline' https://*.oktacdn.com",
+          "directives": [
+            {
+              "name": "object-src",
+              "values": [
+                "'self'"
+              ]
+            },
+            {
+              "name": "script-src",
+              "values": [
+                "'self'",
+                "'wasm-unsafe-eval'"
+              ]
+            },
+            {
+              "name": "img-src",
+              "values": [
+                "https://*.oktacdn.com",
+                "https://system.okta.com",
+                "https://*.cloudareanet.com",
+                "https://*.clouditude.com",
+                "https://*.hioktane.com",
+                "https://*.lowoktane.com",
+                "https://*.openalloy.com",
+                "https://*.okta.com",
+                "https://*.okta1.com",
+                "https://*.okta-emea.com",
+                "https://*.oktapreview.com",
+                "https://*.perfcloud.org",
+                "https://*.primeapp.com",
+                "https://*.trexcloud.com",
+                "https://*.widerock.com",
+                "https://*.okta.ninja",
+                "https://*.okta.mil",
+                "https://*.okta-miltest.com",
+                "https://*.okta-gov.com",
+                "https://*.trex-gov.com"
+              ]
+            },
+            {
+              "name": "style-src",
+              "values": [
+                "'unsafe-inline'",
+                "https://*.oktacdn.com"
+              ]
+            }
+          ]
+        }
+      ],
+      "endpoints": [
+        {
+          "host": "addons.mozilla.org",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://addons.mozilla.org/firefox/addon/okta-browser-plugin/"
+          ],
+          "files": [
+            "shared/popover/main.js",
+            "shared/settings-page/main.js",
+            "shared/newtab/main.js"
+          ]
+        },
+        {
+          "host": "api.eu.amplitude.com",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "analytics"
+          ],
+          "urls": [
+            "https://api.eu.amplitude.com/2/httpapi",
+            "https://api.eu.amplitude.com/batch"
+          ],
+          "files": [
+            "future/plugin/popover.entry.js",
+            "future/plugin/background.entry.js",
+            "future/plugin/content.entry.js"
+          ]
+        },
+        {
+          "host": "api2.amplitude.com",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "analytics"
+          ],
+          "urls": [
+            "https://api2.amplitude.com/2/httpapi",
+            "https://api2.amplitude.com/batch"
+          ],
+          "files": [
+            "future/plugin/popover.entry.js",
+            "future/plugin/background.entry.js",
+            "future/plugin/content.entry.js"
+          ]
+        },
+        {
+          "host": "app.pendo.io",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://app.pendo.io/data/track"
+          ],
+          "files": [
+            "shared/popover/main.js",
+            "shared/settings-page/main.js",
+            "shared/newtab/main.js"
+          ]
+        },
+        {
+          "host": "apps.apple.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://apps.apple.com/app/okta-extension-app/id1439967473"
+          ],
+          "files": [
+            "shared/popover/main.js",
+            "shared/settings-page/main.js",
+            "shared/newtab/main.js"
+          ]
+        },
+        {
+          "host": "chrome.google.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://chrome.google.com/webstore/detail/okta-browser-plugin/glnpjglilkicbckjpbgcfkogebgllemb"
+          ],
+          "files": [
+            "shared/popover/main.js",
+            "shared/settings-page/main.js",
+            "shared/newtab/main.js"
+          ]
+        },
+        {
+          "host": "data.pendo.io",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://data.pendo.io/"
+          ],
+          "files": [
+            "js/oin-submission-tester-background-script.js"
+          ]
+        },
+        {
+          "host": "git.new",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://git.new/pathToRegexpError"
+          ],
+          "files": [
+            "future/plugin/popover.entry.js",
+            "future/plugin/background.entry.js",
+            "future/plugin/content.entry.js"
+          ]
+        },
+        {
+          "host": "github.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://github.com/facebook/react/issues/3236",
+            "https://github.com/facebook/react/issues",
+            "https://github.com/uuidjs/uuid"
+          ],
+          "files": [
+            "future/plugin/popover.entry.js",
+            "future/plugin/background.entry.js",
+            "future/plugin/content.entry.js"
+          ]
+        },
+        {
+          "host": "help.okta.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://help.okta.com/en/programs/okta-personal/Content/Topics/okta-personal/get-started.htm"
+          ],
+          "files": [
+            "shared/popover/main.js"
+          ]
+        },
+        {
+          "host": "login.okta.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://login.okta.com/"
+          ],
+          "files": [
+            "js/webextension-shared.js",
+            "shared/popover/main.js",
+            "shared/background.js"
+          ]
+        },
+        {
+          "host": "microsoftedge.microsoft.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://microsoftedge.microsoft.com/addons/detail/okta-browser-plugin/ncoafaeidnkeafiehpkfoeklhajkpgij"
+          ],
+          "files": [
+            "shared/popover/main.js",
+            "shared/settings-page/main.js",
+            "shared/newtab/main.js"
+          ]
+        },
+        {
+          "host": "ok3static.oktacdn.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://ok3static.oktacdn.com/assets/img/logos/bronto.cf4ac83464320e0a820049acfc3d1bb1.png"
+          ],
+          "files": [
+            "shared/popover/main.js",
+            "shared/settings-page/main.js",
+            "shared/newtab/main.js"
+          ]
+        },
+        {
+          "host": "okta.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://okta.com/personal"
+          ],
+          "files": [
+            "shared/popover/main.js",
+            "shared/settings-page/main.js",
+            "shared/newtab/main.js"
+          ]
+        },
+        {
+          "host": "personal.clouditude.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://personal.clouditude.com/home/*/*/*",
+            "https://personal.clouditude.com/login/token/redirect?stateToken=*",
+            "https://personal.clouditude.com/"
+          ],
+          "files": [
+            "js/webextension-shared.js",
+            "shared/popover/main.js",
+            "shared/settings-page/main.js"
+          ]
+        },
+        {
+          "host": "personal.okta.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://personal.okta.com/home/*/*/*",
+            "https://personal.okta.com/login/token/redirect?stateToken=*",
+            "https://personal.okta.com/"
+          ],
+          "files": [
+            "js/webextension-shared.js",
+            "future/plugin/popover.entry.js",
+            "future/plugin/background.entry.js"
+          ]
+        },
+        {
+          "host": "personal.okta1.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://personal.okta1.com/",
+            "https://personal.okta1.com/home/*/*/*",
+            "https://personal.okta1.com/login/token/redirect?stateToken=*"
+          ],
+          "files": [
+            "js/webextension-shared.js",
+            "shared/popover/main.js",
+            "shared/settings-page/main.js"
+          ]
+        },
+        {
+          "host": "personal.trexcloud.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://personal.trexcloud.com/home/*/*/*",
+            "https://personal.trexcloud.com/login/token/redirect?stateToken=*",
+            "https://personal.trexcloud.com/"
+          ],
+          "files": [
+            "js/webextension-shared.js",
+            "shared/popover/main.js",
+            "shared/settings-page/main.js"
+          ]
+        },
+        {
+          "host": "qa-plugin-fpa-idx.trexcloud.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://qa-plugin-fpa-idx.trexcloud.com/home/*/*/*",
+            "https://qa-plugin-fpa-idx.trexcloud.com/login/token/redirect?stateToken=*"
+          ],
+          "files": [
+            "js/webextension-shared.js"
+          ]
+        },
+        {
+          "host": "rain.okta1.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://rain.okta1.com/",
+            "https://rain.okta1.com/home/*/*/*",
+            "https://rain.okta1.com/login/token/redirect?stateToken=*",
+            "https://rain.okta1.com:1802/data/track"
+          ],
+          "files": [
+            "js/webextension-shared.js",
+            "shared/popover/main.js",
+            "shared/settings-page/main.js"
+          ]
+        },
+        {
+          "host": "support.oktapersonal.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://support.oktapersonal.com/article/41-sign-in-to-apps",
+            "https://support.oktapersonal.com/",
+            "https://support.oktapersonal.com/article/90-save-passkeys-in-your-okta-personal-vault",
+            "https://support.oktapersonal.com/article/55-find-recovery-key",
+            "https://support.oktapersonal.com/article/51-recovery-key"
+          ],
+          "files": [
+            "SigningInError.html",
+            "future/plugin/content.entry.js",
+            "shared/popover/main.js"
+          ]
+        },
+        {
+          "host": "www.docs.developers.amplitude.com",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "analytics"
+          ],
+          "urls": [
+            "https://www.docs.developers.amplitude.com/data/sdks/browser-2/"
+          ],
+          "files": [
+            "future/plugin/popover.entry.js",
+            "future/plugin/background.entry.js",
+            "future/plugin/content.entry.js"
+          ]
+        },
+        {
+          "host": "www.google.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.google.com/"
+          ],
+          "files": [
+            "shared/popover/main.js",
+            "shared/settings-page/main.js",
+            "shared/newtab/main.js"
+          ]
+        },
+        {
+          "host": "www.okta.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.okta.com/"
+          ],
+          "files": [
+            "shared/settings-page/main.js"
+          ]
+        },
+        {
+          "host": "example.com",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "https://example.com/"
+          ],
+          "files": [
+            "future/plugin/popover.entry.js",
+            "future/plugin/background.entry.js",
+            "future/plugin/content.entry.js"
+          ]
+        },
+        {
+          "host": "fb.me",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "https://fb.me/react-controlled-components"
+          ],
+          "files": [
+            "future/plugin/content.entry.js"
+          ]
+        },
+        {
+          "host": "npms.io",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "https://npms.io/search?q=ponyfill"
+          ],
+          "files": [
+            "future/plugin/popover.entry.js",
+            "future/plugin/background.entry.js",
+            "future/plugin/content.entry.js"
+          ]
+        },
+        {
+          "host": "reactjs.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "https://reactjs.org/link/special-props",
+            "https://reactjs.org/link/strict-mode-string-ref",
+            "https://reactjs.org/link/invalid-hook-call",
+            "https://reactjs.org/link/warning-keys",
+            "https://reactjs.org/link/controlled-components"
+          ],
+          "files": [
+            "future/plugin/popover.entry.js",
+            "future/plugin/background.entry.js",
+            "future/plugin/content.entry.js"
+          ]
+        },
+        {
+          "host": "redux.js.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "https://redux.js.org/api-reference/store"
+          ],
+          "files": [
+            "shared/shared.js"
+          ]
+        },
+        {
+          "host": "www.w3.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "http://www.w3.org/2000/svg",
+            "http://www.w3.org/1999/xlink",
+            "http://www.w3.org/XML/1998/namespace",
+            "http://www.w3.org/1999/xhtml",
+            "http://www.w3.org/1998/Math/MathML"
+          ],
+          "files": [
+            "future/plugin/images/checkmark-light.svg",
+            "future/plugin/images/checkmark.svg",
+            "future/plugin/images/chevron-down.svg"
+          ]
+        }
+      ],
+      "libraries": [
+        {
+          "name": "lodash",
+          "version": "4.17.21",
+          "path": "future/plugin/popover.entry.js",
+          "detectedBy": "file content",
+          "vulnerabilities": [
+            {
+              "severity": "high",
+              "summary": "Lodash _.template is vulnerable to code injection via unsanitized options.imports key names. Untrusted key names are passed to the Function() constructor sink without validation, and the use of assignInWith (which enumerates inherited properties) also means that pre-existing prototype pollution on Object.prototype can flow into the Function() sink and execute arbitrary code at template compilation time.",
+              "ids": [
+                "CVE-2026-4800",
+                "GHSA-r5fr-rjxr-66jc"
+              ],
+              "links": [
+                "https://github.com/lodash/lodash/security/advisories/GHSA-r5fr-rjxr-66jc",
+                "https://github.com/lodash/lodash/commit/3469357cff396a26c363f8c1b5a91dde28ba4b1c",
+                "https://cna.openjsf.org/security-advisories.html"
+              ],
+              "below": "4.18.0"
+            },
+            {
+              "severity": "medium",
+              "summary": "Lodash versions 4.0.0 through 4.17.22 are vulnerable to prototype pollution via the _.unset and _.omit functions. An attacker can pass crafted paths to delete methods from global prototypes such as Object.prototype, though the issue only permits deletion and not overwriting of properties.",
+              "ids": [
+                "CVE-2025-13465",
+                "GHSA-xxjr-mmjv-4gpg"
+              ],
+              "links": [
+                "https://github.com/lodash/lodash/security/advisories/GHSA-xxjr-mmjv-4gpg",
+                "https://github.com/lodash/lodash/commit/edadd452146f7e4bad4ea684e955708931d84d81"
+              ],
+              "below": "4.17.23"
+            }
+          ]
+        },
+        {
+          "name": "lodash",
+          "version": "4.17.21",
+          "path": "future/plugin/background.entry.js",
+          "detectedBy": "file content",
+          "vulnerabilities": [
+            {
+              "severity": "high",
+              "summary": "Lodash _.template is vulnerable to code injection via unsanitized options.imports key names. Untrusted key names are passed to the Function() constructor sink without validation, and the use of assignInWith (which enumerates inherited properties) also means that pre-existing prototype pollution on Object.prototype can flow into the Function() sink and execute arbitrary code at template compilation time.",
+              "ids": [
+                "CVE-2026-4800",
+                "GHSA-r5fr-rjxr-66jc"
+              ],
+              "links": [
+                "https://github.com/lodash/lodash/security/advisories/GHSA-r5fr-rjxr-66jc",
+                "https://github.com/lodash/lodash/commit/3469357cff396a26c363f8c1b5a91dde28ba4b1c",
+                "https://cna.openjsf.org/security-advisories.html"
+              ],
+              "below": "4.18.0"
+            },
+            {
+              "severity": "medium",
+              "summary": "Lodash versions 4.0.0 through 4.17.22 are vulnerable to prototype pollution via the _.unset and _.omit functions. An attacker can pass crafted paths to delete methods from global prototypes such as Object.prototype, though the issue only permits deletion and not overwriting of properties.",
+              "ids": [
+                "CVE-2025-13465",
+                "GHSA-xxjr-mmjv-4gpg"
+              ],
+              "links": [
+                "https://github.com/lodash/lodash/security/advisories/GHSA-xxjr-mmjv-4gpg",
+                "https://github.com/lodash/lodash/commit/edadd452146f7e4bad4ea684e955708931d84d81"
+              ],
+              "below": "4.17.23"
+            }
+          ]
+        },
+        {
+          "name": "lodash",
+          "version": "4.17.21",
+          "path": "future/plugin/content.entry.js",
+          "detectedBy": "file content",
+          "vulnerabilities": [
+            {
+              "severity": "high",
+              "summary": "Lodash _.template is vulnerable to code injection via unsanitized options.imports key names. Untrusted key names are passed to the Function() constructor sink without validation, and the use of assignInWith (which enumerates inherited properties) also means that pre-existing prototype pollution on Object.prototype can flow into the Function() sink and execute arbitrary code at template compilation time.",
+              "ids": [
+                "CVE-2026-4800",
+                "GHSA-r5fr-rjxr-66jc"
+              ],
+              "links": [
+                "https://github.com/lodash/lodash/security/advisories/GHSA-r5fr-rjxr-66jc",
+                "https://github.com/lodash/lodash/commit/3469357cff396a26c363f8c1b5a91dde28ba4b1c",
+                "https://cna.openjsf.org/security-advisories.html"
+              ],
+              "below": "4.18.0"
+            },
+            {
+              "severity": "medium",
+              "summary": "Lodash versions 4.0.0 through 4.17.22 are vulnerable to prototype pollution via the _.unset and _.omit functions. An attacker can pass crafted paths to delete methods from global prototypes such as Object.prototype, though the issue only permits deletion and not overwriting of properties.",
+              "ids": [
+                "CVE-2025-13465",
+                "GHSA-xxjr-mmjv-4gpg"
+              ],
+              "links": [
+                "https://github.com/lodash/lodash/security/advisories/GHSA-xxjr-mmjv-4gpg",
+                "https://github.com/lodash/lodash/commit/edadd452146f7e4bad4ea684e955708931d84d81"
+              ],
+              "below": "4.17.23"
+            }
+          ]
+        },
+        {
+          "name": "jquery",
+          "version": "3.5.1",
+          "path": "shared/popover/main.js",
+          "detectedBy": "file content",
+          "vulnerabilities": []
+        },
+        {
+          "name": "jquery",
+          "version": "3.5.1",
+          "path": "shared/settings-page/main.js",
+          "detectedBy": "file content",
+          "vulnerabilities": []
+        },
+        {
+          "name": "jquery",
+          "version": "3.5.1",
+          "path": "shared/newtab/main.js",
+          "detectedBy": "file content",
+          "vulnerabilities": []
+        },
+        {
+          "name": "jquery",
+          "version": "3.5.1",
+          "path": "shared/shared.js",
+          "detectedBy": "file content",
+          "vulnerabilities": []
+        },
+        {
+          "name": "ua-parser-js",
+          "version": "1.0.37",
+          "path": "future/plugin/popover.entry.js",
+          "detectedBy": "file content",
+          "vulnerabilities": []
+        },
+        {
+          "name": "ua-parser-js",
+          "version": "1.0.37",
+          "path": "future/plugin/background.entry.js",
+          "detectedBy": "file content",
+          "vulnerabilities": []
+        },
+        {
+          "name": "ua-parser-js",
+          "version": "1.0.37",
+          "path": "future/plugin/content.entry.js",
+          "detectedBy": "file content",
+          "vulnerabilities": []
+        }
+      ],
+      "files": [
+        {
+          "path": "_metadata/verified_contents.json",
+          "size": 19380,
+          "sha256": "cd7168401acceae26a8030f70333f04ce7c5c86f8ba851e8ce88dbd6729d7aa7"
+        },
+        {
+          "path": "future/init.js",
+          "size": 5434,
+          "sha256": "b6702b83c812ea2f6d25f792a45434c0bf42190ab38cbb185d356cf8ffad4254"
+        },
+        {
+          "path": "future/plugin/background.entry.js",
+          "size": 540886,
+          "sha256": "11a83348bb34ff537aa26ced7ccfe3734ccc5efc57f12efadec3935c392923d0"
+        },
+        {
+          "path": "future/plugin/content.entry.css",
+          "size": 23114,
+          "sha256": "54b27c9b5635f2adf85bb4514b331cb97adfa0098422ddf4f45c5636aa0294a5"
+        },
+        {
+          "path": "future/plugin/content.entry.js",
+          "size": 1106990,
+          "sha256": "d590ec6f251c4ad6052860b1bc7aaed7f85c6cf2ba2c5176d61027dfd09e51f6"
+        },
+        {
+          "path": "future/plugin/i18n-manifest.json",
+          "size": 92915,
+          "sha256": "01c92af428789996d954959faa2c24a89bf62df37f397f068ca91e26f54584ee"
+        },
+        {
+          "path": "future/plugin/images/checkmark-light.svg",
+          "size": 303,
+          "sha256": "b3a7c12e8ca2b203fd44f3967991fd3058d7841a36ea8d2f9bc3312cb0741d67"
+        },
+        {
+          "path": "future/plugin/images/checkmark.svg",
+          "size": 275,
+          "sha256": "15a53ff7e3afc180268d47601b51ab6c7c28bb0d2b301e86f7d43c7d3e882a7d"
+        },
+        {
+          "path": "future/plugin/images/chevron-down.svg",
+          "size": 288,
+          "sha256": "ce547fd472bf2d372f89d33bcadfadef816fd39a941e483b536509c241bd1693"
+        },
+        {
+          "path": "future/plugin/images/circular-progress.svg",
+          "size": 271,
+          "sha256": "862980c61ed16cfa90a12aa3f637a712215b1952f716614a2bc1565a1109e3b1"
+        },
+        {
+          "path": "future/plugin/images/close-circle-filled.svg",
+          "size": 584,
+          "sha256": "3ab81dbbdcfcec9cb12d9854d21eb15d9954587eb9e78c8ff9236b9a35c3f837"
+        },
+        {
+          "path": "future/plugin/images/close.svg",
+          "size": 361,
+          "sha256": "dd31bfb69cf9671ee73a68c343ceb9fcfc61a94eb3fa608f7ede48c2e6284734"
+        },
+        {
+          "path": "future/plugin/images/empty-box.svg",
+          "size": 9503,
+          "sha256": "d3cf757c82e8673bef149acb3a1f9d92f141385254b23eca85a89217e1027141"
+        },
+        {
+          "path": "future/plugin/images/error-circle-filled.svg",
+          "size": 1052,
+          "sha256": "c1fae079b085aafa98a04e9772c73575754dcf22476f82b8bb133826b93db757"
+        },
+        {
+          "path": "future/plugin/images/icon-128.png",
+          "size": 3613,
+          "sha256": "915a1178cff30d949dba8a0c9c2e22f861aed1bd17657dc4b2489a027bef7854"
+        },
+        {
+          "path": "future/plugin/images/magnifying-glass.svg",
+          "size": 1546,
+          "sha256": "88755f5d8e0b47b32558cac7b405b28b6a142f727160e1cdbba5abe88ca03693"
+        },
+        {
+          "path": "future/plugin/images/okta-aura.svg",
+          "size": 5964,
+          "sha256": "97ee661874e412074749ebd427ca8b88e6e80a6e7586d1347a9167fe8e160cee"
+        },
+        {
+          "path": "future/plugin/images/okta-logotype-black.svg",
+          "size": 1583,
+          "sha256": "625b95735fb469556e3bf5902341f12c416c69c368e8bf99aae01c4e2ffe6fd3"
+        },
+        {
+          "path": "future/plugin/images/other-passkey.svg",
+          "size": 2733,
+          "sha256": "54d09236195dcdafaa65fe6c698f3e72465e026bf42eb84f8b63bf6566c9d42d"
+        },
+        {
+          "path": "future/plugin/images/success-circle-filled.svg",
+          "size": 386,
+          "sha256": "cb953f63316ff8e3c9df663cf3da662d3eb4e3df6f0db742b725f4e369abf44a"
+        },
+        {
+          "path": "future/plugin/images/warning-diamond-filled.svg",
+          "size": 744,
+          "sha256": "77ba6b10ad62e281aba1634e607603bf5d5d54bdaa72a63832a94ef7763b5c3b"
+        },
+        {
+          "path": "future/plugin/images/warning.svg",
+          "size": 967,
+          "sha256": "769ffbc1adc960355acb44ecfb40bb2ec116c8f4977cb4d69f6bc832f358db7b"
+        },
+        {
+          "path": "future/plugin/injected.css",
+          "size": 441,
+          "sha256": "b8582a8ca8fb55dbd12d6dd53fbb9140b57e626770dae648942eb2096ccca1eb"
+        },
+        {
+          "path": "future/plugin/passkeys.entry.js",
+          "size": 3292,
+          "sha256": "cc45c5d308e94c4df40559e3b3a790b41f049e4a2f69c98aa920b587674f28b6"
+        },
+        {
+          "path": "future/plugin/pokta_passkeys_js_bg.wasm",
+          "size": 777277,
+          "sha256": "b05b300530004ee688ef9674505b225f7bc5658b3b83de7c71df10b0ae539da8"
+        },
+        {
+          "path": "future/plugin/popover.entry.css",
+          "size": 22631,
+          "sha256": "a4b690b05eb46ecb1689ef52af630821c8df65fd5f8a361a5fa94ad80b030deb"
+        },
+        {
+          "path": "future/plugin/popover.entry.js",
+          "size": 540716,
+          "sha256": "a8d390a7e8d5e5ea718fa5c3bab2328a97687ec5c69fc762e4d1e8c942fd7f10"
+        },
+        {
+          "path": "future/preload.js",
+          "size": 2165,
+          "sha256": "2aa1817f718ebe7f1a9bde577a710967718c3255ef6f5c47dd95b10b3ba56751"
+        },
+        {
+          "path": "img/chrome-store-app-icon-128.png",
+          "size": 3613,
+          "sha256": "915a1178cff30d949dba8a0c9c2e22f861aed1bd17657dc4b2489a027bef7854"
+        },
+        {
+          "path": "js/oin-submission-tester-background-script.js",
+          "size": 48701,
+          "sha256": "c91c1a4477d47018391f0413d2158e7520926283753228d063f806aed99a4cd2"
+        },
+        {
+          "path": "js/webextension-init-module.js",
+          "size": 209,
+          "sha256": "5492fdd1278c59bbe274d44d5ae2e7d6324c0267a44cec430d2c9b2fa0768502"
+        },
+        {
+          "path": "js/webextension-init-popover.js",
+          "size": 90,
+          "sha256": "4166da8f74917598d998b1aa87fac1ac110c4ae52faa403a94a7666c3e8459bd"
+        },
+        {
+          "path": "js/webextension-shared.js",
+          "size": 46381,
+          "sha256": "a2430fdb8f5be9b40c48ad56abd54be1ac5e8ae416c7a4a5642ea1b43475d079"
+        },
+        {
+          "path": "manifest.json",
+          "size": 1730,
+          "sha256": "46e21f3f3120c1e5c1b6ae6664d49a4b5c7c1f946437c7fe2a58a733816e2168"
+        },
+        {
+          "path": "service-worker.js",
+          "size": 247,
+          "sha256": "453c42cc8cb9f68e4faf3337b78eb181b65605f356d8509433ad98f1293ea28d"
+        },
+        {
+          "path": "shared/background.js",
+          "size": 138539,
+          "sha256": "30642f77897d21542aab9eb5503716e4c49244d3b4052eb7ed8ab8355ca63571"
+        },
+        {
+          "path": "shared/common/assets/fonts/ABCWhyte-Book.woff",
+          "size": 53996,
+          "sha256": "fcff81407313b569abff4d9652b50c0cb284b6bf60307c5aa13bd31b38c9b903"
+        },
+        {
+          "path": "shared/common/assets/fonts/ABCWhyte-Book.woff2",
+          "size": 43656,
+          "sha256": "cc8565c9209a4b23c82ee9cb3597c82758f58cdf287bdb6397c9e4cac28c7770"
+        },
+        {
+          "path": "shared/common/assets/fonts/ABCWhyte-BookItalic.woff",
+          "size": 56764,
+          "sha256": "b8d11f0fd874dbe800145d6d1bfec961c3c3cde9a80c42f7a992f32190faa2b4"
+        },
+        {
+          "path": "shared/common/assets/fonts/ABCWhyte-BookItalic.woff2",
+          "size": 45592,
+          "sha256": "fc8148bd49a6922cdc960bea69e6ef294bcc1da593f61c356f687508fda733c4"
+        },
+        {
+          "path": "shared/common/assets/fonts/ABCWhyte-Medium.woff",
+          "size": 58656,
+          "sha256": "6ca72594027e4dd120db5409bfd12c08d95f6572d4e906ec68f1bb8d17ea4255"
+        },
+        {
+          "path": "shared/common/assets/fonts/ABCWhyte-Medium.woff2",
+          "size": 47356,
+          "sha256": "3bfcb9538a6ec7dbd338f48df8e08008f484c750801bc77bd550d12efe1ca20e"
+        },
+        {
+          "path": "shared/common/assets/fonts/ABCWhyte-MediumItalic.woff",
+          "size": 61836,
+          "sha256": "f73171f0273327a173e03f2a393bdf323fa32001ba7eb612930e0bfe6e447977"
+        },
+        {
+          "path": "shared/common/assets/fonts/ABCWhyte-MediumItalic.woff2",
+          "size": 49780,
+          "sha256": "0e7ed93b8307075b4cf4c5ee0b9a254064d09f74147181edf956122a17cd203b"
+        },
+        {
+          "path": "shared/newtab/img/checkmark-dark.svg",
+          "size": 461,
+          "sha256": "cfd080975af7a47f4c614b4829c2496e669fb0dc82a19b52b1ec7605c9d6e6d3"
+        },
+        {
+          "path": "shared/newtab/img/checkmark-light.svg",
+          "size": 461,
+          "sha256": "afff5858da0a2518f120c54068662a93f83bcfd37fd74c934f3730a47e5e5dc2"
+        },
+        {
+          "path": "shared/newtab/img/close-dark.svg",
+          "size": 632,
+          "sha256": "eb8fe371c8d23e047620dfce7cbbac52e1b11134df1d4cd91aeed24422340e37"
+        },
+        {
+          "path": "shared/newtab/img/close-light.svg",
+          "size": 632,
+          "sha256": "4bb68721ac91b2ee1fab9631435273bc33de8c5a9240f18f34db845051a61dfb"
+        },
+        {
+          "path": "shared/newtab/img/search-dark.svg",
+          "size": 568,
+          "sha256": "18554d57a44f681ea15812ba2126021fb929f85ca0e0262e03414a905f77ced1"
+        },
+        {
+          "path": "shared/newtab/img/search-light.svg",
+          "size": 568,
+          "sha256": "d1d6bfdb64e3569c979b181f9a7a729df498dd5957cc9eeb3271404d372f0b5a"
+        },
+        {
+          "path": "shared/newtab/main.css",
+          "size": 21355,
+          "sha256": "aac45ae58be2f28912e390c73f9b366410070d00337f8c05c02176321879eb1b"
+        },
+        {
+          "path": "shared/newtab/main.js",
+          "size": 1651595,
+          "sha256": "040daae74639e54603bba72ceea103c7e11fe463d9bfe43045c10237b86957d7"
+        },
+        {
+          "path": "shared/newtab/Newtab.html",
+          "size": 503,
+          "sha256": "72ad01fad937f0f0e3dc23f1947432e4884d8bfe59e697e0f5e4443333562e1b"
+        },
+        {
+          "path": "shared/popover/images/account-close-v2@2x.png",
+          "size": 766,
+          "sha256": "a1828aadbbb112e1767e942418e75655a2169256d76a2360fac6c01d8d9916e9"
+        },
+        {
+          "path": "shared/popover/images/add_account.svg",
+          "size": 656,
+          "sha256": "26a1c5ff6046b94bd9200a6f6652bd0ea3e7950fd73b9246672598276f74d52a"
+        },
+        {
+          "path": "shared/popover/images/add-app-personal.svg",
+          "size": 190,
+          "sha256": "e803152a05e7dccec7a99c3ef8b959d5927c4fccd4722d85b4bcd94f7354dca4"
+        },
+        {
+          "path": "shared/popover/images/arrow-left.svg",
+          "size": 371,
+          "sha256": "f6560f413f465d94b753897f04764ce4a81ebca6be20f2723626e34dbe2f4202"
+        },
+        {
+          "path": "shared/popover/images/artifacts-empty-view/credit-card.png",
+          "size": 1414,
+          "sha256": "e2ec1e96ad0ffff2b142cc081e034e114bafce598337912d41c4ca1ef8a052dd"
+        },
+        {
+          "path": "shared/popover/images/artifacts-empty-view/inbox.png",
+          "size": 3109,
+          "sha256": "7665624d60ca9bfc83e6a8525dc8c2640ee9b5adab7c49d1cf477d9cfdac9b58"
+        },
+        {
+          "path": "shared/popover/images/artifacts-empty-view/lock.png",
+          "size": 3220,
+          "sha256": "4978d7bc8ad2aef726ef8b694ad0f152688dd634416024bc51f245bb9fb348f5"
+        },
+        {
+          "path": "shared/popover/images/artifacts-empty-view/map.png",
+          "size": 2502,
+          "sha256": "76eab22068b2fdd905c644dee279e977a9437f64ddb1b813f008e8d7bbd6f32d"
+        },
+        {
+          "path": "shared/popover/images/artifacts-empty-view/sticky-note.png",
+          "size": 1558,
+          "sha256": "05a568f265f72643c827ef1353d33ba3fe719ae065b4c8b913f9dc5e740dc528"
+        },
+        {
+          "path": "shared/popover/images/check@2x.png",
+          "size": 433,
+          "sha256": "69fdeb9b905309ba3a0612c7eb870050db073db763a9287fe5f3d74bc9d32ad2"
+        },
+        {
+          "path": "shared/popover/images/chevron-down.png",
+          "size": 311,
+          "sha256": "745b9ea6c0aa50797408260f4c721bae9fd77182cebe6f24d8856d5df70358fb"
+        },
+        {
+          "path": "shared/popover/images/close-default@1x.png",
+          "size": 288,
+          "sha256": "9014861cd8844e6a1c2731605057495a8f2725c8a60fafb006b63cda88222c6f"
+        },
+        {
+          "path": "shared/popover/images/close-hover@1x.png",
+          "size": 313,
+          "sha256": "dbf83e8768e528fa6becbd61d13a7261e1f8bc5f9a8a8bc70ccbf7d073c7b19c"
+        },
+        {
+          "path": "shared/popover/images/collapse-settings-personal.svg",
+          "size": 499,
+          "sha256": "c71dffd3f682c9004f7a93a6ee986d1daeeab002227a48718ebbcdde381ed73c"
+        },
+        {
+          "path": "shared/popover/images/copy-password-personal-v2-disabled.svg",
+          "size": 2758,
+          "sha256": "d5107e5b441b55ea68a2239963afa11b2e2ea0c225aa2337d5fb8747a8e4b378"
+        },
+        {
+          "path": "shared/popover/images/copy-password-personal-v2.svg",
+          "size": 2767,
+          "sha256": "1f9890f8a076001e7960c68e20085a20452ecd84e20a7a5a8c350b8193b2942e"
+        },
+        {
+          "path": "shared/popover/images/dropdown-menu-personal.svg",
+          "size": 334,
+          "sha256": "e83228fa57c3fb5c8f7d498668073d7b6876c940e5a68d76f9a2ce76eb82c022"
+        },
+        {
+          "path": "shared/popover/images/empty-space-state.png",
+          "size": 17925,
+          "sha256": "d556909a062a0ea7932d48cd26e46f39e49913652c5b6de56aa9831633384b47"
+        },
+        {
+          "path": "shared/popover/images/expand-settings-drawer-personal.svg",
+          "size": 488,
+          "sha256": "d0369c5ae6dfe272e5624953e7dcadb6c075c6e89ce4b006eb6819d3a2e1176a"
+        },
+        {
+          "path": "shared/popover/images/external-link-black.png",
+          "size": 467,
+          "sha256": "992707fd4de8ef342efee43584ebe2b73b1433336d5ac60c16e16150eca1457b"
+        },
+        {
+          "path": "shared/popover/images/external-link-personal-black.svg",
+          "size": 784,
+          "sha256": "a9ec6af337edf220914b0c37280bdb4db5cb48feabf18003fef371f1adc8788f"
+        },
+        {
+          "path": "shared/popover/images/external-link-personal-white.svg",
+          "size": 707,
+          "sha256": "7eca1817e0e1b162e5e17fa2b1ae173d78d8f6aaed6874c5d0cb02d1753621f2"
+        },
+        {
+          "path": "shared/popover/images/external-link-personal.svg",
+          "size": 743,
+          "sha256": "23e38474a7062b7110627719623de14b79fa26c2dbce70e0d503fefc9d3fea5b"
+        },
+        {
+          "path": "shared/popover/images/external-link-reverse.svg",
+          "size": 737,
+          "sha256": "2bc50f4cc636f0f80153609c891eb69770d71882b28903267cab9b4c738a6ebc"
+        },
+        {
+          "path": "shared/popover/images/external-link.svg",
+          "size": 743,
+          "sha256": "838a90549e0e4d3f982262267ad67536de062c0a04dab6e72dba054e6c105186"
+        },
+        {
+          "path": "shared/popover/images/generate-pwd-personal.svg",
+          "size": 2336,
+          "sha256": "fa95d22866ed3baf258d35da581b1063feb77a0c6c6cb985887abf37ac3c1502"
+        },
+        {
+          "path": "shared/popover/images/hide.svg",
+          "size": 3044,
+          "sha256": "ee02fc14e46134468ea663954a5d7aba63b5a8ab9cf7cbc328d76d737635a2f9"
+        },
+        {
+          "path": "shared/popover/images/icon-caret-new@2x.png",
+          "size": 600,
+          "sha256": "b47bea6e604a6d1998c142c0c3960fff71749afc10fe41d1c97d7a83c9038f04"
+        },
+        {
+          "path": "shared/popover/images/icon-close.png",
+          "size": 400,
+          "sha256": "c36f0ae6dacdd53270f8e0c1db4337967aff7cb694e4bdbd3a528b9c701343c2"
+        },
+        {
+          "path": "shared/popover/images/icon-lock@2x.png",
+          "size": 5011,
+          "sha256": "1448288ee5aedeafae597c3db24565674751fb7092c01a6586de09d758bb2dab"
+        },
+        {
+          "path": "shared/popover/images/icon-search-v2@3x.png",
+          "size": 1620,
+          "sha256": "5a51b483d98ce1e3969140dce5bf83d51b680e0508147bbd2ac04355d2ef1182"
+        },
+        {
+          "path": "shared/popover/images/icon-settings-new-v2@2x.png",
+          "size": 2091,
+          "sha256": "c7cd73e3a79746a1d387658ac74ad2a0845c3554ebc58e422cf2074f70d9ed02"
+        },
+        {
+          "path": "shared/popover/images/icon-settings-v2@2x.png",
+          "size": 1722,
+          "sha256": "0c48a1392a6a127609e1cc2c3fef812cc489d31814a693dfb7623b4f941d4904"
+        },
+        {
+          "path": "shared/popover/images/icon-strong-password-lock.svg",
+          "size": 2207,
+          "sha256": "6500be8bbe04dd2ed33642c029c6b9a43d485d3d527f1b715a807498625ed605"
+        },
+        {
+          "path": "shared/popover/images/icon-triangle-v2.png",
+          "size": 853,
+          "sha256": "99842de95bcaa78b37b023d010934f5b51c1dd982d8416194d5f18e5196143fe"
+        },
+        {
+          "path": "shared/popover/images/icon-user-profile-v2@2x.png",
+          "size": 1427,
+          "sha256": "c804558c0a2714c37a348ae88a5b419cffc248d001d11c391d219508dec29027"
+        },
+        {
+          "path": "shared/popover/images/kabob@2x.png",
+          "size": 271,
+          "sha256": "3797a5be2c39e618c3b9ae77db5f89aa0d7458e5f209ea76410021929123f4ac"
+        },
+        {
+          "path": "shared/popover/images/kebab-icon-personal.svg",
+          "size": 289,
+          "sha256": "26c50a43462599c071239aa41b608c20a0a80367f76d84255ee931daedf2bd91"
+        },
+        {
+          "path": "shared/popover/images/more-menu-personal.svg",
+          "size": 797,
+          "sha256": "b3d892ea2c519f16c3eba96455b57b102d548c8c08dae82573baac7e820d67b2"
+        },
+        {
+          "path": "shared/popover/images/okta-32x32.png",
+          "size": 772,
+          "sha256": "e52c9f3655b6355b28d77cda463cfad7ed8529b7e5b46d7679fc0485d4f4fab7"
+        },
+        {
+          "path": "shared/popover/images/okta-logo-personal.svg",
+          "size": 5942,
+          "sha256": "d7f2c1a97c3985975422acb2270b4e3b250a046070c9142de26b6e3232531b66"
+        },
+        {
+          "path": "shared/popover/images/okta-logo-v3.png",
+          "size": 803,
+          "sha256": "a25fea1dc67634e3f13cc67cb25628e1a29ad6161cd4412015d58a7f6260e995"
+        },
+        {
+          "path": "shared/popover/images/okta-logo-v3@2x.png",
+          "size": 1533,
+          "sha256": "626b1fedd1a186f20d28347f0b0b8fb023c873db82f238968f7cdcdfbc96c414"
+        },
+        {
+          "path": "shared/popover/images/okta-personal-check-icon.svg",
+          "size": 183,
+          "sha256": "6f56fd957ca028ac407fb36dbd96b535271361f84d08e007117a20fe11e5981a"
+        },
+        {
+          "path": "shared/popover/images/okta-personal-lock.svg",
+          "size": 574,
+          "sha256": "cdc5c9021c997df24e8ba25a653e4fd725632aa6de8045e5add1a59ef83464fa"
+        },
+        {
+          "path": "shared/popover/images/okta-personal-recovery-copy.svg",
+          "size": 1264,
+          "sha256": "8b9be237b96591a8f0b2bc522ca8446c30986ae0bb727e9e5deb33c9698beded"
+        },
+        {
+          "path": "shared/popover/images/okta-personal-x-icon.svg",
+          "size": 247,
+          "sha256": "b0347922e0dff4ddc3b9c532b2cd6e2590d37bdfbf0d78523aa1a24ef2f951e0"
+        },
+        {
+          "path": "shared/popover/images/op4w-banner-icon-v2.png",
+          "size": 8563,
+          "sha256": "e6f6c84ff9425988cd6b875be4015f6bc74d00d10975251f28f9f85cbeb2be2b"
+        },
+        {
+          "path": "shared/popover/images/op4w-banner-icon.png",
+          "size": 57707,
+          "sha256": "edf3128ad1495ce965cad54014c1b0bc1ca92dfc73adf84b84dc7e8897491087"
+        },
+        {
+          "path": "shared/popover/images/personal-account.svg",
+          "size": 1460,
+          "sha256": "0aa6a5d8b23cff5451f1a7fb516a52673791041258bc1e52a63f0f14dd40459f"
+        },
+        {
+          "path": "shared/popover/images/plugin-ready-v2.svg",
+          "size": 8996,
+          "sha256": "355c7d0f00c4b64b142240f51df1150147dd81d90e72569f382bf0ec89c23ad7"
+        },
+        {
+          "path": "shared/popover/images/reject@2x.png",
+          "size": 498,
+          "sha256": "97c4598544e4d088082ea63aa172f46dea9431f5704f8df7878aede2f95c55f9"
+        },
+        {
+          "path": "shared/popover/images/search-v2@2x.png",
+          "size": 5155,
+          "sha256": "fda266b13e387eb9ecc9dd46043194a4f97b7572213808b7d4439bf0f2d54195"
+        },
+        {
+          "path": "shared/popover/images/show.svg",
+          "size": 2663,
+          "sha256": "a7037e59e8d761d59bf5545c738650cddb77d8d19b53ce7ab3d1dc3543c7a988"
+        },
+        {
+          "path": "shared/popover/images/success.png",
+          "size": 1412,
+          "sha256": "ff8051ec5f82ff99388ae052575d868ff7a22f60bf3e81b3938f4732f6b24f08"
+        },
+        {
+          "path": "shared/popover/images/thumbs-down-default@1x.png",
+          "size": 509,
+          "sha256": "f7f0f551159825db31b0582330fac3429fb4d7cd1d2eeacac1d60f416190bfe1"
+        },
+        {
+          "path": "shared/popover/images/thumbs-down-hover@1x.png",
+          "size": 438,
+          "sha256": "8dccee344e09ebc8099ae3f6ad49ffdbca5613441ae5c026395136ecc9f5cecd"
+        },
+        {
+          "path": "shared/popover/images/thumbs-up-default@1x.png",
+          "size": 488,
+          "sha256": "2307c1f17d81fbbc12f48706e1121c9b7f99a7174538a68e6d9f9e58e517e9ea"
+        },
+        {
+          "path": "shared/popover/images/thumbs-up-hover@1x.png",
+          "size": 420,
+          "sha256": "f393113fea043222c08845b2b5dab77f9505ef29f41e90b90388ce286c9d4c62"
+        },
+        {
+          "path": "shared/popover/images/warning-dark.png",
+          "size": 566,
+          "sha256": "13bfbbd9551491405146e2e0f1a7dd1f08583326c9af0db30e5f6bcd5d6f9c3b"
+        },
+        {
+          "path": "shared/popover/images/warning@2x.png",
+          "size": 1212,
+          "sha256": "9d0782d79d697ed305e99c35e86f64855a00f48bf661294943022320b8ff67e9"
+        },
+        {
+          "path": "shared/popover/images/work-account.svg",
+          "size": 648,
+          "sha256": "de152aa8caebb616021ed23d62f117bbc3f5549098784cd67ccc3d6358b4edd5"
+        },
+        {
+          "path": "shared/popover/main.css",
+          "size": 88038,
+          "sha256": "b58a172e30be5f5d978e2ffeb60ee0493ef3cd881d5bbeafc58abb392cd570cf"
+        },
+        {
+          "path": "shared/popover/main.js",
+          "size": 1841333,
+          "sha256": "d137144141ea2e35ec3342bc5e8665c23a5ff700fe8f36ab6d81c76ee993bbd0"
+        },
+        {
+          "path": "shared/popover/popover.html",
+          "size": 823,
+          "sha256": "4fb46ebeafff6df6c424d4b3fade6588d5e57414187d35f24c320cbc14de90ce"
+        },
+        {
+          "path": "shared/preload-content.js",
+          "size": 9787,
+          "sha256": "5f18d0aa6a7c01f1adf22a27c4aad2eb74a2651f2b3cac5fe7fd43a599906e87"
+        },
+        {
+          "path": "shared/settings-page/main.css",
+          "size": 11392,
+          "sha256": "fbb4f4b0772ab670453f32470f841675bf4393c435e44e36400a03dfd0bd073d"
+        },
+        {
+          "path": "shared/settings-page/main.js",
+          "size": 1608639,
+          "sha256": "692d878edc020ab893361d5aaa10a7ced64c5c89cd9236105ba82173d0f6e3e9"
+        },
+        {
+          "path": "shared/settings-page/SettingsPage.html",
+          "size": 412,
+          "sha256": "bf9f3521ec068cfcb31c1e1dfa5c4baf5fadef7cfc2544a6eca78aeeb10ea5fd"
+        },
+        {
+          "path": "shared/shared.js",
+          "size": 2568392,
+          "sha256": "76b42fea55ac57b6fe5d96a46428c12b68d019ed681d2af876f9ba120a4125be"
+        },
+        {
+          "path": "SigningIn.html",
+          "size": 905,
+          "sha256": "b94af32b7b4c58b1de3fed3f5015b7074f6f06fe258026bbe4ac2a340e04ff75"
+        },
+        {
+          "path": "SigningInError.html",
+          "size": 3741,
+          "sha256": "d6353871d62432fb00c91aff6bddccdf4b802519cce2e42985631c41683f130c"
+        },
+        {
+          "path": "SigningInError.js",
+          "size": 474,
+          "sha256": "eca8bd62f97d8e2d86c9c30ee2d9cf54bdca991c23ce31e47448f826edf48d76"
+        },
+        {
+          "path": "versions.js",
+          "size": 98,
+          "sha256": "35ace9e082ff3f0390755629407af45fe0a05143cb8388d95211e2a85584880c"
+        }
+      ],
+      "manifest": "{\n\"update_url\": \"https://clients2.google.com/service/update2/crx\",\n\n  \"name\": \"Okta Browser Plugin\",\n  \"version\": \"6.49.0\",\n  \"manifest_version\": 3,\n  \"description\": \"Work outside the perimeter\",\n  \"icons\": {\n    \"128\": \"img/chrome-store-app-icon-128.png\"\n  },\n  \"host_permissions\": [\n    \"https://*/\",\n    \"http://*/\"\n  ],\n  \"permissions\": [\n    \"tabs\",\n    \"cookies\",\n    \"storage\",\n    \"unlimitedStorage\",\n    \"webRequest\",\n    \"webNavigation\",\n    \"scripting\",\n    \"declarativeNetRequestWithHostAccess\",\n    \"webRequestAuthProvider\"\n  ],\n  \"optional_permissions\": [\n    \"privacy\"\n  ],\n  \"options_ui\": {\n    \"open_in_tab\": true,\n    \"page\": \"shared/settings-page/SettingsPage.html\"\n  },\n  \"background\": {\n    \"service_worker\": \"service-worker.js\"\n  },\n  \"commands\": {\n    \"_execute_action\": {\n      \"suggested_key\": {\n        \"default\": \"Alt+O\",\n        \"windows\": \"Alt+O\",\n        \"mac\": \"Command+Shift+O\"\n      }\n    }\n  },\n  \"action\": {\n    \"default_icon\": \"shared/popover/images/okta-32x32.png\",\n    \"default_popup\": \"shared/popover/popover.html\"\n  },\n  \"content_security_policy\": {\n    \"extension_pages\": \"object-src 'self';script-src 'self' 'wasm-unsafe-eval';img-src https://*.oktacdn.com https://system.okta.com https://*.cloudareanet.com https://*.clouditude.com https://*.hioktane.com https://*.lowoktane.com https://*.openalloy.com https://*.okta.com https://*.okta1.com https://*.okta-emea.com https://*.oktapreview.com https://*.perfcloud.org https://*.primeapp.com https://*.trexcloud.com https://*.widerock.com https://*.okta.ninja https://*.okta.mil https://*.okta-miltest.com https://*.okta-gov.com https://*.trex-gov.com;style-src 'unsafe-inline' https://*.oktacdn.com\"\n  },\n  \"minimum_chrome_version\": \"96\"\n}",
+      "review": null,
+      "addresses": [],
+      "coverage": {
+        "scripts": 19,
+        "parsed": 19,
+        "textOnly": [],
+        "addressLists": [],
+        "skipped": [],
+        "libraryDataFrom": "2026-12-22"
+      }
+    }
+  ]
+}

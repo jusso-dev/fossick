@@ -1,0 +1,2934 @@
+{
+  "$schema": "https://fossick.middler.io/schema/results-1.json",
+  "schema": "fossick.results/1",
+  "tool": "Fossick 0.2.0",
+  "exported": "2026-12-23T04:25:35.463Z",
+  "count": 1,
+  "results": [
+    {
+      "schema": "fossick.report/1",
+      "tool": "Fossick 0.2.0",
+      "analysedAt": "2026-12-23T04:25:23.228Z",
+      "identity": {
+        "id": "mpnlkmlkncncpgnnkmkgoobfpnjmblnk",
+        "name": "Norton Safe Search",
+        "version": "3.25.0.18",
+        "description": "Search safely online by enabling Norton Safe Search as your default search provider for maximum protection on Chrome.",
+        "author": "NortonLifeLock Inc",
+        "homepage": null,
+        "manifestVersion": 3,
+        "browser": "chromium",
+        "icon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIoAAACKCAYAAAB1h9JkAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAuUSURBVHgB7Z1PbFzFHcd/89a0qhq7QSqINJZqpBDZCImYg9MTSRtOyYHGh8CFOio5haaxe6jSQJREpWCqSjUkcS9EiskFerDhYF+wEElO9sEYiWKXIOFKdhyJVkQxCKF43/R93/ohe707M+t983bm7e8jRet4Lfvt7uf95jf/fiNIg/yiY3v44x8dDQTtI0F7pKQOYrxHEM1GDwtFKd8rFOlDsWN+QfPzlZHLnR1hQZwTgvqIyT1CiCt0LzxfTZiKosj/dZ2UUpwjKbcT01TIIg0UHpobKv/+JlHkl11/l0T9xDQtgoIh8cC/BjZ+bx0sCZNQLkuQfBE3NywJs4aksL94u+t7H+KIgsRVtogviGE2ckesym4kuHFEQe+GGGYz2+m+4Cy+EBxNGB2i5dv7AyrQfmIYBeF30YBrNF7ya2IYBdGg6/4g6vf8nBhGRYEeF+GXXZIYRkNADGMAi8IYwaIwRrAojBEsCmMEi8IYwaIwRrAojBEtlBPurkiau0k0fzN6/EzS0u3o33LpucXljWOK7TsEtW4jamsl6nxExP/v3C2oaxe+J4jZjNcjs1MzkiavhzQ9A0nSeRldkTg9Twh6al9Ae7tZmgTvREnkGJ2QtLJi99J3RpFmbyTN754P4qjTzHgjCgS5eLkYPzaC3kMBHT7UvFHGeVEaLUg5iDCvvlRougjjrChIQF95PaTJayG5CCJMMzVJTooy8k5Ib1wOrecg9YIc5kQkC6TJO06Jgi7uqb/UF0W6HgmiXkupC7wz/kdxV3g96DavfI1HGUeu6RmKek1b/5tHn0V0KVDbNsotzoiCD+y5F4rxh1cLGPc4fDDqzj4ZRJJsfRwEkk5/RN93txdrvA5IefVSfnMXJ0RBonr8VLGmpmZvd3QXHwvi5NIGo+MhjY1LmvrIPNJAluHBAnXtzp8sDRcFH8ipl4vGP29bkHIQ4S5E+RKu0wQ0P4NnWqIIly9ZGipKLZJgxPR0fyEzQcqZvB71woaKxk3SYNSFzlOS2zBRkLCiuTHhRJQonjjmxpt+4c0wijD660ZkuXqpJTfNUENEwV35dJ8+J0FieOm1QhxNXAI51Z9e1kcXyPLuWy25SHAzv02T3o1OEsiBXoRrkgA0fyY9nLtRFxyvFY++k7kouBN1XWC07fggdjp8J+LaEC10IuO1IrfxnUxFQfuum7OBJEgEfVgXEuchw3pZkLSPvOO3LJnlKGhyftW7qvwZvOHvveXfWqq4iTm+qlwT43u+kllEeWVIPQ6BN3A4Slx9BBLg2lUSQKZXPW6CMhEFoRdD4ypcz0l04Nqx/EDF+9cx0uvngsJMRMHIpooX+/2WJAG9IYz5qLj4pp9RxbooiCaqXg6G5Pueyc8IJgYGVcktknkfo4r1T0gXTQbP5G8tB6YaVPgYVax+Srh7VNGk92CQWZNT67KBekAThGUP1fAxqljti45NqKOJzfmbZJ/PWNT0vX+jtGIfUmJWN4utGC/2B8oEHnNde7v96eVZG0fRjZsgmgyeSfeNghyTNyBHkT6NJFFNEyRbMWyurH/ueLHqehZ0qT8Yu8+bVXHWIsq0ZgQ2rWgCOcYmSnt9dHKsB03i6LiMk21b0mDdzNQLlUXBuAoG6HzZ/mFNFKzfqMaju0UquQmWKaSxSn+9NK3R1MHvnxdRT6z+aAf5Wlshb+XnfWp+rCUJqiWEvzlS/5+FiDa2ciAiYU4qLY4eqS6C6mZyDSuiIKuvdheBNFap3V0ha6S5LKBH8VoRyZaW/ZDFiijzismxZBtFs5A0P9WYmiEvsCKKahYVWyqaDYw+V6Oe/URZYkWUpVvVn+t5ovlq96gi6K1mbno+/bz6XdKZwz0vOlRzP+jS+4AVUVSJbPtD1HR0Kppb1/dXJ6Quii6LTyuRxZ5iW6Q9WvoTRTLry8JrbxOGdouitP8s3eZRd3P40EVOXZTF5erPpdktxu9SdTvr+t1N2Dzq8LoL8uguO5ffjD0zHam/I6omIe3ErcfSPuQerga5iUxvnbQTNxuiYOQ47f3Cutftw0h16qK0tmaXuGF4HBWW0uSAhXIVi7f8P2QtdVHQtVQlmWlP5qVdh+SohYXeK4qI4su8l5Wmp21b9Rc/l/JIZN+zQWq9H1treNWTpOQFVkRRrdpKexIMEezEb+tf/IO9zrbW8Kr2W3c6WK2hElbeGVUyOH8z/fYaVRlVM7QmoAyorWZgTrPswgesiNKp2QBlY9ga+4O22gTZ3IS2qFmc5MskaeYRBUxeSz+qlCoy1r4EGHe0zU1oqkXmaDZ9WVxtKZlVL9YZm7CzUw7d5dMnzfOV9rXasDZ7HihBWo1GFS7cCtZuJdVgGA5esjVrinzFRJYsJEGzo1pkfuBJf6YKrF1p7yF1rRCbFYggy/Br1YvWINplUWbjombfNUcUWtuJp2h+Rt4Ora7FwEAcZCi/BpSluDpsX5I4msyomx2fFplb3Xv81D4Rhd7KzyVRRVdPpB7i+vSRFKPjIj4oAdeTVZVJ5Caq3s7hg37NUFut4QYZftl7r+rSSN/235qiOwACTeIHo37VqrOqNQRQ7ZSDSBcv+19asxzkJqpoggOhfMP6FevmYq5EuYqvdc0qgf3LqgMWEE18rJFv/Yp1UQWc+nM+qjsvrp3EocLHaAIyuWpEFdWcRl6qO+uqcvsaTUAmV42ooqtrhnB9weN8xaQqt668qMtkpndcEkszEml6xIlrmFw3Jh19GmArJ9M4iFJcuml132Qxud72tdNMfSbTq0cTZBJ+fZHF9DoxQuzDIRAqCmf/+MA5yhDcXa3bBN2YUrfnmJ5f+Ybo8ccC+uEPyClQN27gbEhvjxmeM9iKIXu/I0rmooA9j+HuEjStGT+Z/UTS+KSM8xtX7kgkrMf+UKSPPzEf+4nXpAi/ZWmIKACJ3dJt9TJBsPJ16WT1Rr/RiCJ/+0dIZ/9aVK6qr4bvsjT8OFucUmp6VGyjjriHqG9EA2lp7HTEAm6bE6G2cOKA7FqT1yyEQQQZ+WcYlxVNu9qAj7I4IQrYSk8n7ULCSVl0FDcenZA1RxAcJ4Om1CRC+iaLM6IA02NiK4GtrL/oLlUiwMp2lK7Qjdng78zfLE0h1Fr5ej3lx+6aNqc+yeKUKKDWI+51lLrjpS5q6feXHtM6bQOjzYMvBZt6ZXmTxTlREvAmY11Hlsen1AIEPH0yiE/qqEaeZHFWFJB2dEkDRI6+I9gwZja2kxdZnBYlwQVhahVkPXmQxQtREpbWVrZn2SQhQUUeshVB1uO7LF6Jsh4IgxPGMOKZtjTIPw6sLYtIc2mAz7J4K8p6kkiDMYz5z6Jpgc9lPCZiAqJE1y4RdamxZzqgnm67FQZ8lSUXolQComAuKanwhPkZrMtNSoOioHHbNmrIZKOPsvi1uaQGIECbpTq09TK4tiZHJ0tywJQLsnBB1QYBWUzmqlxZxMWiNBCfZGFRGowvsrAoDuCDLCyKI7guC4viEC7LwqI4hquysCgO4qIsLIqjuCYLi+Iwtchis3giYFEcpxZZbNaYYVE8wEQWSLJk8VwgFsUTTCOLLVgUj1DJEp+GZvEABhbFMyBL3zMblx2g6PKg5WpOuV24lHewqg+7GrEAK4siyywKYwQ3PYwRLApjBIvCGMGiMEawKIwRLApjBIvCGMGiMEawKIwRLApjRCAELRDDKBGzgSzSx8QwKkL5n0AK+pAYRkEo5LtCfrVnu1z97itimCqIVflwIO6fvSMljRDDVEAIeUXsmF+Iez1BUZ6LvnOHGKace3QeD7EoMEaGxfPEMOuIWpoBuIGvN6yhK/63a0hIOklM0xNJ8nrhwbn+5P+bFluyLEy5JGDTyGzhp3P9UoYDxDQhAh2bgXJJQMUh/MKD/x5Cl4h7Q81D3LtZDbsjSYYqPq/7BXK5s4MKtJ+C4OkoJnVIoj3EeE9p6kbMhqG8Fnzz7RXx8IKy1/t/IpRpMMzEpYgAAAAASUVORK5CYII="
+      },
+      "level": "high",
+      "access": {
+        "score": 54,
+        "level": "high",
+        "raw": 78,
+        "parts": [
+          {
+            "category": "content-scripts",
+            "severity": "high",
+            "points": 22,
+            "share": 15
+          },
+          {
+            "category": "surface",
+            "severity": "high",
+            "points": 22,
+            "share": 15
+          },
+          {
+            "category": "permissions",
+            "severity": "medium",
+            "points": 32,
+            "share": 22
+          },
+          {
+            "category": "sites",
+            "severity": "low",
+            "points": 2,
+            "share": 2
+          }
+        ]
+      },
+      "code": {
+        "score": 13,
+        "level": "low",
+        "raw": 14,
+        "parts": [
+          {
+            "category": "behaviour",
+            "severity": "low",
+            "points": 8,
+            "share": 7
+          },
+          {
+            "category": "network",
+            "severity": "low",
+            "points": 4,
+            "share": 4
+          },
+          {
+            "category": "remote-code",
+            "severity": "low",
+            "points": 2,
+            "share": 2
+          }
+        ]
+      },
+      "decision": null,
+      "signature": {
+        "status": "store",
+        "signedBy": "Chrome Web Store",
+        "summary": "Signatures verified. Published through Chrome Web Store and unchanged since."
+      },
+      "source": {
+        "name": "mpnlkmlkncncpgnnkmkgoobfpnjmblnk.crx",
+        "kind": "crx",
+        "size": 6418311,
+        "sha256": "d958065159dedd4e614c5723372eb62b8da1b3246ec79073c66d27274c7de444"
+      },
+      "listing": {
+        "store": "chrome",
+        "url": "https://chromewebstore.google.com/detail/mpnlkmlkncncpgnnkmkgoobfpnjmblnk",
+        "name": "Norton Safe Search",
+        "publisher": null,
+        "users": "5,000,000",
+        "rating": "2.7",
+        "updated": null
+      },
+      "capabilities": [
+        "Run its own code on every page you visit",
+        "Block or redirect requests, and change headers on sites it can reach, using rules",
+        "Run code inside pages on the sites it can reach",
+        "See the address and title of every open tab",
+        "Watch network requests for the sites it can reach"
+      ],
+      "findings": [
+        {
+          "id": "content-all",
+          "axis": "access",
+          "category": "content-scripts",
+          "severity": "high",
+          "points": 20,
+          "title": "Runs its own code on every page",
+          "detail": "Content scripts load automatically on each matching page and can read what is shown and typed there.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 25,
+              "column": 5,
+              "offset": 728,
+              "length": 17,
+              "excerpt": "\"content_scripts\": ["
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "settings-override",
+          "axis": "access",
+          "category": "surface",
+          "severity": "high",
+          "points": 20,
+          "title": "Replaces the search engine",
+          "detail": "Search and home page changes are a common way for unwanted extensions to make money, and they expose every search typed in the address bar.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 15,
+              "column": 5,
+              "offset": 337,
+              "length": 27,
+              "excerpt": "\"chrome_settings_overrides\": {"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:declarativeNetRequest",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can block or redirect requests, and change headers on sites it can reach",
+          "detail": "Block or redirect requests, and change headers on sites it can reach, using rules.",
+          "api": "declarativeNetRequest",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 216,
+              "column": 9,
+              "offset": 6367,
+              "length": 23,
+              "excerpt": "\"declarativeNetRequest\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:scripting",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can run code inside pages on the sites it can reach",
+          "detail": "Run code inside pages on the sites it can reach.",
+          "api": "scripting",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 214,
+              "column": 9,
+              "offset": 6328,
+              "length": 11,
+              "excerpt": "\"scripting\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:tabs",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can see the address and title of every open tab",
+          "detail": "See the address and title of every open tab.",
+          "api": "tabs",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 212,
+              "column": 9,
+              "offset": 6293,
+              "length": 6,
+              "excerpt": "\"tabs\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:webRequest",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can watch network requests",
+          "detail": "Watch network requests for the sites it can reach.",
+          "api": "webRequest",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 217,
+              "column": 9,
+              "offset": 6400,
+              "length": 12,
+              "excerpt": "\"webRequest\""
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "sites-named",
+          "axis": "access",
+          "category": "sites",
+          "severity": "low",
+          "points": 2,
+          "title": "Has access to 3 named sites",
+          "detail": "Access is limited to nortonsafe.search.ask.com, ss-sym.search.ask.com and norton.com.",
+          "api": null,
+          "attack": null,
+          "count": 3,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 196,
+              "column": 10,
+              "offset": 5849,
+              "length": 30,
+              "excerpt": "\"*://nortonsafe.search.ask.com/\","
+            },
+            {
+              "path": "manifest.json",
+              "line": 197,
+              "column": 10,
+              "offset": 5891,
+              "length": 31,
+              "excerpt": "\"https://ss-sym.search.ask.com/*\","
+            },
+            {
+              "path": "manifest.json",
+              "line": 60,
+              "column": 18,
+              "offset": 1753,
+              "length": 22,
+              "excerpt": "\"https://*.norton.com/*\""
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "content-early",
+          "axis": "access",
+          "category": "content-scripts",
+          "severity": "low",
+          "points": 2,
+          "title": "Runs before the page loads, in every frame",
+          "detail": "The scripts start first and also run inside embedded frames, such as payment and sign-in forms.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 37,
+              "column": 23,
+              "offset": 1073,
+              "length": 16,
+              "excerpt": "\"run_at\": \"document_start\""
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "exposed-files",
+          "axis": "access",
+          "category": "surface",
+          "severity": "low",
+          "points": 2,
+          "title": "Any website can load some of its files",
+          "detail": "Pages can open content/scripts/*.js, content/libs/*.js, content/ui/*.html and content/ui/*.js. That reveals the extension is installed, and framing an exposed page can trick users into clicking in it.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 221,
+              "column": 5,
+              "offset": 6485,
+              "length": 26,
+              "excerpt": "\"web_accessible_resources\": ["
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "message-no-origin",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Accepts window messages without an obvious origin check",
+          "detail": "Any page or frame can post a message. The handler doesn't appear to check who sent it.",
+          "api": null,
+          "attack": null,
+          "count": 34,
+          "evidence": [
+            {
+              "path": "NSSS_CS.js",
+              "line": 26,
+              "column": 387779,
+              "offset": 583696,
+              "length": 164,
+              "excerpt": "…e){if(e===self)t.seedFile=function(e,t){self.addEventListener(\"message\",(function e(r){var n=r.data;n.forge&&n.forge.prng&&(self.removeEventListener(\"message\",e),t(n.forge.prng.err…"
+            },
+            {
+              "path": "NSSS_CS.js",
+              "line": 26,
+              "column": 493626,
+              "offset": 689543,
+              "length": 119,
+              "excerpt": "…reateObjectURL(new Blob([\"(\",function(){self.addEventListener(\"message\",(function(e){for(var t=Date.now(),r=t+4;Date.now()<r;);self.postMessage({st:t,et:r})}))}.toString(),\")()\"],{…"
+            },
+            {
+              "path": "content/ui/safeSearchPopup.js",
+              "line": 26,
+              "column": 387779,
+              "offset": 583891,
+              "length": 164,
+              "excerpt": "…e){if(e===self)t.seedFile=function(e,t){self.addEventListener(\"message\",(function e(r){var n=r.data;n.forge&&n.forge.prng&&(self.removeEventListener(\"message\",e),t(n.forge.prng.err…"
+            },
+            {
+              "path": "content/ui/safeSearchPopup.js",
+              "line": 26,
+              "column": 493626,
+              "offset": 689738,
+              "length": 119,
+              "excerpt": "…reateObjectURL(new Blob([\"(\",function(){self.addEventListener(\"message\",(function(e){for(var t=Date.now(),r=t+4;Date.now()<r;);self.postMessage({st:t,et:r})}))}.toString(),\")()\"],{…"
+            },
+            {
+              "path": "content/ui/uiHelper.js",
+              "line": 35,
+              "column": 387779,
+              "offset": 975313,
+              "length": 164,
+              "excerpt": "…e){if(e===self)t.seedFile=function(e,t){self.addEventListener(\"message\",(function e(r){var n=r.data;n.forge&&n.forge.prng&&(self.removeEventListener(\"message\",e),t(n.forge.prng.err…"
+            },
+            {
+              "path": "content/ui/uiHelper.js",
+              "line": 35,
+              "column": 493626,
+              "offset": 1081160,
+              "length": 119,
+              "excerpt": "…reateObjectURL(new Blob([\"(\",function(){self.addEventListener(\"message\",(function(e){for(var t=Date.now(),r=t+4;Date.now()<r;);self.postMessage({st:t,et:r})}))}.toString(),\")()\"],{…"
+            },
+            {
+              "path": "content/ui/privacyPrompt.js",
+              "line": 26,
+              "column": 387779,
+              "offset": 583889,
+              "length": 164,
+              "excerpt": "…e){if(e===self)t.seedFile=function(e,t){self.addEventListener(\"message\",(function e(r){var n=r.data;n.forge&&n.forge.prng&&(self.removeEventListener(\"message\",e),t(n.forge.prng.err…"
+            },
+            {
+              "path": "content/ui/privacyPrompt.js",
+              "line": 26,
+              "column": 493626,
+              "offset": 689736,
+              "length": 119,
+              "excerpt": "…reateObjectURL(new Blob([\"(\",function(){self.addEventListener(\"message\",(function(e){for(var t=Date.now(),r=t+4;Date.now()<r;);self.postMessage({st:t,et:r})}))}.toString(),\")()\"],{…"
+            },
+            {
+              "path": "content/ui/keepAssistPopup.js",
+              "line": 26,
+              "column": 387779,
+              "offset": 583891,
+              "length": 164,
+              "excerpt": "…e){if(e===self)t.seedFile=function(e,t){self.addEventListener(\"message\",(function e(r){var n=r.data;n.forge&&n.forge.prng&&(self.removeEventListener(\"message\",e),t(n.forge.prng.err…"
+            },
+            {
+              "path": "content/ui/keepAssistPopup.js",
+              "line": 26,
+              "column": 493626,
+              "offset": 689738,
+              "length": 119,
+              "excerpt": "…reateObjectURL(new Blob([\"(\",function(){self.addEventListener(\"message\",(function(e){for(var t=Date.now(),r=t+4;Date.now()<r;);self.postMessage({st:t,et:r})}))}.toString(),\")()\"],{…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "dynamic-rules",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Changes network rules while running",
+          "detail": "Rules added at run time are not visible in the package. They can block, redirect or change requests.",
+          "api": null,
+          "attack": null,
+          "count": 37,
+          "evidence": [
+            {
+              "path": "NSSS_CS.js",
+              "line": 1,
+              "column": 42303,
+              "offset": 42302,
+              "length": 128,
+              "excerpt": "…s=new Set([].concat(l(s),l(t))),s=l(s)),chrome.declarativeNetRequest.updateDynamicRules({addRules:e,removeRuleIds:s},(function(){var e=i.getLastError();w(e)?n(e):r()}))}else n(\"Inv…"
+            },
+            {
+              "path": "NSSS_CS.js",
+              "line": 1,
+              "column": 42656,
+              "offset": 42655,
+              "length": 119,
+              "excerpt": "…chrome.declarativeNetRequest is null\"):chrome.declarativeNetRequest.updateDynamicRules({removeRuleIds:e},(function(e){var n=x.getLastError();w(n)?r(n):t(e)})):r(\"ruleIdsToBeRemove…"
+            },
+            {
+              "path": "content/ui/notification.js",
+              "line": 90,
+              "column": 485,
+              "offset": 43855,
+              "length": 131,
+              "excerpt": "…ew Set([].concat(d(aa),d(Q))),aa=d(aa));chrome.declarativeNetRequest.updateDynamicRules({addRules:L,"
+            },
+            {
+              "path": "content/ui/notification.js",
+              "line": 91,
+              "column": 292,
+              "offset": 44207,
+              "length": 121,
+              "excerpt": "…chrome.declarativeNetRequest is null\"):chrome.declarativeNetRequest.updateDynamicRules({removeRuleIds:L},function(W){var aa=fa.getLastError();R(aa)?U(aa):Q(W)}):U(\"ruleIdsToBeRemo…"
+            },
+            {
+              "path": "content/ui/safeSearchPopup.js",
+              "line": 1,
+              "column": 42498,
+              "offset": 42497,
+              "length": 128,
+              "excerpt": "…s=new Set([].concat(l(s),l(t))),s=l(s)),chrome.declarativeNetRequest.updateDynamicRules({addRules:e,removeRuleIds:s},(function(){var e=i.getLastError();w(e)?n(e):r()}))}else n(\"Inv…"
+            },
+            {
+              "path": "content/ui/safeSearchPopup.js",
+              "line": 1,
+              "column": 42851,
+              "offset": 42850,
+              "length": 119,
+              "excerpt": "…chrome.declarativeNetRequest is null\"):chrome.declarativeNetRequest.updateDynamicRules({removeRuleIds:e},(function(e){var n=x.getLastError();w(n)?r(n):t(e)})):r(\"ruleIdsToBeRemove…"
+            },
+            {
+              "path": "content/ui/uiHelper.js",
+              "line": 1,
+              "column": 70456,
+              "offset": 70455,
+              "length": 128,
+              "excerpt": "…o=new Set([].concat(l(o),l(t))),o=l(o)),chrome.declarativeNetRequest.updateDynamicRules({addRules:e,removeRuleIds:o},(function(){var e=i.getLastError();O(e)?n(e):r()}))}else n(\"Inv…"
+            },
+            {
+              "path": "content/ui/uiHelper.js",
+              "line": 1,
+              "column": 70809,
+              "offset": 70808,
+              "length": 119,
+              "excerpt": "…chrome.declarativeNetRequest is null\"):chrome.declarativeNetRequest.updateDynamicRules({removeRuleIds:e},(function(e){var n=L.getLastError();O(n)?r(n):t(e)})):r(\"ruleIdsToBeRemove…"
+            },
+            {
+              "path": "content/ui/privacyPrompt.js",
+              "line": 1,
+              "column": 42496,
+              "offset": 42495,
+              "length": 128,
+              "excerpt": "…s=new Set([].concat(l(s),l(t))),s=l(s)),chrome.declarativeNetRequest.updateDynamicRules({addRules:e,removeRuleIds:s},(function(){var e=i.getLastError();_(e)?n(e):r()}))}else n(\"Inv…"
+            },
+            {
+              "path": "content/ui/privacyPrompt.js",
+              "line": 1,
+              "column": 42849,
+              "offset": 42848,
+              "length": 119,
+              "excerpt": "…chrome.declarativeNetRequest is null\"):chrome.declarativeNetRequest.updateDynamicRules({removeRuleIds:e},(function(e){var n=P.getLastError();_(n)?r(n):t(e)})):r(\"ruleIdsToBeRemove…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "external-message",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Accepts messages from other extensions or sites",
+          "detail": "Check that the handler confirms who is calling before it acts.",
+          "api": null,
+          "attack": null,
+          "count": 19,
+          "evidence": [
+            {
+              "path": "NSSS_CS.js",
+              "line": 1,
+              "column": 57876,
+              "offset": 57875,
+              "length": 80,
+              "excerpt": "…ionAdapter.addMessageExternalListener\");chrome.runtime.onMessageExternal.addListener((function(t,r,n){return e(t,r,n)}))}},{key:\"addBrowserActionOnClickListener\",value:function(e){…"
+            },
+            {
+              "path": "content/ui/notification.js",
+              "line": 119,
+              "column": 257,
+              "offset": 59055,
+              "length": 78,
+              "excerpt": "…ionAdapter.addMessageExternalListener\");chrome.runtime.onMessageExternal.addListener(function(J,N,M){return n(J,N,M)})}},{key:\"addBrowserActionOnClickListener\",value:function(n){if…"
+            },
+            {
+              "path": "content/ui/safeSearchPopup.js",
+              "line": 1,
+              "column": 58071,
+              "offset": 58070,
+              "length": 80,
+              "excerpt": "…ionAdapter.addMessageExternalListener\");chrome.runtime.onMessageExternal.addListener((function(t,r,n){return e(t,r,n)}))}},{key:\"addBrowserActionOnClickListener\",value:function(e){…"
+            },
+            {
+              "path": "content/ui/uiHelper.js",
+              "line": 1,
+              "column": 86029,
+              "offset": 86028,
+              "length": 80,
+              "excerpt": "…ionAdapter.addMessageExternalListener\");chrome.runtime.onMessageExternal.addListener((function(t,r,n){return e(t,r,n)}))}},{key:\"addBrowserActionOnClickListener\",value:function(e){…"
+            },
+            {
+              "path": "content/ui/privacyPrompt.js",
+              "line": 1,
+              "column": 58069,
+              "offset": 58068,
+              "length": 80,
+              "excerpt": "…ionAdapter.addMessageExternalListener\");chrome.runtime.onMessageExternal.addListener((function(t,r,n){return e(t,r,n)}))}},{key:\"addBrowserActionOnClickListener\",value:function(e){…"
+            },
+            {
+              "path": "content/ui/keepAssistPopup.js",
+              "line": 1,
+              "column": 58071,
+              "offset": 58070,
+              "length": 80,
+              "excerpt": "…ionAdapter.addMessageExternalListener\");chrome.runtime.onMessageExternal.addListener((function(t,r,n){return e(t,r,n)}))}},{key:\"addBrowserActionOnClickListener\",value:function(e){…"
+            },
+            {
+              "path": "content/ui/settings.js",
+              "line": 1,
+              "column": 58064,
+              "offset": 58063,
+              "length": 80,
+              "excerpt": "…ionAdapter.addMessageExternalListener\");chrome.runtime.onMessageExternal.addListener((function(t,r,n){return e(t,r,n)}))}},{key:\"addBrowserActionOnClickListener\",value:function(e){…"
+            },
+            {
+              "path": "content/scripts/keepAssistContentScript.js",
+              "line": 1,
+              "column": 58080,
+              "offset": 58079,
+              "length": 80,
+              "excerpt": "…ionAdapter.addMessageExternalListener\");chrome.runtime.onMessageExternal.addListener((function(t,r,n){return e(t,r,n)}))}},{key:\"addBrowserActionOnClickListener\",value:function(e){…"
+            },
+            {
+              "path": "content/scripts/annotationCS.js",
+              "line": 2,
+              "column": 40525,
+              "offset": 40594,
+              "length": 80,
+              "excerpt": "…ionAdapter.addMessageExternalListener\");chrome.runtime.onMessageExternal.addListener((function(e,r,n){return t(e,r,n)}))}},{key:\"addBrowserActionOnClickListener\",value:function(t){…"
+            },
+            {
+              "path": "content/scripts/flavorParser.js",
+              "line": 1,
+              "column": 58069,
+              "offset": 58068,
+              "length": 80,
+              "excerpt": "…ionAdapter.addMessageExternalListener\");chrome.runtime.onMessageExternal.addListener((function(t,r,n){return e(t,r,n)}))}},{key:\"addBrowserActionOnClickListener\",value:function(e){…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "eval",
+          "axis": "code",
+          "category": "remote-code",
+          "severity": "low",
+          "points": 2,
+          "title": "Runs text as code",
+          "detail": "eval or the Function constructor turns a string into running code. If that string can come from a server or a page, so can the behaviour. This extension's policy blocks it on its own pages, so these are probably unused library fallbacks.",
+          "api": null,
+          "attack": null,
+          "count": 3,
+          "evidence": [
+            {
+              "path": "content/ui/uiHelper.js",
+              "line": 6,
+              "column": 2228,
+              "offset": 342244,
+              "length": 171,
+              "excerpt": "…ength),u=[],c=0;c<s;c++)u[c]=\"$\"+c;if(o=Function(\"binder\",\"return function (\"+function(e){for(var t=\"\",r=0;r<e.length;r+=1)t+=e[r],r+1<e.length&&(t+=\",\");return t}(u)+\"){ return bi…"
+            },
+            {
+              "path": "content/libs/browser-image-compression.js",
+              "line": 8,
+              "column": 53625,
+              "offset": 53765,
+              "length": 36,
+              "excerpt": "…startsWith(\"BIC_FN:::\"))try{result[key]=eval(value.replace(/^BIC_FN:::/,\"\"))}catch(e){throw e}else result[key]=parse(value)})),result}function generateLib(){return createSourceObje…"
+            },
+            {
+              "path": "NSSS.js",
+              "line": 6,
+              "column": 2228,
+              "offset": 342235,
+              "length": 171,
+              "excerpt": "…ength),u=[],c=0;c<s;c++)u[c]=\"$\"+c;if(o=Function(\"binder\",\"return function (\"+function(e){for(var t=\"\",r=0;r<e.length;r+=1)t+=e[r],r+1<e.length&&(t+=\",\");return t}(u)+\"){ return bi…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "html-sink",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Writes HTML built at run time",
+          "detail": "If page or server content reaches innerHTML unfiltered, it can lead to script injection. Common in ordinary code, so treat this as a pointer for manual review.",
+          "api": null,
+          "attack": null,
+          "count": 5,
+          "evidence": [
+            {
+              "path": "content/libs/jquery.min.js",
+              "line": 2,
+              "column": 10703,
+              "offset": 10791,
+              "length": 127,
+              "excerpt": "…erySelectorAll))&&(ce(function(e){var t;a.appendChild(e).innerHTML=\"<a id='\"+E+\"'></a><select id='\"+E+\"-\\r\\\\' msallowcapture=''><option selected=''></option></select>\",e.querySelec…"
+            },
+            {
+              "path": "content/libs/jquery.min.js",
+              "line": 2,
+              "column": 39457,
+              "offset": 39545,
+              "length": 40,
+              "excerpt": "…)[1].toLowerCase(),u=ge[s]||ge._default,a.innerHTML=u[1]+E.htmlPrefilter(o)+u[2],c=u[0];while(c--)a=a.lastChild;E.merge(p,a.childNodes),(a=f.firstChild).textContent=\"\"}else p.push(…"
+            },
+            {
+              "path": "content/libs/jquery.min.js",
+              "line": 2,
+              "column": 51045,
+              "offset": 51133,
+              "length": 13,
+              "excerpt": "…]||{}).nodeType&&(E.cleanData(ye(t,!1)),t.innerHTML=e);t=0}catch(e){}}t&&this.empty().append(e)},null,e,arguments.length)},replaceWith:function(){var n=[];return He(this,arguments,…"
+            },
+            {
+              "path": "content/libs/react-dom-latest.min.js",
+              "line": 184,
+              "column": 333,
+              "offset": 90129,
+              "length": 52,
+              "excerpt": "…se{od=od||document.createElement(\"div\");od.innerHTML=\"<svg>\"+b.valueOf().toString()+\"</svg>\";for(b=od.firstChild;a.firstChild;)a.removeChild(a.firstChild);for(;b.firstChild;)a.appe…"
+            },
+            {
+              "path": "content/libs/react-dom-latest.min.js",
+              "line": 184,
+              "column": 277,
+              "offset": 90073,
+              "length": 13,
+              "excerpt": "…/svg\"!==a.namespaceURI||\"innerHTML\"in a)a.innerHTML=b;else{od=od||document.createElement(\"div\");od.innerHTML=\"<svg>\"+b.valueOf().toString()+\"</svg>\";for(b=od.firstChild;a.firstChil…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "network-insecure",
+          "axis": "code",
+          "category": "network",
+          "severity": "low",
+          "points": 2,
+          "title": "Has unencrypted web addresses",
+          "detail": "Anything loaded over http:// can be read or changed in transit. Some may be plain links. Found: sitedirector.norton.com.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "NSSS_CS.js",
+              "line": 33,
+              "column": 32714,
+              "offset": 762603,
+              "length": 164,
+              "excerpt": "http://sitedirector.norton.com/932743328?ssdcat=SSDCAT_VALUE&env=prod&origin=ORIGIN&displang=iso3:ISO3_LAN_CODE&displocale=iso3:ISO3_COUNTRY_CODE&dest=DESTINATION"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "network-analytics",
+          "axis": "code",
+          "category": "network",
+          "severity": "low",
+          "points": 2,
+          "title": "Includes analytics or error reporting",
+          "detail": "Usage data is likely sent to a third party. Found: www.google-analytics.com.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "content/ui/notification.js",
+              "line": 441,
+              "column": 436,
+              "offset": 226230,
+              "length": 42,
+              "excerpt": "https://www.google-analytics.com/collect"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "missing",
+          "axis": "code",
+          "category": "integrity",
+          "severity": "info",
+          "points": 0,
+          "title": "Refers to scripts that aren't in the package",
+          "detail": "Either the package is incomplete, or something about it is being read differently here than in a browser.",
+          "api": null,
+          "attack": null,
+          "count": 6,
+          "evidence": [
+            {
+              "path": "content/ui/notificationToggle.html",
+              "line": null,
+              "column": null,
+              "offset": null,
+              "length": null,
+              "excerpt": "Asks for content/ui/notificationToggle.js"
+            },
+            {
+              "path": "content/ui/safeWebNotification.html",
+              "line": null,
+              "column": null,
+              "offset": null,
+              "length": null,
+              "excerpt": "Asks for content/ui/safeWebNotification.js"
+            },
+            {
+              "path": "content/ui/settings.html",
+              "line": null,
+              "column": null,
+              "offset": null,
+              "length": null,
+              "excerpt": "Asks for content/scripts/NSSS_CS.js"
+            },
+            {
+              "path": "content/ui/keepAssist.html",
+              "line": null,
+              "column": null,
+              "offset": null,
+              "length": null,
+              "excerpt": "Asks for content/scripts/NSSS_CS.js"
+            },
+            {
+              "path": "content/ui/keepAssist.html",
+              "line": null,
+              "column": null,
+              "offset": null,
+              "length": null,
+              "excerpt": "Asks for content/ui/keepAssist.js"
+            },
+            {
+              "path": "content/ui/notificationBanner.html",
+              "line": null,
+              "column": null,
+              "offset": null,
+              "length": null,
+              "excerpt": "Asks for content/ui/notificationBanner.js"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "history-read",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "info",
+          "points": 0,
+          "title": "Reads browsing history",
+          "detail": "Check whether the results stay on the device. This extension doesn't ask for the permission this needs, so the code can't work here. It is probably part of a shared library.",
+          "api": null,
+          "attack": null,
+          "count": 19,
+          "evidence": [
+            {
+              "path": "NSSS_CS.js",
+              "line": 1,
+              "column": 61122,
+              "offset": 61121,
+              "length": 195,
+              "excerpt": "…s[0]:\"\";return new Promise((function(t){chrome.history.search({text:e,startTime:0,maxResults:B},(function(e){var r,n=[];e=a(e);try{for(e.s();!(r=e.n()).done;){var i=r.value;C(i.url…"
+            },
+            {
+              "path": "content/ui/notification.js",
+              "line": 125,
+              "column": 334,
+              "offset": 62308,
+              "length": 198,
+              "excerpt": "…ts[0]:\"\";return new Promise(function(J){chrome.history.search({text:n,startTime:0,maxResults:ka},function(N){var M=[];N=E(N);var L;try{for(N.s();!(L=N.n()).done;){var Q=L.value;I(Q…"
+            },
+            {
+              "path": "content/ui/safeSearchPopup.js",
+              "line": 1,
+              "column": 61317,
+              "offset": 61316,
+              "length": 195,
+              "excerpt": "…s[0]:\"\";return new Promise((function(t){chrome.history.search({text:e,startTime:0,maxResults:D},(function(e){var r,n=[];e=a(e);try{for(e.s();!(r=e.n()).done;){var i=r.value;T(i.url…"
+            },
+            {
+              "path": "content/ui/uiHelper.js",
+              "line": 1,
+              "column": 89275,
+              "offset": 89274,
+              "length": 195,
+              "excerpt": "…s[0]:\"\";return new Promise((function(t){chrome.history.search({text:e,startTime:0,maxResults:D},(function(e){var r,n=[];e=s(e);try{for(e.s();!(r=e.n()).done;){var i=r.value;A(i.url…"
+            },
+            {
+              "path": "content/ui/privacyPrompt.js",
+              "line": 1,
+              "column": 61315,
+              "offset": 61314,
+              "length": 195,
+              "excerpt": "…s[0]:\"\";return new Promise((function(t){chrome.history.search({text:e,startTime:0,maxResults:D},(function(e){var r,n=[];e=a(e);try{for(e.s();!(r=e.n()).done;){var i=r.value;w(i.url…"
+            },
+            {
+              "path": "content/ui/keepAssistPopup.js",
+              "line": 1,
+              "column": 61317,
+              "offset": 61316,
+              "length": 195,
+              "excerpt": "…s[0]:\"\";return new Promise((function(t){chrome.history.search({text:e,startTime:0,maxResults:D},(function(e){var r,n=[];e=a(e);try{for(e.s();!(r=e.n()).done;){var i=r.value;w(i.url…"
+            },
+            {
+              "path": "content/ui/settings.js",
+              "line": 1,
+              "column": 61310,
+              "offset": 61309,
+              "length": 195,
+              "excerpt": "…s[0]:\"\";return new Promise((function(t){chrome.history.search({text:e,startTime:0,maxResults:D},(function(e){var r,n=[];e=a(e);try{for(e.s();!(r=e.n()).done;){var i=r.value;T(i.url…"
+            },
+            {
+              "path": "content/scripts/keepAssistContentScript.js",
+              "line": 1,
+              "column": 61326,
+              "offset": 61325,
+              "length": 195,
+              "excerpt": "…s[0]:\"\";return new Promise((function(t){chrome.history.search({text:e,startTime:0,maxResults:D},(function(e){var r,n=[];e=a(e);try{for(e.s();!(r=e.n()).done;){var i=r.value;w(i.url…"
+            },
+            {
+              "path": "content/scripts/annotationCS.js",
+              "line": 2,
+              "column": 43871,
+              "offset": 43940,
+              "length": 195,
+              "excerpt": "…s[0]:\"\";return new Promise((function(e){chrome.history.search({text:t,startTime:0,maxResults:k},(function(t){var r,n=[],i=f(t);try{for(i.s();!(r=i.n()).done;){var s=r.value;T(s.url…"
+            },
+            {
+              "path": "content/scripts/flavorParser.js",
+              "line": 1,
+              "column": 61315,
+              "offset": 61314,
+              "length": 195,
+              "excerpt": "…s[0]:\"\";return new Promise((function(t){chrome.history.search({text:e,startTime:0,maxResults:O},(function(e){var r,n=[];e=a(e);try{for(e.s();!(r=e.n()).done;){var i=r.value;T(i.url…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "cookies-bulk",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "info",
+          "points": 0,
+          "title": "Reads cookies in bulk",
+          "detail": "cookies.getAll can return every cookie the extension can reach, including session cookies. Check the filter it passes and where the result goes. This extension doesn't ask for the permission this needs, so the code can't work here. It is probably part of a shared library.",
+          "api": null,
+          "attack": null,
+          "count": 19,
+          "evidence": [
+            {
+              "path": "NSSS_CS.js",
+              "line": 1,
+              "column": 63412,
+              "offset": 63411,
+              "length": 53,
+              "excerpt": "…0]:null;return new Promise((function(t){chrome.cookies.getAll({domain:e},(function(e){t(e)}))}))}},{key:\"removeCookie\",value:function(e){if(I(e))throw Error(\"cookie cannot be null\"…"
+            },
+            {
+              "path": "content/ui/notification.js",
+              "line": 130,
+              "column": 50,
+              "offset": 64601,
+              "length": 51,
+              "excerpt": "…[0]:null;return new Promise(function(J){chrome.cookies.getAll({domain:n},function(N){J(N)})})}},{key:\"removeCookie\",value:function(n){if(x(n))throw Error(\"cookie cannot be null\");v…"
+            },
+            {
+              "path": "content/ui/safeSearchPopup.js",
+              "line": 1,
+              "column": 63607,
+              "offset": 63606,
+              "length": 53,
+              "excerpt": "…0]:null;return new Promise((function(t){chrome.cookies.getAll({domain:e},(function(e){t(e)}))}))}},{key:\"removeCookie\",value:function(e){if(_(e))throw Error(\"cookie cannot be null\"…"
+            },
+            {
+              "path": "content/ui/uiHelper.js",
+              "line": 1,
+              "column": 91565,
+              "offset": 91564,
+              "length": 53,
+              "excerpt": "…0]:null;return new Promise((function(t){chrome.cookies.getAll({domain:e},(function(e){t(e)}))}))}},{key:\"removeCookie\",value:function(e){if(C(e))throw Error(\"cookie cannot be null\"…"
+            },
+            {
+              "path": "content/ui/privacyPrompt.js",
+              "line": 1,
+              "column": 63605,
+              "offset": 63604,
+              "length": 53,
+              "excerpt": "…0]:null;return new Promise((function(t){chrome.cookies.getAll({domain:e},(function(e){t(e)}))}))}},{key:\"removeCookie\",value:function(e){if(I(e))throw Error(\"cookie cannot be null\"…"
+            },
+            {
+              "path": "content/ui/keepAssistPopup.js",
+              "line": 1,
+              "column": 63607,
+              "offset": 63606,
+              "length": 53,
+              "excerpt": "…0]:null;return new Promise((function(t){chrome.cookies.getAll({domain:e},(function(e){t(e)}))}))}},{key:\"removeCookie\",value:function(e){if(I(e))throw Error(\"cookie cannot be null\"…"
+            },
+            {
+              "path": "content/ui/settings.js",
+              "line": 1,
+              "column": 63600,
+              "offset": 63599,
+              "length": 53,
+              "excerpt": "…0]:null;return new Promise((function(t){chrome.cookies.getAll({domain:e},(function(e){t(e)}))}))}},{key:\"removeCookie\",value:function(e){if(_(e))throw Error(\"cookie cannot be null\"…"
+            },
+            {
+              "path": "content/scripts/keepAssistContentScript.js",
+              "line": 1,
+              "column": 63616,
+              "offset": 63615,
+              "length": 53,
+              "excerpt": "…0]:null;return new Promise((function(t){chrome.cookies.getAll({domain:e},(function(e){t(e)}))}))}},{key:\"removeCookie\",value:function(e){if(I(e))throw Error(\"cookie cannot be null\"…"
+            },
+            {
+              "path": "content/scripts/annotationCS.js",
+              "line": 2,
+              "column": 46215,
+              "offset": 46284,
+              "length": 53,
+              "excerpt": "…0]:null;return new Promise((function(e){chrome.cookies.getAll({domain:t},(function(t){e(t)}))}))}},{key:\"removeCookie\",value:function(t){if(x(t))throw new Error(\"cookie cannot be n…"
+            },
+            {
+              "path": "content/scripts/flavorParser.js",
+              "line": 1,
+              "column": 63605,
+              "offset": 63604,
+              "length": 53,
+              "excerpt": "…0]:null;return new Promise((function(t){chrome.cookies.getAll({domain:e},(function(e){t(e)}))}))}},{key:\"removeCookie\",value:function(e){if(w(e))throw Error(\"cookie cannot be null\"…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "proxy-set",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "info",
+          "points": 0,
+          "title": "Changes the browser's proxy",
+          "detail": "Traffic can be sent through a server chosen by the extension. Check which server and when. This extension doesn't ask for the permission this needs, so the code can't work here. It is probably part of a shared library.",
+          "api": null,
+          "attack": null,
+          "count": 19,
+          "evidence": [
+            {
+              "path": "NSSS_CS.js",
+              "line": 1,
+              "column": 65799,
+              "offset": 65798,
+              "length": 30,
+              "excerpt": "…bject\");return new Promise((function(t){chrome.proxy.settings.set(e,t)}))}},{key:\"getProxySettings\",value:function(){if(I(chrome)||I(chrome.proxy))throw Error(\"Unsupported api\");re…"
+            },
+            {
+              "path": "content/ui/notification.js",
+              "line": 134,
+              "column": 322,
+              "offset": 66982,
+              "length": 30,
+              "excerpt": "…object\");return new Promise(function(J){chrome.proxy.settings.set(n,J)})}},{key:\"getProxySettings\",value:function(){if(x(chrome)||x(chrome.proxy))throw Error(\"Unsupported api\");ret…"
+            },
+            {
+              "path": "content/ui/safeSearchPopup.js",
+              "line": 1,
+              "column": 65994,
+              "offset": 65993,
+              "length": 30,
+              "excerpt": "…bject\");return new Promise((function(t){chrome.proxy.settings.set(e,t)}))}},{key:\"getProxySettings\",value:function(){if(_(chrome)||_(chrome.proxy))throw Error(\"Unsupported api\");re…"
+            },
+            {
+              "path": "content/ui/uiHelper.js",
+              "line": 1,
+              "column": 93952,
+              "offset": 93951,
+              "length": 30,
+              "excerpt": "…bject\");return new Promise((function(t){chrome.proxy.settings.set(e,t)}))}},{key:\"getProxySettings\",value:function(){if(C(chrome)||C(chrome.proxy))throw Error(\"Unsupported api\");re…"
+            },
+            {
+              "path": "content/ui/privacyPrompt.js",
+              "line": 1,
+              "column": 65992,
+              "offset": 65991,
+              "length": 30,
+              "excerpt": "…bject\");return new Promise((function(t){chrome.proxy.settings.set(e,t)}))}},{key:\"getProxySettings\",value:function(){if(I(chrome)||I(chrome.proxy))throw Error(\"Unsupported api\");re…"
+            },
+            {
+              "path": "content/ui/keepAssistPopup.js",
+              "line": 1,
+              "column": 65994,
+              "offset": 65993,
+              "length": 30,
+              "excerpt": "…bject\");return new Promise((function(t){chrome.proxy.settings.set(e,t)}))}},{key:\"getProxySettings\",value:function(){if(I(chrome)||I(chrome.proxy))throw Error(\"Unsupported api\");re…"
+            },
+            {
+              "path": "content/ui/settings.js",
+              "line": 1,
+              "column": 65987,
+              "offset": 65986,
+              "length": 30,
+              "excerpt": "…bject\");return new Promise((function(t){chrome.proxy.settings.set(e,t)}))}},{key:\"getProxySettings\",value:function(){if(_(chrome)||_(chrome.proxy))throw Error(\"Unsupported api\");re…"
+            },
+            {
+              "path": "content/scripts/keepAssistContentScript.js",
+              "line": 1,
+              "column": 66003,
+              "offset": 66002,
+              "length": 30,
+              "excerpt": "…bject\");return new Promise((function(t){chrome.proxy.settings.set(e,t)}))}},{key:\"getProxySettings\",value:function(){if(I(chrome)||I(chrome.proxy))throw Error(\"Unsupported api\");re…"
+            },
+            {
+              "path": "content/scripts/annotationCS.js",
+              "line": 2,
+              "column": 48683,
+              "offset": 48752,
+              "length": 30,
+              "excerpt": "…bject\");return new Promise((function(e){chrome.proxy.settings.set(t,e)}))}},{key:\"getProxySettings\",value:function(){if(x(chrome)||x(chrome.proxy))throw new Error(\"Unsupported api\"…"
+            },
+            {
+              "path": "content/scripts/flavorParser.js",
+              "line": 1,
+              "column": 65992,
+              "offset": 65991,
+              "length": 30,
+              "excerpt": "…bject\");return new Promise((function(t){chrome.proxy.settings.set(e,t)}))}},{key:\"getProxySettings\",value:function(){if(w(chrome)||w(chrome.proxy))throw Error(\"Unsupported api\");re…"
+            }
+          ],
+          "links": []
+        }
+      ],
+      "permissions": [
+        {
+          "name": "declarativeNetRequest",
+          "severity": "medium",
+          "summary": "Block or redirect requests, and change headers on sites it can reach, using rules.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "scripting",
+          "severity": "medium",
+          "summary": "Run code inside pages on the sites it can reach.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "tabs",
+          "severity": "medium",
+          "summary": "See the address and title of every open tab.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        },
+        {
+          "name": "webRequest",
+          "severity": "medium",
+          "summary": "Watch network requests for the sites it can reach.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "alarms",
+          "severity": "info",
+          "summary": "Run code on a timer.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "storage",
+          "severity": "info",
+          "summary": "Save its own settings.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        }
+      ],
+      "hosts": [
+        {
+          "pattern": "*://nortonsafe.search.ask.com/",
+          "scope": "site",
+          "host": "nortonsafe.search.ask.com",
+          "sensitive": null,
+          "from": "host permission"
+        },
+        {
+          "pattern": "https://ss-sym.search.ask.com/*",
+          "scope": "site",
+          "host": "ss-sym.search.ask.com",
+          "sensitive": null,
+          "from": "host permission"
+        },
+        {
+          "pattern": "https://*.norton.com/*",
+          "scope": "site",
+          "host": "*.norton.com",
+          "sensitive": null,
+          "from": "host permission"
+        },
+        {
+          "pattern": "<all_urls>",
+          "scope": "all",
+          "host": "every site",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "https://*.norton.com/*",
+          "scope": "site",
+          "host": "*.norton.com",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "https://*/*",
+          "scope": "all",
+          "host": "every site",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "https://search.nortonsafesearch.com/serp*",
+          "scope": "site",
+          "host": "search.nortonsafesearch.com",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "https://*.syndicatedsearch.goog/*",
+          "scope": "site",
+          "host": "*.syndicatedsearch.goog",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "http://*/*",
+          "scope": "all",
+          "host": "every site",
+          "sensitive": null,
+          "from": "content script"
+        }
+      ],
+      "contentScripts": [
+        {
+          "matches": [
+            "<all_urls>"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "content/scripts/BfwCS.js",
+            "content/libs/uri.min.js",
+            "NSSS_CS.js"
+          ],
+          "css": [],
+          "runAt": "document_start",
+          "allFrames": true,
+          "world": "ISOLATED",
+          "scope": "all"
+        },
+        {
+          "matches": [
+            "<all_urls>"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "content/libs/uri.min.js",
+            "content/scripts/BfwCS.js",
+            "content/scripts/BfwNotificationCenterProxy.js"
+          ],
+          "css": [],
+          "runAt": "document_idle",
+          "allFrames": false,
+          "world": "ISOLATED",
+          "scope": "all"
+        },
+        {
+          "matches": [
+            "https://*.norton.com/*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "NSSS_CS.js",
+            "content/scripts/BfwCS.js",
+            "content/scripts/portalInstallFlowCS.js",
+            "content/scripts/webCommunication.js"
+          ],
+          "css": [],
+          "runAt": "document_end",
+          "allFrames": true,
+          "world": "ISOLATED",
+          "scope": "site"
+        },
+        {
+          "matches": [
+            "https://*/*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "content/libs/react-latest.min.js",
+            "content/libs/react-dom-latest.min.js",
+            "content/scripts/BfwCS.js",
+            "content/scripts/annotationCS.js"
+          ],
+          "css": [
+            "content/ui/annotationStyles.css"
+          ],
+          "runAt": "document_end",
+          "allFrames": false,
+          "world": "ISOLATED",
+          "scope": "all"
+        },
+        {
+          "matches": [
+            "https://search.nortonsafesearch.com/serp*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "content/scripts/nsssOldSerpPageListener.js",
+            "content/libs/react-latest.min.js",
+            "content/libs/react-dom-latest.min.js",
+            "content/scripts/BfwCS.js",
+            "content/scripts/annotationCS.js"
+          ],
+          "css": [
+            "content/ui/annotationStyles.css"
+          ],
+          "runAt": "document_end",
+          "allFrames": false,
+          "world": "ISOLATED",
+          "scope": "site"
+        },
+        {
+          "matches": [
+            "https://search.nortonsafesearch.com/serp*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "content/scripts/nsssNewSerpPageListener.js"
+          ],
+          "css": [],
+          "runAt": "document_end",
+          "allFrames": false,
+          "world": "ISOLATED",
+          "scope": "site"
+        },
+        {
+          "matches": [
+            "https://*.syndicatedsearch.goog/*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "content/libs/react-latest.min.js",
+            "content/libs/react-dom-latest.min.js",
+            "content/scripts/BfwCS.js",
+            "content/scripts/annotationCS.js"
+          ],
+          "css": [
+            "content/ui/annotationStyles.css"
+          ],
+          "runAt": "document_end",
+          "allFrames": true,
+          "world": "ISOLATED",
+          "scope": "site"
+        },
+        {
+          "matches": [
+            "http://*/*",
+            "https://*/*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "content/libs/react-latest.min.js",
+            "content/libs/react-dom-latest.min.js",
+            "content/scripts/BfwCS.js",
+            "content/scripts/annotationCS.js"
+          ],
+          "css": [
+            "content/ui/annotationStyles.css"
+          ],
+          "runAt": "document_end",
+          "allFrames": true,
+          "world": "ISOLATED",
+          "scope": "all"
+        },
+        {
+          "matches": [
+            "http://*/*",
+            "https://*/*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "content/libs/react-latest.min.js",
+            "content/libs/react-dom-latest.min.js",
+            "content/scripts/BfwCS.js"
+          ],
+          "css": [],
+          "runAt": "document_end",
+          "allFrames": false,
+          "world": "ISOLATED",
+          "scope": "all"
+        },
+        {
+          "matches": [
+            "http://*/*",
+            "https://*/*"
+          ],
+          "excludeMatches": [],
+          "js": [],
+          "css": [
+            "content/ui/keepAssistPopup.css"
+          ],
+          "runAt": "document_end",
+          "allFrames": false,
+          "world": "ISOLATED",
+          "scope": "all"
+        },
+        {
+          "matches": [
+            "<all_urls>"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "content/scripts/multiVariateTestingCS.js"
+          ],
+          "css": [],
+          "runAt": "document_idle",
+          "allFrames": false,
+          "world": "ISOLATED",
+          "scope": "all"
+        }
+      ],
+      "csp": [
+        {
+          "scope": "extension pages",
+          "declared": false,
+          "raw": "script-src 'self'; object-src 'self'",
+          "directives": [
+            {
+              "name": "script-src",
+              "values": [
+                "'self'"
+              ]
+            },
+            {
+              "name": "object-src",
+              "values": [
+                "'self'"
+              ]
+            }
+          ]
+        }
+      ],
+      "endpoints": [
+        {
+          "host": "addons.mozilla.org",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://addons.mozilla.org/",
+            "https://addons.mozilla.org/LOCALE_LANG/firefox/addon/norton-safe-web",
+            "https://addons.mozilla.org/en-US/firefox/addon/norton-safe-web/privacy"
+          ],
+          "files": [
+            "NSSS_CS.js",
+            "content/ui/notification.js",
+            "content/ui/safeSearchPopup.js"
+          ]
+        },
+        {
+          "host": "ak.staticimgfarm.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://ak.staticimgfarm.com/images/webtooltab/ttdetect-2/prd/ttdetect.html"
+          ],
+          "files": [
+            "NSSS_CS.js",
+            "content/ui/safeSearchPopup.js",
+            "content/ui/uiHelper.js"
+          ]
+        },
+        {
+          "host": "analytics.avcdn.net",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://analytics.avcdn.net/v4/receive/json"
+          ],
+          "files": [
+            "NSSS_CS.js",
+            "content/ui/safeSearchPopup.js",
+            "content/ui/uiHelper.js"
+          ]
+        },
+        {
+          "host": "api.bing.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://api.bing.com/osjson.aspx"
+          ],
+          "files": [
+            "NSSS_CS.js",
+            "content/ui/safeSearchPopup.js",
+            "content/ui/uiHelper.js"
+          ]
+        },
+        {
+          "host": "ca.search.yahoo.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://ca.search.yahoo.com/sugg/gossip/gossip-ca-partner",
+            "https://ca.search.yahoo.com/yhs/search"
+          ],
+          "files": [
+            "NSSS_CS.js",
+            "content/ui/safeSearchPopup.js",
+            "content/ui/uiHelper.js"
+          ]
+        },
+        {
+          "host": "chrome.google.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://chrome.google.com/webstore/",
+            "https://chrome.google.com/webstore/detail/"
+          ],
+          "files": [
+            "NSSS_CS.js",
+            "content/ui/notification.js",
+            "content/ui/safeSearchPopup.js"
+          ]
+        },
+        {
+          "host": "chromewebstore.google.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://chromewebstore.google.com/"
+          ],
+          "files": [
+            "NSSS_CS.js",
+            "content/ui/notification.js",
+            "content/ui/safeSearchPopup.js"
+          ]
+        },
+        {
+          "host": "cloudconnect2.norton.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://cloudconnect2.norton.com/v1/geolocationapi/location/countryembargoinformation/"
+          ],
+          "files": [
+            "NSSS_CS.js",
+            "content/ui/safeSearchPopup.js",
+            "content/ui/uiHelper.js"
+          ]
+        },
+        {
+          "host": "duckduckgo.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://duckduckgo.com/"
+          ],
+          "files": [
+            "NSSS_CS.js",
+            "content/ui/safeSearchPopup.js",
+            "content/ui/uiHelper.js"
+          ]
+        },
+        {
+          "host": "ebay.us",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://ebay.us/P5TMVh"
+          ],
+          "files": [
+            "NSSS.js"
+          ]
+        },
+        {
+          "host": "gendigital.qualtrics.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://gendigital.qualtrics.com/jfe/form/SV_eM0Jz36NWeBBkeG?Brand=Norton"
+          ],
+          "files": [
+            "NSSS_CS.js",
+            "content/ui/safeSearchPopup.js",
+            "content/ui/uiHelper.js"
+          ]
+        },
+        {
+          "host": "github.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://github.com/dcodeIO/ProtoBuf.js/wiki/Services"
+          ],
+          "files": [
+            "content/libs/protobuf.min.js"
+          ]
+        },
+        {
+          "host": "hp.norton.myway.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://hp.norton.myway.com/norton/"
+          ],
+          "files": [
+            "NSSS_CS.js",
+            "content/ui/safeSearchPopup.js",
+            "content/ui/uiHelper.js"
+          ]
+        },
+        {
+          "host": "imp.mt48.net",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://imp.mt48.net/static?v=2&partner=nortontiles&sub1=10142&sub2=searchsafe&sub3=74301&adv-id=74301"
+          ],
+          "files": [
+            "NSSS.js"
+          ]
+        },
+        {
+          "host": "microsoftedge.microsoft.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://microsoftedge.microsoft.com/addons"
+          ],
+          "files": [
+            "NSSS_CS.js",
+            "content/ui/notification.js",
+            "content/ui/safeSearchPopup.js"
+          ]
+        },
+        {
+          "host": "nortonsafe.search.ask.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://nortonsafe.search.ask.com/web"
+          ],
+          "files": [
+            "NSSS_CS.js",
+            "content/ui/safeSearchPopup.js",
+            "content/ui/uiHelper.js"
+          ]
+        },
+        {
+          "host": "nortonsafesearch.1news.io",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://nortonsafesearch.1news.io/news?countryCode="
+          ],
+          "files": [
+            "NSSS_CS.js",
+            "content/ui/safeSearchPopup.js",
+            "content/ui/uiHelper.js"
+          ]
+        },
+        {
+          "host": "nortontiles.tiles.ampfeed.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://nortontiles.tiles.ampfeed.com/tiles"
+          ],
+          "files": [
+            "NSSS.js"
+          ]
+        },
+        {
+          "host": "qc.search.yahoo.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://qc.search.yahoo.com/sugg/gossip/gossip-qc-partner",
+            "https://qc.search.yahoo.com/yhs/search"
+          ],
+          "files": [
+            "NSSS_CS.js",
+            "content/ui/safeSearchPopup.js",
+            "content/ui/uiHelper.js"
+          ]
+        },
+        {
+          "host": "safari-extensions.apple.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://safari-extensions.apple.com/"
+          ],
+          "files": [
+            "NSSS_CS.js",
+            "content/ui/notification.js",
+            "content/ui/safeSearchPopup.js"
+          ]
+        },
+        {
+          "host": "safeweb.norton.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://safeweb.norton.com/report/show"
+          ],
+          "files": [
+            "content/scripts/annotationCS.js"
+          ]
+        },
+        {
+          "host": "search.norton.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://search.norton.com/",
+            "https://search.norton.com/client"
+          ],
+          "files": [
+            "NSSS_CS.js",
+            "content/ui/safeSearchPopup.js",
+            "content/ui/uiHelper.js"
+          ]
+        },
+        {
+          "host": "search.nortonsafesearch.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://search.nortonsafesearch.com/*"
+          ],
+          "files": [
+            "NSSS_CS.js",
+            "content/ui/safeSearchPopup.js",
+            "content/ui/uiHelper.js"
+          ]
+        },
+        {
+          "host": "search.yahoo.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://search.yahoo.com/yhs/search"
+          ],
+          "files": [
+            "NSSS_CS.js",
+            "content/ui/safeSearchPopup.js",
+            "content/ui/uiHelper.js"
+          ]
+        },
+        {
+          "host": "searchsafe.norton.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://searchsafe.norton.com/search",
+            "https://searchsafe.norton.com/search?&q=",
+            "https://searchsafe.norton.com/client"
+          ],
+          "files": [
+            "NSSS_CS.js",
+            "content/ui/safeSearchPopup.js",
+            "content/ui/uiHelper.js"
+          ]
+        },
+        {
+          "host": "sitedirector.norton.com",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "insecure"
+          ],
+          "urls": [
+            "http://sitedirector.norton.com/932743328?ssdcat=SSDCAT_VALUE&env=prod&origin=ORIGIN&displang=iso3:ISO3_LAN_CODE&displocale=iso3:ISO3_COUNTRY_CODE&dest=DESTINATION",
+            "http://sitedirector.norton.com/932743328?ssdcat=SSDCAT_VALUE&env=prod&origin=ORIGIN&lang=LAN_CODE",
+            "http://sitedirector.norton.com/932743328?ssdcat=SSDCAT_VALUE&env=prod&origin=nsss&displang=iso3:ISO3_LAN_CODE&displocale=iso3:ISO3_COUNTRY_CODE"
+          ],
+          "files": [
+            "NSSS_CS.js",
+            "content/ui/safeSearchPopup.js",
+            "content/ui/uiHelper.js"
+          ]
+        },
+        {
+          "host": "stage-stats.securebrowser.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://stage-stats.securebrowser.com/"
+          ],
+          "files": [
+            "content/ui/uiHelper.js",
+            "NSSS.js"
+          ]
+        },
+        {
+          "host": "static.nortoncdn.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://static.nortoncdn.com/idsafe/images/v1/favicons/",
+            "https://static.nortoncdn.com/nortonsafesearch/quickLinks/",
+            "https://static.nortoncdn.com/nortonextensionhomepage/multi-variate-testing-rules.json",
+            "https://static.nortoncdn.com/nortonsafesearch/weatherImages/dark/",
+            "https://static.nortoncdn.com/"
+          ],
+          "files": [
+            "NSSS_CS.js",
+            "content/ui/safeSearchPopup.js",
+            "content/ui/uiHelper.js"
+          ]
+        },
+        {
+          "host": "stats.securebrowser.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://stats.securebrowser.com/"
+          ],
+          "files": [
+            "content/ui/uiHelper.js",
+            "NSSS.js"
+          ]
+        },
+        {
+          "host": "subdomain.search.yahoo.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://subdomain.search.yahoo.com/"
+          ],
+          "files": [
+            "NSSS_CS.js",
+            "content/ui/safeSearchPopup.js",
+            "content/ui/uiHelper.js"
+          ]
+        },
+        {
+          "host": "urlite.ff.avast.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://urlite.ff.avast.com/v1/urlinfo"
+          ],
+          "files": [
+            "content/ui/uiHelper.js",
+            "NSSS.js"
+          ]
+        },
+        {
+          "host": "us.search.yahoo.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://us.search.yahoo.com/sugg/gossip/gossip-us-partner"
+          ],
+          "files": [
+            "NSSS_CS.js",
+            "content/ui/safeSearchPopup.js",
+            "content/ui/uiHelper.js"
+          ]
+        },
+        {
+          "host": "ww55.affinity.net",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://ww55.affinity.net/sssdomweb?enk=b85d7e4e02b15a334a9b5c7ff9532757ea23e90f2b474d88f7e4ce043dd4e313b41c4c05b86c2a316dfd482904d9d17b3acec33b49c3549d297065f2975465e8f2c8d29d83cedfdb",
+            "https://ww55.affinity.net/sssdomweb?enk=b85d7e4e02b15a334a9b5c7ff9532757ea23e90f2b474d889a19c5304b62595780db7bf4d586f008ba3e8d447e3c59463acec33b49c3549d297065f2975465e8f2c8d29d83cedfdb",
+            "https://ww55.affinity.net/sssdomweb?enk=b85d7e4e02b15a334a9b5c7ff9532757ea23e90f2b474d88c27bb95ba7e6b3f8919e674a8f6c928a946dc2e01ec9a0b1b27e03eb470e3a92bf756fa99318da4b9ccd295597509459",
+            "https://ww55.affinity.net/sssdomweb?enk=b85d7e4e02b15a334a9b5c7ff9532757ea23e90f2b474d88b5f699f8cc05710526c6b2aa6589fbc5ddb5c04428fd9a8b76ca6e70a64c858580356a4ac02f4175a6e89f868fe8e93c",
+            "https://ww55.affinity.net/sssdomweb?enk=b85d7e4e02b15a334a9b5c7ff9532757ea23e90f2b474d88cd4a19f75075c816c5fff023724527282607848240fe19d919ab4a07a125566e059ffb046ea460ca624088d3c99c3f60"
+          ],
+          "files": [
+            "NSSS.js"
+          ]
+        },
+        {
+          "host": "www.bing.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.bing.com/search"
+          ],
+          "files": [
+            "NSSS_CS.js",
+            "content/ui/safeSearchPopup.js",
+            "content/ui/uiHelper.js"
+          ]
+        },
+        {
+          "host": "www.facebook.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.facebook.com/"
+          ],
+          "files": [
+            "NSSS.js"
+          ]
+        },
+        {
+          "host": "www.gendigital.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.gendigital.com/privacy/product-privacy-notices/",
+            "https://www.gendigital.com/legal",
+            "https://www.gendigital.com/privacy"
+          ],
+          "files": [
+            "NSSS_CS.js",
+            "content/ui/safeSearchPopup.js",
+            "content/ui/uiHelper.js"
+          ]
+        },
+        {
+          "host": "www.gmail.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.gmail.com/"
+          ],
+          "files": [
+            "NSSS.js"
+          ]
+        },
+        {
+          "host": "www.google-analytics.com",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "analytics"
+          ],
+          "urls": [
+            "https://www.google-analytics.com/collect"
+          ],
+          "files": [
+            "content/ui/notification.js",
+            "content/ui/uiHelper.js",
+            "NSSS.js"
+          ]
+        },
+        {
+          "host": "www.youtube.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.youtube.com/"
+          ],
+          "files": [
+            "NSSS.js"
+          ]
+        },
+        {
+          "host": "fb.me",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "https://fb.me/react-polyfills"
+          ],
+          "files": [
+            "content/libs/react-latest.min.js"
+          ]
+        },
+        {
+          "host": "json-schema.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "http://json-schema.org/draft-07/schema"
+          ],
+          "files": [
+            "content/ui/uiHelper.js",
+            "NSSS.js"
+          ]
+        },
+        {
+          "host": "reactjs.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "https://reactjs.org/docs/error-decoder.html?invariant="
+          ],
+          "files": [
+            "content/libs/react-latest.min.js",
+            "content/libs/react-dom-latest.min.js"
+          ]
+        },
+        {
+          "host": "www.w3.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "http://www.w3.org/2000/svg",
+            "http://www.w3.org/1999/xlink",
+            "http://www.w3.org/1998/Math/MathML",
+            "http://www.w3.org/1999/xhtml",
+            "http://www.w3.org/XML/1998/namespace"
+          ],
+          "files": [
+            "content/images/annotation-popup-logo-light.svg",
+            "content/images/annotation-popup-safe-light.svg",
+            "content/images/sb_unsafeAnnotation.svg"
+          ]
+        }
+      ],
+      "libraries": [
+        {
+          "name": "jquery",
+          "version": "3.6.3",
+          "path": "content/libs/jquery.min.js",
+          "detectedBy": "file content",
+          "vulnerabilities": []
+        },
+        {
+          "name": "react",
+          "version": "16.13.1",
+          "path": "content/libs/react-latest.min.js",
+          "detectedBy": "file content",
+          "vulnerabilities": []
+        },
+        {
+          "name": "react-dom",
+          "version": "16.13.1",
+          "path": "content/libs/react-dom-latest.min.js",
+          "detectedBy": "file content",
+          "vulnerabilities": []
+        }
+      ],
+      "files": [
+        {
+          "path": "_locales/ar/messages.json",
+          "size": 1255,
+          "sha256": "23a8360f8321d2bafb64327eed0e9f9b5a2f1440149b6b351851e82841bd324c"
+        },
+        {
+          "path": "_locales/cs/messages.json",
+          "size": 1255,
+          "sha256": "70b277054abda68e6701b150fdd41d8ec61652c63337c3fc2942d74f27e33012"
+        },
+        {
+          "path": "_locales/da/messages.json",
+          "size": 1255,
+          "sha256": "cca541d2251041ef996f03e62a8510a325d6b3f363248731e2652abef2395fbd"
+        },
+        {
+          "path": "_locales/de/messages.json",
+          "size": 1255,
+          "sha256": "9888dd6cfd4e56b1230b7e2151df1c0acbd4880cc6bdfa042c817f4c055162eb"
+        },
+        {
+          "path": "_locales/el/messages.json",
+          "size": 1255,
+          "sha256": "337381bed21035439004a1eb22dfd635d4ce392503057deb4294281c2aad908f"
+        },
+        {
+          "path": "_locales/en_CA/messages.json",
+          "size": 1255,
+          "sha256": "89895f05d86b2f78a686f3ec33dd75e6d56f86143288df0fe3cff24da4b37c33"
+        },
+        {
+          "path": "_locales/en/messages.json",
+          "size": 1255,
+          "sha256": "e8671f63d192293af8fc8c67f3263ee0d2918142c8d81d135920fdcb82869561"
+        },
+        {
+          "path": "_locales/es/messages.json",
+          "size": 1255,
+          "sha256": "f188f7dc64f6907fe078889db32f37860572167d0e864e37bac7e44f126086ae"
+        },
+        {
+          "path": "_locales/fi/messages.json",
+          "size": 1255,
+          "sha256": "6ea28302a89365c0a25d12d85d82749ccf28dbc740b3cdf97e5a1be4a16da3d8"
+        },
+        {
+          "path": "_locales/fr_CA/messages.json",
+          "size": 1255,
+          "sha256": "6a1312165c11859f9fe9db28f417e035635b629d6d67a83a1966627a24fbebae"
+        },
+        {
+          "path": "_locales/fr/messages.json",
+          "size": 1255,
+          "sha256": "4b365bd8b0b2f9fcade8215dbebd58cb80c75bf83a594d6ef1d7cd911a20305f"
+        },
+        {
+          "path": "_locales/he/messages.json",
+          "size": 1255,
+          "sha256": "dd5517dd9f60bb56119b0d8eb4d3d6c666a57145384bd85001700f5dab02a095"
+        },
+        {
+          "path": "_locales/hu/messages.json",
+          "size": 1255,
+          "sha256": "a08bc1bbc94ec8531c2fced5ff0169352c3c3fff297ac75e0fb69d6c6fdfa921"
+        },
+        {
+          "path": "_locales/it/messages.json",
+          "size": 1255,
+          "sha256": "6dfb1fd7627cb9a267861a15021942c046557e42ecf4d78f6158c39c9a95c8bc"
+        },
+        {
+          "path": "_locales/ja/messages.json",
+          "size": 1255,
+          "sha256": "736df7a4afc8a0943f6bdf4911daf62425c3b669ed9fbd799cf6054bf7dace1a"
+        },
+        {
+          "path": "_locales/ko/messages.json",
+          "size": 1255,
+          "sha256": "bdef502630752d12685ba5b4e39526252b8fc1c8fc43b9172929e595d85a70e3"
+        },
+        {
+          "path": "_locales/nb/messages.json",
+          "size": 1255,
+          "sha256": "cf2674bd443e7de16c23e594111351ac014d63dda39beb114b21b10db5567847"
+        },
+        {
+          "path": "_locales/nl/messages.json",
+          "size": 1255,
+          "sha256": "e998c79dc55c964bf631ee7a5db29715d345461b451e8426f2ed45e5ca43c24a"
+        },
+        {
+          "path": "_locales/no/messages.json",
+          "size": 1255,
+          "sha256": "60874853d2334b92489aa3e9ff83a94825c6ee2d936854c814f9ad119e7a5497"
+        },
+        {
+          "path": "_locales/pl/messages.json",
+          "size": 1255,
+          "sha256": "dd03c8403f1f4828f8d47d262dd70fc2f3b70f7dd68fbbdd31b02ffd7f9dd1fe"
+        },
+        {
+          "path": "_locales/pt_BR/messages.json",
+          "size": 1258,
+          "sha256": "1779e1baa92ed2190fe73a0aa63b2d4626f0bb0ee0244bd5e0f723d5828b9832"
+        },
+        {
+          "path": "_locales/pt/messages.json",
+          "size": 1255,
+          "sha256": "712f19d11a5f237e151b350088c8ae2d917e1ec3a22257d30736cc3edb07a03a"
+        },
+        {
+          "path": "_locales/ro/messages.json",
+          "size": 1255,
+          "sha256": "2e3273a304fb4606e219261a2d5f4c579b276876cb7062a738be7136e4f768f4"
+        },
+        {
+          "path": "_locales/ru/messages.json",
+          "size": 1255,
+          "sha256": "368e1608d69ffb6b681083ea000d6486532319eaf78253e843907904d303747e"
+        },
+        {
+          "path": "_locales/sv/messages.json",
+          "size": 1255,
+          "sha256": "e92fadf77647838d71d5450612bacf2744de77fc3ea66802ba2232f744676ff0"
+        },
+        {
+          "path": "_locales/tr/messages.json",
+          "size": 1255,
+          "sha256": "9d4128a89658567f5465e2f00eae8dc8da14f066de3fbbeba65a8fe03611eed2"
+        },
+        {
+          "path": "_locales/zh_CN/messages.json",
+          "size": 1258,
+          "sha256": "3864d37f654ecb514687a64d62db3926e75ea049a59fe7edd7e23338d8b3f0b7"
+        },
+        {
+          "path": "_locales/zh_TW/messages.json",
+          "size": 1258,
+          "sha256": "5387e59245732e6385bfabcb3d55870e607cdd3e7fece1c4ee6b00074ad3c77a"
+        },
+        {
+          "path": "_metadata/verified_contents.json",
+          "size": 24361,
+          "sha256": "d8385fb0c391ee729d49aff898249717a36453d13885f046d41ec3465c109a3f"
+        },
+        {
+          "path": "content/fonts/Inter-Bold.woff2",
+          "size": 106140,
+          "sha256": "c63158babcb7902203ed73476ccf901db34825ea524d4a36a52b5e5f97e1abf7"
+        },
+        {
+          "path": "content/fonts/Inter-ExtraBold.woff2",
+          "size": 106108,
+          "sha256": "307d980962214ffa01b106339edcb5d2e6ef3a9607b9b815bb7287d2c735c68f"
+        },
+        {
+          "path": "content/fonts/Inter-Medium.woff2",
+          "size": 105924,
+          "sha256": "1b498b959e5b7decbf9185803591d25bc1fbf83e798372ed30d32d5c79d82ff6"
+        },
+        {
+          "path": "content/fonts/Inter-Regular.woff2",
+          "size": 98868,
+          "sha256": "d612f1212b452af07f1a5defb2b672e76a91f7139e7499fa48bb9b2b985c22d6"
+        },
+        {
+          "path": "content/fonts/Inter-SemiBold.woff2",
+          "size": 105804,
+          "sha256": "152261291c938aa5aad6a56d52b47ffcb893d1c0387e76d7f270a7382ff786d5"
+        },
+        {
+          "path": "content/fonts/Roboto-Bold.woff",
+          "size": 93700,
+          "sha256": "8aa340f033ddfa5e7f8bfe80638c3b137887eb30996588852ec218d2007e68b7"
+        },
+        {
+          "path": "content/fonts/Roboto-Regular.woff",
+          "size": 149044,
+          "sha256": "b4a92cbd3affdd3384810284c37659359033cdc414ad1102da26d116c8924d08"
+        },
+        {
+          "path": "content/fonts/segoeui.ttf",
+          "size": 511292,
+          "sha256": "f0ba8bd5350f7f552965b0d6a8cd831131eb115224b42835b341dc971f30bf33"
+        },
+        {
+          "path": "content/fonts/source-sans-pro_light.woff",
+          "size": 20204,
+          "sha256": "4c24262a87fdf021d377bf7e4d6c08ce81a1862e774facca70713391a4cd3bc7"
+        },
+        {
+          "path": "content/fonts/source-sans-pro_regular.woff",
+          "size": 20180,
+          "sha256": "38399efe707a8ffc12359a0086e7340315b42194a10fd2e1d1288be12da9e39c"
+        },
+        {
+          "path": "content/fonts/source-sans-pro_semibold.woff",
+          "size": 20096,
+          "sha256": "c08efa91781865d1a2e9fcb030f8ac55c2d8eadbf8822c2ea251556333f99d9c"
+        },
+        {
+          "path": "content/fonts/symantec-sans_bold.woff",
+          "size": 27884,
+          "sha256": "62b33bcc1089c2ca1ea53e9b3ee5a00479c58e813d6281d48391a14f7cdf3858"
+        },
+        {
+          "path": "content/fonts/symantec-sans_light.woff",
+          "size": 27992,
+          "sha256": "5bbb1c3a8657e9a5d46d42ff7c8850ea93120915219394b03d9f17bb387e82e8"
+        },
+        {
+          "path": "content/fonts/symantec-sans_regular.ttf",
+          "size": 52080,
+          "sha256": "a66a5bdefc238b5a5b02bfeb1b18e7628646cbb8871f45d3942c3ca0a3f2f0b7"
+        },
+        {
+          "path": "content/fonts/symantec-sans_regular.woff",
+          "size": 28156,
+          "sha256": "ea93edf14f7d8332f7173253d6709de07967039085aa10cca972e75f9d8b3454"
+        },
+        {
+          "path": "content/i18n/annotationsdk/ar/annotation_strings.json",
+          "size": 823,
+          "sha256": "61928710914a2379eb21e3fa6ac0e355aa26cd9f82cec0d8ba94dc8882a7f496"
+        },
+        {
+          "path": "content/i18n/annotationsdk/cs/annotation_strings.json",
+          "size": 586,
+          "sha256": "6054a3ab2b19952480d83c1fc27836a84dd73ab2af42bcfe63acce9dcb4d71de"
+        },
+        {
+          "path": "content/i18n/annotationsdk/da/annotation_strings.json",
+          "size": 501,
+          "sha256": "a8b16062500f3b3f94f196c5920a9213242d3d0e3163d62b281180ee7841a77e"
+        },
+        {
+          "path": "content/i18n/annotationsdk/de/annotation_strings.json",
+          "size": 535,
+          "sha256": "deb9461e215d3b2569be878a791d5d4208ec939a0893754cedaabd2183619f88"
+        },
+        {
+          "path": "content/i18n/annotationsdk/el/annotation_strings.json",
+          "size": 1010,
+          "sha256": "c629470409ec2017190bf395917e9a64f2ae4b02d9ff53b8b1011f4c4210493f"
+        },
+        {
+          "path": "content/i18n/annotationsdk/en/annotation_strings.json",
+          "size": 489,
+          "sha256": "f4c68c692a4db4261f82c3520572a1f3ca707b593698150fc347d73bb9f3edec"
+        },
+        {
+          "path": "content/i18n/annotationsdk/es/annotation_strings.json",
+          "size": 517,
+          "sha256": "793762ef159124bee9787eeccb20d66e0d030fdf3e5ed90f6362cd3088a05ce0"
+        },
+        {
+          "path": "content/i18n/annotationsdk/fi/annotation_strings.json",
+          "size": 523,
+          "sha256": "c27861c48e79dac507ab7a0e3faa6922d1e92b54655ecec2c76d973641fd804f"
+        },
+        {
+          "path": "content/i18n/annotationsdk/fr/annotation_strings.json",
+          "size": 543,
+          "sha256": "57975b4d8e51270472bd7798f93c0280d0c8a62f0ca38c36e73dc07993951c50"
+        },
+        {
+          "path": "content/i18n/annotationsdk/he/annotation_strings.json",
+          "size": 748,
+          "sha256": "7b8b93b7452b2c9177ee8d7f3059fc0e61a3c12d5cdf182e6c90541a46b07d6d"
+        },
+        {
+          "path": "content/i18n/annotationsdk/hu/annotation_strings.json",
+          "size": 572,
+          "sha256": "b4d81411b64798333143eb97fae5344ab7f0b7914cbf2a00cfb439dabc7110cc"
+        },
+        {
+          "path": "content/i18n/annotationsdk/it/annotation_strings.json",
+          "size": 519,
+          "sha256": "94ee1932e274bdbf16bdb67c92407ad0ca4bdd17c511cabc08c929daaa5c3978"
+        },
+        {
+          "path": "content/i18n/annotationsdk/ja/annotation_strings.json",
+          "size": 616,
+          "sha256": "b688e8bb463e1d49e8cc418e2a9f34d94a6b8ab9c6c72cbe39f6d6dd43badcc6"
+        },
+        {
+          "path": "content/i18n/annotationsdk/ko/annotation_strings.json",
+          "size": 683,
+          "sha256": "a04668967a0e226d593400ad448aeaf3b65ac0189521f4ee065d89f7d43e0a8f"
+        },
+        {
+          "path": "content/i18n/annotationsdk/loc.xml",
+          "size": 3620,
+          "sha256": "fb9df1d8b80962643c4d27a52c7e642f3567b3ceda0f7c31094179e47575c35e"
+        },
+        {
+          "path": "content/i18n/annotationsdk/nb/annotation_strings.json",
+          "size": 509,
+          "sha256": "37ea680a24fc24f96a1af91aa7649556e9fd8007b634b585d67e2de4a4e3f8b6"
+        },
+        {
+          "path": "content/i18n/annotationsdk/nl/annotation_strings.json",
+          "size": 499,
+          "sha256": "14e0a08c55128f77cb550427e32f00b3178cd5369707faaed5f66dde07523be6"
+        },
+        {
+          "path": "content/i18n/annotationsdk/no/annotation_strings.json",
+          "size": 509,
+          "sha256": "37ea680a24fc24f96a1af91aa7649556e9fd8007b634b585d67e2de4a4e3f8b6"
+        },
+        {
+          "path": "content/i18n/annotationsdk/pl/annotation_strings.json",
+          "size": 537,
+          "sha256": "c782eac6f1bde05bb368eed1329c48f2b8a609d039f428f921e86390501e80f1"
+        },
+        {
+          "path": "content/i18n/annotationsdk/pt_br/annotation_strings.json",
+          "size": 521,
+          "sha256": "63e0e70537a896b4ab8d41e71e9ecbbab5af8263d6dd6c9604e07390e0ffade8"
+        },
+        {
+          "path": "content/i18n/annotationsdk/pt/annotation_strings.json",
+          "size": 536,
+          "sha256": "241a9658e960314ffa929aaf8ea34ff97d96558800e8b9fa04fa3fe9caa257fe"
+        },
+        {
+          "path": "content/i18n/annotationsdk/ro/annotation_strings.json",
+          "size": 541,
+          "sha256": "a33c6ab22ef135005e76d170ae84621c5955d8108398e449b6215fce05b53d16"
+        },
+        {
+          "path": "content/i18n/annotationsdk/ru/annotation_strings.json",
+          "size": 941,
+          "sha256": "d1e73d3a9eb84fd49545f81d7482863e8df71cd55507dc6f08de475d89b8414f"
+        },
+        {
+          "path": "content/i18n/annotationsdk/sv/annotation_strings.json",
+          "size": 516,
+          "sha256": "42976cb3da318b6966d042af39fc69e8c9f2e4d52b9456f70ffef4584dda82f9"
+        },
+        {
+          "path": "content/i18n/annotationsdk/tr/annotation_strings.json",
+          "size": 546,
+          "sha256": "b328e08a993f8ed2915deaeefad61a560c329de28cfcd43b3c23ac253683e01e"
+        },
+        {
+          "path": "content/i18n/annotationsdk/zh_cn/annotation_strings.json",
+          "size": 556,
+          "sha256": "dbcba2d3d4e53c88cf087891626182690e6c43bc2cb96a81ad2a348cbe0a5d96"
+        },
+        {
+          "path": "content/i18n/annotationsdk/zh_tw/annotation_strings.json",
+          "size": 580,
+          "sha256": "028b813fbbbcb6d6e4c9717285bfbb62685ace820b22b0b3e91c9f00de684ed1"
+        },
+        {
+          "path": "content/i18n/ar/strings.json",
+          "size": 80747,
+          "sha256": "11837ee061c61bba252e8dae8ceffc8cfc26e1d2e14008c4d54c77d76b077fc8"
+        },
+        {
+          "path": "content/i18n/cs/strings.json",
+          "size": 47312,
+          "sha256": "15087d4047839bcffbc949f04f8c4ad8cdfbdae03412ba72370d14452084ddc3"
+        },
+        {
+          "path": "content/i18n/da/strings.json",
+          "size": 39464,
+          "sha256": "22a1a0dcadd8745e1729269dba68ff98e374fa2d428425b2580da640579e6096"
+        },
+        {
+          "path": "content/i18n/de/strings.json",
+          "size": 40193,
+          "sha256": "161d3b526ad0d9391054c5fd45ab0345b27b7d03f3b59a45656870a8a9438d41"
+        },
+        {
+          "path": "content/i18n/el/strings.json",
+          "size": 106213,
+          "sha256": "2c2c16caa18ae38237e0cfef6553df695602d8c41a008863749135c88fd20dff"
+        },
+        {
+          "path": "content/i18n/en/strings.json",
+          "size": 36375,
+          "sha256": "2680b2e5c4ac1d812a1478314e3ac7d42ec4539a6b17d93caa1c3845296bcbaa"
+        },
+        {
+          "path": "content/i18n/es/strings.json",
+          "size": 39699,
+          "sha256": "4e3fb85dd9be10e8ed551999b4e711d28d8977544388c719256146e91c05da4a"
+        },
+        {
+          "path": "content/i18n/fi/strings.json",
+          "size": 40279,
+          "sha256": "1439d0c31736655f9219755d3d5a303229dd660eb4877de4d65edc888adc84d8"
+        },
+        {
+          "path": "content/i18n/fr/strings.json",
+          "size": 42457,
+          "sha256": "4aa73230edc63fdc8be2e432cecec2e444c47ec9ea7e5c78f6181a9cd6e9c18d"
+        },
+        {
+          "path": "content/i18n/he/strings.json",
+          "size": 74409,
+          "sha256": "4c1679eedd8a0f7d7a03c3866e5cc3ba00a48dca9db646748bbec33fef8adf57"
+        },
+        {
+          "path": "content/i18n/hu/strings.json",
+          "size": 46254,
+          "sha256": "b6f7ffc2b821a0567aa33abfbd57adc3c8fc906d0e31e9a495c6ad29f0dfa244"
+        },
+        {
+          "path": "content/i18n/it/strings.json",
+          "size": 38756,
+          "sha256": "fef08e420b49990cfdc00ac359fbec327d1f122c79ea4e9e56150c5f3498af39"
+        },
+        {
+          "path": "content/i18n/ja/strings.json",
+          "size": 62556,
+          "sha256": "86c7a93293381500407c6f9cee6b74bd2ff1f5962202f1faf2ef4ab2ae42e6bf"
+        },
+        {
+          "path": "content/i18n/ko/strings.json",
+          "size": 53527,
+          "sha256": "3e6af256ddfedf4542c52a18736f8ce4731394bfffb13b5f21e6cb43bb9c0716"
+        },
+        {
+          "path": "content/i18n/loc.xml",
+          "size": 3620,
+          "sha256": "fb9df1d8b80962643c4d27a52c7e642f3567b3ceda0f7c31094179e47575c35e"
+        },
+        {
+          "path": "content/i18n/nb/strings.json",
+          "size": 38486,
+          "sha256": "f9560da2ae94a67ae572831d0010f5acd252d53916e3fe1e7d8bea4a7a93df86"
+        },
+        {
+          "path": "content/i18n/nl/strings.json",
+          "size": 38209,
+          "sha256": "21cedf9b1081a3d21848ce50b98355ba7dc00f5c31570b1838ada12c2b7982fc"
+        },
+        {
+          "path": "content/i18n/no/strings.json",
+          "size": 38486,
+          "sha256": "f9560da2ae94a67ae572831d0010f5acd252d53916e3fe1e7d8bea4a7a93df86"
+        },
+        {
+          "path": "content/i18n/pl/strings.json",
+          "size": 42584,
+          "sha256": "cd408b96c80367cddf7309d64025f88609723275b2c04d118a1aedce2109daaa"
+        },
+        {
+          "path": "content/i18n/pt_br/strings.json",
+          "size": 39811,
+          "sha256": "87cb6a582cd809690a59704740dc029b96b8e1422b7bd9a802e7eaff74751416"
+        },
+        {
+          "path": "content/i18n/pt/strings.json",
+          "size": 40525,
+          "sha256": "eaf06112fecaf94d3ad1f59f8bc0e993d28dc0a9ca877950a59bd1f34d790b32"
+        },
+        {
+          "path": "content/i18n/ro/strings.json",
+          "size": 43644,
+          "sha256": "62e053dcf92966f946608e3dd3082f4feb2e718244cd30969d8733f2b62403fa"
+        },
+        {
+          "path": "content/i18n/ru/strings.json",
+          "size": 96808,
+          "sha256": "b2e961af1d24c38d1e2b63d52fe0e01602e1c437e2e6c85ef7a8931621819d37"
+        },
+        {
+          "path": "content/i18n/sv/strings.json",
+          "size": 40562,
+          "sha256": "e4168075d03e256929d7ad34fbdbe46b3de48e1f4feb600550a72ba3b966dbcf"
+        },
+        {
+          "path": "content/i18n/tr/strings.json",
+          "size": 44786,
+          "sha256": "5b72dcc77910ac17da75453f71aa5a33eeb0d928bd67d6a2d8982c24f8881169"
+        },
+        {
+          "path": "content/i18n/zh_cn/strings.json",
+          "size": 46304,
+          "sha256": "6fc0d848ede22b38428e309c912ebe1e2a141a47b8feb7accc3dc9c480fa4881"
+        },
+        {
+          "path": "content/i18n/zh_tw/strings.json",
+          "size": 46260,
+          "sha256": "e473f161997976d2dc682054c5243ca8cc92ce59f1cd69a1d3990f8f7d183e46"
+        },
+        {
+          "path": "content/images/annotation-popup-logo-dark.svg",
+          "size": 4909,
+          "sha256": "0de46411fefa1d315c9864248471f5ed3b9caa513eb298ad09bb2d5b87f501ce"
+        },
+        {
+          "path": "content/images/annotation-popup-logo-light.svg",
+          "size": 4883,
+          "sha256": "1caa506b8e76727310faf87879d6c9ae196907cd6791d93bf50ef9bd38539156"
+        },
+        {
+          "path": "content/images/annotation-popup-safe-light.svg",
+          "size": 633,
+          "sha256": "abea73192e097336d64a512cc084ba658c627da6e66c94b3af4b4cfe5d79da60"
+        },
+        {
+          "path": "content/images/annotation-popup-untested-light.svg",
+          "size": 1390,
+          "sha256": "6b28fc214e79179f09a077b01e8017e9bca8b38d9354ee684139df6358b22df9"
+        },
+        {
+          "path": "content/images/ic-safesearch-info-50.svg",
+          "size": 2356,
+          "sha256": "ba1848d04832e48610146f5c59f47bfcc21b3f491f16b4ac93e95766d347bf69"
+        },
+        {
+          "path": "content/images/ic-warning.png",
+          "size": 1750,
+          "sha256": "fedf723014c20a0ae26a8dd430ea2f084b114a576d709212c1706d5169d803bf"
+        },
+        {
+          "path": "content/images/logo-norton-header.svg",
+          "size": 4948,
+          "sha256": "0fb267cada7ec3a551da26409ea19f2b59d64079602a4634dececea554b97b70"
+        },
+        {
+          "path": "content/images/norton-logo@2x.png",
+          "size": 9097,
+          "sha256": "5efdef12bfc86593805a670aad4214a7031900afb2cb9c4a5c71eb448a8af155"
+        },
+        {
+          "path": "content/images/sb_safeAnnotation.svg",
+          "size": 1158,
+          "sha256": "b965554204de08889c507ae8e9b89e8576c5a7afdd84ab55f8742a86b3e53a59"
+        },
+        {
+          "path": "content/images/sb_unknownAnnotation.svg",
+          "size": 1506,
+          "sha256": "173a285d66217798b7e7b57b37dc74ca0ab853145247f48151bc58c6431265fb"
+        },
+        {
+          "path": "content/images/sb_unsafeAnnotation.svg",
+          "size": 1158,
+          "sha256": "8f48bf3349c994ca5af6466454048ac10525a267f8400a216c5ae547bdcf0ffa"
+        },
+        {
+          "path": "content/libs/browser-image-compression.js",
+          "size": 73189,
+          "sha256": "6813d3d964e04a92cbcb95eb2316008c5873238ae9cb0d4e49e2d23c9fb5a9ad"
+        },
+        {
+          "path": "content/libs/bytebuffer.min.js",
+          "size": 44815,
+          "sha256": "667864815b83fb02da58804aabcc1537523d4fd70b92a229deaaeaf903af370f"
+        },
+        {
+          "path": "content/libs/forge.min.js",
+          "size": 281650,
+          "sha256": "dc67fd132427ad96c9666c844b39565413c40ddb1f2d063c53512fbf6d387dfd"
+        },
+        {
+          "path": "content/libs/jquery.min.js",
+          "size": 89947,
+          "sha256": "a6f3f0faea4b3d48e03176341bef0ed3151ffbf226d4c6635f1c6039c0500575"
+        },
+        {
+          "path": "content/libs/jsrsasign-all-min.js",
+          "size": 338216,
+          "sha256": "1f5a9e852f4a442acc2e39b8d3de120f609957c70fde2111f597e967eb463f52"
+        },
+        {
+          "path": "content/libs/long.min.js",
+          "size": 7744,
+          "sha256": "05a415e7b2c180d3b6046dfec58ca1c14501e7ff3e12b85e8574375d80e2cb94"
+        },
+        {
+          "path": "content/libs/protobuf.min.js",
+          "size": 56270,
+          "sha256": "28f658fae9185a1184fe1df24812aef888a8818c9ee90c18294940c7a59b8fe6"
+        },
+        {
+          "path": "content/libs/react-dom-latest.min.js",
+          "size": 118655,
+          "sha256": "c03274b0c54d1ee6cadc40cd015c0dc9d7ef55486d00a9f89fbc27e26a50e800"
+        },
+        {
+          "path": "content/libs/react-latest.min.js",
+          "size": 12462,
+          "sha256": "6fda0b08563d503cbd6b43ada77f857c0c875cb65b16d2f12542cf9017617fae"
+        },
+        {
+          "path": "content/libs/uri.min.js",
+          "size": 48364,
+          "sha256": "b1f4ced2d877d75ba5ad1730b88183128e86aa2e9c90e59bc2eb690b7988d60e"
+        },
+        {
+          "path": "content/scripts/annotationCS.js",
+          "size": 782565,
+          "sha256": "f49a91fb47435c40a2d2e9da2d0b8c8aa27e2187f6801d8e879e23bdbdef9284"
+        },
+        {
+          "path": "content/scripts/BfwCS.js",
+          "size": 129133,
+          "sha256": "f0bff9480062235ca4b886439d724d9492f322ee386048364ef9a8ce23d8d840"
+        },
+        {
+          "path": "content/scripts/BfwNotificationCenterProxy.js",
+          "size": 110012,
+          "sha256": "017f74f49c2c7bccf5b7c71eb9d0636160d20a35109d89ef8e8a292e4ec2febc"
+        },
+        {
+          "path": "content/scripts/flavorParser.js",
+          "size": 794996,
+          "sha256": "a605db4f8d950d2b0e8974198e29988dab810c911c166bc3bb5caaef0fb78ec3"
+        },
+        {
+          "path": "content/scripts/keepAssistContentScript.js",
+          "size": 787622,
+          "sha256": "74f54d07d639e6e0d3627032685f4941fca72e06250259fd41867fca0b0a8391"
+        },
+        {
+          "path": "content/scripts/multiVariateTestingCS.js",
+          "size": 737565,
+          "sha256": "feacbe1fad24b57107ad6d1dd19553abf99e60ebc4fee6a03b93470309e0d362"
+        },
+        {
+          "path": "content/scripts/NSSSDarkModeCS.js",
+          "size": 822831,
+          "sha256": "09c4ff9a423c5ad8a5414b4e2095b2d03483cbc2bdc618436dc8124b743c006d"
+        },
+        {
+          "path": "content/scripts/nsssNewSerpPageListener.js",
+          "size": 3539,
+          "sha256": "a692e1ec0d148892176d87fa4aa0d8604c8625fa7219ea3d554182293b361851"
+        },
+        {
+          "path": "content/scripts/nsssOldSerpPageListener.js",
+          "size": 4128,
+          "sha256": "ed75da04c265177af4c95402edf4356d955993cfa03cd2387d6c51709f809d2c"
+        },
+        {
+          "path": "content/scripts/oneClickHandler.js",
+          "size": 824929,
+          "sha256": "0f39dd81d1d2cfeccf05f27b5beb446c5a43273318f6e63494394ecdb8264e46"
+        },
+        {
+          "path": "content/scripts/portalInstallFlowCS.js",
+          "size": 825511,
+          "sha256": "c94a9f4e4333d71be7fd5e5766076cec401b5c76f4ab07462293b92e8d5e5f85"
+        },
+        {
+          "path": "content/scripts/safeSearchPopupIFrame.js",
+          "size": 788393,
+          "sha256": "969b2d833922ebed26dbcb1b5b1f196e70e2c4f7f19f3b9b8ea7240f65c90072"
+        },
+        {
+          "path": "content/scripts/webCommunication.js",
+          "size": 825644,
+          "sha256": "c0b6334655144a678a9d0b512dce18798411138e9d7653e7812154f8604488e6"
+        },
+        {
+          "path": "content/styles/annotationConfig.json",
+          "size": 6,
+          "sha256": "7b89b83551ff94293ae093b25ac820524cac2e2e37da37047a4a8ed2132981d9"
+        },
+        {
+          "path": "content/styles/settings.css",
+          "size": 9700,
+          "sha256": "4003f18c63fc380b3ea03e97ee5366337b5304d38c9e6dd1c6f75b3294b449d5"
+        },
+        {
+          "path": "content/styles/test.css",
+          "size": 54,
+          "sha256": "d8afeaeef52b229ecefd51dc1a7fb1a34f4834b8595176aa97b8aaa46c28b97d"
+        },
+        {
+          "path": "content/ui/annotationStyles.css",
+          "size": 802485,
+          "sha256": "4cb00ad3cb4b52857fab73b5a6adb270136eb2e27af4906599bac6d444ca4115"
+        },
+        {
+          "path": "content/ui/content-page.css",
+          "size": 1438,
+          "sha256": "dd4c00bde0e683289d91a0433ead26dc8deac68281f0cabfb1b99e46bfea363f"
+        },
+        {
+          "path": "content/ui/keepAssist.css",
+          "size": 2238,
+          "sha256": "d7a725017aa987d6f5ac8b6002bf88aadc458f4250a12b78ba4e6abe5dc0ac25"
+        },
+        {
+          "path": "content/ui/keepAssist.html",
+          "size": 1691,
+          "sha256": "677ec41f3de75e49809fca6ca30ccf3928279c21545abe6d221ebf9c332dd002"
+        },
+        {
+          "path": "content/ui/keepAssistPopup.css",
+          "size": 669,
+          "sha256": "ff3191fcbb8b0af91e6ea406b7cb8f2d04db0b8dc40c7e4fd4ec37f1fb1e4aa6"
+        },
+        {
+          "path": "content/ui/keepAssistPopup.html",
+          "size": 760,
+          "sha256": "d7a472f2a3984a12e8e401c91bb26e649971bf3c9b9fe9de70f0d750c7eccd75"
+        },
+        {
+          "path": "content/ui/keepAssistPopup.js",
+          "size": 787742,
+          "sha256": "55393da04b7e3558718f4745844c81a5607649e283dad865d9086a291fcd0a9b"
+        },
+        {
+          "path": "content/ui/notification.css",
+          "size": 14080,
+          "sha256": "6ecf89de3e10d5b2b44c8ab13dcc289606a00c5673070d7c8c954072701af1a3"
+        },
+        {
+          "path": "content/ui/notification.html",
+          "size": 1413,
+          "sha256": "530adb98f1628a7849025989fd9a4efd4ac753e3ad1d4c31c7a761be2d3809dd"
+        },
+        {
+          "path": "content/ui/notification.js",
+          "size": 276228,
+          "sha256": "0c232e1cf97b78fd62774e6723da1a7d4c9895c177e072b1dde3ecca84c5dc8a"
+        },
+        {
+          "path": "content/ui/notificationBanner.html",
+          "size": 801,
+          "sha256": "5a161210412cf94a528bb1e3fee034abb93aef9e215ff0ebd8a3c8d81433593d"
+        },
+        {
+          "path": "content/ui/notificationToggle.html",
+          "size": 801,
+          "sha256": "26b86ba99162fe1afca558f26e7e402a48c2df31e3211003db74918257e9dcb8"
+        },
+        {
+          "path": "content/ui/privacy-prompt.html",
+          "size": 695,
+          "sha256": "4facd5693f9632c249ce5e1572e78aeca1cd5566e3dc5c9775af4e6b442b7bb0"
+        },
+        {
+          "path": "content/ui/privacyPrompt.css",
+          "size": 6937,
+          "sha256": "84f293c25cf1db87a381471b33d1b7b6d4bddf57e53fca89cd5407b5533e70dc"
+        },
+        {
+          "path": "content/ui/privacyPrompt.js",
+          "size": 796221,
+          "sha256": "820cfd0312aca6e9a92cd3eb1f70a033def7b34d405dacae880ad3db3158494a"
+        },
+        {
+          "path": "content/ui/safeSearchPopup.css",
+          "size": 6766,
+          "sha256": "037b99a228e5b1c2628e821449f7181a6913ddace97368bdf85e22a0bda7e879"
+        },
+        {
+          "path": "content/ui/safeSearchPopup.html",
+          "size": 1712,
+          "sha256": "f3fe41778e79c43b7f65c8a25d967cba92280b2d185acab22ba9dec21ccd8bf8"
+        },
+        {
+          "path": "content/ui/safeSearchPopup.js",
+          "size": 827861,
+          "sha256": "22c046537cb1455c56a142a1864f9d03225073f09d31b4a5285c4ce76726eb9d"
+        },
+        {
+          "path": "content/ui/safeWebNotification.html",
+          "size": 912,
+          "sha256": "60e4f992f187b534db2fb73ec1addef9d562a8bc79f3ccc6877b8682c92eb99b"
+        },
+        {
+          "path": "content/ui/scam-insight-block-page.css",
+          "size": 6429,
+          "sha256": "3359af07f6a1097850c50a941c080a285f49377f0285e41bf898ac2e25a45c1c"
+        },
+        {
+          "path": "content/ui/settings.css",
+          "size": 7521,
+          "sha256": "15fb5088c2a3fbe2277ebc2720c1f4186d6dd205514154b6fb9057d02c7d3393"
+        },
+        {
+          "path": "content/ui/settings.html",
+          "size": 1780,
+          "sha256": "e7cf939b79c7e64419415029cd78cce522ddb780f068efd60b7c8f7df8b9f2b1"
+        },
+        {
+          "path": "content/ui/settings.js",
+          "size": 833003,
+          "sha256": "b1d2ebadebcce3e0aef99de7f9bb6233ba4b3eb49cd2c3d0cedea0eb506570a1"
+        },
+        {
+          "path": "content/ui/uiHelper.js",
+          "size": 1550762,
+          "sha256": "5ced43b4723734ea01c1c6ee79e8eb1e559b89254aa10a0c1c39f1d96608c13f"
+        },
+        {
+          "path": "Icon-128.png",
+          "size": 3071,
+          "sha256": "dee98947bf66718c26223f2c2aa6e5c9ffb9cbe929b18cd9cce5cc10a638da9a"
+        },
+        {
+          "path": "Icon-16.png",
+          "size": 634,
+          "sha256": "2e851dbde9b9b55ea7fb824266f95b9b6a2b0e0a394dfac25319e1a599da7e7a"
+        },
+        {
+          "path": "Icon-24.png",
+          "size": 634,
+          "sha256": "2e851dbde9b9b55ea7fb824266f95b9b6a2b0e0a394dfac25319e1a599da7e7a"
+        },
+        {
+          "path": "Icon-32.png",
+          "size": 1144,
+          "sha256": "0854f6636b1c2d48f507908eae7922cf8a1613f41aed9b9a3826eed327c259bb"
+        },
+        {
+          "path": "Icon-48.png",
+          "size": 1483,
+          "sha256": "03accc01fa5dad011f92f9d1ed91988138ddba612a1b3495194d818923f4ed4f"
+        },
+        {
+          "path": "Icon-64.png",
+          "size": 1828,
+          "sha256": "662c4a5b8f649e082bd949406b446bf4175223273de154dacc214b0e020bcdb4"
+        },
+        {
+          "path": "Icon-dark-32.png",
+          "size": 1144,
+          "sha256": "0854f6636b1c2d48f507908eae7922cf8a1613f41aed9b9a3826eed327c259bb"
+        },
+        {
+          "path": "manifest.json",
+          "size": 7055,
+          "sha256": "f17d2b68c742fb87648c304cc2cd8d770a64d2d7ffb37aca8919f066fbef4753"
+        },
+        {
+          "path": "NSSS_CS.js",
+          "size": 836481,
+          "sha256": "b55aefe9060db8d88672cbbdbd06575ddb89869735be7cce395533a2177bb299"
+        },
+        {
+          "path": "NSSS.js",
+          "size": 1636945,
+          "sha256": "bd87d82a1a76a675bc301eeb7b029189dd4f340f9dc4e5bb8189c078e0b29b20"
+        },
+        {
+          "path": "serviceWorker.js",
+          "size": 2243,
+          "sha256": "bc5c19f28a9cfc7282c7614071694931243e29e887bc64afb617b6e0db98c738"
+        }
+      ],
+      "manifest": "{\n\"update_url\": \"https://clients2.google.com/service/update2/crx\",\n\n    \"action\": {\n        \"default_icon\": {\n            \"16\": \"Icon-16.png\",\n            \"24\": \"Icon-24.png\",\n            \"32\": \"Icon-32.png\"\n        }\n    },\n    \"author\": \"NortonLifeLock Inc\",\n    \"background\": {\n        \"service_worker\": \"serviceWorker.js\"\n    },\n    \"chrome_settings_overrides\": {\n        \"search_provider\": {\n            \"encoding\": \"UTF-8\",\n            \"favicon_url\": \"https://searchsafe.norton.com/img/logoicon.ico\",\n            \"is_default\": true,\n            \"keyword\": \"nortonsafe\",\n            \"name\": \"Norton Safe\",\n            \"search_url\": \"https://searchsafe.norton.com/search?omnisearch=yes&q={searchTerms}\"\n        }\n    },\n    \"content_scripts\": [\n        {\n            \"all_frames\": true,\n            \"js\": [\n                \"content/scripts/BfwCS.js\",\n                \"content/libs/uri.min.js\",\n                \"NSSS_CS.js\"\n            ],\n            \"match_about_blank\": false,\n            \"matches\": [\n                \"<all_urls>\"\n            ],\n            \"run_at\": \"document_start\"\n        },\n        {\n            \"all_frames\": false,\n            \"js\": [\n                \"content/libs/uri.min.js\",\n                \"content/scripts/BfwCS.js\",\n                \"content/scripts/BfwNotificationCenterProxy.js\"\n            ],\n            \"matches\": [\n                \"<all_urls>\"\n            ],\n            \"run_at\": \"document_idle\"\n        },\n        {\n            \"all_frames\": true,\n            \"js\": [\n                \"NSSS_CS.js\",\n                \"content/scripts/BfwCS.js\",\n                \"content/scripts/portalInstallFlowCS.js\",\n                \"content/scripts/webCommunication.js\"\n            ],\n            \"matches\": [\n                \"https://*.norton.com/*\"\n            ],\n            \"run_at\": \"document_end\"\n        },\n        {\n            \"all_frames\": false,\n            \"css\": [\n                \"content/ui/annotationStyles.css\"\n            ],\n            \"include_globs\": [\n                \"https://*.google.*/*\",\n                \"https://nortonsafe.search.ask.com/*\",\n                \"https://*.adsensecustomsearchads.com/*\"\n            ],\n            \"js\": [\n                \"content/libs/react-latest.min.js\",\n                \"content/libs/react-dom-latest.min.js\",\n                \"content/scripts/BfwCS.js\",\n                \"content/scripts/annotationCS.js\"\n            ],\n            \"matches\": [\n                \"https://*/*\"\n            ],\n            \"run_at\": \"document_end\"\n        },\n        {\n            \"all_frames\": false,\n            \"css\": [\n                \"content/ui/annotationStyles.css\"\n            ],\n            \"exclude_globs\": [\n                \"https://search.nortonsafesearch.com/serp?serp=new*\"\n            ],\n            \"js\": [\n                \"content/scripts/nsssOldSerpPageListener.js\",\n                \"content/libs/react-latest.min.js\",\n                \"content/libs/react-dom-latest.min.js\",\n                \"content/scripts/BfwCS.js\",\n                \"content/scripts/annotationCS.js\"\n            ],\n            \"matches\": [\n                \"https://search.nortonsafesearch.com/serp*\"\n            ],\n            \"run_at\": \"document_end\"\n        },\n        {\n            \"all_frames\": false,\n            \"include_globs\": [\n                \"https://search.nortonsafesearch.com/serp?serp=new*\"\n            ],\n            \"js\": [\n                \"content/scripts/nsssNewSerpPageListener.js\"\n            ],\n            \"matches\": [\n                \"https://search.nortonsafesearch.com/serp*\"\n            ],\n            \"run_at\": \"document_end\"\n        },\n        {\n            \"all_frames\": true,\n            \"css\": [\n                \"content/ui/annotationStyles.css\"\n            ],\n            \"js\": [\n                \"content/libs/react-latest.min.js\",\n                \"content/libs/react-dom-latest.min.js\",\n                \"content/scripts/BfwCS.js\",\n                \"content/scripts/annotationCS.js\"\n            ],\n            \"matches\": [\n                \"https://*.syndicatedsearch.goog/*\"\n            ],\n            \"run_at\": \"document_end\"\n        },\n        {\n            \"all_frames\": true,\n            \"css\": [\n                \"content/ui/annotationStyles.css\"\n            ],\n            \"include_globs\": [\n                \"https://www.bing.com/search*\"\n            ],\n            \"js\": [\n                \"content/libs/react-latest.min.js\",\n                \"content/libs/react-dom-latest.min.js\",\n                \"content/scripts/BfwCS.js\",\n                \"content/scripts/annotationCS.js\"\n            ],\n            \"matches\": [\n                \"http://*/*\",\n                \"https://*/*\"\n            ],\n            \"run_at\": \"document_end\"\n        },\n        {\n            \"all_frames\": false,\n            \"js\": [\n                \"content/libs/react-latest.min.js\",\n                \"content/libs/react-dom-latest.min.js\",\n                \"content/scripts/BfwCS.js\"\n            ],\n            \"matches\": [\n                \"http://*/*\",\n                \"https://*/*\"\n            ],\n            \"run_at\": \"document_end\"\n        },\n        {\n            \"all_frames\": false,\n            \"css\": [\n                \"content/ui/keepAssistPopup.css\"\n            ],\n            \"include_globs\": [\n                \"https://www.bing.com/*\"\n            ],\n            \"js\": [],\n            \"matches\": [\n                \"http://*/*\",\n                \"https://*/*\"\n            ],\n            \"run_at\": \"document_end\"\n        },\n        {\n            \"all_frames\": false,\n            \"js\": [\n                \"content/scripts/multiVariateTestingCS.js\"\n            ],\n            \"matches\": [\n                \"<all_urls>\"\n            ],\n            \"run_at\": \"document_idle\"\n        }\n    ],\n    \"default_locale\": \"en\",\n    \"description\": \"__MSG_dsDesc__\",\n    \"host_permissions\": [\n        \"*://nortonsafe.search.ask.com/\",\n        \"https://ss-sym.search.ask.com/*\",\n        \"https://*.norton.com/*\"\n    ],\n    \"icons\": {\n        \"128\": \"Icon-128.png\",\n        \"16\": \"Icon-16.png\",\n        \"32\": \"Icon-32.png\",\n        \"48\": \"Icon-48.png\",\n        \"64\": \"Icon-64.png\"\n    },\n    \"incognito\": \"split\",\n    \"manifest_version\": 3,\n    \"name\": \"__MSG_dsName__\",\n    \"options_page\": \"content/ui/settings.html\",\n    \"permissions\": [\n        \"tabs\",\n        \"storage\",\n        \"scripting\",\n        \"alarms\",\n        \"declarativeNetRequest\",\n        \"webRequest\"\n    ],\n    \"version\": \"3.25.0.18\",\n    \"version_name\": \"3.25.0.18\",\n    \"web_accessible_resources\": [\n        {\n            \"extension_ids\": [],\n            \"matches\": [\n                \"<all_urls>\"\n            ],\n            \"resources\": [\n                \"content/scripts/*.js\",\n                \"content/libs/*.js\",\n                \"content/ui/*.css\",\n                \"content/ui/*.html\",\n                \"content/images/*.svg\",\n                \"content/images/*.png\",\n                \"*.svg\",\n                \"content/styles/*.json\",\n                \"content/ui/*.js\",\n                \"content/styles/*.css\"\n            ]\n        }\n    ]\n}",
+      "review": null,
+      "addresses": [],
+      "coverage": {
+        "scripts": 32,
+        "parsed": 32,
+        "textOnly": [],
+        "addressLists": [],
+        "skipped": [],
+        "libraryDataFrom": "2026-12-22"
+      }
+    }
+  ]
+}

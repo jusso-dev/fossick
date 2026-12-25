@@ -1,0 +1,1717 @@
+{
+  "$schema": "https://fossick.middler.io/schema/results-1.json",
+  "schema": "fossick.results/1",
+  "tool": "Fossick 0.2.0",
+  "exported": "2026-12-23T04:24:13.579Z",
+  "count": 1,
+  "results": [
+    {
+      "schema": "fossick.report/1",
+      "tool": "Fossick 0.2.0",
+      "analysedAt": "2026-12-23T04:24:12.711Z",
+      "identity": {
+        "id": "oombnmpbbhbakfpfgdflaajkhicgfaam",
+        "name": "ESET Browser Privacy & Security",
+        "version": "1.2.11",
+        "description": "Enjoy extended browser protection with ESET Browser Privacy & Security.",
+        "author": "",
+        "homepage": null,
+        "manifestVersion": 3,
+        "browser": "chromium",
+        "icon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAACACAYAAADDPmHLAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAADbTSURBVHgB7X1b8GVpVd9ae1rAcOtRg4DK9IgpUSPTErREMPSA0VgmAWJerEoyM3lKqlKBMU95iN3taywuT0mVVcI8mDJqwlB4SyVhuq1wUbn0iCagwHQzDMN1phtMYIbMWdl7r9/vt9a3z+l2esYHLf4fTJ9z9v72961vXX7r8n3n/M2O2lE7akftqB21o3bUjtpRO2pH7agdtaP29dL84NU3nDk+Hbvh9Tu3U3OPk3O34+5ThIfPbXksYnl2fZsvMV/LK/nKfjb5fC+WK7F2Xtp8bb6Yz3r2DzPdXl/X/nkl8nNei3Wsoc866/y/aJ/VJ0cJX+jgs/nAOjeIitjt8jVXl/TMD6zzBfgSC6lhufi6n5Mun3Zr33y/PBfr/I4Rljk4g/E+x10HXh8EHfOHx2JdffVbWbF+Xv7vy3wLtfma48RKVM4Ydnn+58J8/R32/3Z325vPXLy2AsyCt2PT6eWdQ5DhBp7OQ0+QkIOBkNtK/cpaX1mcl0pIK0Hmem69P00RUBkJZBViCiwHgPgoqOUZC3wuWlKmUzKZCuETH5ayNmWCojjY2pgsQY9ChIrjdqwLmgWa488C8BTeOMYixWWgXaQOBJUnapgwqF2yex2LMz22g+6NyqJXrhjXHDo5KNaqnzta4dndL/zbs3ZQAd5w5oQd87fPHU+mtdtgrakAkpSVsClUp70an3chgJXiNAXq12bhrsRTcIf6lOXnfNC0Zvmr0hqF617Gq/cca5rymXVOXxGgGJyshJWvAkxGG5WDwmYfj369LFbCXdsO0t+Bu6uxWlO+OPxMYkOjj8LNW+tQizKGJ0qvnwdFCSjKcuvijCy3Eg0mY5vsnlX40nOrAZblAwuME5osvdTPCKCE4VWlKfw0A6mcS8cIX7SNGa4BBI0Wb2DV+JsuiKoYUIHV9rILXADRwKmoSdfh8U3CpI4lGK5rcHUA/q4EUIwDzeCSY4X0lZ4Umu31d5p1sTM/wKWCjgBaiMXLwtNFG3WnLccHnttNdszevqK9UQF+9uzp+d8TSd+CGdEf72wy44ScHH2T5YgDggoXjRONuPVKDJoWVqsui4tGemyYZeWmOYPsJJ+PwjH6d3mZ5hXGeRCXwN2vY1BWyRsrBKSWRVcBDRRwNVw2p2UkoRVL2o2OaIa1RgxN6GlJqcASBac1yt+p/ibey8H6yRlwT2f/Gfpn1L2vYNc1ktvEx+SrHf454LRKxTcwndgEv92CuWJOCtknXXMsTH7bAOPe/PfS5jEF/yaf32INLsBtz41MBXoQeCDwKoWN8sfrtKnQTthPQaWSSw069Ocz2T+ofQ3eVzewA9wxBuG4Zof8vSPu4ytdgJRAnyNdqfpZe7bRurSd3ThzI15rsYEtg4Z7/s9o4zT7juRNucVkhV3WoloAfNP5epN6XbhNH14TlUUIvlPHXAG7l7knXPO9Xn20CyoQFI4mGSkvBWjOeE4k0+dYYWWfU5lB0SZWOQVORQXSZHfM73uuQMLnNSJQUPBhDWDB6ZAtbDwKmDfZG47Nb1/TJCH/EWmnFgOmmCy7pE4XAAvsKEJ5SeypO0ucR2uljSjSp/UHc54iOkxIQE0pwXSNlO9O6165XrHI0BfW0FMtgQuZWItB/yAZ05oJFFuGOdPKNU++/KsfPOmv/Rs32/GnPdUufPbzdvb8++zSlS8HFI00+ambvsNOn3rZ3O9pduEzn/Wz97wnLj50RfzOV4+T3/YcO33ry+3k877VLj58xc7+99+1c5/4pKWZQN1s11eMsGjVoFe633n64bnjcayakX3C9wpkvkQKxM+EfUE+MylHHNIi+K4BzT2AJkPaBviGbrF24BpYlhtl+77AvYQq+BddgYlSfTPwW6OfrmR09IoOoAxOUe0IBFaqsKOr2Jnge5dsDt1DiljwnxnG/P70j/6QnXnFD3VZ2MXLX7KX/OIv28Nf+aqu3f7i77W3vvYnNv2u2K2/9Cs2K0FAeHbz8WfZB//lHasy9XbrL/5ynP/4pXnOndFrmSwuOqJcnl2APxtdBBvl293K+6+yqRyVubJh7G71YQXXow0lKYgIIHx6RmOg4vB0eqbcCEBy9a/Qm0G5c3QAC8oY5VqCgZNJ+N6gn89HNH4ojmIEAgYltLlYkZaP5VsM8D+/v/nGZ8VW+Es7MQvxtlu+1yqFjdXy9/s9297wspdycSthb/ypV+8Jf2mnX/2Kdc1ETC8+YgVQVrPjEz8QGh2lg4GjBremooJDV8J9FJQm4LPWvD7tHKAfCJxaqpiMi7AW8afoQ5jTsubQXS9JdcqBZk1J6Hk5lhWwN7gOlaH6k11Tow2oZ5KP0DIC8Gp1ftOznul2lXb8qU/V88u6F6U41G557nOaPw//gec952C/U995U5KmgmZ+dKaZUqJdTMZ8chUvAj/bWqBB6YNpthhOn7C3uigrgN0nN4IcD0Jx68e6AeuPKfolkzBYUkMagoZXnECAWJWspb9G/6yIoWlLQaNZDyyJR8HU3zgqkMOhCV59DQHqoHFLu3jlS3a1ttxzlsfnGS5/9ZHD/WY3gEBrne++h68c7Hfhwc+iKITQifT3tirHtNQBFFF3xmNVCflYqFhUboIsO2B+WQ8QavoQF5ji2UCUvXk0kH9XyObsW8DQkw7NRBR2a5NoVcLsfAk/RHsQlcC+KK1xKTNrna3I1J7XOLx28fKX7a4Pf8S2bRH+uUufMtYzln/Pnn/vXr9FKc7e824zyclj/rzH9qW95X/+PmEeZkPEhjZEMDi3G/xlp85YK8euVxX0KQ/3TVyQroLl3lYPWAIy6Qa9dI5BQHW0nkJxMpP6pcm2kbz6KhychBzO6I9xy/osq5LMygB9417AOmZTtMT/tj/glQ+BK5pUFs+M1du41XL0d/zJx9dPiz9fPr/vgc/Y6371nWsg2Ea1933qQbs0W/viCp527Nj6+Wd+7Z32kS881MYMn6N+v/fTn7MX/fVvtuc+8+mr5f+b/3o+7vrAH3rNWuWTVWTELCiS251nQqtyr9f1ZZLxVAkttQn1TI/C1/w4mbeCTxda+dkJ6SB3Ahm5NzoE501YXI0yCSoohASNxNCsRui5oBphjNhkAEisK2VaL6hCULV3eoNAUJBep7mtUp4wVjXXR1vBiQEF9wZMrnGv0GRWqNIzFkKGo4bCiqHB7C0/uw8VwVCa7asobDfAiEfrHoWkYDdfNuViDk8mFpGuwjCY2KNnsxbp2VhdEgs1T6gOhqAEY5C7YC4Mk0FLQ3DFETmGD/9R70wVLOMs1DfVRMApOhcqYFeEYqgZs9B+qVbdyr8RNvRLXEFuscfulE3t1yI8SECjHpAVSy2g+V0py5pQr9VY4QWMD7s/oY0WRNsuRWhqxRK572kFFA3BnRv1T2F2GwixgkCqMSJAeFcRKwZjXYpnQFbqb+fp4LsTYLxMVFFOzxwGBGJ/BJpRnVrwx/Gc2z8q8qRcFJkIXj2GB611oBeMVog1KkczDqzTiznRaLPOA7rtFQHwdJlS4621YJl15WDJxfto5Wagg6bl0R77Ro4qeOIZZMIqmjH3b9zYjCGN7QYFj+RcTwwLclcOxau0/kpNHasQYxsKk8NFtimUcW8KVPFpTksd3KJDeb3KkNqCupmJp+ED660rTWpCCLgshZM7rwqQ86F1tph40827OSIdBOOoiiyFCNR90BnVqxk8iXdeeXHzsHwSvAvN19dPxrZAkeAPvOvrJ3qnYHotQWMSziC3aao1MBevdTnpMygJFEbea5h8hGnVJ+SDuAZw2KqqIPVophu2N4FhTz0HjW6G9Qxpzn4wVhbrQiF9zrkWgpZdL6Z8JYPK7wvJopjjAq+mPIq6G0RVCBDaIE0vYINUAKH7aVUzx7CuJgF4NWsbKNHQ1fasQ5PpdnRXwgpu7IMPB4bwIMtwurWoMEHzqkwG0lptxV1nC3gFStVDgFJu6OC4MxWFelgCqepTWfRRzUy7gvPDy2bQufXUzzreruEnCn7LkhYjwbatpL/cmuqKzpYwIZ+qX/eMe1I1IBsDEeowrX4hdklPDwRBUoY1WwmxQOl6N2SxB4owJc/lHnd9LW50/euN4JhajDIAopTo4XtsEtV4WizG2xVvNFU02F92zCCPXUh5G7HgjefHoNo39W3xfdK/w31f6etKctSO2lE7akftqB21r682l4JP37MGFgzaFGtN1lNtX7cJcI2BFrrNWwo52NSCxIlDLcEkz/21a5OZErrlZZoq41BywzkQIPYMmyVenPFrO32ocNyQgdZmHetNkTOhD9quRamKWHcVICLwK+ZZHsfeJBMKwdd7fBScYeK3y7FVp9yFsi3Nq3sKPWv62BWdehvrddftngrsxrXh/rGZIaeS8Eo0UN1A3TxXpWMoxpo+hVFRaQRODDEhcqvag0osE1K3vkmHaJ/R91i8w96g+GtWKZQOOjLtqsx9x4cz5Z1aGB5S3kX+nulcYACG6aHu+y0kVO4bySSU2iPv3ok6JDe7Wgmzi8znjPsKyE4ynd6hJhNIlozfRMrRonIbo0x0tQmcpWIPJLHg85o/tU0EFoBcySPrQbHJjl0Vhs4YH9nkzKiUqdbhLhtzU/1jXAi22bxUzVEHqUMksUl0kM7vURU8PNm4xYWE1NRYz+05uu9loI5NJzfvRZ5oA7tm6SvHwVVv2zNlB07Ch+3x9n2MKtJbIUoxrKY11WZQNo76dlSw0oLS7jQM7UAAa5DqlI3WVGgku/aoHp2sIBN6bVUW0Bcx2BvhXStfH2SVxtv4TZPaXgBP9IodRGLMGL1feNtrRukqatcLy/B2urjq+sM+yQC4w4vpuJh1fwFFgJXwOtFC9dfqm2twFuTafKNee6sA56rpa6v8iKri1NkUqV7uwzKCb1V/KqIGAkSPswpN9xHNwGVxslcsjrzE1FXNzEMbrC6WE2zbH73k28fENS9r6MzUCuFGnIoDoXYlDR1F73oOb5fi026ja6lFunHtQQtf3Yy79m1HC+I8sXFFiT6T8NhrI04c6G+qUhi0Q0l4IWRqcik7MpUKe+NGCNni9ClOVeWGRfcWQWaidCvGQNuxNUtZA355QE4McArBrTHEZTLclMGeQ9P60DGzDUybWwmpiLMywi1jaUfpUhg22cAqBgQmJPLyyTEMVmVn/r8rqQ2gQlcQ4BeOYjjK7dZCSAhX+22C8pBvrF6tvuvtlrNfX6Ck3pUjxpo+NxT6YIItDKMtIe6+Qa+o1c7aenahHLvYkkPGnTzuVIrxfY1ubd1Od4IxGRZ4AzCe8Fi/ohbd5sOshQbmnaLxbGNjZfHTvWAbewGhHQypptPNuIwq5R9AGKyYR2U816hvDG49J3gAQTTK1j4TiexQUwiYM2nt+t5Aa9p0lDaH8gcSB/yxZmkIoLyMIUpM3K0eN0/6+0IS7PoF0BHL0cC5NKCwF1wQlRh5e9XzN1vDbsp/YPkBtQ2caopm8aDapWwURpT8xOi063DjMW0vRAyZItxg8tNlJXWY18ptdcE0X0n/gcO8cK7L1QnTWt/lI3IYod0aBMd2eCC+D1ZszRQoZ/5HqrxGclhQzRgtvROT22keztEnayDBvaQu/OjIQLtet4MrsjPSorGt5qMaywjdTAdBeI7BymcMaOpufZeSw6WLkHGuXzbi88A2JryDgHVex4akQAY6ILMP8nBs/a43tJ8XeylcCZ99ii6XFdPsIBo4tsJ++T3l2jUgITGsH/7AwQ9auVlF66MJyXMW7eQCz3WGDoIqfvCm7Mv13Q5QxJNBBLCoNKiP7tYVTieEMohy02fwyUtNzZjnQY/IedCUQ+5GOQA5lKqH6gCmhXgCgjcUFYPA+SFACOMJpeXnG0LO1mwjoPENSc4nCdDU8qAn8lFP6RwEcRzMdUgkaxKhxUjgEKYUIrpdGfULQEikHFaQ+uFum6NfO9+6lIwHlGnAinNcpoHN/5MWpRc9W6iTQRVBuEpWuqW5LaS6blVjGMQhGenLHl5ZbbtPdEoy83/rsmIMgOknp/XHc0gRizs5mo1xlwsWoIXOB8MYeRcsO08ZTcLf0Seyd0XT42LIHCuYJfo0FybqQDKygaYsPPvfzhOO6STvuY1w6qaYNrGbcEUtAk+AeIr2ff8k0lgrjsE9thTZQ2wPqU6T6PrcRAjPzAbDJKpEQ/M9PA+3trp1ztjFVB8oDxtKLQWXIbXkrKESUtPgMMF6qAS1p8sNjtqzw4rSKn1wDvivQIAppRNRLGyAwiB/Ai6BczMA9C6k5iogaaS6mcAza5H2czndV6pKSR9l1g6Mkq3O2jODWC8L8MZh5VyOjCgZyijYOBFDJtb+QDsJJItVbUi3MNX2TVuB4nUAq4thbY3tQwu/HSDinTlUlOZVAakma1GUGOQbImz078gVxRxZbxjypg6HYiUTT8KwmzU7DMnKbUDBRBSP7pWlLnA7gkEqh4+8AS3REAeISN1oaTNGQrcwFL8ob7jD0ZEE+QhEUL7T0Dq6W8CjODd2rNNKGF/ZOYWHN5GsFON3aPoxd2llvfIpqNAa2SJHpXr1r17l+JMrLVuHmYwIENbV0/LLlCee/cz8Ziw1r70M76FtnfklaKZsHS7am5Av4GcvfuxaRhT2oc9/cf1OX/DYeUApKp5Yd/xSgHk0q9hdU8qXmrXEWa86tGhAhaiUKP3PAVvpOeM8tYS3XDrWraaZGwJhaxhpSva4HhJOG+TGTZNBC7dDeV5uOE5ibVAhoLXSt/a6tJPP+WZ706te4ae+4/n2F9Tc/gLbufs/bXfe82678JnPl/AX66+fgzEdrMVqo/aamSfKzUY0tEMgBzYnk7BTaIT91f9VKk4DlCEGEdCFTjfY+t1AI1EpSsI4Sw8rcVN3bF79LX/ijfGAjJF0ue1ZKKI1gxYbrXzdlkl3qx+TxDbuG156i739dT+5Wv5f1rbQ9s9v+b71/flPPuCMCt27VSz/KNSp9a4fh1fwJNwLpWqkgIeAmpkCvyoilS+zjiuqQZvlUVyGvqNQc6xhpHDiQdUBkrbYg18Jf5v8a4WVFlTQIxSKCgbMlp9UedOrXm5/VdqZl//grLAvzuguA5UmE1l1OorO8c5CIwwb4X0A6hyCuMEiMBg4lqStRYjeJliHn5qUjYUceDDIYShvZh8jPluLKuIAK+RBoA+lUEF/ZsboHBPGYDBLjxn27a9aOz0rQTo0RKC+qbRZSRd8RMYVTAVV3zZa+NpCBUVvVcYeSNpWFLBmH4L3DAum7qYdg4b8xkpWxBBqEaUyzRtiDtyoYNDxWzsgIWIIYq2UH3NW5M8gafH3f5lh/2ptCVRPvWCJVSBkmHBLEVED8BYLMT4ro7GhLI3mlEugBIhCoO4H/SsVBSOwaFmjHctYdcqfgV1GnECE66vfLpk3nHeY9yh/D6+cxWojHEGfhdAKuyCmiSan1rfczfzkc77FrtUuP/I1u+tPPmYXv/R/7Mojj9hQ8ySvbK8SaQVfCdHrFzlU1Kn/fIdq447Xduv75bv7r7z5BXbqO19wVdpOfuu32Pn7P61CbNUXZcLUDy/JhdX2uOUPTAOCrSI4dlWuntJFkKgV7qBJ7ODLeiSZNQvoBEd3xmsJj8mM04egigZ/AsXGNaSHU6gWsKaTsn78BKy28lYJSOv1rV3U2LDMQz+CxHbXRz9ud77n/XZlSb9s9Eh2jc8dIfkbAL78MPMi3MegCI89lveWz+vv8O7WA6DL/UUpbPfYqgi3veT77U1//8ft+Dfu03nLrLztd4ZdtSaEyBAL6wQsf1e0kBUoaxVZFRDqEu26oTGjfdXWStGD2QTkhyNhoQTStcUe8ivEkawdRFm7lRAbdDsOLRTX+XbX4M9izM75PKLdiI3L3LS777vfbn/Xu+1hCJ/M2ExZwaiV8L0zr79iaVvQHUoKZHgqq931/nvtdXf9J7tq8+Y0jXAccgXbYhd5Lncs9N0MW3UMaUhYe7jB9fjaPbCvleW87FITonstWjoUuX0wjhuoR5icmSqDdD+uQVDIGGjJy1UnBGf2Ft3bne/+gz3r7q/e/ouI0WIaA6jsuo5LDlqF0kJa4CItc+5w7mMX7dzHL+3ReOnKlweaenPr3hRISOkBM5oRNN/LzYJodRnPWIAskCkaYDgaHQgYsahj0mgKEN8PiF7Y0UYZiwxjDiDXJJe0UDOFA9YN0b1N3gxOMYD8frO5rC3NN9afUNu0C194yC59+c8OWnN/763g0RlIgS+vJ571dDvx9KevEL+ezd/t5BbS7+fn49/wFHv2U59il7/yFbv8f79q5z9xMTmB72/e+8CDduqFN9mh5k5U3WX2u0L+zsV2a2gJT1vFHGOC53xtsUPJwFsG5/rDFfL2UsKdYYiU2rE+f1PLMIWVCqNwDo5FG2yQWGUJcCamnHRitXKDPq5KlXFnhUxiEJMlfp/LvU/ZY+jlR792TSg3G93B0CKGe2deetJue9EL7Xrbzf/u39ulhx6GXGel/PRn9juVXN2t7QbssHm1ax2sqnxI/4J/PGIJ5mCoyMxlhJYSDSkJObFqC8q+0eGR5SJwqXYDh5ShGYySupY9BGs/Xrav3gg1jNAZm0J8a5wqIdVDrMLtP8cN8Obuqh1iM2E9d82BH0c7ceOza7C5XXzo8lVmMsU1uuxdeWPgCq2JKSLCNlRj0kUj2o4eV0QJ1kdokGONNr3aNPqLTjRK994LUujZ1+edmapTEysY2KgWmUeevJFEFUJs0EpOdpVAcIH/vhAfyRGthwTNPm52UDmupzEGcO/gud8QCIVvTcBLRbmJNPAj+1R3xmuWp3+i4n/OE4aYjPs/Wb31qgJGC4kis4BQlMOx2wJbjSngNsy0T0izNSth6+nUIRyV0l2tK4rwQ2s1a6OPrSNaqHdd64rhm+d88/wTbUN6Klvcb55qbYEjPAfIQS4FrEVAXWugcYRVEUV3g5jr6oxzEdq17X4ImlrGGRNtvwX9GszHhIix/ChoQg/656XMFhiGlMdRWHEg9jGmV3kLBz0ufunLdq2WcBl6P3K2FtUVoz/7RNuiAMTcQ2Nbm3/TwhQXeTG0pdI8Aufuw8q06dPmS75P2W+XsZt3N7reE6N5kIxK5Ij561CsaooVb7ZCRMO60WHAVkNK0ypS8IAKHs2G42FNPPkgvd015eP7XB2ucw1xlT5hTw4B1uKToLf+tX26+qFT4gGE2I+JaGt/zRQiUAuhwDRecoeOPa+pviKx+GZ5bhWb9YsTcngGFj34N0b5mryS4dIKwpZ8B8dKKIvctQQEWhaDWr0fizdKnumJ4DuuLqYO5xyn+/hD7iA2zz/RthSgvLPjz1En8scbnEavUGsfpAVwSXRCdqFZr7RqdM5hOvZV8YISCysUCWz8TbTzCppahT4ojFEp8i1+Xk2ETcHDlgUYXs+4HtwIorg46FeuNA5lAleD8l644fWtpUsx/MmIf1iOruy1aP9mn2ZMlgFxC3TH6mcyo6+tPwvtiYMzKxOTCdGuAlTwK0/6U5BmgOwWm68bOH4V1eZGg7wTiFx/LBo1gg5v9DreF1p2fmCCNeg5WBK+6ZnPAA2jhVt7H5v7RTeHj/0Hr6OF+Uax9tmU2dvI4OYHm5/uWOLD80JL94rFeheeTG/wshqtMgrj5rLDLWeIiPiMf25TQpfvXlB8BzVDNOkDgYwjrcZbEYCK4WXS3OFTbOKD5vo2GeY8h/W797jKDR/e97jAfZOwhT2hhuVqiDiAKPD/NKycPzWA62Wdzs10HiKLQMkszz9oicNc5DhdrAPSnTrVUSJMdt52OUwxXBoW6wBDrdkYQ9XQUiTjMtyGcBD15fBeDOphoISpcjArTNGlX4MCuK5hoVvZyfKpZhuXZDZC6ZNpQQt2OtcD44ZiqIDP5QfdF9HJvzxAG9yPKXQoNAt9l4cGGBSzuYzVmk62bQLvZC5jT5zIrFUK5Km50rqajxVi5XQUPs4MW/MCuSyAA2rhpkVzDiMdDP/JW7uqALrW+ACg25igb2ztPfsEW81hV0cqhF2BOEpISTq9dlep+NFVPshbFXzaZgqZFgX81mjxhj5RboSxAIeaGBQqipdf6gNCE6PRWNyM+q66aYJgGMdOBT6GmWM4EGkF0UHm2LVb9+e+udYVQengk5X6pg1zHho7BPoGSxr8JwxFY5QHt2Ll2nscPAomhb4Qcn0FLsTDOo+t1F6VxNzb7WVCpXAQcih97ZA/1OicX1caSCzmNG1pWhMmpWAMQL/gAz8Oq0EXML2pbfx7tFei9KH7T6TR8JHomB8ajImXmfAz11ceNCrvVbQAOI8MqL1pQq0bc1JDIhgNhhSNeX+56E4Xuk8Ky+DXw6vG7AUn1tnp5gNFbW86t40FdylKr2MCLXhm5jAIKmpFj0886rXtPwLj0N/tyQm/5gD9o4wOzFcMVD0fMZ5Hi+rhTwDxri+atiqrqfhbA5cxVF8v6626sFcaiDIxK4FtTW0aBZ0JJ9JNoIK7skntBDiJixYXB9SCRSEfFCMqDAEFdAXLrcuPPGpXY6ztRfT7MSOZE3YANZ5Eu/KVRypQmV+Pf+PTrt5ZXg3FsaTVJc0WGKcVREfNEngknLPsHiUeqB83gbQPQFRwURGDKzJ9PSdUpK2RSITTyruaQ8EQ5nh9189Yp1pVJGvaWoIZI1Fv/prHJJVMghW+KMD+n1A78cyny11sW37pSiQWVHN263J54m35M61SLj+sAAvt3RdamPdzcG1+75mLdy0VP8N7pMicvgF0tJRSClEzMER3s+ZWJsix1CIMlSJFih3uhZ61+5dAxr85EIhusseCCDvvMRrEDJzhdf1gRSAtlDFfvLK/GXT8KU8ZBLkVqotJdtWYYPvc9bbLX/2qBl+4dOLG4wf6PGpaC3keAxuN5V8U0ELmzgym89PSVQ/FulxJBg2sO4UVIptZ+RQuvFyFDoUiHDM+0HeezAYLkoZp34igBApJVNDL1WJN0camLIqwkkmjFnvpwB9cPP7Up6z/mT0+YY4GtX/9etuFBz9Xc2Li43/tG/f68Y9FuneUpvEpGHIaS0cuImT39TkdY7QKDEoWMfre1qJVAwwp/yLL+iN/a0FBEUlhhDEa6CAaGrSiBtZF+MUSVQjp94N5KcMM1flbTBnOItI6pd83I8AhN3Dym28c/HpnGqk8ZP1X+3w97d4HP1uOCmZyy/O/da/fvJUNd89ovFJboi1VAbxL2gZ/JStuYRJMehyNb32I+DVOGawLDKJOBNHXWLS8IKn03PhpHbGxVT7KFR0GKoCpJjyqaMFvBY3fDtILMSes7UyuZ+bmTxev/Jlt28lv+aZ9Acdo5YeEfIBl193O3Xf/MOAy1snnP3fosyjtxctfYhAl67ctWWHKfGO4iv7e3P6m9X0GnMZUVZD3mY3la0iiRNmsBPZTQEwBzapS6TFU1OEyrDwTKQpRa5WOQLiIc7y2n7vWcxmasf1+wPlPPrBdu73m5u/Yu9atv/2++B4aPNl27uL9w5i3PO+5e0Hghc99cX2VZNOvCza2cJ9mBURVEcasB899fJa51doZXgaHqAkQw11eJiomn1paZwhTswvUkpa1p34tAsmMduxSrkCHIdI4g1FqlG4reGjxAha5vLnwuS9sZ59dwDetx7Sv1naNUVu/3xXjejVjEf7Fhy8PmnXqu07s9bv3s19gJc7T3Rn3SSiftRV/23kKB4ugGHuDR63NuP/fDnKEgjRrLiE2D2MzqPwNnoA7goXSXURpQXNFUYWfq1EZqUXpM/pBkNB1FT6tkZLKnzfu/tP79kZfgsBFCZIk34P+Bo4HXUHvfz3trg/+EZ6nFzW77Qdv2et398fvw14XNbptATLI9c2rwZMuT+4iqyQee2QyLTcWdIr7zKEGZjjY3IMJXpvy91BVtYshVizc8eEABcVYZeINljcSAGOOOMA0YCuMb5bIH0tk5LT403MH3MDrX/wiuKpC2Q0NXEeRsr1/SDuu0pafgFkQwNtjN8/p38nn7QeA5y494PLvCdfShZBV9aC4RUQr0SWwbYtK8lKhNgx0qZ0g2tmfqM6Ucf17bArVEPfRosNsrDphON9j25gu7sFWSr+VH7DfnQcm6jwiKOZ3CAOuaGnn7/+0bdupOfBakMA3CNBfYyRjhN7rbHd/5GPrX/WGu1rHOP13/vZev3d87D7rK3I74G3kdFdOU5ARA8Sm9xZiRAGew7NjlrY+1nTKnQrvI4aFL7ydykmwuLAsrP8F7QwgOvHhdvBEVRaE2hTeQUc0Usyrl0uc9AMrUWCwfrz7Yxf3ZLYI//Xf/z02VAQrxRhcwRMReG9LTn/23HsNlK9T3vxNx+2V33nTXt+Ny9LahjcUKclO6G9sjfzszKhHhofFJrpJZep7OcV5xQdy2VSsCTroBc5gmwdjDMG8QzDO2czGrVhvFSnjhsHg3WmW6RABAhG9JlDK4LSd+docCPq5Ayjw+hd/j4JBELSnnYg/ZD6lmI+/LcK/dOVKi63M/ulLvr++IYS2VC7v+qOP7gm2YMnbzgfX7QmI7rF1UgWPIcjfuIzBAAp94Xa9uwgF+1Is/Vq4RQ/0pEjaSWoStzy13OKsYfdvZVGgYmWAH7lbNzmuiHGhmZDUSmz5vj5rB8u47/jTT9i2LSjwhgUFjN9yKYYMLgGKmnsacV3CP3fpU3bXH/6v4doi+Ntf+uL9vrOSdoUORvVEuqg0TTFCFlBWvYqB6lJW23NzLU6Cc0VqqAB+lREPATmDR4WJ4hnLiE7fVpEatgXoowpJtAbjdpAxjvCuGTa6v1YTjchf4CzqoDmhXSs8zY2l2bL+5GBVkCiwhfm+0NFPmpk/PhVYoP+Od/43faYynX71K+zE8Wfv9T/7nj8QikkJkE/VAVcgpDuLelLOkfry+5XNYHcAxKDKhsCNPOuZQzuB1SN8bgZxl8g5XiKBk3Ad/5b7zr83naaZ83Zt7ASAJq0hF1uJcNPMTCijmJaRjmpBq94+PAv/LR/4sG3bggJvWn6UyUafP1qMjTHBgcT1UHvdr//WUtEbkPmVN9+0/jLIts3Qn5tXdZpZfLD0vrQaFGbA7HRL0arL+ndIA1tRCOV21lj6apv70WOhsRqgLBKctKGTV53YUr5/lyaOACNDwNBhrh7CE/O06AFMTNFktKgXBDoqmCH4ZKwUpGxVunjLBz8ch1Dg9u9+ob12rg7Sz3f75jW97+0aQHDHb/6PuaDz+QEsbpqh/60//ZMH+595zx8Qkjv40MDTI6fFMgbKAi18gTFyxzkJZ0xncBzGApo3BAjUeAvjGtvZTXeiacnyY/GTIn6nxTPtEFqRsj0ropAh0KDVDsxuZg49IkRGRb3aLwVxvXLVmDj3n3NxP4QCS/ulW19uJ575DIsD6ZHFpvo20Lff7vitd9nbPvyRVZ87WJxZ5jgI/e9frb8pm9foYVvXPkwNsUcFhXl5UirUCsReiHy4/KGL8h4N0bc9J7eqoohBqVAMS+T/Wdek+g2+JsNdW3/UAKmjxpDL6vX/Ej1F1C0NW8fRomZmXzajgB360ujiCt7+k6fsRsQDB417E0xt24Iud/z2Pfa2P/6o+lGSP3fqR+y2k9+398xCy9n3fiD/+oiZah5jWkcO2JClpD2Y0rIVDbknEkFjUBwWiNXo1M0JJH1Es31ebhpjgMDBYLf2TdS0efdWUAikhcaMtA6S9gVGxQz4CATgNpWPv4hVaTtDV2uBkwKYHIQ6+vAjj8Ydv3OPHWpLefiNL3/pgfXS4q9i8nM796kH7dZf+40U/qbf7bPgz7zyZQefW2jJ0izhG/bE8AsuzatoG0A9QZ1PVS1U1HYAKbzXDoifwgnqPVgKnz3iIZ9dpY5DobTYNp+0Yr2egV/zyQ1OOFnm9EAm2C+j4Zbj9q+FLWve9XnDFCZUBE3/aXqdry3p1oIEh9rt3/1d9tZX/ciw5G7JpHr5fPnRR+1tc4Xv1v/y2/aqX/9Nu/fzX8x0qVnNbbd8j731H/z4wbl+/r0fiHP3PyhhZTArU8qXBQkm8aLWBLJg9Vbw7zwyb6qnIENEWFDVWWF9eQae0QyvjSA+L+2AwN3uPIPvoWMrEn/hY51gshKWXr2tLH9gMr179VmfZWTRYgIKPYHAMmNVcJOjev1svBt/UdzrvmFncXl2+Y7+h/7JT9uJZx3+JdG3ffRj9s/e9R7r8UsTTLXHHssfiuSPRO12+uHI2/7md9tbf+rHDo6/QP/Nv/gfzSi8QD1Dex8IbOQSByWGzTIcolB3Unh9RoCQ9/JqDpXHLWk6KiMtz+7Qw6JcMu8FKzT4iyHRxYXwn3EAgYVxZXP6UJYNuOA8MVRBkVejlLhoTJewaCSCK12unFE+EemSfuLQ7MrsCl71a79xMCtY2oIEn/jH/3BWkGeI9tHvmJXtNF0HzW989Y9eQ/h/Zrf+6jsLpkOFz1Z1hKd1qf0A4QGkC9gmlKBjPm02WFCiOZuyNLCOBR/AQiC9t4ad+yjIvxgCpw75IezPpBEL4TqoeCvA1Jk/QlVmJEv0miggxYIKuRVvTNZvpVyKNA2Ega1JUhWasPjwJfK+89z7rurYl6zgQ//o763FIk0eUYxwuTtJ5ZXf/nx718+8dv3F76u1O8+9Z/2tonzWi6c8CV1rxFE7o7eFDjK7qqohYwQ+lz/pRhuqH95Q0JSqkbmbs5yghbiWh8/R0wDgA/5egMvnm/J3FcxzjCxUMAdFXq6ExyWXPsZ6T78b4BKe08vQ33UtmEi1K8aFzyDjQIhhuX7hCw+t9099+/MOycqeduwG+7sv+Da7ba4VzKix+v0rj36t0AysPfVtz7Vf+olTduZHXnrNH6g++74P2n/I0nDywmT1FdyKz9ryTa8sVWmxD7eKx41WlZAha377ilUShFZgXtBitPHACp873TvG1QQr7+88s8N0pjqRU28wtMM5uAsG1j9gzBRxmrLfMsUEQ3Y4eo6Xrw3HEBcvbSrh0sQjx4WeShGs5ze47/ghCTv9wz/gp3/4b9njaRe++ND6A9OXH33ETjzjGesZw+PXOGHE9vO/96E4/d73u+2aP6cQFZXxTOOup4OMnukYWHdpn3dUjDy/FfAiGSYkam3iiJUP61ycG23H2GP9ULlJBY3rtWPNvQvKwzqmELd1BtwYNLIva9FUGu/j0FN5/lURlY/dq5hpm0BvecNfz3A/CO8NVdDP4sxsmcsQp3/4JfbntSVdXP67nnb29z445/sfLK/aqiUKpFk2icGSk3U7/OBjWnOulG4B8RYuuFzv+k2XgH+A17DKpFBSs/JpRtTQuIQQjJJdYH7HXI9nwBEKsmOP8zgCVhPSXG3QPU6BkG4iwbBuBobIGn2TPQMN6DIsBgUlnGo+okwG4r4owdr78SjB9bQ7f/f37M1L2smfejVsZlkyT5tYSTxpo/UvgS1UXbWwGAQmmF5ZxOIq/S1TCuvFN5cseY3jw7RWe9u1QI51+kDRzvI3gnyvkBQVvqsRBcLLro2uInzs6ox4fbdvwBGinSMEJc1xWjBjXodKLfbGiu43106Lpd76n+dNnC/vHye/3rZG+/NYb/7QH8m5Q4LjN/jghtyGuFmwTdO3UH4D/6r1WZVssQ1AtLd63TC+pXfM890EpJ5H+t0KsRF1BU0XB0KC4V14h1xBOg3YGgC4KSswfVFgUIRAaqDYJEl2aVkdhiQmWOXQQaZGRD+3Xn5vaIUha1urerPg7vrff2pPtL3lwh/bS37l7jj3wINYjTMt1rZ1rUanZykjH+jOlas053Xcy6LSvWFB3jfWTNrSZpD6GYJECN26j/KWjYFGbigtS7rzdKww7aHQPfDZKGTEAU4AbEpSGxYZFO4FflMP3lxKxWtZAk2fT/wDrforInrea9UZQ+DWhFyaYztdQ75fCkVv/bEfXaP8x9POPfAZO/v7F+Lcpz7tQ0EGms66hAK/VNbUWn77KXM+OHGpAKUfVn9IQigx9DnwPulYB3XCqApAUTjhSB+Dlqf7KOeH4Yekd37MTF/lwtO5TipM+NbYBETKGlrGGOVSZJL05V34taeJiDSaa0tjCGuO3uQGvagQM8PG4NFiqLYsFbtb3/47cfOznuGvufkF9poXvmANABn1L19BX7KC85/6jN193yfjwue/2FTcu9/NwclEBYMM3licsSi2wOTh9N0nSl1xtPYABsgPhUBUAgYGdOT6wg7MxKkvy4+77TQSaspAm9CRBAhrRoAqyYKAnnJ5s7ZcFsTQrdm5qedjuoZagSx0sHxeC55P48GIweqlANxJLqRwpKeMbd1YcULsNLkYnyhnJHhm0hQ3PvUbVgKX4942OFxYtQyndvdMRR3c37U8n/12Vc7djstnzOm1Q/shwBCTlJf5doVALOmu9/mzsBHKREfkwHyo/yTK4BfcWml6KuAIRdcpB6oD67MKPbyqf0aP6F34XZmSI9aiOxJbU0Qz/2ibRRvoMQqbXkCGn1+iIBoFESyNdGfSVB42SaL84a8+uhaGNLaJNr7zvsEl9Init7tKsIB0ngFMdHJvu6MGbzHl/N0gEaG7WS8KgcFI/xBPhZgfhXMpE9enNqNLPrxiTPLwJ2McSb7qPG3+PgyhmTVmU3RpprBWa5EZS8cq1a/aB/xSI7jMtHOOTI5mVV4MpTeR68opENx6l6oiBxsX2OLXjmyYXPG9q+ZG4UDxkMcrLplYn+CYwHlrFol1APkAoqocexbkuVgWmly8ZlxlNgbhHkNmJ02jYoJXyyeVW5R5jF6WKplePc2gCOLKyXRtA0mKHl2jW6mTUM4Fpwxq3vJV2DOPGMSDntAL5cERUFGjj0oYcG+0yo+7t4W6sg4bDAtAbaXHYk8U2iF1q0UwHtjpF1VpY025AfYULGMor7gDbo8wClF1EsJc7yp1JPnpwcQnk1JB2/QXQ6DiLbFok4DTweiOSxQfvTSDSSxIWv9aNRnbSIPfg8urXNhq1YLW8ME4o43C+UPCCfIaA2lBcFusHHa/A7qDhzmbXhgLPFF8cSiL2VDxy7va5OGlqVuidv6EdKJdQqdqGWhxBaHM1MnnXHJUASDAhCllQzOQUaeB9z/lNxVslkZJBk2Tu86K2eJdEFPAOlS1Qqt2a9u4Vv4UqKjFmgLP5oM8rSIUWwySM+sycG8L6BdpkfDRKDCoW49bKMhOAMVmsolClUZJW+ABPimeKAJjP8+iEooDlTBxvSFtMuZYQOfEfv3BSDosssG3Uy0btw9z0JX3Og4cAw9rEfQ1XsRAA0vtarFUTqzAO4hwQFYcRi52QxeGGd2G1J0uij444LUgY0fMm4zEDYzFYFCBnG1IAJO8rT1oclq2khAYKFFkRL3Y81yDDST9Mfg3lHO1xGrScqcPcIZyQqv2hG/5qGtxZcGKe4vRbdHU743OGJkAqmmxuOPD3HS4pgJWdH+NtWDqhto+MIxG42b769rzwTV3hi0K0vhtmUNqbbX4QWhYU7SZA7BdQBzct4iGVHInGjPgfmxEBLipCPMNZSHDrmA0KWlRvns0JHMjdg55wGappe5+YY4BdnfrBow4tbzjKv4JKwQD1RUg5NDDhIkAQaYCsIpWMofuzLq2R1+AU0USf0sBB0a3JTqjbg2CaZ3qJB8M9yD/5bRkjtUWyBqA9mdIOKGn9exs4EF4HzXYw+rAqBUP9Bj6MPG1Pd5YCwphmu421EWswLKeyfqgv23eo53umm9dLr4pKAkoRIWD0oEa1a2lRTamH9SAhEXBTr7syie3NQlOto4RENJt0QYBg3WQSHlQcI5KZACXdAd5Ja3W6MykEBjXey7P/ioAsbagDjGu0wC9vi+GIJ06ANqfK07TwouihuoKCqtgEWIOUbXcGI18vnhp7nl+sjefuTxfO1s8DGkba5XyTiEoomjTpm0bybJQFGYR3jUGgQoLNsUN2pt3KzKjL3VO1YUAS8RBEj3sphPM3oZOitq2bbByV7OnRWIoKwF2xaySTcmUSkC2jCDYUkunZ89VZG0EiEYbYD2mhCXGKD6TsiSzVGpzHq+ITkOFF7UxtHvbLPuLN6wf3nv+ffayUyfnp19EqpMIaP7kTeDOaJ3FzC4bMBFq0aN2fhEZ2Cy5MI6oSy4mTFP0G0ZmikIbJnIvelyni7xVfpwSkRPg9ghk7g2RoNgtrrXm1IooKVn0BTQ8km7L3SFIVKecx9QwryGWHebqz1VfK0YFLUSuy816EWhud9sbz/6LVbSac2d3zD3uRowNKwyoIQxfYuZg4fKtwSJFIYIqXdbRMFPCxrvUVqZ/ip5prRXEmZW1+YCoIUToeu+sYgf2wgs4YQ0uayqYLbwqgwv2xmQm/jR4wbQ6e+nShNohrLVERe1E2sYlobrKPCOe434e3KnJIROwp5mtWeX7d6WsuwR6+9kzt9sN0+n5xgnmFytjJh8gKpdY92ETPOqlvS6b2v0YnxEaeOG/0XKbjuu6th1dfia3kUsvoUUVGHkjeqglwAc1N9E3eGDDOJsnn2GE4GH7lc+0fodeMyFNtyj1rVfQQke5fNwZT/VgU6d0MEJVNH2XYGnr9wGCQY/Gn68u6f7P2y/83JuttX0FYPvXZ2+bFeHWeaybZiGeKEEsE+gU5/jM8rnv/7PQ2AFqK/ClTQeutSLl3nM3uA0D4yRxdZ/aWF6KMW1oLWMf8GRtPMm0PWwZ+DnqQYCt/3o5DijBrs2FMXe9P5az2zzHZzVP+zns2DzblBL3Ls+vF+aHztvX5mxvifeO2lE7akftqB21o3bUjtpRO2pH7agdtaP2ddv+PwD35Q1EDlDWAAAAAElFTkSuQmCC"
+      },
+      "level": "very high",
+      "access": {
+        "score": 77,
+        "level": "very high",
+        "raw": 147,
+        "parts": [
+          {
+            "category": "sites",
+            "severity": "critical",
+            "points": 45,
+            "share": 24
+          },
+          {
+            "category": "permissions",
+            "severity": "high",
+            "points": 60,
+            "share": 31
+          },
+          {
+            "category": "combinations",
+            "severity": "high",
+            "points": 40,
+            "share": 21
+          },
+          {
+            "category": "surface",
+            "severity": "low",
+            "points": 2,
+            "share": 1
+          }
+        ]
+      },
+      "code": {
+        "score": 11,
+        "level": "low",
+        "raw": 12,
+        "parts": [
+          {
+            "category": "behaviour",
+            "severity": "medium",
+            "points": 12,
+            "share": 11
+          }
+        ]
+      },
+      "decision": null,
+      "signature": {
+        "status": "store",
+        "signedBy": "Chrome Web Store",
+        "summary": "Signatures verified. Published through Chrome Web Store and unchanged since."
+      },
+      "source": {
+        "name": "oombnmpbbhbakfpfgdflaajkhicgfaam.crx",
+        "kind": "crx",
+        "size": 1103054,
+        "sha256": "df371d52e823630fedad80455e57710327853a701ee3923d6ac987fbee69d23f"
+      },
+      "listing": {
+        "store": "chrome",
+        "url": "https://chromewebstore.google.com/detail/oombnmpbbhbakfpfgdflaajkhicgfaam",
+        "name": "ESET Browser Privacy & Security",
+        "publisher": null,
+        "users": "7,000,000",
+        "rating": "4.2",
+        "updated": null
+      },
+      "capabilities": [
+        "Read and change the pages you visit, on every site",
+        "Exchange messages with a program installed on the computer, outside the browser sandbox",
+        "Erase history, cookies, cache and saved passwords",
+        "Change per-site settings for cookies, JavaScript, camera and more",
+        "Run code inside pages on the sites it can reach",
+        "See the address and title of every open tab",
+        "See every page visit as it happens"
+      ],
+      "findings": [
+        {
+          "id": "sites-all",
+          "axis": "access",
+          "category": "sites",
+          "severity": "critical",
+          "points": 45,
+          "title": "Can reach every site you visit",
+          "detail": "This is standing access. The extension can read and change pages, and send requests with your sign-in cookies, on any matching site without asking again. A hijacked update would inherit it.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 13,
+              "column": 24,
+              "offset": 433,
+              "length": 10,
+              "excerpt": "\"host_permissions\": [\"<all_urls>\"],"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:nativeMessaging",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "high",
+          "points": 20,
+          "title": "Can exchange messages with a program installed on the computer",
+          "detail": "Exchange messages with a program installed on the computer, outside the browser sandbox.",
+          "api": "nativeMessaging",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 12,
+              "column": 50,
+              "offset": 338,
+              "length": 17,
+              "excerpt": "…ions\": [\"tabs\", \"scripting\", \"storage\", \"nativeMessaging\", \"browsingData\", \"contentSettings\", \"webNavigation\"],"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "combo-scripting",
+          "axis": "access",
+          "category": "combinations",
+          "severity": "high",
+          "points": 20,
+          "title": "Can run code in any page on demand",
+          "detail": "The extension can inject scripts into any open page at any time, not only the scripts listed in its manifest.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 12,
+              "column": 26,
+              "offset": 314,
+              "length": 11,
+              "excerpt": "\"permissions\": [\"tabs\", \"scripting\", \"storage\", \"nativeMessaging\", \"browsingData\", \"contentSettings\", \"webNavigation\"],"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "combo-native",
+          "axis": "access",
+          "category": "combinations",
+          "severity": "high",
+          "points": 20,
+          "title": "Links web pages to a program on the computer",
+          "detail": "Reaching every site and a local program gives web content a path out of the browser sandbox. Review the native program as well.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 12,
+              "column": 50,
+              "offset": 338,
+              "length": 17,
+              "excerpt": "…ions\": [\"tabs\", \"scripting\", \"storage\", \"nativeMessaging\", \"browsingData\", \"contentSettings\", \"webNavigation\"],"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:browsingData",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can erase history, cookies, cache and saved passwords",
+          "detail": "Erase history, cookies, cache and saved passwords.",
+          "api": "browsingData",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 12,
+              "column": 69,
+              "offset": 357,
+              "length": 14,
+              "excerpt": "…ripting\", \"storage\", \"nativeMessaging\", \"browsingData\", \"contentSettings\", \"webNavigation\"],"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:contentSettings",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can change per-site settings for cookies, JavaScript, camera and more",
+          "detail": "Change per-site settings for cookies, JavaScript, camera and more.",
+          "api": "contentSettings",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 12,
+              "column": 85,
+              "offset": 373,
+              "length": 17,
+              "excerpt": "…ge\", \"nativeMessaging\", \"browsingData\", \"contentSettings\", \"webNavigation\"],"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:scripting",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can run code inside pages on the sites it can reach",
+          "detail": "Run code inside pages on the sites it can reach.",
+          "api": "scripting",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 12,
+              "column": 26,
+              "offset": 314,
+              "length": 11,
+              "excerpt": "\"permissions\": [\"tabs\", \"scripting\", \"storage\", \"nativeMessaging\", \"browsingData\", \"contentSettings\", \"webNavigation\"],"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:tabs",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can see the address and title of every open tab",
+          "detail": "See the address and title of every open tab.",
+          "api": "tabs",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 12,
+              "column": 18,
+              "offset": 306,
+              "length": 6,
+              "excerpt": "\"permissions\": [\"tabs\", \"scripting\", \"storage\", \"nativeMessaging\", \"browsingData\", \"contentSettings\", \"webNavigation\"],"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:webNavigation",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can see every page visit as it happens",
+          "detail": "See every page visit as it happens.",
+          "api": "webNavigation",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 12,
+              "column": 104,
+              "offset": 392,
+              "length": 15,
+              "excerpt": "…ng\", \"browsingData\", \"contentSettings\", \"webNavigation\"],"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "native-message",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "medium",
+          "points": 8,
+          "title": "Talks to a program on the computer",
+          "detail": "Find out which program this is and review it as well. Fossick can only see the extension's side.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "nativemsg.js",
+              "line": 406,
+              "column": 18,
+              "offset": 10893,
+              "length": 40,
+              "excerpt": "g_connector = chrome.runtime.connectNative(NATIVE_APP);"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "exposed-files",
+          "axis": "access",
+          "category": "surface",
+          "severity": "low",
+          "points": 2,
+          "title": "Any website can load some of its files",
+          "detail": "Pages can open /contentScripts/*, /secure-search/*, /images/*, notification.html and 1 more. That reveals the extension is installed, and framing an exposed page can trick users into clicking in it.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 20,
+              "column": 2,
+              "offset": 613,
+              "length": 26,
+              "excerpt": "\"web_accessible_resources\": ["
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "key-listener",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Listens for key presses",
+          "detail": "Most often used for keyboard shortcuts. It matters more in a script that runs on every page.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "action/components/CustomSelect/index.js",
+              "line": 133,
+              "column": 3,
+              "offset": 3205,
+              "length": 69,
+              "excerpt": "this.customElement.addEventListener(\"keydown\", this.onKeydownHandler);"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "message-no-origin",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Accepts window messages without an obvious origin check",
+          "detail": "Any page or frame can post a message. The handler doesn't appear to check who sent it.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "notifications.js",
+              "line": 15,
+              "column": 2,
+              "offset": 309,
+              "length": 230,
+              "excerpt": "window.addEventListener(\"message\", function (event) {"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "cookies-bulk",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "info",
+          "points": 0,
+          "title": "Reads cookies in bulk",
+          "detail": "cookies.getAll can return every cookie the extension can reach, including session cookies. Check the filter it passes and where the result goes. This extension doesn't ask for the permission this needs, so the code can't work here. It is probably part of a shared library.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "background.js",
+              "line": 397,
+              "column": 25,
+              "offset": 10813,
+              "length": 44,
+              "excerpt": "const cookies = await chrome.cookies.getAll({ storeId: store.id });"
+            }
+          ],
+          "links": []
+        }
+      ],
+      "permissions": [
+        {
+          "name": "nativeMessaging",
+          "severity": "high",
+          "summary": "Exchange messages with a program installed on the computer, outside the browser sandbox.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "browsingData",
+          "severity": "medium",
+          "summary": "Erase history, cookies, cache and saved passwords.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "contentSettings",
+          "severity": "medium",
+          "summary": "Change per-site settings for cookies, JavaScript, camera and more.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "scripting",
+          "severity": "medium",
+          "summary": "Run code inside pages on the sites it can reach.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "tabs",
+          "severity": "medium",
+          "summary": "See the address and title of every open tab.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        },
+        {
+          "name": "webNavigation",
+          "severity": "medium",
+          "summary": "See every page visit as it happens.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "storage",
+          "severity": "info",
+          "summary": "Save its own settings.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        }
+      ],
+      "hosts": [
+        {
+          "pattern": "<all_urls>",
+          "scope": "all",
+          "host": "every site",
+          "sensitive": null,
+          "from": "host permission"
+        }
+      ],
+      "contentScripts": [],
+      "csp": [
+        {
+          "scope": "extension pages",
+          "declared": false,
+          "raw": "script-src 'self'; object-src 'self'",
+          "directives": [
+            {
+              "name": "script-src",
+              "values": [
+                "'self'"
+              ]
+            },
+            {
+              "name": "object-src",
+              "values": [
+                "'self'"
+              ]
+            }
+          ]
+        }
+      ],
+      "endpoints": [
+        {
+          "host": "chatgpt.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://chatgpt.com/"
+          ],
+          "files": [
+            "contentScriptInjection.js"
+          ]
+        },
+        {
+          "host": "copilot.cloud.microsoft",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://copilot.cloud.microsoft/"
+          ],
+          "files": [
+            "contentScriptInjection.js"
+          ]
+        },
+        {
+          "host": "copilot.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://copilot.com/"
+          ],
+          "files": [
+            "contentScriptInjection.js"
+          ]
+        },
+        {
+          "host": "help.eset.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://help.eset.com/getHelp?product="
+          ],
+          "files": [
+            "utils.js"
+          ]
+        },
+        {
+          "host": "m365.cloud.microsoft",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://m365.cloud.microsoft/"
+          ],
+          "files": [
+            "contentScriptInjection.js"
+          ]
+        },
+        {
+          "host": "www.w3.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "http://www.w3.org/2000/svg",
+            "http://www.w3.org/1999/xhtml",
+            "http://www.w3.org/1999/xlink"
+          ],
+          "files": [
+            "action/assets/chevron_right.svg",
+            "action/assets/eset_logo.svg",
+            "action/assets/eset-logo.svg"
+          ]
+        }
+      ],
+      "libraries": [],
+      "files": [
+        {
+          "path": "_locales/ar/messages.json",
+          "size": 35995,
+          "sha256": "900eedcc685307c7e31225b280d58d5755e77fce6144d9f07fcf0dfad359c0d7"
+        },
+        {
+          "path": "_locales/bg/messages.json",
+          "size": 41693,
+          "sha256": "31f4701f50d4fa46b132938cf9244f271306fe579240bf08e98d327e090f45bb"
+        },
+        {
+          "path": "_locales/ca/messages.json",
+          "size": 29816,
+          "sha256": "9e875b7914d351bae34b4cd83da1e9f4c412ec7294a587aa650585f7e23dba3a"
+        },
+        {
+          "path": "_locales/cs/messages.json",
+          "size": 30067,
+          "sha256": "2855113e03ea94fd33a5ff3214d0088e00d96a4f86cd0400546d4b02967086dd"
+        },
+        {
+          "path": "_locales/da/messages.json",
+          "size": 28334,
+          "sha256": "f0d4c863e173c0bb051158bc96c1cb5b075982555ab9f749e2fa61b99d430b05"
+        },
+        {
+          "path": "_locales/de/messages.json",
+          "size": 30002,
+          "sha256": "f1945a43b2240b9ac606d6b6ef545b5b05c5197440498db80ca39f51c8d122a4"
+        },
+        {
+          "path": "_locales/el/messages.json",
+          "size": 46270,
+          "sha256": "371e38c1b94fa1791cb1ab26ffea26665f1e6df8fad876d4c5e44ef027827229"
+        },
+        {
+          "path": "_locales/en/messages.json",
+          "size": 26528,
+          "sha256": "3c245b40c80a41e0d402526637ca315066045ada2e903ec390498f2040516ea4"
+        },
+        {
+          "path": "_locales/es_419/messages.json",
+          "size": 30189,
+          "sha256": "b8c1e958fdb389c5b99280946d4827f49b26508706aa92284f20aabf7791b4be"
+        },
+        {
+          "path": "_locales/es/messages.json",
+          "size": 29829,
+          "sha256": "f436a3220f4a94ec0037d288ed7ee3573d4c4da39592ecbf558276efb1d1769c"
+        },
+        {
+          "path": "_locales/et/messages.json",
+          "size": 28100,
+          "sha256": "e4acda93f7244aea5f04751c4fa054d99483fd799c9456df9d167707888691f7"
+        },
+        {
+          "path": "_locales/fi/messages.json",
+          "size": 28794,
+          "sha256": "443e536f9d915e77dded4b0454303e2fb2e42d30e7bff1f35ebd54958ada7e8a"
+        },
+        {
+          "path": "_locales/fr/messages.json",
+          "size": 31779,
+          "sha256": "b2736fe7423c9fc70bd3676b9b786e73bfbc6b1e59c7e06b0ad40e562ad44a97"
+        },
+        {
+          "path": "_locales/he/messages.json",
+          "size": 32641,
+          "sha256": "7f3796b6d8c3985dfd0a37235735319ed6cdffe20bcd1da766620b9d709e1a7b"
+        },
+        {
+          "path": "_locales/hr/messages.json",
+          "size": 28911,
+          "sha256": "e2b4cd8338bba0b8f3817586fff46543b6d6e28ee96174344e2c2f8157462e32"
+        },
+        {
+          "path": "_locales/hu/messages.json",
+          "size": 30957,
+          "sha256": "be02c09167cf42d739df62cca38eff397cbb21df83927d732d9d57655e87b41a"
+        },
+        {
+          "path": "_locales/id/messages.json",
+          "size": 28138,
+          "sha256": "c51cf9e988923e3baf4dc149ccbc981afa2ed08d1d5f2e0242f569524d8ffdbc"
+        },
+        {
+          "path": "_locales/it/messages.json",
+          "size": 30120,
+          "sha256": "9088d4c7293bda976b9251888a3a2dcb4bf3ad339a1564ba45f06dea2607f82a"
+        },
+        {
+          "path": "_locales/ja/messages.json",
+          "size": 32875,
+          "sha256": "55cbf9b0b73aae26136c0d308e0b7d03630bb5b0bba3b0e1f177e4e454e8d0e7"
+        },
+        {
+          "path": "_locales/kk/messages.json",
+          "size": 40781,
+          "sha256": "bca152153910813934d071350948d9ce286e0a30b1d98d77d07ad2741386eb20"
+        },
+        {
+          "path": "_locales/ko/messages.json",
+          "size": 30389,
+          "sha256": "6cbba78485a1d944d2789d2c9c54d4d0530ac8a344c62509d509e389035da2bf"
+        },
+        {
+          "path": "_locales/lt/messages.json",
+          "size": 29053,
+          "sha256": "9fe3f10b25e57c74c8f39308d85babeae99ec38c657f24e4c457fb7e0a3d741a"
+        },
+        {
+          "path": "_locales/lv/messages.json",
+          "size": 29748,
+          "sha256": "3a78f24217beb7e71ea36ad623f71755e55e3fd3e35aa7b118e4edbe251daeb8"
+        },
+        {
+          "path": "_locales/nb/messages.json",
+          "size": 27956,
+          "sha256": "e00c5327ef26b698e07b33283d6430432ea9a8a4f5319b71e474e93038723926"
+        },
+        {
+          "path": "_locales/nl/messages.json",
+          "size": 28954,
+          "sha256": "d163dd88b7641fd7198376bca916bb1a0630a75be25cf60e4928a378a31b6f5b"
+        },
+        {
+          "path": "_locales/pl/messages.json",
+          "size": 30033,
+          "sha256": "cdb7b8ec096db0b67d2019e5fea8addcb389874988ae5c98ca41f19acc1c9088"
+        },
+        {
+          "path": "_locales/pt_BR/messages.json",
+          "size": 29335,
+          "sha256": "635142ac4f0a7a8bffc63e8a62b05d47f94205e7235e2f7e7da756645ec0f91e"
+        },
+        {
+          "path": "_locales/ro/messages.json",
+          "size": 30377,
+          "sha256": "8a07755cfd673a67caa84b4f5f887bb66d77792e18f3aa61eb0631171f6382af"
+        },
+        {
+          "path": "_locales/ru/messages.json",
+          "size": 41765,
+          "sha256": "d9fca066855814b7a94e38d172c25f987dcce74c1c0a64b24aace06a03784a53"
+        },
+        {
+          "path": "_locales/sk/messages.json",
+          "size": 30001,
+          "sha256": "4fddefcc3429189cbed70af20c194cba66211c5fd29b0796616a3941e1a70aa3"
+        },
+        {
+          "path": "_locales/sl/messages.json",
+          "size": 28748,
+          "sha256": "b1f435c893e1bd1b5571c7ba0636964a17e18cb2dbe7ceb53527a9712eb19790"
+        },
+        {
+          "path": "_locales/sr/messages.json",
+          "size": 29151,
+          "sha256": "dff89920ac4f7edb1708a49382f903e25405b57d4b35a9bb605c97332337290e"
+        },
+        {
+          "path": "_locales/sv/messages.json",
+          "size": 28357,
+          "sha256": "34700f82d7cdef2e9c817fc4669ba10a26237d0022d2242dcd9a73bb69451457"
+        },
+        {
+          "path": "_locales/th/messages.json",
+          "size": 52021,
+          "sha256": "b0966bf1b4bb41f5bee1fcc9140cfb5c4beda19d2c4adef6e438cd94f6796efb"
+        },
+        {
+          "path": "_locales/tr/messages.json",
+          "size": 29740,
+          "sha256": "2e6841b751387dd0a1c67746eb65746b09a30eadcc8b37faba377dc774043b0c"
+        },
+        {
+          "path": "_locales/uk/messages.json",
+          "size": 40462,
+          "sha256": "c4afe2dd56ec198391143aaf787076364752fd0e2338b61fa530d8a4b05216aa"
+        },
+        {
+          "path": "_locales/vi/messages.json",
+          "size": 33643,
+          "sha256": "7c5c9414bd3db875de734e6b5252b8a3388b441ab785adcaaf1d01874b55ec83"
+        },
+        {
+          "path": "_locales/zh_CN/messages.json",
+          "size": 25922,
+          "sha256": "7fd48b579d777a58f16a55a73adbed941f4f828d3136259b600ab7ca613b01c3"
+        },
+        {
+          "path": "_locales/zh_TW/messages.json",
+          "size": 26036,
+          "sha256": "4a375b5040348ab8387f3abdcc0bb6fc1fb6fd650b2a31e53fb276f98fb51d56"
+        },
+        {
+          "path": "_metadata/verified_contents.json",
+          "size": 31745,
+          "sha256": "a34b147a304fc43878bba03475a65f7f1866cd1dead674165eeba5a9a1f07ed3"
+        },
+        {
+          "path": "action/aiConversationSecurity.html",
+          "size": 1681,
+          "sha256": "81062fa435fee130764b77e44d33dd06723bab2206f8c3c11049a17d6bf397e7"
+        },
+        {
+          "path": "action/aiConversationSecurity.js",
+          "size": 1449,
+          "sha256": "c9d8241a80edee9bb3ff84bc7cb25c60f761c9e0fd1f00986adb2159a275cce4"
+        },
+        {
+          "path": "action/alert_connection_lost.html",
+          "size": 1456,
+          "sha256": "98a3e2846e7624c3bb038185e4871b05f3ab1714eec792f281d6cc315e40f67f"
+        },
+        {
+          "path": "action/alert_expired_license.html",
+          "size": 1456,
+          "sha256": "d7354ef2c8a32efdd40f23b5d90fa11e1d0660d61c180fcbf95d8b1cf32fe222"
+        },
+        {
+          "path": "action/alert_missing_product.html",
+          "size": 1308,
+          "sha256": "fa556080496e5fc2901f215b9c8258f86c06521c1a86ea16fb77de66272d6b7b"
+        },
+        {
+          "path": "action/alert_unsupported_browser.html",
+          "size": 1324,
+          "sha256": "97905ee142eba53a9c88a0a505fe11483cbc016e6c85784eba433daa99518eab"
+        },
+        {
+          "path": "action/alerts.js",
+          "size": 1043,
+          "sha256": "16967ceda16ced8c16885be3fab540ccc7970a49dc28a8de08e7465a6e86b6e7"
+        },
+        {
+          "path": "action/assets/ai-conversation-security-preview.png",
+          "size": 26677,
+          "sha256": "b71dbd455ef3acff3cbf6db02ba3fab121d528884755c2cbf0773eed9ee85dc2"
+        },
+        {
+          "path": "action/assets/chevron_right.svg",
+          "size": 194,
+          "sha256": "10c1060d711769934feeefa4f935337905c693e4190a5d946169d29cf8d6e5f9"
+        },
+        {
+          "path": "action/assets/eset_logo.svg",
+          "size": 4521,
+          "sha256": "04113dd6d0fc9c19eff6608bd46ce1a40ce5528ee715ea46147351623eed5519"
+        },
+        {
+          "path": "action/assets/eset-logo.png",
+          "size": 852,
+          "sha256": "e8bde88a6dbe56184a879c5f31ab141bcac6dbc8a58083ed2e6fbc8badb5d4b8"
+        },
+        {
+          "path": "action/assets/eset-logo.svg",
+          "size": 11520,
+          "sha256": "8682413087d5bedd56b23534a998e61cffe436a9b93c6776d10d3b205c4e05e6"
+        },
+        {
+          "path": "action/assets/eset-notif-logo.svg",
+          "size": 2272,
+          "sha256": "ac0c24d24ad988634ef7357ae950191c13583b733abf781708eb10fd80a68909"
+        },
+        {
+          "path": "action/assets/eset-settings-logo.svg",
+          "size": 22049,
+          "sha256": "1330e3942c7eba5a0eb213e62c3a4e2837a72bd681f26ec34ddd37c9fdbc46f2"
+        },
+        {
+          "path": "action/assets/fonts/Roboto-Regular.ttf",
+          "size": 168260,
+          "sha256": "4e147ab64b9fdf6d89d01f6b8c3ca0b3cddc59d608a8e2218f9a2504b5c98e14"
+        },
+        {
+          "path": "action/assets/icon_threat.svg",
+          "size": 2731,
+          "sha256": "1f32d44110aed61969f4f7c0117f3a1c0f2b19f135d7dba9d3dbc0186d757c37"
+        },
+        {
+          "path": "action/assets/icons.svg",
+          "size": 94952,
+          "sha256": "e6177e8706f052b33ad6fbe62f65cd2d7961478a68af76bb9ff8f25b597cb60e"
+        },
+        {
+          "path": "action/assets/info-icon.svg",
+          "size": 1237,
+          "sha256": "5e0737c9b4ebbb2134422b8149a75bc4b9d3b010322a6631be32ad064d738879"
+        },
+        {
+          "path": "action/assets/landing-bg.svg",
+          "size": 1407,
+          "sha256": "750de37b5e886aa70641e5f65e13b2b798ec4b24de962f1fb2d3829b900a3b3b"
+        },
+        {
+          "path": "action/assets/loading-logo.svg",
+          "size": 11429,
+          "sha256": "0cf8874dd706a18d5a9435e202df3c1ed6d1807003a67ddccb19e9d3a285e092"
+        },
+        {
+          "path": "action/assets/loading-pp-logo.svg",
+          "size": 7446,
+          "sha256": "d4a8d5bcd279c6f0c99b3d5382bc452a914b5471e6983dc5f64503f97223f7f7"
+        },
+        {
+          "path": "action/assets/loading.png",
+          "size": 283196,
+          "sha256": "e6e31edf734470a0f91bcd1103b4e62acd00fb30e00963ce21fb44319e86bb22"
+        },
+        {
+          "path": "action/assets/logo-128.png",
+          "size": 14142,
+          "sha256": "029525ef0b3c87aa86f549445ea0e75a98817aceb95558f5cb9782427d0c57ea"
+        },
+        {
+          "path": "action/assets/logo-16.png",
+          "size": 582,
+          "sha256": "33804cd157247b9cb579213ebd6d90572c1d6e91f9558332f44819a48e965c0b"
+        },
+        {
+          "path": "action/assets/logo-32.png",
+          "size": 1538,
+          "sha256": "b713f65aee5f8757baecc99627edb7698a54c9f62f7d86a2d0e9267a16548ca1"
+        },
+        {
+          "path": "action/assets/logo-48.png",
+          "size": 2828,
+          "sha256": "6159b20c1229ecf81677fd5995f0745047f077164ae8d5c572c92ed6d534937f"
+        },
+        {
+          "path": "action/assets/minus_icon.svg",
+          "size": 282,
+          "sha256": "e8b1f017f5f4f8948cbe32b5850bd70c0f9b7c7ac7a68cce74ab7a74847effce"
+        },
+        {
+          "path": "action/assets/ok_bg.svg",
+          "size": 2702,
+          "sha256": "881bcb262d77ab6c9085954f70c58e4a2447ee35d810d854d4515ba21b0f2084"
+        },
+        {
+          "path": "action/assets/plus_icon.svg",
+          "size": 378,
+          "sha256": "df6baa919419b25b3e2cee2a97015d59ef35567186394ba4c6f12655edc7ab7b"
+        },
+        {
+          "path": "action/assets/progress-icon.svg",
+          "size": 9074,
+          "sha256": "984b4865fd088e5b6dc6836a228db1cfc15e584f954706f825993892ae3d700c"
+        },
+        {
+          "path": "action/assets/restart_bg.svg",
+          "size": 2698,
+          "sha256": "90ab4ba0af634f95e121be35ea3eb70f15829f4ebbd3be649cd830f983cbee2b"
+        },
+        {
+          "path": "action/assets/status_icon.svg",
+          "size": 2802,
+          "sha256": "f743638fc7c17775539c78d69cbee6990bca60d9bd5d3a1abe5307398f055b0c"
+        },
+        {
+          "path": "action/assets/status_ok.svg",
+          "size": 2310,
+          "sha256": "8da30cd91f07d83759034d2942eacd64eadfff6d093adba415600a6a24d3c81b"
+        },
+        {
+          "path": "action/assets/status_warning.svg",
+          "size": 2278,
+          "sha256": "e8754723fd2d94f8a8a1da4da8a3350c00431e8dfd3f373372072fa13f9e132b"
+        },
+        {
+          "path": "action/assets/website_setting_external_link.svg",
+          "size": 1452,
+          "sha256": "d729cbe88843a9e641f223bbb4a6e32aa0d618ce6b66f0083e5d02ec4783e0db"
+        },
+        {
+          "path": "action/assets/website-security-inspector-preview.png",
+          "size": 56978,
+          "sha256": "095d41bfa48b2a44ddfddbd04b40a7f139be2d4f891b10173ac1a9f2e2c33585"
+        },
+        {
+          "path": "action/assets/x_close_icon.svg",
+          "size": 313,
+          "sha256": "3d00c435ccd92ee7c266c5d8ea37849d67bef0e708ffcf39cf6066167cfb0f2d"
+        },
+        {
+          "path": "action/browsingprivacy.html",
+          "size": 6016,
+          "sha256": "d1bf13d3f19aece1225eac4d3e8aaf35813f74ca5fcb06a8cdb4dc59d01a7b1c"
+        },
+        {
+          "path": "action/browsingprivacy.js",
+          "size": 14019,
+          "sha256": "77fe8457fe074ec44dd1c8134110a8388bb6023cd15bf9a5f0f7a670b1e66c53"
+        },
+        {
+          "path": "action/components/AllowAccessSection/index.js",
+          "size": 2206,
+          "sha256": "2ab067f2797ef7b1181fec87453b3e1378a7540e6967f0ec0fd6650dad6c07fd"
+        },
+        {
+          "path": "action/components/AllowAccessSection/style.css",
+          "size": 1046,
+          "sha256": "4be51d7019e139fbfaafe375684086a7c4330cd31bc5135a70e3e306030c08f9"
+        },
+        {
+          "path": "action/components/BaseComponent/index.js",
+          "size": 543,
+          "sha256": "3ac1da215b51f128c5fe1118a00ebf080ab73973e49b09c9241cf1144e13289d"
+        },
+        {
+          "path": "action/components/BrowserCleanupDataCheckboxes/index.js",
+          "size": 4963,
+          "sha256": "30fa88e50f46d5ef296124e82a210c3c1967b8f49a4a7a6dae37944c36f11317"
+        },
+        {
+          "path": "action/components/BrowserCleanupDataCheckboxes/style.css",
+          "size": 1764,
+          "sha256": "326ecf9c61201e37e4c53581ccbbff8b4a2392beb52de42e33fde92c22577214"
+        },
+        {
+          "path": "action/components/Button/index.js",
+          "size": 755,
+          "sha256": "8674f5081121686fe919d5f8ddf77846a83de1e25ed3d491db8fb12a6d4ae274"
+        },
+        {
+          "path": "action/components/Button/style.css",
+          "size": 723,
+          "sha256": "9c41c675bd547e8f226388101553f57b11a20a2a04842e44f5421a8260a5411a"
+        },
+        {
+          "path": "action/components/CustomSelect/index.js",
+          "size": 5522,
+          "sha256": "0f59bf2b265f7f2901ca23fc7c74be51951bce7b2be240d10b09427a466305ef"
+        },
+        {
+          "path": "action/components/CustomSelect/style.css",
+          "size": 2319,
+          "sha256": "12afc7b88e52124cc6b6a86a034d362d2b615a60faf6eb7cdbac208da32688e1"
+        },
+        {
+          "path": "action/components/DataCollectionConsentDialog/index.js",
+          "size": 3893,
+          "sha256": "063c7f3d338be52ebd3dc423fc8938b483d0e944b0a90294b863c5a3d86b8ecb"
+        },
+        {
+          "path": "action/components/DataCollectionConsentDialog/style.css",
+          "size": 2540,
+          "sha256": "ce5e62fa1f55731aa5bdc4da6943ff171d48d061458fcc737906ea80f0276a41"
+        },
+        {
+          "path": "action/components/FeatureInfo/index.js",
+          "size": 2284,
+          "sha256": "bb76392c6c82534e30f8c0b9a6d1dad494299b1d94aac2fbaba83f519f9510d2"
+        },
+        {
+          "path": "action/components/FeatureInfo/style.css",
+          "size": 1616,
+          "sha256": "84e43f899f6c746c073eb885448d6d9a6154ec2ae8557d94d0decdbcea5f1c22"
+        },
+        {
+          "path": "action/components/Footer/index.js",
+          "size": 792,
+          "sha256": "c5fd80aa76fd3ce02833a7fc835c63de6fa068ce1f44059e6b8b59e567c91c91"
+        },
+        {
+          "path": "action/components/Footer/style.css",
+          "size": 588,
+          "sha256": "0d4cca6c7c1c35db29d4d979224c455066857f7af6aa7702a0590dd78b0e8dd8"
+        },
+        {
+          "path": "action/components/Header/index.js",
+          "size": 1081,
+          "sha256": "9d71797897478608805bb3d839eea207170ede3f640dd0dfecb057cb80827da9"
+        },
+        {
+          "path": "action/components/Header/style.css",
+          "size": 1063,
+          "sha256": "d3af7c06c87e0c30f1e47537af8ab6e36c11bb3a5e917b16d6e64fa6be3a7207"
+        },
+        {
+          "path": "action/components/Icon/index.js",
+          "size": 814,
+          "sha256": "b5c4043bc073feb74af6405e74d45386b897a53af148c9de1810a05f44a18439"
+        },
+        {
+          "path": "action/components/PopupHeader/index.js",
+          "size": 817,
+          "sha256": "287ef07c39369526e94904956978e7ea97f061eabdcc034edad12f6e0f3fdd5d"
+        },
+        {
+          "path": "action/components/PopupHeader/style.css",
+          "size": 373,
+          "sha256": "31d7f88cdfb2a7ff917c514432257d12764945429de2581c47a0d18daae84c24"
+        },
+        {
+          "path": "action/components/SiteSettingSelect/index.js",
+          "size": 4637,
+          "sha256": "6d49d56580153ff0eb74be911f628a798ea22fcca96ea64884a7d09e04974af7"
+        },
+        {
+          "path": "action/components/SiteSettingsReviewItem/index.js",
+          "size": 3720,
+          "sha256": "5544feb200e37071113527eb3b103689ad503d67fd015277f59f57f68ec500a9"
+        },
+        {
+          "path": "action/components/SiteSettingsReviewItem/style.css",
+          "size": 1148,
+          "sha256": "2366784fb79599b95ec87f2615132010ada46a9649f6b5f57c6ff9f64357e692"
+        },
+        {
+          "path": "action/components/Tooltip/index.js",
+          "size": 1050,
+          "sha256": "f9403ff21d96de39519565003b229c2623f7129c0536b58d69fde75d92dcd0c8"
+        },
+        {
+          "path": "action/components/Tooltip/style.css",
+          "size": 510,
+          "sha256": "fd39c4925693f37c6dc3bd74691fdd77b8eabd64d4b50d8a75acf9e5762078f9"
+        },
+        {
+          "path": "action/components/UrlTooltip/index.js",
+          "size": 1473,
+          "sha256": "2b6e9bc9f150833010a426be9ceadbcc1cb961fb78ec92e7a21a1b5f291320e7"
+        },
+        {
+          "path": "action/css/infoPage.css",
+          "size": 555,
+          "sha256": "eb06aa6a95b20cf1934105c805ae7cd3b970592a8c824c5182cd6e169c28e1e5"
+        },
+        {
+          "path": "action/css/loading.css",
+          "size": 437,
+          "sha256": "b94bb17f2857c6fa5b03c6358f00361c3b8ab994b4409fef216341669ea0b289"
+        },
+        {
+          "path": "action/css/notification.css",
+          "size": 1123,
+          "sha256": "1539b640ae4264936e48ca61b98f1942e3083fdddd6240ba117b71f40d6df697"
+        },
+        {
+          "path": "action/css/popup.css",
+          "size": 22120,
+          "sha256": "6c49488e21ab70ddd96ccb67371b7fda508bbe73034a007f57e392c665dec90b"
+        },
+        {
+          "path": "action/css/settings.css",
+          "size": 12185,
+          "sha256": "6ed188672b97d2c8f1d0fe7525adbf65dd794329b5ab936224d4c4a00cccfc90"
+        },
+        {
+          "path": "action/exifcleaner.html",
+          "size": 2528,
+          "sha256": "f4eb980919efd36a70676961544fd42ea7064d606d1f18e8861729dd8da2a231"
+        },
+        {
+          "path": "action/exifcleaner.js",
+          "size": 2638,
+          "sha256": "7fbe23bf76605f82b77c32cc3e49e2d14b70a7c1da17eee7243a51ea19a7a28c"
+        },
+        {
+          "path": "action/header.js",
+          "size": 653,
+          "sha256": "96f2465aa1979cfda7f6e74d881b4538b87fe590e6a9a65a88e8b8d39ca12df1"
+        },
+        {
+          "path": "action/localize.js",
+          "size": 912,
+          "sha256": "7f3aafd31a2fbe82db4e387f429dc0bddf33034ef90c0ccbef62842ec6651824"
+        },
+        {
+          "path": "action/navbar.js",
+          "size": 2402,
+          "sha256": "a71262c0dd8cb5d7830d1b6136b94a8a8516624823bb6f5f2ae9d1e2baf7a885"
+        },
+        {
+          "path": "action/navigation.js",
+          "size": 784,
+          "sha256": "34dea8d2e8ec2f1af436a62378e02fb3ec2f16665a4ae1e50de1f1cfc332a011"
+        },
+        {
+          "path": "action/pages/blockingPage/index.html",
+          "size": 1840,
+          "sha256": "34db422cba4f020c88e7525b08850b8d20d93b0d878e704b6f2daf05228e1511"
+        },
+        {
+          "path": "action/pages/blockingPage/index.js",
+          "size": 1956,
+          "sha256": "8e116c71072251bdc239c1d2b3d430862a1e9b6f22c7a5b68252371d59880bf3"
+        },
+        {
+          "path": "action/pages/blockingPage/style.css",
+          "size": 1605,
+          "sha256": "907c1ed6d1bdc3411152ee2a9001c5cb4d1cd6efb2897abccc8fad7ba0522dab"
+        },
+        {
+          "path": "action/pages/dataCollectionConsent/AllSetSection.js",
+          "size": 1453,
+          "sha256": "331f1bc06ded2f688105860b3f61819175e385c1991426dbcce5d480175cfb17"
+        },
+        {
+          "path": "action/pages/dataCollectionConsent/index.html",
+          "size": 1686,
+          "sha256": "56be68441da4e0dc954e6f41b4d99102a4dc031a1e5e09708e62164dc4a6cd2b"
+        },
+        {
+          "path": "action/pages/dataCollectionConsent/index.js",
+          "size": 808,
+          "sha256": "3075a6f82d89bee934f3783ae5797697c45a83907b731cc0b4c98f1b1a07b295"
+        },
+        {
+          "path": "action/pages/dataCollectionConsent/MainContent.js",
+          "size": 799,
+          "sha256": "3c42f77b7be8dfeb0f16cbc56c493cdb0170487fd016a25e0c8c597328501e2a"
+        },
+        {
+          "path": "action/pages/dataCollectionConsent/style.css",
+          "size": 867,
+          "sha256": "ecb0e8045e32d60e7038b309d07c1516516e25c1cfab00ab43070fb8a22380a1"
+        },
+        {
+          "path": "action/pages/getMore/index.html",
+          "size": 1602,
+          "sha256": "37683dfae0720cd46fe26dc22b564b320d5a9f3ff1445c473de3ec4f28e0fcda"
+        },
+        {
+          "path": "action/pages/getMore/index.js",
+          "size": 514,
+          "sha256": "14766c06707ea8fbb16d7394d1f3439446cf21260cd4439e150d30a95daa0f5f"
+        },
+        {
+          "path": "action/pages/getMore/MainContent.js",
+          "size": 3813,
+          "sha256": "3b600c28d005d8dc9b2d3c0e2394c5fc776c49fb57742732c7abd1854395d707"
+        },
+        {
+          "path": "action/pages/getMore/style.css",
+          "size": 757,
+          "sha256": "25e0987da0b0e77d329d5458deedc62417e06a86fa811667b59f77317ecea198"
+        },
+        {
+          "path": "action/pages/RegularCleanupSettings/index.js",
+          "size": 10672,
+          "sha256": "c6a51a4ae7b2dd84a267943a79e2bb411eea6665ac73dfb3d39f37937e9bb162"
+        },
+        {
+          "path": "action/pages/RegularCleanupSettings/style.css",
+          "size": 2251,
+          "sha256": "5a9a20018941b161422f0aa961d0a53416c342e5f25368ed94f9675b3554b491"
+        },
+        {
+          "path": "action/pages/welcome/FeatureTile.js",
+          "size": 926,
+          "sha256": "f8301d739326dedc1dd3092e30e8e708fe1dd6ffe34d3eed0a884903d6bf155c"
+        },
+        {
+          "path": "action/pages/welcome/index.html",
+          "size": 1764,
+          "sha256": "eecb8e7db401e27528ba88e44c1ffa04dd1186b82b3031a9800b78c334788a46"
+        },
+        {
+          "path": "action/pages/welcome/index.js",
+          "size": 1961,
+          "sha256": "ad02e376e99239e4fab0cb1302b01ff16ef022db6d789f6126df3e61bb37edcd"
+        },
+        {
+          "path": "action/pages/welcome/InfoTile.js",
+          "size": 2816,
+          "sha256": "28fa70256c4e81b846c998bbcdf8fea0ba87daa59fdabb93eca5e2864f7e6528"
+        },
+        {
+          "path": "action/pages/welcome/MainContent.js",
+          "size": 5068,
+          "sha256": "ba71a7794eb3f241edb4dc55051f0aebdc0c3b5616f36ceee89fc6683dfda9ec"
+        },
+        {
+          "path": "action/pages/welcome/style.css",
+          "size": 2980,
+          "sha256": "03abff448b53bb4fb53fcbb58a9a1d0629b4fc26b56043b5cbae163635f31e50"
+        },
+        {
+          "path": "action/pages/whatsNew/index.html",
+          "size": 1716,
+          "sha256": "caa61204281f6437b7495f3dba82a58110d032e94b0f391257f861f5467c6939"
+        },
+        {
+          "path": "action/pages/whatsNew/index.js",
+          "size": 1175,
+          "sha256": "ee033f7c0638e7eb698d43834563dde7df423ad6b7e7754cc51ccc1480988cb7"
+        },
+        {
+          "path": "action/pages/whatsNew/MainContent/index.js",
+          "size": 3834,
+          "sha256": "2183c3b33bf02e7f8c56f558c5afead698c2bc9a74ebf8405f1828f5ae8a0435"
+        },
+        {
+          "path": "action/pages/whatsNew/MainContent/style.css",
+          "size": 1997,
+          "sha256": "b8fa353adb080e4c7a9ea4e12b7967a68d931abbadfc53bdc506a6379cab89bd"
+        },
+        {
+          "path": "action/pages/whatsNew/setup.js",
+          "size": 706,
+          "sha256": "270ab9d3dd89cd7d7d6adfbea7e5c0bb18b02fa16c7913856a920e012e5b65df"
+        },
+        {
+          "path": "action/pages/whatsNew/style.css",
+          "size": 366,
+          "sha256": "69d5a2caa3161f0eb1ca2a673d593de90861fe94bf2a5d2be4613b7f8906938e"
+        },
+        {
+          "path": "action/popup.html",
+          "size": 8389,
+          "sha256": "60ace8e59b74665684103c433632e79a842b9915943d1a1bcf1185100dc60d34"
+        },
+        {
+          "path": "action/popup.js",
+          "size": 10123,
+          "sha256": "bdf821bb0289de3e27e55782d46da5837c2fbf553e3ab5d6374d5285ae61bac7"
+        },
+        {
+          "path": "action/preload.js",
+          "size": 695,
+          "sha256": "dda7d6cdba79ff6f1a58ce4a3c1eaceac82399d1e20ff63d14d31ca99bb5432a"
+        },
+        {
+          "path": "action/regular_cleanup_settings.html",
+          "size": 1659,
+          "sha256": "09f7e78147c05a9a732a805a04c2448b94b6b7737a8692f3236e21a15036d864"
+        },
+        {
+          "path": "action/regularCleanupSettings.js",
+          "size": 205,
+          "sha256": "3e6f876a4b5f685f55e8b1e661d818ab2d25fd12b9e351cfc356f1814d89ea13"
+        },
+        {
+          "path": "action/securesearch.html",
+          "size": 1598,
+          "sha256": "083ce80af065c41dd19f02621adc67fc25b215aaec84b5a3b19bd1f472861206"
+        },
+        {
+          "path": "action/securesearch.js",
+          "size": 1101,
+          "sha256": "7fb79ec272713055e304b1cb7886db3f32cead7c9d2b35d0671bbd24b1b3bd23"
+        },
+        {
+          "path": "action/settings.html",
+          "size": 10071,
+          "sha256": "489ca445f4e3a4b22d1222443ac9769ba43ce74ead2940f695d0a5b7d46124b1"
+        },
+        {
+          "path": "action/settings.js",
+          "size": 20580,
+          "sha256": "8d921f5a2f5e4222360f4cd6d3bd232ba88020ce45876347554405f7911ad3ef"
+        },
+        {
+          "path": "action/sprite.js",
+          "size": 331,
+          "sha256": "b996309627743317d8b5adbd13831b6085b3fd38db7e2f9e45c873741edc8d5b"
+        },
+        {
+          "path": "action/websiteSecurityInspector.html",
+          "size": 1667,
+          "sha256": "b9d20b1d304816f1f36c88bbda34c3619b013b0291226fcc343d12a92a002c92"
+        },
+        {
+          "path": "action/websiteSecurityInspector.js",
+          "size": 1465,
+          "sha256": "0c01455e4db433ea3bb4f7116197b462d0952218a5127ec8e0052a47f4aec6bf"
+        },
+        {
+          "path": "background.js",
+          "size": 17215,
+          "sha256": "847253954a6af8cf135a7e3ce0c538cce6a541ea20120019c0aa57ab78df3ae4"
+        },
+        {
+          "path": "constants.js",
+          "size": 3699,
+          "sha256": "8ce222ef59d905b70019753aed37931726de69faf14d6898dbdb16820a50392a"
+        },
+        {
+          "path": "contentScriptInjection.js",
+          "size": 9515,
+          "sha256": "7c1e1cf4d516003fdef743cd49abf1b0dac94fd3c73493fca443ade025b67dfc"
+        },
+        {
+          "path": "contentScripts/_shared/assets/icon_eset.svg",
+          "size": 4190,
+          "sha256": "2b67bef6fc0d8bc23c102d7645e77b3957a707005308819e91ce10b550d803fd"
+        },
+        {
+          "path": "contentScripts/_shared/components/DetectionTooltip/index.js",
+          "size": 832,
+          "sha256": "62d1e099f84cf69f809d04614059a3a84dd5f531e54df330fbb481d24c98294b"
+        },
+        {
+          "path": "contentScripts/_shared/components/DetectionTooltip/style.js",
+          "size": 898,
+          "sha256": "763e226dcc8889f3860a7873e32c9d01c04a4cd933c35cabb0eaa8691fc621ef"
+        },
+        {
+          "path": "contentScripts/_shared/components/Tooltip/index.js",
+          "size": 2844,
+          "sha256": "dbd0142175250c08605f319dbe646cdeaddb27e30d0f992f4da1f9d7f6ea952a"
+        },
+        {
+          "path": "contentScripts/_shared/components/Tooltip/style.js",
+          "size": 1660,
+          "sha256": "b711c242a858d649d36345b760d9921f58148b4a6038d85d9323c62c3a26b2e3"
+        },
+        {
+          "path": "contentScripts/_shared/constants.js",
+          "size": 56,
+          "sha256": "e7f154c2f27326d9f79d9952e0d6f5b40ef920ba8c2ef2ce909a90c857b4d29b"
+        },
+        {
+          "path": "contentScripts/_shared/utils/createStyledShadowDom.js",
+          "size": 667,
+          "sha256": "2bcb0fbd92be9a77575546acdce225db607d429a22a48ca9c9d5dbb4bac568f4"
+        },
+        {
+          "path": "contentScripts/llmScan/constants.js",
+          "size": 506,
+          "sha256": "32f32e7e9c631f2419df45e2ff1b5b8a9e298d35ef171318eaaa4769b96e39c0"
+        },
+        {
+          "path": "contentScripts/llmScan/LLMScanManager.js",
+          "size": 9521,
+          "sha256": "0d29b520c2b212afcf17a7ace6a85f31964a4952f3e86baf51a5919d6d33170f"
+        },
+        {
+          "path": "contentScripts/llmScan/observers/Base.js",
+          "size": 11062,
+          "sha256": "c61442c848c5cb30c9f7b3eb113593a38a69f26807610be6ec0326234d5c35e8"
+        },
+        {
+          "path": "contentScripts/llmScan/observers/ChatGPT.js",
+          "size": 6116,
+          "sha256": "adf3c1f20a8fcb0987c73affcb31079401ff6cd5e46d0c7598643cde16854dd2"
+        },
+        {
+          "path": "contentScripts/llmScan/observers/Copilot.js",
+          "size": 3761,
+          "sha256": "1ebf21aa06e4bbb1aaeb554e21d1f358862d44f1a1d00e9a58fc4b0347c10d9c"
+        },
+        {
+          "path": "contentScripts/llmScan/observers/InteractionTracker.js",
+          "size": 1685,
+          "sha256": "a11d96528f3a9e0fc6ecf23620d149859948047310ee4cb784085ae817993811"
+        },
+        {
+          "path": "contentScripts/llmScan/QueueStore.js",
+          "size": 676,
+          "sha256": "132df233500e48491439352ac055452e15426a21dc13e791a27426b2e0725b38"
+        },
+        {
+          "path": "contentScripts/llmScan/scanners/Base.js",
+          "size": 452,
+          "sha256": "6beb637840b01badecb7d87f702a2f728dbf6be276e9bb6d2547fec8284dfa0f"
+        },
+        {
+          "path": "contentScripts/llmScan/scanners/ScriptScanner.js",
+          "size": 1220,
+          "sha256": "ca25357dc89002dee9b407671429d7d10bd3ab8f967ce55d9a85388b945d69b5"
+        },
+        {
+          "path": "contentScripts/llmScan/scanners/UrlScanner.js",
+          "size": 1599,
+          "sha256": "3ab261e3d4eeaf9345a58c3e16e9a591cbd1c4be4129db3e0282062eb6d1363a"
+        },
+        {
+          "path": "contentScripts/llmScan/ui/assets/close-button_dark-mode.svg",
+          "size": 678,
+          "sha256": "e29d453a5786b2b7240c350a077cb8f88a7b6f74d16586501665e8622655dc67"
+        },
+        {
+          "path": "contentScripts/llmScan/ui/assets/close-button.svg",
+          "size": 676,
+          "sha256": "8b3656449a3bca7b50fb9f822c5e0dd0611cd5cb5f5f7d2818bc08af6efe9e3f"
+        },
+        {
+          "path": "contentScripts/llmScan/ui/assets/default.svg",
+          "size": 1985,
+          "sha256": "7962565317ca6d96dfdc657ff675fbd99ec138813224a015f9ac703f6c4ad4e1"
+        },
+        {
+          "path": "contentScripts/llmScan/ui/assets/detection_bad.svg",
+          "size": 874,
+          "sha256": "3897fedb9627e21ed978fc3408af35e7a37552e5c7ff163097294394cd427c33"
+        },
+        {
+          "path": "contentScripts/llmScan/ui/assets/detection_warning.svg",
+          "size": 1360,
+          "sha256": "96f43d4c3674de24015c6ada94cd4b7a134f6096b26b39ef768a768ea0b5b92c"
+        },
+        {
+          "path": "contentScripts/llmScan/ui/assets/eset-bps-logo.svg",
+          "size": 11520,
+          "sha256": "8682413087d5bedd56b23534a998e61cffe436a9b93c6776d10d3b205c4e05e6"
+        },
+        {
+          "path": "contentScripts/llmScan/ui/assets/external-link_dark-mode.svg",
+          "size": 1422,
+          "sha256": "c4f091443bdee5e1ee845d52b054583fd8993b1946aef465fabc36c31ee5b9e4"
+        },
+        {
+          "path": "contentScripts/llmScan/ui/assets/external-link.svg",
+          "size": 1422,
+          "sha256": "cd5a8d202bfab65aa416968600d2b0383ca88f1b11649315558541f6ea86982d"
+        },
+        {
+          "path": "contentScripts/llmScan/ui/assets/loader_arc.svg",
+          "size": 495,
+          "sha256": "a173d0afeed0ef2f00cd50348fef03baca432beaa54fa1bee2190beddf36d8d2"
+        },
+        {
+          "path": "contentScripts/llmScan/ui/assets/loader_frame_dark-mode.svg",
+          "size": 18682,
+          "sha256": "7f1d962e74be48c61dbf245814415b288ed49cb71fe47b6741b542cac1d5d299"
+        },
+        {
+          "path": "contentScripts/llmScan/ui/assets/loader_frame.svg",
+          "size": 18682,
+          "sha256": "973c72443c7e1dabd4f2c80799a76f93e238aacf073136e351bb7abb134b4c8c"
+        },
+        {
+          "path": "contentScripts/llmScan/ui/assets/notifying_frame1_dark-mode.svg",
+          "size": 19397,
+          "sha256": "c989dc6a52f99cf2a3b447426c9526678fd12e941909bc77b4d5aa0c89691fed"
+        },
+        {
+          "path": "contentScripts/llmScan/ui/assets/notifying_frame1.svg",
+          "size": 19395,
+          "sha256": "277595108c9abe7f26488787a063f30382d0921362285b909aee930075f78ce0"
+        },
+        {
+          "path": "contentScripts/llmScan/ui/assets/notifying_frame2_dark-mode.svg",
+          "size": 19397,
+          "sha256": "03cc062eb2a5cb6782b0ca036278b05256cdd9fe89f3a3573bfceddaeab7d366"
+        },
+        {
+          "path": "contentScripts/llmScan/ui/assets/notifying_frame2.svg",
+          "size": 19395,
+          "sha256": "ec477d07c45fee999e67e79c094cea5121674a18defea8a8c60c0d0ee0a7d713"
+        },
+        {
+          "path": "contentScripts/llmScan/ui/assets/result_bad_dark-mode.svg",
+          "size": 5254,
+          "sha256": "11fee0b22093d1c90ef929a99cc1d3eb183bdce966113c64b08c80fdb58a53a7"
+        },
+        {
+          "path": "contentScripts/llmScan/ui/assets/result_bad.svg",
+          "size": 5252,
+          "sha256": "b6bf14874a3064cab37a447a27b29e629b38dd20bdb52afdd0699b3b1afaa2e5"
+        },
+        {
+          "path": "contentScripts/llmScan/ui/assets/result_good_dark-mode.svg",
+          "size": 3398,
+          "sha256": "fd410bee87e771895ad494969c18cd330bb33d8a4c520c69d50643e96dd6543a"
+        },
+        {
+          "path": "contentScripts/llmScan/ui/assets/result_good.svg",
+          "size": 3396,
+          "sha256": "d1274b81c504cb32a3279dbf5a5cbfaca600790e9edefb7a140b4705b3c7177d"
+        },
+        {
+          "path": "contentScripts/llmScan/ui/assets/result_warn_dark-mode.svg",
+          "size": 3898,
+          "sha256": "c99d7d47052602f2824e92a2403131d2a7cf2adb70a9d1c1a29a0f2407dcae89"
+        },
+        {
+          "path": "contentScripts/llmScan/ui/assets/result_warn.svg",
+          "size": 3893,
+          "sha256": "0799cd96fbb9d1ca581625a446fd3a4ba08f38a4067590066b7a941bf8c34f57"
+        },
+        {
+          "path": "contentScripts/llmScan/ui/components/InfoTooltip/index.js",
+          "size": 2381,
+          "sha256": "676ad386b3fdf0c054764129b149a43e0d34ef7b4adf47ac1e2af555df2c4585"
+        },
+        {
+          "path": "contentScripts/llmScan/ui/components/InfoTooltip/style.js",
+          "size": 1818,
+          "sha256": "dad09fc8cfc475ba092b4df9831942e425ffe7024548eeed74226670e8e908b1"
+        },
+        {
+          "path": "contentScripts/llmScan/ui/components/StateIndicator/index.js",
+          "size": 6091,
+          "sha256": "9cea74fdc8871bc9cb83e7f4078fb03a18f5c5a057313a4180e432e40f838f00"
+        },
+        {
+          "path": "contentScripts/llmScan/ui/components/StateIndicator/style.js",
+          "size": 4095,
+          "sha256": "8456da0dd300b926fe9d687c41d9eb7f35ad6b1df21a519f77391557c3fd3796"
+        },
+        {
+          "path": "contentScripts/llmScan/ui/GuiDrawer.js",
+          "size": 10965,
+          "sha256": "16bb4a6057f7f94bc805b41b4a0349dc63836bdef805735a10fcf80a3805a186"
+        },
+        {
+          "path": "contentScripts/llmScan/ui/style.css",
+          "size": 1921,
+          "sha256": "0702e458caa314d1e75be63ca4a441048e81028108364ce7c57f25f321e0b902"
+        },
+        {
+          "path": "contentScripts/llmScan/ui/style.js",
+          "size": 1480,
+          "sha256": "8c0cc16cc181d4f6052644f77d73ea04c47d3684aad9b4b637e3887f32f393c5"
+        },
+        {
+          "path": "contentScripts/llmScan/utils/generateElementHash.js",
+          "size": 395,
+          "sha256": "30212a6986e6b67bde0b463165f3f3edaed520224619d76cd4c875cc315b0873"
+        },
+        {
+          "path": "contentScripts/llmScan/utils/generateId.js",
+          "size": 58,
+          "sha256": "595050a53622b8d719fd3abad7a0c556aa37d293bbc2e8f35cbc078784a84bea"
+        },
+        {
+          "path": "iframe.js",
+          "size": 679,
+          "sha256": "596356daab098ffc553eeb9bbcd14306ae410de756ceaa8ab40f7e898cca6ab8"
+        },
+        {
+          "path": "images/icon_eset.svg",
+          "size": 4190,
+          "sha256": "2b67bef6fc0d8bc23c102d7645e77b3957a707005308819e91ce10b550d803fd"
+        },
+        {
+          "path": "images/icon_ok.svg",
+          "size": 3402,
+          "sha256": "59e3ce9b921fe67b95608bfc4055494c533f8fe961a2b73309daa6a04c0c6229"
+        },
+        {
+          "path": "images/icon_threat.svg",
+          "size": 5129,
+          "sha256": "16b2ed1a9cdade30afe1d86ca42c8e69e5d61ba8760f456b49322d42ddad45a2"
+        },
+        {
+          "path": "images/icon_warning.svg",
+          "size": 2982,
+          "sha256": "15b59435d93b9e8574d8656a2a7a6e419a6f6dee062a291998e179c204e39e62"
+        },
+        {
+          "path": "manifest.json",
+          "size": 876,
+          "sha256": "1ce71de883af7b498e70a999aa1da0c245b6bbb14fd47ded546888e51fe0918b"
+        },
+        {
+          "path": "nativemsg.js",
+          "size": 11329,
+          "sha256": "32b403bd3f57095ab992753ed417f7aa23a6e3bb8c3d9852a8c41154aaa4e203"
+        },
+        {
+          "path": "notification.html",
+          "size": 880,
+          "sha256": "b8d8e8c1a5acf90a06ab1d343e69543d66e0d7fcb7c9f7d09989ea44691c5358"
+        },
+        {
+          "path": "notifications.js",
+          "size": 1770,
+          "sha256": "c933dce392b08c195c9fe39e6e824d66ed88e648d1c5d805fa3dab3559008ef4"
+        },
+        {
+          "path": "permissions.js",
+          "size": 2157,
+          "sha256": "bc3280a87ff2afe143c7dce8d6ed3d3bd8dbff1fe8f9fa4bf8a3d412d4169cbf"
+        },
+        {
+          "path": "secure-search/b-search.js",
+          "size": 2091,
+          "sha256": "1723180111ac753f009e665e713c237e9d194513148393e24cae0e8d45b33251"
+        },
+        {
+          "path": "secure-search/common.js",
+          "size": 7806,
+          "sha256": "3419c265c90fa6bdff0143e5c5edf3988f17498fe9b893af4bb094dc8a44a8b7"
+        },
+        {
+          "path": "secure-search/g-search.js",
+          "size": 2862,
+          "sha256": "14cebecc7f3593a8e641bc531c2071129e43d5d74bcd6aa60cf5e0cc23f1a312"
+        },
+        {
+          "path": "secure-search/styles/host.css",
+          "size": 66,
+          "sha256": "f3aec9fe869fad55711fce5e535c60fe6bc45e3305a53e113aae85c0bbc3686e"
+        },
+        {
+          "path": "secure-search/styles/iconStyles.js",
+          "size": 608,
+          "sha256": "df61cde6697623016ca9fec6e280238bc48c3688feb46042b9b47dd3ef1971ce"
+        },
+        {
+          "path": "secure-search/styles/popupStyles.js",
+          "size": 2363,
+          "sha256": "43c75c421f71716cdc8622c706ae4b9fad7fa06d257416ebb4ccc43317ac25bc"
+        },
+        {
+          "path": "utils.js",
+          "size": 3166,
+          "sha256": "1b0f2eb1df52254c3720e9dbbc06da433b2786f24d2dadcb657cd3d60715f761"
+        },
+        {
+          "path": "websiteScan.js",
+          "size": 1803,
+          "sha256": "d8b512270df586e88b5f1d03f320b968d1956cb87a32f772e2b84d439c0c2cd4"
+        }
+      ],
+      "manifest": "{\n\"update_url\": \"https://clients2.google.com/service/update2/crx\",\n\n\t\"name\": \"ESET Browser Privacy & Security\",\n\t\"description\": \"__MSG_extension_description__\",\n\t\"version\": \"1.2.11\",\n\t\"manifest_version\": 3,\n\t\"default_locale\": \"en\",\n\t\"background\": {\n\t\t\"service_worker\": \"background.js\"\n\t},\n\t\"permissions\": [\"tabs\", \"scripting\", \"storage\", \"nativeMessaging\", \"browsingData\", \"contentSettings\", \"webNavigation\"],\n\t\"host_permissions\": [\"<all_urls>\"],\n\t\"icons\": {\n\t\t\"16\": \"action/assets/logo-16.png\",\n\t\t\"32\": \"action/assets/logo-32.png\",\n\t\t\"48\": \"action/assets/logo-48.png\",\n\t\t\"128\": \"action/assets/logo-128.png\"\n\t},\n\t\"web_accessible_resources\": [\n\t\t{\n\t\t\t\"resources\": [\"/contentScripts/*\", \"/secure-search/*\", \"/images/*\", \"notification.html\", \"/action/pages/blockingPage/index.html\"],\n\t\t\t\"matches\": [\"<all_urls>\"]\n\t\t}\n\t],\n\t\"action\": {\n\t\t\"default_popup\": \"./action/popup.html\"\n\t}\n}",
+      "review": null,
+      "addresses": [],
+      "coverage": {
+        "scripts": 82,
+        "parsed": 82,
+        "textOnly": [],
+        "addressLists": [],
+        "skipped": [],
+        "libraryDataFrom": "2026-12-22"
+      }
+    }
+  ]
+}

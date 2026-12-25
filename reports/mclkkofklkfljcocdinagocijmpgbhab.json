@@ -1,0 +1,2167 @@
+{
+  "$schema": "https://fossick.middler.io/schema/results-1.json",
+  "schema": "fossick.results/1",
+  "tool": "Fossick 0.2.0",
+  "exported": "2026-12-23T04:25:58.020Z",
+  "count": 1,
+  "results": [
+    {
+      "schema": "fossick.report/1",
+      "tool": "Fossick 0.2.0",
+      "analysedAt": "2026-12-23T04:25:55.459Z",
+      "identity": {
+        "id": "mclkkofklkfljcocdinagocijmpgbhab",
+        "name": "Google Input Tools",
+        "version": "110",
+        "description": "Input Tools lets you type in the language of your choice.",
+        "author": "",
+        "homepage": null,
+        "manifestVersion": 3,
+        "browser": "chromium",
+        "icon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAMAAABg3Am1AAABp1BMVEX///9oaGgiv9gmJiYjrMNlZWUit89oaGgjprtnZ2cjo7hnZ2cir8YiuNFoaGhnZ2doaGhoaGhoaGhoaGhoaGhmZmZlZWVmZmYiwdvCwsFnZ2dlZWVkZGRjY2NiYmJXV1doaGhVVVWl4OnM6e62trWysrFYWFirq6rBwcC6urmUlJOurq3y8vJhYWFeXl5WVlawsK9aWlq8vLu9vbyxsbFZWVlw0+Tm7/E8x965ubhgYGBdXV1cXFyX3ehfX1+/5uxbW1uvr66mpqapqaiqqqm0tLOWlpVJyt+fn55WzeFUVFS4uLeoqKeK2uesrKu/v76ZmZiYmJexsbCrq6uzs7Imu9RdcXS1tbQ5na2htbg7vdI1t8xFi5aTk5Iqtcwtr8RYu8urtbY5na40mKiRkZBzucOamppBfYdeaGpFi5dAfIY1mamUlJSJk5Sbm5tJhY++vr1Te4EqwNgovtZKaG1JZ2wlu9MxqbwusMUrrcJRW1y3t7aOtryhoaCjo6OMqa6urq7AwL+np6akpKOtraxabnFUuMhReYAlutMsrcNWYGKioqF0sLkcGaHfAAAAF3RSTlMAEPQDgVLOBjPGNMWXywNv0G4EApHjJq8nT30AAAJUSURBVHhepdHVmtswEAXgdMvMlYwQZmZeZIYyMzMz80N35HUqrZ1ESTsX9s35v9GRXP8+O7bgjjOwyZnfNoC7zS4H2I27jz2/Ef8fyEej+e7AhddNIxpt9AOKUZhiH6BGQK0PUCCg0DvIQxpMng9o5dlZqM0HtHLR/PAArezG2A21eYBWnsR4EopwAK3sIX+PVZsLGhC0YIMPSGVmij2AGgtqPYACCwrtwNbtkhyLs69MLa1dKSsy2myCvSKS1TpT2Y2tcUNtBkgI7SFgp4gkpcxUHm+Fxpna9RgBGwjQdbLi7N/KHnqXHlq7rMpIFNeASFbcY4/tLPQMKkjIAmSFlD2Pu8zXkRjJUyCikvdK5/zvQJIsQCxIl7yvV9vHn74bjqyoLCAilA75vpxrl//x81dgaZDdYArSXL5+3Jm/lWvG62VVkSiwBAKhnrbnryVS1UpdVWSyAVFgGhDKt3VFvj8x/KlqHF5NsYOMEEzDEu+rEydp/tSdM2F/s/ox4ks6gCAIQSiSCU1fuNjKX7ocHruaa1YDg9lj7YAAReYz6ZJyYy1/c+r22OJdqDDXDmQEIQO/9Pz9aUl+8BDjR4+njPDiwgKAmUHnkWhz87qOPn/x0jCMRCIBJ4JbdZRmhU4IMtNawp9qVgDYr9VJRFWDuOaHBZV4OQbA/nDOg1U0TcuZCzoBwTbeiYk3b4eG594vWSfiAeHD8qehmeVI0kcW8AGZ0kjgczI72lrAB0JwNJldIa/GgH1610Gq0spbYL/OGck6EMwBAg4e4gnRWnD4iKv/+QOaqOtOyV1TwAAAAABJRU5ErkJggg=="
+      },
+      "level": "high",
+      "access": {
+        "score": 61,
+        "level": "high",
+        "raw": 93,
+        "parts": [
+          {
+            "category": "sites",
+            "severity": "critical",
+            "points": 45,
+            "share": 30
+          },
+          {
+            "category": "combinations",
+            "severity": "high",
+            "points": 20,
+            "share": 13
+          },
+          {
+            "category": "permissions",
+            "severity": "medium",
+            "points": 18,
+            "share": 12
+          },
+          {
+            "category": "content-scripts",
+            "severity": "medium",
+            "points": 8,
+            "share": 5
+          },
+          {
+            "category": "surface",
+            "severity": "low",
+            "points": 2,
+            "share": 1
+          }
+        ]
+      },
+      "code": {
+        "score": 6,
+        "level": "low",
+        "raw": 6,
+        "parts": [
+          {
+            "category": "behaviour",
+            "severity": "low",
+            "points": 4,
+            "share": 4
+          },
+          {
+            "category": "network",
+            "severity": "low",
+            "points": 2,
+            "share": 2
+          }
+        ]
+      },
+      "decision": null,
+      "signature": {
+        "status": "store",
+        "signedBy": "Chrome Web Store",
+        "summary": "Signatures verified. Published through Chrome Web Store and unchanged since."
+      },
+      "source": {
+        "name": "mclkkofklkfljcocdinagocijmpgbhab.crx",
+        "kind": "crx",
+        "size": 876585,
+        "sha256": "e0a22f0e5e58382a56a6617f0e3967cc6dc38ea88939e2fee559ceab14424c86"
+      },
+      "listing": {
+        "store": "chrome",
+        "url": "https://chromewebstore.google.com/detail/mclkkofklkfljcocdinagocijmpgbhab",
+        "name": "Google Input Tools",
+        "publisher": null,
+        "users": "4,000,000",
+        "rating": "3.7",
+        "updated": null
+      },
+      "capabilities": [
+        "Read and change the pages you visit, on every site",
+        "Run code inside pages on the sites it can reach",
+        "See the address and title of every open tab"
+      ],
+      "findings": [
+        {
+          "id": "sites-all",
+          "axis": "access",
+          "category": "sites",
+          "severity": "critical",
+          "points": 45,
+          "title": "Can reach every site you visit",
+          "detail": "This is standing access. The extension can read and change pages, and send requests with your sign-in cookies, on any matching site without asking again. A hijacked update would inherit it.",
+          "api": null,
+          "attack": null,
+          "count": 2,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 25,
+              "column": 20,
+              "offset": 734,
+              "length": 10,
+              "excerpt": "\"matches\": [\"http://*/*\", \"https://*/*\"],"
+            },
+            {
+              "path": "manifest.json",
+              "line": 25,
+              "column": 34,
+              "offset": 748,
+              "length": 11,
+              "excerpt": "\"matches\": [\"http://*/*\", \"https://*/*\"],"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "combo-scripting",
+          "axis": "access",
+          "category": "combinations",
+          "severity": "high",
+          "points": 20,
+          "title": "Can run code in any page on demand",
+          "detail": "The extension can inject scripts into any open page at any time, not only the scripts listed in its manifest.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 47,
+              "column": 5,
+              "offset": 1179,
+              "length": 11,
+              "excerpt": "\"scripting\""
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:scripting",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can run code inside pages on the sites it can reach",
+          "detail": "Run code inside pages on the sites it can reach.",
+          "api": "scripting",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 47,
+              "column": 5,
+              "offset": 1179,
+              "length": 11,
+              "excerpt": "\"scripting\""
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:tabs",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can see the address and title of every open tab",
+          "detail": "See the address and title of every open tab.",
+          "api": "tabs",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 45,
+              "column": 5,
+              "offset": 1152,
+              "length": 6,
+              "excerpt": "\"tabs\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "content-all",
+          "axis": "access",
+          "category": "content-scripts",
+          "severity": "medium",
+          "points": 8,
+          "title": "Runs its own code on every page",
+          "detail": "Content scripts load automatically on each matching page and can read what is shown and typed there.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 23,
+              "column": 3,
+              "offset": 688,
+              "length": 17,
+              "excerpt": "\"content_scripts\": ["
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:offscreen",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "low",
+          "points": 2,
+          "title": "Can run hidden pages in the background",
+          "detail": "Run hidden pages in the background.",
+          "api": "offscreen",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 44,
+              "column": 5,
+              "offset": 1135,
+              "length": 11,
+              "excerpt": "\"offscreen\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "exposed-files",
+          "axis": "access",
+          "category": "surface",
+          "severity": "low",
+          "points": 2,
+          "title": "Any website can load some of its files",
+          "detail": "Pages can open *.js. That reveals the extension is installed, and framing an exposed page can trick users into clicking in it.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 34,
+              "column": 3,
+              "offset": 927,
+              "length": 26,
+              "excerpt": "\"web_accessible_resources\": ["
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "html-sink",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Writes HTML built at run time",
+          "detail": "If page or server content reaches innerHTML unfiltered, it can lead to script injection. Common in ordinary code, so treat this as a pointer for manual review.",
+          "api": null,
+          "attack": null,
+          "count": 5,
+          "evidence": [
+            {
+              "path": "chext_driver.js",
+              "line": 70,
+              "column": 302,
+              "offset": 28338,
+              "length": 17,
+              "excerpt": "…ontent with a SafeStyleSheet.\",Error(d);c.innerHTML=Mm(f);f=c.firstChild.nodeValue.slice(0,-1)}return b[d]=f})},nn=function(a){return a.replace(/&([^;]+);/g,function(b,c){switch(c)…"
+            },
+            {
+              "path": "chext_driver.js",
+              "line": 109,
+              "column": 70,
+              "offset": 45889,
+              "length": 13,
+              "excerpt": "…ion(a,b){b=Tm(b);B.trustedTypes?Zo(a,b):a.innerHTML=b},Lp=function(a){return sh==wp(a,Dc)},Np=function(a,b){b=b?null:a.getElementsByTagName(\"*\");if(Mp&&(a.style&&(a.style[Mp]=wg),b…"
+            },
+            {
+              "path": "chext_options.js",
+              "line": 34,
+              "column": 11,
+              "offset": 11896,
+              "length": 17,
+              "excerpt": "Error(a);}a.innerHTML=Sg(b)},Wg=function(a){return new Vg(a)},Xg=function(a){if(a instanceof Vg)return a.h;throw Error(`Unexpected type when unwrappin…"
+            },
+            {
+              "path": "chext_options.js",
+              "line": 82,
+              "column": 345,
+              "offset": 37324,
+              "length": 13,
+              "excerpt": "…Child(e.createTextNode(String(c)));else d.innerHTML=c;b.j(f,d)}a=ok[a];return\"ita-icon-\"+(a?ck(a):0)},mk=function(){var a=[],b=0;Ag(ok,c=>{c=ck(c);c>b&&(b=c)});for(let c=0;c<=b;c++…"
+            },
+            {
+              "path": "chext_popup.js",
+              "line": 43,
+              "column": 88,
+              "offset": 17091,
+              "length": 13,
+              "excerpt": "…Child(e.createTextNode(String(a)))}else d.innerHTML=a;b.j(c,d)},Cg=function(a){return(a=a.exec(L()))?a[1]:\"\"},Gg=function(a){if(!a)return null;if(a===\"nacl_mozc_jp\"||a===\"nacl_mozc…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "key-listener",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Listens for key presses",
+          "detail": "Most often used for keyboard shortcuts. It matters more in a script that runs on every page.",
+          "api": null,
+          "attack": null,
+          "count": 2,
+          "evidence": [
+            {
+              "path": "chext_options.js",
+              "line": 104,
+              "column": 310,
+              "offset": 48063,
+              "length": 218,
+              "excerpt": "…t\",wb);Z(\"up\",wb);Z(\"down\",wb);Z(Zb,wb);Wh(document,ed).addEventListener(\"keyup\",()=>{var b=Wh(document,ed).value.toLowerCase().trim();for(let c of a.i.getChildren()){let d=c.o();k…"
+            },
+            {
+              "path": "chext_options.js",
+              "line": 117,
+              "column": 382,
+              "offset": 54830,
+              "length": 39,
+              "excerpt": "…l=wa;var Wk=U=>{U.key===\"Escape\"&&wa()};document.addEventListener(\"keydown\",Wk);L.addEventListener(k,()=>{g=!0;for(let U of sm){let S=q[U.key];S&&S.M(S.Ja)}});n.addEventListener(k,"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "network-insecure",
+          "axis": "code",
+          "category": "network",
+          "severity": "low",
+          "points": 2,
+          "title": "Has unencrypted web addresses",
+          "detail": "Anything loaded over http:// can be read or changed in transit. Some may be plain links. Found: csi.gstatic.com.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "chext_driver.js",
+              "line": 572,
+              "column": 170,
+              "offset": 342617,
+              "length": 28,
+              "excerpt": "http://csi.gstatic.com/csi"
+            }
+          ],
+          "links": []
+        }
+      ],
+      "permissions": [
+        {
+          "name": "scripting",
+          "severity": "medium",
+          "summary": "Run code inside pages on the sites it can reach.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "tabs",
+          "severity": "medium",
+          "summary": "See the address and title of every open tab.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        },
+        {
+          "name": "offscreen",
+          "severity": "low",
+          "summary": "Run hidden pages in the background.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "storage",
+          "severity": "info",
+          "summary": "Save its own settings.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        }
+      ],
+      "hosts": [
+        {
+          "pattern": "http://*/*",
+          "scope": "all",
+          "host": "every site",
+          "sensitive": null,
+          "from": "host permission"
+        },
+        {
+          "pattern": "https://*/*",
+          "scope": "all",
+          "host": "every site",
+          "sensitive": null,
+          "from": "host permission"
+        },
+        {
+          "pattern": "http://*/*",
+          "scope": "all",
+          "host": "every site",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "https://*/*",
+          "scope": "all",
+          "host": "every site",
+          "sensitive": null,
+          "from": "content script"
+        }
+      ],
+      "contentScripts": [
+        {
+          "matches": [
+            "http://*/*",
+            "https://*/*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "chext_loader.js"
+          ],
+          "css": [],
+          "runAt": "document_idle",
+          "allFrames": true,
+          "world": "ISOLATED",
+          "scope": "all"
+        },
+        {
+          "matches": [
+            "http://*/*",
+            "https://*/*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "chext_driver.js"
+          ],
+          "css": [],
+          "runAt": "document_idle",
+          "allFrames": false,
+          "world": "ISOLATED",
+          "scope": "all"
+        }
+      ],
+      "csp": [
+        {
+          "scope": "extension pages",
+          "declared": false,
+          "raw": "script-src 'self'; object-src 'self'",
+          "directives": [
+            {
+              "name": "script-src",
+              "values": [
+                "'self'"
+              ]
+            },
+            {
+              "name": "object-src",
+              "values": [
+                "'self'"
+              ]
+            }
+          ]
+        }
+      ],
+      "endpoints": [
+        {
+          "host": "csi.gstatic.com",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "insecure"
+          ],
+          "urls": [
+            "http://csi.gstatic.com/csi",
+            "https://csi.gstatic.com/csi"
+          ],
+          "files": [
+            "chext_driver.js"
+          ]
+        },
+        {
+          "host": "drive.google.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://drive.google.com/file/d/1nLVvNp8nXKuumpe_m4UeeI2lBPA3ON20/view",
+            "https://drive.google.com/file/d/1VTOYVxgzfm1BbMhUadJMd_2argUzmXFi/view",
+            "https://drive.google.com/file/d/184kEdnJlel6_qMI6cBbtjqczZoAkc_FR/view"
+          ],
+          "files": [
+            "layouts/crm_phone.js",
+            "layouts/csw_phone.js",
+            "layouts/csw_phone_oji.js"
+          ]
+        },
+        {
+          "host": "eddieantonio.ca",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://eddieantonio.ca/makah-keyboard/"
+          ],
+          "files": [
+            "layouts/myh.js"
+          ]
+        },
+        {
+          "host": "fonts.gstatic.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://fonts.gstatic.com/s/i/short-term/release/googlesymbols/keyboard_arrow_down/default/24px.svg",
+            "https://fonts.gstatic.com/s/i/short-term/release/googlesymbols/stylus/default/24px.svg"
+          ],
+          "files": [
+            "chext_driver.js"
+          ]
+        },
+        {
+          "host": "generativelanguage.googleapis.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://generativelanguage.googleapis.com/"
+          ],
+          "files": [
+            "chext_backgroundpage.js"
+          ]
+        },
+        {
+          "host": "github.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://github.com/google/safevalues/issues"
+          ],
+          "files": [
+            "chext_backgroundpage.js",
+            "chext_driver.js",
+            "chext_options.js"
+          ]
+        },
+        {
+          "host": "inputtools.google.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://inputtools.google.com/request",
+            "https://inputtools.google.com/predict",
+            "https://inputtools.google.com/",
+            "https://inputtools.google.com/ping?cs=1&app={APP"
+          ],
+          "files": [
+            "chext_backgroundpage.js",
+            "chext_driver.js"
+          ]
+        },
+        {
+          "host": "ssl.gstatic.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://ssl.gstatic.com/inputtools/js/config/",
+            "https://ssl.gstatic.com/inputtools/js/ime/2/",
+            "https://ssl.gstatic.com/inputtools/images/vk/layouts/_.png",
+            "https://ssl.gstatic.com/inputtools/images/vk/layouts/_",
+            "https://ssl.gstatic.com/inputtools/images/vk/layouts/"
+          ],
+          "files": [
+            "chext_driver.js"
+          ]
+        },
+        {
+          "host": "www.altlab.dev",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.altlab.dev/plains-cree-syllabics-key-sequences/"
+          ],
+          "files": [
+            "layouts/crk_phone.js"
+          ]
+        },
+        {
+          "host": "www.gstatic.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.gstatic.com/inputtools/images/ita_sprite8.png",
+            "https://www.gstatic.com/inputtools/images/ita_sprite8_2x.png",
+            "https://www.gstatic.com/inputtools/images/ita_sprite_grey8.png",
+            "https://www.gstatic.com/inputtools/images/ita_sprite_grey8_2x.png"
+          ],
+          "files": [
+            "chext_driver.js"
+          ]
+        },
+        {
+          "host": "example.com",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "https://example.com/"
+          ],
+          "files": [
+            "chext_backgroundpage.js",
+            "chext_driver.js"
+          ]
+        },
+        {
+          "host": "www.w3.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "http://www.w3.org/2000/svg"
+          ],
+          "files": [
+            "options.html",
+            "chext_driver.js"
+          ]
+        }
+      ],
+      "libraries": [],
+      "files": [
+        {
+          "path": "_locales/am/messages.json",
+          "size": 10375,
+          "sha256": "94f1179803dd0ee473abbdd5935b73bd5d744102c7f607644ba159cd843f8c9c"
+        },
+        {
+          "path": "_locales/ar/messages.json",
+          "size": 12624,
+          "sha256": "1e7c16fea4bd80edd83e81d861285055df986e43dbff0bb6a40f4c4e2e20060c"
+        },
+        {
+          "path": "_locales/bg/messages.json",
+          "size": 18408,
+          "sha256": "626ff54bf02005538c59301e1afa4f77aace10601e7415f678577376cb82c9b4"
+        },
+        {
+          "path": "_locales/bn/messages.json",
+          "size": 13820,
+          "sha256": "75c4b127e37d1681e90b510d5c58ffe23f863a0175e32d8a980d08565163261e"
+        },
+        {
+          "path": "_locales/ca/messages.json",
+          "size": 5785,
+          "sha256": "76df9419ac6de8fdb2049ec15736faba6ed92f77c816f441417a3548ddb5be81"
+        },
+        {
+          "path": "_locales/cs/messages.json",
+          "size": 6562,
+          "sha256": "1f3f22197dd1e21b8c5416fb7cfb34c6820990db8da777e5798ff9d6aa2683ff"
+        },
+        {
+          "path": "_locales/da/messages.json",
+          "size": 5484,
+          "sha256": "280775774bced105b3566fb70d825b3d86f8ccbbf1b34546fe4f9690fb1297c3"
+        },
+        {
+          "path": "_locales/de/messages.json",
+          "size": 5649,
+          "sha256": "66a8e1fd65583b763e78409da10372e5c1fab3008d07bf89a7647809128bd23c"
+        },
+        {
+          "path": "_locales/el/messages.json",
+          "size": 17085,
+          "sha256": "25a506de8a27a66a12b4aabc12ddf1186c6cc4e18104d291532995e3bf2d743d"
+        },
+        {
+          "path": "_locales/en_GB/messages.json",
+          "size": 4717,
+          "sha256": "c8df21bb289a067d26c0e5ea1903d091745681a71778f3aabd595bb42c61b4c3"
+        },
+        {
+          "path": "_locales/en/messages.json",
+          "size": 4731,
+          "sha256": "45a9042e226e19a1c9ef67af365cee29bb7a46d2a64e9c9b4535be4c570b4abe"
+        },
+        {
+          "path": "_locales/es_419/messages.json",
+          "size": 5606,
+          "sha256": "587aba7ec4934a5480d4eeb028eed4e77745d7326ddec5cd3dd938b6f74ecd8d"
+        },
+        {
+          "path": "_locales/es/messages.json",
+          "size": 5866,
+          "sha256": "81c1c8bcf757deb7f87a19f10bd36a4b35e93618321f6d716a29b8dc9f993b86"
+        },
+        {
+          "path": "_locales/et/messages.json",
+          "size": 5309,
+          "sha256": "ced2da9737584bc101728db5719e3f79bf4c0d7ebb39670364291650069dd523"
+        },
+        {
+          "path": "_locales/fa/messages.json",
+          "size": 13762,
+          "sha256": "7f53c3141e32e280a6b98412d530646821dc36084362f5de5352ef3f6d0b65b3"
+        },
+        {
+          "path": "_locales/fi/messages.json",
+          "size": 5780,
+          "sha256": "43a4b5965bc1de0ad4713c179be6f5b39082d5ea744dd9d5f14da51dc07ecc54"
+        },
+        {
+          "path": "_locales/fil/messages.json",
+          "size": 5293,
+          "sha256": "2eec89dcd44ace1ce9f47e82fea1b9fdd60c94a8f14cc6da8e134dad9790a6d8"
+        },
+        {
+          "path": "_locales/fr/messages.json",
+          "size": 5741,
+          "sha256": "aeddebea388b54807c8427b60c19ac56ab4d54e9bc0fe9f4d987a08fc2999fc0"
+        },
+        {
+          "path": "_locales/gu/messages.json",
+          "size": 13580,
+          "sha256": "20d7e552513942ce8ae4ff6e2212d579cf0f5adf6ab6e2cb20bddd6798d81dce"
+        },
+        {
+          "path": "_locales/hi/messages.json",
+          "size": 14772,
+          "sha256": "086221cc330ca52284f72358db65c68c7ebe0e96be4bfe7f9d580d0911debedf"
+        },
+        {
+          "path": "_locales/hr/messages.json",
+          "size": 5458,
+          "sha256": "8f3d58bd13aad6fce90be31c6662b66c2a2284fc9355d2d04077cd75e8096885"
+        },
+        {
+          "path": "_locales/hu/messages.json",
+          "size": 6590,
+          "sha256": "5485ee6dacb8749e59af004966c2fb17aafad69d5f98faa0e9025ed5786d048f"
+        },
+        {
+          "path": "_locales/id/messages.json",
+          "size": 4962,
+          "sha256": "355bede39cce1037a2eccb70dc5c5daf3766741c05c427c8489bb23e4495cc36"
+        },
+        {
+          "path": "_locales/it/messages.json",
+          "size": 5385,
+          "sha256": "c805891d5090c3142d650d68065dc6523c43580a069a72527ba767bb9a195acf"
+        },
+        {
+          "path": "_locales/iw/messages.json",
+          "size": 11473,
+          "sha256": "1285fbb2c83c10718782215bb76fd1b6b9b8fbc6b5c88eb27b7df0e04e1fb5ba"
+        },
+        {
+          "path": "_locales/ja/messages.json",
+          "size": 8701,
+          "sha256": "251a3f117e24393188bd9b00990bce4ed1563676d46b0cd37d6bd3e28817008e"
+        },
+        {
+          "path": "_locales/kn/messages.json",
+          "size": 16310,
+          "sha256": "836cc409be3728420c23dfdf21da12b1d212f6371466327a4d2f81571d452d88"
+        },
+        {
+          "path": "_locales/ko/messages.json",
+          "size": 7109,
+          "sha256": "83b66b3e4beb78e67c900e4c7b49a67f8cdcdbbf6b4853c4c8154b62a985bf81"
+        },
+        {
+          "path": "_locales/lt/messages.json",
+          "size": 6074,
+          "sha256": "6bbffe9fbffb752d6ca983efa98632efa72147aa20b3bcbad4b8f1fc17f62f6a"
+        },
+        {
+          "path": "_locales/lv/messages.json",
+          "size": 6461,
+          "sha256": "70a8f28cd55cad259827feeea42aed59f81683022354a07cdd6d6be9c9c4eaf8"
+        },
+        {
+          "path": "_locales/ml/messages.json",
+          "size": 16353,
+          "sha256": "18877a2a6feda01142ff5ca3b6159d51f4dfd0746a01561c08db4e364b00e6f2"
+        },
+        {
+          "path": "_locales/mr/messages.json",
+          "size": 14451,
+          "sha256": "9a02b59a67d695489ed2701a08ef096e9da5892ec93533ba822bdcb9a1144488"
+        },
+        {
+          "path": "_locales/ms/messages.json",
+          "size": 5121,
+          "sha256": "114082c888d7731563ba4521303f88839ee9059b3b32df26672e85b57ebd667a"
+        },
+        {
+          "path": "_locales/nb/messages.json",
+          "size": 5243,
+          "sha256": "3c1a7b10dfb223147bc7c25ad3e07f6e127b836821335cefc6ae0938f3452fb3"
+        },
+        {
+          "path": "_locales/nl/messages.json",
+          "size": 5174,
+          "sha256": "4dc8cd48d3d103207b01c95b36ab4b2af1e6d0e21fe33faaf0ab825d349a06b2"
+        },
+        {
+          "path": "_locales/pl/messages.json",
+          "size": 5840,
+          "sha256": "d039518a6d3dac27b2c73b5268ccff570ccbde78310a1f03ed314216605e78e0"
+        },
+        {
+          "path": "_locales/pt_BR/messages.json",
+          "size": 5908,
+          "sha256": "7e7a55b6edc2dc080296f50e718be73483a459e6d817a32f735360ab66431ad4"
+        },
+        {
+          "path": "_locales/pt_PT/messages.json",
+          "size": 5920,
+          "sha256": "6f60f0528a8489bd1c5c0f4da522c1a3aad8b4fe61fe7d663c553b4619ef68e3"
+        },
+        {
+          "path": "_locales/ro/messages.json",
+          "size": 6313,
+          "sha256": "1f56b7ba8b2a9eaf8ba86cad633bf9b4890d68d3f4e86361b824cbf8446a974f"
+        },
+        {
+          "path": "_locales/ru/messages.json",
+          "size": 14154,
+          "sha256": "82f1c8e67282244743a6914c21e4656fd0dd621d565f4a82f69c6fec8726253f"
+        },
+        {
+          "path": "_locales/sk/messages.json",
+          "size": 6367,
+          "sha256": "8e020246d9c5b29641d21a115c9572d6f3c0dc89c01474eb4c7ea1ed03ef7568"
+        },
+        {
+          "path": "_locales/sl/messages.json",
+          "size": 5535,
+          "sha256": "8cd3f10179c9c73b26987c5bd60f465d5843206bea2b74928dfe9f6bdfa1ba42"
+        },
+        {
+          "path": "_locales/sr/messages.json",
+          "size": 14497,
+          "sha256": "37b41b241261b1362bf6392707899e9ffa730049f81d6dacd0adb68231b765a6"
+        },
+        {
+          "path": "_locales/sv/messages.json",
+          "size": 5469,
+          "sha256": "569b042b294b0eaa81400d611331e3f59abb9ea82ca9348cbf0e0bddc94629b9"
+        },
+        {
+          "path": "_locales/sw/messages.json",
+          "size": 5278,
+          "sha256": "ac42d1ac571c52f60a8f563da0c49b779a01cfe462248fd7727b8e44072ff5fb"
+        },
+        {
+          "path": "_locales/ta/messages.json",
+          "size": 16409,
+          "sha256": "56c64db749429df0721230c38ae1ddcdba3af9ac532f0640948fda070eae281f"
+        },
+        {
+          "path": "_locales/te/messages.json",
+          "size": 15612,
+          "sha256": "52a6c200403a4ff87dc63745eb57bd63677ad23a6e0a4cac0f2be21d20c0c149"
+        },
+        {
+          "path": "_locales/th/messages.json",
+          "size": 14348,
+          "sha256": "bed820a4a148544bd7950c4ae055d7b7bafc04f05b298c9ef964509603c8ffed"
+        },
+        {
+          "path": "_locales/tr/messages.json",
+          "size": 6289,
+          "sha256": "34af9ffbf6460d2805463c0e4705cce8312e22da7c395b55d76a37cdb2fec2ba"
+        },
+        {
+          "path": "_locales/uk/messages.json",
+          "size": 15173,
+          "sha256": "fda9b613642c70dd1b3ed50c090b6e5aeb6ee2b461a4d0a72efc15731265e067"
+        },
+        {
+          "path": "_locales/vi/messages.json",
+          "size": 7360,
+          "sha256": "d7890317332027e47aac477fa761d9beae4cf5e81d6fdc716c936ed867d9f8e0"
+        },
+        {
+          "path": "_locales/zh_CN/messages.json",
+          "size": 6639,
+          "sha256": "25a226945c54958b3eb7ba40a6d5862af986a0d16311503ac48f9e51e79bb402"
+        },
+        {
+          "path": "_locales/zh_TW/messages.json",
+          "size": 6859,
+          "sha256": "4c5caec6c742376c3509c30940d28e9f7c7d8b3e4531092f204d74c8710d5d4e"
+        },
+        {
+          "path": "chext_backgroundpage.js",
+          "size": 182507,
+          "sha256": "f20be98b8a7729e9791c8df6bb9b0e0df8134388ad8b9ac3a6a23bcc5f22afdd"
+        },
+        {
+          "path": "chext_common.css",
+          "size": 11138,
+          "sha256": "3b504c9fdb642e0db5b2507a93a2561a0eba7881f95a00470cc3d36e41ee67b9"
+        },
+        {
+          "path": "chext_driver.js",
+          "size": 343491,
+          "sha256": "c548d88b241bea300a462e7a602e04d6fd3b9e6357b2b5712aeaedf1984898d8"
+        },
+        {
+          "path": "chext_inputtoolsbin.css",
+          "size": 23463,
+          "sha256": "ac48f32ed051a1ecff80e7a37d491cd3046dc9e8dee31267df754ae1aa78eedf"
+        },
+        {
+          "path": "chext_loader.js",
+          "size": 72290,
+          "sha256": "7dde136177e5cedd7af71b655a61415966b453876f9c7d19607611a69c36c933"
+        },
+        {
+          "path": "chext_options.js",
+          "size": 118872,
+          "sha256": "d945855a4b0a43b8ac14fb0601f1c2cb4eb79677de1fae6d82351768f1a9e146"
+        },
+        {
+          "path": "chext_popup.js",
+          "size": 76342,
+          "sha256": "f2ff82c8b5682716bdcfacf2cc419587ed32bc8606f2c9e01768245fd8defb8e"
+        },
+        {
+          "path": "chext_scrollbar.css",
+          "size": 615,
+          "sha256": "6e2c266062ab58160772659a7a995e85cf30fdfa7a08a83056b73df3f1ce7293"
+        },
+        {
+          "path": "image/Chrome_IME_Active2X.png",
+          "size": 6673,
+          "sha256": "c21c7b24ceb10b60db60b58f3d2c2bc2e980d9e9d74cc476ad9f247561f2086d"
+        },
+        {
+          "path": "image/Chrome_IME_Inactive2X.png",
+          "size": 6673,
+          "sha256": "5a1b1e67bcc3e9dc678b753d855b779e9def3fc462dd738a81533fd3410c6419"
+        },
+        {
+          "path": "image/google_logo_41.png",
+          "size": 3139,
+          "sha256": "faba68afc8fc0b8f6a9e6290cae1fec0aa9338e14cef4f51a8302b85f1a17ea4"
+        },
+        {
+          "path": "image/ita_sprite8_2x.png",
+          "size": 17942,
+          "sha256": "62c41573d0b5acc34ace27a5ece908aaf923bab068a1c9bfd1bb7f96bc6b585e"
+        },
+        {
+          "path": "image/ita_sprite8.png",
+          "size": 14589,
+          "sha256": "95f2122a0fdeb006bdf1b752aeb4444e5dd48c5288029cee224e4c439dfa8d13"
+        },
+        {
+          "path": "image/pencil.png",
+          "size": 92,
+          "sha256": "6e4086a689dd64ab0e57383319f7814bf22f25f13de3217f4176c739199546b5"
+        },
+        {
+          "path": "image/producticon_48px_active.png",
+          "size": 1123,
+          "sha256": "d090689b24177608016ff006247c03c8319676c41b46e7f413bd52beb1c5acba"
+        },
+        {
+          "path": "image/search_button_normal.png",
+          "size": 3012,
+          "sha256": "ab8fbf7afd28dd9af8be5f7d1bc7be38c7ccc5cca94013173d908318da2a64d4"
+        },
+        {
+          "path": "imeconfigs/am_t_i0_und.js",
+          "size": 678,
+          "sha256": "3b3d35130f0c5321bc886300e0294fe942c3205221594393cbcee4b66618d3b7"
+        },
+        {
+          "path": "imeconfigs/ar_t_i0_und.js",
+          "size": 799,
+          "sha256": "cb3c54f84d9f156a2804eb0cadd147288b01890f4e66531078e60637ef9e62d6"
+        },
+        {
+          "path": "imeconfigs/be_t_i0_und.js",
+          "size": 1377,
+          "sha256": "7866a287c46c075d556547b40c7a3b7f44f2dd2119314ccc52882d59b201dd2a"
+        },
+        {
+          "path": "imeconfigs/bg_t_i0_und.js",
+          "size": 1224,
+          "sha256": "6e0dd12af42fafc03dc4350e4ae5b567cd74471e0a92e131cc27c5d4f17ea1d9"
+        },
+        {
+          "path": "imeconfigs/bn_t_i0_und.js",
+          "size": 3627,
+          "sha256": "a3d6772a461ed2a3d2582cc49567f4e98b2237f2654e10efca3d49d876f7f67a"
+        },
+        {
+          "path": "imeconfigs/de_t_i0_und.js",
+          "size": 2879,
+          "sha256": "db905c6983997fcda6663d3fe7cf347e38c9a731c19ba78d4fd177d4938a8f57"
+        },
+        {
+          "path": "imeconfigs/el_t_i0_und.js",
+          "size": 1684,
+          "sha256": "f181158a55b369095adacfb5a98a9f692b31626170355f835cf6f89037c3bf4d"
+        },
+        {
+          "path": "imeconfigs/en_t_i0_und.js",
+          "size": 2456,
+          "sha256": "34637fcef19448d23e630ce6e0895d1e9389c7ea39d0b30101a9f7e3184e3b2d"
+        },
+        {
+          "path": "imeconfigs/es_t_i0_und.js",
+          "size": 3066,
+          "sha256": "1cce15e0f8b025f563f5d03d7b3c37ffa2b0bb5687893bddb6ae33cb9757ab75"
+        },
+        {
+          "path": "imeconfigs/fa_t_i0_und.js",
+          "size": 1965,
+          "sha256": "a9bf3656da8809fe32f784b60c6464c367aab0b1e2156c12fb8bac8e77f7ed04"
+        },
+        {
+          "path": "imeconfigs/fr_t_i0_und.js",
+          "size": 3178,
+          "sha256": "2cd51d4b277c0223d7955cfe2e50a25882268cc703312fe1e418f62e09806d3d"
+        },
+        {
+          "path": "imeconfigs/gu_t_i0_und.js",
+          "size": 2015,
+          "sha256": "f0a04cf35d89ac4e6e9bdf5b83ac1e7149db669a3123b64e553742aa4a833ba1"
+        },
+        {
+          "path": "imeconfigs/he_t_i0_und.js",
+          "size": 3062,
+          "sha256": "14bcb0324d6e31415ab8f4affc0930571bd8d0a957cb1cdeaa8a21f154903924"
+        },
+        {
+          "path": "imeconfigs/hi_t_i0_und.js",
+          "size": 2646,
+          "sha256": "420d11f54feb9ec6587aeb7c1317dcea636a71fcf53d2e1876d8673b4f5e5fdf"
+        },
+        {
+          "path": "imeconfigs/it_t_i0_und.js",
+          "size": 3003,
+          "sha256": "e8896b12ec24d5f7ce6b4be8f8163d0b2fbf6f5a37be8b97d5c43738b6ad5e2e"
+        },
+        {
+          "path": "imeconfigs/ja_t_ja_hira_i0_und.js",
+          "size": 6518,
+          "sha256": "4f1475bb1c6d9250d875e30d62b584cd0f066558787896997ae47536128948df"
+        },
+        {
+          "path": "imeconfigs/kn_t_i0_und.js",
+          "size": 2269,
+          "sha256": "b7b7d8fb7f4335fa42000eb432ba2fb9e7916df65ee0ae1cb4350584e3b90945"
+        },
+        {
+          "path": "imeconfigs/ml_t_i0_und.js",
+          "size": 2889,
+          "sha256": "b4ce1767688179a022be2530597004128ca787c0b84093111d59bab04e0551c6"
+        },
+        {
+          "path": "imeconfigs/mr_t_i0_und.js",
+          "size": 2698,
+          "sha256": "d0f8545f0c4347c6475014bc76465d7b1bcaa344f7b2614675dd8927516a87dc"
+        },
+        {
+          "path": "imeconfigs/ne_t_i0_und.js",
+          "size": 2704,
+          "sha256": "cc5f051333afdc89a709345e66dd791174c35997811732d483915214810be125"
+        },
+        {
+          "path": "imeconfigs/nl_t_i0_und.js",
+          "size": 2873,
+          "sha256": "c7642e8caaa239c3ad534be309cb040c64d31d682e45406549005586a9d9e5d6"
+        },
+        {
+          "path": "imeconfigs/or_t_i0_und.js",
+          "size": 577,
+          "sha256": "a6ac51546d33bf4297dad0b74f0b553321bf3c903ac3730ee412bfe5559b609f"
+        },
+        {
+          "path": "imeconfigs/pa_t_i0_und.js",
+          "size": 2282,
+          "sha256": "638fa3f91c67caee5531b5f833d3645812f6cbaf19677881177c024aa0991035"
+        },
+        {
+          "path": "imeconfigs/pt_t_i0_und.js",
+          "size": 3043,
+          "sha256": "b48c5644adfa4e9d543bd0336a4609d7622aa8628bbf5933ab8f8aff0b2d7859"
+        },
+        {
+          "path": "imeconfigs/ru_t_i0_und.js",
+          "size": 1410,
+          "sha256": "deeb65107f08b2fc680ede25a34bc531b59ea2a0f0cc275c22343b41127c90e6"
+        },
+        {
+          "path": "imeconfigs/sa_t_i0_und.js",
+          "size": 2379,
+          "sha256": "247a0d7d665d94b979c1613bc49ab96151ee6480a2afc20b2cd05e468a2ac2b0"
+        },
+        {
+          "path": "imeconfigs/si_t_i0_und.js",
+          "size": 577,
+          "sha256": "cebe76951a33acd8524e965985792c2334ef0d2c67fbbbc8ea36603590bda35b"
+        },
+        {
+          "path": "imeconfigs/sr_t_i0_und.js",
+          "size": 1507,
+          "sha256": "c6488bba2f37cff3c21a0d6a29360b65a7acf81ecfffd4648784c5bd42c76d7d"
+        },
+        {
+          "path": "imeconfigs/ta_t_i0_und.js",
+          "size": 3382,
+          "sha256": "05ba3f9d3e3b1b72e94d55bafa98a7ac7ad720259c5aaa53e6755c4b43856113"
+        },
+        {
+          "path": "imeconfigs/te_t_i0_und.js",
+          "size": 2040,
+          "sha256": "70e0f641cbec7d94e0b99156d6c99e9f5334a6371ec0cf52133edbb1057cff98"
+        },
+        {
+          "path": "imeconfigs/th_t_i0_und.js",
+          "size": 574,
+          "sha256": "04468856d81c376cc19d18ac27ed2e4d0081fdc94be6b5a3930933d123c4e475"
+        },
+        {
+          "path": "imeconfigs/ti_t_i0_und.js",
+          "size": 695,
+          "sha256": "901c993d7e551d76b03e44f164e7a75c1d2fdd6419ca4564a0c8dd3db9737d97"
+        },
+        {
+          "path": "imeconfigs/uk_t_i0_und.js",
+          "size": 1421,
+          "sha256": "392b5cca4a0bebb3494320606d5835150d3efd0f8e23e2258b4a78a9089d9ed3"
+        },
+        {
+          "path": "imeconfigs/ur_t_i0_und.js",
+          "size": 2292,
+          "sha256": "4936759b25f52c05787700c54ff64f1ebb1580b798e9bbb55f5bf38628c684af"
+        },
+        {
+          "path": "imeconfigs/vi_t_i0_und.js",
+          "size": 1607,
+          "sha256": "bb910541e88fbab8dc8bb8bf83c1e07eebae832427b5cd98df910e532b809a1d"
+        },
+        {
+          "path": "imeconfigs/yue_hant_t_i0_jyutping.js",
+          "size": 2547,
+          "sha256": "08f1d0d37bcb6900e8262e9076915163284feeba84bdf6e7f55b1c828cdae6a4"
+        },
+        {
+          "path": "imeconfigs/yue_hant_t_i0_und.js",
+          "size": 2542,
+          "sha256": "8c97d2ba67ea22b252164a3049273858b57fed9d2219a99f398d825ddd0c572b"
+        },
+        {
+          "path": "imeconfigs/zh_hans_t_i0_cangjie_1982.js",
+          "size": 2885,
+          "sha256": "7d425fa26205e399a80ce515bca220069dee6f5598b3f7ebd547b6fc5b53de94"
+        },
+        {
+          "path": "imeconfigs/zh_hans_t_i0_cangjie_1987.js",
+          "size": 2884,
+          "sha256": "e50a6b51a3dac74fba1ca10373740c06741c0a8de71de06eb189d3879b2efb81"
+        },
+        {
+          "path": "imeconfigs/zh_hant_t_i0_cangjie_1982.js",
+          "size": 2885,
+          "sha256": "3285c99769499af32f800a80fbbb6cb7ed14fe16010a3a903cb2e957c185e507"
+        },
+        {
+          "path": "imeconfigs/zh_hant_t_i0_cangjie_1987_x_m0_simplified.js",
+          "size": 2901,
+          "sha256": "50fe5c3fcd622af403beb76131bd6d00b81a3fd7d7e8f4313f716b3148a2f02b"
+        },
+        {
+          "path": "imeconfigs/zh_hant_t_i0_cangjie_1987.js",
+          "size": 2885,
+          "sha256": "e3629cea6b3f73630b4c1640bab7c70d36bc99ae4f402a59526ce851bbaa823d"
+        },
+        {
+          "path": "imeconfigs/zh_hant_t_i0_pinyin.js",
+          "size": 2538,
+          "sha256": "06a28e7a51284d6373dad310b96fabd16eb6e00cd4971d5bfc3efaabe8739270"
+        },
+        {
+          "path": "imeconfigs/zh_hant_t_i0_und.js",
+          "size": 3734,
+          "sha256": "c1c72ded3930f5423e32f807b16980dd4fadc26d8060ba6cd1b73284eb68796a"
+        },
+        {
+          "path": "imeconfigs/zh_t_i0_pinyin_x0_shuangpin_abc.js",
+          "size": 2423,
+          "sha256": "4fdb439036784639002882a9e7566f0ee4c787703b9b538fe03ab871b38e5f22"
+        },
+        {
+          "path": "imeconfigs/zh_t_i0_pinyin_x0_shuangpin_flypy.js",
+          "size": 2425,
+          "sha256": "32eef42adc5592ac2d2f503bfbe3f5d7577a3e74a2d522295829cf9123c433c6"
+        },
+        {
+          "path": "imeconfigs/zh_t_i0_pinyin_x0_shuangpin_jiajia.js",
+          "size": 2426,
+          "sha256": "ed2c16bd42d5f0339a62c443f4608d53ed9dea004a12afdfea8ea0c00a4ed3d0"
+        },
+        {
+          "path": "imeconfigs/zh_t_i0_pinyin_x0_shuangpin_ms.js",
+          "size": 2423,
+          "sha256": "e38f864cd28e4a3b7f723ba60033fd7536d2c691159e9f8c0d09b7b2798eea4f"
+        },
+        {
+          "path": "imeconfigs/zh_t_i0_pinyin_x0_shuangpin_ziguang.js",
+          "size": 2428,
+          "sha256": "80690702a446cd373e8f620c954b80f00e84e3d35087edb0893683ae83d5740d"
+        },
+        {
+          "path": "imeconfigs/zh_t_i0_pinyin_x0_shuangpin_ziranma.js",
+          "size": 2427,
+          "sha256": "c543e0aaa9faa6d14e0600d87857cacf84192ab7cc2ff09a85cd882735e44a13"
+        },
+        {
+          "path": "imeconfigs/zh_t_i0_pinyin.js",
+          "size": 2406,
+          "sha256": "746258c34862054edd575f9aa1fa9c450c6d2fc13ed5237567758a4189fcefcf"
+        },
+        {
+          "path": "imeconfigs/zh_t_i0_wubi_1986.js",
+          "size": 2415,
+          "sha256": "28e2d58437a9a8e90e71eac9ae366149b376882fa96391f009ef9a2153a6edac"
+        },
+        {
+          "path": "languagedisplay.js",
+          "size": 639485,
+          "sha256": "dcef8e8fc0ed61d38452424505bd799afbfb690fe910692d94c038679332bcae"
+        },
+        {
+          "path": "layouts/am.js",
+          "size": 16679,
+          "sha256": "bd03c3dd758973b99f21f49de65642b10d911a8e855474bd2295b445743e57f9"
+        },
+        {
+          "path": "layouts/ar.js",
+          "size": 986,
+          "sha256": "10c0ca924ae4586a91db7b2b46196dd6fb423754cc05dcdc49068292c2e1a84a"
+        },
+        {
+          "path": "layouts/as_fonatic.js",
+          "size": 1112,
+          "sha256": "7f27b1fd1a4988306fc4b5523103c5259d67a1f7657326044bd146b8520e96fa"
+        },
+        {
+          "path": "layouts/as_inscript.js",
+          "size": 1012,
+          "sha256": "d9285c818b6a614f5ab1c0ac3ee4d5e82e16e57feacf15904010a0d1e6f65077"
+        },
+        {
+          "path": "layouts/be.js",
+          "size": 1066,
+          "sha256": "b60bc79e859b8c20b3a7c9d65fd1f0f70d054abd8c6ae7a24005e6832b04beb8"
+        },
+        {
+          "path": "layouts/bg_phone.js",
+          "size": 1116,
+          "sha256": "4cf934fad2800163ff0122eae17f638a448a2ca035878e5820fd29604c47d194"
+        },
+        {
+          "path": "layouts/bg.js",
+          "size": 1073,
+          "sha256": "02746c78f61648eab5f1e5d17969e40e94ead6161dd7f5c73baf2195784d20d6"
+        },
+        {
+          "path": "layouts/bn_inscript.js",
+          "size": 1242,
+          "sha256": "0e1db72e76f26fd50aeede681e5143d271380fc6ce6d02c2d16b07955ebaf775"
+        },
+        {
+          "path": "layouts/bn_phone.js",
+          "size": 9520,
+          "sha256": "e950970bbe71349215e65cc0dd09cf7641132e69cdc45d973858df54ca4757c5"
+        },
+        {
+          "path": "layouts/bs.js",
+          "size": 4685,
+          "sha256": "e6c229fd84fcb3d10f2f762777adb9f341af3ca7e807ae2e3cd09da5a789a5d1"
+        },
+        {
+          "path": "layouts/ca.js",
+          "size": 2604,
+          "sha256": "9ab881fad9958cd4b5b281bd84b7bb0d5b7e2517e5ff87cecfc49b2451d34d93"
+        },
+        {
+          "path": "layouts/ccp.js",
+          "size": 2001,
+          "sha256": "6f4d37ea768cab9cdd5d54a3f116cf7b268cae71a7e478343bc42fca4c321bfa"
+        },
+        {
+          "path": "layouts/chr_phone.js",
+          "size": 4114,
+          "sha256": "75ee928b79b64057ebd82f7fa20c96ec1520bfc623ae0677b8e8f4960de510e3"
+        },
+        {
+          "path": "layouts/chr.js",
+          "size": 1538,
+          "sha256": "1f59b935c1b19bdf18626be3e5b5e65368aabfcd06201c6cae8f2caf617eda43"
+        },
+        {
+          "path": "layouts/ckb_ar.js",
+          "size": 785,
+          "sha256": "b03e489372413038f6150bb9b770e9dcdb724c95b8598acc05f26cb1b3e52fa9"
+        },
+        {
+          "path": "layouts/ckb_en.js",
+          "size": 793,
+          "sha256": "1caafb712aa1be40e8f979ba7f0ac26e9121fe529a91a6f4d3abc0db17b795e9"
+        },
+        {
+          "path": "layouts/co_accents.js",
+          "size": 1245,
+          "sha256": "787588cc646b2481492a220a8d757405e203217c0872e311d6c54803a68d03a2"
+        },
+        {
+          "path": "layouts/crk_phone.js",
+          "size": 2748,
+          "sha256": "3511d62a5c8f1f7828debfa39c1497a21a97d9958e771521ded56ff2585851c4"
+        },
+        {
+          "path": "layouts/crm_phone.js",
+          "size": 4879,
+          "sha256": "36a3d85f24cdd2c287693d20be04dbf135cb166ccc710dcb47d2677c54caa1ac"
+        },
+        {
+          "path": "layouts/cs_qwertz.js",
+          "size": 1778,
+          "sha256": "eb4cb0bfc2f92293369bf1375da37c72d23209f329bc0725c72c9ae6f24bd049"
+        },
+        {
+          "path": "layouts/cs.js",
+          "size": 1764,
+          "sha256": "c04960d047518591d8e5663f0b2c48bf9e23480aebb65826156bd50bba49eb4e"
+        },
+        {
+          "path": "layouts/csw_phone_oji.js",
+          "size": 4778,
+          "sha256": "36b9e53167875f9efa5294f9598ac5f54ea268e81056fa61ef296d053838ffce"
+        },
+        {
+          "path": "layouts/csw_phone.js",
+          "size": 4909,
+          "sha256": "ff96bcb1a815680cec26713f84498908ba9b537424096f97d50c45e3137cd0b3"
+        },
+        {
+          "path": "layouts/da.js",
+          "size": 2665,
+          "sha256": "5f5371ed391a899c34f659591aed7f17d455d8ea8cbc9ae1c58b0d4e29a3c36c"
+        },
+        {
+          "path": "layouts/de_accents.js",
+          "size": 2213,
+          "sha256": "2179caf192a18fbae10d320aaae6ff073f2c2d7ec9efa252014d62634fb672f3"
+        },
+        {
+          "path": "layouts/de_ch.js",
+          "size": 2068,
+          "sha256": "d97bc089f768f28a096fe143dbb48d47b9632fc372690ba9ff95f8bc25da57ab"
+        },
+        {
+          "path": "layouts/de.js",
+          "size": 2000,
+          "sha256": "59a2b897a956eb0488d35bf50b290fd37a1138c36bc0ec840d9ea2b5b5338ee8"
+        },
+        {
+          "path": "layouts/deva_phone.js",
+          "size": 10070,
+          "sha256": "c80c48df3da173a66f69384c566c60baa3f566fa21d0006fe6a959a375263f21"
+        },
+        {
+          "path": "layouts/dz.js",
+          "size": 1223,
+          "sha256": "468aa6261702cced708365a43b81e11444f0106f450b51b475a9fba8908766ac"
+        },
+        {
+          "path": "layouts/el.js",
+          "size": 1580,
+          "sha256": "5aeed54c8722e8d4241afc51d8c5043491f1fbed4370900a95c5b450ebb9f9e6"
+        },
+        {
+          "path": "layouts/en_dvorak.js",
+          "size": 374,
+          "sha256": "a7e8108b5ca763532af9319caf322e236b8cf19e7544d6c616984c8039f14692"
+        },
+        {
+          "path": "layouts/en.js",
+          "size": 360,
+          "sha256": "798bd96eb83c16e40fc76e49b6575574b52cf13f5baf662d22c2e918258f8d05"
+        },
+        {
+          "path": "layouts/es_accents.js",
+          "size": 2828,
+          "sha256": "30fa71bb6647acd1c67b76005658ee2fea71d2693c6180f70ec1c08ded5828d8"
+        },
+        {
+          "path": "layouts/es_es.js",
+          "size": 2520,
+          "sha256": "23bb6bd9ef281e31aeb27ee34dd3a0808891091840b1c6e06a3ae589a42a92e0"
+        },
+        {
+          "path": "layouts/et.js",
+          "size": 3008,
+          "sha256": "6f341f442060acb0aed1c8278cf03059263ea83090ce1e3928a1e6656a1802c7"
+        },
+        {
+          "path": "layouts/ethi.js",
+          "size": 16681,
+          "sha256": "ebe8106b0ae78c68e802119942ffee1e5fbf862e0a5979eb1cf3ed84d604413c"
+        },
+        {
+          "path": "layouts/eu.js",
+          "size": 2512,
+          "sha256": "a61e18c1dd6e14a8364fa83f7ff71caa13c5947dfaf47a0c3f36c740acd02fa1"
+        },
+        {
+          "path": "layouts/fa.js",
+          "size": 1078,
+          "sha256": "0b7c80afc8df936498617f33cb963129c907cbf62e0ab3fdc842839f3323d61c"
+        },
+        {
+          "path": "layouts/ff_adlm.js",
+          "size": 8875,
+          "sha256": "5502e471e221aa4d4e266dbc985ea1494b2bb6335ed33cab9f50a7281634feb8"
+        },
+        {
+          "path": "layouts/fi.js",
+          "size": 8403,
+          "sha256": "619b2229852235b438c4e2ab467ea0af3abaa02331dc86da3f3af6a251741743"
+        },
+        {
+          "path": "layouts/fr_accents.js",
+          "size": 2011,
+          "sha256": "69315444c77ccdfa8a1a381e41939b509126091de63b73802d549b69c4d7b48a"
+        },
+        {
+          "path": "layouts/fr.js",
+          "size": 1412,
+          "sha256": "68cc58ec779dfaf932fb44bf357bc72d214b5bcce403aa6bb4acfa490b170854"
+        },
+        {
+          "path": "layouts/fy_accents.js",
+          "size": 690,
+          "sha256": "8a09dd6ba448d18da72edbec80aba0c042c72da5dd8461537a8d8ec725da21bb"
+        },
+        {
+          "path": "layouts/ga_accents.js",
+          "size": 625,
+          "sha256": "897ecbf4cb0e67f9218c443c9fe2dbf5985e2fbc6c84a7c086ffe8605f72968a"
+        },
+        {
+          "path": "layouts/gd_accents.js",
+          "size": 802,
+          "sha256": "98476951f7f1583dea567d5754750507e7f5307a3a1e52ccc1c8b6c23c91db9e"
+        },
+        {
+          "path": "layouts/gl.js",
+          "size": 2511,
+          "sha256": "4aa96f79a9120894993e21ffa655277091a8cdacab69c04767fd70ea4777d76e"
+        },
+        {
+          "path": "layouts/gu_inscript.js",
+          "size": 1254,
+          "sha256": "0e7e8e3710ebcc258f9fc8fdbd6a7261a678380cd1dbb3cd60ad80415f3fae41"
+        },
+        {
+          "path": "layouts/gu_phone.js",
+          "size": 8282,
+          "sha256": "108d0282a9abedd324a981e451532f0870371e67acd48a4a5545a8cdd6539435"
+        },
+        {
+          "path": "layouts/gu_phone2.js",
+          "size": 1363,
+          "sha256": "257af1f5968c08b0f70261d6ac22a81b8c2bdb1f839ae6d2389a6beb5924f9bf"
+        },
+        {
+          "path": "layouts/guru_inscript.js",
+          "size": 1256,
+          "sha256": "2b5e1e4ce5c9195f170e7c1bcca691d737d9e0ba32db45c6a233a7c455727f0c"
+        },
+        {
+          "path": "layouts/guru_phone.js",
+          "size": 9777,
+          "sha256": "405ab04d3abbc7cdfb9a24fdd6babd4df4b2d068e0050df075657aae7c82ae4f"
+        },
+        {
+          "path": "layouts/hangul.js",
+          "size": 3669,
+          "sha256": "eb1eaca9a3cb5f25542119a18ab857b35c8b145a8157b71d3f2dd7f5177ee424"
+        },
+        {
+          "path": "layouts/haw_accents.js",
+          "size": 650,
+          "sha256": "970475cfcc885b14d2b0b837788e2cb98ed771f638acba0d15b02bd41c536155"
+        },
+        {
+          "path": "layouts/haw.js",
+          "size": 397,
+          "sha256": "c245136125e004d337ed52b8faf3f1e64544696add7a13d6b122efa881b35b11"
+        },
+        {
+          "path": "layouts/he.js",
+          "size": 812,
+          "sha256": "9128e05d8ed86df9daf692899e5411fe19431de27dcb3434402712a28314bf49"
+        },
+        {
+          "path": "layouts/hi_phone.js",
+          "size": 1310,
+          "sha256": "ae95c1d7338c109773510ab1fd79daff8522606a6171838bbd8656c191c581a2"
+        },
+        {
+          "path": "layouts/hi.js",
+          "size": 1250,
+          "sha256": "8756644cc3a5eb163ba950b15e6f348b65ba32a9f695b1278ae0035d37953938"
+        },
+        {
+          "path": "layouts/hr.js",
+          "size": 4703,
+          "sha256": "52d0578b1368b68480b304295db1bd9f3826fdfabfd1d02a222dbb8a83d9782f"
+        },
+        {
+          "path": "layouts/hu_101.js",
+          "size": 2198,
+          "sha256": "2c90db6408efbe2c80605ce3e650686fd1f9a8da8f7912042bbd919c19455bce"
+        },
+        {
+          "path": "layouts/hy_east.js",
+          "size": 1265,
+          "sha256": "4b8d1a75c46c9c9a23ab972291b936ac282f68ee1560d79c7fd842d094a29d58"
+        },
+        {
+          "path": "layouts/hy_west.js",
+          "size": 1271,
+          "sha256": "465333147680a60d8b27efe43247b4b003137243233d2189e13a56ec6d4f3cf3"
+        },
+        {
+          "path": "layouts/is.js",
+          "size": 2414,
+          "sha256": "021e1d99a638ea6f07ab40950adad30988ff59a4bb2f75c8e8c3f1bdb80ab201"
+        },
+        {
+          "path": "layouts/it_accents.js",
+          "size": 1647,
+          "sha256": "5b05e82ff290e205ebccf4ea0d73562c246d4707d87c6d6f779ef2b32f14b775"
+        },
+        {
+          "path": "layouts/it.js",
+          "size": 1448,
+          "sha256": "5da8d317e22e5ac5929b43af90061d4356d1bcae94d8fd4d47d5338ed8bac432"
+        },
+        {
+          "path": "layouts/iu_inuktitu.js",
+          "size": 2448,
+          "sha256": "174ab7735f9590f1969e1241a2902813537fb4dc1eda5a9d8020c7b55dba45f6"
+        },
+        {
+          "path": "layouts/iu_nunavik.js",
+          "size": 4614,
+          "sha256": "b1b05657132ecfa475176361ede751649b3476a504305a4ddecc6e3435c0ea47"
+        },
+        {
+          "path": "layouts/iu_nunavut.js",
+          "size": 3868,
+          "sha256": "188a986e1416511f9249f5e9b3d1bd026d57292189a513da817159e968a98197"
+        },
+        {
+          "path": "layouts/iw.js",
+          "size": 812,
+          "sha256": "564003b928d3de8d11da45e5d1f07ee4c2da84c70aa4969756ea1781c4633387"
+        },
+        {
+          "path": "layouts/ka_qwerty.js",
+          "size": 747,
+          "sha256": "764b07bd5e5b2148d64137ce50389cef9ec107363a961cf6a38385316715be53"
+        },
+        {
+          "path": "layouts/ka_typewriter.js",
+          "size": 818,
+          "sha256": "58aadb565b32ddb496441e0e65c8b0291b9b35cfd4339605da497aa132be1542"
+        },
+        {
+          "path": "layouts/kk.js",
+          "size": 1253,
+          "sha256": "3fa150d38e2984f4089f028b000fbd95f28e53748e5d93422e767d076a50368e"
+        },
+        {
+          "path": "layouts/km.js",
+          "size": 1418,
+          "sha256": "66cd3d3ffde201117b8a534c73d9c28caa0a82d863419081d918cee51a800188"
+        },
+        {
+          "path": "layouts/kn_inscript.js",
+          "size": 1222,
+          "sha256": "69df5a4bbf8b57530f9fdddfaaa5434f408554f0ba7d7973f36f60083c103d15"
+        },
+        {
+          "path": "layouts/kn_phone.js",
+          "size": 4872,
+          "sha256": "e7406b2c955c319ea521cc0a2245f979aa3a4bb7e964f2a89992a7152e1011ae"
+        },
+        {
+          "path": "layouts/ko.js",
+          "size": 753,
+          "sha256": "d16ab97a502469ee507de7bb41f55cfd7ad134b7ccc131a5a28658581b68148c"
+        },
+        {
+          "path": "layouts/ku.js",
+          "size": 461,
+          "sha256": "caefdbf069d8a6e0525d15cbf89e667131b74831fe7573ca08e2e12abaa815ea"
+        },
+        {
+          "path": "layouts/ky_cyrl.js",
+          "size": 1084,
+          "sha256": "8587140623fc3b91cf7d4f3913df48965f62b4e11a0d47fbf675e582bde92ba2"
+        },
+        {
+          "path": "layouts/latn_002.js",
+          "size": 9496,
+          "sha256": "0034be25908a4c0b564a759fd7677e29264bd7094e3142699205bddf8dc32507"
+        },
+        {
+          "path": "layouts/lb_accents.js",
+          "size": 549,
+          "sha256": "92022c32b01cd7c982cc4c9c650ab822b7351e13386c00ef32660c5f6617f843"
+        },
+        {
+          "path": "layouts/lis.js",
+          "size": 704,
+          "sha256": "ba18ad1e6518c391b945922b65eda8535e0e3db7b242d19eea0c18eb6e99fe0f"
+        },
+        {
+          "path": "layouts/lo.js",
+          "size": 776,
+          "sha256": "ae536498415093e8c75b35176307aa9abe9e8acbe38804578b6860992d302690"
+        },
+        {
+          "path": "layouts/lt.js",
+          "size": 825,
+          "sha256": "2b958cda401694daced4be12b5af53a70b88d6d52f22424b94ecda5264f53dc1"
+        },
+        {
+          "path": "layouts/lv.js",
+          "size": 2275,
+          "sha256": "7abf4aba7840164b0426dbcc0353ca73eb0c4e58dd3b1258bc1cadcc9dfa371e"
+        },
+        {
+          "path": "layouts/mez.js",
+          "size": 448,
+          "sha256": "aa8124c2810fb3b75c95c45103f0ba605af603b4de933a6e9010ad51b4418ca8"
+        },
+        {
+          "path": "layouts/mi.js",
+          "size": 519,
+          "sha256": "665b9c6d05f4c598341345342a37cadc758d47763fb4284716540d5d719ad228"
+        },
+        {
+          "path": "layouts/mk.js",
+          "size": 1172,
+          "sha256": "a7119cb21c5ecf361adc0275c31e6db3836f2c856766489ee641c199d6ede6c7"
+        },
+        {
+          "path": "layouts/ml_inscript.js",
+          "size": 1312,
+          "sha256": "bbd991185b37d770948023a28f31b0034e2afbd53345ddf5f07e2769a3adace6"
+        },
+        {
+          "path": "layouts/ml_phone.js",
+          "size": 426287,
+          "sha256": "a8a8a3f19cb733f47586c4536d2894b0cb4537583647338cefb59136ff1245ab"
+        },
+        {
+          "path": "layouts/mn_cyrl.js",
+          "size": 1115,
+          "sha256": "af62684273058278ab7f680b002d48eb71a75fde9445f517223ab0a9cb0bef07"
+        },
+        {
+          "path": "layouts/mni_mtei_phone.js",
+          "size": 12001,
+          "sha256": "6ff160ca84f45c86116ca2dddf9d1cd8d4adf0cc286c8cb18c71ad9ba5005414"
+        },
+        {
+          "path": "layouts/mr_phone.js",
+          "size": 1359,
+          "sha256": "adeaf64b30a72d1a9b207b61288222da1cac2d437d7041d7b7539e5d7fd33fb8"
+        },
+        {
+          "path": "layouts/mt.js",
+          "size": 998,
+          "sha256": "96e5d121d046ae492fc7c2530f48a9bfb38ebd07180fdf82395e20236925615a"
+        },
+        {
+          "path": "layouts/my_myansan.js",
+          "size": 1884,
+          "sha256": "c67073777ee9787f708250463c195fe00aa48470d30c4c7dbe18cc6ce852d59e"
+        },
+        {
+          "path": "layouts/my.js",
+          "size": 1781,
+          "sha256": "920cbe943588c41cd29d2cf18ae5e20e1ce9965374325a3209dd1b367bee7479"
+        },
+        {
+          "path": "layouts/myh.js",
+          "size": 884,
+          "sha256": "8c8ac15b47138d6c9db8e8474fc6c99eb52b84378cf4cfa1815a40da9e8ecc4b"
+        },
+        {
+          "path": "layouts/ne_inscript.js",
+          "size": 1121,
+          "sha256": "85cc598c01ab5005265566953b24a29761399985fe946240977da3b0a6a15ce1"
+        },
+        {
+          "path": "layouts/ne_phone.js",
+          "size": 751,
+          "sha256": "eb541a83c97db325b90f95e2406234c5eec28c321bceb8ce3c03caf0aab8f4e6"
+        },
+        {
+          "path": "layouts/nl_accents.js",
+          "size": 3298,
+          "sha256": "0c618b85abe86e079245badcb49d3e746c908c64badab048c4d247ff053090ce"
+        },
+        {
+          "path": "layouts/nl.js",
+          "size": 3052,
+          "sha256": "4401b265786db21b7149f7f35109c8e0503d8b631f758e8cdd43a674ea84ebd6"
+        },
+        {
+          "path": "layouts/no.js",
+          "size": 2638,
+          "sha256": "4ccf373ec8e615992526f9d10b1b76a2cca8aec3aded925ce0bccb8376c05df1"
+        },
+        {
+          "path": "layouts/nv_std.js",
+          "size": 615,
+          "sha256": "cbb9500eb0fd6f93a36aa44e3354d7373f152d799666f15edf0482b5955f17a1"
+        },
+        {
+          "path": "layouts/nv.js",
+          "size": 1162,
+          "sha256": "d893099fe00c75940460dab5eed6918c74b834d899b03fa7f4a3c970523900bf"
+        },
+        {
+          "path": "layouts/oj_ojibwe.js",
+          "size": 2722,
+          "sha256": "e4af87a655e5fe5a852eaecf59bdce676561af9fd9955a19d5ac7bbeca730efd"
+        },
+        {
+          "path": "layouts/oj.js",
+          "size": 2673,
+          "sha256": "04fbcbd054640e519c89a64fa121534ab26ae1069c9346c4781e7ef73fa26e50"
+        },
+        {
+          "path": "layouts/one.js",
+          "size": 1293,
+          "sha256": "154dc0dfbe25f2638a90d0823357a303b4a2a76e0f675afaa5f2ca2f718257c6"
+        },
+        {
+          "path": "layouts/or_inscript.js",
+          "size": 1242,
+          "sha256": "ab39e76e0f2eac49e713c21a698726e3698f08eca30c1dca9b9f6e52e41a98f4"
+        },
+        {
+          "path": "layouts/or_phone.js",
+          "size": 11027,
+          "sha256": "e891540f329cb1eba4ad344bb7e95a23593929acdb06208be3fd83bbd2d3e5d5"
+        },
+        {
+          "path": "layouts/osa.js",
+          "size": 4476,
+          "sha256": "850a0517402fcabc9fb42f2ecac537d2e57e9bd3d031e0fcd45d8eb4a7b6707b"
+        },
+        {
+          "path": "layouts/pl_accents.js",
+          "size": 2385,
+          "sha256": "2780d97941ede7b78c8382154dc169a9b4fd12baa27ea2ca63400c133818721a"
+        },
+        {
+          "path": "layouts/pl.js",
+          "size": 2213,
+          "sha256": "c4d3dbdab06be8bcfd9a4cab347fe6874e18803d34ffd7e01cc42bc9567f2e8f"
+        },
+        {
+          "path": "layouts/prs.js",
+          "size": 928,
+          "sha256": "fdbe4edde4ef4e3fc57a0800106e73ea3ba4ab825fde8db3ca923e7f859bf3cb"
+        },
+        {
+          "path": "layouts/ps.js",
+          "size": 902,
+          "sha256": "866284674c5f2a96db6dfc8caf90fc2375cbb3aefe3217c7c116e3564a0e5687"
+        },
+        {
+          "path": "layouts/pt_br_accents.js",
+          "size": 2974,
+          "sha256": "b7daa84d53a8c7707e73e196f5d5411f8735873e0ecc7bdf292fa9915b55bfc2"
+        },
+        {
+          "path": "layouts/pt_br.js",
+          "size": 2545,
+          "sha256": "97cdf030bd216de1e9047d8957433e002bb4ade615fd08d6db063548e96e268b"
+        },
+        {
+          "path": "layouts/pt_pt_accents.js",
+          "size": 2967,
+          "sha256": "72577524224ea239747794363c74cdcd3b4ac8ed0fef62c01b2ccbcf706a072e"
+        },
+        {
+          "path": "layouts/pt_pt.js",
+          "size": 2538,
+          "sha256": "d84cfe7a3b5db121eef0bcdcd87e3f9c809f89a194aeb480d4a9e07e4665d4a0"
+        },
+        {
+          "path": "layouts/rhg_rohg.js",
+          "size": 1607,
+          "sha256": "f01052d2ab5601403499ac67fa1d6f264370f541208d5eded39fd728e4913548"
+        },
+        {
+          "path": "layouts/ro_sr13392_primary.js",
+          "size": 5580,
+          "sha256": "135ae878ff43f7bd7346093c5915365f4fe2c700417e08532a17f940ac4605b4"
+        },
+        {
+          "path": "layouts/ro_sr13392_secondary.js",
+          "size": 5434,
+          "sha256": "27815bfadb8dbec87fad1f192e68d45a54d7c6bbd641fe715afc144d0bcce872"
+        },
+        {
+          "path": "layouts/ro.js",
+          "size": 5488,
+          "sha256": "c69efc660e2d0e61e9d683d49aa21dd5cc5877148dac87d371d00faabcb81c98"
+        },
+        {
+          "path": "layouts/rom.js",
+          "size": 4714,
+          "sha256": "aafddbf3ae66af2fcb5deb4f12078b2e24a6f2e5fb84b0caacd5fbbced013a49"
+        },
+        {
+          "path": "layouts/ru_phone.js",
+          "size": 1178,
+          "sha256": "c8a1ef8fc1558ac7df138ed898063537b4026a575ab2c8e6b85eed018aebb638"
+        },
+        {
+          "path": "layouts/ru.js",
+          "size": 1907,
+          "sha256": "ba8fb58ec97642b1e8b00709cd3f9fa20cd66cd8bbcf7f7e28f7d7e60264a6a3"
+        },
+        {
+          "path": "layouts/sa_phone.js",
+          "size": 5120,
+          "sha256": "5640d4c23dea3a4e34daedbd808bb9c08bb777667ae17a1095b87de372f9705a"
+        },
+        {
+          "path": "layouts/sd.js",
+          "size": 1899,
+          "sha256": "ee566d52c1b6671812e70bfc3ece37e543ebe2de10a38e62c425bb3c1909ced4"
+        },
+        {
+          "path": "layouts/see.js",
+          "size": 1170,
+          "sha256": "95ffe3eeb1075b31ce75e57102eade5ea74a0756a7225c95ac92c48f1b39381e"
+        },
+        {
+          "path": "layouts/si.js",
+          "size": 1743,
+          "sha256": "46cddda1c33d26d98761ac99aea1358f0e0c7fea75c57d60b586152e66a2ee60"
+        },
+        {
+          "path": "layouts/sk_qwerty.js",
+          "size": 2184,
+          "sha256": "ba12f083d90b968091f877a93e16d42663e4fad513bcb88fc986188e39479b4c"
+        },
+        {
+          "path": "layouts/sk.js",
+          "size": 2167,
+          "sha256": "75a9fdf7dbe0ae04ba4f4232f98d8e501106ec2be3266e24e615caad211ee208"
+        },
+        {
+          "path": "layouts/sl.js",
+          "size": 2091,
+          "sha256": "f77e5085b07170ebf29b28412ee13fb34da8df877b25aceeda84896c2aa260c6"
+        },
+        {
+          "path": "layouts/sm_accents.js",
+          "size": 647,
+          "sha256": "9482449217026ffc080ee3b1dc80493d0db6d1f1b28800ce327e0ea428578e29"
+        },
+        {
+          "path": "layouts/sq.js",
+          "size": 4594,
+          "sha256": "a19ecd749733d9b68a8d653c81fdb96d885a15e37dba001261938df08ccf23ce"
+        },
+        {
+          "path": "layouts/sr_cyrl.js",
+          "size": 1127,
+          "sha256": "12c5ac69432deb9a962a62c69e8ebee7e0fe39ab101b1b6ea298d1c4a745a62c"
+        },
+        {
+          "path": "layouts/sr_latn.js",
+          "size": 2349,
+          "sha256": "86a57dbbe45affe40376ee72b3e4c67dd874f207360b698b8604f74a7f9b1ffa"
+        },
+        {
+          "path": "layouts/srp.js",
+          "size": 4713,
+          "sha256": "20b8d590e12131aae211fa224c64e09af4a4f2991fa6a3018e6b457a7cd2aef3"
+        },
+        {
+          "path": "layouts/sv.js",
+          "size": 2568,
+          "sha256": "dc5e52dd2039ef46a5d9ea0334f0e06438e0a2d2e752c2d3ed7734030bb90a4c"
+        },
+        {
+          "path": "layouts/ta_inscript.js",
+          "size": 1242,
+          "sha256": "afc480e7053b1e91ffcbd6b5e2d51843de20c1a51d14ebec3cf2b5add441e3e4"
+        },
+        {
+          "path": "layouts/ta_itrans.js",
+          "size": 1582,
+          "sha256": "483f3744b1bf1eac7a87edf16b9a33952d4e7951f3392aae3e04bea5e368fb78"
+        },
+        {
+          "path": "layouts/ta_phone.js",
+          "size": 4773,
+          "sha256": "f5f90999a0b0ef85d126b6d9afa0791f8e5e949aa994d8b07d447ff89fbf3e97"
+        },
+        {
+          "path": "layouts/ta_tamil99.js",
+          "size": 1146,
+          "sha256": "08759cf981609ab7bc8f268bac7a5dc4cfd4e8b8f48c3e3161814628f1b54263"
+        },
+        {
+          "path": "layouts/ta_typewriter.js",
+          "size": 853,
+          "sha256": "68da328dc3f737ccde271906fb2b754bc4b7035b629cc063f086bd48afd3cc0b"
+        },
+        {
+          "path": "layouts/te_inscript.js",
+          "size": 1248,
+          "sha256": "f9de3a35f9e304f01ea056ce7f226f9699920c550517f338fc52be3cc6e3a21f"
+        },
+        {
+          "path": "layouts/te_phone.js",
+          "size": 4671,
+          "sha256": "cd21d399eaa3b4d269fcd793cf1ae9f305624596acbacf3242d27aa95b9bc2e3"
+        },
+        {
+          "path": "layouts/tg.js",
+          "size": 1101,
+          "sha256": "2b2b627ea776665eb319097639a261a452627095229ffda7606f59e6b59a7a64"
+        },
+        {
+          "path": "layouts/th_pattajoti.js",
+          "size": 721,
+          "sha256": "110ebba4f7e3e788a0ea371df76678e0794556ea3569fc28b42fe41e3868b85e"
+        },
+        {
+          "path": "layouts/th_tis.js",
+          "size": 713,
+          "sha256": "e42f5cd0caf51a26e08b8b7b7850444fda9d57949b17d00aff79751341efbf74"
+        },
+        {
+          "path": "layouts/th.js",
+          "size": 1315,
+          "sha256": "2bcea74d3572b434d1f3457e3d90c6d7fe98085ec10492c13efca6cf1742ebdc"
+        },
+        {
+          "path": "layouts/tr_f_accents.js",
+          "size": 2020,
+          "sha256": "77c57bfa7a9fcd3087782e7e151e5b1a47bbec6035deb92012815916b08e8808"
+        },
+        {
+          "path": "layouts/tr_f.js",
+          "size": 1705,
+          "sha256": "44965d69017e6d9f7234b6e0d6040c341bbfbfdd7e25f5a870f62a4dce1baefe"
+        },
+        {
+          "path": "layouts/tr_q_accents.js",
+          "size": 1891,
+          "sha256": "5e161b15beced144c985b7f47b7495c808ee0f149755d4040492b4618f2860e0"
+        },
+        {
+          "path": "layouts/tr_q.js",
+          "size": 1575,
+          "sha256": "6c87a7e8750c2c620fff41d3195567f126d4f1914bf144a542aeed5ba45a636f"
+        },
+        {
+          "path": "layouts/tt.js",
+          "size": 1586,
+          "sha256": "dc099add2844fc095f54967968a2828eedb0b0554b0f1971685889e3029bd244"
+        },
+        {
+          "path": "layouts/ug.js",
+          "size": 592,
+          "sha256": "912b69967776ca769f8274ec607c42263a3187f13d5efd8bbe2ab4bbea749504"
+        },
+        {
+          "path": "layouts/uk_101.js",
+          "size": 1154,
+          "sha256": "7e111652bdf9eed98f52f76e3c2bb52dcd7851b5ad630638d249884eea363e87"
+        },
+        {
+          "path": "layouts/ur.js",
+          "size": 1076,
+          "sha256": "5eaeee89c9e75735501039e5675052cdf29e19795fd6c496ce6d67aa2879a0bd"
+        },
+        {
+          "path": "layouts/us_intl.js",
+          "size": 1654,
+          "sha256": "6fbac5d8bdea4f2de325db7f9941196675f4f6d1ff6e8820edbb02778f3bdc81"
+        },
+        {
+          "path": "layouts/uz_cyrl_phone.js",
+          "size": 1092,
+          "sha256": "4c73cdd272334519bd4bc4fa86e3341045e0fda7c312272d51a63d663c60e6ba"
+        },
+        {
+          "path": "layouts/uz_cyrl_type.js",
+          "size": 1103,
+          "sha256": "7419a36d3fab07667e933becb572ea5fbe155953c03730bd97a211f3c6462964"
+        },
+        {
+          "path": "layouts/uz_latn.js",
+          "size": 486,
+          "sha256": "e49f4d53f7f7f4b1827b87dd76c306a053815e9030b45c691fe31533b4bfb34b"
+        },
+        {
+          "path": "layouts/uzs.js",
+          "size": 893,
+          "sha256": "cdae1233735481a4bbafce7d3fbffbdfd25a4f00ba5e07702b39fe51b35f67f7"
+        },
+        {
+          "path": "layouts/vi_tcvn.js",
+          "size": 4999,
+          "sha256": "37a5477a77c5b7b766cc7ac1e8ebaf08c181fdc87d34e0f2d49b0e03e8421d4c"
+        },
+        {
+          "path": "layouts/vi_telex.js",
+          "size": 72301,
+          "sha256": "5b31577ad9b067574cdc3c44967e604e92368a960229a136dd51e0e8654076ee"
+        },
+        {
+          "path": "layouts/vi_viqr.js",
+          "size": 804,
+          "sha256": "8724f3c833edf2538dfb7ae1ffda5432bfe4c30e421bf35a067edad818776c7d"
+        },
+        {
+          "path": "layouts/vi_vni.js",
+          "size": 2136,
+          "sha256": "f6f7a317da6b603ed549e0a756145d2cfec6fc6e3acbf40643d1c9fa8ee8a39e"
+        },
+        {
+          "path": "layouts/win.js",
+          "size": 1248,
+          "sha256": "6a680575ac26df2afdbc6ce97740a4a0fdc6de36fc442ce77f821034199b5567"
+        },
+        {
+          "path": "layouts/yi.js",
+          "size": 1192,
+          "sha256": "87c312309f2778d9160918972c04f69f1697737653857c7b7578d3c69fdfb26c"
+        },
+        {
+          "path": "layouts/yo_ng.js",
+          "size": 688,
+          "sha256": "648189fa2f59afa2f4acfa014c0e9ca4d37b26f649b04c6ff4358b80d1d4c961"
+        },
+        {
+          "path": "manifest.json",
+          "size": 1739,
+          "sha256": "10b517b2d4fb9c281911600f2a9769a775b016b18c8380b51b9b7501d02efae9"
+        },
+        {
+          "path": "offscreen.html",
+          "size": 119,
+          "sha256": "eb335a9d6f4b51b1de72c2161fb59efdde7d43881404e882a4754b80c0b71acf"
+        },
+        {
+          "path": "offscreen.js",
+          "size": 127,
+          "sha256": "05270de38058e59f9b5d9ff5d6e92c0af5565f91ebf09377933e23865f81aa19"
+        },
+        {
+          "path": "options.html",
+          "size": 2058,
+          "sha256": "764dfcb9d0be41225c32233287fce5f1284ff6803c77cf72825fa62377a9a121"
+        },
+        {
+          "path": "popup.html",
+          "size": 426,
+          "sha256": "1d81337c34b53fe7ed35de8140d14c4b74e4ee43f893a3960c008e9960cf9f6f"
+        },
+        {
+          "path": "vk_css_bin.css",
+          "size": 6387,
+          "sha256": "3493c91e646fb8967b94cb8aafb6dc552509800c0f008f202595d1fb3951bcd1"
+        }
+      ],
+      "manifest": "{\n  \"update_url\": \"https://clients2.google.com/service/update2/crx\",\n  \"name\": \"__MSG_inputtool_title__\",\n  \"description\": \"__MSG_inputtool_description__\",\n  \"default_locale\": \"en\",\n  \"background\": {\n    \"service_worker\": \"chext_backgroundpage.js\"\n  },\n  \"action\": {\n    \"default_icon\": {\n      \"16\": \"image/producticon_48px_active.png\",\n      \"32\": \"image/producticon_48px_active.png\"\n    },\n    \"default_title\": \"__MSG_inputtool_title__\",\n    \"default_popup\": \"popup.html\"\n  },\n  \"icons\": {\n    \"16\": \"image/producticon_48px_active.png\",\n    \"32\": \"image/producticon_48px_active.png\",\n    \"48\": \"image/producticon_48px_active.png\",\n    \"128\": \"image/producticon_48px_active.png\"\n  },\n  \"content_scripts\": [\n    {\n      \"matches\": [\"http://*/*\", \"https://*/*\"],\n      \"js\": [\"chext_loader.js\"],\n      \"all_frames\": true\n    },\n    {\n      \"matches\": [\"http://*/*\", \"https://*/*\"],\n      \"js\": [\"chext_driver.js\"]\n    }\n  ],\n  \"web_accessible_resources\": [\n    {\n      \"resources\": [\"*.js\", \"*.css\", \"*.png\", \"*.gif\"],\n      \"matches\": [\"<all_urls>\"]\n    }\n  ],\n  \"options_ui\": {\n    \"page\": \"options.html\"\n  },\n  \"permissions\": [\n    \"offscreen\",\n    \"tabs\",\n    \"storage\",\n    \"scripting\"\n  ],\n  \"host_permissions\": [\"http://*/*\", \"https://*/*\"],\n  \"commands\": {\n    \"toggle\": {\n      \"suggested_key\": {\n        \"default\": \"Alt+Shift+T\"\n      },\n      \"description\": \"__MSG_toggle_input_tool__\"\n    },\n    \"next\": {\n      \"suggested_key\": {\n        \"default\": \"Alt+Shift+N\"\n      },\n      \"description\": \"__MSG_select_next_input_tool__\"\n    },\n    \"revert\": {\n      \"suggested_key\": {\n        \"default\": \"Alt+Shift+R\"\n      },\n      \"description\": \"__MSG_revert_last_input_tool__\"\n    }\n  },\n  \"version\": \"110\",\n  \"manifest_version\": 3\n}",
+      "review": null,
+      "addresses": [],
+      "coverage": {
+        "scripts": 226,
+        "parsed": 226,
+        "textOnly": [],
+        "addressLists": [],
+        "skipped": [],
+        "libraryDataFrom": "2026-12-22"
+      }
+    }
+  ]
+}

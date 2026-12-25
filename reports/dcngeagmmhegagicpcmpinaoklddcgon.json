@@ -1,0 +1,957 @@
+{
+  "$schema": "https://fossick.middler.io/schema/results-1.json",
+  "schema": "fossick.results/1",
+  "tool": "Fossick 0.2.0",
+  "exported": "2026-12-25T21:59:17.263Z",
+  "count": 1,
+  "results": [
+    {
+      "schema": "fossick.report/1",
+      "tool": "Fossick 0.2.0",
+      "analysedAt": "2026-12-25T21:59:14.417Z",
+      "identity": {
+        "id": "dcngeagmmhegagicpcmpinaoklddcgon",
+        "name": "Web PKI",
+        "version": "2.18.3",
+        "description": "Use digital certificates in web pages. Requires the free Web PKI native component (separate download) to access certificates.",
+        "author": "",
+        "homepage": null,
+        "manifestVersion": 3,
+        "browser": "chromium",
+        "icon": "data:image/png;base64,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"
+      },
+      "level": "moderate",
+      "access": {
+        "score": 43,
+        "level": "moderate",
+        "raw": 56,
+        "parts": [
+          {
+            "category": "permissions",
+            "severity": "high",
+            "points": 36,
+            "share": 28
+          },
+          {
+            "category": "content-scripts",
+            "severity": "high",
+            "points": 20,
+            "share": 15
+          }
+        ]
+      },
+      "code": {
+        "score": 30,
+        "level": "moderate",
+        "raw": 36,
+        "parts": [
+          {
+            "category": "libraries",
+            "severity": "high",
+            "points": 20,
+            "share": 17
+          },
+          {
+            "category": "behaviour",
+            "severity": "medium",
+            "points": 14,
+            "share": 11
+          },
+          {
+            "category": "network",
+            "severity": "low",
+            "points": 2,
+            "share": 2
+          }
+        ]
+      },
+      "decision": null,
+      "signature": {
+        "status": "store",
+        "signedBy": "Chrome Web Store",
+        "summary": "Signatures verified. Published through Chrome Web Store and unchanged since."
+      },
+      "source": {
+        "name": "dcngeagmmhegagicpcmpinaoklddcgon.crx",
+        "kind": "crx",
+        "size": 734567,
+        "sha256": "07b3e9bf1e8eace83ff200a74e65364aa8165c3814e7b3618f4840b6a4f92422"
+      },
+      "listing": {
+        "store": "chrome",
+        "url": "https://chromewebstore.google.com/detail/dcngeagmmhegagicpcmpinaoklddcgon",
+        "name": "Web PKI",
+        "publisher": null,
+        "users": "4,000,000",
+        "rating": "3.4",
+        "updated": null
+      },
+      "capabilities": [
+        "Run its own code on every page you visit",
+        "Exchange messages with a program installed on the computer, outside the browser sandbox",
+        "Start, watch and change downloads",
+        "See the address and title of every open tab"
+      ],
+      "findings": [
+        {
+          "id": "permission:nativeMessaging",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "high",
+          "points": 20,
+          "title": "Can exchange messages with a program installed on the computer",
+          "detail": "Exchange messages with a program installed on the computer, outside the browser sandbox.",
+          "api": "nativeMessaging",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 26,
+              "column": 3,
+              "offset": 1049,
+              "length": 17,
+              "excerpt": "\"nativeMessaging\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "content-all",
+          "axis": "access",
+          "category": "content-scripts",
+          "severity": "high",
+          "points": 20,
+          "title": "Runs its own code on every page",
+          "detail": "Content scripts load automatically on each matching page and can read what is shown and typed there.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 15,
+              "column": 2,
+              "offset": 817,
+              "length": 17,
+              "excerpt": "\"content_scripts\": ["
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "library:@angular/core@17.3.12",
+          "axis": "code",
+          "category": "libraries",
+          "severity": "high",
+          "points": 20,
+          "title": "@angular/core 17.3.12 has 6 known vulnerabilities",
+          "detail": "A Cross-Site Scripting (XSS) vulnerability exists in Angular's internationalization (i18n) pipeline where HTML from translated ICU messages is not properly sanitized. If an attacker can compromise a translation file, malicious content can be injected into the application and execute arbitrary JavaScript in the user's browser.. Whether it can be exploited here depends on how the library is used.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "main.js",
+              "line": null,
+              "column": null,
+              "offset": null,
+              "length": null,
+              "excerpt": "Found by file content"
+            }
+          ],
+          "links": [
+            "https://github.com/angular/angular/security/advisories/GHSA-prjf-86w9-mfqv",
+            "https://github.com/angular/angular/pull/67183",
+            "https://github.com/angular/angular/commit/306f367899dfc2e04238fecd3455547b5d54075d",
+            "https://github.com/angular/angular/security/advisories/GHSA-g93w-mfhg-p222",
+            "https://github.com/angular/angular/pull/67541"
+          ]
+        },
+        {
+          "id": "permission:downloads",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can start, watch and change downloads",
+          "detail": "Start, watch and change downloads.",
+          "api": "downloads",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 28,
+              "column": 3,
+              "offset": 1085,
+              "length": 11,
+              "excerpt": "\"downloads\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:tabs",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can see the address and title of every open tab",
+          "detail": "See the address and title of every open tab.",
+          "api": "tabs",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 29,
+              "column": 3,
+              "offset": 1101,
+              "length": 6,
+              "excerpt": "\"tabs\""
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "native-message",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "medium",
+          "points": 8,
+          "title": "Talks to a program on the computer",
+          "detail": "Find out which program this is and review it as well. Fossick can only see the extension's side.",
+          "api": null,
+          "attack": null,
+          "count": 2,
+          "evidence": [
+            {
+              "path": "event-page.js",
+              "line": 1,
+              "column": 7810,
+              "offset": 7809,
+              "length": 52,
+              "excerpt": "…connectToNativePrivate(e){e.nativePort=browser.runtime.connectNative(nativeApplicationName),e.nativePort.onMessage.addListener(function(t){onNativeMessage(e,t)}),e.nativePort.onDi…"
+            },
+            {
+              "path": "event-page.js",
+              "line": 1,
+              "column": 8146,
+              "offset": 8145,
+              "length": 52,
+              "excerpt": "…t=nativePool[e.domain];t||((t={}).port=browser.runtime.connectNative(nativeApplicationName),t.refCount=0,t.shutdownTimeoutId=null,t.port.onMessage.addListener(function(t){onNative…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "look-alike",
+          "axis": "code",
+          "category": "network",
+          "severity": "low",
+          "points": 2,
+          "title": "Outside address that resembles the extension's own name",
+          "detail": "Attackers register names like the developer's to blend in. Check that these belong to the developer: get.webpkiplugin.com.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "event-page.js",
+              "line": null,
+              "column": null,
+              "offset": null,
+              "length": null,
+              "excerpt": "https://get.webpkiplugin.com/"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "html-sink",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Writes HTML built at run time",
+          "detail": "If page or server content reaches innerHTML unfiltered, it can lead to script injection. Common in ordinary code, so treat this as a pointer for manual review.",
+          "api": null,
+          "attack": null,
+          "count": 2,
+          "evidence": [
+            {
+              "path": "main.js",
+              "line": 16,
+              "column": 30969,
+              "offset": 118682,
+              "length": 17,
+              "excerpt": "…cument.createElement(\"template\");return r.innerHTML=Ku(e),r}};function aF(){try{return!!new window.DOMParser().parseFromString(Ku(\"\"),\"text/html\")}catch{return!1}}var sF=/^(?!javas…"
+            },
+            {
+              "path": "main.js",
+              "line": 22,
+              "column": 97147,
+              "offset": 801494,
+              "length": 13,
+              "excerpt": "…t n=this._document.createElement(\"DIV\");n.innerHTML=t;let o=n.querySelector(\"svg\");if(!o)throw Error(\"<svg> tag not found\");return o}_toSvgElement(t){let n=this._svgElementFromStri…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "key-listener",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Listens for key presses",
+          "detail": "Most often used for keyboard shortcuts. It matters more in a script that runs on every page.",
+          "api": null,
+          "attack": null,
+          "count": 5,
+          "evidence": [
+            {
+              "path": "main.js",
+              "line": 17,
+              "column": 81763,
+              "offset": 311771,
+              "length": 48,
+              "excerpt": "…),t.isBrowser&&n.runOutsideAngular(()=>{o.addEventListener(\"keydown\",this._onKeydown,ws),o.addEventListener(\"mousedown\",this._onMousedown,ws),o.addEventListener(\"touchstart\",this._…"
+            },
+            {
+              "path": "main.js",
+              "line": 17,
+              "column": 185928,
+              "offset": 415936,
+              "length": 69,
+              "excerpt": "…tener(\"keydown\",this._keydownListener)):this._document.body.addEventListener(\"keydown\",this._keydownListener),this._isAttached=!0)}detach(){this._isAttached&&(this._document.body.r…"
+            },
+            {
+              "path": "main.js",
+              "line": 17,
+              "column": 185857,
+              "offset": 415865,
+              "length": 69,
+              "excerpt": "…Zone?this._ngZone.runOutsideAngular(()=>this._document.body.addEventListener(\"keydown\",this._keydownListener)):this._document.body.addEventListener(\"keydown\",this._keydownListener)…"
+            },
+            {
+              "path": "main.js",
+              "line": 20,
+              "column": 189732,
+              "offset": 687085,
+              "length": 64,
+              "excerpt": "…this.id,n.IOS&&h.runOutsideAngular(()=>{t.nativeElement.addEventListener(\"keyup\",this._iOSKeyupListener)}),this._errorStateTracker=new mo(c,o,s,a,this.stateChanges),this._isServer=…"
+            },
+            {
+              "path": "scripts/sjcl.js",
+              "line": 1109,
+              "column": 7,
+              "offset": 33486,
+              "length": 81,
+              "excerpt": "window.addEventListener(\"keypress\", this._eventListener.keyboardCollector, false);"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "message-no-origin",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Accepts window messages without an obvious origin check",
+          "detail": "Any page or frame can post a message. The handler doesn't appear to check who sent it.",
+          "api": null,
+          "attack": null,
+          "count": 3,
+          "evidence": [
+            {
+              "path": "scripts/content-script.js",
+              "line": 32,
+              "column": 9,
+              "offset": 906,
+              "length": 212,
+              "excerpt": "window.addEventListener('message', function (event) {"
+            },
+            {
+              "path": "scripts/forge.min.js",
+              "line": 1,
+              "column": 23330,
+              "offset": 23329,
+              "length": 119,
+              "excerpt": "…reateObjectURL(new Blob([\"(\",function(){self.addEventListener(\"message\",(function(e){for(var t=Date.now(),r=t+4;Date.now()<r;);self.postMessage({st:t,et:r})}))}.toString(),\")()\"],{…"
+            },
+            {
+              "path": "scripts/forge.min.js",
+              "line": 1,
+              "column": 210925,
+              "offset": 210924,
+              "length": 164,
+              "excerpt": "…e){if(e===self)t.seedFile=function(e,t){self.addEventListener(\"message\",(function e(r){var a=r.data;a.forge&&a.forge.prng&&(self.removeEventListener(\"message\",e),t(a.forge.prng.err…"
+            }
+          ],
+          "links": []
+        }
+      ],
+      "permissions": [
+        {
+          "name": "nativeMessaging",
+          "severity": "high",
+          "summary": "Exchange messages with a program installed on the computer, outside the browser sandbox.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "downloads",
+          "severity": "medium",
+          "summary": "Start, watch and change downloads.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "tabs",
+          "severity": "medium",
+          "summary": "See the address and title of every open tab.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        },
+        {
+          "name": "storage",
+          "severity": "info",
+          "summary": "Save its own settings.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        }
+      ],
+      "hosts": [
+        {
+          "pattern": "http://*/*",
+          "scope": "all",
+          "host": "every site",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "https://*/*",
+          "scope": "all",
+          "host": "every site",
+          "sensitive": null,
+          "from": "content script"
+        }
+      ],
+      "contentScripts": [
+        {
+          "matches": [
+            "http://*/*",
+            "https://*/*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "scripts/content-script.js"
+          ],
+          "css": [],
+          "runAt": "document_idle",
+          "allFrames": true,
+          "world": "ISOLATED",
+          "scope": "all"
+        }
+      ],
+      "csp": [
+        {
+          "scope": "extension pages",
+          "declared": false,
+          "raw": "script-src 'self'; object-src 'self'",
+          "directives": [
+            {
+              "name": "script-src",
+              "values": [
+                "'self'"
+              ]
+            },
+            {
+              "name": "object-src",
+              "values": [
+                "'self'"
+              ]
+            }
+          ]
+        }
+      ],
+      "endpoints": [
+        {
+          "host": "aka.ms",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://aka.ms/signalr-core-differences"
+          ],
+          "files": [
+            "scripts/signalr.min.js"
+          ]
+        },
+        {
+          "host": "chromewebstore.google.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://chromewebstore.google.com/detail/"
+          ],
+          "files": [
+            "event-page.js"
+          ]
+        },
+        {
+          "host": "cloud.lacunasoftware.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://cloud.lacunasoftware.com/"
+          ],
+          "files": [
+            "event-page.js"
+          ]
+        },
+        {
+          "host": "demos.lacunasoftware.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://demos.lacunasoftware.com/demos/pdf-signature"
+          ],
+          "files": [
+            "main.js"
+          ]
+        },
+        {
+          "host": "fx.lacunasoftware.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://fx.lacunasoftware.com/api/home-data?code=VGc6L0JxptpjgJXKLyWu11e9G07OgvrG5FBXte6Smeyo3tmc6Phcyw==",
+            "https://fx.lacunasoftware.com/api/about-action?code=pD4PKm7sdzvB7vv7I8f/HOT1/PBTE2Bk3WxwlUWlSxI4gE5Bf3ei8Q=="
+          ],
+          "files": [
+            "event-page.js",
+            "main.js"
+          ]
+        },
+        {
+          "host": "g.co",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://g.co/ng/security"
+          ],
+          "files": [
+            "main.js"
+          ]
+        },
+        {
+          "host": "get.webpkiplugin.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://get.webpkiplugin.com/",
+            "https://get.webpkiplugin.com/*"
+          ],
+          "files": [
+            "event-page.js",
+            "main.js",
+            "scripts/lib.js"
+          ]
+        },
+        {
+          "host": "getwebpkibeta.lacunasoftware.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://getwebpkibeta.lacunasoftware.com/"
+          ],
+          "files": [
+            "event-page.js"
+          ]
+        },
+        {
+          "host": "lacunasoftware.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://lacunasoftware.com/"
+          ],
+          "files": [
+            "main.js"
+          ]
+        },
+        {
+          "host": "pki.rest",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://pki.rest/"
+          ],
+          "files": [
+            "event-page.js"
+          ]
+        },
+        {
+          "host": "restpki.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://restpki.com/"
+          ],
+          "files": [
+            "event-page.js"
+          ]
+        },
+        {
+          "host": "restpki.lacunasoftware.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://restpki.lacunasoftware.com/"
+          ],
+          "files": [
+            "event-page.js"
+          ]
+        },
+        {
+          "host": "restpkibeta.azurewebsites.net",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://restpkibeta.azurewebsites.net/"
+          ],
+          "files": [
+            "event-page.js"
+          ]
+        },
+        {
+          "host": "www.restpki.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.restpki.com/"
+          ],
+          "files": [
+            "event-page.js"
+          ]
+        },
+        {
+          "host": "www.w3.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "http://www.w3.org/2000/svg",
+            "http://www.w3.org/1999/xhtml",
+            "http://www.w3.org/1999/xlink",
+            "http://www.w3.org/XML/1998/namespace",
+            "http://www.w3.org/2000/xmlns/"
+          ],
+          "files": [
+            "main.js"
+          ]
+        }
+      ],
+      "libraries": [
+        {
+          "name": "@angular/core",
+          "version": "17.3.12",
+          "path": "main.js",
+          "detectedBy": "file content",
+          "vulnerabilities": [
+            {
+              "severity": "high",
+              "summary": "A Cross-Site Scripting (XSS) vulnerability exists in Angular's internationalization (i18n) pipeline where HTML from translated ICU messages is not properly sanitized. If an attacker can compromise a translation file, malicious content can be injected into the application and execute arbitrary JavaScript in the user's browser.",
+              "ids": [
+                "CVE-2026-27970",
+                "GHSA-prjf-86w9-mfqv"
+              ],
+              "links": [
+                "https://github.com/angular/angular/security/advisories/GHSA-prjf-86w9-mfqv",
+                "https://github.com/angular/angular/pull/67183",
+                "https://github.com/angular/angular/commit/306f367899dfc2e04238fecd3455547b5d54075d"
+              ],
+              "below": "18.2.15"
+            },
+            {
+              "severity": "high",
+              "summary": "A Cross-Site Scripting (XSS) vulnerability exists in Angular's runtime and compiler when security-sensitive attributes (such as href) are marked for internationalization with i18n-<attribute>. This combination bypasses Angular's built-in sanitization, allowing attacker-controlled data bound to those attributes to inject and execute malicious JavaScript.",
+              "ids": [
+                "CVE-2026-32635",
+                "GHSA-g93w-mfhg-p222"
+              ],
+              "links": [
+                "https://github.com/angular/angular/security/advisories/GHSA-g93w-mfhg-p222",
+                "https://github.com/angular/angular/pull/67541",
+                "https://github.com/angular/angular/pull/67561"
+              ],
+              "below": "18.2.15"
+            },
+            {
+              "severity": "high",
+              "summary": "Angular Client Hydration DOM Clobbering & Response-Cache Poisoning",
+              "ids": [
+                "CVE-2026-54267",
+                "GHSA-rgjc-h3x7-9mwg"
+              ],
+              "links": [
+                "https://github.com/angular/angular/security/advisories/GHSA-rgjc-h3x7-9mwg",
+                "https://github.com/angular/angular/pull/69064",
+                "https://github.com/angular/angular/commit/6bde84fa8e6a5770b54040fbbc9bf10d5d0386fa"
+              ],
+              "below": "19.2.26"
+            },
+            {
+              "severity": "medium",
+              "summary": "@angular/core: Angular Template and Dynamic Component Namespace Bypass leading to Cross-Site Scripting (XSS)",
+              "ids": [
+                "CVE-2026-52725",
+                "GHSA-692r-grfm-v8x7"
+              ],
+              "links": [
+                "https://github.com/angular/angular/security/advisories/GHSA-692r-grfm-v8x7",
+                "https://github.com/angular/angular/pull/68686",
+                "https://github.com/angular/angular/pull/68713"
+              ],
+              "below": "18.2.15"
+            },
+            {
+              "severity": "medium",
+              "summary": "Angular: Template and Attribute Namespace Sanitization Bypass (XSS)",
+              "ids": [
+                "CVE-2026-50557",
+                "GHSA-f3m7-gqxr-g87x"
+              ],
+              "links": [
+                "https://github.com/angular/angular/security/advisories/GHSA-f3m7-gqxr-g87x",
+                "https://github.com/angular/angular/pull/68689",
+                "https://github.com/angular/angular/pull/68868"
+              ],
+              "below": "18.2.15"
+            },
+            {
+              "severity": "medium",
+              "summary": "Angular: Sanitization bypass via directive host bindings on concrete host elements in @angular/core and @angular/compiler",
+              "ids": [
+                "CVE-2026-88057",
+                "GHSA-hh8m-fm6v-7cvg"
+              ],
+              "links": [
+                "https://github.com/angular/angular/security/advisories/GHSA-hh8m-fm6v-7cvg",
+                "https://github.com/angular/angular/issues/69550",
+                "https://github.com/angular/angular/pull/69558"
+              ],
+              "below": "19.2.26"
+            }
+          ]
+        }
+      ],
+      "files": [
+        {
+          "path": "_locales/en/messages.json",
+          "size": 7446,
+          "sha256": "7f6b253648276748db5e1f23f494e2487ea0b00825266c560111377c43c45864"
+        },
+        {
+          "path": "_locales/es/messages.json",
+          "size": 7959,
+          "sha256": "fee9d96b8e579bc5e30a202e3f00ea8211f39a53f3e857eef18107d4b11ca36e"
+        },
+        {
+          "path": "_locales/it/messages.json",
+          "size": 7915,
+          "sha256": "49e5cd05ae0ee5876eb2e00fe9bc3941e2c9857354ce719b851533746aedd08a"
+        },
+        {
+          "path": "_locales/pt/messages.json",
+          "size": 7945,
+          "sha256": "50af0171797ecb2e9d0b10dfe3319c7186c914c330a516cf6e12a16fe0f3a98c"
+        },
+        {
+          "path": "_metadata/verified_contents.json",
+          "size": 5139,
+          "sha256": "7f0b20b73a7655ad77c4c9a6c8b42274806129ce97a923820d58840c31c4eabc"
+        },
+        {
+          "path": "3rdpartylicenses.txt",
+          "size": 20978,
+          "sha256": "22bf491efee289b581e50750282ee4b168cd788e424e96b430308d5c770067d2"
+        },
+        {
+          "path": "event-page.js",
+          "size": 65761,
+          "sha256": "babd688ff183033991df1cebfb07898f498e23235b079484d6007b7765f14558"
+        },
+        {
+          "path": "fonts/exo2-latin-ext.woff2",
+          "size": 30832,
+          "sha256": "a3b66800e9aa36bd8f3cc59f29024c9e063a2ac607d955dd27e149c29cac8410"
+        },
+        {
+          "path": "fonts/exo2-latin.woff2",
+          "size": 40896,
+          "sha256": "4a259dde317e08aa5d37e6eb684e222ae833516b2a0fccba36ee5e36224f16be"
+        },
+        {
+          "path": "fonts/material-icons.woff2",
+          "size": 128352,
+          "sha256": "8265f64786397d6b832d1ca0aafdf149ad84e72759fffa9f7272e91a0fb015d1"
+        },
+        {
+          "path": "img/browser-icon-16.png",
+          "size": 525,
+          "sha256": "3c6996f2e8cd2b859e628fabcb392ae0155cdceb42e07a7e97a82cba8f8464d9"
+        },
+        {
+          "path": "img/browser-icon-32.png",
+          "size": 966,
+          "sha256": "77262a9948e8ef1981b8c0c597f5c361a51afd6a95595febc8caef028aae37a6"
+        },
+        {
+          "path": "img/browser-icon-64.png",
+          "size": 2034,
+          "sha256": "1a5df9115812211dab8883032e65603b62a5f3f41ff9ef11db96b9354357c659"
+        },
+        {
+          "path": "img/browser-icon-big.png",
+          "size": 1116,
+          "sha256": "3f29c13edfc96759118a572c1f459812ea7f04e749d22230aacb947857ad6ade"
+        },
+        {
+          "path": "img/browser-icon-small.png",
+          "size": 615,
+          "sha256": "ead7e34c4e5747b7f85a4fe5020081da8d4ef31ad0cc02806ee52774a4792c4c"
+        },
+        {
+          "path": "img/icon128.png",
+          "size": 4225,
+          "sha256": "74518805e7db54846fef42b58249d82689df11329a20516871776817bbdb6909"
+        },
+        {
+          "path": "img/icon16.png",
+          "size": 525,
+          "sha256": "3c6996f2e8cd2b859e628fabcb392ae0155cdceb42e07a7e97a82cba8f8464d9"
+        },
+        {
+          "path": "img/icon32.png",
+          "size": 966,
+          "sha256": "77262a9948e8ef1981b8c0c597f5c361a51afd6a95595febc8caef028aae37a6"
+        },
+        {
+          "path": "img/icon48.png",
+          "size": 1622,
+          "sha256": "18a8d9d2fba31e9668a98e7ff6e0f8188dc7598c56899db9aa398bd0159ad45b"
+        },
+        {
+          "path": "img/lacuna-footer.png",
+          "size": 361,
+          "sha256": "15ece789fa69d8cdb2fa6a9111187dfc3fb2e20f46995ae35b7d5636416264a5"
+        },
+        {
+          "path": "img/symbol-round-mono-48.png",
+          "size": 1259,
+          "sha256": "92f57602c219ab69dd50129e65700fd56524d3b1017a866e72d7366e155f3207"
+        },
+        {
+          "path": "main.js",
+          "size": 1267658,
+          "sha256": "1eedbacb0838855b804ffb6c73d37ab6cdd5579b7410420acea98155e520e310"
+        },
+        {
+          "path": "manifest.json",
+          "size": 1337,
+          "sha256": "1d59ff874f39717923d31745245febc6e113ed1632cf68266b3551cb3989050a"
+        },
+        {
+          "path": "polyfills.js",
+          "size": 34544,
+          "sha256": "16ccca0f9ed23a07eb7340d4cfbe70957f2a336894a4c01add83e6b5de200cdd"
+        },
+        {
+          "path": "popup.html",
+          "size": 391,
+          "sha256": "dc38ae7e3156bc9cb47500d25e7583fb81a4dd6be2360dd2dc9ab5dcd09b4f41"
+        },
+        {
+          "path": "scripts/content-script.js",
+          "size": 2760,
+          "sha256": "b52a8766773cc4bb60306f1e2f41df54589fcc96ed2c62a0a75e31c4b5bbc6a6"
+        },
+        {
+          "path": "scripts/forge.min.js",
+          "size": 281651,
+          "sha256": "cdfec2b636f72e5f0d7d1ccd2901607d72ce3cb7040e87875ce2483bc5834062"
+        },
+        {
+          "path": "scripts/forge.min.js.map",
+          "size": 113,
+          "sha256": "5f11be794b0ad083ce9b2bcee1079e7ee1f0771d37beb90d6f13b2b9a8a0eba3"
+        },
+        {
+          "path": "scripts/lib.d.ts",
+          "size": 25481,
+          "sha256": "e14767db3a598e464f56e84289daa2d681045205f439ffaff8937f7f53ecb9c6"
+        },
+        {
+          "path": "scripts/lib.js",
+          "size": 39643,
+          "sha256": "8229ba5881f88e4e5c9244a5c44c4713055d669b2a0863bec33608cd3a91c869"
+        },
+        {
+          "path": "scripts/signalr.min.js",
+          "size": 120636,
+          "sha256": "c682f11f436b09c0f49e0f3c6ad3525000bec52c72754afa5692c16c9ece776f"
+        },
+        {
+          "path": "scripts/signalr.min.js.map",
+          "size": 74820,
+          "sha256": "df8e4f3be729061dea767c7506fb43a9977cdbcf1355d90ce9239391b6f5de81"
+        },
+        {
+          "path": "scripts/sjcl.js",
+          "size": 82340,
+          "sha256": "44730fc20fc6d2f798f3edbde83543f2dbdb7e09a391a7f91760a62e9af8f782"
+        },
+        {
+          "path": "styles.css",
+          "size": 110723,
+          "sha256": "300b605ea434dcb8fc9015afcfb30999587adca30eb9108d9953f8e76ab9475b"
+        }
+      ],
+      "manifest": "{\n\"update_url\": \"https://clients2.google.com/service/update2/crx\",\n\r\n\t\"manifest_version\": 3,\r\n\t\"key\": \"MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAnBavkR258p13MrjMWNxXdyRgS+/G6XoyudG/YbrgrN/5uevgc3uFvIYqC7yYveP7HNRL0rao1qr3xNJAEaszNbHO5OxbPNGdOsORz2XQWe4VmjPq+EZ/0fpHc+JFI8z4Bhc4jMSgzwVQL/0TeA4F9QLWU0AhGyaN6UlZzh6rcGn7TXb/Xudo5bg5x3H++TFq9K625LIdknQNtq2a/e2slSs5OaegLc48oXggYjVn4Xur6fOf1NXkoUccHG6vU/penuDWQQtz3xkHgTuu51IpriVIRvYt6V4EWsDwqsFBMAaYjziUtsNOy6FScBM99NO83t7o5qLfqUYd+vODAgj/xQIDAQAB\",\r\n\t\"name\": \"Web PKI\",\r\n\t\"description\": \"Use digital certificates in web pages. Requires the free Web PKI native component (separate download) to access certificates.\",\r\n\t\"version\": \"2.18.3\",\r\n\t\"icons\": {\r\n\t\t\"16\": \"img/icon16.png\",\r\n\t\t\"32\": \"img/icon32.png\",\r\n\t\t\"48\": \"img/icon48.png\",\r\n\t\t\"128\": \"img/icon128.png\"\r\n\t},\r\n\t\"content_scripts\": [\r\n\t\t{\r\n\t\t\t\"matches\": [ \"http://*/*\", \"https://*/*\" ],\r\n\t\t\t\"js\": [ \"scripts/content-script.js\" ],\r\n\t\t\t\"all_frames\": true\r\n\t\t}\r\n\t],\r\n\t\"background\": {\r\n\t\t\"service_worker\": \"event-page.js\"\r\n\t},\r\n\t\"permissions\": [\r\n\t\t\"nativeMessaging\",\r\n\t\t\"storage\",\r\n\t\t\"downloads\",\r\n\t\t\"tabs\"\r\n\t],\r\n\t\"action\": {\r\n\t\t\"default_icon\": {\r\n\t\t\t\"19\": \"img/browser-icon-small.png\",\r\n\t\t\t\"38\": \"img/browser-icon-big.png\"\r\n\t\t},\r\n\t\t\"default_title\": \"Web PKI options\",\r\n\t\t\"default_popup\": \"popup.html\"\r\n\t},\r\n\t\"default_locale\": \"en\"\r\n}\r\n",
+      "review": null,
+      "addresses": [],
+      "coverage": {
+        "scripts": 8,
+        "parsed": 8,
+        "textOnly": [],
+        "addressLists": [],
+        "skipped": [],
+        "libraryDataFrom": "2026-12-22"
+      }
+    }
+  ]
+}
