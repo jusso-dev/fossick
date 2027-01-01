@@ -104,9 +104,33 @@ describe("reading a package in the store", () => {
     expect(asked).toBeLessThan(bytes.length / 2);
   });
 
-  test("refuses a redirect away from the store", async () => {
+  test("refuses a redirect away from the store or onto a non-standard port", async () => {
     vi.stubGlobal("fetch", async () => new Response(null, { status: 302, headers: { Location: "https://evil.example.net/x.crx" } }));
     await expect(openRemote(ID)).rejects.toThrow(/no public package/);
+    vi.stubGlobal("fetch", async () => new Response(null, { status: 302, headers: { Location: "https://clients2.googleusercontent.com:8443/x.crx" } }));
+    await expect(openRemote(ID)).rejects.toThrow(/no public package/);
+  });
+
+  test("reads packages with EOCD bytes in the comment or a large local extra field", async () => {
+    const raw = zip({ "manifest.json": manifest(), "bg.js": "fetch('https://a.example.net')" });
+    // Add a 3 KB local extra field to bg.js (last entry) and a ZIP comment holding PK\x05\x06 bytes.
+    const extra = new Uint8Array(3000);
+    const comment = new Uint8Array([0x50, 0x4b, 0x05, 0x06, ...new Uint8Array(20)]);
+    const latin1 = new TextDecoder("latin1").decode(raw);
+    const at = latin1.indexOf("bg.js") + 5;
+    const out = new Uint8Array(raw.length + extra.length + comment.length);
+    out.set(raw.subarray(0, at));
+    out.set(extra, at);
+    out.set(raw.subarray(at), at + extra.length);
+    out.set(comment, raw.length + extra.length);
+    const view = new DataView(out.buffer);
+    view.setUint16(at - 5 - 30 + 28, extra.length, true);
+    const end = raw.length + extra.length - 22;
+    view.setUint32(end + 16, view.getUint32(end + 16, true) + extra.length, true);
+    view.setUint16(end + 20, comment.length, true);
+    serve(out);
+    const pack = await openRemote(ID);
+    expect(new TextDecoder().decode(await pack.read("bg.js"))).toBe("fetch('https://a.example.net')");
   });
 });
 

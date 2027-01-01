@@ -104,17 +104,20 @@ export function parseCrx(b: Bytes): CrxContainer {
 
 /** WebCrypto wants a raw 64-byte r||s signature; CRX stores ASN.1 DER. */
 function derToRaw(der: Uint8Array): Bytes {
+  if (der.length < 8 || der[0] !== 0x30 || der[1]! >= 0x80 || 2 + der[1]! !== der.length) throw new PackageError("Malformed ECDSA signature.");
   const raw = new Uint8Array(64);
   let i = 2;
   for (const end of [32, 64]) {
-    if (der[i] !== 0x02) throw new PackageError("Malformed ECDSA signature.");
-    const length = der[i + 1] ?? 0;
+    if (i + 2 > der.length || der[i] !== 0x02) throw new PackageError("Malformed ECDSA signature.");
+    const length = der[i + 1]!;
+    if (length === 0 || i + 2 + length > der.length) throw new PackageError("Malformed ECDSA signature.");
     let value = der.subarray(i + 2, i + 2 + length);
     while (value.length > 32 && value[0] === 0) value = value.subarray(1);
     if (value.length > 32) throw new PackageError("Malformed ECDSA signature.");
     raw.set(value, end - value.length);
     i += 2 + length;
   }
+  if (i !== der.length) throw new PackageError("Malformed ECDSA signature.");
   return raw;
 }
 
@@ -141,6 +144,7 @@ export async function verifyCrx(crx: CrxContainer): Promise<{ signature: Signatu
   }
   const invalid = (summary: string) => ({ id: crx.claimedId, signature: { status: "invalid" as const, summary } });
   if (!crx.signedHeader || !crx.claimedId || crx.proofs.length === 0) return invalid("The CRX header has no usable signature.");
+  if (crx.proofs.length > 32) return invalid("The CRX header holds too many signatures to check.");
 
   const prefix = new TextEncoder().encode("CRX3 SignedData\0");
   const payload = new Uint8Array(prefix.length + 4 + crx.signedHeader.length + crx.archive.length);
