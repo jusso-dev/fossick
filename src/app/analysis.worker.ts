@@ -1,6 +1,7 @@
 /** Runs the engine off the main thread, one package at a time. */
 import { analyse, openPackage, type Opened, type Source } from "../engine/analyse";
 import type { Report } from "../engine/types";
+import { sliceFileText, VIEW } from "./text";
 
 export type ToWorker = { type: "analyse"; key: string; source: Source } | { type: "read"; request: number; key: string; source: Source; path: string; offset: number };
 export type FromWorker =
@@ -9,8 +10,6 @@ export type FromWorker =
   | { type: "failed"; key: string; message: string }
   | { type: "text"; request: number; text: string | null; message: string; firstLine: number; firstColumn: number; clipped: boolean };
 
-/** Characters sent to the page at once. A small package can unpack to hundreds of megabytes of blank lines. */
-const VIEW = 1_500_000;
 const CODE = /\.([cm]?[jt]sx?|html?|json|css|svg|xml)$/i;
 
 const post = (message: FromWorker) => postMessage(message);
@@ -54,15 +53,7 @@ onmessage = async ({ data }: MessageEvent<ToWorker>) => {
       return;
     }
     const whole = new TextDecoder().decode(bytes);
-    let from = 0;
-    if (whole.length > VIEW) {
-      from = Math.max(0, data.offset - VIEW / 2);
-      const lineStart = whole.lastIndexOf("\n", from) + 1;
-      if (from - lineStart < VIEW / 4) from = lineStart;
-    }
-    let firstLine = 1;
-    for (let i = whole.indexOf("\n"); i >= 0 && i < from; i = whole.indexOf("\n", i + 1)) firstLine++;
-    post({ type: "text", request: data.request, text: whole.slice(from, from + VIEW), message: "", firstLine, firstColumn: from - (whole.lastIndexOf("\n", from - 1) + 1), clipped: whole.length > VIEW });
+    post({ type: "text", request: data.request, message: "", ...sliceFileText(whole, data.offset, VIEW) });
   } catch (e) {
     post({ type: "text", request: data.request, text: null, firstLine: 1, firstColumn: 0, clipped: false, message: (e as Error).message });
   }

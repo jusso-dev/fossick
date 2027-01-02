@@ -1,7 +1,7 @@
 import { Component, useCallback, useEffect, useReducer, useRef, useState, type ReactNode } from "react";
 import type { Source } from "../engine/analyse";
 import { readResults } from "../engine/format";
-import { decode, nameIn, parseTargets, type Store, type Target } from "../engine/lookup";
+import { nameIn, parseTargets, type Store, type Target } from "../engine/lookup";
 import { AttacksPage } from "./AttacksPage";
 import { BotCheck } from "./BotCheck";
 import { analyseInWorker } from "./client";
@@ -12,6 +12,7 @@ import { filesFromDrop, sortPicked, type Picked } from "./intake";
 import { fetchDailyReport } from "./Popular";
 import { ReportView } from "./ReportView";
 import type { PopularItem } from "../engine/popular";
+import { parseRoute, routeHash, type Route } from "./route";
 import { searchStore, type Search } from "./search";
 import { reduce, type Item } from "./state";
 import { fetchTarget } from "./stores";
@@ -52,7 +53,18 @@ export function App() {
 }
 
 function Main() {
-  const [state, dispatch] = useReducer(reduce, { items: [], view: "home" });
+  const [state, dispatch] = useReducer(reduce, undefined, () => ({
+    items: [],
+    view: parseRoute(location.hash)?.kind === "attacks" ? "attacks" : "home",
+  }));
+  const [attackSlug, setAttackSlug] = useState<string | undefined>(() => {
+    const r = parseRoute(location.hash);
+    return r?.kind === "attacks" ? r.slug : undefined;
+  });
+  const itemsRef = useRef(state.items);
+  useEffect(() => {
+    itemsRef.current = state.items;
+  }, [state.items]);
   const [message, setMessage] = useState("");
   const [scans, setScans] = useState<PastScan[]>([]);
   useEffect(() => void pastScans().then(setScans), []);
@@ -198,32 +210,71 @@ function Main() {
     }
   }, [addSources]);
 
+  const applyRoute = useCallback(
+    (route: Route) => {
+      if (!route) return;
+      if (route.kind === "attacks") {
+        setAttackSlug(route.slug);
+        dispatch({ type: "view", view: "attacks" });
+        return;
+      }
+      setAttackSlug(undefined);
+      const existing = itemsRef.current.find((i) => i.target?.store === route.target.store && i.target?.id === route.target.id);
+      if (existing) {
+        dispatch({ type: "view", view: existing.key });
+        return;
+      }
+      void lookUp([route.target]);
+    },
+    [lookUp],
+  );
+
   // Links such as /#/chrome/<id> open straight to a report. The part after # is never sent to the server.
   const started = useRef(false);
   useEffect(() => {
-    if (started.current) return;
-    started.current = true;
-    if (/^#\/attacks(\/|$)/.test(location.hash)) {
-      dispatch({ type: "view", view: "attacks" });
-      return;
+    if (!started.current) {
+      started.current = true;
+      const initial = parseRoute(location.hash);
+      if (initial?.kind === "target") void lookUp([initial.target]);
     }
-    const m = /^#\/(chrome|edge|firefox)\/([^/]+)$/.exec(location.hash);
-    if (!m) return;
-    const store = m[1] as Target["store"];
-    const id = decode(m[2]!);
-    if (store === "firefox" || /^[a-p]{32}$/.test(id)) void lookUp([{ store, id }]);
-  }, [lookUp]);
+    const onHashChange = (e: HashChangeEvent) => {
+      const route = parseRoute(location.hash);
+      if (route) return applyRoute(route);
+      if (!location.hash) {
+        let previous = "";
+        try {
+          previous = new URL(e.oldURL).hash;
+        } catch {
+          // Ignore malformed oldURL.
+        }
+        if (parseRoute(previous)) {
+          setAttackSlug(undefined);
+          dispatch({ type: "view", view: "home" });
+        }
+      }
+    };
+    addEventListener("hashchange", onHashChange);
+    return () => removeEventListener("hashchange", onHashChange);
+  }, [applyRoute, lookUp]);
 
   const current = state.items.find((i) => i.key === state.view);
-  const hash = state.view === "attacks" ? (location.hash.startsWith("#/attacks") ? location.hash : "#/attacks") : current?.target ? `#/${current.target.store}/${encodeURIComponent(current.target.id)}` : "";
+  const hash = routeHash(state.view, current, attackSlug);
+  const prevHash = useRef<string | null>(null);
   useEffect(() => {
-    if (started.current && location.hash !== hash) history.replaceState(null, "", hash || location.pathname);
+    if (prevHash.current === null) {
+      prevHash.current = hash;
+      return;
+    }
+    if (prevHash.current === hash) return;
+    prevHash.current = hash;
+    if (location.hash !== hash) history.replaceState(null, "", hash || location.pathname + location.search);
   }, [hash]);
   useEffect(() => {
     document.title = state.view === "attacks" ? "Past attacks | Fossick" : current ? `${current.label} | Fossick` : "Fossick: audit browser extensions in your browser";
   }, [current, state.view]);
 
   const show = (view: string) => {
+    setAttackSlug(undefined);
     dispatch({ type: "view", view });
     scrollTo(0, 0);
     main.current?.focus({ preventScroll: true });
@@ -277,6 +328,7 @@ function Main() {
       const { buildExample } = await import("../data/attack-examples");
       const blob = buildExample(slug);
       if (!blob) return;
+      setAttackSlug(undefined);
       const [item] = addSources([{ kind: "file", name: `${slug}-example.zip`, blob }], true);
       dispatch({ type: "view", view: item!.key });
       scrollTo(0, 0);
@@ -352,7 +404,7 @@ function Main() {
             {message}
           </p>
           <BotCheck />
-          {state.view === "attacks" && <AttacksPage onExample={openExample} />}
+          {state.view === "attacks" && <AttacksPage slug={attackSlug} onExample={openExample} />}
           {state.view === "home" && <Home onText={submitText} search={search} onFound={openFound} onFiles={addPicked} onSample={trySample} onPopular={openPopular} scans={scans} onPast={openPast} onClearPast={clearPast} />}
           {state.view === "all" && <Fleet items={state.items} onOpen={show} dispatch={dispatch} />}
           {current && (

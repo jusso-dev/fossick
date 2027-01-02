@@ -112,6 +112,101 @@ test("past attacks are listed and each opens an example report", async ({ page }
   await expect(page.getByRole("button", { name: "Downloads text and runs it as code" }).first()).toBeVisible();
 });
 
+test("attack deep links keep their hash, follow hash changes, and ignore the skip link", async ({ page }) => {
+  await page.goto("/#/attacks/shadypanda-2025");
+  await expect(page.locator("article.attack")).toHaveCount(10);
+  await expect(page).toHaveURL(/#\/attacks\/shadypanda-2025$/);
+  await expect(page.locator("#attack-shadypanda-2025")).toBeInViewport();
+
+  await page.evaluate(() => {
+    location.hash = "#/attacks/cyberhaven-2024";
+  });
+  await expect(page.locator("#attack-cyberhaven-2024")).toBeInViewport();
+
+  await page.locator("a.skip").focus();
+  await page.locator("a.skip").click();
+  await expect(page.locator("article.attack")).toHaveCount(10);
+
+  await page.goto("/");
+  await page.goto("/#/attacks");
+  await expect(page.locator("article.attack")).toHaveCount(10);
+  await page.goBack();
+  await expect(page.getByRole("heading", { level: 1, name: "Dig into an extension before you trust it" })).toBeVisible();
+});
+
+test("second opinions recover from transient errors and allow retrying address checks", async ({ page }) => {
+  await openSample(page);
+  const [download] = await Promise.all([page.waitForEvent("download"), page.getByRole("button", { name: "Save as JSON" }).click()]);
+  const report = readFileSync(await download.path(), "utf8");
+  const checked = "2026-12-22T00:00:00.000Z";
+  const item = { rank: 1, id: ID, name: "Margin Notes", users: 5e6, version: "1.5.0", level: "high", access: 60, code: 10, known: false, scanned: checked };
+  const review = {
+    verdict: "no concerns", confidence: "high", summary: "Nothing worrying in the scripts read.", purpose: "Saves short notes.", manipulation: false, version: "1.5.0", model: "claude-opus-5-6", reviewed: checked,
+    concerns: [], coverage: { scripts: 1, filesRead: 1, charsRead: 100, charsTotal: 100 },
+  };
+  const results = [
+    { host: "sync.margin-notes.example.net", verdict: "clean", ip: "198.51.100.7", hits: [], notes: [], checked },
+    { host: "203.0.113.24", verdict: "clean", ip: "203.0.113.24", hits: [], notes: [], checked },
+  ];
+  let reviewCalls = 0;
+  let addressCalls = 0;
+  await page.route("**/api/popular", (r) => r.fulfill({ json: { schema: "fossick.popular/1", checked, items: [item], failed: [] } }));
+  await page.route("**/api/popular/*", (r) => r.fulfill({ body: report, contentType: "application/json" }));
+  await page.route("**/api/review/**", (r) => {
+    reviewCalls++;
+    if (reviewCalls === 1) return r.fulfill({ json: { status: "running", since: 1 } });
+    if (reviewCalls === 2) return r.fulfill({ status: 503, json: { error: "Temporary outage" } });
+    return r.fulfill({ json: { status: "done", review } });
+  });
+  await page.route("**/api/addresses", (r) => {
+    addressCalls++;
+    if (addressCalls === 1) return r.abort("failed");
+    if (addressCalls === 2) return r.fulfill({ status: 502, contentType: "text/html", body: "<h1>Bad gateway</h1>" });
+    return r.fulfill({ json: { results } });
+  });
+
+  await page.goto("/");
+  await page.getByRole("button", { name: "Margin Notes" }).click();
+  await expect(page.getByText("Claude is reading the code")).toBeVisible();
+
+  const checkBtn = page.getByRole("button", { name: /^Check 2 addresses/ });
+  await checkBtn.click();
+  await expect(checkBtn).toBeEnabled();
+  await checkBtn.click();
+  await expect(page.getByText("The lookup didn't work. Try again shortly.")).toBeVisible();
+  await expect(checkBtn).toBeEnabled();
+  await checkBtn.click();
+  await expect(page.getByText("None of the 2 addresses checked have been reported")).toBeVisible();
+
+  await expect(page.locator(".opinion-verdict")).toContainText("No concerns in the code it read", { timeout: 12_000 });
+});
+
+test("source viewer aligns highlights and reopens cleanly across files", async ({ page }) => {
+  await page.goto("/");
+  await upload(
+    page,
+    "blank-first.zip",
+    zip({
+      "manifest.json": { manifest_version: 3, name: "Blank First", version: "1.0" },
+      "a.js": "\neval('payload');\n",
+      "b.js": "chrome.cookies.getAll({});\n",
+    }),
+  );
+  await expect(page.getByRole("heading", { level: 1, name: "Blank First" })).toBeVisible();
+  await page.locator("#finding-eval summary").click();
+  await page.getByRole("button", { name: "a.js:2" }).first().click();
+  const viewer = page.getByRole("dialog");
+  await expect(viewer.locator("mark")).toHaveText("eval('payload')");
+  await page.keyboard.press("Escape");
+  await expect(viewer).toBeHidden();
+
+  await page.locator("#finding-cookies-bulk summary").click();
+  await page.getByRole("button", { name: "b.js:1" }).first().click();
+  await expect(viewer.locator("mark")).toHaveText("chrome.cookies.getAll({})");
+  await page.keyboard.press("Escape");
+  await expect(viewer).toBeHidden();
+});
+
 test("several extensions get a table, decisions and a policy file", async ({ page }) => {
   await page.goto("/");
   const make = async (name: string, permissions: string[]) => ({ name: `${name}.crx`, mimeType: "application/zip", buffer: Buffer.from((await crx(zip({ "manifest.json": { manifest_version: 3, name, version: "1", permissions } }))).bytes) });

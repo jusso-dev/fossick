@@ -47,7 +47,8 @@ export function botCheckPlace(box: HTMLElement | null) {
   places.push(box);
   draw?.();
   return () => {
-    places.splice(places.indexOf(box), 1);
+    const i = places.indexOf(box);
+    if (i >= 0) places.splice(i, 1);
     draw?.();
   };
 }
@@ -63,7 +64,9 @@ async function solve(sitekey: string): Promise<string> {
         clear = () => {};
         const box = places.at(-1);
         if (!box) return;
-        const widget = api.render(box.querySelector("div")!, {
+        const container = box.querySelector("div");
+        if (!container) return;
+        const widget = api.render(container, {
           sitekey,
           action: "lookup",
           appearance: "interaction-only",
@@ -88,7 +91,11 @@ async function solve(sitekey: string): Promise<string> {
         });
         clear = () => {
           box.inert = true;
-          api.remove(widget);
+          try {
+            api.remove(widget);
+          } catch {
+            // The screen holding this check may already have unmounted.
+          }
         };
       };
       draw();
@@ -107,32 +114,52 @@ async function getPass(sitekey: string): Promise<string> {
   return str(body.pass);
 }
 
-const wait = (seconds: number) => new Promise((resolve) => setTimeout(resolve, seconds * 1000));
+function wait(seconds: number, signal?: AbortSignal): Promise<void> {
+  return new Promise((resolve, reject) => {
+    if (signal?.aborted) return reject(signal.reason ?? new DOMException("Aborted", "AbortError"));
+    const onAbort = () => {
+      clearTimeout(timer);
+      reject(signal?.reason ?? new DOMException("Aborted", "AbortError"));
+    };
+    const timer = setTimeout(() => {
+      signal?.removeEventListener("abort", onAbort);
+      resolve();
+    }, seconds * 1000);
+    signal?.addEventListener("abort", onAbort, { once: true });
+  });
+}
 
 /** Calls /api, doing the bot check when asked and waiting out rate limits, so long lists finish by themselves. */
 export async function storeFetch(path: string, onNote: (text: string) => void, init: RequestInit = {}): Promise<Response> {
   let checks = 0;
   let waits = 0;
   for (;;) {
+    if (init.signal?.aborted) throw init.signal.reason ?? new DOMException("Aborted", "AbortError");
     const used = pass;
     const response = await fetch(path, { ...init, credentials: "omit", headers: { ...(init.headers as Record<string, string> | undefined), ...(used ? { "X-Fossick-Pass": used } : {}) } });
     if (response.status === 401 && checks < 2) {
       // Another lookup may have finished the check while this one was in flight.
       if (used === pass) {
         checks++;
-        const sitekey = str(obj(await response.json().catch(() => null)).sitekey);
+        const body = obj(await response.json().catch(() => null));
+        const sitekey = str(body.sitekey);
+        if (!sitekey) throw new Error(str(body.error) || "The bot check could not be started. Try again shortly.");
         onNote("Waiting for the bot check");
         pending ??= getPass(sitekey).finally(() => (pending = null));
         pass = await pending;
+      } else {
+        void response.body?.cancel();
       }
       continue;
     }
     // A daily limit has no Retry-After, because waiting here wouldn't help.
     if (response.status === 429 && response.headers.has("Retry-After") && waits < 6) {
       waits++;
-      const seconds = Math.min(60, Number(response.headers.get("Retry-After")) || 30);
+      void response.body?.cancel();
+      const raw = Number(response.headers.get("Retry-After"));
+      const seconds = Number.isFinite(raw) && raw > 0 ? Math.min(60, Math.ceil(raw)) : 30;
       onNote(`Lookup limit reached. Trying again in ${seconds} seconds`);
-      await wait(seconds);
+      await wait(seconds, init.signal ?? undefined);
       continue;
     }
     return response;

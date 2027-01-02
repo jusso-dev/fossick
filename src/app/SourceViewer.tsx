@@ -11,22 +11,28 @@ const WIDTH = 1600;
 export function SourceViewer({ itemKey, source, at, why, onClose }: { itemKey: string; source: Source; at: Evidence; why: string | undefined; onClose: () => void }) {
   const dialog = useRef<HTMLDialogElement>(null);
   const target = useRef<HTMLDivElement>(null);
-  const [file, setFile] = useState<FileText | null>(null);
-  const [range, setRange] = useState<[number, number]>([0, LINES]);
+  const targetKey = `${itemKey}\0${at.path}\0${at.offset ?? 0}\0${at.line ?? 0}`;
+  const [loaded, setLoaded] = useState<{ key: string; file: FileText; range: [number, number] } | null>(null);
+  const current = loaded?.key === targetKey ? loaded : null;
+  const file = current?.file ?? null;
+  const range: [number, number] = current?.range ?? [0, LINES];
+
+  useEffect(() => {
+    const el = dialog.current;
+    if (el && !el.open) el.showModal();
+  }, []);
 
   useEffect(() => {
     let live = true;
-    dialog.current?.showModal();
     void readFile(itemKey, source, at.path, at.offset ?? 0).then((f) => {
       if (!live) return;
       const index = Math.max(0, (at.line ?? 1) - f.firstLine);
-      setRange([Math.max(0, index - LINES / 2), index + LINES / 2]);
-      setFile(f);
+      setLoaded({ key: targetKey, file: f, range: [Math.max(0, index - LINES / 2), index + LINES / 2] });
     });
     return () => {
       live = false;
     };
-  }, [itemKey, source, at.path, at.offset, at.line]);
+  }, [itemKey, source, at.path, at.offset, at.line, targetKey]);
   useEffect(() => {
     if (file?.text) target.current?.scrollIntoView({ block: "center" });
   }, [file]);
@@ -35,6 +41,7 @@ export function SourceViewer({ itemKey, source, at, why, onClose }: { itemKey: s
   // Shown one for one, so highlight positions still line up.
   const show = (s: string) => s.replace(/[\0\u202A-\u202E\u2066-\u2069]/g, "\u25A1");
   const [from, to] = [range[0], Math.min(range[1], lines.length)];
+  const shiftRange = (next: [number, number]) => setLoaded((prev) => (prev && prev.key === targetKey ? { ...prev, range: next } : prev));
   return (
     <dialog ref={dialog} className="viewer" onClose={onClose} onClick={(e) => e.target === dialog.current && dialog.current.close()} aria-label={`Source of ${at.path}`}>
       <header>
@@ -61,7 +68,7 @@ export function SourceViewer({ itemKey, source, at, why, onClose }: { itemKey: s
         {file?.text === "" && <p className="notice">This file is empty.</p>}
         {file?.clipped && <p className="notice">This file is very large, so only the part around this point is shown.</p>}
         {from > 0 && (
-          <button type="button" className="button button-quiet" onClick={() => setRange([Math.max(0, from - LINES), to])}>
+          <button type="button" className="button button-quiet" onClick={() => shiftRange([Math.max(0, from - LINES), to])}>
             Show earlier lines
           </button>
         )}
@@ -97,7 +104,7 @@ export function SourceViewer({ itemKey, source, at, why, onClose }: { itemKey: s
           </div>
         )}
         {to < lines.length && (
-          <button type="button" className="button button-quiet" onClick={() => setRange([from, to + LINES])}>
+          <button type="button" className="button button-quiet" onClick={() => shiftRange([from, to + LINES])}>
             Show later lines
           </button>
         )}
