@@ -50,9 +50,15 @@ export async function openRemote(id: string): Promise<RemotePackage> {
 
   let { total, data: tail } = await part("-70000");
   let view = new DataView(tail.buffer, tail.byteOffset, tail.byteLength);
-  let end = tail.length - 22;
-  while (end >= 0 && !(view.getUint32(end, true) === 0x06054b50 && view.getUint16(end + 20, true) === tail.length - end - 22)) end--;
+  let end = -1;
+  const floor = Math.max(0, tail.length - 22 - 65535);
+  for (let i = tail.length - 22; i >= floor; i--) {
+    if (view.getUint32(i, true) !== 0x06054b50) continue;
+    if (end < 0) end = i;
+    else if (view.getUint16(i + 20, true) === tail.length - i - 22) throw new Error("The package has more than one file list.");
+  }
   if (end < 0) throw new Error("The package has no readable file list.");
+  if (view.getUint16(end + 20, true) !== tail.length - end - 22) throw new Error("The package's file list is damaged.");
   const count = view.getUint16(end + 10, true);
   const size = view.getUint32(end + 12, true);
   if (count === 0xffff || count > MAX_FILES || size > 20 * 1024 * 1024) throw new Error("The package has too many files to review.");

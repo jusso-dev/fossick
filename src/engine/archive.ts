@@ -66,18 +66,20 @@ export const normalisePath = (p: string) => p.replace(/^\.?\/+/, "").replace(/[?
 
 export function openZip(b: Bytes): PackageFiles {
   const view = new DataView(b.buffer, b.byteOffset, b.byteLength);
+  // Match Chrome's minizip by taking the last EOCD signature, then flag trailing bytes or an earlier EOCD reaching EOF.
   let end = -1;
   let extraEnd = false;
-  for (let i = b.length - 22; i >= Math.max(0, b.length - 22 - 65535); i--) {
-    if (view.getUint32(i, true) === 0x06054b50 && view.getUint16(i + 20, true) === b.length - i - 22) {
-      if (end < 0) end = i;
-      else {
-        extraEnd = true;
-        break;
-      }
+  const floor = Math.max(0, b.length - 22 - 65535);
+  for (let i = b.length - 22; i >= floor; i--) {
+    if (view.getUint32(i, true) !== 0x06054b50) continue;
+    if (end < 0) end = i;
+    else if (view.getUint16(i + 20, true) === b.length - i - 22) {
+      extraEnd = true;
+      break;
     }
   }
   if (end < 0) throw new PackageError("This is not a ZIP-based extension package, or the download is incomplete.");
+  const trailing = view.getUint16(end + 20, true) !== b.length - end - 22;
 
   const count = view.getUint16(end + 10, true);
   const directorySize = view.getUint32(end + 12, true);
@@ -93,6 +95,7 @@ export function openZip(b: Bytes): PackageFiles {
   const decoder = new TextDecoder();
   const index = new Map<string, ZipEntry>();
   const oddities: PackageFiles["oddities"] = [];
+  if (trailing) oddities.push({ path: "(archive)", problem: "The archive has extra data after its file list, so different tools may read different contents." });
   if (extraEnd) oddities.push({ path: "(archive)", problem: "The archive contains more than one file list, so different tools may read different contents." });
   if (view.getUint16(end + 8, true) !== count || view.getUint16(end + 4, true) !== 0 || view.getUint16(end + 6, true) !== 0) {
     oddities.push({ path: "(archive)", problem: "The archive's file-count headers disagree, so different tools may read different contents." });

@@ -158,28 +158,32 @@ test("a local header carrying a different Unicode Path field is flagged", async 
   expect(ids(r)).toContain("zip-odd");
 });
 
-test("archive comments containing EOCD bytes don't break parsing, and nested file lists are flagged", async () => {
-  const baseZip = zip({ "manifest.json": base, "a.js": evil });
-  const comment = new Uint8Array([0x50, 0x4b, 0x05, 0x06, ...new Uint8Array(20)]);
-  const withComment = new Uint8Array(baseZip.length + comment.length);
-  withComment.set(baseZip);
-  withComment.set(comment, baseZip.length);
-  new DataView(withComment.buffer).setUint16(baseZip.length - 2, comment.length, true);
-  const clean = await analyse({ kind: "file", name: "x.zip", blob: blob(withComment) });
-  expect(ids(clean)).toContain("remote-script");
-  expect(ids(clean)).not.toContain("zip-odd");
+test("nested file lists and trailing-byte polyglots match Chrome and are flagged, while stored ZIPs stay quiet", async () => {
+  const harmless = zip({ "manifest.json": base, "a.js": "1" });
+  const hostile = zip({ "manifest.json": base, "a.js": evil });
 
-  // A complete second ZIP tucked inside the first archive's comment creates two valid EOCD records.
-  const decoy = zip({ "manifest.json": base, "a.js": "1" });
-  const polyglot = new Uint8Array(baseZip.length + decoy.length);
-  polyglot.set(baseZip);
-  polyglot.set(decoy, baseZip.length);
-  new DataView(polyglot.buffer).setUint16(baseZip.length - 2, decoy.length, true);
+  // A stored data file containing EOCD bytes (such as a nested ZIP) is harmless and shouldn't trigger zip-odd.
+  const nested = zip({ "manifest.json": base, "a.js": "1", "data.bin": new TextDecoder("latin1").decode(harmless) });
+  expect(ids(await analyse({ kind: "file", name: "x.zip", blob: blob(nested) }))).not.toContain("zip-odd");
+
+  // A complete hostile ZIP tucked inside a harmless archive's comment (matching Chrome's last-signature scan).
+  const polyglot = new Uint8Array(harmless.length + hostile.length);
+  polyglot.set(harmless);
+  polyglot.set(hostile, harmless.length);
+  new DataView(polyglot.buffer).setUint16(harmless.length - 2, hostile.length, true);
   const stacked = await analyse({ kind: "file", name: "x.zip", blob: blob(polyglot) });
-  expect(ids(stacked)).toContain("zip-odd");
+  expect(ids(stacked)).toEqual(expect.arrayContaining(["remote-script", "zip-odd"]));
+
+  // Adding a trailing byte after the inner ZIP must still scan the inner ZIP (as minizip does) and flag zip-odd.
+  const trailing = new Uint8Array(harmless.length + hostile.length + 1);
+  trailing.set(harmless);
+  trailing.set(hostile, harmless.length);
+  new DataView(trailing.buffer).setUint16(harmless.length - 2, hostile.length + 1, true);
+  const withByte = await analyse({ kind: "file", name: "x.zip", blob: blob(trailing) });
+  expect(ids(withByte)).toEqual(expect.arrayContaining(["remote-script", "zip-odd"]));
 
   // Disagreeing EOCD entry counts are also flagged.
-  const badCounts = baseZip.slice();
+  const badCounts = harmless.slice();
   new DataView(badCounts.buffer).setUint16(badCounts.length - 22 + 8, 99, true);
   const mismatched = await analyse({ kind: "file", name: "x.zip", blob: blob(badCounts) });
   expect(ids(mismatched)).toContain("zip-odd");
