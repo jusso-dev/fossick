@@ -87,7 +87,8 @@ export function readResults(text: string): Result[] {
   if (!found) throw new Error("This JSON file was not saved by Fossick.");
   if (!Array.isArray(found) || !found.every((r) => fits(r, RESULT))) throw new Error("This saved file is damaged or incomplete.");
   return (found as unknown as Result[]).map((r) => {
-    const icon = r.identity.icon && /^data:image\/(png|jpeg|webp|gif|svg\+xml);base64,/.test(r.identity.icon) ? r.identity.icon : null;
+    const raw = r.identity.icon;
+    const icon = raw && raw.length <= 300_000 && /^data:image\/(png|jpeg|webp|gif|svg\+xml);base64,[A-Za-z0-9+/]+=*$/.test(raw) ? raw : null;
     return { ...r, decision: r.decision ?? null, identity: { ...r.identity, icon } };
   });
 }

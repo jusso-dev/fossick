@@ -1,4 +1,4 @@
-import { useState, type ReactNode } from "react";
+import { useEffect, useRef, useState, type ReactNode } from "react";
 import type { Category, Level, Severity } from "../engine/types";
 import type { Item } from "./state";
 
@@ -73,6 +73,8 @@ export const ItemLabel = ({ item }: { item: Item }) => (isId(item) ? <code>{item
 
 export function CopyButton({ text, label = "Copy" }: { text: string; label?: string }) {
   const [state, setState] = useState<"idle" | "copied" | "failed">("idle");
+  const timer = useRef<ReturnType<typeof setTimeout> | undefined>(undefined);
+  useEffect(() => () => clearTimeout(timer.current), []);
   const copy = async () => {
     try {
       await navigator.clipboard.writeText(text);
@@ -80,7 +82,8 @@ export function CopyButton({ text, label = "Copy" }: { text: string; label?: str
     } catch {
       setState("failed");
     }
-    setTimeout(() => setState("idle"), 1600);
+    clearTimeout(timer.current);
+    timer.current = setTimeout(() => setState("idle"), 1600);
   };
   return (
     <button type="button" className="button button-quiet" onClick={copy}>

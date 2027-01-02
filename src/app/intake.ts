@@ -8,16 +8,24 @@ export interface Picked {
 }
 
 export async function filesFromDrop(items: DataTransferItemList): Promise<Picked[]> {
-  // Entries must be taken before the first await, because the browser clears the list afterwards.
-  const entries = Array.from(items, (i) => i.webkitGetAsEntry()).filter((e): e is FileSystemEntry => e !== null);
+  // Entries and fallback files must be taken before the first await, because the browser clears the list afterwards.
   const out: Picked[] = [];
-  const pending = [...entries];
+  const pending: FileSystemEntry[] = [];
+  for (const item of Array.from(items)) {
+    const entry = typeof item.webkitGetAsEntry === "function" ? item.webkitGetAsEntry() : null;
+    if (entry) {
+      pending.push(entry);
+    } else {
+      const file = typeof item.getAsFile === "function" ? item.getAsFile() : null;
+      if (file) out.push({ path: file.name, file });
+    }
+  }
   while (pending.length) {
     const entry = pending.pop()!;
     if (entry.isFile) {
       const file = await new Promise<File>((resolve, reject) => (entry as FileSystemFileEntry).file(resolve, reject));
       out.push({ path: entry.fullPath.replace(/^\//, ""), file });
-    } else {
+    } else if (entry.isDirectory) {
       const reader = (entry as FileSystemDirectoryEntry).createReader();
       // Each call returns at most 100 entries, and an empty list means the end.
       for (;;) {

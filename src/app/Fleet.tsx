@@ -41,7 +41,21 @@ export function Fleet({ items, onOpen, dispatch }: { items: Item[]; onOpen: (key
               <button type="button" className="button" onClick={() => save("fossick-extensions.json", toJson(done, TOOL), "application/json")}>
                 Save as JSON
               </button>
-              <button type="button" className="button" onClick={() => save("fossick-extensions.csv", toCsv(done.map((i) => i.report), Object.fromEntries(done.flatMap((i) => (i.decision ? [[i.report.analysedAt + i.report.source.name, i.decision]] : []))), (r) => r.analysedAt + r.source.name), "text/csv")}>
+              <button
+                type="button"
+                className="button"
+                onClick={() =>
+                  save(
+                    "fossick-extensions.csv",
+                    toCsv(
+                      done.map((i) => i.report),
+                      Object.fromEntries(done.flatMap((i) => (i.decision ? [[i.key, i.decision]] : []))),
+                      (_, index) => done[index]!.key,
+                    ),
+                    "text/csv",
+                  )
+                }
+              >
                 Save as CSV
               </button>
               <button type="button" className="button" disabled={!decided.length} onClick={() => save("fossick-policy.json", toPolicy(decided.map((i) => ({ id: i.report.identity.id, decision: i.decision! }))), "application/json")}>
