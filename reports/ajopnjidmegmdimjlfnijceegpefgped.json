@@ -1,0 +1,1043 @@
+{
+  "$schema": "https://fossick.middler.io/schema/results-1.json",
+  "schema": "fossick.results/1",
+  "tool": "Fossick 0.2.0",
+  "exported": "2027-01-02T06:24:39.640Z",
+  "count": 1,
+  "results": [
+    {
+      "schema": "fossick.report/1",
+      "tool": "Fossick 0.2.0",
+      "analysedAt": "2027-01-02T06:24:36.957Z",
+      "identity": {
+        "id": "ajopnjidmegmdimjlfnijceegpefgped",
+        "name": "BetterTTV",
+        "version": "7.7.36",
+        "description": "BetterTTV enhances Twitch and YouTube with new features, emotes, and more.",
+        "author": "NightDev, LLC",
+        "homepage": "https://betterttv.com",
+        "manifestVersion": 3,
+        "browser": "chromium",
+        "icon": "data:image/png;base64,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"
+      },
+      "level": "low",
+      "access": {
+        "score": 13,
+        "level": "low",
+        "raw": 14,
+        "parts": [
+          {
+            "category": "permissions",
+            "severity": "medium",
+            "points": 10,
+            "share": 9
+          },
+          {
+            "category": "sites",
+            "severity": "low",
+            "points": 2,
+            "share": 2
+          },
+          {
+            "category": "surface",
+            "severity": "low",
+            "points": 2,
+            "share": 2
+          }
+        ]
+      },
+      "code": {
+        "score": 11,
+        "level": "low",
+        "raw": 12,
+        "parts": [
+          {
+            "category": "network",
+            "severity": "low",
+            "points": 6,
+            "share": 6
+          },
+          {
+            "category": "behaviour",
+            "severity": "low",
+            "points": 6,
+            "share": 5
+          }
+        ]
+      },
+      "decision": null,
+      "signature": {
+        "status": "store",
+        "signedBy": "Chrome Web Store",
+        "summary": "Signatures verified. Published through Chrome Web Store and unchanged since."
+      },
+      "source": {
+        "name": "ajopnjidmegmdimjlfnijceegpefgped.crx",
+        "kind": "crx",
+        "size": 1198125,
+        "sha256": "30b44684a7fe1ac12573cbac70b1ddfd2cfb12afa63917b132fc5334511116b6"
+      },
+      "listing": {
+        "store": "chrome",
+        "url": "https://chromewebstore.google.com/detail/ajopnjidmegmdimjlfnijceegpefgped",
+        "name": "BetterTTV",
+        "publisher": null,
+        "users": "3,000,000",
+        "rating": "4.0",
+        "updated": null
+      },
+      "capabilities": [
+        "Read and change pages on twitch.tv",
+        "Run code inside pages on the sites it can reach"
+      ],
+      "findings": [
+        {
+          "id": "permission:scripting",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can run code inside pages on the sites it can reach",
+          "detail": "Run code inside pages on the sites it can reach.",
+          "api": "scripting",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 15,
+              "column": 5,
+              "offset": 363,
+              "length": 11,
+              "excerpt": "\"scripting\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "sites-named",
+          "axis": "access",
+          "category": "sites",
+          "severity": "low",
+          "points": 2,
+          "title": "Has access to 1 named site",
+          "detail": "Access is limited to twitch.tv.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 19,
+              "column": 6,
+              "offset": 426,
+              "length": 17,
+              "excerpt": "\"*://*.twitch.tv/*\""
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:activeTab",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "low",
+          "points": 2,
+          "title": "Can reach the current tab when you click the extension",
+          "detail": "Reach the current tab when you click the extension.",
+          "api": "activeTab",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 16,
+              "column": 5,
+              "offset": 380,
+              "length": 11,
+              "excerpt": "\"activeTab\""
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "external-connect",
+          "axis": "access",
+          "category": "surface",
+          "severity": "low",
+          "points": 2,
+          "title": "2 website patterns can send it messages",
+          "detail": "Pages on https://*.twitch.tv/* and https://*.youtube.com/* can message the extension directly. A flaw on one of those sites could reach the extension's permissions.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 25,
+              "column": 3,
+              "offset": 551,
+              "length": 24,
+              "excerpt": "\"externally_connectable\": {"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "look-alike",
+          "axis": "code",
+          "category": "network",
+          "severity": "low",
+          "points": 2,
+          "title": "Outside address that resembles the extension's own name",
+          "detail": "Attackers register names like the developer's to blend in. Check that these belong to the developer: wss:, api.betterttv.net and cdn.betterttv.net.",
+          "api": null,
+          "attack": null,
+          "count": 3,
+          "evidence": [
+            {
+              "path": "betterttv.js",
+              "line": null,
+              "column": null,
+              "offset": null,
+              "length": null,
+              "excerpt": "wss://sockets.betterttv.net/ws"
+            },
+            {
+              "path": "betterttv.js",
+              "line": null,
+              "column": null,
+              "offset": null,
+              "length": null,
+              "excerpt": "https://api.betterttv.net/"
+            },
+            {
+              "path": "betterttv.js",
+              "line": null,
+              "column": null,
+              "offset": null,
+              "length": null,
+              "excerpt": "https://cdn.betterttv.net/"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "external-message",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Accepts messages from other extensions or sites",
+          "detail": "Check that the handler confirms who is calling before it acts.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "background.js",
+              "line": 79,
+              "column": 1,
+              "offset": 2012,
+              "length": 407,
+              "excerpt": "browser.runtime.onMessageExternal.addListener(async (request, sender, sendResponse) => {"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "key-listener",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Listens for key presses",
+          "detail": "Most often used for keyboard shortcuts. It matters more in a script that runs on every page.",
+          "api": null,
+          "attack": null,
+          "count": 12,
+          "evidence": [
+            {
+              "path": "betterttv.js",
+              "line": 40,
+              "column": 38703,
+              "offset": 74844,
+              "length": 45,
+              "excerpt": "…document.addEventListener(`click`,t,!1),Yo.document.addEventListener(`keypress`,t,!1),[`EventTarget`,`Node`].forEach(t=>{let n=Yo[t]?.prototype;n?.hasOwnProperty?.(`addEventListene…"
+            },
+            {
+              "path": "betterttv.js",
+              "line": 170,
+              "column": 23058,
+              "offset": 1020109,
+              "length": 38,
+              "excerpt": "…key===`Tab`&&window.clearTimeout(i)};if(document.addEventListener(`keydown`,a),e)n.current=document.activeElement;else if(t){let e=document.activeElement;i=window.setTimeout(()=>{l…"
+            },
+            {
+              "path": "betterttv.js",
+              "line": 170,
+              "column": 26754,
+              "offset": 1023805,
+              "length": 38,
+              "excerpt": "…nt)||iqt(t.current,e)};return SF.add(t),document.addEventListener(`keydown`,i),()=>{r(),SF.delete(t),document.removeEventListener(`keydown`,i)}},[e,r,n]),i}var xF,SF,dqt=o((()=>{xF…"
+            },
+            {
+              "path": "betterttv.js",
+              "line": 190,
+              "column": 69997,
+              "offset": 1118617,
+              "length": 31,
+              "excerpt": "…Listener(`keydown`,n)};(t=DL(e))==null||t.addEventListener(`keydown`,n)}),E=jL(e=>{let t=a.current.insideReactTree;a.current.insideReactTree=!1;let n=v.current;if(v.current=!1,l===…"
+            },
+            {
+              "path": "betterttv.js",
+              "line": 190,
+              "column": 71545,
+              "offset": 1120165,
+              "length": 37,
+              "excerpt": "…=!1},cL()?5:0)}let d=OL(i.floating);s&&(d.addEventListener(`keydown`,x?T:w,x),d.addEventListener(`compositionstart`,c),d.addEventListener(`compositionend`,u)),_&&d.addEventListener…"
+            },
+            {
+              "path": "betterttv.js",
+              "line": 190,
+              "column": 74893,
+              "offset": 1123513,
+              "length": 34,
+              "excerpt": "…rn e.addEventListener(`blur`,t),_$t()&&(e.addEventListener(`keydown`,r,!0),e.addEventListener(`pointerdown`,i,!0)),()=>{e.removeEventListener(`blur`,t),_$t()&&(e.removeEventListene…"
+            },
+            {
+              "path": "betterttv.js",
+              "line": 330,
+              "column": 1489,
+              "offset": 1646664,
+              "length": 34,
+              "excerpt": "…ddEventListener(`fullscreenchange`,z6n),OG.addEventListener(`keydown`,B6n),W6n(),G6n(),HN.subscribe(e=>e.user?.pro??!1,W6n),V6n(),H6n(),H.on(`changed.${R.PRIMARY_COLOR}`,W6n),H.on(…"
+            },
+            {
+              "path": "betterttv.js",
+              "line": 586,
+              "column": 2553,
+              "offset": 2642448,
+              "length": 62,
+              "excerpt": "…derator_card.close`,()=>this.onClose()),document.body.addEventListener(`keydown`,e=>this.onKeyDown(e))}onOpen(e){let t=K.getChatModeratorCardUser(e);if(!t||kZ&&kZ.user.id===t.id)re…"
+            },
+            {
+              "path": "betterttv.js",
+              "line": 586,
+              "column": 7190,
+              "offset": 2647085,
+              "length": 44,
+              "excerpt": "…moveEventListener(`focus`,this.onFocus),e.addEventListener(`keydown`,this.onKeydown),e.addEventListener(`focus`,this.onFocus))}onFocus=()=>{this.tabTries=-1};onKeydown=(e,t=!0)=>{l…"
+            },
+            {
+              "path": "betterttv.js",
+              "line": 586,
+              "column": 15248,
+              "offset": 2655143,
+              "length": 32,
+              "excerpt": "…th))}}return re.setPositionReference(T),T.addEventListener(`keyup`,t,!0),T.addEventListener(`keydown`,n,!0),()=>{T.removeEventListener(`keydown`,n,!0),T.removeEventListener(`keyup`…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "html-sink",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Writes HTML built at run time",
+          "detail": "If page or server content reaches innerHTML unfiltered, it can lead to script injection. Common in ordinary code, so treat this as a pointer for manual review.",
+          "api": null,
+          "attack": null,
+          "count": 2,
+          "evidence": [
+            {
+              "path": "betterttv.js",
+              "line": 329,
+              "column": 1749,
+              "offset": 1588865,
+              "length": 13,
+              "excerpt": "…{if(a.children!=null)throw Error(i(60));e.innerHTML=n}}break;case`multiple`:e.multiple=r&&typeof r!=`function`&&typeof r!=`symbol`;break;case`muted`:e.muted=r&&typeof r!=`function`…"
+            },
+            {
+              "path": "betterttv.js",
+              "line": 329,
+              "column": 4612,
+              "offset": 1591728,
+              "length": 13,
+              "excerpt": "…{if(a.children!=null)throw Error(i(60));e.innerHTML=n}}break;case`children`:typeof r==`string`?Ut(e,r):(typeof r==`number`||typeof r==`bigint`)&&Ut(e,``+r);break;case`onScroll`:r!=…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "network-insecure",
+          "axis": "code",
+          "category": "network",
+          "severity": "low",
+          "points": 2,
+          "title": "Has unencrypted web addresses",
+          "detail": "Anything loaded over http:// can be read or changed in transit. Some may be plain links. Found: dev.apollodata.com.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "betterttv.js",
+              "line": 142,
+              "column": 19453,
+              "offset": 958069,
+              "length": 187,
+              "excerpt": "http://dev.apollodata.com/core/fragments.html"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "network-analytics",
+          "axis": "code",
+          "category": "network",
+          "severity": "low",
+          "points": 2,
+          "title": "Includes analytics or error reporting",
+          "detail": "Usage data is likely sent to a third party. Found: o23210.ingest.us.sentry.io.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "betterttv.js",
+              "line": 40,
+              "column": 61966,
+              "offset": 98107,
+              "length": 75,
+              "excerpt": "https://o23210.ingest.us.sentry.io/5730387"
+            }
+          ],
+          "links": []
+        }
+      ],
+      "permissions": [
+        {
+          "name": "scripting",
+          "severity": "medium",
+          "summary": "Run code inside pages on the sites it can reach.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "activeTab",
+          "severity": "low",
+          "summary": "Reach the current tab when you click the extension.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        }
+      ],
+      "hosts": [
+        {
+          "pattern": "*://*.twitch.tv/*",
+          "scope": "site",
+          "host": "*.twitch.tv",
+          "sensitive": null,
+          "from": "host permission"
+        },
+        {
+          "pattern": "*://*.youtube.com/*",
+          "scope": "site",
+          "host": "*.youtube.com",
+          "sensitive": null,
+          "from": "optional host permission"
+        },
+        {
+          "pattern": "*://*.twitch.tv/*",
+          "scope": "site",
+          "host": "*.twitch.tv",
+          "sensitive": null,
+          "from": "content script"
+        }
+      ],
+      "contentScripts": [
+        {
+          "matches": [
+            "*://*.twitch.tv/*"
+          ],
+          "excludeMatches": [
+            "*://*.twitch.tv/*.html",
+            "*://*.twitch.tv/*.html?*",
+            "*://*.twitch.tv/*.htm",
+            "*://*.twitch.tv/*.htm?*"
+          ],
+          "js": [
+            "betterttv.js"
+          ],
+          "css": [
+            "betterttv.css"
+          ],
+          "runAt": "document_idle",
+          "allFrames": true,
+          "world": "MAIN",
+          "scope": "site"
+        }
+      ],
+      "csp": [
+        {
+          "scope": "extension pages",
+          "declared": false,
+          "raw": "script-src 'self'; object-src 'self'",
+          "directives": [
+            {
+              "name": "script-src",
+              "values": [
+                "'self'"
+              ]
+            },
+            {
+              "name": "object-src",
+              "values": [
+                "'self'"
+              ]
+            }
+          ]
+        }
+      ],
+      "endpoints": [
+        {
+          "host": "7tv.io",
+          "called": true,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://7tv.io/v3/emote-sets/",
+            "https://7tv.io/v3/users/",
+            "https://7tv.io/v3/emote-sets/global"
+          ],
+          "files": [
+            "betterttv.js"
+          ]
+        },
+        {
+          "host": "sockets.betterttv.net",
+          "called": true,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "wss://sockets.betterttv.net/ws"
+          ],
+          "files": [
+            "betterttv.js"
+          ]
+        },
+        {
+          "host": "7tv.app",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://7tv.app/emotes/"
+          ],
+          "files": [
+            "betterttv.js"
+          ]
+        },
+        {
+          "host": "addons.mozilla.org",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://addons.mozilla.org/firefox/addon/betterttv/reviews/"
+          ],
+          "files": [
+            "betterttv.js"
+          ]
+        },
+        {
+          "host": "api.betterttv.net",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://api.betterttv.net/"
+          ],
+          "files": [
+            "betterttv.js"
+          ]
+        },
+        {
+          "host": "api.giphy.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://api.giphy.com/v1/gifs",
+            "https://api.giphy.com/v1/gifs/"
+          ],
+          "files": [
+            "betterttv.js"
+          ]
+        },
+        {
+          "host": "betterttv.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://betterttv.com/terms",
+            "https://betterttv.com/privacy",
+            "https://betterttv.com/extension/callback",
+            "https://betterttv.com/",
+            "https://betterttv.com/developers/api"
+          ],
+          "files": [
+            "permissions_upgrade.html",
+            "betterttv.js"
+          ]
+        },
+        {
+          "host": "cdn.betterttv.net",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://cdn.betterttv.net/"
+          ],
+          "files": [
+            "betterttv.js"
+          ]
+        },
+        {
+          "host": "cdn.jsdelivr.net",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://cdn.jsdelivr.net/gh/jdecked/twemoji@17.0.3/assets/"
+          ],
+          "files": [
+            "betterttv.js"
+          ]
+        },
+        {
+          "host": "chromewebstore.google.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://chromewebstore.google.com/detail/betterttv/ajopnjidmegmdimjlfnijceegpefgped/reviews"
+          ],
+          "files": [
+            "betterttv.js"
+          ]
+        },
+        {
+          "host": "dev.apollodata.com",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "insecure"
+          ],
+          "urls": [
+            "http://dev.apollodata.com/core/fragments.html"
+          ],
+          "files": [
+            "betterttv.js"
+          ]
+        },
+        {
+          "host": "discord.gg",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://discord.gg/nightdev"
+          ],
+          "files": [
+            "betterttv.js"
+          ]
+        },
+        {
+          "host": "events.7tv.io",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://events.7tv.io/v3@emote_set.update"
+          ],
+          "files": [
+            "betterttv.js"
+          ]
+        },
+        {
+          "host": "formatjs.github.io",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://formatjs.github.io/docs/getting-started/message-distribution",
+            "https://formatjs.github.io/docs/react-intl/api",
+            "https://formatjs.github.io/docs/react-intl",
+            "https://formatjs.github.io/docs/tooling/babel-plugin",
+            "https://formatjs.github.io/docs/tooling/ts-transformer"
+          ],
+          "files": [
+            "betterttv.js"
+          ]
+        },
+        {
+          "host": "github.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://github.com/night/betterttv",
+            "https://github.com/night/betterttv/issues",
+            "https://github.com/night/betterttv/discussions",
+            "https://github.com/night/BetterTTV/issues/",
+            "https://github.com/night/betterttv/issues/6860"
+          ],
+          "files": [
+            "betterttv.js"
+          ]
+        },
+        {
+          "host": "mantine.dev",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://mantine.dev/theming/colors/"
+          ],
+          "files": [
+            "betterttv.js"
+          ]
+        },
+        {
+          "host": "microsoftedge.microsoft.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://microsoftedge.microsoft.com/addons/detail/betterttv/icllegkipkooaicfmdfaloehobmglglb"
+          ],
+          "files": [
+            "betterttv.js"
+          ]
+        },
+        {
+          "host": "nightdev.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://nightdev.com/contact"
+          ],
+          "files": [
+            "betterttv.js"
+          ]
+        },
+        {
+          "host": "o23210.ingest.us.sentry.io",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "analytics"
+          ],
+          "urls": [
+            "https://o23210.ingest.us.sentry.io/5730387"
+          ],
+          "files": [
+            "betterttv.js"
+          ]
+        },
+        {
+          "host": "static-cdn.jtvnw.net",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://static-cdn.jtvnw.net/emoticons/v2/"
+          ],
+          "files": [
+            "betterttv.js"
+          ]
+        },
+        {
+          "host": "translate.nightdev.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://translate.nightdev.com/betterttv"
+          ],
+          "files": [
+            "betterttv.js"
+          ]
+        },
+        {
+          "host": "www.frankerfacez.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.frankerfacez.com/emoticon/"
+          ],
+          "files": [
+            "betterttv.js"
+          ]
+        },
+        {
+          "host": "x.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://x.com/BetterTTV"
+          ],
+          "files": [
+            "betterttv.js"
+          ]
+        },
+        {
+          "host": "react.dev",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "https://react.dev/errors/"
+          ],
+          "files": [
+            "betterttv.js"
+          ]
+        },
+        {
+          "host": "www.w3.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "http://www.w3.org/2000/svg",
+            "http://www.w3.org/1998/Math/MathML",
+            "http://www.w3.org/1999/xlink",
+            "http://www.w3.org/XML/1998/namespace"
+          ],
+          "files": [
+            "betterttv.js"
+          ]
+        },
+        {
+          "host": "www.twitch.tv",
+          "called": false,
+          "listed": true,
+          "flags": [],
+          "urls": [
+            "https://www.twitch.tv/settings/profile"
+          ],
+          "files": [
+            "betterttv.js"
+          ]
+        }
+      ],
+      "libraries": [],
+      "files": [
+        {
+          "path": "_locales/cs/messages.json",
+          "size": 3130,
+          "sha256": "d9ba7555b9659f7757776cdf1b547cc2e1146c3a9b8b2a5096a333f8de5c02c2"
+        },
+        {
+          "path": "_locales/de/messages.json",
+          "size": 3290,
+          "sha256": "2cb64a3a9950a431d0141b6fa753acef1aa2433269499d864c78c128f855b68d"
+        },
+        {
+          "path": "_locales/en/messages.json",
+          "size": 3036,
+          "sha256": "b657dbc5c039d7d9dcf566ddb459b49e673bb17393d35f7138c25c72f0d71dc9"
+        },
+        {
+          "path": "_locales/es/messages.json",
+          "size": 3206,
+          "sha256": "19f5cbb32648e00359ad9ecdd7af7b4ea327e7dba99dd76cb506c223039a9957"
+        },
+        {
+          "path": "_locales/fr/messages.json",
+          "size": 3471,
+          "sha256": "32ebf4002eac0e3ff30275a0f431e89b25a7bf463a2f28b02de69275d3de0da6"
+        },
+        {
+          "path": "_locales/hu/messages.json",
+          "size": 3465,
+          "sha256": "cbbca4618be8bb3be463a5f3dd843f3cbe8b32f35c5083a8247fcb220a42affe"
+        },
+        {
+          "path": "_locales/it/messages.json",
+          "size": 3201,
+          "sha256": "7ccc2347fc38bf637bc257b2c03fab26cf17363340ebc2b274aba5edb6769fe0"
+        },
+        {
+          "path": "_locales/ja/messages.json",
+          "size": 3617,
+          "sha256": "cb2650070c824ef73ef22b66dbfe3fbd7f0f1465f281aa7b8d1c7dc95f3ff185"
+        },
+        {
+          "path": "_locales/ko/messages.json",
+          "size": 3197,
+          "sha256": "8623364d0718ac5231a19b9a8d10faf459e8bac7b39ded0e94987811b1658008"
+        },
+        {
+          "path": "_locales/nl/messages.json",
+          "size": 3205,
+          "sha256": "8722c7443cd55d5d59a809c0e3252651f6726d0a62a14596fe34f47902d2a557"
+        },
+        {
+          "path": "_locales/no/messages.json",
+          "size": 3031,
+          "sha256": "a31bb72ad5b5c28b2d594634dcd123c9276d4f7532b36b597407166f897b2d56"
+        },
+        {
+          "path": "_locales/pl/messages.json",
+          "size": 3365,
+          "sha256": "7d2896400d7af79e104dfcd326926589c22bc565166ad3f312830dd771cb7a21"
+        },
+        {
+          "path": "_locales/pt_BR/messages.json",
+          "size": 3199,
+          "sha256": "ff60402bfa0669911e5c61fe90f0fbfd333cc58b2d73d6ccec2a0b0211f57591"
+        },
+        {
+          "path": "_locales/pt_PT/messages.json",
+          "size": 3163,
+          "sha256": "7682efcddf369ef48a758468f76a704b6f5cab603e7553f54efdc7b137661063"
+        },
+        {
+          "path": "_locales/ru/messages.json",
+          "size": 4757,
+          "sha256": "433585f39a9ab076fb55fe35ff813a7e65fbbf181e65da1e91b67796cf855574"
+        },
+        {
+          "path": "_locales/sv/messages.json",
+          "size": 3110,
+          "sha256": "3e99ac35e74205c88b2532e7306341fdd4137445219e776bd333cd2bf231f72a"
+        },
+        {
+          "path": "_locales/tr/messages.json",
+          "size": 3280,
+          "sha256": "fd64237414ae72060572c5fd93f916063d90dab6bf95bacf9b506053d603eca0"
+        },
+        {
+          "path": "_locales/uk/messages.json",
+          "size": 4629,
+          "sha256": "667461521f791463ceb3126306f018a0ebe0291780cdb38ff23c6304abf4cfff"
+        },
+        {
+          "path": "_metadata/verified_contents.json",
+          "size": 5324,
+          "sha256": "996f6db57eb7fd131acb9f2c48ca4c93a437b30114927250319656db63d08f09"
+        },
+        {
+          "path": "background.js",
+          "size": 2672,
+          "sha256": "a9acb87162a68673295bd99e98e9b08b908e8833467c52b1767234d209e649e6"
+        },
+        {
+          "path": "betterttv.css",
+          "size": 436865,
+          "sha256": "e23ec57395bc59a1162e61038d8c608046e4993bef456b0f55b5e79003d2671f"
+        },
+        {
+          "path": "betterttv.js",
+          "size": 2924122,
+          "sha256": "b9da68bfa23b01d40b99efb9e29a4d5f2b84b63fac2bcb6cc184d47e4ba4eb0f"
+        },
+        {
+          "path": "firefox_runtime_messaging.js",
+          "size": 853,
+          "sha256": "06cb664643c85046086ec85a0192bcefc7ae5f4db759992e5f05ed45ec308d6d"
+        },
+        {
+          "path": "fonts/inter-cyrillic-opsz-normal.woff2",
+          "size": 29636,
+          "sha256": "e1dea13a93c69f52837e370541ffe132508352666e9288ab910f2c422f4b9b50"
+        },
+        {
+          "path": "fonts/inter-latin-ext-opsz-normal.woff2",
+          "size": 133336,
+          "sha256": "5e6d4fe9d9f4bff8b2a2469d25ab19576bb85331e22c6ed51398e16f95d56a9c"
+        },
+        {
+          "path": "fonts/inter-latin-opsz-normal.woff2",
+          "size": 72920,
+          "sha256": "2c295d99e26dcf357d4d01bcf270fd6924b600c9a13dd8c363ef114f4c6976fa"
+        },
+        {
+          "path": "fonts/LICENSE",
+          "size": 4477,
+          "sha256": "3b0a5fca3d17942cde889069889dedbbbd075e9b599968c82a95f4d944e9b345"
+        },
+        {
+          "path": "icon.png",
+          "size": 6240,
+          "sha256": "b6836c52fe75ec37dfc6a17b7979efd4bdd243ceade2f9d44fb2cdeec75ea0c1"
+        },
+        {
+          "path": "manifest.json",
+          "size": 1679,
+          "sha256": "6b98c3cffac1aa6223c97a36a913514d486c9a9bf2baf3e4fd7b2fcba1b45858"
+        },
+        {
+          "path": "permissions_upgrade.css",
+          "size": 1057,
+          "sha256": "e664ab253f913ca7489200f731ab2cd5bc83ef0da179b271c877ec31e7801845"
+        },
+        {
+          "path": "permissions_upgrade.html",
+          "size": 3805,
+          "sha256": "b98b6d72c24b5be8be7c434154a48cbc950a1bfa6433893637f7f8271bd3cb31"
+        },
+        {
+          "path": "permissions_upgrade.js",
+          "size": 494,
+          "sha256": "a86c6b332b8d442268c4980553c7ac77dd7269fa13355ba4d9011a5d711c241c"
+        },
+        {
+          "path": "popup.css",
+          "size": 538,
+          "sha256": "1221c735326242ec4564895285063eecacb8c9f5859fd211a2a940f58f56d9e7"
+        },
+        {
+          "path": "popup.html",
+          "size": 3246,
+          "sha256": "b4b8d3951407e38acb9c6d55d64faa0cd277367ed3f542b052e42c05c2ed4160"
+        },
+        {
+          "path": "sites.css",
+          "size": 6619,
+          "sha256": "18d38f09d77d775499fcc6f203a27d57c150303a8907d960643c95d7d4b18031"
+        },
+        {
+          "path": "sites.js",
+          "size": 2630,
+          "sha256": "6a391d3e5b273b97e068a8304592dd3b8e7a3a15ff2419c2f6ad7eb058444b5e"
+        }
+      ],
+      "manifest": "{\n\"update_url\": \"https://clients2.google.com/service/update2/crx\",\n\n  \"version\": \"7.7.36\",\n  \"manifest_version\": 3,\n  \"name\": \"__MSG_EXTENSION_NAME__\",\n  \"description\": \"__MSG_EXTENSION_DESCRIPTION__\",\n  \"author\": \"NightDev, LLC\",\n  \"homepage_url\": \"https://betterttv.com\",\n  \"icons\": {\n    \"128\": \"icon.png\"\n  },\n  \"default_locale\": \"en\",\n  \"permissions\": [\n    \"scripting\",\n    \"activeTab\"\n  ],\n  \"host_permissions\": [\n    \"*://*.twitch.tv/*\"\n  ],\n  \"optional_host_permissions\": [\n    \"*://*.youtube.com/*\"\n  ],\n  \"minimum_chrome_version\": \"111\",\n  \"externally_connectable\": {\n    \"matches\": [\n      \"https://*.twitch.tv/*\",\n      \"https://*.youtube.com/*\"\n    ]\n  },\n  \"web_accessible_resources\": [\n    {\n      \"resources\": [\n        \"betterttv.js\",\n        \"betterttv.css\",\n        \"firefox_runtime_messaging.js\"\n      ],\n      \"matches\": [\n        \"https://*.twitch.tv/*\",\n        \"https://*.youtube.com/*\"\n      ]\n    }\n  ],\n  \"content_scripts\": [\n    {\n      \"all_frames\": true,\n      \"js\": [\n        \"betterttv.js\"\n      ],\n      \"css\": [\n        \"betterttv.css\"\n      ],\n      \"matches\": [\n        \"*://*.twitch.tv/*\"\n      ],\n      \"exclude_matches\": [\n        \"*://*.twitch.tv/*.html\",\n        \"*://*.twitch.tv/*.html?*\",\n        \"*://*.twitch.tv/*.htm\",\n        \"*://*.twitch.tv/*.htm?*\"\n      ],\n      \"world\": \"MAIN\"\n    }\n  ],\n  \"action\": {\n    \"default_title\": \"BetterTTV\",\n    \"default_popup\": \"popup.html\"\n  },\n  \"background\": {\n    \"service_worker\": \"background.js\"\n  },\n  \"browser_specific_settings\": {\n    \"gecko\": {\n      \"id\": \"firefox@betterttv.net\",\n      \"strict_min_version\": \"109.0\"\n    },\n    \"safari\": {\n      \"strict_min_version\": \"16\"\n    }\n  }\n}\n",
+      "review": null,
+      "addresses": [],
+      "coverage": {
+        "scripts": 5,
+        "parsed": 5,
+        "textOnly": [],
+        "addressLists": [],
+        "skipped": [],
+        "libraryDataFrom": "2026-12-22"
+      }
+    }
+  ]
+}

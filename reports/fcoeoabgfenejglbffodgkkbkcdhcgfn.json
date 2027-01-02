@@ -1,0 +1,4877 @@
+{
+  "$schema": "https://fossick.middler.io/schema/results-1.json",
+  "schema": "fossick.results/1",
+  "tool": "Fossick 0.2.0",
+  "exported": "2027-01-02T06:21:39.607Z",
+  "count": 1,
+  "results": [
+    {
+      "schema": "fossick.report/1",
+      "tool": "Fossick 0.2.0",
+      "analysedAt": "2027-01-02T06:21:31.261Z",
+      "identity": {
+        "id": "fcoeoabgfenejglbffodgkkbkcdhcgfn",
+        "name": "Claude",
+        "version": "1.0.128",
+        "description": "Claude in Chrome",
+        "author": "",
+        "homepage": null,
+        "manifestVersion": 3,
+        "browser": "chromium",
+        "icon": null
+      },
+      "level": "very high",
+      "access": {
+        "score": 89,
+        "level": "very high",
+        "raw": 220,
+        "parts": [
+          {
+            "category": "permissions",
+            "severity": "critical",
+            "points": 123,
+            "share": 50
+          },
+          {
+            "category": "sites",
+            "severity": "critical",
+            "points": 45,
+            "share": 18
+          },
+          {
+            "category": "combinations",
+            "severity": "high",
+            "points": 40,
+            "share": 16
+          },
+          {
+            "category": "content-scripts",
+            "severity": "medium",
+            "points": 10,
+            "share": 4
+          },
+          {
+            "category": "surface",
+            "severity": "low",
+            "points": 2,
+            "share": 1
+          }
+        ]
+      },
+      "code": {
+        "score": 43,
+        "level": "moderate",
+        "raw": 56,
+        "parts": [
+          {
+            "category": "behaviour",
+            "severity": "high",
+            "points": 50,
+            "share": 38
+          },
+          {
+            "category": "network",
+            "severity": "low",
+            "points": 4,
+            "share": 3
+          },
+          {
+            "category": "obfuscation",
+            "severity": "low",
+            "points": 2,
+            "share": 2
+          }
+        ]
+      },
+      "decision": null,
+      "signature": {
+        "status": "store",
+        "signedBy": "Chrome Web Store",
+        "summary": "Signatures verified. Published through Chrome Web Store and unchanged since."
+      },
+      "source": {
+        "name": "fcoeoabgfenejglbffodgkkbkcdhcgfn.crx",
+        "kind": "crx",
+        "size": 7837374,
+        "sha256": "5d901aec73e2961d877e138493a43eed69ffc509d63925859a794d960f9c2a7c"
+      },
+      "listing": {
+        "store": "chrome",
+        "url": "https://chromewebstore.google.com/detail/fcoeoabgfenejglbffodgkkbkcdhcgfn",
+        "name": "Claude",
+        "publisher": null,
+        "users": "27,000,000",
+        "rating": "3.7",
+        "updated": null
+      },
+      "capabilities": [
+        "Read and change the pages you visit, on every site",
+        "Attach to any tab as a debugger",
+        "Exchange messages with a program installed on the computer, outside the browser sandbox",
+        "Block, redirect or change requests on sites it can reach, using rules",
+        "Start, watch and change downloads",
+        "Request OAuth tokens for the signed-in account",
+        "Run code inside pages on the sites it can reach",
+        "See the address and title of every open tab",
+        "See every page visit as it happens"
+      ],
+      "findings": [
+        {
+          "id": "sites-all",
+          "axis": "access",
+          "category": "sites",
+          "severity": "critical",
+          "points": 45,
+          "title": "Can reach every site you visit",
+          "detail": "This is standing access. The extension can read and change pages, and send requests with your sign-in cookies, on any matching site without asking again. A hijacked update would inherit it.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 42,
+              "column": 6,
+              "offset": 841,
+              "length": 10,
+              "excerpt": "\"<all_urls>\""
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:debugger",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "critical",
+          "points": 45,
+          "title": "Can attach to any tab as a debugger",
+          "detail": "Attach to any tab as a debugger: read and change everything on it, including typed passwords.",
+          "api": "debugger",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 25,
+              "column": 5,
+              "offset": 524,
+              "length": 10,
+              "excerpt": "\"debugger\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:nativeMessaging",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "high",
+          "points": 20,
+          "title": "Can exchange messages with a program installed on the computer",
+          "detail": "Exchange messages with a program installed on the computer, outside the browser sandbox.",
+          "api": "nativeMessaging",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 34,
+              "column": 5,
+              "offset": 705,
+              "length": 17,
+              "excerpt": "\"nativeMessaging\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "combo-scripting",
+          "axis": "access",
+          "category": "combinations",
+          "severity": "high",
+          "points": 20,
+          "title": "Can run code in any page on demand",
+          "detail": "The extension can inject scripts into any open page at any time, not only the scripts listed in its manifest.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 24,
+              "column": 5,
+              "offset": 507,
+              "length": 11,
+              "excerpt": "\"scripting\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "combo-native",
+          "axis": "access",
+          "category": "combinations",
+          "severity": "high",
+          "points": 20,
+          "title": "Links web pages to a program on the computer",
+          "detail": "Reaching every site and a local program gives web content a path out of the browser sandbox. Review the native program as well.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 34,
+              "column": 5,
+              "offset": 705,
+              "length": 17,
+              "excerpt": "\"nativeMessaging\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "debugger-attach",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "high",
+          "points": 20,
+          "title": "Attaches the debugger to tabs",
+          "detail": "The debugger protocol can read and change anything in a tab, including password fields and network responses.",
+          "api": null,
+          "attack": null,
+          "count": 13,
+          "evidence": [
+            {
+              "path": "assets/PermissionManager-BzKLgeQl.js",
+              "line": 1,
+              "column": 363781,
+              "offset": 363780,
+              "length": 91,
+              "excerpt": "…===e&&\"page\"===a.type),{status:n}=await chrome.debugger.sendCommand({tabId:e},\"Network.getSecurityIsolationStatus\",{frameId:a?.id});return n.coop?.value})(),2e3,\"\").catch(()=>\"\");r…"
+            },
+            {
+              "path": "assets/PermissionManager-BzKLgeQl.js",
+              "line": 1,
+              "column": 411686,
+              "offset": 411685,
+              "length": 58,
+              "excerpt": "…ction al(e,a){return o((async()=>(await chrome.debugger.sendCommand({tabId:e},\"Page.getFrameTree\"),!0))().catch(()=>!0),a,!1)}async function nl(e,a,n,t,r,i,s,c,l,u){const d=await z…"
+            },
+            {
+              "path": "assets/PermissionManager-BzKLgeQl.js",
+              "line": 1,
+              "column": 464996,
+              "offset": 464995,
+              "length": 42,
+              "excerpt": "…ow(),t=await Sg(e);if(void 0!==t){await chrome.debugger.attach({targetId:t},\"1.3\");try{if(Date.now()-n>2e3)return;if(a&&!(await a()))return;await chrome.debugger.sendCommand({targe…"
+            },
+            {
+              "path": "assets/PermissionManager-BzKLgeQl.js",
+              "line": 1,
+              "column": 465102,
+              "offset": 465101,
+              "length": 61,
+              "excerpt": "…)return;if(a&&!(await a()))return;await chrome.debugger.sendCommand({targetId:t},\"Page.bringToFront\")}finally{await chrome.debugger.detach({targetId:t})}}}async function Ag(){try{c…"
+            },
+            {
+              "path": "assets/PermissionManager-BzKLgeQl.js",
+              "line": 1,
+              "column": 465534,
+              "offset": 465533,
+              "length": 45,
+              "excerpt": "…e.getURL(\"\")));if(!n)return!1;try{await chrome.debugger.attach({targetId:n.id},\"1.3\")}finally{await chrome.debugger.detach({targetId:n.id}).catch(()=>{})}return!1}catch(e){return e…"
+            },
+            {
+              "path": "assets/PermissionManager-BzKLgeQl.js",
+              "line": 1,
+              "column": 466430,
+              "offset": 466429,
+              "length": 42,
+              "excerpt": "…wait Sg(e);if(void 0===a)return;const n=chrome.debugger.attach({targetId:a},\"1.3\").then(()=>!0);return await o(n,250,!1)?a:void n.then(()=>chrome.debugger.detach({targetId:a})).cat…"
+            },
+            {
+              "path": "assets/PermissionManager-BzKLgeQl.js",
+              "line": 1,
+              "column": 466783,
+              "offset": 466782,
+              "length": 61,
+              "excerpt": "…&&await Lg(e););await Ng(e,i)&&(r=await chrome.debugger.sendCommand({targetId:n},\"Page.bringToFront\").then(()=>function(e){const a={at:Date.now(),personPressedAt:0},n=Fg.get(e);if(…"
+            },
+            {
+              "path": "assets/ShortcutExecutionService-CKo4TQFL.js",
+              "line": 57,
+              "column": 210461,
+              "offset": 442285,
+              "length": 66,
+              "excerpt": "…annot access a chrome:\\/\\/ URL/,uT=e=>s(chrome.debugger.sendCommand({tabId:e},\"Page.getNavigationHistory\").then(()=>!0,e=>!dT.test(String(e))),500,!0),hT=Date.now();function pT(e){…"
+            },
+            {
+              "path": "assets/chatWindowHandover-K_Ez7Kcc.js",
+              "line": 1,
+              "column": 595337,
+              "offset": 595336,
+              "length": 123,
+              "excerpt": "…lationOff(e){return new Promise(n=>{try{chrome.debugger.sendCommand({tabId:e},\"Emulation.setFocusEmulationEnabled\",{enabled:!1},()=>{chrome.runtime.lastError,n()})}catch{n()}})}sta…"
+            },
+            {
+              "path": "assets/chatWindowHandover-K_Ez7Kcc.js",
+              "line": 1,
+              "column": 602567,
+              "offset": 602566,
+              "length": 80,
+              "excerpt": "…e o&&tx.add(a),H(a).then(e=>e||o?void 0:chrome.debugger.sendCommand({tabId:a},\"Page.handleJavaScriptDialog\",{accept:!1})).catch(()=>{})}if(\"Page.javascriptDialogClosed\"===o&&(this.…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:declarativeNetRequestWithHostAccess",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can block, redirect or change requests on sites it can reach",
+          "detail": "Block, redirect or change requests on sites it can reach, using rules.",
+          "api": "declarativeNetRequestWithHostAccess",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 32,
+              "column": 5,
+              "offset": 645,
+              "length": 37,
+              "excerpt": "\"declarativeNetRequestWithHostAccess\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:downloads",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can start, watch and change downloads",
+          "detail": "Start, watch and change downloads.",
+          "api": "downloads",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 36,
+              "column": 5,
+              "offset": 752,
+              "length": 11,
+              "excerpt": "\"downloads\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:identity",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can request OAuth tokens for the signed-in account",
+          "detail": "Request OAuth tokens for the signed-in account.",
+          "api": "identity",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 37,
+              "column": 5,
+              "offset": 769,
+              "length": 10,
+              "excerpt": "\"identity\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:scripting",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can run code inside pages on the sites it can reach",
+          "detail": "Run code inside pages on the sites it can reach.",
+          "api": "scripting",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 24,
+              "column": 5,
+              "offset": 507,
+              "length": 11,
+              "excerpt": "\"scripting\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:tabs",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can see the address and title of every open tab",
+          "detail": "See the address and title of every open tab.",
+          "api": "tabs",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 27,
+              "column": 5,
+              "offset": 557,
+              "length": 6,
+              "excerpt": "\"tabs\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:webNavigation",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can see every page visit as it happens",
+          "detail": "See every page visit as it happens.",
+          "api": "webNavigation",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 31,
+              "column": 5,
+              "offset": 624,
+              "length": 15,
+              "excerpt": "\"webNavigation\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "content-all",
+          "axis": "access",
+          "category": "content-scripts",
+          "severity": "medium",
+          "points": 8,
+          "title": "Runs its own code on every page",
+          "detail": "Content scripts load automatically on each matching page and can read what is shown and typed there.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 47,
+              "column": 3,
+              "offset": 924,
+              "length": 17,
+              "excerpt": "\"content_scripts\": ["
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "screen-capture",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "medium",
+          "points": 8,
+          "title": "Captures what is on screen",
+          "detail": "Screenshots or recordings of tabs can include anything visible. Check when it happens and where the image goes.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "assets/SidePanel-lPKR88HF.js",
+              "line": 2,
+              "column": 1418794,
+              "offset": 1420351,
+              "length": 47,
+              "excerpt": "…focused:!0}),await $(100));return await chrome.tabs.captureVisibleTab(n,{format:\"png\"})}catch(Hne){if(Hne instanceof Error&&Hne.message.includes(\"Cannot access\"))throw new Error(\"C…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "native-message",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "medium",
+          "points": 8,
+          "title": "Talks to a program on the computer",
+          "detail": "Find out which program this is and review it as well. Fossick can only see the extension's side.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "assets/service-worker.ts-Cv2rX1Mt.js",
+              "line": 211,
+              "column": 1030329,
+              "offset": 1242002,
+              "length": 36,
+              "excerpt": "…];let n=!0;for(const r of t)try{const e=chrome.runtime.connectNative(r.name),t=await new Promise(t=>{let n=!1;const r=()=>{if(n)return;n=!0;const e=chrome.runtime.lastError?.messag…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:activeTab",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "low",
+          "points": 2,
+          "title": "Can reach the current tab when you click the extension",
+          "detail": "Reach the current tab when you click the extension.",
+          "api": "activeTab",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 23,
+              "column": 5,
+              "offset": 490,
+              "length": 11,
+              "excerpt": "\"activeTab\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:idle",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "low",
+          "points": 2,
+          "title": "Can see when the computer is idle or locked",
+          "detail": "See when the computer is idle or locked.",
+          "api": "idle",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 38,
+              "column": 5,
+              "offset": 785,
+              "length": 6,
+              "excerpt": "\"idle\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:notifications",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "low",
+          "points": 2,
+          "title": "Can show desktop notifications",
+          "detail": "Show desktop notifications.",
+          "api": "notifications",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 30,
+              "column": 5,
+              "offset": 603,
+              "length": 15,
+              "excerpt": "\"notifications\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:offscreen",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "low",
+          "points": 2,
+          "title": "Can run hidden pages in the background",
+          "detail": "Run hidden pages in the background.",
+          "api": "offscreen",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 33,
+              "column": 5,
+              "offset": 688,
+              "length": 11,
+              "excerpt": "\"offscreen\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:tabGroups",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "low",
+          "points": 2,
+          "title": "Can read and change tab groups",
+          "detail": "Read and change tab groups.",
+          "api": "tabGroups",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 26,
+              "column": 5,
+              "offset": 540,
+              "length": 11,
+              "excerpt": "\"tabGroups\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "content-early",
+          "axis": "access",
+          "category": "content-scripts",
+          "severity": "low",
+          "points": 2,
+          "title": "Runs before the page loads, in every frame",
+          "detail": "The scripts start first and also run inside embedded frames, such as payment and sign-in forms.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 66,
+              "column": 17,
+              "offset": 1348,
+              "length": 16,
+              "excerpt": "\"run_at\": \"document_start\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "external-connect",
+          "axis": "access",
+          "category": "surface",
+          "severity": "low",
+          "points": 2,
+          "title": "2 website patterns can send it messages",
+          "detail": "Pages on https://claude.ai/* and https://*.claude.ai/* can message the extension directly. A flaw on one of those sites could reach the extension's permissions.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 125,
+              "column": 3,
+              "offset": 2579,
+              "length": 24,
+              "excerpt": "\"externally_connectable\": {"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "look-alike",
+          "axis": "code",
+          "category": "network",
+          "severity": "low",
+          "points": 2,
+          "title": "Outside address that resembles the extension's own name",
+          "detail": "Attackers register names like the developer's to blend in. Check that these belong to the developer: wss:, maps.claudeusercontent.com, maps.staging.claudeusercontent.com, pages.claudeusercontent.com and pages.staging.claudeusercontent.com.",
+          "api": null,
+          "attack": null,
+          "count": 6,
+          "evidence": [
+            {
+              "path": "assets/service-worker.ts-Cv2rX1Mt.js",
+              "line": null,
+              "column": null,
+              "offset": null,
+              "length": null,
+              "excerpt": "wss://bridge-staging.claudeusercontent.com/"
+            },
+            {
+              "path": "assets/service-worker.ts-Cv2rX1Mt.js",
+              "line": null,
+              "column": null,
+              "offset": null,
+              "length": null,
+              "excerpt": "wss://bridge.claudeusercontent.com/"
+            },
+            {
+              "path": "assets/useCanCallModels-D7F-_c98.js",
+              "line": null,
+              "column": null,
+              "offset": null,
+              "length": null,
+              "excerpt": "https://maps.claudeusercontent.com/"
+            },
+            {
+              "path": "assets/useCanCallModels-D7F-_c98.js",
+              "line": null,
+              "column": null,
+              "offset": null,
+              "length": null,
+              "excerpt": "https://maps.staging.claudeusercontent.com/"
+            },
+            {
+              "path": "assets/useCanCallModels-D7F-_c98.js",
+              "line": null,
+              "column": null,
+              "offset": null,
+              "length": null,
+              "excerpt": "https://pages.claudeusercontent.com/"
+            },
+            {
+              "path": "assets/useCanCallModels-D7F-_c98.js",
+              "line": null,
+              "column": null,
+              "offset": null,
+              "length": null,
+              "excerpt": "https://pages.staging.claudeusercontent.com/"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "key-listener",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Listens for key presses",
+          "detail": "Most often used for keyboard shortcuts. It matters more in a script that runs on every page.",
+          "api": null,
+          "attack": null,
+          "count": 81,
+          "evidence": [
+            {
+              "path": "assets/AlertDialogRoot-BidMJYLc.js",
+              "line": 1,
+              "column": 17159,
+              "offset": 17158,
+              "length": 34,
+              "excerpt": "…veEventListener(\"focusin\",r,!0)};return e.addEventListener(\"keydown\",s,!0),t&&e.addEventListener(\"focusin\",r,!0),i}function vn(e){const t=a=>{a.repeat&&\"Enter\"===a.key?(a.preventDe…"
+            },
+            {
+              "path": "assets/AlertDialogRoot-BidMJYLc.js",
+              "line": 1,
+              "column": 17392,
+              "offset": 17391,
+              "length": 34,
+              "excerpt": "…|e.removeEventListener(\"keydown\",t,!0)};e.addEventListener(\"keydown\",t,!0)}var bn=`[${P}=\"${kt}\"]`,yn='[data-cds=\"Toast\"]',Mn={menu:`${bn},[role=\"menu\"]:not(${bn} *)`,listbox:'[rol…"
+            },
+            {
+              "path": "assets/AlertDialogRoot-BidMJYLc.js",
+              "line": 1,
+              "column": 52088,
+              "offset": 52087,
+              "length": 33,
+              "excerpt": "…\",l,g),m?.addEventListener(\"click\",c,g),p.addEventListener(\"keydown\",f,g),()=>{t.removeEventListener(\"scroll\",l,g),m?.removeEventListener(\"click\",c,g),p.removeEventListener(\"keydow…"
+            },
+            {
+              "path": "assets/AlertDialogRoot-BidMJYLc.js",
+              "line": 1,
+              "column": 69671,
+              "offset": 69670,
+              "length": 76,
+              "excerpt": "…pointerDown&&p(r.control,!1)},g);return a.addEventListener(\"keydown\",e=>{e.repeat||Ms.has(e.key)||p(e.target,!1)},g),a.addEventListener(\"cds-dialog-ease-to-place\",()=>{i=c(),f()},g…"
+            },
+            {
+              "path": "assets/AlertDialogRoot-BidMJYLc.js",
+              "line": 1,
+              "column": 73505,
+              "offset": 73504,
+              "length": 34,
+              "excerpt": "…urn a.addEventListener(\"selectstart\",s),a.addEventListener(\"keydown\",o,!0),()=>{a.removeEventListener(\"selectstart\",s),a.removeEventListener(\"keydown\",o,!0)}},[e])}(k),bs(k),aa(()=…"
+            },
+            {
+              "path": "assets/AlertDialogRoot-BidMJYLc.js",
+              "line": 1,
+              "column": 76049,
+              "offset": 76048,
+              "length": 34,
+              "excerpt": "…0),a.removeEventListener(\"keyup\",s,!0)};a.addEventListener(\"keydown\",s,!0),a.addEventListener(\"keyup\",s,!0)}(e),Q?.(e))},onClickCapture:e=>{ns(e)||(It(e),Y?.(e))},...!w&&po,...!w&&…"
+            },
+            {
+              "path": "assets/AlertDialogRoot-BidMJYLc.js",
+              "line": 1,
+              "column": 76084,
+              "offset": 76083,
+              "length": 32,
+              "excerpt": "…!0)};a.addEventListener(\"keydown\",s,!0),a.addEventListener(\"keyup\",s,!0)}(e),Q?.(e))},onClickCapture:e=>{ns(e)||(It(e),Y?.(e))},...!w&&po,...!w&&mo,children:[(0,pa.jsx)(A.Provider,…"
+            },
+            {
+              "path": "assets/EditorImpl-Cr5oXDpj.js",
+              "line": 2,
+              "column": 83623,
+              "offset": 84738,
+              "length": 38,
+              "excerpt": "…rTimeout(e),Gi(()=>Vi(n)),t(n))};return n.dom.addEventListener(\"keydown\",o,!0),{update:r,destroy(){n.dom.removeEventListener(\"keydown\",o,!0),clearTimeout(e),e=void 0}}}})]}}),{__en…"
+            },
+            {
+              "path": "assets/ExtensionCdsRoot-CduJW0cp.js",
+              "line": 1,
+              "column": 209818,
+              "offset": 209817,
+              "length": 34,
+              "excerpt": "…0),r.removeEventListener(\"keyup\",l,!0)};r.addEventListener(\"keydown\",l,!0),r.addEventListener(\"keyup\",l,!0)}function ne(e){return a(e)||l(e)}function re(e){for(const t of e)if(t?.i…"
+            },
+            {
+              "path": "assets/ExtensionCdsRoot-CduJW0cp.js",
+              "line": 1,
+              "column": 209853,
+              "offset": 209852,
+              "length": 32,
+              "excerpt": "…!0)};r.addEventListener(\"keydown\",l,!0),r.addEventListener(\"keyup\",l,!0)}function ne(e){return a(e)||l(e)}function re(e){for(const t of e)if(t?.isConnected&&(t.focus({preventScroll…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "password-field",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Looks for password fields",
+          "detail": "Expected in a password manager. Worth a close look in anything else.",
+          "api": null,
+          "attack": null,
+          "count": 6,
+          "evidence": [
+            {
+              "path": "assets/AlertDialogRoot-BidMJYLc.js",
+              "line": 1,
+              "column": 52489,
+              "offset": 52488,
+              "length": 61,
+              "excerpt": "…0||i.length!==a||null!==t.querySelector('iframe, object, embed, video, audio, input[type=\"password\"]')||[...i].some(e=>e.localName.includes(\"-\"))||[...s.querySelectorAll(ms)].some(…"
+            },
+            {
+              "path": "assets/AlertDialogRoot-BidMJYLc.js",
+              "line": 1,
+              "column": 53930,
+              "offset": 53929,
+              "length": 67,
+              "excerpt": "…ut\",\"compositionstart\"];function bs(e,t=\":is(input, textarea, select, button):enabled:not([type=password])\"){aa(()=>{const a=e.current,n=a?.ownerDocument,s=n?.defaultView,o=de(n?.a…"
+            },
+            {
+              "path": "assets/PermissionManager-BzKLgeQl.js",
+              "line": 1,
+              "column": 317390,
+              "offset": 317389,
+              "length": 24,
+              "excerpt": "…ibility,a=[...document.querySelectorAll(\"input[type=password i]\")].filter(e),n=1===a.length?a[0].form:null;return[...n?Object.getOwnPropertyDescriptor(HTMLFormElement.prototype,\"el…"
+            },
+            {
+              "path": "assets/ShortcutExecutionService-CKo4TQFL.js",
+              "line": 57,
+              "column": 17372,
+              "offset": 249196,
+              "length": 19,
+              "excerpt": "…ue),j=t=>{if(t?.isConnected&&!t.matches(\"[type=password i]\"))return t instanceof HTMLSelectElement?[F(t.value),F(t.selectedOptions[0]?.text)]:t instanceof HTMLInputElement&&/checkb…"
+            },
+            {
+              "path": "assets/SidePanel-lPKR88HF.js",
+              "line": 2,
+              "column": 1595866,
+              "offset": 1597423,
+              "length": 66,
+              "excerpt": "…urn!1},o=()=>{document.querySelectorAll('input[type=\"password\" i], input[type=\"hidden\" i], [autocomplete]').forEach(e=>r(e))};if(t&&o(),n.__clickListenerActive)return;n.__clickList…"
+            },
+            {
+              "path": "assets/impl-B_p8xfUy.js",
+              "line": 1,
+              "column": 43849,
+              "offset": 43848,
+              "length": 24,
+              "excerpt": "…o.selected=e.selected;else if(o.matches('input[type=\"password\"]')){const t=\"•\".repeat(e.value.length);o.setAttribute(\"value\",t),o.value=t,o.setAttribute(\"type\",\"text\"),o.setAttribu…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "html-sink",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Writes HTML built at run time",
+          "detail": "If page or server content reaches innerHTML unfiltered, it can lead to script injection. Common in ordinary code, so treat this as a pointer for manual review.",
+          "api": null,
+          "attack": null,
+          "count": 17,
+          "evidence": [
+            {
+              "path": "assets/ExtensionCdsRoot-CduJW0cp.js",
+              "line": 1,
+              "column": 166546,
+              "offset": 166545,
+              "length": 13,
+              "excerpt": "…(a(60));(null!=o?o.__html:void 0)!==n&&(e.innerHTML=n)}}break;case\"multiple\":e.multiple=r&&\"function\"!=typeof r&&\"symbol\"!=typeof r;break;case\"muted\":e.muted=r&&\"function\"!=typeof…"
+            },
+            {
+              "path": "assets/ExtensionCdsRoot-CduJW0cp.js",
+              "line": 1,
+              "column": 169473,
+              "offset": 169472,
+              "length": 13,
+              "excerpt": "…(a(60));(null!=o?o.__html:void 0)!==n&&(e.innerHTML=n)}}break;case\"children\":if(\"string\"==typeof r)$t(e,r);else{if(\"number\"!=typeof r&&\"bigint\"!=typeof r)return;$t(e,\"\"+r)}break;ca…"
+            },
+            {
+              "path": "assets/SidePanel-lPKR88HF.js",
+              "line": 2,
+              "column": 541361,
+              "offset": 542918,
+              "length": 14,
+              "excerpt": "…t(\"i\");function bK(e){const t=\"&\"+e+\";\";xK.innerHTML=t;const n=xK.textContent;return(59!==n.charCodeAt(n.length-1)||\"semi\"===e)&&(n!==t&&n)}function wK(e,t,n,r){const s=e.length;le…"
+            },
+            {
+              "path": "assets/SidePanel-lPKR88HF.js",
+              "line": 2,
+              "column": 1084224,
+              "offset": 1085781,
+              "length": 234,
+              "excerpt": "…p(e=>\"</\"+e+\">\").reverse().join(\"\"));if(s.innerHTML=function(e){let t=window.trustedTypes;if(!t)return e;hpe||(hpe=t.defaultPolicy||t.createPolicy(\"ProseMirrorClipboard\",{createHTM…"
+            },
+            {
+              "path": "assets/SidePanel-lPKR88HF.js",
+              "line": 2,
+              "column": 1208667,
+              "offset": 1210224,
+              "length": 13,
+              "excerpt": "…(\"data-tiptap-style\"+(n?`-${n}`:\"\"),\"\"),s.innerHTML=e,document.getElementsByTagName(\"head\")[0].appendChild(s),s}('.ProseMirror {\\n  position: relative;\\n}\\n\\n.ProseMirror {\\n  word…"
+            },
+            {
+              "path": "assets/agent-visual-indicator.js-Brvt4mAZ.js",
+              "line": 1,
+              "column": 46531,
+              "offset": 46530,
+              "length": 600,
+              "excerpt": "….id=\"claude-static-indicator-container\",e.innerHTML=`\\n      <svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width: 16px; heig…"
+            },
+            {
+              "path": "assets/chunk-OWCVCYLK-CvG5a5tP.js",
+              "line": 1,
+              "column": 13695,
+              "offset": 13694,
+              "length": 14,
+              "excerpt": "…replace(/%23/g,\"#\").replace(/%3B/g,\";\"),Yt.innerHTML=t,unescape(Yt.textContent)},\"entityDecode\");function Kt(t){return\"str\"in t}function Xt(t){return t instanceof Error?t.message:S…"
+            },
+            {
+              "path": "assets/chunk-QDWOWVBQ-DhGtPsEu.js",
+              "line": 2,
+              "column": 209416,
+              "offset": 209552,
+              "length": 25,
+              "excerpt": "…>{const o=document.createElement(\"div\");o.innerHTML=await Di(t,i),o.id=\"katex-temp\",o.style.visibility=\"hidden\",o.style.position=\"absolute\",o.style.top=\"0\",document.querySelector(\"…"
+            },
+            {
+              "path": "assets/d3-Cg6KTq-Y.js",
+              "line": 1,
+              "column": 13541,
+              "offset": 13540,
+              "length": 16,
+              "excerpt": "…TML=\"\"}function lt(t){return function(){this.innerHTML=t}}function ht(t){return function(){var n=t.apply(this,arguments);this.innerHTML=null==n?\"\":n}}function ft(){this.nextSibling…"
+            },
+            {
+              "path": "assets/d3-Cg6KTq-Y.js",
+              "line": 1,
+              "column": 13622,
+              "offset": 13621,
+              "length": 27,
+              "excerpt": "…unction(){var n=t.apply(this,arguments);this.innerHTML=null==n?\"\":n}}function ft(){this.nextSibling&&this.parentNode.appendChild(this)}function pt(){this.previousSibling&&this.pare…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "strip-headers",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Mentions browser security headers",
+          "detail": "The code refers to headers that stop sites being framed or running injected scripts. Check whether it removes them.",
+          "api": null,
+          "attack": null,
+          "count": 2,
+          "evidence": [
+            {
+              "path": "assets/PermissionManager-BzKLgeQl.js",
+              "line": 1,
+              "column": 364288,
+              "offset": 364287,
+              "length": 28,
+              "excerpt": "…modifyHeaders\",responseHeaders:[{header:\"cross-origin-opener-policy\",operation:\"set\",value:w}]},condition:{tabIds:[e],resourceTypes:[\"main_frame\"]}}]}));const k=function(e,a){retur…"
+            },
+            {
+              "path": "assets/mermaidInMarkdown-wIUGsEu4.js",
+              "line": 1,
+              "column": 19128,
+              "offset": 19127,
+              "length": 25,
+              "excerpt": "…r.defaultView?.stop();for(const[e,t]of[[\"Content-Security-Policy\",\"default-src 'none'; style-src 'unsafe-inline'; img-src 'none'; font-src data:\"],[\"x-dns-prefetch-control\",\"off\"]]…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "dynamic-rules",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Changes network rules while running",
+          "detail": "Rules added at run time are not visible in the package. They can block, redirect or change requests.",
+          "api": null,
+          "attack": null,
+          "count": 3,
+          "evidence": [
+            {
+              "path": "assets/PermissionManager-BzKLgeQl.js",
+              "line": 1,
+              "column": 402468,
+              "offset": 402467,
+              "length": 78,
+              "excerpt": "…seSensitive:!1}}))}(r):[]}a===sc&&await chrome.declarativeNetRequest.updateSessionRules({removeRuleIds:ks,addRules:o})}var lc,uc=Promise.resolve();function dc(){const e=Vs;return e…"
+            },
+            {
+              "path": "assets/service-worker.ts-Cv2rX1Mt.js",
+              "line": 211,
+              "column": 1086900,
+              "offset": 1298573,
+              "length": 74,
+              "excerpt": "…\"conwayHostId\",\"conwayHostIdEviction\"]),chrome.declarativeNetRequest.updateSessionRules({removeRuleIds:[100,101]}),chrome.storage.local.remove([\"preferCoworkExperience\"]),e.reason=…"
+            },
+            {
+              "path": "assets/sidePanelContexts-CDCCFVu3.js",
+              "line": 1,
+              "column": 7560,
+              "offset": 7559,
+              "length": 79,
+              "excerpt": "…NetRequest.ResourceType.OTHER]}}];await chrome.declarativeNetRequest.updateSessionRules({removeRuleIds:[1],addRules:n})}function ae(){if(!Y){throw new Error(\"No auth token source i…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "text-direction",
+          "axis": "code",
+          "category": "obfuscation",
+          "severity": "low",
+          "points": 2,
+          "title": "Hidden characters change how the code reads",
+          "detail": "Invisible text-direction characters can make code look different on screen from what runs. Text editors and language libraries include them for real reasons, so check where they appear.",
+          "api": null,
+          "attack": null,
+          "count": 3,
+          "evidence": [
+            {
+              "path": "assets/SidePanel-lPKR88HF.js",
+              "line": 2,
+              "column": 33832,
+              "offset": 35389,
+              "length": 1,
+              "excerpt": "…{return\"ltr\"===hf(e)?t:`${mf().test(t)?\"[U+2067]\":\"[U+2066]\"}${t}[U+2069]`}var xf=c(()=>new RegExp(\"\\\\p{L}\",\"u\")),bf=c(()=>new RegExp(\"[\\\\u202A-\\\\u202E]\"));function wf(e){return!bf().test(e)&&xf().test…"
+            },
+            {
+              "path": "assets/katex-5mF_aOiY.js",
+              "line": 1,
+              "column": 218823,
+              "offset": 218822,
+              "length": 1,
+              "excerpt": "…\\\\\\(\\n|[ \\r\\t]+\\n?)[ \\r\\t]*|([!-\\\\[\\\\]-‧[U+202A]-퟿豈-￿]\"+sn+\"*|[\\ud800-\\udbff][\\udc00-\\udfff]\"+sn+\"*|\\\\\\\\verb\\\\*([^]).*?\\\\4|\\\\\\\\verb([^*a-zA-Z]).*?\\\\5|\"+on+\"|\\\\\\\\[^\\ud800-\\udfff])\",mn=clas…"
+            },
+            {
+              "path": "assets/useCopyToClipboard-C0dUIPxY.js",
+              "line": 1,
+              "column": 280689,
+              "offset": 280688,
+              "length": 1,
+              "excerpt": "…hour\"===e?(c.push({type:\"literal\",text:\"[U+2066]\",isPlaceholder:!1,placeholder:\"\",isEditable:!1}),c.push(d),e===o&&c.push({type:\"literal\",text:\"[U+2069]\",isPlaceholder:!1,placeholder:\"\",isEditab…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "message-no-origin",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Accepts window messages without an obvious origin check",
+          "detail": "Any page or frame can post a message. The handler doesn't appear to check who sent it.",
+          "api": null,
+          "attack": null,
+          "count": 2,
+          "evidence": [
+            {
+              "path": "assets/highlightWorkerWithoutWasm-D_200UkL.js",
+              "line": 7286,
+              "column": 2,
+              "offset": 222569,
+              "length": 215,
+              "excerpt": "self.addEventListener(\"message\", ({ data: e }) => {"
+            },
+            {
+              "path": "assets/meetCard-CtVuUMSG.js",
+              "line": 1,
+              "column": 22979,
+              "offset": 22978,
+              "length": 128,
+              "excerpt": "…,e=>{ke(\"key\"),\"Escape\"===e.key&&Ce()}),addEventListener(\"message\",({ports:e})=>{[me]=e,me&&(me.onmessage=({data:e})=>{be=e,V(pe(nt[e.view],{asked:e}),we)})},{once:!0});"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "external-message",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Accepts messages from other extensions or sites",
+          "detail": "Check that the handler confirms who is calling before it acts.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "assets/service-worker.ts-Cv2rX1Mt.js",
+              "line": 211,
+              "column": 1111793,
+              "offset": 1323466,
+              "length": 600,
+              "excerpt": "…ion HN(e){return\"https://claude.ai\"===e}chrome.runtime.onMessageExternal.addListener((e,t,n)=>((async()=>{const r=BN(t.origin),o=!r&&!1;if(r||o)if(\"doc_made\"!==e.type&&\"chat_tab_fr…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "network-analytics",
+          "axis": "code",
+          "category": "network",
+          "severity": "low",
+          "points": 2,
+          "title": "Includes analytics or error reporting",
+          "detail": "Usage data is likely sent to a third party. Found: o1158394.ingest.us.sentry.io and docs.datadoghq.com.",
+          "api": null,
+          "attack": null,
+          "count": 2,
+          "evidence": [
+            {
+              "path": "assets/SentryService-BjpHiXGM.js",
+              "line": 1,
+              "column": 70099,
+              "offset": 70098,
+              "length": 88,
+              "excerpt": "https://o1158394.ingest.us.sentry.io/4509876992278529"
+            },
+            {
+              "path": "assets/esm-Dj3HD7Nh.js",
+              "line": 1,
+              "column": 1578,
+              "offset": 1577,
+              "length": 28,
+              "excerpt": "https://docs.datadoghq.com/"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "missing",
+          "axis": "code",
+          "category": "integrity",
+          "severity": "info",
+          "points": 0,
+          "title": "Refers to scripts that aren't in the package",
+          "detail": "Either the package is incomplete, or something about it is being read differently here than in a browser.",
+          "api": null,
+          "attack": null,
+          "count": 2,
+          "evidence": [
+            {
+              "path": "public/offscreen.html",
+              "line": null,
+              "column": null,
+              "offset": null,
+              "length": null,
+              "excerpt": "Asks for public/gif.js"
+            },
+            {
+              "path": "public/offscreen.html",
+              "line": null,
+              "column": null,
+              "offset": null,
+              "length": null,
+              "excerpt": "Asks for public/offscreen.js"
+            }
+          ],
+          "links": []
+        }
+      ],
+      "permissions": [
+        {
+          "name": "debugger",
+          "severity": "critical",
+          "summary": "Attach to any tab as a debugger: read and change everything on it, including typed passwords.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "nativeMessaging",
+          "severity": "high",
+          "summary": "Exchange messages with a program installed on the computer, outside the browser sandbox.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "declarativeNetRequestWithHostAccess",
+          "severity": "medium",
+          "summary": "Block, redirect or change requests on sites it can reach, using rules.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "downloads",
+          "severity": "medium",
+          "summary": "Start, watch and change downloads.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "identity",
+          "severity": "medium",
+          "summary": "Request OAuth tokens for the signed-in account.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "scripting",
+          "severity": "medium",
+          "summary": "Run code inside pages on the sites it can reach.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "tabs",
+          "severity": "medium",
+          "summary": "See the address and title of every open tab.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        },
+        {
+          "name": "webNavigation",
+          "severity": "medium",
+          "summary": "See every page visit as it happens.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "activeTab",
+          "severity": "low",
+          "summary": "Reach the current tab when you click the extension.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        },
+        {
+          "name": "idle",
+          "severity": "low",
+          "summary": "See when the computer is idle or locked.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "notifications",
+          "severity": "low",
+          "summary": "Show desktop notifications.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "offscreen",
+          "severity": "low",
+          "summary": "Run hidden pages in the background.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "tabGroups",
+          "severity": "low",
+          "summary": "Read and change tab groups.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        },
+        {
+          "name": "alarms",
+          "severity": "info",
+          "summary": "Run code on a timer.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "contextMenus",
+          "severity": "info",
+          "summary": "Add items to the right-click menu.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "favicon",
+          "severity": "info",
+          "summary": "Read site icons, which can hint at visited sites.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        },
+        {
+          "name": "sidePanel",
+          "severity": "info",
+          "summary": "Show a side panel.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        },
+        {
+          "name": "storage",
+          "severity": "info",
+          "summary": "Save its own settings.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        },
+        {
+          "name": "unlimitedStorage",
+          "severity": "info",
+          "summary": "Save more of its own data than the usual limit.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        }
+      ],
+      "hosts": [
+        {
+          "pattern": "<all_urls>",
+          "scope": "all",
+          "host": "every site",
+          "sensitive": null,
+          "from": "host permission"
+        },
+        {
+          "pattern": "https://claude.ai/*",
+          "scope": "site",
+          "host": "claude.ai",
+          "sensitive": "Claude",
+          "from": "content script"
+        },
+        {
+          "pattern": "https://*.claude.ai/*",
+          "scope": "site",
+          "host": "*.claude.ai",
+          "sensitive": "Claude",
+          "from": "content script"
+        },
+        {
+          "pattern": "<all_urls>",
+          "scope": "all",
+          "host": "every site",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "https://meet.google.com/*",
+          "scope": "site",
+          "host": "meet.google.com",
+          "sensitive": "Google",
+          "from": "content script"
+        }
+      ],
+      "contentScripts": [
+        {
+          "matches": [
+            "https://claude.ai/*",
+            "https://*.claude.ai/*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "assets/content-script.ts-loader-kXu1w-Kc.js"
+          ],
+          "css": [],
+          "runAt": "document_end",
+          "allFrames": false,
+          "world": "ISOLATED",
+          "scope": "site"
+        },
+        {
+          "matches": [
+            "https://claude.ai/*",
+            "https://*.claude.ai/*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "assets/panel-zoom-keys.ts-loader-DgW18Ilp.js"
+          ],
+          "css": [],
+          "runAt": "document_start",
+          "allFrames": true,
+          "world": "ISOLATED",
+          "scope": "site"
+        },
+        {
+          "matches": [
+            "<all_urls>"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "assets/accessibility-tree.js-CXZeLUw0.js"
+          ],
+          "css": [],
+          "runAt": "document_start",
+          "allFrames": true,
+          "world": "ISOLATED",
+          "scope": "all"
+        },
+        {
+          "matches": [
+            "<all_urls>"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "src/cursor-motion.iife.js",
+            "assets/agent-visual-indicator.js-Brvt4mAZ.js"
+          ],
+          "css": [],
+          "runAt": "document_idle",
+          "allFrames": false,
+          "world": "ISOLATED",
+          "scope": "all"
+        },
+        {
+          "matches": [
+            "https://meet.google.com/*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "assets/index.tsx-DTEqqd9P.js"
+          ],
+          "css": [],
+          "runAt": "document_idle",
+          "allFrames": false,
+          "world": "ISOLATED",
+          "scope": "site"
+        }
+      ],
+      "csp": [
+        {
+          "scope": "extension pages",
+          "declared": true,
+          "raw": "script-src 'self'; object-src 'self'; connect-src 'self' https://api.anthropic.com wss://api.anthropic.com https://claude.ai https://platform.claude.com https://*.ingest.us.sentry.io https://browser-intake-us5-datadoghq.com wss://bridge.claudeusercontent.com wss://bridge-staging.claudeusercontent.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:;",
+          "directives": [
+            {
+              "name": "script-src",
+              "values": [
+                "'self'"
+              ]
+            },
+            {
+              "name": "object-src",
+              "values": [
+                "'self'"
+              ]
+            },
+            {
+              "name": "connect-src",
+              "values": [
+                "'self'",
+                "https://api.anthropic.com",
+                "wss://api.anthropic.com",
+                "https://claude.ai",
+                "https://platform.claude.com",
+                "https://*.ingest.us.sentry.io",
+                "https://browser-intake-us5-datadoghq.com",
+                "wss://bridge.claudeusercontent.com",
+                "wss://bridge-staging.claudeusercontent.com"
+              ]
+            },
+            {
+              "name": "style-src",
+              "values": [
+                "'self'",
+                "'unsafe-inline'"
+              ]
+            },
+            {
+              "name": "img-src",
+              "values": [
+                "'self'",
+                "data:",
+                "https:"
+              ]
+            },
+            {
+              "name": "font-src",
+              "values": [
+                "'self'",
+                "data:"
+              ]
+            }
+          ]
+        }
+      ],
+      "endpoints": [
+        {
+          "host": "api.anthropic.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://api.anthropic.com/",
+            "wss://api.anthropic.com/",
+            "https://api.anthropic.com/api/event_logging/v2/batch",
+            "https://api.anthropic.com/mcp/gdrive/sse",
+            "https://api.anthropic.com/mcp/gdrive/mcp"
+          ],
+          "files": [
+            "assets/PermissionManager-BzKLgeQl.js",
+            "assets/ShortcutExecutionService-CKo4TQFL.js",
+            "assets/service-worker.ts-Cv2rX1Mt.js"
+          ]
+        },
+        {
+          "host": "base-ui.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://base-ui.com/production-error"
+          ],
+          "files": [
+            "assets/focusables-GmrffDhy.js"
+          ]
+        },
+        {
+          "host": "bridge-staging.claudeusercontent.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "wss://bridge-staging.claudeusercontent.com/"
+          ],
+          "files": [
+            "assets/service-worker.ts-Cv2rX1Mt.js"
+          ]
+        },
+        {
+          "host": "bridge.claudeusercontent.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "wss://bridge.claudeusercontent.com/"
+          ],
+          "files": [
+            "assets/service-worker.ts-Cv2rX1Mt.js"
+          ]
+        },
+        {
+          "host": "browser-intake-us5-datadoghq.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://browser-intake-us5-datadoghq.com/"
+          ],
+          "files": [
+            "assets/links-jnQJ0jMy.js"
+          ]
+        },
+        {
+          "host": "calendar.google.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://calendar.google.com/",
+            "https://calendar.google.com/*"
+          ],
+          "files": [
+            "assets/service-worker.ts-Cv2rX1Mt.js"
+          ]
+        },
+        {
+          "host": "chevrotain.io",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://chevrotain.io/docs/guide/resolving_lexer_errors.html",
+            "https://chevrotain.io/docs/FAQ.html",
+            "https://chevrotain.io/docs/guide/resolving_grammar_errors.html",
+            "https://chevrotain.io/docs/changes/BREAKING_CHANGES.html",
+            "https://chevrotain.io/docs/guide/internals.html"
+          ],
+          "files": [
+            "assets/chunk-NGNAAXSQ-9zjw0z1K.js"
+          ]
+        },
+        {
+          "host": "chromewebstore.google.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://chromewebstore.google.com/"
+          ],
+          "files": [
+            "assets/SidePanel-lPKR88HF.js"
+          ]
+        },
+        {
+          "host": "claude.ai",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://claude.ai/",
+            "https://claude.ai/new",
+            "https://claude.ai/upgrade?hide_free=true",
+            "https://claude.ai/settings/browser-extension",
+            "https://claude.ai/download"
+          ],
+          "files": [
+            "assets/PermissionManager-BzKLgeQl.js",
+            "assets/SavedPromptsService-_YdxCvB-.js",
+            "assets/SidePanel-lPKR88HF.js"
+          ]
+        },
+        {
+          "host": "claude.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://claude.com/form/anthropic-content-reporting",
+            "https://claude.com/product/cowork",
+            "https://claude.com/download"
+          ],
+          "files": [
+            "assets/SidePanel-lPKR88HF.js",
+            "assets/boot-CdilP6rA.js",
+            "assets/links-jnQJ0jMy.js"
+          ]
+        },
+        {
+          "host": "d20xtzwzcl0ceb.cloudfront.net",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://d20xtzwzcl0ceb.cloudfront.net/"
+          ],
+          "files": [
+            "assets/esm-Dj3HD7Nh.js"
+          ]
+        },
+        {
+          "host": "d3uc069fcn7uxw.cloudfront.net",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://d3uc069fcn7uxw.cloudfront.net/"
+          ],
+          "files": [
+            "assets/esm-Dj3HD7Nh.js"
+          ]
+        },
+        {
+          "host": "docs.datadoghq.com",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "analytics"
+          ],
+          "urls": [
+            "https://docs.datadoghq.com/"
+          ],
+          "files": [
+            "assets/esm-Dj3HD7Nh.js"
+          ]
+        },
+        {
+          "host": "docs.expo.dev",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://docs.expo.dev/versions/latest/sdk/expo/"
+          ],
+          "files": [
+            "assets/ShortcutExecutionService-CKo4TQFL.js"
+          ]
+        },
+        {
+          "host": "docs.google.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://docs.google.com/",
+            "https://docs.google.com/forms/d/e/1FAIpQLSdLa1wTVkB2ml2abPI1FP9KiboOnp2N0c3aDmp5rWmaOybWwQ/viewform"
+          ],
+          "files": [
+            "assets/service-worker.ts-Cv2rX1Mt.js"
+          ]
+        },
+        {
+          "host": "fonts.googleapis.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://fonts.googleapis.com/"
+          ],
+          "files": [
+            "assets/useCanCallModels-D7F-_c98.js"
+          ]
+        },
+        {
+          "host": "fonts.gstatic.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://fonts.gstatic.com/"
+          ],
+          "files": [
+            "assets/useCanCallModels-D7F-_c98.js"
+          ]
+        },
+        {
+          "host": "formatjs.github.io",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://formatjs.github.io/docs/tooling/babel-plugin",
+            "https://formatjs.github.io/docs/tooling/ts-transformer",
+            "https://formatjs.github.io/docs/tooling/linter",
+            "https://formatjs.github.io/docs/getting-started/message-distribution",
+            "https://formatjs.github.io/docs/react-intl/api"
+          ],
+          "files": [
+            "assets/ownPageLock-DwigqqY4.js"
+          ]
+        },
+        {
+          "host": "github.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://github.com/syntax-tree/hast-util-to-jsx-runtime",
+            "https://github.com/mermaid-js/mermaid/issues",
+            "https://github.com/markedjs/marked",
+            "https://github.com/chevrotain/chevrotain/issues/564",
+            "https://github.com/ionide/ionide-fsgrammar/issues/155"
+          ],
+          "files": [
+            "assets/SidePanel-lPKR88HF.js",
+            "assets/architectureDiagram-CSQXQB3N-i8g24sbd.js",
+            "assets/c4Diagram-M2UUVUY5-CBPOjN4K.js"
+          ]
+        },
+        {
+          "host": "langium.org",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://langium.org/docs/reference/configuration-services/"
+          ],
+          "files": [
+            "assets/chunk-NGNAAXSQ-9zjw0z1K.js"
+          ]
+        },
+        {
+          "host": "lh3.google.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://lh3.google.com/"
+          ],
+          "files": [
+            "assets/useCanCallModels-D7F-_c98.js"
+          ]
+        },
+        {
+          "host": "lh3.googleusercontent.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://lh3.googleusercontent.com/"
+          ],
+          "files": [
+            "assets/service-worker.ts-Cv2rX1Mt.js",
+            "assets/useCanCallModels-D7F-_c98.js"
+          ]
+        },
+        {
+          "host": "lh4.googleusercontent.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://lh4.googleusercontent.com/"
+          ],
+          "files": [
+            "assets/useCanCallModels-D7F-_c98.js"
+          ]
+        },
+        {
+          "host": "lh5.googleusercontent.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://lh5.googleusercontent.com/"
+          ],
+          "files": [
+            "assets/useCanCallModels-D7F-_c98.js"
+          ]
+        },
+        {
+          "host": "lh6.googleusercontent.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://lh6.googleusercontent.com/"
+          ],
+          "files": [
+            "assets/useCanCallModels-D7F-_c98.js"
+          ]
+        },
+        {
+          "host": "maps.claudeusercontent.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://maps.claudeusercontent.com/"
+          ],
+          "files": [
+            "assets/useCanCallModels-D7F-_c98.js"
+          ]
+        },
+        {
+          "host": "maps.googleapis.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://maps.googleapis.com/"
+          ],
+          "files": [
+            "assets/useCanCallModels-D7F-_c98.js"
+          ]
+        },
+        {
+          "host": "maps.gstatic.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://maps.gstatic.com/"
+          ],
+          "files": [
+            "assets/useCanCallModels-D7F-_c98.js"
+          ]
+        },
+        {
+          "host": "maps.staging.claudeusercontent.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://maps.staging.claudeusercontent.com/"
+          ],
+          "files": [
+            "assets/useCanCallModels-D7F-_c98.js"
+          ]
+        },
+        {
+          "host": "mapsresources-pa.googleapis.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://mapsresources-pa.googleapis.com/"
+          ],
+          "files": [
+            "assets/useCanCallModels-D7F-_c98.js"
+          ]
+        },
+        {
+          "host": "meet.google.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://meet.google.com/"
+          ],
+          "files": [
+            "assets/service-worker.ts-Cv2rX1Mt.js"
+          ]
+        },
+        {
+          "host": "o1158394.ingest.us.sentry.io",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "analytics"
+          ],
+          "urls": [
+            "https://o1158394.ingest.us.sentry.io/4509876992278529"
+          ],
+          "files": [
+            "assets/SentryService-BjpHiXGM.js"
+          ]
+        },
+        {
+          "host": "pages.claudeusercontent.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://pages.claudeusercontent.com/"
+          ],
+          "files": [
+            "assets/useCanCallModels-D7F-_c98.js"
+          ]
+        },
+        {
+          "host": "pages.staging.claudeusercontent.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://pages.staging.claudeusercontent.com/"
+          ],
+          "files": [
+            "assets/useCanCallModels-D7F-_c98.js"
+          ]
+        },
+        {
+          "host": "places.googleapis.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://places.googleapis.com/"
+          ],
+          "files": [
+            "assets/useCanCallModels-D7F-_c98.js"
+          ]
+        },
+        {
+          "host": "platform.claude.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://platform.claude.com/docs/en/cli-sdks-libraries/sdks/typescript",
+            "https://platform.claude.com/v1/oauth/token",
+            "https://platform.claude.com/v1/oauth/token/revoke"
+          ],
+          "files": [
+            "assets/ShortcutExecutionService-CKo4TQFL.js",
+            "assets/sidePanelContexts-CDCCFVu3.js"
+          ]
+        },
+        {
+          "host": "preview.claude.ai",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://preview.claude.ai/"
+          ],
+          "files": [
+            "assets/boot-CdilP6rA.js"
+          ]
+        },
+        {
+          "host": "privacy.claude.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://privacy.claude.com/en/articles/10023548-how-long-do-you-store-my-data"
+          ],
+          "files": [
+            "assets/links-jnQJ0jMy.js"
+          ]
+        },
+        {
+          "host": "prosemirror.net",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://prosemirror.net/docs/guide/"
+          ],
+          "files": [
+            "assets/SidePanel-lPKR88HF.js"
+          ]
+        },
+        {
+          "host": "rolldown.rs",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://rolldown.rs/in-depth/bundling-cjs"
+          ],
+          "files": [
+            "assets/lastWindow-DPT8IPTB.js"
+          ]
+        },
+        {
+          "host": "support.claude.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://support.claude.com/articles/8525154-claude-is-providing-incorrect-or-misleading-responses-what-s-going-on",
+            "https://support.claude.com/articles/12012173-getting-started-with-claude-for-chrome",
+            "https://support.claude.com/articles/13854387-schedule-recurring-tasks-in-cowork",
+            "https://support.claude.com/articles/12512180-use-skills-in-claude"
+          ],
+          "files": [
+            "assets/SidePanel-lPKR88HF.js",
+            "assets/links-jnQJ0jMy.js"
+          ]
+        },
+        {
+          "host": "workspace.google.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://workspace.google.com/marketplace/app/"
+          ],
+          "files": [
+            "assets/service-worker.ts-Cv2rX1Mt.js"
+          ]
+        },
+        {
+          "host": "www.anthropic.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.anthropic.com/legal/aup"
+          ],
+          "files": [
+            "assets/SidePanel-lPKR88HF.js"
+          ]
+        },
+        {
+          "host": "www.datad0g-browser-agent.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.datad0g-browser-agent.com/"
+          ],
+          "files": [
+            "assets/esm-Dj3HD7Nh.js"
+          ]
+        },
+        {
+          "host": "www.datadoghq-browser-agent.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.datadoghq-browser-agent.com/"
+          ],
+          "files": [
+            "assets/esm-Dj3HD7Nh.js"
+          ]
+        },
+        {
+          "host": "www.facebook.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.facebook.com/tr/"
+          ],
+          "files": [
+            "assets/useCanCallModels-D7F-_c98.js"
+          ]
+        },
+        {
+          "host": "www.google.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.google.com/s2/favicons?sz=64&domain=",
+            "https://www.google.com/s2/favicons"
+          ],
+          "files": [
+            "assets/SidePanel-lPKR88HF.js",
+            "assets/src-CESjj1Hg.js"
+          ]
+        },
+        {
+          "host": "www.gstatic.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.gstatic.com/marketing-cms/assets/images/"
+          ],
+          "files": [
+            "assets/SidePanel-lPKR88HF.js"
+          ]
+        },
+        {
+          "host": "en.wikipedia.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "https://en.wikipedia.org/wiki/LL_parser"
+          ],
+          "files": [
+            "assets/chunk-NGNAAXSQ-9zjw0z1K.js"
+          ]
+        },
+        {
+          "host": "example.com",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "https://example.com/",
+            "http://example.com/"
+          ],
+          "files": [
+            "assets/ShortcutExecutionService-CKo4TQFL.js",
+            "assets/sidePanelContexts-CDCCFVu3.js",
+            "assets/useCopyToClipboard-C0dUIPxY.js"
+          ]
+        },
+        {
+          "host": "json-schema.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "http://json-schema.org/draft-04/schema",
+            "http://json-schema.org/draft-07/schema",
+            "https://json-schema.org/draft/2020-12/schema"
+          ],
+          "files": [
+            "assets/chatWindowHandover-K_Ez7Kcc.js"
+          ]
+        },
+        {
+          "host": "react.dev",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "https://react.dev/errors/"
+          ],
+          "files": [
+            "assets/ExtensionCdsRoot-CduJW0cp.js",
+            "assets/focusables-GmrffDhy.js"
+          ]
+        },
+        {
+          "host": "www.w3.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "http://www.w3.org/2000/svg",
+            "http://www.w3.org/1999/xlink",
+            "http://www.w3.org/1998/Math/MathML",
+            "http://www.w3.org/XML/1998/namespace",
+            "http://www.w3.org/1999/xhtml"
+          ],
+          "files": [
+            "assets/darkshield-C5QZAT-q.svg",
+            "assets/extension-dark-min-Ctxo0Z8w.svg",
+            "assets/extension-light-min-CwWd0kAK.svg"
+          ]
+        },
+        {
+          "host": "calendarmcp.googleapis.com",
+          "called": false,
+          "listed": true,
+          "flags": [],
+          "urls": [
+            "https://calendarmcp.googleapis.com/mcp/v1",
+            "https://calendarmcp.googleapis.com/mcp"
+          ],
+          "files": [
+            "assets/useVersionCheck-CRMiZ9me.js"
+          ]
+        },
+        {
+          "host": "drivemcp.googleapis.com",
+          "called": false,
+          "listed": true,
+          "flags": [],
+          "urls": [
+            "https://drivemcp.googleapis.com/mcp/v1",
+            "https://drivemcp.googleapis.com/mcp"
+          ],
+          "files": [
+            "assets/useVersionCheck-CRMiZ9me.js"
+          ]
+        },
+        {
+          "host": "gcal.mcp.claude.com",
+          "called": false,
+          "listed": true,
+          "flags": [],
+          "urls": [
+            "https://gcal.mcp.claude.com/mcp"
+          ],
+          "files": [
+            "assets/useVersionCheck-CRMiZ9me.js"
+          ]
+        },
+        {
+          "host": "gdrive.mcp.claude.com",
+          "called": false,
+          "listed": true,
+          "flags": [],
+          "urls": [
+            "https://gdrive.mcp.claude.com/mcp"
+          ],
+          "files": [
+            "assets/useVersionCheck-CRMiZ9me.js"
+          ]
+        },
+        {
+          "host": "gmail.mcp.claude.com",
+          "called": false,
+          "listed": true,
+          "flags": [],
+          "urls": [
+            "https://gmail.mcp.claude.com/mcp"
+          ],
+          "files": [
+            "assets/useVersionCheck-CRMiZ9me.js"
+          ]
+        },
+        {
+          "host": "gmailmcp.googleapis.com",
+          "called": false,
+          "listed": true,
+          "flags": [],
+          "urls": [
+            "https://gmailmcp.googleapis.com/mcp/v1",
+            "https://gmailmcp.googleapis.com/mcp"
+          ],
+          "files": [
+            "assets/useVersionCheck-CRMiZ9me.js"
+          ]
+        },
+        {
+          "host": "mcp-server-gcal-586545259222.us-central1.run.app",
+          "called": false,
+          "listed": true,
+          "flags": [],
+          "urls": [
+            "https://mcp-server-gcal-586545259222.us-central1.run.app/sse",
+            "https://mcp-server-gcal-586545259222.us-central1.run.app/mcp"
+          ],
+          "files": [
+            "assets/useVersionCheck-CRMiZ9me.js"
+          ]
+        },
+        {
+          "host": "mcp-server-gdrive-532483229523.us-central1.run.app",
+          "called": false,
+          "listed": true,
+          "flags": [],
+          "urls": [
+            "https://mcp-server-gdrive-532483229523.us-central1.run.app/sse"
+          ],
+          "files": [
+            "assets/useVersionCheck-CRMiZ9me.js"
+          ]
+        },
+        {
+          "host": "mcp-server-gmail-110131437935.us-central1.run.app",
+          "called": false,
+          "listed": true,
+          "flags": [],
+          "urls": [
+            "https://mcp-server-gmail-110131437935.us-central1.run.app/sse",
+            "https://mcp-server-gmail-110131437935.us-central1.run.app/mcp"
+          ],
+          "files": [
+            "assets/useVersionCheck-CRMiZ9me.js"
+          ]
+        },
+        {
+          "host": "microsoft365.mcp.claude.com",
+          "called": false,
+          "listed": true,
+          "flags": [],
+          "urls": [
+            "https://microsoft365.mcp.claude.com/mcp",
+            "https://microsoft365.mcp.claude.com/personal/mcp"
+          ],
+          "files": [
+            "assets/useVersionCheck-CRMiZ9me.js"
+          ]
+        },
+        {
+          "host": "www.microsoft.com",
+          "called": false,
+          "listed": true,
+          "flags": [],
+          "urls": [
+            "https://www.microsoft.com/microsoft-365"
+          ],
+          "files": [
+            "assets/useVersionCheck-CRMiZ9me.js"
+          ]
+        }
+      ],
+      "libraries": [
+        {
+          "name": "react-dom",
+          "version": "19.3.1",
+          "path": "assets/ExtensionCdsRoot-CduJW0cp.js",
+          "detectedBy": "file content",
+          "vulnerabilities": []
+        }
+      ],
+      "files": [
+        {
+          "path": "_metadata/verified_contents.json",
+          "size": 65461,
+          "sha256": "6109f4020515418d8941faed227c879581d2f9346861f5fc8721f95e3df26319"
+        },
+        {
+          "path": "assets/abap-B40ZywsW.js",
+          "size": 15845,
+          "sha256": "611030b020f7130968e25e98edbf7e03d2ca604569f5759cda4beca402a114f4"
+        },
+        {
+          "path": "assets/abnfDiagram-XWFEHMT6-BnFWOVE9.js",
+          "size": 1837,
+          "sha256": "ef31e3752673d46100e1b14f5a7c449a5bd5da6df0fa719e9a1fd808b0ca959f"
+        },
+        {
+          "path": "assets/accessibility-tree.js-CXZeLUw0.js",
+          "size": 31360,
+          "sha256": "6f1fd13f7d78f1b72900ad79eb11c4389ac1049860931f370c1d882ed2fd16af"
+        },
+        {
+          "path": "assets/actionscript-3-UItWUa_z.js",
+          "size": 15200,
+          "sha256": "c689f6e4a7f64fa48395890c395eef33e38dade017083e69fda314dd509ec300"
+        },
+        {
+          "path": "assets/ada-DcqC9h9z.js",
+          "size": 109,
+          "sha256": "8931851c45fae7473bcf9977fad225af9d2d26e79b8d3d7a82a454c630325b53"
+        },
+        {
+          "path": "assets/agent-visual-indicator.js-Brvt4mAZ.js",
+          "size": 58284,
+          "sha256": "f92dede30af0e22ea3cd34c2b2bd5b4e1124d00fac6dda5f56d5ec940a345687"
+        },
+        {
+          "path": "assets/AlertDialogRoot-BidMJYLc.js",
+          "size": 82687,
+          "sha256": "c3b661f3434ad6650d81229a1d4abc27b8bb4a0e1282e40fa0ac4bd411f64745"
+        },
+        {
+          "path": "assets/angular-html-Q1LK6-Dw.js",
+          "size": 24534,
+          "sha256": "d9d6d5c9f914d23fe556dcf59ef8d84533d652eb1739921568f60506e4fd9fe0"
+        },
+        {
+          "path": "assets/angular-ts-BRC1Isbd.js",
+          "size": 184088,
+          "sha256": "af7c3620779483410ab57208174b8af7df488b1d805ed6e930c9c967b45519a1"
+        },
+        {
+          "path": "assets/AnthropicInterface-Italic-Variable-Dt8EHHDf.woff2",
+          "size": 189104,
+          "sha256": "49fd1358c4cf321d1ebd967da6d7179aa06b0d79d27456499241502eebccb411"
+        },
+        {
+          "path": "assets/AnthropicInterface-Variable-CATB_yo0.woff2",
+          "size": 165720,
+          "sha256": "12e5395cf636cacb419da8bb8e426bc36b9058187feb4122d46beac7352d72d3"
+        },
+        {
+          "path": "assets/AnthropicMono-Italic-Web-DYHkPKEN.woff2",
+          "size": 70372,
+          "sha256": "efb90554f64a7f7ab8f367d668ac6fcd402d1ee66b8d12e4e91a0db0cd37b8eb"
+        },
+        {
+          "path": "assets/AnthropicMono-Roman-Web-BNZ5S_7o.woff2",
+          "size": 66056,
+          "sha256": "639e4856b076c88d4b329fff8a9bbfcdcc6644570e0fbe294d7aabbb545b129a"
+        },
+        {
+          "path": "assets/anthropicons-variable-QavOlxTy.woff2",
+          "size": 163516,
+          "sha256": "bf9aae2229be6387c64cdc4ec5d627a97f6a500bf55c91722f0144d4e1acd90e"
+        },
+        {
+          "path": "assets/AnthropicSans-Italic-Variable-Di43eYEp.woff2",
+          "size": 130380,
+          "sha256": "86818f8073dce9bd2befef4b0537b2861b08090851a21f7fe32d457ac41f0f1e"
+        },
+        {
+          "path": "assets/AnthropicSans-Roman-Variable-BUFkUU6s.woff2",
+          "size": 118516,
+          "sha256": "ea71f6b5b3448d81e8488bdc89222d89593176fcf47ef133b4d847471edbf152"
+        },
+        {
+          "path": "assets/AnthropicSansMicro-Display-Variable-Mpj_akWA.woff2",
+          "size": 240736,
+          "sha256": "bfa14fc43574cc1d1ea68a150111cd2d67738e6cc874896665c1cd9e9d64a479"
+        },
+        {
+          "path": "assets/AnthropicSerif-Italic-Variable-uURK60x3.woff2",
+          "size": 164268,
+          "sha256": "b6577e2e742c2d49ba2a8d68199a0fd685be85b9975942b357520f5028247f38"
+        },
+        {
+          "path": "assets/AnthropicSerif-Roman-Variable-Cxk4-Fkg.woff2",
+          "size": 165716,
+          "sha256": "41f5f7ea3ed5a12acaae15292e1738d20b595fc19ac0bf639dee9c11a5e42380"
+        },
+        {
+          "path": "assets/apache-BWjvYz_k.js",
+          "size": 12449,
+          "sha256": "da4bc0da43cc91527d4611b0b9b75217d88deed10caf80f69c49f4cb4582f1b0"
+        },
+        {
+          "path": "assets/apex-VFMRU4Q5.js",
+          "size": 48140,
+          "sha256": "3d8a64cee8fcd97f77732d19bc342d8ab0beaba7a018e227c4a55e68c3654b08"
+        },
+        {
+          "path": "assets/apl-CuVDC4pq.js",
+          "size": 109,
+          "sha256": "6bc31702d613166d61ee29130797f2302a88bb9bd21d4cf370080ede2796fb18"
+        },
+        {
+          "path": "assets/applescript-B8R2bPn7.js",
+          "size": 29781,
+          "sha256": "efe89019ab69142e002f53f023d35875af1d47bd5fccc82afb374900a96a06c5"
+        },
+        {
+          "path": "assets/ara-L2dhBQv2.js",
+          "size": 6358,
+          "sha256": "64c62b25a74a629484092de0c15ca571bb4447b7aad14118c7cd195fddee5a1b"
+        },
+        {
+          "path": "assets/architecture-WOLXFQ4H-015zZQFk.js",
+          "size": 138,
+          "sha256": "fb853b0b2970b167c816f4cc7ba8c59727f76f7d33ad2d2884932fd78e5d02af"
+        },
+        {
+          "path": "assets/architectureDiagram-CSQXQB3N-i8g24sbd.js",
+          "size": 148967,
+          "sha256": "8bbf4351bb7ffcee61859e2c9a4734be1a9cec6a2e2f5390b7d9451232a87ca9"
+        },
+        {
+          "path": "assets/asciidoc-BES7RFCg.js",
+          "size": 131775,
+          "sha256": "8c5b319e0dcffe3a3d7a4e0e5d1b951ecd5d01e379291b5f58e63a7d0c032f27"
+        },
+        {
+          "path": "assets/asm-DkA7udE9.js",
+          "size": 40710,
+          "sha256": "7915c5724ce1a3393b3f0c6ee6a81e22d89cd7717f37a9d7ac32acdfa80c5310"
+        },
+        {
+          "path": "assets/astro-CwvDeyAC.js",
+          "size": 24039,
+          "sha256": "923a754484247619e3e0566db95afc19dc6cbacde9ca457f50215379c6d4becb"
+        },
+        {
+          "path": "assets/awk-byngprGt.js",
+          "size": 5454,
+          "sha256": "9fa79c470ff27473bb37b81ac6ed645e0e8b059f5f2e98ece8d5cd2663bb28a8"
+        },
+        {
+          "path": "assets/ballerina-CRoZ26_c.js",
+          "size": 58692,
+          "sha256": "a1d3a478a5bdb68d51a902ff06ea9c496a304d7cc7eefe76e1831ebab0682497"
+        },
+        {
+          "path": "assets/bat-CgEdIE0x.js",
+          "size": 12881,
+          "sha256": "4884028d13a0acd798fb06c43a084aabb742db63f6c652b7c8a0ff6ccdedb6e7"
+        },
+        {
+          "path": "assets/beancount-5VJLmB5Y.js",
+          "size": 10368,
+          "sha256": "d9a9ce9317f38a211c1a1f9316a8a6d5929cc904301f0e65337ebb317c286092"
+        },
+        {
+          "path": "assets/berry-B2RC3RO_.js",
+          "size": 3006,
+          "sha256": "5b13d47b0b411205ed9bf00246e116864b2c842a1c32bcd9849cd75f9a908c76"
+        },
+        {
+          "path": "assets/bibtex-rRHsjeSA.js",
+          "size": 4788,
+          "sha256": "0060371ab3b6a385fde624de1bcdbfb895d8605c1018644326c423869577a02e"
+        },
+        {
+          "path": "assets/bicep-DEHWVkxB.js",
+          "size": 5401,
+          "sha256": "599101a693cea0892a5e2c9a20dfbaa548b4d5a0c35a8520c05a88d78b86660a"
+        },
+        {
+          "path": "assets/bird2-BDgd6DJp.js",
+          "size": 16966,
+          "sha256": "9b06b102684d64e7feef603a545dd07dbdce934d36a12f9c1c53aefd9b120978"
+        },
+        {
+          "path": "assets/blade-CBDEZoIj.js",
+          "size": 105009,
+          "sha256": "d5cae6a1eb1743e32ff6ff0ff06c9e78e58839645278e49ce5c202d3234284ca"
+        },
+        {
+          "path": "assets/blockDiagram-BEDRHYPZ-DrW-ZRFc.js",
+          "size": 41444,
+          "sha256": "0a4186ceb441aac7c42a76d0774471084fee47ee1b2fa11aa7e8aef35e23c98c"
+        },
+        {
+          "path": "assets/body-9kkSknk_.js",
+          "size": 48994,
+          "sha256": "2634ae992a4a5d48e1cd619bb47d9018239f145342e5b3ddb20336b838e77554"
+        },
+        {
+          "path": "assets/boot-CdilP6rA.js",
+          "size": 71066,
+          "sha256": "96dbce6ba1c59ffd58270042c053865c73246a99866948924d29783415e18c0e"
+        },
+        {
+          "path": "assets/bpmnIcons-APHXDYXF-DllgqpVl.js",
+          "size": 5212,
+          "sha256": "79c861121fe6aa13044faf55625e6506139d2fefd76a91cf45e72ed551015d0c"
+        },
+        {
+          "path": "assets/bsl-BPecSxct.js",
+          "size": 33867,
+          "sha256": "2ac733f3ee4e51641e8044e471764f08725875de204b43e9c674744aaf55115e"
+        },
+        {
+          "path": "assets/c-DJfy-Qtm.js",
+          "size": 72204,
+          "sha256": "b54cb46fe1ae51e6e27a747688271a0a03c8473ff98bfaf3dd57450b1a5db3d1"
+        },
+        {
+          "path": "assets/c3-CnJL0r0V.js",
+          "size": 25624,
+          "sha256": "27f88bc804e3df1b951ec17c1bc0624e03f8538455b9dda27cd672b84f2a4f83"
+        },
+        {
+          "path": "assets/c4Diagram-M2UUVUY5-CBPOjN4K.js",
+          "size": 65209,
+          "sha256": "c11a2dc7bf6380b3f24933c76d44f86ec1aba923b2b64f6717cd242570167c64"
+        },
+        {
+          "path": "assets/cadence-DAJC275l.js",
+          "size": 23663,
+          "sha256": "91ddaddadcf4887bdde86c0723ae110c30797fa235d3134dacfe230af309f73f"
+        },
+        {
+          "path": "assets/cairo-D9tCVcU6.js",
+          "size": 2932,
+          "sha256": "d95842f6ae1bb59bb2b24025101a23eab6201aa9c169f1d39429d4446aedb206"
+        },
+        {
+          "path": "assets/calendar-notes-doc.ts-CHJrj0VN.js",
+          "size": 15147,
+          "sha256": "1446b4b1db985d3c48ad70e2039efdf95ba43807545a97769861658ccd51205d"
+        },
+        {
+          "path": "assets/chatWindowHandover-K_Ez7Kcc.js",
+          "size": 641343,
+          "sha256": "4504ed7769f1a29e3c7e23d143496cc09fb3420acd2c1bfd0391ecd39f21dca4"
+        },
+        {
+          "path": "assets/chunk-2Q5K7J3B-Bh95TUJp.js",
+          "size": 196,
+          "sha256": "5ae10712f7ce5107fe1c3a88c0b3a2b67b9f9d451df5de660ad7ae176e4d3d48"
+        },
+        {
+          "path": "assets/chunk-3BJB4PZV-B9I_qoDe.js",
+          "size": 210,
+          "sha256": "90e7cf14e65a00b3d85cfcdf8cc7aaffead1634a7c13249bdf96be16a305a148"
+        },
+        {
+          "path": "assets/chunk-5VM5RSS4-BMEI2yxe.js",
+          "size": 376,
+          "sha256": "668380c217d07bdb572fddb9b144412546ebb89dc5ee6e313034558695fc9713"
+        },
+        {
+          "path": "assets/chunk-7U7NFRK5-D7YQxdjY.js",
+          "size": 15834,
+          "sha256": "643da8aa83792fc6bb47227dc3591b827e2af9327ee86267da4838ca98b0394c"
+        },
+        {
+          "path": "assets/chunk-CNRTWJTD-BnxdI6xc.js",
+          "size": 579,
+          "sha256": "8485a89c82743cfcf46ba5c4be1b23096f1300314af96404cb06c031c16c0e7e"
+        },
+        {
+          "path": "assets/chunk-D5HYT7QG-BCHs3FLy.js",
+          "size": 1987,
+          "sha256": "151aa46d3a9d0e02c3734fba65895f64c70c7d9d252bcfcacbe35add3734e8b2"
+        },
+        {
+          "path": "assets/chunk-DUW6YSOI-DI2c5RvO.js",
+          "size": 900,
+          "sha256": "b2cf7cee6b77847ee135b4173683e5ec2c09d2481a7857a37297ca31cc75e53d"
+        },
+        {
+          "path": "assets/chunk-DZSZGQHW-BV4o99iO.js",
+          "size": 1966,
+          "sha256": "cca8024e34a9b0e656e1d8818d178584727a7a4fb31f6388ba1b0e7988ff4d28"
+        },
+        {
+          "path": "assets/chunk-F3AE6A5H-DL000FGe.js",
+          "size": 15095,
+          "sha256": "d7e950da44650737b9b0cbc980697645774d92066ed932c0f0d2385345396411"
+        },
+        {
+          "path": "assets/chunk-GZTWQ64R-CzIdOz7o.js",
+          "size": 124231,
+          "sha256": "cebfe936755602ecffebcfa38c6af52432071d41f30af525d27c48aa91c210cc"
+        },
+        {
+          "path": "assets/chunk-J5ZVWO5B-BJEBVF1s.js",
+          "size": 626,
+          "sha256": "d320639d496c3ff8d5dc67a022d2543810c079287b3c395ac6d66fc5b32e8d4b"
+        },
+        {
+          "path": "assets/chunk-JWPE2WC7-DZE22QBQ.js",
+          "size": 223,
+          "sha256": "e3fdc2ce4ea491b72aa6a7c18dcf0161f0b865158d5e67219b8acdcf4b6614e0"
+        },
+        {
+          "path": "assets/chunk-MDAHDJXZ-B3Z1Ht1I.js",
+          "size": 54475,
+          "sha256": "0fbcfa9ad76e45340ee4688e52637a95bbee39ed2482a7b31c3d5a66a8539921"
+        },
+        {
+          "path": "assets/chunk-MPYPSXSE-DSVL8i-N.js",
+          "size": 1435,
+          "sha256": "8ebe1bda0f81b5c66e31282de2f7b4e52e6e02e81d0fa09f279a2f2dfdc28446"
+        },
+        {
+          "path": "assets/chunk-ND7LMLKX-CjVnNBxe.js",
+          "size": 53521,
+          "sha256": "0ce0721dde9b8b5f9fc1dc0233c4e82bee8007c4ab366eb19f05671806c711e5"
+        },
+        {
+          "path": "assets/chunk-NGNAAXSQ-9zjw0z1K.js",
+          "size": 621877,
+          "sha256": "596c95cf5c6c4f2898f3df8c90fdafdace6a48c0bdb6f24e537b1b8bb4c6407c"
+        },
+        {
+          "path": "assets/chunk-OWCVCYLK-CvG5a5tP.js",
+          "size": 16088,
+          "sha256": "adb2176098ff76760f2be86d8a715e7dc83cd699e14510cbc3a05e62137ba570"
+        },
+        {
+          "path": "assets/chunk-QDWOWVBQ-DhGtPsEu.js",
+          "size": 216100,
+          "sha256": "396d168a0f590b6641af71e8f146d75ab6c6a8b3451e5db8ae5341d3edd0f64e"
+        },
+        {
+          "path": "assets/chunk-T47YP6PS-DTpF3FS8.js",
+          "size": 5972,
+          "sha256": "4d12eb31ece5bced28276f7969e08e88192e9b919b3b9d61566bfa01a06b696e"
+        },
+        {
+          "path": "assets/chunk-VN5WK6U6-cbf71Iq2.js",
+          "size": 66060,
+          "sha256": "a3a32560db33ea4d9767a24231078f665bb529b473d613c5f1e7acbac42f6459"
+        },
+        {
+          "path": "assets/chunk-XXDRQBXY-Dna939WA.js",
+          "size": 260,
+          "sha256": "db473f99fe8bfed5fa18a87dc7511c3e486e17681a118cf3a0419cdf23051f1a"
+        },
+        {
+          "path": "assets/chunk-Y2CYZVJY-DyW28Zxd.js",
+          "size": 155,
+          "sha256": "67c8a25b0882ec2c48684e966d8f19d0c599bfc6bfb86fbcd92ebac59184d7e8"
+        },
+        {
+          "path": "assets/clarity-BbbuoEQ_.js",
+          "size": 14269,
+          "sha256": "7dbbd067e4a3a7ccd8be3d8ca022c4f62ecda9b54b1fdc6cbe7a018c8415d566"
+        },
+        {
+          "path": "assets/classDiagram-v2-IZLYA2OM-BryYvETX.js",
+          "size": 50225,
+          "sha256": "c4ce0307b6f0d16df06e2903b8e51c3fb45a740e595efeb170a4e41dbc557edd"
+        },
+        {
+          "path": "assets/clojure-BR5J8kOi.js",
+          "size": 6407,
+          "sha256": "9b240fb6b628bab47467667889b689dbd864666bb2b0792ac2bca7359b2a39de"
+        },
+        {
+          "path": "assets/cmake-DyN9mQiG.js",
+          "size": 9848,
+          "sha256": "b5c377afa2f0d73f18eb2113872514fcdc8c9b1ee26a53d485ef5610952396df"
+        },
+        {
+          "path": "assets/cobol-KTFiTSfE.js",
+          "size": 39112,
+          "sha256": "e85bfedced0ee9345951c1eb7b25847f0d50a8d3b8754d290b4b8abc359651c7"
+        },
+        {
+          "path": "assets/code.loop-D3jyHLR7.webp",
+          "size": 18002,
+          "sha256": "ba5e8a3c16f351305059d600f1eb64373ad39cf6eb4d866a9f9861fde6a62cbe"
+        },
+        {
+          "path": "assets/codeowners-Ni32Z74j.js",
+          "size": 540,
+          "sha256": "3f513dcaa4167febe2a58509557422db7ccdc0de76115e29e0c145cb4aea1a8c"
+        },
+        {
+          "path": "assets/codeql-BiS7ni6M.js",
+          "size": 26876,
+          "sha256": "90093b3c9b33fc8b489314925065048d0d0b4cafcabe0bfd9f9b31e99cdbe79c"
+        },
+        {
+          "path": "assets/coffee-IqHSCn9I.js",
+          "size": 27434,
+          "sha256": "71b12d628177e5cee334ae9b17df65b74ba7eabf14807bf51fc26adeb6f2b82a"
+        },
+        {
+          "path": "assets/common-lisp-DaRWuxRB.js",
+          "size": 22832,
+          "sha256": "dda3e325a5e6db6b9efb2c2a923ce542017a97d6d89c9211f1c7dd0e373fb808"
+        },
+        {
+          "path": "assets/content-script.ts-loader-kXu1w-Kc.js",
+          "size": 350,
+          "sha256": "485dd72e27b07f79384ba01d2f6bb6662f1fcb9719caba580f3d318d88b5df16"
+        },
+        {
+          "path": "assets/content-script.ts-Tp_mphwS.js",
+          "size": 1485,
+          "sha256": "6521fe51f4c1321896df179cd0c3b00a00bbd2a38cd3fee8f343efe0436c3694"
+        },
+        {
+          "path": "assets/coq-B8uG-lFs.js",
+          "size": 5525,
+          "sha256": "dd394b2ec104e03ec9127bdb06753c047cb927169f1267c3927488e79fc101ee"
+        },
+        {
+          "path": "assets/cose-bilkent-JH36ORCC-BHH1y4Jj.js",
+          "size": 81029,
+          "sha256": "7c3bfcb6b71e8d3861ee5803a61b042ff2ffa7fa3366a572946b0435b9fe231b"
+        },
+        {
+          "path": "assets/cowork_chrome_dark-BBPEPxZX.png",
+          "size": 157513,
+          "sha256": "56d6a460fb5a252fe9e4a06c53b0d59bdffeaced3c6d51e8a8c1079fd2ae0fd0"
+        },
+        {
+          "path": "assets/cowork_chrome_light-CcbQ7yaG.png",
+          "size": 162829,
+          "sha256": "910a7eeb05529d85413a31029ac6bfb629143513339d35f0562d624a62c1be48"
+        },
+        {
+          "path": "assets/cpp-rDLIvlk6.js",
+          "size": 627704,
+          "sha256": "793c489f9ac17fbcb3ee77823f3204245bee0d17c046c2562491eb1d5f0740dd"
+        },
+        {
+          "path": "assets/crystal-BWd5ZhPk.js",
+          "size": 29426,
+          "sha256": "35226069b37ba98821e25e1744c95f335807e692e3bffde4621018a3dc35375f"
+        },
+        {
+          "path": "assets/csharp-DdKoWiwd.js",
+          "size": 91549,
+          "sha256": "c76323bd26cd7401a18b0a0435deb5c19d63264be98954f3ed2014a706275bb1"
+        },
+        {
+          "path": "assets/css-BYubMNs_.js",
+          "size": 49511,
+          "sha256": "3ee190a6b5be14a2895b5f64d22a23249e65df869f0e0e1dc26dfac78753a4e2"
+        },
+        {
+          "path": "assets/csv-D00qLzLg.js",
+          "size": 1136,
+          "sha256": "e4abdd573cd195a65937b85b79876e96205e832cd0ceae680f0e7a476422943a"
+        },
+        {
+          "path": "assets/cue-CDgBkc_x.js",
+          "size": 16220,
+          "sha256": "f35f504b77a76fce7358fd58234074648f336f4ca5a61ddf5eb73343d73f244e"
+        },
+        {
+          "path": "assets/cynefin-EF2NZ3EQ-YW_Tl00e.js",
+          "size": 133,
+          "sha256": "ca9a6baac6f99308f90dcca2d4c89e863b5914599e4c6db52fe251fa48b5a9ea"
+        },
+        {
+          "path": "assets/cynefinDiagram-NJNITYFG-LNM3h13h.js",
+          "size": 10152,
+          "sha256": "ef9fb2719db8c4b10eecea118ac316c8d3a84bfed501e7506100d0ec7fb8d339"
+        },
+        {
+          "path": "assets/cypher-CdcoKHPY.js",
+          "size": 5952,
+          "sha256": "26cbedcf2471b6743490958a5be83549b3bad7c81897947c420d0e2fa18faf53"
+        },
+        {
+          "path": "assets/cytoscape.esm-BAL-T7Nl.js",
+          "size": 420804,
+          "sha256": "65ddd4dba2fd58e2f1aad6cfe68ad412e2dafb2ce4038ecbca262d2790246413"
+        },
+        {
+          "path": "assets/d-qD-0Kul2.js",
+          "size": 43788,
+          "sha256": "be9fb420eb2fb01330d9441ac3a2e9cd712fca39a17fd4aaba3f1b967e1fffe2"
+        },
+        {
+          "path": "assets/d3-Cg6KTq-Y.js",
+          "size": 52795,
+          "sha256": "27d52c460f2f93e1544bed318d638ee344e782ff3fb19552d05617761b9b4f88"
+        },
+        {
+          "path": "assets/d3-scale-BfUSbmm7.js",
+          "size": 28096,
+          "sha256": "482fe05a28f3eca0db795a87011c6f4be2e8260978577e2af42a219b4ba470f6"
+        },
+        {
+          "path": "assets/dagre-KIHZ2IZ3-1zY2Tlsw.js",
+          "size": 56704,
+          "sha256": "3d82c555916ab91cd17222ae7b1b9560659f999b30661fc475aebccc03c9052b"
+        },
+        {
+          "path": "assets/darkshield-C5QZAT-q.svg",
+          "size": 12679,
+          "sha256": "6373b8f78fd57212f7f0e1a9ad9cafb5837e70f16cc579c2a586614e093f9ee6"
+        },
+        {
+          "path": "assets/dart-CYjXG0_e.js",
+          "size": 8133,
+          "sha256": "fd12972e409868f6e3b66f33d473daf708981b5fba57732286a2b592b57c4a10"
+        },
+        {
+          "path": "assets/datadogProfiler-wzpQXJzN.js",
+          "size": 8756,
+          "sha256": "0f1550b69fb567e8e845dd9c159db29f403115c0d910fabc3f65ac4a68a7ac1d"
+        },
+        {
+          "path": "assets/datadogRecorder-CBzAl38i.js",
+          "size": 33631,
+          "sha256": "43821e64a36551336a86d6fa7547c58e17eaa9d510be1d1bd4a8e5d81c0584e7"
+        },
+        {
+          "path": "assets/dax-MFcnZTPD.js",
+          "size": 109,
+          "sha256": "12e1458d8e58e779d5428f0b2b770f6d2b118a70cbef152b97a7c4a9f09b4a87"
+        },
+        {
+          "path": "assets/default.loop-CurpPZJs.webp",
+          "size": 5586,
+          "sha256": "b696a8fef1599e111042c23f8286c87104cda53535cd9f71d0626503190f681e"
+        },
+        {
+          "path": "assets/desktop-BMV7d8QH.js",
+          "size": 1826,
+          "sha256": "16a7bd7b29ac2a718757b8b11c6c3003813438ccec3b976eb4ea4f3ef8b5faa3"
+        },
+        {
+          "path": "assets/desktopTitlebarInset-0qwTs6lP.js",
+          "size": 31679,
+          "sha256": "fd337862e597c54619d6140f30a663936a967dd2d35051c06cf5c1ccb54090e8"
+        },
+        {
+          "path": "assets/deviceFormSendGuard.ts-7NKtK8wI.js",
+          "size": 1664,
+          "sha256": "47bd8a1f2c20a6e052cddb291903e2a0b61fe5238c13534daee72881866d983d"
+        },
+        {
+          "path": "assets/diagram-7YQZDPLS-CXEZnzzL.js",
+          "size": 6233,
+          "sha256": "71d103cdeef54230b28440b7a0bb49710a70893ea2da04361b1a22f6b06fc27b"
+        },
+        {
+          "path": "assets/diagram-RJJCUUZO-DQ9Zbu79.js",
+          "size": 8294,
+          "sha256": "4bbbe118a6f163e61ccb7930f89d3705765a609cf002f191ab52d4a93776463e"
+        },
+        {
+          "path": "assets/diagram-WERXNKYE-Baql1RLZ.js",
+          "size": 4456,
+          "sha256": "caff884c92a9780bd41b29b8d78896f0feda0df0257bc517d5974b2205272463"
+        },
+        {
+          "path": "assets/diagram-YHHI257C-ClQRjZeO.js",
+          "size": 11029,
+          "sha256": "066801f2e97e29a3e969171434870d314acf5c7e1ef933c293a09a1439b31b42"
+        },
+        {
+          "path": "assets/diagram-YR4HJLHV-CI_oLtEa.js",
+          "size": 16156,
+          "sha256": "8795a1e25fe0544ebf9de026e4ad7064448e618f120b07b48ab2b588ab7ed6ea"
+        },
+        {
+          "path": "assets/diff-BB6pBZeY.js",
+          "size": 2562,
+          "sha256": "86cd87d8909ab5936dc1740f73d108d5c3ba97f7e691b3b8d846cc13438d178d"
+        },
+        {
+          "path": "assets/dist-Bk2C7-EK.js",
+          "size": 25582,
+          "sha256": "74365a40e825db7e16cd1a4b677347dfd568b31b5f46474da540b3309cee0c4e"
+        },
+        {
+          "path": "assets/docker-DuYt2F4d.js",
+          "size": 1736,
+          "sha256": "59d87208a3e09f030e785588b6e395ac9e04b2fb1c6c28d86b5723b28b62b923"
+        },
+        {
+          "path": "assets/dotenv-C0rNZ8yf.js",
+          "size": 1418,
+          "sha256": "5df7526c29ee834e2068a52a69352d1452a0463aa0c40fb24adeaa7f92e7e63f"
+        },
+        {
+          "path": "assets/dream-maker-D8ZrwO1Y.js",
+          "size": 124,
+          "sha256": "49bb5ff0bc6af7766ab7d6c7b4f757923c1d5cbacd5a13230e9d0d3d41edfc0b"
+        },
+        {
+          "path": "assets/ebnfDiagram-N527522P-8WZ7_cMH.js",
+          "size": 2084,
+          "sha256": "1b6954020a36624ace41d132e989756b56c070d5990cf6d400d3d16a3f386ba0"
+        },
+        {
+          "path": "assets/edge-DKZJSUNI.js",
+          "size": 2302,
+          "sha256": "275bbee1817f5970ece3a0651bc07fd7285ed1f2b4ef0edbdf4d4442237e664f"
+        },
+        {
+          "path": "assets/EditorImpl-Cr5oXDpj.js",
+          "size": 215532,
+          "sha256": "2147f8601759a581ef31360dbcef22dac61627d2781710dccd3c14025af56ed3"
+        },
+        {
+          "path": "assets/EffortControl-y4LtZ0S-.js",
+          "size": 28413,
+          "sha256": "6f431e6e018dc68a8ebbdabaa8335b5930ba65165efbdce1d0d338ab3d3a408a"
+        },
+        {
+          "path": "assets/elixir-Bw4WCiOK.js",
+          "size": 16286,
+          "sha256": "6571f0f2327ea7444c69f6885c5c4fff06f4ad27d113d13142947d74bd01b33f"
+        },
+        {
+          "path": "assets/elm-DCujqiqB.js",
+          "size": 10952,
+          "sha256": "6ff7b5ebebb2435bd1e09bfe0c0e6c096e450b3cd5320cd4bd5a290596ac07c0"
+        },
+        {
+          "path": "assets/emacs-lisp-DNFRmaAN.js",
+          "size": 779849,
+          "sha256": "6f134a7fed63c7e276225cd449975fd4833fdf8f04da5bf21460d7c1f36f4c04"
+        },
+        {
+          "path": "assets/erb-ByGPUkKa.js",
+          "size": 2132,
+          "sha256": "e37ca12a791251d0e2a765f59ca3a05f6ff3fa982c0fb843e53bd3dd3f517aec"
+        },
+        {
+          "path": "assets/erDiagram-GT5GOJPG-Cr9BrBZP.js",
+          "size": 30460,
+          "sha256": "67a152718ce3df81568beb2e22efced7d5fc024cf63a81588c2e3ec3889c3c87"
+        },
+        {
+          "path": "assets/erlang-DzAo8srY.js",
+          "size": 37520,
+          "sha256": "fb049b900407b0cb5952abdcb38b148b4de144b5f9b20cb9eff13d1d8101ce5a"
+        },
+        {
+          "path": "assets/esm-Dj3HD7Nh.js",
+          "size": 162471,
+          "sha256": "dc5c11e08ed594f9d03ef2404e6bff9df7c13b524fc0a9fab10972d858e47341"
+        },
+        {
+          "path": "assets/eventmodeling-K75KTNOO-B6O0cDdm.js",
+          "size": 139,
+          "sha256": "7ecdbd48c60e48aa61b3a7d3e8ca1c98b15e363cdf15724d38f6c73bab1e5481"
+        },
+        {
+          "path": "assets/extension-dark-min-Ctxo0Z8w.svg",
+          "size": 18406,
+          "sha256": "769adb2f82945deb6ef3b7ffab73adb347d888ffedeacdac0cefb786e67d0f1d"
+        },
+        {
+          "path": "assets/extension-light-min-CwWd0kAK.svg",
+          "size": 12237,
+          "sha256": "ae2704d798193d4475dd56e29e895963c51d0fe2681f7e77285f8ee8f16f4ce1"
+        },
+        {
+          "path": "assets/ExtensionCdsRoot-CduJW0cp.js",
+          "size": 234055,
+          "sha256": "b44e8196f4253224fdf38080619e07f2e294a67690503b2b62b6924a59c3a41e"
+        },
+        {
+          "path": "assets/fennel-ZnsBtGwE.js",
+          "size": 4761,
+          "sha256": "ebd71735cf467bcb27ac1f4681f5d88cadf34a72f87cbb09c4ece10d964681b9"
+        },
+        {
+          "path": "assets/FieldTextInput-C3IZpl5u.js",
+          "size": 24626,
+          "sha256": "608e833db6a87a90d7b54d7b6e1e7fad534f2994b29f6b99903569414b4ce47e"
+        },
+        {
+          "path": "assets/fish-Dq6eW2Bb.js",
+          "size": 13033,
+          "sha256": "5bb2df4cab8d9f1bb14bc58edf5cdcf77fecc3cbb10081e923287da9f6bade76"
+        },
+        {
+          "path": "assets/flowDiagram-JAYNFW54-Ugq-UQzx.js",
+          "size": 581,
+          "sha256": "053a6288885bb573e275072af2b1052fb043777683f1c86a3e8bb973c4c0f24b"
+        },
+        {
+          "path": "assets/fluent-DeEkwrHn.js",
+          "size": 3603,
+          "sha256": "c7a3e81fe39e8e5ba3c226109e9b4cc7e327bc4870531ddae7d2e5888f474910"
+        },
+        {
+          "path": "assets/focusables-CnDY3nyt.css",
+          "size": 165,
+          "sha256": "c98864b065836beae8fc8f681dd2f52513acc70ce53faf8af0e282d96a9183c6"
+        },
+        {
+          "path": "assets/focusables-GmrffDhy.js",
+          "size": 187956,
+          "sha256": "4214e03d34fdb5a45f7f41183147088ceee95ce1b495ec34d578f4e0475ae279"
+        },
+        {
+          "path": "assets/Form-DEtcya2e.js",
+          "size": 4797,
+          "sha256": "b6d71933adcca253cf63771da35c953f98875d0af5718b870ee5c866fd99f497"
+        },
+        {
+          "path": "assets/fortran-fixed-form-BqrexJ9j.js",
+          "size": 1658,
+          "sha256": "368c9117c45b5e3588b9ab07856e12889075ebb12307379c46f4202efbc3d5bd"
+        },
+        {
+          "path": "assets/fortran-free-form-jnOvbw93.js",
+          "size": 89007,
+          "sha256": "133f283c2debeba3456594bc02036f2e3c868621d5334f1428be00c8955cb66a"
+        },
+        {
+          "path": "assets/fsharp-CvmBP5kt.js",
+          "size": 25298,
+          "sha256": "f3fe1a6648d82c4bbf252dc9342cf58da8a135630934b65fb21628fb987a3af5"
+        },
+        {
+          "path": "assets/ganttDiagram-3PRQTZWP-D2dYcUBP.js",
+          "size": 53424,
+          "sha256": "583da9d45f9f698b0a5f0390b8ed86b77a621a51060dc8708c9f10587bfe1197"
+        },
+        {
+          "path": "assets/gdresource-COTTRsh6.js",
+          "size": 5284,
+          "sha256": "c82cef5f38753d2a4f25fbee5f1ff66c4fb2ba92ae584d1c607b168900089109"
+        },
+        {
+          "path": "assets/gdscript-CKNkU8R7.js",
+          "size": 19004,
+          "sha256": "1f747915ca687183ee2576d0a20937b48b815efb6cdb8cdc4706ecdd76f59e63"
+        },
+        {
+          "path": "assets/gdshader-BIjty4U5.js",
+          "size": 6319,
+          "sha256": "2019a18af09db49d618d81e762140f5510793cc384164dfd938f185f86f75ac2"
+        },
+        {
+          "path": "assets/genie-xYpUiFhi.js",
+          "size": 3351,
+          "sha256": "a66fb32d2d0760a50e913bd45e0b3794ab13f091cc51a59905aea8c39aa66c7a"
+        },
+        {
+          "path": "assets/gherkin-HBqBmOdf.js",
+          "size": 11962,
+          "sha256": "7c7e6eb12ed8b06b002c5e478f9aef64511604a79c49f7fbe76f64184fe0ae44"
+        },
+        {
+          "path": "assets/git-commit-Db2-e41D.js",
+          "size": 1223,
+          "sha256": "934426cc858d8c970acb6009ba87051c601a984d35b206a325b18f5de1a0f4b1"
+        },
+        {
+          "path": "assets/git-rebase-B8b8jg-i.js",
+          "size": 981,
+          "sha256": "809961fd68e5a5ced9a4a3ded2a03dadd031e38e635b5a7e7321646055607568"
+        },
+        {
+          "path": "assets/gitGraph-VSP46ZUC-BwkLRjao.js",
+          "size": 134,
+          "sha256": "bac6ac12852aa0ac2508cdeceef903b6ba0221064c9d3481e4352daf0da698b8"
+        },
+        {
+          "path": "assets/gitGraphDiagram-VXDFKS5L-BDCMpkiB.js",
+          "size": 29685,
+          "sha256": "0255ce8a8ca86c79ef1153303fc85eab496a6d391d7d2d4ad97ae61ea3b870f2"
+        },
+        {
+          "path": "assets/github-D5AH-GQb.svg",
+          "size": 46158,
+          "sha256": "8a74d090ad2a7b6a49dec2a297d353e5f9b9d6ad61700a781d83c82aeec0c9c2"
+        },
+        {
+          "path": "assets/gleam-BA7q7lpr.js",
+          "size": 2570,
+          "sha256": "c3066aadd0c5bd052916e1d1ff439988cf806b9e356d3bb803824d3f68cca644"
+        },
+        {
+          "path": "assets/glimmer-js-xcvtE-9s.js",
+          "size": 20085,
+          "sha256": "ea3ea3ad934b7c81a79783194d7ce9bcd523301cf061c005715696885cc94bd2"
+        },
+        {
+          "path": "assets/glimmer-ts-BmD2ZLzx.js",
+          "size": 20085,
+          "sha256": "2911689885a58f6f496647072f6045c80760148fc1fa274c29cfa58d45aa8905"
+        },
+        {
+          "path": "assets/glsl-Df84qSck.js",
+          "size": 180,
+          "sha256": "6f54347383251f4f152bb96b8224bc42807af008a3900e99b77807ce0eaad445"
+        },
+        {
+          "path": "assets/gn-GE3bn9TH.js",
+          "size": 3995,
+          "sha256": "e4698794a3e8eb29033bb513e9f007b6de0282aec44e670c701e315e2fe068a9"
+        },
+        {
+          "path": "assets/gnuplot-DGldZWm-.js",
+          "size": 121,
+          "sha256": "2438901ab11ffa8ba8c441c1f8943cf74ae6bb8377a651806085ed4805ea415d"
+        },
+        {
+          "path": "assets/go-DgdFkUgF.js",
+          "size": 47512,
+          "sha256": "618da8c5220b467a19947719ec3fc8d23fc10609631aaa5c3ef004c6d5192383"
+        },
+        {
+          "path": "assets/google_docs-DG_B83rN.svg",
+          "size": 4508,
+          "sha256": "b00e9df7e77741a67729cbcd3bcf307abf0d9d8c5379e204dbceb8d0aeb174c8"
+        },
+        {
+          "path": "assets/graphlib-BxGrnRCT.js",
+          "size": 23304,
+          "sha256": "0218769d1d1608354e39b20793a23e388c7a0e02fb96bed219bec766c53d6ec0"
+        },
+        {
+          "path": "assets/graphql-BSVn20FL.js",
+          "size": 18079,
+          "sha256": "99f638c339a906483d538da54fe91ff32916f213708967bd452d48095f9d8663"
+        },
+        {
+          "path": "assets/groovy-BJzeCH5O.js",
+          "size": 19180,
+          "sha256": "8a02f52798f40c5167c4c7e8b7b818ea0baf87cc55536c24685806cd8896b976"
+        },
+        {
+          "path": "assets/hack-nucjdEAU.js",
+          "size": 80209,
+          "sha256": "d6a55214486ffdc838fdfc587b49ca631765c2abb464f48d7f46695440b7118a"
+        },
+        {
+          "path": "assets/haml-YYpwZhwk.js",
+          "size": 8334,
+          "sha256": "d1113ee6e9cf23015f6c84b2d7dc7438a795a5c592ed476f3a7a288e446c963d"
+        },
+        {
+          "path": "assets/handlebars-CEqONNh_.js",
+          "size": 12174,
+          "sha256": "4f5b19cc5268cdd97ef1dd027dd8f34f45a78abe02d14264917233a944542f87"
+        },
+        {
+          "path": "assets/haskell-C4dSCFv4.js",
+          "size": 41887,
+          "sha256": "ba7636b15a0970e1e519ce3ea3a42f244ff7163af670b955fe9483ff2505ed69"
+        },
+        {
+          "path": "assets/haxe-FPqUfe4L.js",
+          "size": 35160,
+          "sha256": "b27b21da21c7d119f9279669270660d34a87fdab6115ce92861435487fd71841"
+        },
+        {
+          "path": "assets/hcl-BnJ_W8XU.js",
+          "size": 10046,
+          "sha256": "63d82df6c42d745cf0b3380d99cceae1e89ad59f441df21cbc3d640e476066e3"
+        },
+        {
+          "path": "assets/heldGrantKey-uSoge23v.js",
+          "size": 238,
+          "sha256": "fc08d1e3f2eefdce69f9bdcc6ed0e40224d2b4a68d2fea48ad331fc30dbcc702"
+        },
+        {
+          "path": "assets/highlightWorkerWithoutWasm-D_200UkL.js",
+          "size": 223146,
+          "sha256": "2e246483c3c8718d53c3ff87e27861efb5c9b946bab87045dd2aab682d00d0ce"
+        },
+        {
+          "path": "assets/hjson-6pdV1gpd.js",
+          "size": 12291,
+          "sha256": "75ac3ea0a36f8550221eb91bc76e5648aa85931ab1d76900b35e782bdcef2711"
+        },
+        {
+          "path": "assets/hlsl-lW1nGXnM.js",
+          "size": 7257,
+          "sha256": "111c6411f495f1c5595d0c088868a12c627be7e6aee347d31f3f79fcee032884"
+        },
+        {
+          "path": "assets/html-CwOx8b8m.js",
+          "size": 57429,
+          "sha256": "da589f9e4d9b15f707b2a08e89c0fd089c8549617b8bb9b2f4387bad3f84a26c"
+        },
+        {
+          "path": "assets/html-derivative-BSlYKMYc.js",
+          "size": 834,
+          "sha256": "75bb5317c1bceb91e31ec179b3d86a6af1780bf43de0eba1a5b5225842974027"
+        },
+        {
+          "path": "assets/http-C4tSsfUZ.js",
+          "size": 4412,
+          "sha256": "482a272d70168f7c4fbc92893bc26417f2d57436b7c080a55bfd4d1b3025d96a"
+        },
+        {
+          "path": "assets/hurl-BDnbpOe2.js",
+          "size": 3510,
+          "sha256": "d0dfd22539f671d5a246af999eaea959ec36c33ece2df72fd06c81341fbc90d8"
+        },
+        {
+          "path": "assets/hxml-CgLJ99oJ.js",
+          "size": 1736,
+          "sha256": "a3489671de8df1125c7d8494823b34a266baa4273de5bc9d127376ab73da9fb2"
+        },
+        {
+          "path": "assets/hy-B8jNIU-6.js",
+          "size": 2642,
+          "sha256": "fb3c68ec166d510b6e4dd79b9519cd26256dd9354c5cd7032943fdfe0cd18045"
+        },
+        {
+          "path": "assets/imba-OTTwnOf4.js",
+          "size": 50199,
+          "sha256": "58bc2977795c62adfe754532de5127c3534d18c0e447e0fb33e298af7a2111ab"
+        },
+        {
+          "path": "assets/impl-B_p8xfUy.js",
+          "size": 46091,
+          "sha256": "fe1f232b4f3ac37d94003274911e1ab387311e7008f5537c6d970a28be54a2a3"
+        },
+        {
+          "path": "assets/index.tsx-DTEqqd9P.js",
+          "size": 97235,
+          "sha256": "ec95cf0248de49d2ca11ea7c1b435b8d763f5b6ae2a6825a85e800d4ade27674"
+        },
+        {
+          "path": "assets/info-OHQRW6UA-BWihRI6o.js",
+          "size": 130,
+          "sha256": "8e63be3c1a1b327f1380d52a31dd31e5a3ea62b260aa5ab550353495e9ebeac7"
+        },
+        {
+          "path": "assets/infoDiagram-ATMJ4U3S-D0jnPi2B.js",
+          "size": 632,
+          "sha256": "806ddb4e40d0193fb57b5fd696642b4161030d975c60d88f137cc19ce24613ca"
+        },
+        {
+          "path": "assets/ini-BQPWM8ug.js",
+          "size": 1520,
+          "sha256": "6b56b3c53bef80e75c633a90989f41c523ef22c2f6a8a8092aced812f00e910a"
+        },
+        {
+          "path": "assets/ishikawaDiagram-S3EKX5GW-u1Buxi1F.js",
+          "size": 17465,
+          "sha256": "31231028f68d0546edd678800e2f8c1e4d8548b50666682d83d9b6c12542abf3"
+        },
+        {
+          "path": "assets/java-RkNy093y.js",
+          "size": 27282,
+          "sha256": "3a154f73a2d4d75bdcaf0ae58595a7edda10aa8337c693c6f912a8357cee401d"
+        },
+        {
+          "path": "assets/javascript-BITLJh7v.js",
+          "size": 175249,
+          "sha256": "67087272e090b53b3b94aef512fa78588d7449b698c57ee9a5ae676a3a644369"
+        },
+        {
+          "path": "assets/jinja-BEOZm9Io.js",
+          "size": 5622,
+          "sha256": "e3fdbd92639e822181c759571cfe0d2e85d000b9c7b8752fe45bcbcc02c2f5b1"
+        },
+        {
+          "path": "assets/jison-DxW1-wcG.js",
+          "size": 9693,
+          "sha256": "cf1553fb72da376fc32fb7b0cdf0d298822dacd08b59b92cc5aab6f0c2e61656"
+        },
+        {
+          "path": "assets/journeyDiagram-POQNLL5X-DTlbU2st.js",
+          "size": 23452,
+          "sha256": "fcdc4d0df555249b5dab167600e65b0baa10443f20307f24524160176a0ba109"
+        },
+        {
+          "path": "assets/json-C5WiZHvM.js",
+          "size": 2880,
+          "sha256": "9766af8b2ecdadea6a62dba55b1518233a3db6f648ebe46e3e2450ecd56d11ea"
+        },
+        {
+          "path": "assets/json5-CMMKsUEs.js",
+          "size": 3249,
+          "sha256": "e362e0fc8817265472cde76f8ddba86c30b26118be39eb078fe83a75422c48a8"
+        },
+        {
+          "path": "assets/jsonc-CgP6_DAo.js",
+          "size": 3102,
+          "sha256": "10d76899a3915c27562c54f8b152c3f17643274582c48edf4a3ee3f5f8941166"
+        },
+        {
+          "path": "assets/jsonl-C-o3curF.js",
+          "size": 3004,
+          "sha256": "4d61ee59440aa333b40b6c8b123134b98b45e2fc80e9e8d9eed6f5051f4b16e1"
+        },
+        {
+          "path": "assets/jsonnet-M7OCh690.js",
+          "size": 3615,
+          "sha256": "852d4344585a8977e331d83b7d012f7f2dfdb8d22e6695180b3e0769333bd184"
+        },
+        {
+          "path": "assets/jssm-B2IdsL_s.js",
+          "size": 2234,
+          "sha256": "427f22dbe1f405a3d43e99b98e114e23b8ca809c46e787ae7ee052903dc504b5"
+        },
+        {
+          "path": "assets/jsx-DU1P7Eqa.js",
+          "size": 178202,
+          "sha256": "ed610abca8a6cd8efc8211078e277137b5c29ac6a94080734ecfdc9ebe60ae76"
+        },
+        {
+          "path": "assets/julia-CkcSaDTi.js",
+          "size": 31007,
+          "sha256": "fdc9d976174dc00813969fcdde61c96dd6a9061642f962cd8ddf8aeb6d45efb5"
+        },
+        {
+          "path": "assets/just-C-zdBfPC.js",
+          "size": 10765,
+          "sha256": "b7c5d7fa4aee098430879c9d15d63208a270ac02b83d8c71d48aaadec35fc6cb"
+        },
+        {
+          "path": "assets/kanban-definition-BH5XI6FM-Cy3sy14R.js",
+          "size": 20057,
+          "sha256": "28505953cd60898b3f78e882162d068bdb404d0e4bb9a32c2a0687ba3b709744"
+        },
+        {
+          "path": "assets/KaTeX_AMS-Regular-BQhdFMY1.woff2",
+          "size": 28076,
+          "sha256": "0cdd387c9590a1a9f9794560022dbb59654a7d86f187aa0c81495ad42d3a7308"
+        },
+        {
+          "path": "assets/KaTeX_Caligraphic-Bold-Dq_IR9rO.woff2",
+          "size": 6912,
+          "sha256": "de7701e42cf1f4cf0b766c03fb27977207eee2f4fd5d76fa82188406da43ea4c"
+        },
+        {
+          "path": "assets/KaTeX_Caligraphic-Regular-Di6jR-x-.woff2",
+          "size": 6908,
+          "sha256": "5d53e70ad607c2352162dec9e0923fb54ecdafaccbf604cd8dcf7d00facb989b"
+        },
+        {
+          "path": "assets/KaTeX_Fraktur-Bold-CL6g_b3V.woff2",
+          "size": 11348,
+          "sha256": "74444efd593c005e3f4573b44524704c0af0a937fe911cca9e94068d0d140d3f"
+        },
+        {
+          "path": "assets/KaTeX_Fraktur-Regular-CTYiF6lA.woff2",
+          "size": 11316,
+          "sha256": "51814d270d06ff0255dba0799994fa4d8c84d11f09951d47595f4abb1f3602dc"
+        },
+        {
+          "path": "assets/KaTeX_Main-Bold-Cx986IdX.woff2",
+          "size": 25324,
+          "sha256": "0f60d1b897938ec918c8ce073092411baf9438f6739465693ff18b0f9d20b021"
+        },
+        {
+          "path": "assets/KaTeX_Main-BoldItalic-DxDJ3AOS.woff2",
+          "size": 16780,
+          "sha256": "99cd42a3c072d918f2f44984a807cf7aa16e13545fd0875fc07c6c65f99e715b"
+        },
+        {
+          "path": "assets/KaTeX_Main-Italic-NWA7e6Wa.woff2",
+          "size": 16988,
+          "sha256": "97479ca6cce906abc961ecac96faa5f9ca2e61b8e7670d475826bcdee9a7c267"
+        },
+        {
+          "path": "assets/KaTeX_Main-Regular-B22Nviop.woff2",
+          "size": 26272,
+          "sha256": "c2342cd8b869e01752a9321dc17213fc40d4d04c79688c1d43f2cf316abd7866"
+        },
+        {
+          "path": "assets/KaTeX_Math-BoldItalic-CZnvNsCZ.woff2",
+          "size": 16400,
+          "sha256": "dc47344dbb6cb5b655c8460d561f4df5f501b90c804ad3c6cec65fe322351ab1"
+        },
+        {
+          "path": "assets/KaTeX_Math-Italic-t53AETM-.woff2",
+          "size": 16440,
+          "sha256": "7af58c5ec8f132a2ddde9027c6d7814decce4d3b822a11192a42a20e2e973264"
+        },
+        {
+          "path": "assets/KaTeX_SansSerif-Bold-D1sUS0GD.woff2",
+          "size": 12216,
+          "sha256": "e99ae51144bf1232efcc1bfe5add36262c6866b0faab24fa75740e1b98577a62"
+        },
+        {
+          "path": "assets/KaTeX_SansSerif-Italic-C3H0VqGB.woff2",
+          "size": 12028,
+          "sha256": "00b26ac825e2095056396e0553b8ac26d3f8ad158c3826e28b4c45b385c4714a"
+        },
+        {
+          "path": "assets/KaTeX_SansSerif-Regular-DDBCnlJ7.woff2",
+          "size": 10344,
+          "sha256": "68e8c73ef42afd3ccec58bf0fba302cce448938e7fc020a5e31f8a952eee1342"
+        },
+        {
+          "path": "assets/KaTeX_Script-Regular-D3wIWfF6.woff2",
+          "size": 9644,
+          "sha256": "036d4e95149b69ff9bcc0cd55771efeb25ffa3947293e69acd78d5ac328c684b"
+        },
+        {
+          "path": "assets/KaTeX_Size1-Regular-mCD8mA8B.woff2",
+          "size": 5468,
+          "sha256": "6b47c40166b6dbe21a5dfca7718413f2147fd2399be1ba605d8ad39cedf25dfe"
+        },
+        {
+          "path": "assets/KaTeX_Size2-Regular-Dy4dx90m.woff2",
+          "size": 5208,
+          "sha256": "d04c54219f9eaec6d4d4fd42dfb28785975a4794d6b2fc71e566b9cd6db842dd"
+        },
+        {
+          "path": "assets/KaTeX_Size4-Regular-Dl5lxZxV.woff2",
+          "size": 4928,
+          "sha256": "a4af7d414440a1c1790825cfb700cf9cf43b0f2c4b04f0ebc523011ad9853ec0"
+        },
+        {
+          "path": "assets/KaTeX_Typewriter-Regular-CO6r4hn1.woff2",
+          "size": 13568,
+          "sha256": "71d517d67827787cfabdf186914cc3358eda539e37931941f2b2fd4a21f68c0b"
+        },
+        {
+          "path": "assets/katex-5mF_aOiY.js",
+          "size": 263443,
+          "sha256": "15646f1d03fd6992bf119686ba55a3c1066e69bb6852f1229657c44d1bc6adf9"
+        },
+        {
+          "path": "assets/katex-D9pL5gs9.css",
+          "size": 26302,
+          "sha256": "4d1fb45ce65d0cc3d1453a056069a64f9c0245869e4e309fdffd1372a70ad0eb"
+        },
+        {
+          "path": "assets/kdl-CsD5j6eV.js",
+          "size": 3622,
+          "sha256": "786e2a3f2be414853e4d0ef9e1a95f0285325db433cf26a982bc5a3e28cd3966"
+        },
+        {
+          "path": "assets/kotlin-DhhofPvG.js",
+          "size": 8778,
+          "sha256": "26daf37ac3c38cb6385e619be24b677a4277d90bb885632d856479c1d6ea95de"
+        },
+        {
+          "path": "assets/kusto-BUv0MjJC.js",
+          "size": 15166,
+          "sha256": "32414d66b4ef36f05a8699f0b4479c69cf78a3d31f7a2cec6cf9b7948102c781"
+        },
+        {
+          "path": "assets/langs-C3oExOel.js",
+          "size": 27031,
+          "sha256": "b54281139454043df12d2c64d762fe5fd7c6f6f66d7272c80837c077794a0282"
+        },
+        {
+          "path": "assets/lastWindow-DPT8IPTB.js",
+          "size": 32306,
+          "sha256": "d71a3e63029986ad3e5696181176a9b6ba20d997231f0f03edf2f1080bcfc27f"
+        },
+        {
+          "path": "assets/latex-D3aCpwiw.js",
+          "size": 72613,
+          "sha256": "baead7bf6abd2368b14d9207aaf91a3152809e2cdbfe20a3f15bcf66388e80ff"
+        },
+        {
+          "path": "assets/layout-DXuTH0ra.js",
+          "size": 131432,
+          "sha256": "f14c3e633e77a241909d41a1a445343383a29c218ea80b40615287e842d0614e"
+        },
+        {
+          "path": "assets/lazy-BX2VfixR.js",
+          "size": 3284,
+          "sha256": "e51b9e6e0ea2479b09a0f1c7a26d66f8fa64f40ab8238dad3d8bb8c29bbcf67a"
+        },
+        {
+          "path": "assets/lazyPresenceChunk-IytMgugW.js",
+          "size": 822,
+          "sha256": "0be0aef61956a0414c1a933b5364430ee6cc7b77b5b691269d9b3980acaf99a9"
+        },
+        {
+          "path": "assets/lean-CTzVLZ7K.js",
+          "size": 5784,
+          "sha256": "67fc7368ebfd58d989c70e55c334d4cf2ac6ad641cf6b69550944e304aee4210"
+        },
+        {
+          "path": "assets/less-DQOMPLlN.js",
+          "size": 97962,
+          "sha256": "42c037cc5ff21e700f71c8257beaf31091f4ce4792b3c0512d24b1b057b6b523"
+        },
+        {
+          "path": "assets/lightshield-Dx3kyqnQ.svg",
+          "size": 12674,
+          "sha256": "6bc35dfdd512a1093ca093eb108e9ef0ee357bd9796ca6fa3c008369df8bc889"
+        },
+        {
+          "path": "assets/links-jnQJ0jMy.js",
+          "size": 201262,
+          "sha256": "bb17dc236873e986266eac1e55c4ee1a1e42dac60dff70089c88180112e3c3eb"
+        },
+        {
+          "path": "assets/liquid-CXxV388c.js",
+          "size": 18099,
+          "sha256": "4bba6a88e2342a1c8e24d369842d03b0f987aa9739c87d1d36aa678a8686adbc"
+        },
+        {
+          "path": "assets/llvm-BEJlwJAR.js",
+          "size": 5043,
+          "sha256": "09da0a4127403416d2a2c4b3b7b256e4f0dfcfd2d84dcea94e3a550a7e9918f9"
+        },
+        {
+          "path": "assets/log-Dooa5OQf.js",
+          "size": 2848,
+          "sha256": "8a077bae0df433445b88f9197a6d26e8685cf5d6f9dde018d590f2d6ef545dc2"
+        },
+        {
+          "path": "assets/login_dark-BD94bthK.svg",
+          "size": 34275,
+          "sha256": "b2ed6f69984be0cc25e2772262784fcc8ab79180d13675d8e0da386e2e8e6fa7"
+        },
+        {
+          "path": "assets/login-CwIWffrK.svg",
+          "size": 34275,
+          "sha256": "6c0e9519ff55bbd9a17c4b616eecee672f95d1dbb9222a568d789c9957161730"
+        },
+        {
+          "path": "assets/logo-RjB0XH9l.js",
+          "size": 112,
+          "sha256": "63f6d692f5dc6d45c226a8074ebe5326a058ba29ccb6f6ce4cae93d9099662b0"
+        },
+        {
+          "path": "assets/lowlightCommon-_ursn0n-.js",
+          "size": 170530,
+          "sha256": "e786f1374493138ea9b25a0467d3b1baba664337f016896614b8f6acad0f5609"
+        },
+        {
+          "path": "assets/lua-BIxVy1mh.js",
+          "size": 15598,
+          "sha256": "7c9da342c8936adbf8285b662ac1e261f70251588bbd3f81a55733ce59d44dbf"
+        },
+        {
+          "path": "assets/luau-CNKltnaQ.js",
+          "size": 13957,
+          "sha256": "3993f845824a71496870905901dfcc6d6f839b90149995dc42e48361fbd99ca8"
+        },
+        {
+          "path": "assets/main-CcRXK7br.js",
+          "size": 33187,
+          "sha256": "97267f77844c07514568edf8e993f377d12a09233adbd670bf77d1883d21d228"
+        },
+        {
+          "path": "assets/make-CaUA8DuI.js",
+          "size": 8954,
+          "sha256": "c70d5e114d71e348160952237cd42bec4aa8f47156b9751a31203a47cc5c4c2a"
+        },
+        {
+          "path": "assets/markdown-BLOuIzju.js",
+          "size": 59334,
+          "sha256": "b2ff3e8e399f91b51149b409373838fba1b89a7e5c52065ef09813cde38ce64f"
+        },
+        {
+          "path": "assets/marko-CUmWbJOL.js",
+          "size": 25482,
+          "sha256": "8cfb8190f73074db859f2f7f053e0a6a9fc30a41db9d65b8e288dc49f4bfe404"
+        },
+        {
+          "path": "assets/matlab-CRgBukUD.js",
+          "size": 16103,
+          "sha256": "0f1da9159020330b54665900af8bbf8d8e45f0dd15cd55758b286a47977be069"
+        },
+        {
+          "path": "assets/mdc-CI381tE_.js",
+          "size": 19556,
+          "sha256": "61a54f8c60834df0c01ff55f40e20d717e02266bae8a374ea52e46a9c987f75e"
+        },
+        {
+          "path": "assets/mdx-DwlhoVFy.js",
+          "size": 138621,
+          "sha256": "7bded5ae03f6d941428d6a910a0ef5cd88c5ac7733e4ad1685f1688d3f6f3c0f"
+        },
+        {
+          "path": "assets/meetCard-C2YGNmpU.css",
+          "size": 3284,
+          "sha256": "e4891ba26737a01220a341a88ff42a133ba9fdfe85670042130291478336ea57"
+        },
+        {
+          "path": "assets/meetCard-CtVuUMSG.js",
+          "size": 23163,
+          "sha256": "09a2b809a1047814dec45133d2a2e135fda0390871b73d5ff756fdab23f84ecb"
+        },
+        {
+          "path": "assets/mergeStyle-BmdRVzdg.js",
+          "size": 765,
+          "sha256": "5d0cdc1cbf61b6b5615e68b6d4fc3c261444d59a9e4e4df3fbd1a72d196ef6dd"
+        },
+        {
+          "path": "assets/mermaid-BSY9YcIg.js",
+          "size": 30420,
+          "sha256": "bcce2a577c56c9c4c543ecd8525e4072b2a45cee62f395bc772e6aef48d87d2f"
+        },
+        {
+          "path": "assets/mermaid-parser.core-BmEsTZ_S.js",
+          "size": 16663,
+          "sha256": "01cf9702817507129278f95f91c2817afbd8924702ee26d397ecb968175d1001"
+        },
+        {
+          "path": "assets/mermaid.core-BswqWnAn.js",
+          "size": 84169,
+          "sha256": "a3d6fdfdbe68cddc9b44eb25144c316f047fd8bbae49bfa87dc5954a92e7f711"
+        },
+        {
+          "path": "assets/mermaidInMarkdown-wIUGsEu4.js",
+          "size": 35597,
+          "sha256": "826f6fefc8f38fc645a09f3a35f446be3205667d2a5e5427d579e78e6e63a130"
+        },
+        {
+          "path": "assets/mindmap-definition-WVAN44T4-_IE32ePd.js",
+          "size": 22661,
+          "sha256": "86ba0323a241d4e3153b135bba31d2f8908bfdfd2fab4bfcfddf7bea49010c63"
+        },
+        {
+          "path": "assets/mipsasm-CIzgzOga.js",
+          "size": 141,
+          "sha256": "11c4cc3f315399907cf68f8a3fda8e0752ca4dd6e0063c5a4960a4ef5a26e970"
+        },
+        {
+          "path": "assets/modulepreload-polyfill-axk1WA_r.js",
+          "size": 703,
+          "sha256": "b3ecc0f662b2a29c50bbf52cf9d734b4a85b13954ad365cc2555ef61d2d1ce70"
+        },
+        {
+          "path": "assets/mojo-DxOBU5v1.js",
+          "size": 69929,
+          "sha256": "e03e020fa081b0150742f01307bd53b46568bc2238faad54559f02bbb2edcc7a"
+        },
+        {
+          "path": "assets/moonbit-si-W9BBb.js",
+          "size": 5893,
+          "sha256": "2ad26923c855d359977b2408dd5eea14c85ab5e2ee6fcbf67033cd0e30c35f87"
+        },
+        {
+          "path": "assets/motionRest-DbQQpjRe.js",
+          "size": 1445,
+          "sha256": "7eb286cfd78bf2b98d307b6028b60af91a5b3fbfe512d5f4e8df81c7a23f2e44"
+        },
+        {
+          "path": "assets/move-B1IS1UjX.js",
+          "size": 17498,
+          "sha256": "e974f518252b7a88b007f1b3c14e386d7b28ea3d41b26003748caf8e81e26e64"
+        },
+        {
+          "path": "assets/narrat-D8FwlY1Z.js",
+          "size": 3665,
+          "sha256": "00a3f3757e29b4d51487625b0dff1476754aa166109c392ccda5b82a7112d282"
+        },
+        {
+          "path": "assets/nextflow-f6UllpMM.js",
+          "size": 4503,
+          "sha256": "0c86ad268ab810347338de5d0a488d080770b8d1652dbdd849fbc1353eac0edc"
+        },
+        {
+          "path": "assets/nextflow-groovy-C8WIFwU_.js",
+          "size": 10407,
+          "sha256": "88183471ec727d5df158c04bfe20b00cd0761d66c8d6ed4de9d9b6fb573f83c0"
+        },
+        {
+          "path": "assets/nginx-BoTmwSub.js",
+          "size": 115,
+          "sha256": "4e6f44c085478b3dbf29cb152d0237210c920eb3947fbce040e9738fb3cdacce"
+        },
+        {
+          "path": "assets/nim-glwogRbK.js",
+          "size": 22456,
+          "sha256": "bda893874e64f74dd14990feeb00e4cb04f35cff865dbf62fca6d8c4ba723dcf"
+        },
+        {
+          "path": "assets/nix-CZzsiBMZ.js",
+          "size": 15525,
+          "sha256": "2a2f45c250b167df726d317dcb2506458782a2d81cbe6825da9900f7dbc6df52"
+        },
+        {
+          "path": "assets/node.browser-eTvSrPiI.js",
+          "size": 440,
+          "sha256": "602ed6029c07217a1db382095bc7dcff4732d4217cea65c890581a953529de42"
+        },
+        {
+          "path": "assets/nushell-aBCvGEJD.js",
+          "size": 20454,
+          "sha256": "a9bbbd5079ead8bac51065030a6f3f208fb984c6e27c07f395da237816fd72a9"
+        },
+        {
+          "path": "assets/objective-c-L0GldCER.js",
+          "size": 105455,
+          "sha256": "5015c12c913056c841b91a37e749c5ee5c85e820af104ffbafd814c3229b5eff"
+        },
+        {
+          "path": "assets/objective-cpp-CV26uaG6.js",
+          "size": 172064,
+          "sha256": "d6529f8c611579c236d97c7b57d84e63984fb23bc62cfa6e480c6cf825ff900a"
+        },
+        {
+          "path": "assets/ocaml-BiVKoEgS.js",
+          "size": 62542,
+          "sha256": "ee213ef93815c6d203a159e5d77cb9ee13f8326da7ec9e1ccf5b7f7c2dc42308"
+        },
+        {
+          "path": "assets/odin-Bw0IQHu_.js",
+          "size": 16507,
+          "sha256": "41cadb1a580442cfdf64ac2af3d3565c820d0db5f2e4be5e8e18d0e51ddbefd3"
+        },
+        {
+          "path": "assets/onboarding-prompts-B10lLLoE.js",
+          "size": 2460,
+          "sha256": "4d2d9bf10f34162495bfd67b1e845eb97283f5d35a509a3b3169d1a6a818e307"
+        },
+        {
+          "path": "assets/onboardingTaskPress-CkUi98Om.js",
+          "size": 1945,
+          "sha256": "4786a651b068f1b9f592b25f75030edf3b82ce69a5d958ad6370a92e2fca9e63"
+        },
+        {
+          "path": "assets/openscad-k2KBmtuB.js",
+          "size": 137,
+          "sha256": "d4bb10442bcce27226d7b0b036ccc67b24a6fe0df94d4b825655094479a81e3f"
+        },
+        {
+          "path": "assets/options-6RKmnhOl.js",
+          "size": 67774,
+          "sha256": "b7c6b02e612ae8a801466c409239804679cb3ffd4fe97b77a0673171395ac229"
+        },
+        {
+          "path": "assets/options.html-B4lQ3JEk.js",
+          "size": 30,
+          "sha256": "12087d42ee29c902c88ec84e19892ce7c080043fe057a3ba281b158b2f938fb4"
+        },
+        {
+          "path": "assets/outlook-C3gQPWzw.svg",
+          "size": 6827,
+          "sha256": "bf8349076532ba820ac4cc3901b60c7f6e7a6d5749679918e2a0e2953a27b34a"
+        },
+        {
+          "path": "assets/ownPageLock-DwigqqY4.js",
+          "size": 51516,
+          "sha256": "f74612757060d6a43a4bd24588c92060f233fef5175377cee3cc40b3240686a9"
+        },
+        {
+          "path": "assets/packet-JDAUHWVQ-_VzHWfT5.js",
+          "size": 132,
+          "sha256": "2a044bce9bafedab95656e25f30bd9936a32466e11a1576e5c64036da7a540d5"
+        },
+        {
+          "path": "assets/pageInert-DA3oOvPB.js",
+          "size": 39,
+          "sha256": "db7ea0082de6837eb8bf60ec6240d1014ea1f7bd094b7f93f4db09df7180ad6a"
+        },
+        {
+          "path": "assets/pairing-B81jAZQs.js",
+          "size": 7986,
+          "sha256": "11ad3481c1f8654eb079e8bc1b5e03dd2bb042f5316556d4de3b40a6f6925808"
+        },
+        {
+          "path": "assets/PairingPrompt-BzroS19w.js",
+          "size": 1764,
+          "sha256": "8c6838d12395892c9c773c2bb7e3c848f05f1ae51c927a3a881ca591a5b063f5"
+        },
+        {
+          "path": "assets/panel-zoom-keys.ts-CyBiWXQd.js",
+          "size": 119,
+          "sha256": "92dc71d49504ec0d56c8cb147edea08d703f0730ab29c7aa91db3d7a6db2bbfe"
+        },
+        {
+          "path": "assets/panel-zoom-keys.ts-loader-DgW18Ilp.js",
+          "size": 351,
+          "sha256": "f9278ead81f9840c99e7af7e8171ff6c25d2a09b952a6d9f763e1e33359e2f28"
+        },
+        {
+          "path": "assets/pascal-Ce8o1Max.js",
+          "size": 4147,
+          "sha256": "d80ca2f430a104dc9383abd5b85717aa4f2600180df95d6e58e15fe6590ea741"
+        },
+        {
+          "path": "assets/pegDiagram-D4NLKWP3-CmxMTIQA.js",
+          "size": 2030,
+          "sha256": "ce911b135fec73f169d06df81baabbd14bf53fab3fe592d727a5a31e13a0e779"
+        },
+        {
+          "path": "assets/perl-Dyut6kQP.js",
+          "size": 43179,
+          "sha256": "30fce5c3c29871835248ce299571c564d0056c2c8eade476de636f08b9118574"
+        },
+        {
+          "path": "assets/PermissionManager-BzKLgeQl.js",
+          "size": 596909,
+          "sha256": "c3daff96e737133bb38b96f485918f57105540c0a8b8f04ec2d7bc87aee8fd5a"
+        },
+        {
+          "path": "assets/php-Hp0mMI--.js",
+          "size": 111085,
+          "sha256": "986e2a0ef51f6552ab74979fd028bc34198b3528d3aea28fd2acb5179c4b05f0"
+        },
+        {
+          "path": "assets/pie-XZMESJXO-BVBCvvnC.js",
+          "size": 129,
+          "sha256": "6fbb03195b6c607cc29f71c63265e2d581c77dca32c6a870ce22ed93d943335a"
+        },
+        {
+          "path": "assets/pieDiagram-36ENHN4W-BMse1s2Y.js",
+          "size": 5066,
+          "sha256": "ab8fa3f282d52e0bc50108c52aaf3289cfaca8ee86b5ae67a308042b473adb5f"
+        },
+        {
+          "path": "assets/pkl-ot-7Btpt.js",
+          "size": 10365,
+          "sha256": "704d536b7e726e043d3be2a91c8493ce06fd1e01511e4a321a684146581d892b"
+        },
+        {
+          "path": "assets/player-CXI5F_SR.js",
+          "size": 62343,
+          "sha256": "c68f72e0cb32a7a8ac0953bbf26c3b664996cba277972b6d2089d2805579c832"
+        },
+        {
+          "path": "assets/plsql-CMmp4v8V.js",
+          "size": 8507,
+          "sha256": "1aad7c8c02c62ff8ccdc5255b09a1c13845e14700e5325be9f61ad17d368fdfb"
+        },
+        {
+          "path": "assets/po-DeeMHN90.js",
+          "size": 3232,
+          "sha256": "a336a18228c01558631f04eb7abd66175f8c48894fbb68c83a4dbcd7106f5412"
+        },
+        {
+          "path": "assets/polar-BRzhGp4o.js",
+          "size": 4664,
+          "sha256": "b80a74f8b146641f809189b01d717667f00a3a159106f40a2023733e1a63da87"
+        },
+        {
+          "path": "assets/postcss-DLT46RtW.js",
+          "size": 6412,
+          "sha256": "99f19aec4ce9a8e472df66328476d9b6a1d518549d130af4a3306dcda63378f4"
+        },
+        {
+          "path": "assets/powerquery-seHF-Nmj.js",
+          "size": 5896,
+          "sha256": "f925a78dcacd8d07f0e234c237debe6a240577629e6b3765c0b447d3e396cc63"
+        },
+        {
+          "path": "assets/powershell-DshXNtvi.js",
+          "size": 20144,
+          "sha256": "d21a4447cb60d044eaf3b90f543fa07cbe7585d4ca6651571163b3f6cb7bdc71"
+        },
+        {
+          "path": "assets/prisma-BeNeIFNM.js",
+          "size": 6323,
+          "sha256": "ade7ff774c7812ff3e62ac4e9b93799be4fde1c7426c64ca5effaa9a751cb6b2"
+        },
+        {
+          "path": "assets/prolog-DL0YQsOJ.js",
+          "size": 11363,
+          "sha256": "5e3bf86d4b72bac4e10e66f0180d956438e77e9b35bdb64b2bfd75a3e182aa1e"
+        },
+        {
+          "path": "assets/proto-bd0ruBZG.js",
+          "size": 6542,
+          "sha256": "734644ffe7796a5fcdea16b3e6f3ed5cc78fa9e122a571d976c8774a67f85488"
+        },
+        {
+          "path": "assets/pug-DpqXracr.js",
+          "size": 13858,
+          "sha256": "297781173c43ee50f91b3ce6f6dcb13939d0c1c437f1aeef9835ac91f610f964"
+        },
+        {
+          "path": "assets/puppet-CuBT1d2o.js",
+          "size": 11432,
+          "sha256": "5b123bcff2e92d3aab0e5615c26b09b1356c2bb0e7545f4f7e0b1b4db71cc3f1"
+        },
+        {
+          "path": "assets/purescript-2IxWveJs.js",
+          "size": 25316,
+          "sha256": "acdce949e1819c376a457b2745f3b153dc1a1669027a08e2ce4d7350d12cce56"
+        },
+        {
+          "path": "assets/purify.es-B57Uwrl1.js",
+          "size": 31824,
+          "sha256": "e001485b450873a6fe55ae538ef70614459341e4f0b5db65432dc2e26ab4d4f2"
+        },
+        {
+          "path": "assets/python-CVs63mhr.js",
+          "size": 70099,
+          "sha256": "8e0d191e9cb7b4ff2c10735c7cd9f35164fc5cb134a7b1c9677478b2e83c4b16"
+        },
+        {
+          "path": "assets/qml-BuuYyBgr.js",
+          "size": 5336,
+          "sha256": "45bb1dceb77909f2188766d26ded53df68f9bb2c9b37a052e1c87a8d17280844"
+        },
+        {
+          "path": "assets/qmldir-Bf_3Mw4a.js",
+          "size": 995,
+          "sha256": "ffcda4921986fb4a9926b2d7d4f143eb9f01d94c697d99fe2fe3752a2a28cc74"
+        },
+        {
+          "path": "assets/qss-BPjsEWCX.js",
+          "size": 7467,
+          "sha256": "b18ec9b3fbda20f1a281b98efa54bb37d815649c31363b6973e54d6496ac3f6a"
+        },
+        {
+          "path": "assets/quadrantDiagram-ZQUDMS73-DV91DEGO.js",
+          "size": 33492,
+          "sha256": "9648ddf308aec70b56e27f7871f419800a0682504817f0723c60abc50f21982f"
+        },
+        {
+          "path": "assets/quill.loop-Czafuwqo.webp",
+          "size": 11546,
+          "sha256": "777f26fa09cd585064f36c6b283c1235340efc5b4c27d31ba6b15c9f9f2c9e16"
+        },
+        {
+          "path": "assets/r-cekBNf_l.js",
+          "size": 9919,
+          "sha256": "5d7cccbd3c16a08a00ad72d859cf3fe86ecad7a9d217f70d8722d5490d101482"
+        },
+        {
+          "path": "assets/racket-C3epyF3k.js",
+          "size": 118,
+          "sha256": "be7fbb8b7e2f11b171bc89c61ee5cea32960697e4a31f741e1c05c066cdeb283"
+        },
+        {
+          "path": "assets/radar-ABXABTNO-Cm3LHXe5.js",
+          "size": 131,
+          "sha256": "06b132c8e804a327dbfe881205abf2327ec2075a21b383b3223e393db7d0c294"
+        },
+        {
+          "path": "assets/railroad-abnf-LNEFI6M7-B9hWUJNL.js",
+          "size": 138,
+          "sha256": "a02e0e9841c4531f4a9cba08effb498c8ba2bc3f910e644e15f3e85263ed341e"
+        },
+        {
+          "path": "assets/railroad-ebnf-DWYD2UWJ-Cszdbkuz.js",
+          "size": 138,
+          "sha256": "6b9ff7374dc2fafdeedd62231896bd922158ae7749d6dc3fe97f62f489df5a99"
+        },
+        {
+          "path": "assets/railroad-I3PHUGI6-DMFNVGPr.js",
+          "size": 134,
+          "sha256": "64a6a99cc85eac81797b6bad58d68a54d674cad404a8f13995cf0c7996f7a26d"
+        },
+        {
+          "path": "assets/railroad-peg-JR7BVNR7-DEu3ML-j.js",
+          "size": 137,
+          "sha256": "3907de7d69f5bc2f864331b4fb4d23fa682bae82d9116cc5ec12fe9d87ff82f4"
+        },
+        {
+          "path": "assets/railroadDiagram-JIZHGYPL-Bn8nGGL3.js",
+          "size": 1675,
+          "sha256": "9ff35500cc1eac900cb3de40a3982eaa8e4e0b182d7a455597a1688a2d288009"
+        },
+        {
+          "path": "assets/raku-CBXSYcHt.js",
+          "size": 10917,
+          "sha256": "7575a1b7779f27bf5393c0bda7e26766ad09a522391b84a4c7897f01466449ea"
+        },
+        {
+          "path": "assets/razor-CTgGaIbx.js",
+          "size": 28230,
+          "sha256": "6fb29d18c4ff35c209be72bd2e9b11e31a8c4f7afd90be487454848cc8f6c2fb"
+        },
+        {
+          "path": "assets/read.loop-BdO1sGSE.webp",
+          "size": 8524,
+          "sha256": "dce848fd75896d54642cc870e6d780276ffaa1caaca2cc65519af2dc963cca12"
+        },
+        {
+          "path": "assets/record-workflow-hero-CjmRJsCN.png",
+          "size": 42327,
+          "sha256": "597a23f1defca4a559efe6d772560d5ac0cac0ce706d08a3296941b86c239b74"
+        },
+        {
+          "path": "assets/reg-u_4hSzWh.js",
+          "size": 2342,
+          "sha256": "67c563675c4943a0804e6bba41211bfbd22f5b48d3f4aa92dc757b415d335255"
+        },
+        {
+          "path": "assets/regexp-bYxiqF3j.js",
+          "size": 8044,
+          "sha256": "fb607b640c628b73d981cd148215c9a52c4026fec03837edfd3ed365cc5ea32e"
+        },
+        {
+          "path": "assets/rehypeKatexChecked-CDXpFzGQ.js",
+          "size": 4004,
+          "sha256": "cedda9fc608e6db17b28115f16eb1614a12798fc831e0e2f544a5dcba4c7bdc8"
+        },
+        {
+          "path": "assets/rel-TO3tCJKh.js",
+          "size": 3361,
+          "sha256": "18ddad466e97ff7a2d2fbcacc1d752acd2754cc90bfbee6a3ddcf02e6a15f131"
+        },
+        {
+          "path": "assets/relayAccounts-DbGu9iW6.js",
+          "size": 930,
+          "sha256": "e78060de6979b68d154f41973478e4feb16d9d49f7394a7398fbc1950c526216"
+        },
+        {
+          "path": "assets/relayUseFocus-CG2uo8M3.js",
+          "size": 811,
+          "sha256": "c690516498cf725a2942f538970163213cf65e6beb921239a71b8e5612978376"
+        },
+        {
+          "path": "assets/remark-math-UyuACCdM.js",
+          "size": 6303,
+          "sha256": "7c51331521f46599db72eea980316767b83c30a171214a52b22685d08dc6985c"
+        },
+        {
+          "path": "assets/requirementDiagram-AXW2TVFA-Bd81Z9AK.js",
+          "size": 31148,
+          "sha256": "575eba08d8f941fdcbe9db7dd2a7d45d5a597af02501161a3b424428cde78323"
+        },
+        {
+          "path": "assets/rewritePatterns-CSP-8dF_.js",
+          "size": 369,
+          "sha256": "de99177d23a9ee19f27c1354b22c0fd25096468730c2e481cfcc9270f87005af"
+        },
+        {
+          "path": "assets/riscv-TyGHfAZo.js",
+          "size": 6909,
+          "sha256": "0294207baf92462a6d6d41ed612995268820162a6f1fe6b1bddd77ed811766e1"
+        },
+        {
+          "path": "assets/ron-4PIyeg5a.js",
+          "size": 3909,
+          "sha256": "769bacb42f42236dfcbc8fa7bb3d6a037ad4d94162f0ee088acf04b1822bd820"
+        },
+        {
+          "path": "assets/rosmsg-xOhNgy09.js",
+          "size": 4520,
+          "sha256": "d59e1409625e7273c4b0ad8dc888e1d2f3d2caecf02925a91d33dc1e0b4a8ef0"
+        },
+        {
+          "path": "assets/rough.esm-MOJY7C3p.js",
+          "size": 27633,
+          "sha256": "736b192854f9562996c0bd75f86ec16af8fc2bf304d8f2e60b455e7a3bcb3882"
+        },
+        {
+          "path": "assets/rst-DvjYmXa2.js",
+          "size": 10301,
+          "sha256": "4f4c013c6d173134fd57dd00b88d3c5df9e780c092d475603ee3b3af96c3d856"
+        },
+        {
+          "path": "assets/ruby-ClaXoOLF.js",
+          "size": 45833,
+          "sha256": "4d2c2aa0076a7bc52a469f7f5daab9a5b9e912bfaa5b0cee413bfca08b9071ce"
+        },
+        {
+          "path": "assets/rust-Dp7QYrxH.js",
+          "size": 15068,
+          "sha256": "3eb2f84953a51a5649a41991cfe8a5b8406307e552fe20e4c744c231cbb4e564"
+        },
+        {
+          "path": "assets/sankeyDiagram-FBCJTAIF-CrsURd13.js",
+          "size": 22925,
+          "sha256": "f4bdf36e1da6df2cfab10e5371b5c6d0832e4766f1c01a853a1c830a395d71d7"
+        },
+        {
+          "path": "assets/sas-CFIE2AYg.js",
+          "size": 9065,
+          "sha256": "06652e59c141dd60c52aa08d4eb98af256486f47dd2ff42ca49be1aaecea9f7c"
+        },
+        {
+          "path": "assets/sass-BEmyqZ_B.js",
+          "size": 9286,
+          "sha256": "45adae39bd4a0d8f5c7448ef567bd6dde15ecad6b710070b502f89518a78f1a4"
+        },
+        {
+          "path": "assets/SavedPromptsService-_YdxCvB-.js",
+          "size": 14500,
+          "sha256": "4639314bac6e3ec58aecb01fe4c060be135ba96f199a91329fc5ebf381c8c012"
+        },
+        {
+          "path": "assets/scala-BXzbple-.js",
+          "size": 28877,
+          "sha256": "4c778bafed3f193c3f74ed87aac0fe1bae8f6fd9649cf12b16994854281513a2"
+        },
+        {
+          "path": "assets/scheme-D3HkjBPB.js",
+          "size": 7166,
+          "sha256": "2d9d6ee792701eeba1cff186c6e308900131a6a569c60e4053db3d2d9d2383a9"
+        },
+        {
+          "path": "assets/scss-BnJTl4BO.js",
+          "size": 27513,
+          "sha256": "56c5039e851e5e4c4169caa8578528ae0c9be0f8c78d3a894daeeaf9781027dc"
+        },
+        {
+          "path": "assets/sdbl-BheDkqE3.js",
+          "size": 4695,
+          "sha256": "a5c24d9538e3b8782562bb6f26905040151879a75986b7510f2c23ff2bd82533"
+        },
+        {
+          "path": "assets/SentryService-BjpHiXGM.js",
+          "size": 71422,
+          "sha256": "88ce224d52dabb2298cb315e2fce6f2a2dc40626a8e0a6412956d1c8a6b3bcab"
+        },
+        {
+          "path": "assets/sequenceDiagram-3LA2ROMG-Cnh-WJur.js",
+          "size": 117856,
+          "sha256": "404e4c3cea9dc8e624a0622cf9723e5c0e32f195837e9d1c7c397c9ca925b308"
+        },
+        {
+          "path": "assets/service-worker.ts-Cv2rX1Mt.js",
+          "size": 1365217,
+          "sha256": "7183b4d2e64890b44b77d0fb00da25dc0863fe24c240200d025033a360c92d19"
+        },
+        {
+          "path": "assets/shaderlab-B-FJqTpV.js",
+          "size": 5915,
+          "sha256": "f898961bd4f015c2abf8ddc10391e86219c8519409b3861c18478d06ab1fbe03"
+        },
+        {
+          "path": "assets/sheets-BFqvs63-.svg",
+          "size": 4927,
+          "sha256": "1c636bcb84a8bdfdd06c45e2e2ababb406ef3fb2d2ee874313b8a085ae89db78"
+        },
+        {
+          "path": "assets/shellscript-BHSgKK9z.js",
+          "size": 41531,
+          "sha256": "45213112706944ed32d29d7e97686d158a5dd69118ca4a9a61e6c5d1808cfadc"
+        },
+        {
+          "path": "assets/shellsession-COZom6Jd.js",
+          "size": 709,
+          "sha256": "45bd7b2ccf279f5aeb9adc40e1e99df97884039fc3422d50afe82b340a3db027"
+        },
+        {
+          "path": "assets/ShortcutExecutionService-CKo4TQFL.js",
+          "size": 485002,
+          "sha256": "bb9104374c96ef8b83e60eeaea7e4431a09addca0943df1da36ebd7820fae26d"
+        },
+        {
+          "path": "assets/sidepanel-BH0yy1Ju.js",
+          "size": 2157,
+          "sha256": "871b2f09364bbf97a23e704eea58513b88e41cf32a4e44c6d7bb1cd6ddd6b67c"
+        },
+        {
+          "path": "assets/SidePanel-DCNfJRwi.css",
+          "size": 4623,
+          "sha256": "c58c7a52d5291af2627aeca0ebb03b91b5ea4be606dfdece77293e999bfdbe49"
+        },
+        {
+          "path": "assets/SidePanel-lPKR88HF.js",
+          "size": 1654160,
+          "sha256": "a73eee3457ce1e526f20145c76e18ca3938cfbae865fb8d849478e5c24bb4652"
+        },
+        {
+          "path": "assets/sidePanelContexts-CDCCFVu3.js",
+          "size": 146388,
+          "sha256": "f155306896c65891f360627a1accc5923a0aec39afafd1c863f917c4f58c1b37"
+        },
+        {
+          "path": "assets/sizeCapture-2Q2CQKSF-uJFFD0bC.js",
+          "size": 1385,
+          "sha256": "59a68f8f60f272b151821d0923bcb360b9109d7016fc51b47ed8ba9bc002aa71"
+        },
+        {
+          "path": "assets/skills_dark-B29MMGFz.svg",
+          "size": 21516,
+          "sha256": "8288e93ca0750b4e33524eae0389e4cfa2cfc0f270214bece9d3c87dc77fb534"
+        },
+        {
+          "path": "assets/skills-CNknUQbx.svg",
+          "size": 21521,
+          "sha256": "e1ad456d6963079bfc9087a2b37d113dbb51c35b69f85206b4ed39b32cf1778d"
+        },
+        {
+          "path": "assets/skillText-NvaXlWo6.js",
+          "size": 415,
+          "sha256": "a17aec51a7c0e9a990ffd0f6c078a2b9a5201ffabe16947fc432939b9d96c497"
+        },
+        {
+          "path": "assets/slack-CUVwRKoB.svg",
+          "size": 122323,
+          "sha256": "3f4c407929324fd637443c03cd982cbb711a3cbeefee97e3dcce7c6018c6419c"
+        },
+        {
+          "path": "assets/slides-CCmiWPex.svg",
+          "size": 5470,
+          "sha256": "53ffc38ffbfca67851436d4f5ae6cfa81d9db3eed0d1001f0784462923c03e5f"
+        },
+        {
+          "path": "assets/smalltalk-C5nHP4rB.js",
+          "size": 6592,
+          "sha256": "15b452c5dfb48832a8c9fe6acc65a3f265d545c9380ff9d78a3d1c3e1471c839"
+        },
+        {
+          "path": "assets/solidity-DM-V0BoV.js",
+          "size": 16071,
+          "sha256": "c2b6c5c00c32b300b099d90070e4580965b2d28ede513652c306d19daf69ffe4"
+        },
+        {
+          "path": "assets/soy-DUaB2-Ii.js",
+          "size": 6923,
+          "sha256": "abadf668974ec390f91d644b7e9b4048696d2d4917c4ee3e92f94915dad87f35"
+        },
+        {
+          "path": "assets/sparql-1dw-A7Ue.js",
+          "size": 118,
+          "sha256": "0c49802fa90af465e3b422e6c0295de4387ad12d631659891693433984b51699"
+        },
+        {
+          "path": "assets/splunk-BC2Px7Mm.js",
+          "size": 3429,
+          "sha256": "2f317d4745de9f87a54e95a12d19955f90e25b9898ef5f33ba9811c523cd05fe"
+        },
+        {
+          "path": "assets/sql-DnLWjByc.js",
+          "size": 23468,
+          "sha256": "3cfecdbed465ffbb8fefb9898ff65068cab69b8f31bbad2073cd29776d7cff63"
+        },
+        {
+          "path": "assets/src-C6SE0pwD.css",
+          "size": 769268,
+          "sha256": "45653506b1ef44dac8ba02c9472c2b67a58aace00ab9dd0f6644c5a8570442d9"
+        },
+        {
+          "path": "assets/src-CESjj1Hg.js",
+          "size": 1846,
+          "sha256": "cf62d922a171c26e8b71df9e7b53daf1b02b4654c578747e1dbc25cf14d7f1fe"
+        },
+        {
+          "path": "assets/ssh-config-C7AdboCX.js",
+          "size": 3610,
+          "sha256": "ccc16a19adec9252aef9218211f16f9f70e28c447c55cff2841af31427ecf91e"
+        },
+        {
+          "path": "assets/stata-CAczopaX.js",
+          "size": 57211,
+          "sha256": "4878c36c118741711e3583759dda8adc5fa72e41d8d04f4cf09ef8e2f63aaa97"
+        },
+        {
+          "path": "assets/stateDiagram-v2-XZFR63ZJ-D4bikcJl.js",
+          "size": 41388,
+          "sha256": "388cd516a0e87f4dcd9784b84a358ee0cfd33281ae553ab750ad482de78b0ce2"
+        },
+        {
+          "path": "assets/stylus-BVY_mg4i.js",
+          "size": 31070,
+          "sha256": "43a41f736a30ecc4355c3c15433a7871f97c4481f1b506ff23c8583c1cf48c64"
+        },
+        {
+          "path": "assets/surrealql-DY_hKvS2.js",
+          "size": 22581,
+          "sha256": "fe31a45976c85162fac05e6d4f9a71dfbb0c6a93033c60e8c56f119505b0c555"
+        },
+        {
+          "path": "assets/svelte-DrQlFgLL.js",
+          "size": 18269,
+          "sha256": "f250716cda3b964708177e970601dd9397f039a8eb309199a03e11527efe3d91"
+        },
+        {
+          "path": "assets/swift-DonLKvLd.js",
+          "size": 86680,
+          "sha256": "aba2be00bc563989e9c3ace9953abc1536ab977f02581ad098c9b8a9aabb2708"
+        },
+        {
+          "path": "assets/swimlanesDiagram-BA3ZWDFA-DIQ7Jr2b.js",
+          "size": 836,
+          "sha256": "9776aa80289bffb0b910ea747b37ef54cce4a6e949153f9438ae6d8463ecf5be"
+        },
+        {
+          "path": "assets/system-verilog-BhxdzwJR.js",
+          "size": 26203,
+          "sha256": "5fcf1367c87ae9baa51de755df89146264c607e67878f70b5eb246f568dfe7c2"
+        },
+        {
+          "path": "assets/systemd-CDWVSXU3.js",
+          "size": 7868,
+          "sha256": "040716157ca6e2292a6ee98a58698fa9a0e1e5c126036ee0b810f9345614c5b8"
+        },
+        {
+          "path": "assets/tabgrp_dark-0O5Y6Gul.svg",
+          "size": 15073,
+          "sha256": "552625511626a6c6383added9ded8bc8fa7c6f667ae1214d98bc90688b3f8e89"
+        },
+        {
+          "path": "assets/tabgrp-BTqol8tz.svg",
+          "size": 15078,
+          "sha256": "4f32b9d7d9e5acede308663d2d06ffe548d5982fd74b585531116b3a48f74b5b"
+        },
+        {
+          "path": "assets/talonscript-TVTgbdo7.js",
+          "size": 6756,
+          "sha256": "b7089431d247f2bdbbacf5d4541bcd5e4473f9c44ef4f8320c9ce612f8521fe5"
+        },
+        {
+          "path": "assets/tasl-DI8yzQcS.js",
+          "size": 3281,
+          "sha256": "5c26356983d42097c73cb72c3a2a166cc55fdba637f602039dd8fe178909dc25"
+        },
+        {
+          "path": "assets/tcl-BTvW30Kd.js",
+          "size": 109,
+          "sha256": "0733342f335b1a68c838a2ccdaf6ed67d3876d2a5d5b5263987b0e87560fdef2"
+        },
+        {
+          "path": "assets/templ-L8ADOJQr.js",
+          "size": 24072,
+          "sha256": "d5eb1b8e6b979a8dde9db3057edf41ee142ce18c639ff3dccba49d4feac3537d"
+        },
+        {
+          "path": "assets/terraform-Bl3FW2ZG.js",
+          "size": 11382,
+          "sha256": "d89483a1142b0b76a2bcb2c00e072e034000393d59ec4800655fb27ecb9b961e"
+        },
+        {
+          "path": "assets/tex-Bix_pQRM.js",
+          "size": 9667,
+          "sha256": "f7b62cc6a44c86d97fc3c9f3bca8597b578d004efd2bd7353f5e34f621624590"
+        },
+        {
+          "path": "assets/think.loop-DzLBZ8y5.webp",
+          "size": 15330,
+          "sha256": "e9a0f9a301f0f1a6d2ec09153984db168ccf9c25aa467e0816459a039b58822b"
+        },
+        {
+          "path": "assets/timeline-definition-7Z437IG3-DQDps0Sl.js",
+          "size": 30944,
+          "sha256": "2c53318224222474e46baf6fe7a906c69333c92356a511e5c71a550c86f5ede6"
+        },
+        {
+          "path": "assets/titleGenerator-uW30yr8O.js",
+          "size": 97,
+          "sha256": "b0fc4a1fe0419048cb2affc28a6193eb7d77ce3795653e963f45ac049a7b9471"
+        },
+        {
+          "path": "assets/toml-Cg4piMZ-.js",
+          "size": 6435,
+          "sha256": "5d3a0001837ef9321bbed1c59264b66a2245ef64817e030ba3eaf1cec025686c"
+        },
+        {
+          "path": "assets/Tooltip-Cacjnhww.js",
+          "size": 48833,
+          "sha256": "54664a072e0f845c572966d942b9ef81a1b89e2808638822cbac4d115da06f9e"
+        },
+        {
+          "path": "assets/treemap-SAJKECNS-DyoNvzBB.js",
+          "size": 128,
+          "sha256": "203adaac9f90103fe2b2865bb0fef86ea70e19820c330dfd85b23993f26e0155"
+        },
+        {
+          "path": "assets/treeView-D4JQ5SDB-UDblwczC.js",
+          "size": 129,
+          "sha256": "fa1d9d296e71c30882aa4058dde4bfee21fba00c18eaf0eaf8f650e7d090224f"
+        },
+        {
+          "path": "assets/ts-tags-BfFQXSin.js",
+          "size": 8920,
+          "sha256": "e8da5447ce7acf1709d920d133aae7959f5a7a558037e850e1ae0639d6869721"
+        },
+        {
+          "path": "assets/tsv-BlhQxMKn.js",
+          "size": 732,
+          "sha256": "65ca55d5e029aa3226eacd141d8965fa95b48da35def2c3bc276e3ce75c5a951"
+        },
+        {
+          "path": "assets/tsx-BF902q5o.js",
+          "size": 175951,
+          "sha256": "a13dfbdc8906310a000416432bacc798b3b59f7eace19d91621781c6a483cba5"
+        },
+        {
+          "path": "assets/turtle-Cey9akPz.js",
+          "size": 118,
+          "sha256": "8d03607915441cfacff66689283390711acc5ede5745b1f596bf628907fee0f3"
+        },
+        {
+          "path": "assets/twig-AGuF8oGc.js",
+          "size": 20934,
+          "sha256": "caf39464dfd69c44f96dfd720a1ffcf5ae92bbc9a49b7e538ca9e43e123329de"
+        },
+        {
+          "path": "assets/typedBox-BLuT19Wb.js",
+          "size": 18001,
+          "sha256": "58c37df971d7d9b039ed5d761984b18cf3c89951fc9cbce6329688dc572f4df3"
+        },
+        {
+          "path": "assets/typescript-B2BQzESb.js",
+          "size": 181501,
+          "sha256": "6dcc3ae288076cee49a5a2aff5002113af9c319296aea888b40f4acc999d795b"
+        },
+        {
+          "path": "assets/typesetFormula-Di8j-mPz.js",
+          "size": 10716,
+          "sha256": "060439704200f055aab33ca5ca926ece056849003a5de5dc75cf79693f36a427"
+        },
+        {
+          "path": "assets/typespec-B88KGewJ.js",
+          "size": 24013,
+          "sha256": "0c6633c2c8544e3c0c72217aa18ee9106ad3bf8b074f8de411d2e876b2be7aed"
+        },
+        {
+          "path": "assets/typst-BMXC5lCv.js",
+          "size": 8380,
+          "sha256": "e1b1b9475da27860c203fcd1a91585ad0f0532050aa9fd57951447c752d7e04c"
+        },
+        {
+          "path": "assets/useCanCallModels-D7F-_c98.js",
+          "size": 96454,
+          "sha256": "b7d7a0080f71db0858cc74d679060837986586b37b96c58e28a7f8e182ff2a08"
+        },
+        {
+          "path": "assets/usecase_dark-BDt-Ca5n.svg",
+          "size": 7391,
+          "sha256": "fbb575b0ce49a7fd5601d75c03083f60655dc08273d0d16ef38d1c1ebffff7e8"
+        },
+        {
+          "path": "assets/usecase-CiTC2RlB.svg",
+          "size": 7397,
+          "sha256": "e259ef433bf70855978d1780962e67f8d3bacf2db80b96862252c1deee9e6e99"
+        },
+        {
+          "path": "assets/useControlled-RznsJlML.js",
+          "size": 263,
+          "sha256": "fdad793251f62690aca9ce19b9fced932fc92eb672a0b9a5e187d0bb3e210918"
+        },
+        {
+          "path": "assets/useCopyToClipboard-C0dUIPxY.js",
+          "size": 304610,
+          "sha256": "0d089d0989294dce5a4a82bc13fd8aed7a62116e2b621bd44183eb64fdf07f24"
+        },
+        {
+          "path": "assets/useVersionCheck-CRMiZ9me.js",
+          "size": 51632,
+          "sha256": "2259c02e5f38e59f0e7c1dc0bc1269b91569ae9c951412a70e219a80cc5452a6"
+        },
+        {
+          "path": "assets/v-a5Z2I1Va.js",
+          "size": 13414,
+          "sha256": "a733aa414ce41b1fb96d69d13215e239ead98ff5a43e2818dfee6cb3e452f55e"
+        },
+        {
+          "path": "assets/vala-CAregSMg.js",
+          "size": 3365,
+          "sha256": "bcaa5bc4c0005ee3e4e7e7c73e86bba5350e590f99e93f86a889c5a9c8671822"
+        },
+        {
+          "path": "assets/vb-DNHlHKdH.js",
+          "size": 6088,
+          "sha256": "e73a456d72353db05bb0432b446047a88aa9d9e36aa78e3bc92aea5603f0400d"
+        },
+        {
+          "path": "assets/vennDiagram-SHRQU5PJ-Dhe2dqGL.js",
+          "size": 41498,
+          "sha256": "66ae813c5c4ef31b694c62eb6c67479ebcc57831fb2c75bb2d2b03fb0335bd95"
+        },
+        {
+          "path": "assets/verilog-CiiDBU1e.js",
+          "size": 5924,
+          "sha256": "e0f2881905d734e5fbbfd94f13457596fc06c34636b7ac368d61057fe73f8d0d"
+        },
+        {
+          "path": "assets/vhdl-Btg1vSim.js",
+          "size": 24264,
+          "sha256": "9eb90f1c0742b4e346dc06031696a89c32d12608c63811bc07e17f5a45486f2b"
+        },
+        {
+          "path": "assets/viml-VCqAzYM4.js",
+          "size": 20575,
+          "sha256": "58ce8bca6f98e3fca7b9db08db690e8be01a32a46a013a3aa70239bd21876957"
+        },
+        {
+          "path": "assets/vue-BRh0TO0E.js",
+          "size": 24520,
+          "sha256": "0ab289d1608ff7b0a19b8269321eee81da33b407c689491980b629b5b85299ff"
+        },
+        {
+          "path": "assets/vue-html-DeqS0xKy.js",
+          "size": 8478,
+          "sha256": "958f0d0bbbc7d0b92b08ede42b9525ab585283dbf98901fd44cc2b13cf52c866"
+        },
+        {
+          "path": "assets/vue-vine-k7-QkoQf.js",
+          "size": 190418,
+          "sha256": "ee50b3bc33befd3ce732c027b4d9e042b6e0cb2e4906fd7272ed0e6842f06b99"
+        },
+        {
+          "path": "assets/vyper-CfYzS2xM.js",
+          "size": 74795,
+          "sha256": "fbf076b0523598dbde183c21d58e9cf9b801adfc74d00184123e887d983d037c"
+        },
+        {
+          "path": "assets/wardley-7MLQ67FV-BwXlsmnu.js",
+          "size": 133,
+          "sha256": "c47a5e079656c6f204df875603dc75ec90b5f6972b4a285c30096501cf8a218b"
+        },
+        {
+          "path": "assets/wardleyDiagram-F3OXNVQS-CZdW2DRO.js",
+          "size": 25473,
+          "sha256": "c9c6fb1a54a4aa202ca3bd8864a984bae2708e7c4a7816e1a7f1f722d6c36b73"
+        },
+        {
+          "path": "assets/wasm-BMO0G1fg.js",
+          "size": 12006,
+          "sha256": "3457b95eb9673137a5e8d4d0ea2b0b2930b56dda3be53ebc480893b4220c902b"
+        },
+        {
+          "path": "assets/wenyan-BBA67W9q.js",
+          "size": 2150,
+          "sha256": "b834965fa5783b311b58003d1e4ba94ef26d2a2fdcf2cfe41bd9f2cce3c930f6"
+        },
+        {
+          "path": "assets/wgsl-Cw5ykxaq.js",
+          "size": 5137,
+          "sha256": "a1ecfef684e37d4fa8fc139f9bab4d110ae9bf14b93d5719caec7d7bf0f47162"
+        },
+        {
+          "path": "assets/wikitext-LQIrw1WQ.js",
+          "size": 56211,
+          "sha256": "ed34113fb349a3ab793b50818d24285e14849b1caaafbcaedb0838250e52416e"
+        },
+        {
+          "path": "assets/wit-DdvCle-K.js",
+          "size": 21460,
+          "sha256": "d090c012624c7e473c7f47d99d136fef41790aa43fea91e7d92b34b8e81996ee"
+        },
+        {
+          "path": "assets/wolfram-DLL8P-h_.js",
+          "size": 262384,
+          "sha256": "cfc3b4c979c18bf8bd45cd17f0b937e15bcb935334b60692f52d2c82c6d27495"
+        },
+        {
+          "path": "assets/write.loop-KmDE0JK5.webp",
+          "size": 9050,
+          "sha256": "69c89d3af6aed31019f31f04adc6637f69cab954cbf12c933bc2cc3db0f403f2"
+        },
+        {
+          "path": "assets/xml-DTdAQbOn.js",
+          "size": 5458,
+          "sha256": "cc6033f5d8bab60db8d0a0a0467b551ec52c60c74b9181c70266845c282051fc"
+        },
+        {
+          "path": "assets/xsl-DcwyEp1F.js",
+          "size": 1358,
+          "sha256": "eb849c3864da8793e42c1436d80fe401c97970e32b34a2f73feff317d1a25a29"
+        },
+        {
+          "path": "assets/xychartDiagram-GDYJKCDI-ItKJ_D7U.js",
+          "size": 43403,
+          "sha256": "93c75e2aa01e1b7790c0ef59a57cc4e596fed16543a76d7514a873acd319a96b"
+        },
+        {
+          "path": "assets/yaml-C__293PG.js",
+          "size": 10567,
+          "sha256": "dd9cee28a5cac5b3d73f5a315323d83b5cfedc7693710954173fb7349d03d212"
+        },
+        {
+          "path": "assets/zenscript-dlabzyw5.js",
+          "size": 3906,
+          "sha256": "b192e0ec96b7940c686b5c72d5859951ad98bbd38379bd165e589f050cb800c2"
+        },
+        {
+          "path": "assets/zig-C4YC9f1M.js",
+          "size": 5337,
+          "sha256": "639559e37bc767cae39aa6099b2f18258b19e55f3079d580aa462611a18d3503"
+        },
+        {
+          "path": "assets/zoomKey-CrT2JLOq.js",
+          "size": 454,
+          "sha256": "fe7370fc408c2944cb42bdf2a8df5f01ee3de2c34870d24e38969eb28f5d1d93"
+        },
+        {
+          "path": "blocked.html",
+          "size": 1309,
+          "sha256": "e6134b0df6dc4156d8a577964f0661d1094bd6ce8b700ee2d168efca0c342fc9"
+        },
+        {
+          "path": "claude_icon.svg",
+          "size": 3085,
+          "sha256": "a1efd460f5efb850fb33b28100586ba19f7c29d219f1941424a9085f2aa45ab3"
+        },
+        {
+          "path": "gif_viewer.html",
+          "size": 743,
+          "sha256": "7dde702581aa1394f296f1cef2d5adffa136eced8d04d60d4f9d8ef7b8032b15"
+        },
+        {
+          "path": "gif_viewer.js",
+          "size": 1678,
+          "sha256": "346db7aec66cb227ac397ca6c9effa27de662e4b303eca779844555a9707e09f"
+        },
+        {
+          "path": "gif.js",
+          "size": 13451,
+          "sha256": "a8b111071bb3b123c302e6182c01d6b3550f93a4b627398b07c46875d84090bb"
+        },
+        {
+          "path": "gif.worker.js",
+          "size": 16636,
+          "sha256": "ca9e3048557ec05d619e18b83403cd3669c88939e5fa2d6034ce7625d445970d"
+        },
+        {
+          "path": "git-hash.txt",
+          "size": 41,
+          "sha256": "0993c6692cb9e8ee43d89800169afb32f3fe5016df0d66950a7156b35578aa9f"
+        },
+        {
+          "path": "i18n/de-DE.json",
+          "size": 59652,
+          "sha256": "23a9a9745f779a733c6a4ffee0e994bfe12039ec648eb8b6eb1272b326f3e8e9"
+        },
+        {
+          "path": "i18n/en-US.json",
+          "size": 55470,
+          "sha256": "bcc5d97072cee815e053b2d43af5dd87adbe1d656d8e808e1ad67f09323e21a2"
+        },
+        {
+          "path": "i18n/es-419.json",
+          "size": 58484,
+          "sha256": "1e2da42b2fa42ddc3a62955a043a59bfaebace3aefdc9d6ab45801136efcff06"
+        },
+        {
+          "path": "i18n/es-ES.json",
+          "size": 58699,
+          "sha256": "6edc6bce68c087ac637d53c970552042964d0d35513933ef945be1d786ae9480"
+        },
+        {
+          "path": "i18n/fr-FR.json",
+          "size": 61949,
+          "sha256": "fb50f7bd52b93450c7856f3d3f4a1304c623b6fafc7d8013dda6608291a94131"
+        },
+        {
+          "path": "i18n/hi-IN.json",
+          "size": 103259,
+          "sha256": "780b1b614affcf59b4fec5765095ad4f8fb98396dfa88910599a1760d064b0bb"
+        },
+        {
+          "path": "i18n/id-ID.json",
+          "size": 55211,
+          "sha256": "e9c02ad5a13e30406262bae2913c8803516f6ec05bd9002730f5d5dc597b6978"
+        },
+        {
+          "path": "i18n/it-IT.json",
+          "size": 58896,
+          "sha256": "1159685bb5e9a4cc61b675dc6d58c4037def8606d43c7654799f36e054ea94b8"
+        },
+        {
+          "path": "i18n/ja-JP.json",
+          "size": 70170,
+          "sha256": "8e7c8e8ec7ed7306bd80e7856615abbb3eb5aaa4fe42e5422178a770b89894ee"
+        },
+        {
+          "path": "i18n/ko-KR.json",
+          "size": 61057,
+          "sha256": "0623c38aea73ad39f1b590b468a751fd45607c0e0d6ad3d1750650ec9043bf84"
+        },
+        {
+          "path": "i18n/pt-BR.json",
+          "size": 58033,
+          "sha256": "e51a704d7f64eeb18225d0c3be39cde5bb6229cc5fa1b078e1274591cd9f5541"
+        },
+        {
+          "path": "icon-128.png",
+          "size": 126564,
+          "sha256": "e2d2bb17832a89ea2b8ff5476034389e3a414a312044c9632bef18af4b64afbe"
+        },
+        {
+          "path": "managed_schema.json",
+          "size": 3575,
+          "sha256": "be3ab03e3729a34b8a61d851e363fdc8e17ac9f20fcb1a9e20042dec631a4b7a"
+        },
+        {
+          "path": "manifest.json",
+          "size": 3892,
+          "sha256": "54c0e131e2daffa604390c57efe75c8a88d67d4ddd65bdd2096eb8f6c7fed615"
+        },
+        {
+          "path": "meet-card.html",
+          "size": 571,
+          "sha256": "70b436947aa48b56aa7f285d386a2d120e600b11adf74be1da35fc0c67bf3799"
+        },
+        {
+          "path": "offscreen.html",
+          "size": 203,
+          "sha256": "f6bc63fba815b38e05fc130429847109d88ccd1681fbf9e7aae3ed247519d294"
+        },
+        {
+          "path": "offscreen.js",
+          "size": 21843,
+          "sha256": "5d1cf58b24d6af3aaaf938ba8570b20617d90dce745ea2df6139875c3d33e9d8"
+        },
+        {
+          "path": "options.html",
+          "size": 2667,
+          "sha256": "127af255bb2a36b2636e5799aa66aa2b5bf24ee172e894efff08ffb38f58e5aa"
+        },
+        {
+          "path": "pairing.html",
+          "size": 1688,
+          "sha256": "7fa18587cc297df49f78d97b91a4d6424c11e01af9a155c4d4e0f3bbdc5614d4"
+        },
+        {
+          "path": "public/offscreen.html",
+          "size": 203,
+          "sha256": "f6bc63fba815b38e05fc130429847109d88ccd1681fbf9e7aae3ed247519d294"
+        },
+        {
+          "path": "service-worker-loader.js",
+          "size": 49,
+          "sha256": "f16f8d7b2c5993d38b40e3476b296abf428aae23f56f344dd18f20565ad867fa"
+        },
+        {
+          "path": "sidepanel.html",
+          "size": 861,
+          "sha256": "16f3ff226c18c0635b79646111c3a39d9dd9b13e632541c76d425e1384fa4443"
+        },
+        {
+          "path": "sounds/notification.mp3",
+          "size": 54848,
+          "sha256": "991000f6da1e3a610322a24da6c867a3b0584e05581c7f501a153878630deee8"
+        },
+        {
+          "path": "src/calendar/calendar-notes-doc.js",
+          "size": 15162,
+          "sha256": "5be0b121d39916ca2f95d304e573849ecdc5e2760ab98092d4106a363de5ff00"
+        },
+        {
+          "path": "src/cursor-motion.iife.js",
+          "size": 5448,
+          "sha256": "34398d56a14e96e4c7068d2dc9d0c02b512b6747e1e7802352849784a964cf55"
+        },
+        {
+          "path": "src/utils/deviceFormSendGuard.js",
+          "size": 1680,
+          "sha256": "ce10be6af7ded950f3c57f7042425e6c6c7387c5733688ee73cf2bb4fde7a753"
+        },
+        {
+          "path": "third-party-notices.txt",
+          "size": 213671,
+          "sha256": "0c11c68ee23ed161805c9ac495054173a7b178b87ce81bac7a8743d271a2bbff"
+        }
+      ],
+      "manifest": "{\n\"update_url\": \"https://clients2.google.com/service/update2/crx\",\n\n  \"manifest_version\": 3,\n  \"name\": \"Claude\",\n  \"version\": \"1.0.128\",\n  \"description\": \"Claude in Chrome\",\n  \"minimum_chrome_version\": \"116\",\n  \"icons\": {\n    \"128\": \"icon-128.png\"\n  },\n  \"background\": {\n    \"service_worker\": \"service-worker-loader.js\",\n    \"type\": \"module\"\n  },\n  \"action\": {\n    \"default_title\": \"Open Claude\"\n  },\n  \"options_page\": \"options.html\",\n  \"permissions\": [\n    \"sidePanel\",\n    \"storage\",\n    \"activeTab\",\n    \"scripting\",\n    \"debugger\",\n    \"tabGroups\",\n    \"tabs\",\n    \"alarms\",\n    \"contextMenus\",\n    \"notifications\",\n    \"webNavigation\",\n    \"declarativeNetRequestWithHostAccess\",\n    \"offscreen\",\n    \"nativeMessaging\",\n    \"unlimitedStorage\",\n    \"downloads\",\n    \"identity\",\n    \"idle\",\n    \"favicon\"\n  ],\n  \"host_permissions\": [\n    \"<all_urls>\"\n  ],\n  \"storage\": {\n    \"managed_schema\": \"managed_schema.json\"\n  },\n  \"content_scripts\": [\n    {\n      \"js\": [\n        \"assets/content-script.ts-loader-kXu1w-Kc.js\"\n      ],\n      \"matches\": [\n        \"https://claude.ai/*\",\n        \"https://*.claude.ai/*\"\n      ],\n      \"run_at\": \"document_end\"\n    },\n    {\n      \"js\": [\n        \"assets/panel-zoom-keys.ts-loader-DgW18Ilp.js\"\n      ],\n      \"matches\": [\n        \"https://claude.ai/*\",\n        \"https://*.claude.ai/*\"\n      ],\n      \"run_at\": \"document_start\",\n      \"all_frames\": true\n    },\n    {\n      \"js\": [\n        \"assets/accessibility-tree.js-CXZeLUw0.js\"\n      ],\n      \"matches\": [\n        \"<all_urls>\"\n      ],\n      \"run_at\": \"document_start\",\n      \"all_frames\": true\n    },\n    {\n      \"js\": [\n        \"src/cursor-motion.iife.js\",\n        \"assets/agent-visual-indicator.js-Brvt4mAZ.js\"\n      ],\n      \"matches\": [\n        \"<all_urls>\"\n      ],\n      \"run_at\": \"document_idle\",\n      \"all_frames\": false\n    },\n    {\n      \"js\": [\n        \"assets/index.tsx-DTEqqd9P.js\"\n      ],\n      \"matches\": [\n        \"https://meet.google.com/*\"\n      ],\n      \"run_at\": \"document_idle\",\n      \"all_frames\": false\n    }\n  ],\n  \"web_accessible_resources\": [\n    {\n      \"matches\": [\n        \"https://meet.google.com/*\"\n      ],\n      \"resources\": [\n        \"meet-card.html\"\n      ],\n      \"use_dynamic_url\": true\n    },\n    {\n      \"matches\": [\n        \"https://*.claude.ai/*\",\n        \"https://claude.ai/*\"\n      ],\n      \"resources\": [\n        \"assets/onboarding-prompts-B10lLLoE.js\",\n        \"assets/content-script.ts-Tp_mphwS.js\",\n        \"assets/zoomKey-CrT2JLOq.js\",\n        \"assets/panel-zoom-keys.ts-CyBiWXQd.js\"\n      ],\n      \"use_dynamic_url\": false\n    }\n  ],\n  \"externally_connectable\": {\n    \"matches\": [\n      \"https://claude.ai/*\",\n      \"https://*.claude.ai/*\"\n    ]\n  },\n  \"commands\": {\n    \"toggle-side-panel\": {\n      \"suggested_key\": {\n        \"default\": \"Ctrl+E\",\n        \"mac\": \"Command+E\"\n      },\n      \"description\": \"Toggle Claude side panel\"\n    },\n    \"focus-side-panel\": {\n      \"description\": \"Move focus to Claude side panel\"\n    },\n    \"stop-claude\": {\n      \"description\": \"Stop Claude\"\n    }\n  },\n  \"key\": \"MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAjU1XnLPoasGVmZU42K3h6S+sQhkogfcoLPbIcrWH5Oo8QoInBIugkew/7cWaEFySyQrkaEBe1fjeS/rlAqd3r778dKcTvDZcXmj0VVX0Fi1i8tnkarurceGKGdVxfkL7e30nwfgwoPxj3H8OQbsbxFcBWGVtcFekmdpiyaxwz6o4yXIWColfAxh9K2yToOZkoAS5GvgGvTexiCh1gYy++eFdk6C61mcFsyDdoGQtduhGEaX0zZ9uAW1jX4JTPmHV3kEFrZu/WVBl7Obw+Jk/osoHMdmghVNy6SCB8/6mcgmxkP9buPrNUZgYP6n0x5dqEJ2Ecww/lb1Zd4nQf4XGOwIDAQAB\",\n  \"content_security_policy\": {\n    \"extension_pages\": \"script-src 'self'; object-src 'self'; connect-src 'self' https://api.anthropic.com wss://api.anthropic.com https://claude.ai https://platform.claude.com https://*.ingest.us.sentry.io https://browser-intake-us5-datadoghq.com wss://bridge.claudeusercontent.com wss://bridge-staging.claudeusercontent.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:;\"\n  }\n}",
+      "review": null,
+      "addresses": [],
+      "coverage": {
+        "scripts": 401,
+        "parsed": 401,
+        "textOnly": [],
+        "addressLists": [
+          "assets/useVersionCheck-CRMiZ9me.js"
+        ],
+        "skipped": [],
+        "libraryDataFrom": "2026-12-22"
+      }
+    }
+  ]
+}

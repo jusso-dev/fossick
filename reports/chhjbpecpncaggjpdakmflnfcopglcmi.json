@@ -1,0 +1,2096 @@
+{
+  "$schema": "https://fossick.middler.io/schema/results-1.json",
+  "schema": "fossick.results/1",
+  "tool": "Fossick 0.2.0",
+  "exported": "2027-01-02T06:24:29.064Z",
+  "count": 1,
+  "results": [
+    {
+      "schema": "fossick.report/1",
+      "tool": "Fossick 0.2.0",
+      "analysedAt": "2027-01-02T06:24:24.404Z",
+      "identity": {
+        "id": "chhjbpecpncaggjpdakmflnfcopglcmi",
+        "name": "Rakuten: Get Cash Back For Shopping",
+        "version": "26.25.0",
+        "description": "Earn Cash Back on store sites as you shop.",
+        "author": "Rakuten",
+        "homepage": "https://www.rakuten.com/",
+        "manifestVersion": 3,
+        "browser": "chromium",
+        "icon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAACACAMAAAD04JH5AAAAAXNSR0IB2cksfwAAAAlwSFlzAAALEwAACxMBAJqcGAAAAL1QTFRFAAAAiivPhivNhSrNhSnOhinNhSnNhinOhinPhyzPhSrNhSnNhSvNhyjPgCDPhivPhSvKhSnNhijPgyzLhSrMhSXKhSnNhinNhSrOlETTo1/ZwpTm////9/H84cnzyaHp8OT5s3ngjTfQyaLp6df2s3rf9/L82b3vyqHpjTbQ4Mnyq23cu4fj0a/s7+T5m1LWnFHW6Nf1snnfu4fiuofjq2zcsnrf0q7t2bzwhinMgyjLhSjNgynMgDDPhCnMRXyxyAAAAD90Uk5TADBwn8/f/7+PQO/fYCAQjzDvX0DPMJBwz///////////////////////////////////////////oEBgkBCgECnixAAAA01JREFUeJztm9t22jAQRUWcyAQHEtLWYDBgWsiFJpSUQtpA+/+fFRsTkC+KPdJYs1ZXzqsfzmZ0JMtCw1hWtRPr9Iwj68yun9RyzDI6rzewvY9yrCKGc7s691inF6T2kZymxL5VN2Ef6bKV599Ez51ceUW4qjB7WbWv0v7XJu0jXad+v2l/zhM1aBqtf6y2kIOWwfwd5RzngrH5l9TlYQBo/Dn/tAcgGYBIdux/QeX/VoLPdAC7Enyh849LYFECuJQRjNQmHgHOa6xDC9BhLi2AxYzswuTq0mYwfCMxWn/OAQBeL0+eOYC+n6vBcNQjBYgUjJULgQMQIvSJAUIEtSLgAfi+UhEwAZQIUAFUCHABFAiQAXzwkoANEHwlBvC/mQGYDN+UIQAuB4oAwlBPUwwj0wAhwkAEuIGlAAOAewmCsXkA3hMBbgkA+J04BhQA98rzAAmAz4SH3ykAxIegFGIBjIWHoDfSfwPwQA3wSJ2B4L2HBgDECJCsA2IB5hB/JABxJfYfzQMk/GELIQZAL7kjgY2AKsDY2+vHQ3pTBtyZo29K52b2hHJNYf7oAMAEoANABwAdYAH1RwaAbYjRAQYqh1WIAPDxRwZ4gn4YYwOAP4zRAfyf5gCCvRIfhf6NQgo034b3c90Y6L6OF7ox0N4PLDVjoL8hmSUAwDHQB9CMAcaWTCsGGJvSVAx+GQfQigEKQCoGoNPSCg6pYDFA+jRTj0EVZ0SgGGABKMcAC0A5BmgAqjHAA1CMASKApxQDRAC1GGACpHeNpWKg+Pe9pLyrtagVMkA1+gD4ACgE8JAkW5YKAVbJry+4BpPn/nohXRaLhyC1wpZXMHxevuNcGoB7T1Dn36PlSlpzOED6LFiqQexczhgEUHQ0EA7zaK14p6rkNJREsSBgiACZl/2kTMAwAbg3gwcMFYDzKThgpQDILzQS3quOZLM/tAAu/bVe8ovNjKC95CiHMdqbzVYI8EIJsGu+I7xb3d11WBCWYBM3mZCVwNl32ZCV4NBrtaXx3x46rf5St3qRNLs1Ek2P1O1+jG1M+29YSmZbPhuZlk/6ptdwLhibjdvctl9jRbBfJPa7LHZJ7Xdh/FdhGRpukX3M0HFt/Pb/rtXJiT57BVw0UVRlX88aAAAAAElFTkSuQmCC"
+      },
+      "level": "very high",
+      "access": {
+        "score": 77,
+        "level": "very high",
+        "raw": 148,
+        "parts": [
+          {
+            "category": "sites",
+            "severity": "critical",
+            "points": 45,
+            "share": 24
+          },
+          {
+            "category": "combinations",
+            "severity": "high",
+            "points": 60,
+            "share": 31
+          },
+          {
+            "category": "permissions",
+            "severity": "medium",
+            "points": 41,
+            "share": 21
+          },
+          {
+            "category": "surface",
+            "severity": "low",
+            "points": 2,
+            "share": 1
+          }
+        ]
+      },
+      "code": {
+        "score": 16,
+        "level": "low",
+        "raw": 18,
+        "parts": [
+          {
+            "category": "behaviour",
+            "severity": "medium",
+            "points": 12,
+            "share": 11
+          },
+          {
+            "category": "network",
+            "severity": "low",
+            "points": 4,
+            "share": 3
+          },
+          {
+            "category": "remote-code",
+            "severity": "low",
+            "points": 2,
+            "share": 2
+          }
+        ]
+      },
+      "decision": null,
+      "signature": {
+        "status": "store",
+        "signedBy": "Chrome Web Store",
+        "summary": "Signatures verified. Published through Chrome Web Store and unchanged since."
+      },
+      "source": {
+        "name": "chhjbpecpncaggjpdakmflnfcopglcmi.crx",
+        "kind": "crx",
+        "size": 1684714,
+        "sha256": "6377df4c751d12a0cf6132db47827a9d5537c89f295510a10376bb12305fbd59"
+      },
+      "listing": {
+        "store": "chrome",
+        "url": "https://chromewebstore.google.com/detail/chhjbpecpncaggjpdakmflnfcopglcmi",
+        "name": "Rakuten: Get Cash Back For Shopping",
+        "publisher": null,
+        "users": "3,000,000",
+        "rating": "4.7",
+        "updated": null
+      },
+      "capabilities": [
+        "Read and change the pages you visit, on every site",
+        "Read and change cookies, including sign-in sessions, for the sites it can reach",
+        "Run code inside pages on the sites it can reach",
+        "See the address and title of every open tab",
+        "See every page visit as it happens",
+        "Watch network requests for the sites it can reach"
+      ],
+      "findings": [
+        {
+          "id": "sites-all",
+          "axis": "access",
+          "category": "sites",
+          "severity": "critical",
+          "points": 45,
+          "title": "Can reach every site you visit",
+          "detail": "This is standing access. The extension can read and change pages, and send requests with your sign-in cookies, on any matching site without asking again. A hijacked update would inherit it.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 25,
+              "column": 6,
+              "offset": 540,
+              "length": 10,
+              "excerpt": "\"<all_urls>\""
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "combo-cookies",
+          "axis": "access",
+          "category": "combinations",
+          "severity": "high",
+          "points": 20,
+          "title": "Can copy signed-in sessions from any site",
+          "detail": "Cookies plus every site means session cookies can be read and reused elsewhere, which bypasses passwords and most multi-factor sign-in.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 17,
+              "column": 5,
+              "offset": 412,
+              "length": 9,
+              "excerpt": "\"cookies\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "combo-webrequest",
+          "axis": "access",
+          "category": "combinations",
+          "severity": "high",
+          "points": 20,
+          "title": "Can watch web traffic on every site",
+          "detail": "webRequest plus every site exposes the addresses, headers and submitted form data of nearly all browsing.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 15,
+              "column": 5,
+              "offset": 379,
+              "length": 12,
+              "excerpt": "\"webRequest\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "combo-scripting",
+          "axis": "access",
+          "category": "combinations",
+          "severity": "high",
+          "points": 20,
+          "title": "Can run code in any page on demand",
+          "detail": "The extension can inject scripts into any open page at any time, not only the scripts listed in its manifest.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 19,
+              "column": 5,
+              "offset": 441,
+              "length": 11,
+              "excerpt": "\"scripting\""
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:cookies",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can read and change cookies",
+          "detail": "Read and change cookies, including sign-in sessions, for the sites it can reach.",
+          "api": "cookies",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 17,
+              "column": 5,
+              "offset": 412,
+              "length": 9,
+              "excerpt": "\"cookies\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:scripting",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can run code inside pages on the sites it can reach",
+          "detail": "Run code inside pages on the sites it can reach.",
+          "api": "scripting",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 19,
+              "column": 5,
+              "offset": 441,
+              "length": 11,
+              "excerpt": "\"scripting\""
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:tabs",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can see the address and title of every open tab",
+          "detail": "See the address and title of every open tab.",
+          "api": "tabs",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 13,
+              "column": 5,
+              "offset": 346,
+              "length": 6,
+              "excerpt": "\"tabs\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:webNavigation",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can see every page visit as it happens",
+          "detail": "See every page visit as it happens.",
+          "api": "webNavigation",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 14,
+              "column": 5,
+              "offset": 358,
+              "length": 15,
+              "excerpt": "\"webNavigation\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:webRequest",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can watch network requests",
+          "detail": "Watch network requests for the sites it can reach.",
+          "api": "webRequest",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 15,
+              "column": 5,
+              "offset": 379,
+              "length": 12,
+              "excerpt": "\"webRequest\","
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "cookies-bulk",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "medium",
+          "points": 8,
+          "title": "Reads cookies in bulk",
+          "detail": "cookies.getAll can return every cookie the extension can reach, including session cookies. Check the filter it passes and where the result goes.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "js/bg.js",
+              "line": 1,
+              "column": 428469,
+              "offset": 428468,
+              "length": 37,
+              "excerpt": "…key:t,value:i}=e.state||{};return t&&i?(Ns?.cookies.getAll({name:t,domain:i}).then(e=>{const t=!!e?.length;if(t){const t=e[0];Ns?.cookies.remove({name:t.name,url:`https://${t.domai…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "exposed-files",
+          "axis": "access",
+          "category": "surface",
+          "severity": "low",
+          "points": 2,
+          "title": "Any website can load some of its files",
+          "detail": "Pages can open workers/*.js, *.js, img/* and gift-card-otp.html. That reveals the extension is installed, and framing an exposed page can trick users into clicking in it.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 60,
+              "column": 3,
+              "offset": 1251,
+              "length": 26,
+              "excerpt": "\"web_accessible_resources\": ["
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "look-alike",
+          "axis": "code",
+          "category": "network",
+          "severity": "low",
+          "points": 2,
+          "title": "Outside address that resembles the extension's own name",
+          "detail": "Attackers register names like the developer's to blend in. Check that these belong to the developer: api.rakuten.co.uk, rakutenadvertising.com, static.rakuten.co.uk and www.rakuten.co.uk.",
+          "api": null,
+          "attack": null,
+          "count": 4,
+          "evidence": [
+            {
+              "path": "js/bg.js",
+              "line": null,
+              "column": null,
+              "offset": null,
+              "length": null,
+              "excerpt": "https://api.rakuten.co.uk/"
+            },
+            {
+              "path": "js/bg.js",
+              "line": null,
+              "column": null,
+              "offset": null,
+              "length": null,
+              "excerpt": "https://rakutenadvertising.com/"
+            },
+            {
+              "path": "js/bg.js",
+              "line": null,
+              "column": null,
+              "offset": null,
+              "length": null,
+              "excerpt": "https://static.rakuten.co.uk/"
+            },
+            {
+              "path": "js/bg.js",
+              "line": null,
+              "column": null,
+              "offset": null,
+              "length": null,
+              "excerpt": "https://www.rakuten.co.uk/"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "eval",
+          "axis": "code",
+          "category": "remote-code",
+          "severity": "low",
+          "points": 2,
+          "title": "Runs text as code",
+          "detail": "eval or the Function constructor turns a string into running code. If that string can come from a server or a page, so can the behaviour. This extension's policy blocks it on its own pages, so these are probably unused library fallbacks.",
+          "api": null,
+          "attack": null,
+          "count": 3,
+          "evidence": [
+            {
+              "path": "js/62.js",
+              "line": 1,
+              "column": 193182,
+              "offset": 193181,
+              "length": 70,
+              "excerpt": "…AtTime,scoped_bm_rt,expression_function=eval(\"[function _expression_function(){\"+val+\";scoped_bm_rt=$bm_rt}]\")[0],numKeys=property.kf?data.k.length:0,active=!this.data||!0!==this.d…"
+            },
+            {
+              "path": "js/bg.js",
+              "line": 1,
+              "column": 123759,
+              "offset": 123758,
+              "length": 21,
+              "excerpt": "…ments,'');};\\n\"+s+\"return __p;\\n\";try{a=new Function(o,\"_\",s)}catch(l){throw l.source=s,l}var c=function(e){return a.call(this,e,de)};return c.source=\"function(\"+o+\"){\\n\"+s+\"}\",c}f…"
+            },
+            {
+              "path": "js/commons.js",
+              "line": 673,
+              "column": 413027,
+              "offset": 1373314,
+              "length": 21,
+              "excerpt": "…ments,'');};\\n\"+o+\"return __p;\\n\";try{a=new Function(s,\"_\",o)}catch(c){throw c.source=o,c}var l=function(e){return a.call(this,e,ue)};return l.source=\"function(\"+s+\"){\\n\"+o+\"}\",l}f…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "key-listener",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Listens for key presses",
+          "detail": "Most often used for keyboard shortcuts. It matters more in a script that runs on every page.",
+          "api": null,
+          "attack": null,
+          "count": 13,
+          "evidence": [
+            {
+              "path": "js/fv-polyfill.js",
+              "line": 1,
+              "column": 1447,
+              "offset": 1446,
+              "length": 130,
+              "excerpt": "…ment.removeEventListener(\"touchend\",c))}document.addEventListener(\"keydown\",function(n){n.metaKey||n.altKey||n.ctrlKey||(i(e.activeElement)&&s(e.activeElement),t=!0)},!0),document.…"
+            },
+            {
+              "path": "js/settings.js",
+              "line": 1,
+              "column": 16918,
+              "offset": 16917,
+              "length": 130,
+              "excerpt": "…ment.removeEventListener(\"touchend\",u))}document.addEventListener(\"keydown\",function(t){t.metaKey||t.altKey||t.ctrlKey||(r(e.activeElement)&&c(e.activeElement),s=!0)},!0),document.…"
+            },
+            {
+              "path": "js/popup.js",
+              "line": 1,
+              "column": 25056,
+              "offset": 25055,
+              "length": 130,
+              "excerpt": "…ment.removeEventListener(\"touchend\",u))}document.addEventListener(\"keydown\",function(t){t.metaKey||t.altKey||t.ctrlKey||(o(e.activeElement)&&c(e.activeElement),n=!0)},!0),document.…"
+            },
+            {
+              "path": "js/content.js",
+              "line": 1,
+              "column": 25617,
+              "offset": 25616,
+              "length": 41,
+              "excerpt": "…e))},[y]);return(0,r.useEffect)(()=>(f&&document.addEventListener(\"keydown\",w,!1),()=>{f&&document.removeEventListener(\"keydown\",w,!1)}),[f,w]),(0,i.jsxs)(i.Fragment,{children:[(0,…"
+            },
+            {
+              "path": "js/content.js",
+              "line": 1,
+              "column": 187633,
+              "offset": 187632,
+              "length": 33,
+              "excerpt": "…eminder\",e.addEventListener(\"click\",Er),e.addEventListener(\"keypress\",Er),document.body.prepend(e))}),()=>{t=!0,e?.remove()}},[]),null);var Ir=n(23434);const Tr=({tcpp:e})=>{const{…"
+            },
+            {
+              "path": "js/content.js",
+              "line": 1,
+              "column": 338272,
+              "offset": 338271,
+              "length": 130,
+              "excerpt": "…ment.removeEventListener(\"touchend\",u))}document.addEventListener(\"keydown\",function(t){t.metaKey||t.altKey||t.ctrlKey||(a(e.activeElement)&&c(e.activeElement),r=!0)},!0),document.…"
+            },
+            {
+              "path": "js/content.js",
+              "line": 1,
+              "column": 352360,
+              "offset": 352359,
+              "length": 55,
+              "excerpt": "…ener(\"click\",M,{capture:!0,passive:!1}),s.addEventListener(\"keydown\",D,{capture:!0,passive:!1}),s.addEventListener(\"keydown\",j),e}},B=function(){if(x.active)return s.removeEventLis…"
+            },
+            {
+              "path": "js/content.js",
+              "line": 1,
+              "column": 352416,
+              "offset": 352415,
+              "length": 31,
+              "excerpt": "…er(\"keydown\",D,{capture:!0,passive:!1}),s.addEventListener(\"keydown\",j),e}},B=function(){if(x.active)return s.removeEventListener(\"focusin\",N,!0),s.removeEventListener(\"mousedown\",…"
+            },
+            {
+              "path": "js/libs/focus-visible.polyfill.js",
+              "line": 1,
+              "column": 1368,
+              "offset": 1367,
+              "length": 130,
+              "excerpt": "…ment.removeEventListener(\"touchend\",m))}document.addEventListener(\"keydown\",function(t){t.metaKey||t.altKey||t.ctrlKey||(u(e.activeElement)&&a(e.activeElement),o=!0)},!0),document.…"
+            },
+            {
+              "path": "js/commons.js",
+              "line": 673,
+              "column": 85334,
+              "offset": 1045621,
+              "length": 41,
+              "excerpt": "…us=function(...t){o=!0,e.apply(this,t)},document.addEventListener(\"keydown\",u,!0),document.addEventListener(\"keyup\",u,!0),document.addEventListener(\"click\",f,!0),window.addEventLis…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "html-sink",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Writes HTML built at run time",
+          "detail": "If page or server content reaches innerHTML unfiltered, it can lead to script injection. Common in ordinary code, so treat this as a pointer for manual review.",
+          "api": null,
+          "attack": null,
+          "count": 4,
+          "evidence": [
+            {
+              "path": "js/commons.js",
+              "line": 1,
+              "column": 323166,
+              "offset": 323165,
+              "length": 13,
+              "excerpt": "…(s(60));(null!=o?o.__html:void 0)!==n&&(e.innerHTML=n)}}break;case\"multiple\":e.multiple=r&&\"function\"!=typeof r&&\"symbol\"!=typeof r;break;case\"muted\":e.muted=r&&\"function\"!=typeof…"
+            },
+            {
+              "path": "js/commons.js",
+              "line": 1,
+              "column": 326093,
+              "offset": 326092,
+              "length": 13,
+              "excerpt": "…(s(60));(null!=o?o.__html:void 0)!==n&&(e.innerHTML=n)}}break;case\"children\":if(\"string\"==typeof r)Vt(e,r);else{if(\"number\"!=typeof r&&\"bigint\"!=typeof r)return;Vt(e,\"\"+r)}break;ca…"
+            },
+            {
+              "path": "js/commons.js",
+              "line": 673,
+              "column": 304191,
+              "offset": 1264478,
+              "length": 30,
+              "excerpt": "…)s=s.appendChild(n.createElement(c[f]));s.innerHTML=w.htmlPrefilter(a),w.merge(g,s.childNodes),(s=p.firstChild).textContent=\"\"}else g.push(n.createTextNode(a));for(p.textContent=\"\"…"
+            },
+            {
+              "path": "js/commons.js",
+              "line": 673,
+              "column": 315525,
+              "offset": 1275812,
+              "length": 13,
+              "excerpt": "…]||{}).nodeType&&(w.cleanData(Tt(t,!1)),t.innerHTML=e);t=0}catch(i){}}t&&this.empty().append(e)},null,e,arguments.length)},replaceWith:function(){var e=[];return Dt(this,arguments,…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "network-analytics",
+          "axis": "code",
+          "category": "network",
+          "severity": "low",
+          "points": 2,
+          "title": "Includes analytics or error reporting",
+          "detail": "Usage data is likely sent to a third party. Found: api.segment.io.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "js/bg.js",
+              "line": 1,
+              "column": 468389,
+              "offset": 468388,
+              "length": 24,
+              "excerpt": "https://api.segment.io/"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:notifications",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "low",
+          "points": 1,
+          "title": "Can show desktop notifications, if you agree later",
+          "detail": "Show desktop notifications. The browser asks before granting it.",
+          "api": "notifications",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 22,
+              "column": 5,
+              "offset": 490,
+              "length": 15,
+              "excerpt": "\"notifications\""
+            }
+          ],
+          "links": []
+        }
+      ],
+      "permissions": [
+        {
+          "name": "cookies",
+          "severity": "medium",
+          "summary": "Read and change cookies, including sign-in sessions, for the sites it can reach.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "scripting",
+          "severity": "medium",
+          "summary": "Run code inside pages on the sites it can reach.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "tabs",
+          "severity": "medium",
+          "summary": "See the address and title of every open tab.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        },
+        {
+          "name": "webNavigation",
+          "severity": "medium",
+          "summary": "See every page visit as it happens.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "webRequest",
+          "severity": "medium",
+          "summary": "Watch network requests for the sites it can reach.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "notifications",
+          "severity": "low",
+          "summary": "Show desktop notifications.",
+          "optional": true,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "alarms",
+          "severity": "info",
+          "summary": "Run code on a timer.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "storage",
+          "severity": "info",
+          "summary": "Save its own settings.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        }
+      ],
+      "hosts": [
+        {
+          "pattern": "<all_urls>",
+          "scope": "all",
+          "host": "every site",
+          "sensitive": null,
+          "from": "host permission"
+        },
+        {
+          "pattern": "https://*.rakuten.com/*",
+          "scope": "site",
+          "host": "*.rakuten.com",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "https://*.rakuten.co.uk/*",
+          "scope": "site",
+          "host": "*.rakuten.co.uk",
+          "sensitive": null,
+          "from": "content script"
+        }
+      ],
+      "contentScripts": [
+        {
+          "matches": [
+            "https://*.rakuten.com/*",
+            "https://*.rakuten.co.uk/*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "js/libs/snippet.js"
+          ],
+          "css": [],
+          "runAt": "document_start",
+          "allFrames": false,
+          "world": "ISOLATED",
+          "scope": "site"
+        }
+      ],
+      "csp": [
+        {
+          "scope": "extension pages",
+          "declared": false,
+          "raw": "script-src 'self'; object-src 'self'",
+          "directives": [
+            {
+              "name": "script-src",
+              "values": [
+                "'self'"
+              ]
+            },
+            {
+              "name": "object-src",
+              "values": [
+                "'self'"
+              ]
+            }
+          ]
+        }
+      ],
+      "endpoints": [
+        {
+          "host": "api.fillr.com",
+          "called": true,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://api.fillr.com/track"
+          ],
+          "files": [
+            "js/content/transparency.js"
+          ]
+        },
+        {
+          "host": "addons.mozilla.org",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://addons.mozilla.org/en-US/firefox/addon/ebates/reviews/add",
+            "https://addons.mozilla.org/en-US/firefox/addon/ebates/privacy/"
+          ],
+          "files": [
+            "js/settings.js",
+            "js/popup.js",
+            "js/content.js"
+          ]
+        },
+        {
+          "host": "api.engager.ecbsn.co.uk",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://api.engager.ecbsn.co.uk/"
+          ],
+          "files": [
+            "js/bg.js"
+          ]
+        },
+        {
+          "host": "api.engager.ecbsn.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://api.engager.ecbsn.com/"
+          ],
+          "files": [
+            "js/bg.js"
+          ]
+        },
+        {
+          "host": "api.rakuten.co.uk",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://api.rakuten.co.uk/",
+            "https://api.rakuten.co.uk/earnings_history/v2/regions/gbr/members/%uid%/experience/balance_info",
+            "https://api.rakuten.co.uk/earnings_history/v2/regions/gbr/members/%uid%/journals/%journal_id%/entries"
+          ],
+          "files": [
+            "js/bg.js"
+          ]
+        },
+        {
+          "host": "api.rakuten.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://api.rakuten.com/",
+            "https://api.rakuten.com/experiment/v4/featureflags_variation",
+            "https://api.rakuten.com/earnings_history/v2/regions/usa/members/%uid%/experience/balance_info",
+            "https://api.rakuten.com/earnings_history/v2/regions/usa/members/%uid%/journals/%journal_id%/entries"
+          ],
+          "files": [
+            "js/bg.js"
+          ]
+        },
+        {
+          "host": "api.segment.io",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "analytics"
+          ],
+          "urls": [
+            "https://api.segment.io/"
+          ],
+          "files": [
+            "js/bg.js"
+          ]
+        },
+        {
+          "host": "bit.ly",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://bit.ly/3cXEKWf"
+          ],
+          "files": [
+            "js/content/radiant-feed.js"
+          ]
+        },
+        {
+          "host": "browser-intake-datadoghq.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://browser-intake-datadoghq.com/api/v2/logs"
+          ],
+          "files": [
+            "js/bg.js"
+          ]
+        },
+        {
+          "host": "button.rrcbsn.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://button.rrcbsn.com/settings/merchants.json",
+            "https://button.rrcbsn.com/settings/serp.json",
+            "https://button.rrcbsn.com/settings/promos.json"
+          ],
+          "files": [
+            "js/settings.js",
+            "js/popup.js",
+            "js/content.js"
+          ]
+        },
+        {
+          "host": "capture.ecbsn.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://capture.ecbsn.com/api/1.0/commercecapture"
+          ],
+          "files": [
+            "js/settings.js",
+            "js/popup.js",
+            "js/content.js"
+          ]
+        },
+        {
+          "host": "chromewebstore.google.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://chromewebstore.google.com/detail/rakuten-get-cash-back-for/chhjbpecpncaggjpdakmflnfcopglcmi/reviews"
+          ],
+          "files": [
+            "js/settings.js",
+            "js/popup.js",
+            "js/content.js"
+          ]
+        },
+        {
+          "host": "events.engager.ecbsn.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://events.engager.ecbsn.com/"
+          ],
+          "files": [
+            "js/bg.js"
+          ]
+        },
+        {
+          "host": "ffconf.ecbsn.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://ffconf.ecbsn.com/featureflags"
+          ],
+          "files": [
+            "js/bg.js"
+          ]
+        },
+        {
+          "host": "github.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://github.com/uuidjs/uuid",
+            "https://github.com/apostrophecms/sanitize-html/issues/547"
+          ],
+          "files": [
+            "js/bg.js",
+            "js/commons.js"
+          ]
+        },
+        {
+          "host": "impact.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://impact.com/"
+          ],
+          "files": [
+            "js/bg.js"
+          ]
+        },
+        {
+          "host": "itunes.apple.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://itunes.apple.com/app/apple-store/id1451893560?pt=117880184&mt=12&ls=1"
+          ],
+          "files": [
+            "js/settings.js",
+            "js/popup.js",
+            "js/content.js"
+          ]
+        },
+        {
+          "host": "microsoftedge.microsoft.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://microsoftedge.microsoft.com/addons/detail/gmmlpenookphoknnpfilofakghemolmg"
+          ],
+          "files": [
+            "js/settings.js",
+            "js/popup.js",
+            "js/content.js"
+          ]
+        },
+        {
+          "host": "ocp.fillr.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://ocp.fillr.com/api/v1.0/dom-capture"
+          ],
+          "files": [
+            "js/bg.js"
+          ]
+        },
+        {
+          "host": "partnerize.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://partnerize.com/"
+          ],
+          "files": [
+            "js/bg.js"
+          ]
+        },
+        {
+          "host": "partnernetwork.ebay.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://partnernetwork.ebay.com/"
+          ],
+          "files": [
+            "js/bg.js"
+          ]
+        },
+        {
+          "host": "rakutenadvertising.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://rakutenadvertising.com/"
+          ],
+          "files": [
+            "js/bg.js"
+          ]
+        },
+        {
+          "host": "react.i18next.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://react.i18next.com/latest/usetranslation-hook"
+          ],
+          "files": [
+            "js/settings.js",
+            "js/popup.js",
+            "js/content.js"
+          ]
+        },
+        {
+          "host": "rrcloapi.rrcbsn.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://rrcloapi.rrcbsn.com/"
+          ],
+          "files": [
+            "js/bg.js"
+          ]
+        },
+        {
+          "host": "search.ecbsn.co.uk",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://search.ecbsn.co.uk/"
+          ],
+          "files": [
+            "js/bg.js"
+          ]
+        },
+        {
+          "host": "search.ecbsn.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://search.ecbsn.com/search/price-magic/v1/similar-products?partnerId=1&sourceName=Toolbar",
+            "https://search.ecbsn.com/search/price-magic/v1/bulk-products?sourceName=Toolbar",
+            "https://search.ecbsn.com/search/products/v1/pagination",
+            "https://search.ecbsn.com/"
+          ],
+          "files": [
+            "js/settings.js",
+            "js/popup.js",
+            "js/content.js"
+          ]
+        },
+        {
+          "host": "static.ebates.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://static.ebates.com/static/fonts/svg/google/google_G_logo.svg",
+            "https://static.ebates.com/static/images/rakuten/help/icon_rakuten_white.svg"
+          ],
+          "files": [
+            "js/commons.js"
+          ]
+        },
+        {
+          "host": "static.rakuten.co.uk",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://static.rakuten.co.uk/"
+          ],
+          "files": [
+            "js/bg.js"
+          ]
+        },
+        {
+          "host": "static.rakuten.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://static.rakuten.com/",
+            "https://static.rakuten.com/static/svg/rakuten/rak-logo-black-v1.svg",
+            "https://static.rakuten.com/static/svg/rakuten/rak-logo-white-v1.svg",
+            "https://static.rakuten.com/static/svg/rakuten/rak-logo-brand-v1.svg",
+            "https://static.rakuten.com/static/svg/rakuten/rak-logo-pride-v1.svg"
+          ],
+          "files": [
+            "js/content.js",
+            "js/bg.js",
+            "js/commons.js"
+          ]
+        },
+        {
+          "host": "support.google.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://support.google.com/dcm/"
+          ],
+          "files": [
+            "js/bg.js"
+          ]
+        },
+        {
+          "host": "ticketmaster.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://ticketmaster.com/~/event/"
+          ],
+          "files": [
+            "js/content/transparency.js"
+          ]
+        },
+        {
+          "host": "twitter.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://twitter.com/intent/tweet"
+          ],
+          "files": [
+            "js/bg.js"
+          ]
+        },
+        {
+          "host": "www.abebooks.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.abebooks.com/9781418371173/Perspectives-English-Language-Arts-Grade-1418371173/plp",
+            "https://www.abebooks.com/9781580422574/Godfather-Poker-Doyle-Brunson-Story-1580422578/plp",
+            "https://www.abebooks.com/Burgled-Heart-Leroux-Gaston-JOHN-LONG/198711005/bd",
+            "https://www.abebooks.com/9780811721547/Field-Dressing-Small-Game-Fowl-081172154X/plp",
+            "https://www.abebooks.com/first-edition/Selections-Spectator-Tatler-Guardian-Freeholder-preliminary/10259429670/bd"
+          ],
+          "files": [
+            "js/content/transparency.js"
+          ]
+        },
+        {
+          "host": "www.adidas.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.adidas.com/us/2-piece-short-sleeve-tee-printed-flounce-skort-set/KM1772.html",
+            "https://www.adidas.com/us/barreda-decode-shoes-kids/KJ6822.html",
+            "https://www.adidas.com/us/firebird-classic-shorts/KQ9633.html",
+            "https://www.adidas.com/us/mls-25-training-ball/JH1304.html",
+            "https://www.adidas.com/us/sl72-og-shoes/IE3425.html"
+          ],
+          "files": [
+            "js/content/transparency.js"
+          ]
+        },
+        {
+          "host": "www.admitad.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.admitad.com/"
+          ],
+          "files": [
+            "js/bg.js"
+          ]
+        },
+        {
+          "host": "www.aliexpress.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.aliexpress.com/item/1005008928700801.html"
+          ],
+          "files": [
+            "js/content/transparency.js"
+          ]
+        },
+        {
+          "host": "www.aliexpress.us",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.aliexpress.us/item/3256801115431075.html",
+            "https://www.aliexpress.us/item/3256807859989153.html",
+            "https://www.aliexpress.us/item/3256810069796962.html",
+            "https://www.aliexpress.us/item/3256812159192181.html"
+          ],
+          "files": [
+            "js/content/transparency.js"
+          ]
+        },
+        {
+          "host": "www.asos.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.asos.com/"
+          ],
+          "files": [
+            "js/content/transparency.js"
+          ]
+        },
+        {
+          "host": "www.avantlink.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.avantlink.com/"
+          ],
+          "files": [
+            "js/bg.js"
+          ]
+        },
+        {
+          "host": "www.awin.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.awin.com/"
+          ],
+          "files": [
+            "js/bg.js"
+          ]
+        },
+        {
+          "host": "www.betterworldbooks.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.betterworldbooks.com/product/detail/101-asian-dishes-you-need-to-cook-before-you-die-discover-a-new-world-of-flavors-in-authentic-recipes-9781624143823",
+            "https://www.betterworldbooks.com/product/detail/dark-places-a-novel-9780307341570",
+            "https://www.betterworldbooks.com/product/detail/jim-curtis-the-visionary-who-saw-beyond-the-horizon-9798263638337",
+            "https://www.betterworldbooks.com/product/detail/seven-stories-up-9780375869174",
+            "https://www.betterworldbooks.com/product/detail/the-man-in-the-queue-9780684815022"
+          ],
+          "files": [
+            "js/content/transparency.js"
+          ]
+        },
+        {
+          "host": "www.cj.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.cj.com/"
+          ],
+          "files": [
+            "js/bg.js"
+          ]
+        },
+        {
+          "host": "www.ebay.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.ebay.com/itm/",
+            "https://www.ebay.com/itm/115446537700",
+            "https://www.ebay.com/itm/167543608501",
+            "https://www.ebay.com/itm/227377149607",
+            "https://www.ebay.com/itm/297141501190"
+          ],
+          "files": [
+            "js/content/transparency.js"
+          ]
+        },
+        {
+          "host": "www.facebook.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.facebook.com/dialog/share"
+          ],
+          "files": [
+            "js/bg.js"
+          ]
+        },
+        {
+          "host": "www.google.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.google.com/travel/search",
+            "https://www.google.com/search"
+          ],
+          "files": [
+            "js/bg.js"
+          ]
+        },
+        {
+          "host": "www.instacart.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.instacart.com/products/101460796-solely-organic-fruit-jerky-variety-pack-0-8-oz-16-count",
+            "https://www.instacart.com/products/17533153-banana-1-lb",
+            "https://www.instacart.com/products/217780-l-oreal-excellence-creme-permanent-hair-color-4a-dark-ash-brown-1-0-ct",
+            "https://www.instacart.com/products/29639374-thermacell-mosquito-repellent-refill-with-96-hour-protection-1-each",
+            "https://www.instacart.com/products/52005-lily-of-the-desert-juice-aloe-vera-32-oz?retailerSlug=luckys-market"
+          ],
+          "files": [
+            "js/content/transparency.js"
+          ]
+        },
+        {
+          "host": "www.lego.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.lego.com/?consent-modal=show"
+          ],
+          "files": [
+            "js/content.js"
+          ]
+        },
+        {
+          "host": "www.newegg.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.newegg.com/p/00I-001Y-02761",
+            "https://www.newegg.com/p/3B3-017Y-00010",
+            "https://www.newegg.com/anker-a2724011b/p/0H9-03SG-00002",
+            "https://www.newegg.com/white-creative-51mf1700aa003-wired-with-bluetooth-wireless/p/N82E16836116226",
+            "https://www.newegg.com/p/023-06XK-001V2"
+          ],
+          "files": [
+            "js/content/transparency.js"
+          ]
+        },
+        {
+          "host": "www.nike.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.nike.com/t/24-7-impossiblysoft-womens-dri-fit-full-zip-tunic-RqxjO0xG/IQ7051-010",
+            "https://www.nike.com/t/brasilia-backpack-extra-large-30l-BPupKWzX/IB4400-480",
+            "https://www.nike.com/t/gt-cut-basketball-shoes-kTDfNK/CZ0175-301",
+            "https://www.nike.com/t/mind-002-mens-pregame-shoes-hfToKygx/HQ4308-100",
+            "https://www.nike.com/t/sportswear-club-mens-winterized-jacket-kc90dUSo/IM7832-297"
+          ],
+          "files": [
+            "js/content/transparency.js"
+          ]
+        },
+        {
+          "host": "www.pepperjam.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.pepperjam.com/"
+          ],
+          "files": [
+            "js/bg.js"
+          ]
+        },
+        {
+          "host": "www.rakuten.co.uk",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.rakuten.co.uk/",
+            "https://www.rakuten.co.uk/help/category/legal-21732382742163",
+            "https://www.rakuten.co.uk/help/article/cookie-policy-25679829169171",
+            "https://www.rakuten.co.uk/toolbar/config/gbr/settings.json",
+            "https://www.rakuten.co.uk/account/balance?tb=yes&ebtoken=%ebtoken&eeid=26117"
+          ],
+          "files": [
+            "js/bg.js"
+          ]
+        },
+        {
+          "host": "www.rakuten.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.rakuten.com/toolbar/config/settings.json",
+            "https://www.rakuten.com/reclaim/set-cookie",
+            "https://www.rakuten.com/api/ads",
+            "https://www.rakuten.com/",
+            "https://www.rakuten.com/help/category/legal-115001470127"
+          ],
+          "files": [
+            "js/513.js",
+            "js/927.js",
+            "js/983.js"
+          ]
+        },
+        {
+          "host": "www.shareasale.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.shareasale.com/"
+          ],
+          "files": [
+            "js/bg.js"
+          ]
+        },
+        {
+          "host": "www.sovrn.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.sovrn.com/products/commerce/"
+          ],
+          "files": [
+            "js/bg.js"
+          ]
+        },
+        {
+          "host": "www.temu.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.temu.com/---contemporary-upholstered--with---g-602564833681491.html",
+            "https://www.temu.com/1pc-heavyweight-anti-allergy-elephant-blanket-soft--flannel-bedspread-suitable-for--modern-bohemian-room-decor-with--design---blue-green-white-grey--themed-bedding-gift-g-605696502371268.html",
+            "https://www.temu.com/63-modern-console-table-for-entryway-3-drawers-multifunctional--wood-unfinished-end-suitable-for-living-room-hallway-foyer-bedroom-g-606055669033029.html",
+            "https://www.temu.com/-air-portable-car-lift-6613-lbs-3-ton-capacity-21-7-inch--adjustable-portable--lift-with--support-stands-wheel-chocks-rubber-pads-heavy-duty-for-sedan-suv-pickup-g-602526858457550.html",
+            "https://www.temu.com/notch-v-neck-button-detail-solid-sleeveless-vest-casual-loose-style-breathable--daily--vacation-versatile--top-g-606592120514366.html"
+          ],
+          "files": [
+            "js/content/transparency.js"
+          ]
+        },
+        {
+          "host": "www.tradedoubler.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.tradedoubler.com/"
+          ],
+          "files": [
+            "js/bg.js"
+          ]
+        },
+        {
+          "host": "www.verishop.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.verishop.com/"
+          ],
+          "files": [
+            "js/content/transparency.js"
+          ]
+        },
+        {
+          "host": "www.webgains.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.webgains.com/"
+          ],
+          "files": [
+            "js/bg.js"
+          ]
+        },
+        {
+          "host": "developer.mozilla.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "https://developer.mozilla.org/en-US/docs/Web/CSS/appearance",
+            "https://developer.mozilla.org/en-US/docs/Web/CSS/::-webkit-inner-spin-button",
+            "https://developer.mozilla.org/en-US/docs/Web/CSS/::-webkit-outer-spin-button"
+          ],
+          "files": [
+            "js/commons.js"
+          ]
+        },
+        {
+          "host": "fb.me",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "http://fb.me/use-check-prop-types"
+          ],
+          "files": [
+            "js/commons.js"
+          ]
+        },
+        {
+          "host": "react.dev",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "https://react.dev/errors/"
+          ],
+          "files": [
+            "js/commons.js"
+          ]
+        },
+        {
+          "host": "schema.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "https://schema.org/",
+            "https://schema.org/Product",
+            "http://schema.org/Product",
+            "https://schema.org/OrderAction",
+            "http://schema.org/OrderAction"
+          ],
+          "files": [
+            "js/content/transparency.js"
+          ]
+        },
+        {
+          "host": "stackoverflow.com",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "https://stackoverflow.com/questions/26140050/why-is-font-family-not-inherited-in-button-tags-automatically"
+          ],
+          "files": [
+            "js/commons.js"
+          ]
+        },
+        {
+          "host": "www.w3.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "http://www.w3.org/2000/svg",
+            "http://www.w3.org/1999/xlink",
+            "http://www.w3.org/XML/1998/namespace",
+            "http://www.w3.org/1998/Math/MathML",
+            "http://www.w3.org/1999/xhtml"
+          ],
+          "files": [
+            "img/background-confirmation-hover-bg-rak-plus.svg",
+            "img/background-confirmation-hover-bg.svg",
+            "img/bg-left-white.svg"
+          ]
+        }
+      ],
+      "libraries": [
+        {
+          "name": "axios",
+          "version": "1.22.0",
+          "path": "js/content/radiant-feed.js",
+          "detectedBy": "file content",
+          "vulnerabilities": []
+        },
+        {
+          "name": "jquery",
+          "version": "4.1.0",
+          "path": "js/commons.js",
+          "detectedBy": "file content",
+          "vulnerabilities": []
+        },
+        {
+          "name": "react-dom",
+          "version": "19.3.1",
+          "path": "js/commons.js",
+          "detectedBy": "file content",
+          "vulnerabilities": []
+        }
+      ],
+      "files": [
+        {
+          "path": "_locales/en_GB/messages.json",
+          "size": 173,
+          "sha256": "dbaad77c408250d563d1334d48448e365bdc2e00672f3c12430724e8926f02fc"
+        },
+        {
+          "path": "_locales/en/messages.json",
+          "size": 175,
+          "sha256": "9ae02206ea6c7ad799433f8ffdf956e0e221fec2549e53e0bd1197013e36c41c"
+        },
+        {
+          "path": "_metadata/verified_contents.json",
+          "size": 11141,
+          "sha256": "d3a60c479b1b85379f09bd7141d802899af1af4f25d90668789fe752eae8948a"
+        },
+        {
+          "path": "css/content.css",
+          "size": 1584,
+          "sha256": "c94746ca822b2d89a693f5cfdb3f42612aa46ea9c4930dca96295c852cd3bcfd"
+        },
+        {
+          "path": "css/fonts.css",
+          "size": 267380,
+          "sha256": "d93de01f8af6815d4fe2cb5e6c3a978a6fdc865c6741ca7df589aa42fae66b0b"
+        },
+        {
+          "path": "css/popup.css",
+          "size": 3675,
+          "sha256": "68f79c80dea5fa15a8ec214a62f706b3f6dd72cb24fdfa15e6c63c17568c26a2"
+        },
+        {
+          "path": "css/settings.css",
+          "size": 1398,
+          "sha256": "1af8e034d96983687a1364c1028a5ac285d2d3ef7fcd8c3bb508d7b8775f18c6"
+        },
+        {
+          "path": "gift-card-otp.html",
+          "size": 377,
+          "sha256": "25ae9c76e0aced91b45fa2836d78eccb1670252afea159b1f44c443f949adece"
+        },
+        {
+          "path": "img/amex-2x.png",
+          "size": 4075,
+          "sha256": "559da07102f41de9524a73742db2710a0cbd1d600a5fd831e8850205204a458d"
+        },
+        {
+          "path": "img/background-confirmation-hover-bg-rak-plus.svg",
+          "size": 3700,
+          "sha256": "4b8accd954a66c7b105f2d34fa3e3f8987a31c771546ad9c5c4893b26e0612e8"
+        },
+        {
+          "path": "img/background-confirmation-hover-bg.svg",
+          "size": 3700,
+          "sha256": "07495f3abb658cafe3a523cc1c53bc0416e5d178c99e5b6c79fb41840fdecf07"
+        },
+        {
+          "path": "img/bg-left-white.svg",
+          "size": 454,
+          "sha256": "566121202aa73944164c85c33575726ac55307ab7b6acddacac99e55cac3a4de"
+        },
+        {
+          "path": "img/bg-right-white.svg",
+          "size": 694,
+          "sha256": "80acbc4bdea14962b3ea3f14dde3c365d3678350b26739c4f3b31789df96ac02"
+        },
+        {
+          "path": "img/cash-warning.png",
+          "size": 10002,
+          "sha256": "c45ea2d03a65d8d3e5b334309879e26319c433c90b9cfe5602af991ad38bb443"
+        },
+        {
+          "path": "img/chrome.png",
+          "size": 41550,
+          "sha256": "7e286c17036dd2f7ce2d9268a52be21ba28514f570516ed268f1bf8d2ae43413"
+        },
+        {
+          "path": "img/confetti.svg",
+          "size": 2096,
+          "sha256": "9df6b3c74db40529fb4a0d2ac05d4bc3e4ea5a3eeaadb112223f26498ca487cb"
+        },
+        {
+          "path": "img/coupons-confirmation-hover-bg.svg",
+          "size": 2942,
+          "sha256": "e1d69bbd32d4eb2370092dc58be5fff18df4ab65c4655c48cb92b2365e615591"
+        },
+        {
+          "path": "img/coupons-progress-cb-activation-bg.svg",
+          "size": 2087,
+          "sha256": "52a202bba787429cc83a1fae5452f35aa609b6683a75b14556dc82beb5c76edc"
+        },
+        {
+          "path": "img/error.svg",
+          "size": 5151,
+          "sha256": "c7b5de3ca9e121dd921d22ca5dedb5b424892b6745c114e279bd9b1c23344c9b"
+        },
+        {
+          "path": "img/exclamation-mark-transparent.png",
+          "size": 23442,
+          "sha256": "1111660df818e3a83824c42b73a1a14bd88ea3866f5296eff657a77c2d2a1f1d"
+        },
+        {
+          "path": "img/gift-card/success-hero-bg.svg",
+          "size": 3961,
+          "sha256": "87d71d48198e427347c36d51c7454fd7287e10fe17d55f937734fd9b77daa400"
+        },
+        {
+          "path": "img/icon/icon-128.png",
+          "size": 1212,
+          "sha256": "4856397bd5da4b1ea411b09a2fffc900fd44169c2f6e12b13a0af736967c6c4c"
+        },
+        {
+          "path": "img/icon/icon-32.png",
+          "size": 761,
+          "sha256": "8fc90a41959337309d7368c7da67b81a0257e3b23772708fedf0dcdecd35d100"
+        },
+        {
+          "path": "img/icon/icon-64.png",
+          "size": 1284,
+          "sha256": "3f8173182ee0cdf0113868eb5daa850b8c5bc0d5b066becbc18f5cd7ce0ce519"
+        },
+        {
+          "path": "img/mastercard-2x.png",
+          "size": 4401,
+          "sha256": "13adf7d0fc20b445fc5bf4dc828c83125d0993ed55081bcf746299347253ae36"
+        },
+        {
+          "path": "img/notification-arrow.png",
+          "size": 2185,
+          "sha256": "6fe56a961d758ab7cdecae824878c0e339abdd14ac9bfa976238030486c86896"
+        },
+        {
+          "path": "img/offer-reveal-bg.svg",
+          "size": 601,
+          "sha256": "dd70c275e60755ee312710762718c85cbde36baff7810241d676a2faae01e387"
+        },
+        {
+          "path": "img/payment-methods.png",
+          "size": 17070,
+          "sha256": "c971813f6921e4ae8d0543704e9d684cb373c45b540575066f845417016778fa"
+        },
+        {
+          "path": "img/pm-arrows.svg",
+          "size": 459,
+          "sha256": "2ca868c15c410e598fb48d6dce62785c6a83bd06f9fe0bb4d97017a579494dc8"
+        },
+        {
+          "path": "img/privacy.png",
+          "size": 32917,
+          "sha256": "ad6a12bcefc7410a3d16b953b26f9b9e2d7b665a0a73249b731f9ec0488c1bee"
+        },
+        {
+          "path": "img/rab-quick-view-bg-rak-plus.svg",
+          "size": 3509,
+          "sha256": "d89dfaa9bbf7ca8ebe49ca0ce854bba3770e96b190b865f1513e285347ca12d2"
+        },
+        {
+          "path": "img/rab-quick-view-bg.svg",
+          "size": 5078,
+          "sha256": "61154cf0bd56cb64e5011b82e98271dee6058a302b47a87ddc38290de785632d"
+        },
+        {
+          "path": "img/rakuten/icon-32-activated-variant.png",
+          "size": 352,
+          "sha256": "919090ca025b04d168f03eda856b88ce1118fea98e14a1e2af98d961f64abaf1"
+        },
+        {
+          "path": "img/rakuten/icon-32-activated.png",
+          "size": 747,
+          "sha256": "bf58f3cd815ec96db74c13ba543d4cc42f336a9adace09a2391750215eda42c3"
+        },
+        {
+          "path": "img/rakuten/icon-32-notactivated-bg.png",
+          "size": 744,
+          "sha256": "cc061c0794fb648d89b9a87b937d68a954d8b985caf6f46e428bd325dd8c976a"
+        },
+        {
+          "path": "img/rakuten/icon-32-notactivated-variant.png",
+          "size": 529,
+          "sha256": "e0176c97398e39e7be8126384aec7c7ad986611df3210dbcf7bc02d0a59c9524"
+        },
+        {
+          "path": "img/rakuten/icon-32-notactivated.png",
+          "size": 529,
+          "sha256": "e0176c97398e39e7be8126384aec7c7ad986611df3210dbcf7bc02d0a59c9524"
+        },
+        {
+          "path": "img/rakuten/icon-32-variant.png",
+          "size": 720,
+          "sha256": "9cdfe9fdc6a8dd8a5a5ddad6b6d148effbad456514f25f50e44011525455fb86"
+        },
+        {
+          "path": "img/rakuten/icon-32.png",
+          "size": 676,
+          "sha256": "033e530afa2a3ce61d4319be7f27c1fbaea4ad50c0300a34f9445a578ab4c6a1"
+        },
+        {
+          "path": "img/rakuten/icon-rakuten-plus-white.svg",
+          "size": 483,
+          "sha256": "5cce4c247ea33db5e82424d1415badc617355c19354fad7cc02baad2958b39be"
+        },
+        {
+          "path": "img/rakuten/icon-rakuten-white.svg",
+          "size": 345,
+          "sha256": "fc8f9af3b3a3b3e9ca4325e1e5dc76f13e64262ec9c627c81160ed912a65d8eb"
+        },
+        {
+          "path": "img/rakuten/icon-rakuten.svg",
+          "size": 348,
+          "sha256": "9a56dd850e1a5aadfd3ed6eac5e9648faefcab400a2a03203518a47baee95ecc"
+        },
+        {
+          "path": "img/rakuten/icon32-white.png",
+          "size": 604,
+          "sha256": "c2e6a0665deefb67bb3f7d5254e392ef2f4427b0881bc47d6dd0755f614a54b1"
+        },
+        {
+          "path": "img/rakuten/logo-rakuten-plus-white.svg",
+          "size": 2097,
+          "sha256": "9fc92402f962d3b6ca168665f35d80d9693d4d6903ee97a04f4427f81a7c35d2"
+        },
+        {
+          "path": "img/rakuten/logo-rakuten-plus.svg",
+          "size": 1446,
+          "sha256": "5be79e7c0a10d736923ec150f1c3363022dae759f5cbb998fedc3ea1a539b1bc"
+        },
+        {
+          "path": "img/rakuten/logo-rakuten-white.svg",
+          "size": 1153,
+          "sha256": "09d8d5496cb97528a581ef0f64a79489e42927acaef8e303fc2faad8f7b4fe64"
+        },
+        {
+          "path": "img/rakuten/logo-rakuten.svg",
+          "size": 1155,
+          "sha256": "06b42435c00f7e7d162f350cc13bc984ceb4c605e4e328b80bfa6835bb35cb2c"
+        },
+        {
+          "path": "img/settings/cash-back-activation-reminders.png",
+          "size": 4686,
+          "sha256": "a155cc3e7bf9af903f6864239a77be068e38f48ec37c7f38b32d0dcf191dfda3"
+        },
+        {
+          "path": "img/settings/floating-button.png",
+          "size": 4016,
+          "sha256": "6c922c411fc39fd7255615a28d89bdc42ff01389ffc5e8e110731b2bf80fee42"
+        },
+        {
+          "path": "img/visa-2x.png",
+          "size": 2398,
+          "sha256": "01940ae21a44b85911575964f47f536316544123b5b5500828012a0e640a17c8"
+        },
+        {
+          "path": "js/169.js",
+          "size": 131,
+          "sha256": "4a6a2737967cc4e02242665f0b3a62c24717f61e74329a7241e87a422e3b5905"
+        },
+        {
+          "path": "js/236.js",
+          "size": 131,
+          "sha256": "128252ae0a641dadb44abfcc6d9a8bf2ae3c2b5c21c12a91409a542393411f6e"
+        },
+        {
+          "path": "js/27.js",
+          "size": 130,
+          "sha256": "9f9a9a78a414f0f5d54c8ce711e06916b51dee95c6a6a626b0ac81042ac864e3"
+        },
+        {
+          "path": "js/284.js",
+          "size": 50739,
+          "sha256": "205358353496e3e0cffeae67080ff975bc9a0acd54b5e10888457d8805651e2d"
+        },
+        {
+          "path": "js/513.js",
+          "size": 322,
+          "sha256": "3d4b0f43f488f34348f32ed11aa7aaddf62066c0ea00a00f41a4555fdc06342a"
+        },
+        {
+          "path": "js/62.js",
+          "size": 242294,
+          "sha256": "f72d770e755677bded300fb82077916b4cccd819633c060336ab6a4cc51d7ea4"
+        },
+        {
+          "path": "js/80.js",
+          "size": 3716,
+          "sha256": "5ed5925578b5983daa1f3174b9c04360f6ea7a542c4a5ed08964b0e0d863bc93"
+        },
+        {
+          "path": "js/927.js",
+          "size": 730,
+          "sha256": "6831089b95f45ed69b7b7e89051e10b08f90cad3d7a126441b9b5cd499ca8a46"
+        },
+        {
+          "path": "js/939.js",
+          "size": 3593,
+          "sha256": "ef7db98c47e1ba715aab2dd0c65d295f77d14fcda4c1d58b67c6a74e698bc860"
+        },
+        {
+          "path": "js/983.js",
+          "size": 356,
+          "sha256": "a964c01ca9b8c29cf0dd64fc027b1fd33234f9a91a69b2f7202575747d573710"
+        },
+        {
+          "path": "js/bg.js",
+          "size": 585029,
+          "sha256": "4189d45cd1699b646e00035a376d5f2b8a2574845ff08c98c4614bae48a254b8"
+        },
+        {
+          "path": "js/commons.js",
+          "size": 1390231,
+          "sha256": "8fe41978f792e7890b568fde39b60fae1246901a7a3be499de6a3d45da43e799"
+        },
+        {
+          "path": "js/content.js",
+          "size": 450393,
+          "sha256": "81fb6a56f704236cfef948478cb3e1ce859e2ef24853b67d1e7478756f8aa005"
+        },
+        {
+          "path": "js/content/affiliate-error-detection.js",
+          "size": 2910,
+          "sha256": "15a0cd601426e6bc18b9c79bbe6e84897d51efcfc0b151cecba7aed75d5ae61e"
+        },
+        {
+          "path": "js/content/merchant.js",
+          "size": 339053,
+          "sha256": "c4143b881d0d6ea0794fd00525e53dcd49cadc62eca5c6f183bde131463b9321"
+        },
+        {
+          "path": "js/content/pin-extension-dialog.js",
+          "size": 64171,
+          "sha256": "a9ea93140f58cf1ac5ff4f53f5979a9d9da0f1150091cdcdc6d32b27ab1a9b23"
+        },
+        {
+          "path": "js/content/radiant-feed.js",
+          "size": 222064,
+          "sha256": "2aabae118c8af741081b5c8ade4d7450d5ee39145c8a642adfbbe542e31d887a"
+        },
+        {
+          "path": "js/content/transparency.js",
+          "size": 624161,
+          "sha256": "4100dc8bd5823957bd529fdc5c8530943e3a2f15a24a1ddab513444240ed392f"
+        },
+        {
+          "path": "js/fonts.js",
+          "size": 151,
+          "sha256": "83fdf5487b75f8c9867e39c60efac981c077b6e9d9e87244f17f7f4279b3b07f"
+        },
+        {
+          "path": "js/fv-polyfill.js",
+          "size": 2995,
+          "sha256": "76c5100d7d86cf994e9434b8aa204bdb1378f8006b5e868741fea89d72cac024"
+        },
+        {
+          "path": "js/gift-card-otp.js",
+          "size": 17889,
+          "sha256": "4d5a959cb6116c1d1d19c42c6e31cd15439f5cd961ce125121df8f4f7eef88ff"
+        },
+        {
+          "path": "js/libs/focus-visible.polyfill.js",
+          "size": 2493,
+          "sha256": "0543675ed5c1fad5b5309a990446860bcde362ec182069fff0f143713ce6eb64"
+        },
+        {
+          "path": "js/libs/snippet.js",
+          "size": 68,
+          "sha256": "cc44d54194c2fa93d67effe4bf0bb57bfd47f09329ec9c127faa1af2522b7467"
+        },
+        {
+          "path": "js/pako.js",
+          "size": 43730,
+          "sha256": "e79ec848899878e37e593534879581e9f41a1a6c00c6ce4eb07fb1c9a9b44984"
+        },
+        {
+          "path": "js/popup.js",
+          "size": 80612,
+          "sha256": "822b757a9bdc3195a185627b239249935d5a1650daec32dabd03dd2bc7a1df0b"
+        },
+        {
+          "path": "js/settings.js",
+          "size": 52491,
+          "sha256": "88e615c75f865353c19a3e6870eb0b559e3f78548148cfab74925aba53196d02"
+        },
+        {
+          "path": "js/ssbpf.js",
+          "size": 4033,
+          "sha256": "656944569c959a2277f6b018d15fa3df6c018d55b2d8aa08493a7cdcae924fed"
+        },
+        {
+          "path": "js/TopicFocusViewModal.js",
+          "size": 5979,
+          "sha256": "026f16137f9858b6b82f326ec157154526beb8f6f4d83b5d38f6fa63c8d0d1a0"
+        },
+        {
+          "path": "json/np-bloom.json",
+          "size": 80892,
+          "sha256": "d74c77977504481b44ef24917c85d56b7011e6376bdd055952d4bcf0583aeb58"
+        },
+        {
+          "path": "manifest.json",
+          "size": 1604,
+          "sha256": "9fe01710e6e828cf7ec3ad807bfea2f3a8ad0e1c4bff0b68e130ee85b80f330d"
+        },
+        {
+          "path": "popup.html",
+          "size": 503,
+          "sha256": "83706ec8c6590320fce9eca03b7659391fd09257aa67ff0e8e8b106d37228ac7"
+        },
+        {
+          "path": "settings.html",
+          "size": 484,
+          "sha256": "a30d46f8e9dbea932bbd222e2286e16c295da4bd1a7f44082f6b668e715f4a51"
+        },
+        {
+          "path": "ThirdPartyNotice.txt",
+          "size": 200718,
+          "sha256": "05f80834edd5b9257a125cb1cedf9dca20d94fa67bb9679c18ee6afa52227d7d"
+        }
+      ],
+      "manifest": "{\n\"update_url\": \"https://clients2.google.com/service/update2/crx\",\n\n  \"name\": \"__MSG_extensionName__\",\n  \"description\": \"__MSG_extensionDescription__\",\n  \"short_name\": \"Rakuten\",\n  \"version\": \"26.25.0\",\n  \"homepage_url\": \"https://www.rakuten.com/\",\n  \"author\": \"Rakuten\",\n  \"manifest_version\": 3,\n  \"default_locale\": \"en\",\n  \"permissions\": [\n    \"tabs\",\n    \"webNavigation\",\n    \"webRequest\",\n    \"storage\",\n    \"cookies\",\n    \"alarms\",\n    \"scripting\"\n  ],\n  \"optional_permissions\": [\n    \"notifications\"\n  ],\n  \"host_permissions\": [\n    \"<all_urls>\"\n  ],\n  \"incognito\": \"split\",\n  \"content_scripts\": [\n    {\n      \"all_frames\": false,\n      \"matches\": [\n        \"https://*.rakuten.com/*\",\n        \"https://*.rakuten.co.uk/*\"\n      ],\n      \"js\": [\n        \"js/libs/snippet.js\"\n      ],\n      \"run_at\": \"document_start\"\n    }\n  ],\n  \"background\": {\n    \"service_worker\": \"js/bg.js\"\n  },\n  \"options_ui\": {\n    \"page\": \"settings.html\",\n    \"open_in_tab\": true\n  },\n  \"action\": {\n    \"default_icon\": {\n      \"16\": \"img/icon/icon-32.png\",\n      \"32\": \"img/icon/icon-32.png\"\n    },\n    \"default_title\": \"__MSG_extensionName__\"\n  },\n  \"icons\": {\n    \"16\": \"img/icon/icon-32.png\",\n    \"48\": \"img/icon/icon-64.png\",\n    \"128\": \"img/icon/icon-128.png\"\n  },\n  \"web_accessible_resources\": [\n    {\n      \"resources\": [\n        \"workers/*.js\",\n        \"*.css\",\n        \"*.js\",\n        \"fonts/*.woff\",\n        \"fonts/*.woff2\",\n        \"fonts/*.ttf\",\n        \"fonts/*.otf\",\n        \"img/*\",\n        \"json/np-bloom.json\",\n        \"gift-card-otp.html\"\n      ],\n      \"matches\": [\n        \"<all_urls>\"\n      ]\n    }\n  ]\n}",
+      "review": null,
+      "addresses": [],
+      "coverage": {
+        "scripts": 28,
+        "parsed": 28,
+        "textOnly": [],
+        "addressLists": [],
+        "skipped": [],
+        "libraryDataFrom": "2026-12-22"
+      }
+    }
+  ]
+}

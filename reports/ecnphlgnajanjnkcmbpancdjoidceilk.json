@@ -1,0 +1,2738 @@
+{
+  "$schema": "https://fossick.middler.io/schema/results-1.json",
+  "schema": "fossick.results/1",
+  "tool": "Fossick 0.2.0",
+  "exported": "2027-01-02T06:24:44.958Z",
+  "count": 1,
+  "results": [
+    {
+      "schema": "fossick.report/1",
+      "tool": "Fossick 0.2.0",
+      "analysedAt": "2027-01-02T06:24:40.230Z",
+      "identity": {
+        "id": "ecnphlgnajanjnkcmbpancdjoidceilk",
+        "name": "Kami for Google Chrome™",
+        "version": "2.0.26754",
+        "description": "Kami is an interactive learning platform empowering students and enhancing the way teachers teach, feedback, and assess.",
+        "author": "",
+        "homepage": "https://www.kamiapp.com",
+        "manifestVersion": 3,
+        "browser": "chromium",
+        "icon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAACACAYAAADDPmHLAAAACXBIWXMAAA7DAAAOwwHHb6hkAAAAGXRFWHRTb2Z0d2FyZQB3d3cuaW5rc2NhcGUub3Jnm+48GgAACvFJREFUeJzt3Xt0FNUdB/Dvnd28NlkDSSNCAJFX0EixohGlHoil0B5CeQR5mSiiReQQTHiVatHa0gMFcQPR2opgSUIgnEIIr4qo4JPKQysg74c0EohRCEl2IMnO3P5B4kmAZF9zZzY7v89/YTf39zvMN7Ozc+/MMM45/JUemd2eM54scdaPAwkAugKIBRAFIMTvAuZWB6AawA8ATnPGjwL4nHG2M8+Zed7fwZmvAZhkz4mrVZTHGEM6gHv9bYT4ZB84zw+xWAtWVmWU+zKA1wF4wrass8qU2QB7CkCEL0WJ5q4w4K06ri5eI88o8eYXPQ7AM+zNEDnCORWMzce1XTsJPFcALLLKlxe+zV+66skveBSAiXZHoktlhQxI9LdDootDXLKMza/KOOzujZK7N6TbsscrKttDG79VuZupyp50m2OMuze2GIB029JpYMgHYNOsNaKXSDC2Ni3KMbOlNzX7EZAW6ZjKwF4X0hrRFeN8Rq6c5WjmtRsDkG7LHl//l+/2I4K0Cio4H58nZ627/oUbAjDR7khUVLYHtNsPNk4uWZKuPzBs8hc+neWEuVRWCNr4wSiSqcraMezl0Mb/2CQAl2zKHDraD2q9wyOjmxwU/vgRcO0Mn3oUdHYv2MmcWxLy5YxvgUZ7AIWpc0Ab3wxskFyzG35gnHNMsufE1anKWVAAzOJKiGS5fWVVRrkEAC7FlQba+GYSUaso44D6jwDOWJqx/RC91U/jg6XZHO0BlBrcD9Eft7K6DhIYHjG6E2IIpqjWgRLjeMDoTogxuMT6SRzoZXQjxCCcJVgBdDO6j8ZiO9qRMuM+WEL8n4dSFY7tr3+J8ycuadBZMOLdrQxo4/+6YO30+nk8Bj3TR7Pxyk5XUACa11bigba+jzFth4O24wUZuwQg1O3bSLAKpQUfJkcBMDkKgMlRAEyOAmByFACTowCYHAXA5CgAJkcBMDkKgMlRAEyOAmByFACTowCYHAXA5CgAJkcBMDkKgMlRAEzOanQDwSIk3Ir7ftMNfVO6Ia5LNGI7RkGurEXFBSeOfFiCvcUn8e3hH4xu8wYUAD8xBiQ/9VOMebk/ItuENXktul0k2vdoizsf7oiRLzyIvUUnsOYPH+P7s5UGdXsjCoAfbLeEYfqaFCQO7OT2vYwBSaN64K6BnZA9bjOOfXpOhw7do2MAH9ljIzB3W6pHG7+xqJhwzCkeiS733CqoM+9QAHwQHhWKWUUjcMfPfNuIoRFWTF+dgvAo45+lQQHwkjXUgumrh6Jr33Z+jRPX5Rb8cso9GnXlOwqAFyQLw7MrfoXeg27XZLxfT78XksXYaxcpAF54bOEAJI3qodl49tgIdE9qr9l4vqAAeCh13oMYPFX7XXaPfh00H9MbFAAPDJrcByPmirmTTpvbIoWM6ykKgBsPjknA40sGChvf6G8CFIAWJCZ3xuS/DwaTxB2oXTrvFDa2JygAzeie1B5ZhcNgDbMIrWP0aWEKwE3E94rBzA3DERYpdvfMVY4DO74RWsMdCsB1YjvZMWfTKES1DRde68gn36LiAn0EBAx7bATmbBqJmHjx983iHFj/p93C67hDAajXcH6/Q88YXertXHEAx3cbf4tmCgAAa5gFmWtT/D6/76mD751F7qxdutRyx/TrAZjEMGX5ECQmd9al3pf/PoPXHt8KpU7VpZ47pg9A2l8H4IHUnrrU+nTNESx/dkfAbHzA5AEY/eJDQs7v38y7f/sv8ufsgocPa9eNaQMwaHIfDP9dkvA6nAOF8z7BVsc+4bV8YcoAiD6/30BxqXg74318mPu18Fq+Ml0A9Di/DwC1sgvL0rbgq+3fCK3jL1MFoNt9tyFzrfjz+86KGrw6ujggvue7Y5oAxPeKwayiEcKnXysuOLFoeBFKDn0vtI5WTBGAmPgozN44ElExYs/vlx67iEXDi/BDSZXQOloK+gD07N8ByZPuRmwnu9A6J/ecx5LUYlRfvCq0jtaCPgB9U8Q/EunrXSXIHrsZV6trhdfSGs0F+ElVOJaN39IqNz5AAfCbZGF4bm0KIuyt88k7QR+A/ZtPofT4RaE17hrQCXO3psL+k9b3/O2gD8Dxz0qxcOgG4WvvuvZthz/uGodbu0YLraO1oA8AAFwqrcbCYRtw+TtZaJ1b74jGvB1j0Ll3nNA6WjJFAACg7FQFlqQWCz9Ya3NbJF7YPhoJ/eOF1tGKaQIAAGe+KIPj0c1w1ShC69iiwzB38yjcP6K70DpaMFUAAODwRyV47YltUBWxE/PWMAum5Q5F8pN3C63jL9MFALj2zWBV1gfC60gWhidzBmHUC/2E1/KVKQMAAB+sOIj1fxa/LJsxYOTz/ZC+eKDwKWhfmDYAALBx4ed4J+cLXWoNnnoPprw1BJaQwPovD6xuDFDw+4/w8erDutR6aGwvzC4agfCowDlraPoAcA6snPY+Dr53Vpd6icmdkVk4DNZQsYtSPGX6AACAq1bB0glbcHLPeV3qJQ7shInZj+hSyx0KQL0aZx0Wj9iI/x0s16XegCcSA+JkEQWgEflyDZakFuu2omf0iw/pUqclFIDrXDxXjQVD1wufNwCAhP7xulyJ3BIKwE2UnarAq6OLcbW6TmgdxoDev9DmnoO+ogA04/T+Mjge3SR83iCui7HTxxSAFhz+qARvPP0OuCpu3iC6nU3Y2J6gALixZ8MJ/DNT3LzB1Spj1xJSADzwwYqD2DBfzLwB3SOolShaIGbe4JjBl49RALxQ8PzH2L3umGbjVZbLOL3vgmbj+YIC4AWucvxj8nZ89e43moy3LXu/8IUp7lAAvKTUqchJ2+r3vEHZqQq8t/yARl35jgLggxpnHV4ZudHnENTKLiydsAU1TrEnmjxBAfCRs6IGC1M2YP+WU179XmW5jAVD1wfM5eMBd3Hod2cqcLnMCWuY/60pdQrOHRX3sMYaZx2yx25G/3G9MO4vD7d473+ucny27hgK532CS6XVwnryFkuzOQLsvlWtk8Uqoc+QLnhgdE/c3jsO4VGhuFJVi0ul1Tj8YQn2bTqJCycrjG7zBizN5qgBEDhrlIieaiQGBM7+iOitSuJA4O2XiF4qJAAnje6CGOaExBk/anQXxCAMxyUAnxvdBzEGV9luiXG2EwB9FTQfrkrYJeU5M88zQJ/ro0jAYMDegurnyiQA4JznGd0Q0RfnLA+onwsIsVgLAFwxtCOiJ1mxutYC9QFYWZVRDvAVxvZE9MIY3iyonPk90Gg20MX5IgDir4YgRnMylb/S8MOPAVgjzyhhYAuM6YnohTM+f5Wcda7h5ybrAdrI0mIAh3TviujlQK2z8tXG/9AkAMt4Ro2kqKngaD33OyeecjIJ49bxl5pciHDDiqBVV2ccB/jTAALn2WbEXyrnmJhblXnk+hduuiQsT85aB2Ca8LaIPjifkS9n/utmLzW7JjDPmfkGuxYC2hO0XpwzPitPzlra3BsYd/Mkw3SbYwwYWwmg+QVvJBBVc44nm/vLb+A2AADwuD37Tq6iEEBvrbojQh1QLMrYgsqZbqf6PVoWnluVecQm2/qC80zQErJAJgN4ua1sSfJk4wMe7gEaS7PldITkms04+y2A1veEhOAkg2G5pPLFjU/yeMLrADSYZM+JcynqeM54GoD7fRqE+IMzYK/Kka9alTUN5/a95XMAGpsQtbSdVVWTucT6gbMEMN4VHHG4duBIS879U8uuHdCVg7EzjPGjqsr+I1nqduZWzfrO38H/D4NqdKbVrWw2AAAAAElFTkSuQmCC"
+      },
+      "level": "very high",
+      "access": {
+        "score": 81,
+        "level": "very high",
+        "raw": 167,
+        "parts": [
+          {
+            "category": "sites",
+            "severity": "critical",
+            "points": 45,
+            "share": 22
+          },
+          {
+            "category": "combinations",
+            "severity": "high",
+            "points": 40,
+            "share": 19
+          },
+          {
+            "category": "surface",
+            "severity": "high",
+            "points": 24,
+            "share": 12
+          },
+          {
+            "category": "permissions",
+            "severity": "medium",
+            "points": 50,
+            "share": 24
+          },
+          {
+            "category": "content-scripts",
+            "severity": "medium",
+            "points": 8,
+            "share": 4
+          }
+        ]
+      },
+      "code": {
+        "score": 36,
+        "level": "moderate",
+        "raw": 44,
+        "parts": [
+          {
+            "category": "behaviour",
+            "severity": "high",
+            "points": 40,
+            "share": 33
+          },
+          {
+            "category": "remote-code",
+            "severity": "low",
+            "points": 2,
+            "share": 2
+          },
+          {
+            "category": "network",
+            "severity": "low",
+            "points": 2,
+            "share": 1
+          }
+        ]
+      },
+      "decision": null,
+      "signature": {
+        "status": "store",
+        "signedBy": "Chrome Web Store",
+        "summary": "Signatures verified. Published through Chrome Web Store and unchanged since."
+      },
+      "source": {
+        "name": "ecnphlgnajanjnkcmbpancdjoidceilk.crx",
+        "kind": "crx",
+        "size": 8549558,
+        "sha256": "cd7dbef1bddce48c5d44cc0e11dccb8d671b34231ac693a37b16fb535dc29d60"
+      },
+      "listing": {
+        "store": "chrome",
+        "url": "https://chromewebstore.google.com/detail/ecnphlgnajanjnkcmbpancdjoidceilk",
+        "name": "Kami for Google Chrome™",
+        "publisher": null,
+        "users": "3,000,000",
+        "rating": "3.8",
+        "updated": null
+      },
+      "capabilities": [
+        "Read and change the pages you visit, on every site",
+        "Block or redirect requests, and change headers on sites it can reach, using rules",
+        "Act as a printer, which receives the documents being printed",
+        "Run code inside pages on the sites it can reach",
+        "See the address and title of every open tab",
+        "See every page visit as it happens",
+        "Watch network requests for the sites it can reach"
+      ],
+      "findings": [
+        {
+          "id": "sites-all",
+          "axis": "access",
+          "category": "sites",
+          "severity": "critical",
+          "points": 45,
+          "title": "Can reach every site you visit",
+          "detail": "This is standing access. The extension can read and change pages, and send requests with your sign-in cookies, on any matching site without asking again. A hijacked update would inherit it.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 3,
+              "column": 1260,
+              "offset": 1326,
+              "length": 10,
+              "excerpt": "…cript.css\",\"fonts/*.woff2\"],\"matches\":[\"<all_urls>\"]},{\"resources\":[\"hello\"],\"matches\":[\"https://*.kamihq.com/*\",\"https://*.kamipdf.com/*\",\"https://*.kami.systems/*\"]},{\"resources\"…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "combo-webrequest",
+          "axis": "access",
+          "category": "combinations",
+          "severity": "high",
+          "points": 20,
+          "title": "Can watch web traffic on every site",
+          "detail": "webRequest plus every site exposes the addresses, headers and submitted form data of nearly all browsing.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 3,
+              "column": 464,
+              "offset": 530,
+              "length": 12,
+              "excerpt": "…https://www.kamiapp.com\",\"permissions\":[\"webRequest\",\"tabs\",\"webNavigation\",\"contextMenus\",\"storage\",\"declarativeNetRequest\",\"scripting\",\"offscreen\",\"printerProvider\",\"sidePanel\"],…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "combo-scripting",
+          "axis": "access",
+          "category": "combinations",
+          "severity": "high",
+          "points": 20,
+          "title": "Can run code in any page on demand",
+          "detail": "The extension can inject scripts into any open page at any time, not only the scripts listed in its manifest.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 3,
+              "column": 549,
+              "offset": 615,
+              "length": 11,
+              "excerpt": "…enus\",\"storage\",\"declarativeNetRequest\",\"scripting\",\"offscreen\",\"printerProvider\",\"sidePanel\"],\"action\":{\"default_icon\":{\"19\":\"icon/icon19.png\",\"38\":\"icon/icon38.png\"},\"default_tit…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "oauth",
+          "axis": "access",
+          "category": "surface",
+          "severity": "high",
+          "points": 20,
+          "title": "Asks to sign in to Google Drive",
+          "detail": "It requests OAuth scopes that reach account data: https://www.googleapis.com/auth/drive, https://www.googleapis.com/auth/drive.install, https://www.googleapis.com/auth/userinfo.email, https://www.googleapis.com/auth/userinfo.profile, https://www.googleapis.com/auth/drive.readonly, https://www.googleapis.com/auth/classroom.courses and 2 more.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 3,
+              "column": 6050,
+              "offset": 6116,
+              "length": 8,
+              "excerpt": "…html\",\"host_permissions\":[\"<all_urls>\"],\"oauth2\":{\"client_id\":\"185741998891-boet3ik0ho58mic9ttbhbtl75bjekic5.apps.googleusercontent.com\",\"scopes\":[\"https://www.googleapis.com/auth/…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "rules-headers",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "high",
+          "points": 20,
+          "title": "Network rules remove website security headers",
+          "detail": "Built-in rules strip headers such as Content-Security-Policy or X-Frame-Options, which weakens every matching site's own protection.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "rules_global.json",
+              "line": null,
+              "column": null,
+              "offset": null,
+              "length": null,
+              "excerpt": "Rule 1: remove cross-origin-opener-policy"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:declarativeNetRequest",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can block or redirect requests, and change headers on sites it can reach",
+          "detail": "Block or redirect requests, and change headers on sites it can reach, using rules.",
+          "api": "declarativeNetRequest",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 3,
+              "column": 525,
+              "offset": 591,
+              "length": 23,
+              "excerpt": "…webNavigation\",\"contextMenus\",\"storage\",\"declarativeNetRequest\",\"scripting\",\"offscreen\",\"printerProvider\",\"sidePanel\"],\"action\":{\"default_icon\":{\"19\":\"icon/icon19.png\",\"38\":\"icon/i…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:printerProvider",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can act as a printer",
+          "detail": "Act as a printer, which receives the documents being printed.",
+          "api": "printerProvider",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 3,
+              "column": 573,
+              "offset": 639,
+              "length": 17,
+              "excerpt": "…tiveNetRequest\",\"scripting\",\"offscreen\",\"printerProvider\",\"sidePanel\"],\"action\":{\"default_icon\":{\"19\":\"icon/icon19.png\",\"38\":\"icon/icon38.png\"},\"default_title\":\"Kami - PDF and Docu…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:scripting",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can run code inside pages on the sites it can reach",
+          "detail": "Run code inside pages on the sites it can reach.",
+          "api": "scripting",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 3,
+              "column": 549,
+              "offset": 615,
+              "length": 11,
+              "excerpt": "…enus\",\"storage\",\"declarativeNetRequest\",\"scripting\",\"offscreen\",\"printerProvider\",\"sidePanel\"],\"action\":{\"default_icon\":{\"19\":\"icon/icon19.png\",\"38\":\"icon/icon38.png\"},\"default_tit…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:tabs",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can see the address and title of every open tab",
+          "detail": "See the address and title of every open tab.",
+          "api": "tabs",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 3,
+              "column": 477,
+              "offset": 543,
+              "length": 6,
+              "excerpt": "…amiapp.com\",\"permissions\":[\"webRequest\",\"tabs\",\"webNavigation\",\"contextMenus\",\"storage\",\"declarativeNetRequest\",\"scripting\",\"offscreen\",\"printerProvider\",\"sidePanel\"],\"action\":{\"de…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:webNavigation",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can see every page visit as it happens",
+          "detail": "See every page visit as it happens.",
+          "api": "webNavigation",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 3,
+              "column": 484,
+              "offset": 550,
+              "length": 15,
+              "excerpt": "…com\",\"permissions\":[\"webRequest\",\"tabs\",\"webNavigation\",\"contextMenus\",\"storage\",\"declarativeNetRequest\",\"scripting\",\"offscreen\",\"printerProvider\",\"sidePanel\"],\"action\":{\"default_i…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:webRequest",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "medium",
+          "points": 8,
+          "title": "Can watch network requests",
+          "detail": "Watch network requests for the sites it can reach.",
+          "api": "webRequest",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 3,
+              "column": 464,
+              "offset": 530,
+              "length": 12,
+              "excerpt": "…https://www.kamiapp.com\",\"permissions\":[\"webRequest\",\"tabs\",\"webNavigation\",\"contextMenus\",\"storage\",\"declarativeNetRequest\",\"scripting\",\"offscreen\",\"printerProvider\",\"sidePanel\"],…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "content-all",
+          "axis": "access",
+          "category": "content-scripts",
+          "severity": "medium",
+          "points": 8,
+          "title": "Runs its own code on every page",
+          "detail": "Content scripts load automatically on each matching page and can read what is shown and typed there.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 3,
+              "column": 2735,
+              "offset": 2801,
+              "length": 17,
+              "excerpt": "…und\":{\"service_worker\":\"background.js\"},\"content_scripts\":[{\"matches\":[\"<all_urls>\"],\"run_at\":\"document_idle\",\"js\":[\"content-scripts/browser_open_with_kami.js\"]},{\"matches\":[\"https…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "screen-capture",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "medium",
+          "points": 8,
+          "title": "Captures what is on screen",
+          "detail": "Screenshots or recordings of tabs can include anything visible. Check when it happens and where the image goes.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "background.js",
+              "line": 5,
+              "column": 6103,
+              "offset": 64286,
+              "length": 78,
+              "excerpt": "…xt`))}),io=async e=>new Promise((t,n)=>{chrome.tabs.captureVisibleTab(chrome.windows.WINDOW_ID_CURRENT,{format:`png`}).then(async n=>{let r=await fetch(n).then(async e=>e.blob()),{…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "permission:offscreen",
+          "axis": "access",
+          "category": "permissions",
+          "severity": "low",
+          "points": 2,
+          "title": "Can run hidden pages in the background",
+          "detail": "Run hidden pages in the background.",
+          "api": "offscreen",
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 3,
+              "column": 561,
+              "offset": 627,
+              "length": 11,
+              "excerpt": "…ge\",\"declarativeNetRequest\",\"scripting\",\"offscreen\",\"printerProvider\",\"sidePanel\"],\"action\":{\"default_icon\":{\"19\":\"icon/icon19.png\",\"38\":\"icon/icon38.png\"},\"default_title\":\"Kami -…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "external-connect",
+          "axis": "access",
+          "category": "surface",
+          "severity": "low",
+          "points": 2,
+          "title": "3 website patterns can send it messages",
+          "detail": "Pages on https://*.kamihq.com/*, https://*.kamipdf.com/* and https://*.kami.systems/* can message the extension directly. A flaw on one of those sites could reach the extension's permissions.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 3,
+              "column": 2282,
+              "offset": 2348,
+              "length": 24,
+              "excerpt": "…[\"<all_urls>\"],\"use_dynamic_url\":true}],\"externally_connectable\":{\"matches\":[\"https://*.kamihq.com/*\",\"https://*.kamipdf.com/*\",\"https://*.kami.systems/*\"]},\"commands\":{\"focus-kami…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "exposed-files",
+          "axis": "access",
+          "category": "surface",
+          "severity": "low",
+          "points": 2,
+          "title": "Any website can load some of its files",
+          "detail": "Pages can open schoology_page_script.js. That reveals the extension is installed, and framing an exposed page can trick users into clicking in it.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "manifest.json",
+              "line": 3,
+              "column": 1029,
+              "offset": 1095,
+              "length": 26,
+              "excerpt": "…orage\":{\"managed_schema\":\"schema.json\"},\"web_accessible_resources\":[{\"resources\":[\"images/tick.svg\",\"assets/google_classroom_styles.css\",\"assets/browser_open_with_kami_styles.css\",…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "external-message",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Accepts messages from other extensions or sites",
+          "detail": "Check that the handler confirms who is calling before it acts.",
+          "api": null,
+          "attack": null,
+          "count": 7,
+          "evidence": [
+            {
+              "path": "background.js",
+              "line": 1,
+              "column": 38914,
+              "offset": 38913,
+              "length": 47,
+              "excerpt": "…ndow_closed`)}return{start:async t=>{if(chrome.runtime.onMessageExternal.addListener(s),chrome.windows.onRemoved.addListener(c),n=await chrome.windows.create({url:r.toString(),type…"
+            },
+            {
+              "path": "background.js",
+              "line": 7,
+              "column": 27802,
+              "offset": 110044,
+              "length": 48,
+              "excerpt": "…leSchemeRequestDisabled=null;let e=ql();chrome.runtime.onMessageExternal.addListener(Zl),chrome.storage.local.onChanged.addListener(Ql),$l(),await e}async function Kl(){let e=await…"
+            },
+            {
+              "path": "background.js",
+              "line": 7,
+              "column": 31356,
+              "offset": 113598,
+              "length": 118,
+              "excerpt": "…new Date().getTime()}))})}function su(){chrome.runtime.onMessageExternal.addListener(function(e){typeof e==`object`&&e.type===`courseWorkInformation`&&cu(e)})}function cu(e){let t=…"
+            },
+            {
+              "path": "background.js",
+              "line": 7,
+              "column": 36755,
+              "offset": 118997,
+              "length": 48,
+              "excerpt": "…ovider.onPrintRequested.addListener(Bu),chrome.runtime.onConnectExternal.addListener(Vu)}var Fu=`kami`,Iu=new Map,Lu;async function Ru(e){Lu=await Hu(),console.debug(`[printer prov…"
+            },
+            {
+              "path": "background.js",
+              "line": 7,
+              "column": 42268,
+              "offset": 124510,
+              "length": 253,
+              "excerpt": "…ypes:[`xmlhttprequest`]})}function nd(){chrome.runtime.onConnectExternal.addListener(e=>{e.name===`download`&&e.onMessage.addListener(t=>{console.debug(`[downloader] onMessage`,t),…"
+            },
+            {
+              "path": "background.js",
+              "line": 7,
+              "column": 46855,
+              "offset": 129097,
+              "length": 77,
+              "excerpt": "…worker or background page`),nd(),lu()),chrome.runtime.onMessageExternal.addListener((e,t,n)=>{e.type===`ping`&&n()}),chrome.printerProvider&&Pu(),chrome.runtime.onUpdateAvailable&…"
+            },
+            {
+              "path": "chunks/offscreen-Cxyke1an.js",
+              "line": 1,
+              "column": 191,
+              "offset": 190,
+              "length": 252,
+              "excerpt": "…mise(t=>{setTimeout(t,e)})}function r(){chrome.runtime.onConnectExternal.addListener(e=>{e.name===`download`&&e.onMessage.addListener(t=>{console.debug(`[downloader] onMessage`,t),…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "dynamic-rules",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Changes network rules while running",
+          "detail": "Rules added at run time are not visible in the package. They can block, redirect or change requests.",
+          "api": null,
+          "attack": null,
+          "count": 5,
+          "evidence": [
+            {
+              "path": "background.js",
+              "line": 1,
+              "column": 47950,
+              "offset": 47949,
+              "length": 67,
+              "excerpt": "…(e=>e.id);async function Vi(){try{await chrome.declarativeNetRequest.updateDynamicRules({removeRuleIds:Bi}),console.debug(`[autoload] rules removed`)}catch(e){console.error(`[autol…"
+            },
+            {
+              "path": "background.js",
+              "line": 1,
+              "column": 48322,
+              "offset": 48321,
+              "length": 78,
+              "excerpt": "…ule for content-type header`);try{await chrome.declarativeNetRequest.updateDynamicRules({removeRuleIds:Bi,addRules:e}),console.debug(`[autoload] rules added`,e)}catch(e){console.er…"
+            },
+            {
+              "path": "background.js",
+              "line": 1,
+              "column": 48547,
+              "offset": 48546,
+              "length": 177,
+              "excerpt": "…nc function Ui(){let e=123456;try{await chrome.declarativeNetRequest.updateSessionRules({addRules:[{id:e,condition:{responseHeaders:[{header:`whatever`}],urlFilter:`|does_not_match…"
+            },
+            {
+              "path": "background.js",
+              "line": 1,
+              "column": 48966,
+              "offset": 48965,
+              "length": 68,
+              "excerpt": "…k`}}]}),!1}catch{return!0}finally{await chrome.declarativeNetRequest.updateSessionRules({removeRuleIds:[e]})}}var J=async(e,t=!1)=>{let{user:n}=await chrome.storage.local.get(`user…"
+            },
+            {
+              "path": "background.js",
+              "line": 1,
+              "column": 48757,
+              "offset": 48756,
+              "length": 176,
+              "excerpt": "…k`}}]})}catch{return!1}try{return await chrome.declarativeNetRequest.updateSessionRules({removeRuleIds:[e],addRules:[{id:e,condition:{responseHeaders:[],urlFilter:`|does_not_match_…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "request-headers",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Reads or changes request headers",
+          "detail": "Headers can carry sign-in tokens.",
+          "api": null,
+          "attack": null,
+          "count": 3,
+          "evidence": [
+            {
+              "path": "background.js",
+              "line": 7,
+              "column": 33893,
+              "offset": 116135,
+              "length": 126,
+              "excerpt": "…*/*`],types:[`main_frame`,`sub_frame`]};chrome.webRequest.onSendHeaders.addListener(function(e){_u[e.requestId]=e.requestHeaders},e,[`requestHeaders`,`extraHeaders`]),chrome.webReq…"
+            },
+            {
+              "path": "background.js",
+              "line": 7,
+              "column": 35665,
+              "offset": 117907,
+              "length": 155,
+              "excerpt": "…rCase().indexOf(`.pdf`)>0}function ku(){chrome.webRequest.onHeadersReceived.addListener(function(e){e.method===`GET`&&Ou(e)&&Cu(e)},{urls:[`<all_urls>`],types:[`main_frame`]},[`res…"
+            },
+            {
+              "path": "background.js",
+              "line": 7,
+              "column": 40394,
+              "offset": 122636,
+              "length": 600,
+              "excerpt": "…ble.`)}function Ku(){qu()}function qu(){chrome.webRequest.onHeadersReceived.addListener(function(e){let t=e.responseHeaders?.find(e=>e.name===`location`);if(!t?.value)return;let n=…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "html-sink",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Writes HTML built at run time",
+          "detail": "If page or server content reaches innerHTML unfiltered, it can lead to script injection. Common in ordinary code, so treat this as a pointer for manual review.",
+          "api": null,
+          "attack": null,
+          "count": 35,
+          "evidence": [
+            {
+              "path": "chunks/i18n-nFgJdYqE.js",
+              "line": 12,
+              "column": 1791,
+              "offset": 380190,
+              "length": 13,
+              "excerpt": "…null)throw Error(i(60));o?.__html!==n&&(e.innerHTML=n)}}break;case`multiple`:e.multiple=r&&typeof r!=`function`&&typeof r!=`symbol`;break;case`muted`:e.muted=r&&typeof r!=`function…"
+            },
+            {
+              "path": "chunks/i18n-nFgJdYqE.js",
+              "line": 12,
+              "column": 4703,
+              "offset": 383102,
+              "length": 13,
+              "excerpt": "…null)throw Error(i(60));o?.__html!==n&&(e.innerHTML=n)}}break;case`children`:if(typeof r==`string`)Zt(e,r);else if(typeof r==`number`||typeof r==`bigint`)Zt(e,``+r);else return;bre…"
+            },
+            {
+              "path": "companion_floatingk.js",
+              "line": 1,
+              "column": 9630,
+              "offset": 9629,
+              "length": 13,
+              "excerpt": "…cument.createElement(`template`);return t.innerHTML=e,n?t.content.firstChild.firstChild:r?t.firstChild:t.content.firstChild},o=t?()=>M(()=>document.importNode(i||=a(),!0)):()=>(i||…"
+            },
+            {
+              "path": "companion_lazy_markdown.js",
+              "line": 54,
+              "column": 12124,
+              "offset": 83918,
+              "length": 14,
+              "excerpt": "…ent(`i`);function mt(e){let t=`&`+e+`;`;pt.innerHTML=t;let n=pt.textContent;return n.charCodeAt(n.length-1)===59&&e!==`semi`?!1:n!==t&&n}function W(e,t,n,r){let i=e.length,a=0,o;if…"
+            },
+            {
+              "path": "companion_toolbar.js",
+              "line": 14,
+              "column": 1791,
+              "offset": 575693,
+              "length": 13,
+              "excerpt": "…null)throw Error(i(60));o?.__html!==n&&(e.innerHTML=n)}}break;case`multiple`:e.multiple=r&&typeof r!=`function`&&typeof r!=`symbol`;break;case`muted`:e.muted=r&&typeof r!=`function…"
+            },
+            {
+              "path": "companion_toolbar.js",
+              "line": 14,
+              "column": 4703,
+              "offset": 578605,
+              "length": 13,
+              "excerpt": "…null)throw Error(i(60));o?.__html!==n&&(e.innerHTML=n)}}break;case`children`:if(typeof r==`string`)nn(e,r);else if(typeof r==`number`||typeof r==`bigint`)nn(e,``+r);else return;bre…"
+            },
+            {
+              "path": "content-scripts/browser_open_with_kami.js",
+              "line": 1,
+              "column": 1222,
+              "offset": 1221,
+              "length": 13,
+              "excerpt": "…,n){let r=document.createElement(`div`);r.innerHTML=e;let i=r.children[0];r.removeChild(i),n.appendChild(i),i.addEventListener(`click`,function(e){n.removeChild(i),chrome.runtime.s…"
+            },
+            {
+              "path": "content-scripts/canvas.js",
+              "line": 57,
+              "column": 1051,
+              "offset": 11214,
+              "length": 13,
+              "excerpt": "…{let t=document.createElement(`div`);if(t.innerHTML=e,t.children.length!==1)throw Error(`htmlStringToElement must have exactly 1 root element`);let n=t.children[0];if(!n)throw Erro…"
+            },
+            {
+              "path": "content-scripts/canvas_new_assignment.js",
+              "line": 1,
+              "column": 7252,
+              "offset": 7251,
+              "length": 13,
+              "excerpt": "…cument.createElement(`template`);return t.innerHTML=e,n?t.content.firstChild.firstChild:r?t.firstChild:t.content.firstChild},o=t?()=>v(()=>document.importNode(i||=a(),!0)):()=>(i||…"
+            },
+            {
+              "path": "content-scripts/google_classroom.js",
+              "line": 1,
+              "column": 18046,
+              "offset": 18045,
+              "length": 40,
+              "excerpt": "…ard`);let r=document.createElement(`p`);r.innerHTML=t(`KamiIsAttachingYourFile`);let i=document.createElement(`p`);i.innerHTML=t(`PleaseKeepThisWindowOpenAndOnTop`);let a=document.…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "key-listener",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Listens for key presses",
+          "detail": "Most often used for keyboard shortcuts. It matters more in a script that runs on every page.",
+          "api": null,
+          "attack": null,
+          "count": 24,
+          "evidence": [
+            {
+              "path": "chunks/sidepanel-C8s_PIHF.js",
+              "line": 7,
+              "column": 5917,
+              "offset": 102075,
+              "length": 42,
+              "excerpt": "…addEventListener(`pointercancel`,ge,!0),document.addEventListener(`keydown`,me,!0),window.addEventListener(`blur`,ge),{getCachedSelection(e){let t=c.get(e);return t?ee(t):void 0},g…"
+            },
+            {
+              "path": "companion_floatingk.js",
+              "line": 2,
+              "column": 50746,
+              "offset": 273760,
+              "length": 38,
+              "excerpt": "…l:!0});let i=e=>{e.key===`Escape`&&t()};document.addEventListener(`keydown`,i),P(()=>{document.removeEventListener(`keydown`,i),r?.focus({preventScroll:!0})}),y1(`Floating Kami But…"
+            },
+            {
+              "path": "companion_floatingk.js",
+              "line": 2,
+              "column": 62494,
+              "offset": 285508,
+              "length": 38,
+              "excerpt": "…ng Kami Button`,{role:D()});let e=rg(I);document.addEventListener(`keydown`,L),P(()=>{e(),document.removeEventListener(`keydown`,L)})});function R(){let t=Math.abs(e().x-u().x),n=M…"
+            },
+            {
+              "path": "companion_google_docs.js",
+              "line": 10,
+              "column": 16020,
+              "offset": 92907,
+              "length": 35,
+              "excerpt": "…imeout(B),B=-1,V=e)},Ce=e=>{ve.has(e)||(e.addEventListener(`keydown`,xe,!0),e.addEventListener(`keydown`,Se,!0),ve.add(e))},we=()=>{let e=document.querySelector(Fn)?.contentDocumen…"
+            },
+            {
+              "path": "companion_google_docs.js",
+              "line": 10,
+              "column": 16056,
+              "offset": 92943,
+              "length": 35,
+              "excerpt": "…)||(e.addEventListener(`keydown`,xe,!0),e.addEventListener(`keydown`,Se,!0),ve.add(e))},we=()=>{let e=document.querySelector(Fn)?.contentDocument;e&&Ce(e)},Te=mr({onFlush:e=>{if(o=…"
+            },
+            {
+              "path": "companion_iframes.js",
+              "line": 3,
+              "column": 5914,
+              "offset": 84196,
+              "length": 42,
+              "excerpt": "….addEventListener(`pointercancel`,j,!0),document.addEventListener(`keydown`,ue,!0),window.addEventListener(`blur`,j),{getCachedSelection(e){let t=c.get(e);return t?S(t):void 0},get…"
+            },
+            {
+              "path": "companion_iframes.js",
+              "line": 16,
+              "column": 10757,
+              "offset": 101485,
+              "length": 40,
+              "excerpt": "…u.has(e.key)||Eu())}function wu(){vu||=(window.addEventListener(`keydown`,Cu,!0),window.addEventListener(`pointerdown`,Eu,!0),!0)}function Tu(e){e.removedText&&e.insertedText&&(wu(…"
+            },
+            {
+              "path": "companion_iframes.js",
+              "line": 16,
+              "column": 15368,
+              "offset": 106096,
+              "length": 41,
+              "excerpt": "…on r(){let t=e();return t&&Xu(t)}return document.addEventListener(`keydown`,n,!0),document.addEventListener(`pointerdown`,n,!0),{rememberWrite(){t=r()},isEcho(){let e=r(),n=t!==voi…"
+            },
+            {
+              "path": "companion_iframes.js",
+              "line": 16,
+              "column": 25887,
+              "offset": 116615,
+              "length": 35,
+              "excerpt": "…(r?.removeEventListener(`keydown`,i,!0),e?.addEventListener(`keydown`,i,!0),r=e)}function o(){n>0&&a()}return a(),window.addEventListener(`blur`,o),{setCount(e){n=e,e>0&&a()},clean…"
+            },
+            {
+              "path": "companion_iframes.js",
+              "line": 19,
+              "column": 65025,
+              "offset": 202985,
+              "length": 35,
+              "excerpt": "…e=o.textEventDocument();e&&e!==_&&(pe(),e.addEventListener(`keydown`,ue,!0),e.addEventListener(`keyup`,j,!0),_=e)}function pe(){_?.removeEventListener(`keydown`,ue,!0),_?.removeEve…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "eval",
+          "axis": "code",
+          "category": "remote-code",
+          "severity": "low",
+          "points": 2,
+          "title": "Runs text as code",
+          "detail": "eval or the Function constructor turns a string into running code. If that string can come from a server or a page, so can the behaviour. This extension's policy blocks it on its own pages, so these are probably unused library fallbacks.",
+          "api": null,
+          "attack": null,
+          "count": 11,
+          "evidence": [
+            {
+              "path": "companion_lazy_stemmer.js",
+              "line": 5,
+              "column": 7950,
+              "offset": 8207,
+              "length": 85,
+              "excerpt": "…ts()},e.DEBUG=!1,(function(){try{return Function(`import {GeneratorFunction} from \"std:iteration\"; return GeneratorFunction`)()}catch{return function(){}}})(),(function(){function…"
+            },
+            {
+              "path": "companion_lazy_stemmer.js",
+              "line": 5,
+              "column": 26953,
+              "offset": 27210,
+              "length": 85,
+              "excerpt": "…ts()},e.DEBUG=!1,(function(){try{return Function(`import {GeneratorFunction} from \"std:iteration\"; return GeneratorFunction`)()}catch{return function(){}}})(),(function(){function…"
+            },
+            {
+              "path": "companion_lazy_stemmer.js",
+              "line": 5,
+              "column": 51477,
+              "offset": 51734,
+              "length": 85,
+              "excerpt": "…ts()},e.DEBUG=!1,(function(){try{return Function(`import {GeneratorFunction} from \"std:iteration\"; return GeneratorFunction`)()}catch{return function(){}}})(),(function(){function…"
+            },
+            {
+              "path": "companion_lazy_stemmer.js",
+              "line": 5,
+              "column": 80565,
+              "offset": 80822,
+              "length": 85,
+              "excerpt": "…ts()},e.DEBUG=!1,(function(){try{return Function(`import {GeneratorFunction} from \"std:iteration\"; return GeneratorFunction`)()}catch{return function(){}}})(),(function(){function…"
+            },
+            {
+              "path": "companion_lazy_stemmer.js",
+              "line": 5,
+              "column": 116334,
+              "offset": 116591,
+              "length": 85,
+              "excerpt": "…ts()},e.DEBUG=!1,(function(){try{return Function(`import {GeneratorFunction} from \"std:iteration\"; return GeneratorFunction`)()}catch{return function(){}}})(),(function(){function…"
+            },
+            {
+              "path": "companion_lazy_stemmer.js",
+              "line": 5,
+              "column": 139323,
+              "offset": 139580,
+              "length": 85,
+              "excerpt": "…ts()},e.DEBUG=!1,(function(){try{return Function(`import {GeneratorFunction} from \"std:iteration\"; return GeneratorFunction`)()}catch{return function(){}}})(),(function(){function…"
+            },
+            {
+              "path": "companion_lazy_stemmer.js",
+              "line": 5,
+              "column": 169785,
+              "offset": 170042,
+              "length": 85,
+              "excerpt": "…ts()},e.DEBUG=!1,(function(){try{return Function(`import {GeneratorFunction} from \"std:iteration\"; return GeneratorFunction`)()}catch{return function(){}}})(),(function(){function…"
+            },
+            {
+              "path": "companion_lazy_stemmer.js",
+              "line": 5,
+              "column": 187745,
+              "offset": 188002,
+              "length": 85,
+              "excerpt": "…ts()},e.DEBUG=!1,(function(){try{return Function(`import {GeneratorFunction} from \"std:iteration\"; return GeneratorFunction`)()}catch{return function(){}}})(),(function(){function…"
+            },
+            {
+              "path": "companion_lazy_stemmer.js",
+              "line": 5,
+              "column": 217083,
+              "offset": 217340,
+              "length": 85,
+              "excerpt": "…ts()},e.DEBUG=!1,(function(){try{return Function(`import {GeneratorFunction} from \"std:iteration\"; return GeneratorFunction`)()}catch{return function(){}}})(),(function(){function…"
+            },
+            {
+              "path": "companion_lazy_stemmer.js",
+              "line": 5,
+              "column": 247661,
+              "offset": 247918,
+              "length": 85,
+              "excerpt": "…ts()},e.DEBUG=!1,(function(){try{return Function(`import {GeneratorFunction} from \"std:iteration\"; return GeneratorFunction`)()}catch{return function(){}}})(),(function(){function…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "message-no-origin",
+          "axis": "code",
+          "category": "behaviour",
+          "severity": "low",
+          "points": 2,
+          "title": "Accepts window messages without an obvious origin check",
+          "detail": "Any page or frame can post a message. The handler doesn't appear to check who sent it.",
+          "api": null,
+          "attack": null,
+          "count": 4,
+          "evidence": [
+            {
+              "path": "content-scripts/global.js",
+              "line": 1,
+              "column": 60328,
+              "offset": 60327,
+              "length": 249,
+              "excerpt": "…),document.head.appendChild(n)})}catch{}window.addEventListener(`message`,function(e){e.data.event_name===`kami-assignment-create`&&(e.data.old_external_tool_link_ids=Fr(document.b…"
+            },
+            {
+              "path": "content-scripts/google_classroom.js",
+              "line": 1,
+              "column": 17600,
+              "offset": 17599,
+              "length": 114,
+              "excerpt": "…ocument.body,{childList:!0,subtree:!0}),window.addEventListener(`message`,function(e){e.data.type===`kami-user-info-from-page`&&(I=e.data.userInfo,we())})}function R(){return I?.go…"
+            },
+            {
+              "path": "content-scripts/notablemain_bootstrap.js",
+              "line": 1,
+              "column": 181,
+              "offset": 180,
+              "length": 600,
+              "excerpt": "…rn e}}function n(){r(),i()}function r(){window.addEventListener(`message`,async e=>{if(e.data.type!==`download-blob-url`)return;let n=e.data.url;if(!n.includes(`chrome-extension://…"
+            },
+            {
+              "path": "content-scripts/notablemain_bootstrap.js",
+              "line": 1,
+              "column": 821,
+              "offset": 820,
+              "length": 232,
+              "excerpt": "…ge`)||`Unknown error`})}})}function i(){window.addEventListener(`message`,e=>{if(e.data.type!==`kami-ping`)return;let t=e.ports[0];if(!t)return;let n=chrome.runtime.getManifest();t…"
+            }
+          ],
+          "links": []
+        },
+        {
+          "id": "network-analytics",
+          "axis": "code",
+          "category": "network",
+          "severity": "low",
+          "points": 2,
+          "title": "Includes analytics or error reporting",
+          "detail": "Usage data is likely sent to a third party. Found: notify.bugsnag.com.",
+          "api": null,
+          "attack": null,
+          "count": 1,
+          "evidence": [
+            {
+              "path": "background.js",
+              "line": 7,
+              "column": 2705,
+              "offset": 84947,
+              "length": 27,
+              "excerpt": "https://notify.bugsnag.com/"
+            }
+          ],
+          "links": []
+        }
+      ],
+      "permissions": [
+        {
+          "name": "declarativeNetRequest",
+          "severity": "medium",
+          "summary": "Block or redirect requests, and change headers on sites it can reach, using rules.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "printerProvider",
+          "severity": "medium",
+          "summary": "Act as a printer, which receives the documents being printed.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        },
+        {
+          "name": "scripting",
+          "severity": "medium",
+          "summary": "Run code inside pages on the sites it can reach.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "tabs",
+          "severity": "medium",
+          "summary": "See the address and title of every open tab.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        },
+        {
+          "name": "webNavigation",
+          "severity": "medium",
+          "summary": "See every page visit as it happens.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "webRequest",
+          "severity": "medium",
+          "summary": "Watch network requests for the sites it can reach.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "offscreen",
+          "severity": "low",
+          "summary": "Run hidden pages in the background.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "contextMenus",
+          "severity": "info",
+          "summary": "Add items to the right-click menu.",
+          "optional": false,
+          "known": true,
+          "referenced": true
+        },
+        {
+          "name": "sidePanel",
+          "severity": "info",
+          "summary": "Show a side panel.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        },
+        {
+          "name": "storage",
+          "severity": "info",
+          "summary": "Save its own settings.",
+          "optional": false,
+          "known": true,
+          "referenced": null
+        }
+      ],
+      "hosts": [
+        {
+          "pattern": "<all_urls>",
+          "scope": "all",
+          "host": "every site",
+          "sensitive": null,
+          "from": "host permission"
+        },
+        {
+          "pattern": "<all_urls>",
+          "scope": "all",
+          "host": "every site",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "https://www.canva.com/design/*",
+          "scope": "site",
+          "host": "www.canva.com",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "https://*.instructure.com/*/assignments/*",
+          "scope": "site",
+          "host": "*.instructure.com",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "https://tealearn.instructure.com/courses/*/pages/*",
+          "scope": "site",
+          "host": "tealearn.instructure.com",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "https://*.instructure.com/*/assignments/*/edit*",
+          "scope": "site",
+          "host": "*.instructure.com",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "https://*.instructure.com/*/assignments/new*",
+          "scope": "site",
+          "host": "*.instructure.com",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "https://*.instructure.com/*/speed_grader*",
+          "scope": "site",
+          "host": "*.instructure.com",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "https://my.mheducation.com/*",
+          "scope": "site",
+          "host": "my.mheducation.com",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "https://classroom.google.com/*",
+          "scope": "site",
+          "host": "classroom.google.com",
+          "sensitive": "Google",
+          "from": "content script"
+        },
+        {
+          "pattern": "https://drive.google.com/picker*",
+          "scope": "site",
+          "host": "drive.google.com",
+          "sensitive": "Google Drive",
+          "from": "content script"
+        },
+        {
+          "pattern": "https://docs.google.com/document/d/*",
+          "scope": "site",
+          "host": "docs.google.com",
+          "sensitive": "Google Docs",
+          "from": "content script"
+        },
+        {
+          "pattern": "https://docs.google.com/presentation/d/*",
+          "scope": "site",
+          "host": "docs.google.com",
+          "sensitive": "Google Docs",
+          "from": "content script"
+        },
+        {
+          "pattern": "https://docs.google.com/spreadsheets/d/*",
+          "scope": "site",
+          "host": "docs.google.com",
+          "sensitive": "Google Docs",
+          "from": "content script"
+        },
+        {
+          "pattern": "https://docs.google.com/*",
+          "scope": "site",
+          "host": "docs.google.com",
+          "sensitive": "Google Docs",
+          "from": "content script"
+        },
+        {
+          "pattern": "https://drive.google.com/*",
+          "scope": "site",
+          "host": "drive.google.com",
+          "sensitive": "Google Drive",
+          "from": "content script"
+        },
+        {
+          "pattern": "https://*.kami.systems/web/*",
+          "scope": "site",
+          "host": "*.kami.systems",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "https://*.kamihq.com/web/*",
+          "scope": "site",
+          "host": "*.kamihq.com",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "https://*.kamipdf.com/web/*",
+          "scope": "site",
+          "host": "*.kamipdf.com",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "https://*.officeapps.live.com/*",
+          "scope": "site",
+          "host": "*.officeapps.live.com",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "https://*.onedrive.live.com/*",
+          "scope": "site",
+          "host": "*.onedrive.live.com",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "https://*.sharepoint.com/*/_layouts/15/Doc.aspx*",
+          "scope": "site",
+          "host": "*.sharepoint.com",
+          "sensitive": "SharePoint",
+          "from": "content script"
+        },
+        {
+          "pattern": "https://*.sharepoint.com/*/_layouts/15/doc.aspx*",
+          "scope": "site",
+          "host": "*.sharepoint.com",
+          "sensitive": "SharePoint",
+          "from": "content script"
+        },
+        {
+          "pattern": "https://*.sharepoint.com/*p*/r/*",
+          "scope": "site",
+          "host": "*.sharepoint.com",
+          "sensitive": "SharePoint",
+          "from": "content script"
+        },
+        {
+          "pattern": "https://*.sharepoint.com/*w*/r/*",
+          "scope": "site",
+          "host": "*.sharepoint.com",
+          "sensitive": "SharePoint",
+          "from": "content script"
+        },
+        {
+          "pattern": "https://onedrive.cloud.microsoft/*",
+          "scope": "site",
+          "host": "onedrive.cloud.microsoft",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "https://word.cloud.microsoft/*",
+          "scope": "site",
+          "host": "word.cloud.microsoft",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "https://app.peardeck.com/*",
+          "scope": "site",
+          "host": "app.peardeck.com",
+          "sensitive": null,
+          "from": "content script"
+        },
+        {
+          "pattern": "https://www.teacherspayteachers.com/**",
+          "scope": "site",
+          "host": "www.teacherspayteachers.com",
+          "sensitive": null,
+          "from": "content script"
+        }
+      ],
+      "contentScripts": [
+        {
+          "matches": [
+            "<all_urls>"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "content-scripts/browser_open_with_kami.js"
+          ],
+          "css": [],
+          "runAt": "document_idle",
+          "allFrames": false,
+          "world": "ISOLATED",
+          "scope": "all"
+        },
+        {
+          "matches": [
+            "https://www.canva.com/design/*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "content-scripts/canva.js"
+          ],
+          "css": [
+            "content-scripts/canva.css"
+          ],
+          "runAt": "document_idle",
+          "allFrames": true,
+          "world": "ISOLATED",
+          "scope": "site"
+        },
+        {
+          "matches": [
+            "https://*.instructure.com/*/assignments/*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "content-scripts/canvas.js"
+          ],
+          "css": [
+            "content-scripts/canvas.css"
+          ],
+          "runAt": "document_end",
+          "allFrames": false,
+          "world": "ISOLATED",
+          "scope": "site"
+        },
+        {
+          "matches": [
+            "https://tealearn.instructure.com/courses/*/pages/*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "content-scripts/canvas_bluebonnet.js"
+          ],
+          "css": [
+            "content-scripts/canvas_bluebonnet.css"
+          ],
+          "runAt": "document_idle",
+          "allFrames": false,
+          "world": "ISOLATED",
+          "scope": "site"
+        },
+        {
+          "matches": [
+            "https://*.instructure.com/*/assignments/*/edit*",
+            "https://*.instructure.com/*/assignments/new*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "content-scripts/canvas_new_assignment.js"
+          ],
+          "css": [],
+          "runAt": "document_idle",
+          "allFrames": false,
+          "world": "ISOLATED",
+          "scope": "site"
+        },
+        {
+          "matches": [
+            "https://*.instructure.com/*/speed_grader*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "content-scripts/canvas_speed_grader.js"
+          ],
+          "css": [],
+          "runAt": "document_idle",
+          "allFrames": false,
+          "world": "ISOLATED",
+          "scope": "site"
+        },
+        {
+          "matches": [
+            "https://my.mheducation.com/*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "content-scripts/companion_mcgraw_hill.js"
+          ],
+          "css": [],
+          "runAt": "document_end",
+          "allFrames": true,
+          "world": "ISOLATED",
+          "scope": "site"
+        },
+        {
+          "matches": [
+            "<all_urls>"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "content-scripts/global.js"
+          ],
+          "css": [],
+          "runAt": "document_end",
+          "allFrames": false,
+          "world": "ISOLATED",
+          "scope": "all"
+        },
+        {
+          "matches": [
+            "<all_urls>"
+          ],
+          "excludeMatches": [
+            "*://*.ads.adthrive.com/*",
+            "*://*.doubleclick.net/*",
+            "*://*.googlesyndication.com/*",
+            "*://*.imasdk.googleapis.com/*"
+          ],
+          "js": [
+            "content-scripts/global_all_frames.js"
+          ],
+          "css": [],
+          "runAt": "document_end",
+          "allFrames": true,
+          "world": "ISOLATED",
+          "scope": "all"
+        },
+        {
+          "matches": [
+            "https://classroom.google.com/*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "content-scripts/google_classroom.js",
+            "content-scripts/google_classroom_grading.js"
+          ],
+          "css": [
+            "content-scripts/google_classroom.css"
+          ],
+          "runAt": "document_idle",
+          "allFrames": true,
+          "world": "ISOLATED",
+          "scope": "site"
+        },
+        {
+          "matches": [
+            "https://drive.google.com/picker*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "content-scripts/google_classroom_picker.js"
+          ],
+          "css": [],
+          "runAt": "document_end",
+          "allFrames": true,
+          "world": "ISOLATED",
+          "scope": "site"
+        },
+        {
+          "matches": [
+            "https://docs.google.com/document/d/*",
+            "https://docs.google.com/presentation/d/*",
+            "https://docs.google.com/spreadsheets/d/*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "content-scripts/google_docs.js"
+          ],
+          "css": [],
+          "runAt": "document_idle",
+          "allFrames": true,
+          "world": "ISOLATED",
+          "scope": "site"
+        },
+        {
+          "matches": [
+            "https://docs.google.com/*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "content-scripts/google_docs_styles.js"
+          ],
+          "css": [
+            "content-scripts/google_docs_styles.css"
+          ],
+          "runAt": "document_idle",
+          "allFrames": true,
+          "world": "ISOLATED",
+          "scope": "site"
+        },
+        {
+          "matches": [
+            "https://drive.google.com/*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "content-scripts/google_drive.js"
+          ],
+          "css": [],
+          "runAt": "document_idle",
+          "allFrames": false,
+          "world": "ISOLATED",
+          "scope": "site"
+        },
+        {
+          "matches": [
+            "https://drive.google.com/*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "content-scripts/google_drive_iframe.js"
+          ],
+          "css": [],
+          "runAt": "document_idle",
+          "allFrames": true,
+          "world": "ISOLATED",
+          "scope": "site"
+        },
+        {
+          "matches": [
+            "https://*.kami.systems/web/*",
+            "https://*.kamihq.com/web/*",
+            "https://*.kamipdf.com/web/*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "content-scripts/notablemain_bootstrap.js"
+          ],
+          "css": [],
+          "runAt": "document_idle",
+          "allFrames": false,
+          "world": "ISOLATED",
+          "scope": "site"
+        },
+        {
+          "matches": [
+            "https://*.officeapps.live.com/*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "content-scripts/office365_inner.js"
+          ],
+          "css": [
+            "content-scripts/office365_inner.css"
+          ],
+          "runAt": "document_idle",
+          "allFrames": true,
+          "world": "ISOLATED",
+          "scope": "site"
+        },
+        {
+          "matches": [
+            "https://*.onedrive.live.com/*",
+            "https://*.sharepoint.com/*/_layouts/15/Doc.aspx*",
+            "https://*.sharepoint.com/*/_layouts/15/doc.aspx*",
+            "https://*.sharepoint.com/*p*/r/*",
+            "https://*.sharepoint.com/*w*/r/*",
+            "https://onedrive.cloud.microsoft/*",
+            "https://word.cloud.microsoft/*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "content-scripts/office365_outer.js"
+          ],
+          "css": [],
+          "runAt": "document_idle",
+          "allFrames": false,
+          "world": "ISOLATED",
+          "scope": "site"
+        },
+        {
+          "matches": [
+            "https://app.peardeck.com/*"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "content-scripts/peardeck.js"
+          ],
+          "css": [],
+          "runAt": "document_end",
+          "allFrames": false,
+          "world": "ISOLATED",
+          "scope": "site"
+        },
+        {
+          "matches": [
+            "https://www.teacherspayteachers.com/**"
+          ],
+          "excludeMatches": [],
+          "js": [
+            "content-scripts/teachers_pay_teachers.js"
+          ],
+          "css": [
+            "content-scripts/teachers_pay_teachers.css"
+          ],
+          "runAt": "document_idle",
+          "allFrames": false,
+          "world": "ISOLATED",
+          "scope": "site"
+        }
+      ],
+      "csp": [
+        {
+          "scope": "extension pages",
+          "declared": true,
+          "raw": "script-src 'self'; object-src 'self'; connect-src http: https: data: blob: filesystem: file:;",
+          "directives": [
+            {
+              "name": "script-src",
+              "values": [
+                "'self'"
+              ]
+            },
+            {
+              "name": "object-src",
+              "values": [
+                "'self'"
+              ]
+            },
+            {
+              "name": "connect-src",
+              "values": [
+                "http:",
+                "https:",
+                "data:",
+                "blob:",
+                "filesystem:",
+                "file:"
+              ]
+            }
+          ]
+        }
+      ],
+      "endpoints": [
+        {
+          "host": "api-staging.kamihq.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://api-staging.kamihq.com/"
+          ],
+          "files": [
+            "content-scripts/google_classroom.js"
+          ]
+        },
+        {
+          "host": "api-test.kamihq.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://api-test.kamihq.com/"
+          ],
+          "files": [
+            "content-scripts/google_classroom.js"
+          ]
+        },
+        {
+          "host": "api.kamihq.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://api.kamihq.com/"
+          ],
+          "files": [
+            "background.js",
+            "chunks/base-CBezbCI8.js",
+            "companion_floatingk.js"
+          ]
+        },
+        {
+          "host": "api.local.kamipdf.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://api.local.kamipdf.com/"
+          ],
+          "files": [
+            "content-scripts/google_classroom.js"
+          ]
+        },
+        {
+          "host": "app.bookcreator.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://app.bookcreator.com/sign-in/teacher"
+          ],
+          "files": [
+            "chunks/popup-B-cNVQH9.js",
+            "companion_toolbar.js"
+          ]
+        },
+        {
+          "host": "app.peardeck.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://app.peardeck.com/*"
+          ],
+          "files": [
+            "content-scripts/peardeck.js"
+          ]
+        },
+        {
+          "host": "app.schoology.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://app.schoology.com/login"
+          ],
+          "files": [
+            "schoology_page_script.js"
+          ]
+        },
+        {
+          "host": "asset-cdn.schoology.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://asset-cdn.schoology.com/sites/all/modules/schoology_core/s_course/s_course_unified_ui.css",
+            "https://asset-cdn.schoology.com/sites/all/modules/schoology_core/s_grades/s_grade_item/s_grade_item_assignment_submission.css"
+          ],
+          "files": [
+            "content-scripts/global.js",
+            "schoology_page_script.js"
+          ]
+        },
+        {
+          "host": "base-ui.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://base-ui.com/production-error"
+          ],
+          "files": [
+            "chunks/i18n-nFgJdYqE.js",
+            "companion_floatingk.js",
+            "companion_toolbar.js"
+          ]
+        },
+        {
+          "host": "classroom.google.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://classroom.google.com/c/",
+            "https://classroom.google.com/u/",
+            "https://classroom.google.com/",
+            "https://classroom.google.com/*"
+          ],
+          "files": [
+            "content-scripts/google_classroom.js",
+            "content-scripts/google_classroom_grading.js",
+            "content-scripts/google_classroom_picker.js"
+          ]
+        },
+        {
+          "host": "docs.google.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://docs.google.com/",
+            "https://docs.google.com/document/*",
+            "https://docs.google.com/forms/d/e/1FAIpQLSeo4EIhPsel2EkOJjOMj03wQAVv8xbKMJl6G6CtADO4NIa5zQ/viewform?usp=dialog",
+            "https://docs.google.com/document",
+            "https://docs.google.com/presentation"
+          ],
+          "files": [
+            "background.js",
+            "chunks/events-gO9fEF_x.js",
+            "chunks/management-DgKxu2zr.js"
+          ]
+        },
+        {
+          "host": "drive-thirdparty.googleusercontent.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://drive-thirdparty.googleusercontent.com/16/type/application/pdf"
+          ],
+          "files": [
+            "content-scripts/google_classroom_picker.js"
+          ]
+        },
+        {
+          "host": "drive.google.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://drive.google.com/",
+            "https://drive.google.com/open?id=",
+            "https://drive.google.com/uc?id=",
+            "https://drive.google.com/picker*",
+            "https://drive.google.com/*"
+          ],
+          "files": [
+            "companion_toolbar.js",
+            "content-scripts/google_classroom.js",
+            "content-scripts/google_classroom_picker.js"
+          ]
+        },
+        {
+          "host": "github.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://github.com/birchill/bugsnag-zero",
+            "https://github.com/markedjs/marked",
+            "https://github.com/syntax-tree/hast-util-to-jsx-runtime"
+          ],
+          "files": [
+            "background.js",
+            "chunks/i18n-nFgJdYqE.js",
+            "companion_iframes.js"
+          ]
+        },
+        {
+          "host": "help.kamiapp.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://help.kamiapp.com/companion-help-center",
+            "https://help.kamiapp.com/en/articles/8216007-how-to-use-kami-class-view-with-canvas",
+            "https://help.kamiapp.com/en/articles/8346502-how-to-use-kami-s-publish-changes-feature-in-canvas",
+            "https://help.kamiapp.com/en/articles/6131746-creating-kami-assignments-in-canvas",
+            "https://help.kamiapp.com/en/articles/6264795-how-to-use-class-view-with-google-classroom"
+          ],
+          "files": [
+            "chunks/management-DgKxu2zr.js",
+            "companion_toolbar.js",
+            "content-scripts/canvas.js"
+          ]
+        },
+        {
+          "host": "help.kamihq.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://help.kamihq.com/schoology/using-kamis-schoology-integration"
+          ],
+          "files": [
+            "schoology_page_script.js"
+          ]
+        },
+        {
+          "host": "hub.kamihq.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://hub.kamihq.com/"
+          ],
+          "files": [
+            "chunks/management-DgKxu2zr.js",
+            "companion_toolbar.js"
+          ]
+        },
+        {
+          "host": "ircdname.azureedge.net",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://ircdname.azureedge.net/permanent-static-resources/immersive-reader-icon.svg"
+          ],
+          "files": [
+            "companion_toolbar.js"
+          ]
+        },
+        {
+          "host": "lh3.google.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://lh3.google.com/u/0/d/"
+          ],
+          "files": [
+            "content-scripts/google_classroom_picker.js"
+          ]
+        },
+        {
+          "host": "marked.js.org",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://marked.js.org/"
+          ],
+          "files": [
+            "companion_lazy_markdown.js"
+          ]
+        },
+        {
+          "host": "my.mheducation.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://my.mheducation.com/*"
+          ],
+          "files": [
+            "content-scripts/companion_mcgraw_hill.js"
+          ]
+        },
+        {
+          "host": "notify.bugsnag.com",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "analytics"
+          ],
+          "urls": [
+            "https://notify.bugsnag.com/"
+          ],
+          "files": [
+            "background.js",
+            "chunks/i18n-nFgJdYqE.js",
+            "companion_iframes.js"
+          ]
+        },
+        {
+          "host": "onedrive.cloud.microsoft",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://onedrive.cloud.microsoft/*"
+          ],
+          "files": [
+            "content-scripts/office365_outer.js"
+          ]
+        },
+        {
+          "host": "storage.googleapis.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://storage.googleapis.com/companion-large-graphic-assets/print-to-kami.mp4"
+          ],
+          "files": [
+            "companion_toolbar.js"
+          ]
+        },
+        {
+          "host": "tealearn.instructure.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://tealearn.instructure.com/courses/*/pages/*"
+          ],
+          "files": [
+            "content-scripts/canvas_bluebonnet.js"
+          ]
+        },
+        {
+          "host": "tools.kamihq.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://tools.kamihq.com/"
+          ],
+          "files": [
+            "background.js",
+            "chunks/base-CBezbCI8.js",
+            "companion_floatingk.js"
+          ]
+        },
+        {
+          "host": "web.kamihq.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://web.kamihq.com/",
+            "https://web.kamihq.com/web/images/icon128.png"
+          ],
+          "files": [
+            "background.js",
+            "chunks/base-CBezbCI8.js",
+            "companion_floatingk.js"
+          ]
+        },
+        {
+          "host": "word.cloud.microsoft",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://word.cloud.microsoft/*"
+          ],
+          "files": [
+            "content-scripts/office365_outer.js"
+          ]
+        },
+        {
+          "host": "www.canva.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.canva.com/_ajax/export/",
+            "https://www.canva.com/_ajax/csrf3/",
+            "https://www.canva.com/_ajax/ripple/",
+            "https://www.canva.com/_ajax/",
+            "https://www.canva.com/design/*"
+          ],
+          "files": [
+            "content-scripts/canva.js"
+          ]
+        },
+        {
+          "host": "www.google.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.google.com/"
+          ],
+          "files": [
+            "background.js"
+          ]
+        },
+        {
+          "host": "www.kamiapp.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.kamiapp.com/library",
+            "https://www.kamiapp.com/kami-companion",
+            "https://www.kamiapp.com/kami-companion/",
+            "https://www.kamiapp.com/products/kami-coach/"
+          ],
+          "files": [
+            "background.js",
+            "chunks/base-CBezbCI8.js",
+            "chunks/popup-B-cNVQH9.js"
+          ]
+        },
+        {
+          "host": "www.teacherspayteachers.com",
+          "called": false,
+          "listed": false,
+          "flags": [],
+          "urls": [
+            "https://www.teacherspayteachers.com/**"
+          ],
+          "files": [
+            "content-scripts/teachers_pay_teachers.js"
+          ]
+        },
+        {
+          "host": "react.dev",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "https://react.dev/errors/"
+          ],
+          "files": [
+            "chunks/i18n-nFgJdYqE.js",
+            "companion_floatingk.js",
+            "companion_toolbar.js"
+          ]
+        },
+        {
+          "host": "www.w3.org",
+          "called": false,
+          "listed": false,
+          "flags": [
+            "reference"
+          ],
+          "urls": [
+            "http://www.w3.org/2000/svg",
+            "http://www.w3.org/1999/xlink",
+            "http://www.w3.org/1998/Math/MathML",
+            "http://www.w3.org/XML/1998/namespace"
+          ],
+          "files": [
+            "images/book-creator-product-icon.svg",
+            "images/companion-landing.svg",
+            "images/highlights-empty.svg"
+          ]
+        }
+      ],
+      "libraries": [],
+      "files": [
+        {
+          "path": "_locales/af/messages.json",
+          "size": 38797,
+          "sha256": "dc404b52bea2aca830dc845254dc36abf0c2f70a77874ad52cdb633fedac03e3"
+        },
+        {
+          "path": "_locales/de/messages.json",
+          "size": 40413,
+          "sha256": "b8e5055636427b237c5228b1f64b6a81fa039648c2aacc3d511c49735d78e5ca"
+        },
+        {
+          "path": "_locales/en/messages.json",
+          "size": 43915,
+          "sha256": "04edda1a19c599d8527f46169b4e3b7f667118d93f8580cff871c91e501bb862"
+        },
+        {
+          "path": "_locales/es/messages.json",
+          "size": 40605,
+          "sha256": "adab12fe476b7c01ff7a38c2415ae1a549fd72cefcdbe11c0538d5014a6a4cf3"
+        },
+        {
+          "path": "_locales/fr/messages.json",
+          "size": 41383,
+          "sha256": "7bbe7199a53df7a95c85873a9a7ae1b6759acf3c9f5234096ee8f66a7068771c"
+        },
+        {
+          "path": "_locales/it/messages.json",
+          "size": 40175,
+          "sha256": "db9950477cc1d289c5a3dabe2d059f3528ae20cf4f13ec7352b070063e197fe3"
+        },
+        {
+          "path": "_locales/nl/messages.json",
+          "size": 39949,
+          "sha256": "ce7e891e7f05845c426dc7405e0ed5488117bb0eed3413a4bf36100e6c6e0882"
+        },
+        {
+          "path": "_locales/uk/messages.json",
+          "size": 49589,
+          "sha256": "54c23ccdeb7f9b42ded93c2f9dafa34c0e971ed33cd77689e68fef13af52f1fe"
+        },
+        {
+          "path": "_metadata/verified_contents.json",
+          "size": 16781,
+          "sha256": "096a91af9c36386e9a853d2e7f31052cf0423c86b6828e5a9b761c0a4542321c"
+        },
+        {
+          "path": "assets/browser_open_with_kami_styles.css",
+          "size": 448,
+          "sha256": "79448e18ca0bee606c94a41d9c45451f5434bc15c5a5815ed8d338c4a99e94c6"
+        },
+        {
+          "path": "assets/companion_floatingk.css",
+          "size": 4031,
+          "sha256": "33b086f80d69fd43c162cfbd3c67ee48b117ba6db3522c7808fa8bf42c8d09c7"
+        },
+        {
+          "path": "assets/companion_iframes.css",
+          "size": 2622,
+          "sha256": "e68b4a6e74bdd79293a7812858d6af3b01ec1c3dea07ceca823a248e46403020"
+        },
+        {
+          "path": "assets/companion_toolbar.css",
+          "size": 4031,
+          "sha256": "33b086f80d69fd43c162cfbd3c67ee48b117ba6db3522c7808fa8bf42c8d09c7"
+        },
+        {
+          "path": "assets/google_classroom_styles.css",
+          "size": 11467,
+          "sha256": "8da2d3331662943a1ef58c207ed9633174f0b9482453f56e7716fafd8566626e"
+        },
+        {
+          "path": "assets/Mulish-VariableFont-BcRJTg5p.woff2",
+          "size": 77172,
+          "sha256": "2cf8e30575d4e223584a218daad3440aff253fbb60665aed6d9846d57c1f2f09"
+        },
+        {
+          "path": "assets/popup-HL6s7gUv.css",
+          "size": 3473,
+          "sha256": "feb802d6f8d0b180e3a06db6c7ef101e07e852e016c7022d8679a37a946a3bc8"
+        },
+        {
+          "path": "assets/schoology_page_script.css",
+          "size": 3094,
+          "sha256": "2a7880071a2f4e68351957175dded068a713df16f7b8b885ce22ad3a0bd62bc8"
+        },
+        {
+          "path": "assets/sidepanel-C5TNByGh.css",
+          "size": 64969,
+          "sha256": "37e85eb3dec3827562a1cb05cb75bbc6e562883fb68c2a14ad35f9d61c60c889"
+        },
+        {
+          "path": "assets/update_check-DdL8LkFJ.css",
+          "size": 47473,
+          "sha256": "7e2ab8dbae239dc9ab5127f414cd275131bb050aceaf9cc29cfb8e667e3f6cbd"
+        },
+        {
+          "path": "background.js",
+          "size": 129697,
+          "sha256": "e8bc748bcabcf5a2dd3bd591ac48cbe9affc4bb8001cadfd1259efce11c7deea"
+        },
+        {
+          "path": "canvas_form_redirect.html",
+          "size": 402,
+          "sha256": "2a3fea7ae9cfb92ff1d87825a3c435105000752b794239852cb1a265c1faccd2"
+        },
+        {
+          "path": "chunks/base-CBezbCI8.js",
+          "size": 313,
+          "sha256": "9d3053bdac6d065e50cada5d11b10e33dfd852a7e20802c24ddbb6ab44724d8d"
+        },
+        {
+          "path": "chunks/canvas_form_redirect-DCYwVTc1.js",
+          "size": 507,
+          "sha256": "c0ade2d835aafb2946cb26588f3d4b9cb7cd628ea9b0158222b1bc4873ea8d7c"
+        },
+        {
+          "path": "chunks/events-gO9fEF_x.js",
+          "size": 5960,
+          "sha256": "ca3ff638ec8f2aa14ab36e3918d0ec08f43b86000b85ecb4492f899ab9a411d4"
+        },
+        {
+          "path": "chunks/i18n-nFgJdYqE.js",
+          "size": 462096,
+          "sha256": "7019f587940f3f8f9d096baa55896f80213c811b083efc9dbeea747d9dc57480"
+        },
+        {
+          "path": "chunks/KamiLogo-DioxjGp6.js",
+          "size": 3468,
+          "sha256": "1a67c73fae3d9c517a23f603cf65716f35b8c6887f77a9897b5e4a1efed155c6"
+        },
+        {
+          "path": "chunks/management-DgKxu2zr.js",
+          "size": 67898,
+          "sha256": "8bf73a7ae174b082e3344bab77b6e88f0dd860a4f40000caf954cd1c82d1c398"
+        },
+        {
+          "path": "chunks/modulepreload-polyfill-P2Xu9kJm.js",
+          "size": 670,
+          "sha256": "418c206484b89b68ef5f067277831e583fc9193a62aadf4de269acaaeb12a85f"
+        },
+        {
+          "path": "chunks/offscreen-Cxyke1an.js",
+          "size": 3750,
+          "sha256": "cc9cb48d6b7879d5773d0c045652df75573fe1108909d37156c10a3d618931c6"
+        },
+        {
+          "path": "chunks/options-DQfjO6Oc.js",
+          "size": 129,
+          "sha256": "214d7e0acc44acd72c8b4eab1bdc39db2ed6237c20bf8cc6aa8c5a3d85c82831"
+        },
+        {
+          "path": "chunks/popup-B-cNVQH9.js",
+          "size": 59006,
+          "sha256": "b1a77ebe5b281306541767908c2834c23d9634e9e43cad4ae94d4d6b8adf9227"
+        },
+        {
+          "path": "chunks/sidepanel-C8s_PIHF.js",
+          "size": 167501,
+          "sha256": "51949f37844c7e25a923fd1be99377efe575379a8260b4e3a36e82d8ed31b089"
+        },
+        {
+          "path": "chunks/types-BuVbu89N.js",
+          "size": 145,
+          "sha256": "375a5ca99a745f465e2ce90ec756cb5e9c51fbcd06606a2b0b8190897c8fb7e0"
+        },
+        {
+          "path": "chunks/update_check-BdiXRDLM.js",
+          "size": 4046,
+          "sha256": "d3600d5650056a3acecf7e639c1caf9199f5dfd5fcef26b3677ad82db053d175"
+        },
+        {
+          "path": "companion_floatingk.js",
+          "size": 290073,
+          "sha256": "9492452b207bdad8aa999d3b448c6bbced96cf5173ec0bec8a38b391f3932591"
+        },
+        {
+          "path": "companion_google_docs.js",
+          "size": 98769,
+          "sha256": "b2416716e6e5096eaa31001fc3b58dc856406e4c5cf17c21b639982b6b49f5cc"
+        },
+        {
+          "path": "companion_iframes.js",
+          "size": 258867,
+          "sha256": "a06dd411067edc0d55961af6feab39249b62c37f5f3e7206e7e509fef8b0b252"
+        },
+        {
+          "path": "companion_immersive_reader_analytics.js",
+          "size": 31287,
+          "sha256": "458fda4e8afa569a248b9086d3e0cc010e400bb34734c7e1cf4b7830c25db9ba"
+        },
+        {
+          "path": "companion_lazy_languages.js",
+          "size": 259790,
+          "sha256": "5971b95d36d2e4e0fbb4229678a4a440c7c5214b5b2f7b414c529edc986debe2"
+        },
+        {
+          "path": "companion_lazy_markdown.js",
+          "size": 169804,
+          "sha256": "2dd4002aa72ddc77fc62398b44c447be5bf09225677a5a1bfab3b949e2c0078c"
+        },
+        {
+          "path": "companion_lazy_predictive_text.js",
+          "size": 418320,
+          "sha256": "86fb52cf1319bb39b695c88e2ec63ddc00e0145c9e87c7f16d44215c0731b069"
+        },
+        {
+          "path": "companion_lazy_stemmer.js",
+          "size": 2060038,
+          "sha256": "ea2a4fbb631b59b28e88f0ac0dffa75f8e971c8ddea802778a4ca6cdd2d8b70f"
+        },
+        {
+          "path": "companion_pdftron.js",
+          "size": 68853,
+          "sha256": "94d9ccda4c4bf9b96699f15c31cb70026e51df7f193b1e26bfa61155bc3aed66"
+        },
+        {
+          "path": "companion_toolbar.js",
+          "size": 1428231,
+          "sha256": "3da7f9f0798dfff3e830b0d2434210e98437f3259d06bc8d66907b87efe4d955"
+        },
+        {
+          "path": "content-scripts/browser_open_with_kami.js",
+          "size": 5799,
+          "sha256": "d724ed66a20a8c52fef9afb5233f60b18c4132e45779130e43e9f14705a4160b"
+        },
+        {
+          "path": "content-scripts/canva.css",
+          "size": 227,
+          "sha256": "d1fd192e0fb5b02f3c4883267c0027678055519ecde09951c225f2c328738a69"
+        },
+        {
+          "path": "content-scripts/canva.js",
+          "size": 14994,
+          "sha256": "bcacee33792b3b4e9231bb001a5466543393f6640a975a41ef8bb0ff4817b044"
+        },
+        {
+          "path": "content-scripts/canvas_bluebonnet.css",
+          "size": 1750,
+          "sha256": "64f9d704f312ac4db7cad1939952ae40ed4313f6f38ea9fbcbe4995ff52cf6cc"
+        },
+        {
+          "path": "content-scripts/canvas_bluebonnet.js",
+          "size": 8675,
+          "sha256": "c3d256a13a7a9d67a14d2847aea2c8b7c3ec285571057726c96bb9310a5716e9"
+        },
+        {
+          "path": "content-scripts/canvas_new_assignment.js",
+          "size": 29738,
+          "sha256": "cbb0fd6047e052791578cfc532b596c37c4a49c4fc67a7fa95b1b6ed7ca8db5d"
+        },
+        {
+          "path": "content-scripts/canvas_speed_grader.js",
+          "size": 4214,
+          "sha256": "f76213a99b9e57a3731e33daf29f42c7ee359006c8d45d12c07718cdc2a366c4"
+        },
+        {
+          "path": "content-scripts/canvas.css",
+          "size": 3688,
+          "sha256": "b2028c2aab67521dd324d89fa5afe2189dfdee6cff02ab3fae634b01586fa9e3"
+        },
+        {
+          "path": "content-scripts/canvas.js",
+          "size": 15155,
+          "sha256": "c422b10d97fd5bca4cff8df32f03be5cd690f389ed6d115ebb56f30800cc6085"
+        },
+        {
+          "path": "content-scripts/companion_google_docs_canvas_intercepts.js",
+          "size": 4381,
+          "sha256": "b6d96dac232f2ee79fe1c42a37759fb4e7d89641f3a720f82c257e2d243ba7db"
+        },
+        {
+          "path": "content-scripts/companion_google_docs_harvester.js",
+          "size": 80054,
+          "sha256": "eed37e8d4748136549bef7280216ef979906c9849ffe9e12b9eceffade7e9f49"
+        },
+        {
+          "path": "content-scripts/companion_mcgraw_hill.js",
+          "size": 39764,
+          "sha256": "0be3273831c07f0f5888a318b34e313b8d20f662d0122aff2fc7ee84c0b66825"
+        },
+        {
+          "path": "content-scripts/global_all_frames.js",
+          "size": 39925,
+          "sha256": "b45c07d7d3da5af7a5fe7123ace23c36de2600d9cc619ba63aebf328b48882e1"
+        },
+        {
+          "path": "content-scripts/global.js",
+          "size": 65408,
+          "sha256": "d654a2d8e9000a15cbfa37e5e02cba080f6cb3bd63e87a9570bd83fdec6431ac"
+        },
+        {
+          "path": "content-scripts/google_classroom_grading.js",
+          "size": 12450,
+          "sha256": "5cb07e591e88cd273d1a249455e325945b71047778574c8c44e606327707e5e5"
+        },
+        {
+          "path": "content-scripts/google_classroom_picker.js",
+          "size": 5085,
+          "sha256": "5bc95a456699bd7d945f8ef87034ab7443ef63e84efc6756cad2a7e6c3553f16"
+        },
+        {
+          "path": "content-scripts/google_classroom.css",
+          "size": 13754,
+          "sha256": "4d898c5cfa83da632ee8c3dbefc7ae915c134e86b42a276219d6dc4935a62d92"
+        },
+        {
+          "path": "content-scripts/google_classroom.js",
+          "size": 48949,
+          "sha256": "81747a5abafbd8dcfa88b723d1f3711adfd5e90c747b3ee9790db944898dddd0"
+        },
+        {
+          "path": "content-scripts/google_docs_styles.css",
+          "size": 605,
+          "sha256": "d45a7a004df6f79ddaaea976b123dbd168dd10710fe807a2d11e27e093606349"
+        },
+        {
+          "path": "content-scripts/google_docs_styles.js",
+          "size": 3465,
+          "sha256": "d86b33c79331fb9cf048cbf3437798ded2fdeca7fade0c616187d7e9f95252f0"
+        },
+        {
+          "path": "content-scripts/google_docs.js",
+          "size": 8624,
+          "sha256": "eef971d70d1e5241799c79d19015363a012c4bdce110c8a92ab9a7e1838a719f"
+        },
+        {
+          "path": "content-scripts/google_drive_iframe.js",
+          "size": 9223,
+          "sha256": "fdf73c8a3ddc70ea8c9778bbebe602548b9085beb308519cc07bda1293b9c8d5"
+        },
+        {
+          "path": "content-scripts/google_drive.js",
+          "size": 17257,
+          "sha256": "3aa1048cec8486c6bacc982fa62035b9c4a156a483f75b0f00ec1426bfc41d18"
+        },
+        {
+          "path": "content-scripts/notablemain_bootstrap.js",
+          "size": 4566,
+          "sha256": "789efa8afcf1b6c5d247963b39e9add87e07ab4697e86d62e7502ef0e30f04d1"
+        },
+        {
+          "path": "content-scripts/office365_inner.css",
+          "size": 519,
+          "sha256": "70a51616db7220e73e789066ff6717fefbec18d06cd2fde314dd968c48e581f1"
+        },
+        {
+          "path": "content-scripts/office365_inner.js",
+          "size": 13945,
+          "sha256": "e0d10dbc4e17e71436a51be98dc04421db772f689a01817636363ba1e566ca6d"
+        },
+        {
+          "path": "content-scripts/office365_outer.js",
+          "size": 3925,
+          "sha256": "bd34cbd83f592fc6c4690dde290edd64a544d20d900d2f9ba450ee7049985a74"
+        },
+        {
+          "path": "content-scripts/peardeck.js",
+          "size": 6515,
+          "sha256": "3294b392ebd1869de5c44b2fb963b586de4dd2cc322391ef3369e74395f5d6a8"
+        },
+        {
+          "path": "content-scripts/schoology.js",
+          "size": 27977,
+          "sha256": "ccf7ee6c14c6aa23a775f08384f78b67082503e7ac14ca73e69c58a7547b1ab9"
+        },
+        {
+          "path": "content-scripts/teachers_pay_teachers.css",
+          "size": 753,
+          "sha256": "6862e905d50575938eb5fe4ece9480c95d5470327ac94336fe4a4f0bf8118b97"
+        },
+        {
+          "path": "content-scripts/teachers_pay_teachers.js",
+          "size": 14563,
+          "sha256": "92d972181fda7066047b00bbd5d93fbde17aa0e78a01d35651735954ce7a0505"
+        },
+        {
+          "path": "fonts/Mulish-Regular.woff2",
+          "size": 46928,
+          "sha256": "f1775b0de77fec76125ad1c9b6a3dac746108dba0e1c1374952909f62071cf29"
+        },
+        {
+          "path": "fonts/Mulish-VariableFont.woff2",
+          "size": 77172,
+          "sha256": "2cf8e30575d4e223584a218daad3440aff253fbb60665aed6d9846d57c1f2f09"
+        },
+        {
+          "path": "google_classroom_page_script.js",
+          "size": 2227,
+          "sha256": "222609048185c5f9fdf3e5b18b5a2c9dfef9ae4cbbd9a47f7680b9081bee5232"
+        },
+        {
+          "path": "hello",
+          "size": 82,
+          "sha256": "08a4d70bc3b456f960822672cd301ee585bead35707fb735919be0db4f4bc961"
+        },
+        {
+          "path": "icon/icon128.png",
+          "size": 2916,
+          "sha256": "06b69227eb46221409f25a36dad02063c1dbbfcce287eea4eed027ecf39ee9bf"
+        },
+        {
+          "path": "icon/icon16.png",
+          "size": 464,
+          "sha256": "488acf3afe1a6a12a2c2a07f9876e898271f21f2238dece6b986adf39378828d"
+        },
+        {
+          "path": "icon/icon19.png",
+          "size": 536,
+          "sha256": "5e506cd41c5dd40eb06d016fa755313a9a8da8fcb7ed974dd08b0bb4b175a95b"
+        },
+        {
+          "path": "icon/icon256.png",
+          "size": 5940,
+          "sha256": "8a9465a9c97309ead6909d7a8fc6c43f4ed27957a411cb1434509f16902cd62f"
+        },
+        {
+          "path": "icon/icon32.png",
+          "size": 782,
+          "sha256": "7ed30302beb480b483d6ead3da6d110eaf58aeb1d6c9e53db7d978b85fb69be5"
+        },
+        {
+          "path": "icon/icon38.png",
+          "size": 905,
+          "sha256": "969ebfe54a2f6dfac49cdcb210b653fa73870b66ea8bf7a526197d4e6832b8af"
+        },
+        {
+          "path": "icon/icon48.png",
+          "size": 1152,
+          "sha256": "541ce8203711cecc5c94b1ed1365cbbdf24def5f85956e641e9bb06312eade79"
+        },
+        {
+          "path": "icon/icon64.png",
+          "size": 1500,
+          "sha256": "9acab26f3452b85da23e375a0b83adff9299a858651fac4e922c41493da35c2a"
+        },
+        {
+          "path": "icon/icon96.png",
+          "size": 2210,
+          "sha256": "4b8ab206af0b08880f9bc94a2cbbb3434f9e0a17cde26cf12446689b34f070b7"
+        },
+        {
+          "path": "images/book-creator-product-icon.svg",
+          "size": 37539,
+          "sha256": "6e8959606c3f0c0262cfc98822e0085b65154024be38999aff0bb0127fdaae86"
+        },
+        {
+          "path": "images/bookcreator-screenshot.png",
+          "size": 85757,
+          "sha256": "89f387d5bf7eed396536c3c8438a9967bdb9f746eab7ad400bdeef5fcf58b7c2"
+        },
+        {
+          "path": "images/companion-landing.svg",
+          "size": 4428,
+          "sha256": "1639331981117a60ac619a9a456a5d6e4466404462b2cf4274af4a43bc33e006"
+        },
+        {
+          "path": "images/companion-menu-screenshot.webp",
+          "size": 6540,
+          "sha256": "5344342a85f219bc3e04d511ac397ae57cdf286029fac842dacaa6eaf25c2c2d"
+        },
+        {
+          "path": "images/companion-screenshot.png",
+          "size": 30677,
+          "sha256": "ae65e29f6c4405ba2c4defe8197e202ca5cfbb86daf33bf45306d2092ccb3bc5"
+        },
+        {
+          "path": "images/highlights-empty.svg",
+          "size": 9684,
+          "sha256": "0f268148f6ea62c02122dfb5d3ac9b3590b9e5374af559fa8e105fccd9dfd079"
+        },
+        {
+          "path": "images/kami_shorthand.svg",
+          "size": 522,
+          "sha256": "831dda25c964265c44f0302a3d249ddfcb310ac262583a34faccee2578eec4ed"
+        },
+        {
+          "path": "images/kami_widekerning.svg",
+          "size": 1724,
+          "sha256": "bcb2af9365191a3810b2d1a928d1e8b371d0b6b17cb90622a6f1bd5fceeb9774"
+        },
+        {
+          "path": "images/kami-confused.png",
+          "size": 12203,
+          "sha256": "c11f73d2f4355b8aaf53f8857f7b68ff1e1d00511f16d5ea782397b3d60a5ba8"
+        },
+        {
+          "path": "images/kami-dog-waving.svg",
+          "size": 57586,
+          "sha256": "76a9cf6b164d60dec1dfe65e75fc1c5bd61e2167d47873a4b50cb20039a7d27a"
+        },
+        {
+          "path": "images/kami-logo-full-white.svg",
+          "size": 3267,
+          "sha256": "c65b678699b53bc50ba13040c475fb6819fc53e6c0abd35677e270865acbe87d"
+        },
+        {
+          "path": "images/kami-onboarding.png",
+          "size": 37497,
+          "sha256": "30e00d9c8e5254dd765857462e442e7b86a105f108c7e203a67d8889ddd2e8db"
+        },
+        {
+          "path": "images/kami-screenshot.png",
+          "size": 19623,
+          "sha256": "1338a1890f04278c06b36a843fea24d63aa0e3d24e9c09553e2a840eface1114"
+        },
+        {
+          "path": "images/openwith.svg",
+          "size": 558,
+          "sha256": "dc3cfe680f8f913bf1e0ed511c7d6842a672422c16715e775b95c2500f210689"
+        },
+        {
+          "path": "images/orange-arrow.svg",
+          "size": 1737,
+          "sha256": "0ca5870391a1687f2c3c6d9e17b315a17f75be5bd20aedbe6448339900fe312d"
+        },
+        {
+          "path": "images/predictive-text-read-on-hover.svg",
+          "size": 2785,
+          "sha256": "86614f91e8ca863931803ac424bdf97c6b8301bab97b15959d1b73a3d83ae85f"
+        },
+        {
+          "path": "images/predictive-text-show-numbers.svg",
+          "size": 1935,
+          "sha256": "93ee33850d000ad344bfc512391cb36957f2f1b67d5e685c6cba77e123a8c526"
+        },
+        {
+          "path": "images/predictive-text-spelling-assist.svg",
+          "size": 14434,
+          "sha256": "abf37ab4eaf40adcb18ffa15d12f23a4bddd9c2c80de1705088ae0461afba37d"
+        },
+        {
+          "path": "images/tick.svg",
+          "size": 731,
+          "sha256": "71421bf097d6e7f71a65d560a7f495eb198eff69ccfe259a393f7b32a8edfd10"
+        },
+        {
+          "path": "lazy_global.js",
+          "size": 81,
+          "sha256": "e0b0bb54fecce44bc91f0f79715a8e2c255cf15cfcf5b314259d9b5fa185a90a"
+        },
+        {
+          "path": "manifest.json",
+          "size": 6638,
+          "sha256": "bdd84bf42a69eed671cc2da6b8fe667a27e4d064433e16d80b354e10336cbedb"
+        },
+        {
+          "path": "office365_outer_page.js",
+          "size": 4133,
+          "sha256": "a8640d403da974746dba5cbfb767e9abd65e4c238432bc756b8a1d533514c1e2"
+        },
+        {
+          "path": "offscreen.html",
+          "size": 481,
+          "sha256": "8435f9e138a5406b600c3e39afced6ba5b98fe1b2b228a861ed07f81c02d5dab"
+        },
+        {
+          "path": "options.html",
+          "size": 310,
+          "sha256": "15f329180cf6e7a351a33a8378ccfe5aa7bb8091771cfd15b7fb0441301dbae4"
+        },
+        {
+          "path": "popup.html",
+          "size": 1010,
+          "sha256": "e31bf3bb31001fe7cad041d70811e768e8c6a466f28aecb1a9ec9a54afa5444a"
+        },
+        {
+          "path": "predictive-text/en-ca.json",
+          "size": 10198131,
+          "sha256": "e73677e3ef08a63160428adcfc969bb676b3ead7d736e7968e962336252a8ecd"
+        },
+        {
+          "path": "predictive-text/en-gb.json",
+          "size": 12852443,
+          "sha256": "f435cfaf06ec3187555317153b116e7f6f169db1947b3ad2170fe2e6954e6a2d"
+        },
+        {
+          "path": "predictive-text/en.json",
+          "size": 10379735,
+          "sha256": "c8154a36adc2fbdf366c0ef0b6a85e73b354c2b2a5e5dbe9476077b9cf8e815a"
+        },
+        {
+          "path": "predictive-text/es.json",
+          "size": 7759651,
+          "sha256": "ce7d7fc9a1a911534054097ac6fc6e8811dc23454ba254c5924786a9ced62259"
+        },
+        {
+          "path": "rules_global.json",
+          "size": 323,
+          "sha256": "6d794fdf496b737572d0e5a7b7839248a679b15ed35d448444ec3e3d9cf0a966"
+        },
+        {
+          "path": "schema.json",
+          "size": 186,
+          "sha256": "11d46f494d0ee2da230be98ce2030c143c2293e4dccdc99e97fa14a0c4bbc95d"
+        },
+        {
+          "path": "schoology_page_script.js",
+          "size": 112530,
+          "sha256": "3c26bb2bf861cff97795cac2185122144c16b48c880396ff9538076aadaaaa8e"
+        },
+        {
+          "path": "sidepanel.html",
+          "size": 869,
+          "sha256": "5f1665133f9db401be2ffbc40294036fa64d61f2dde8fb1ce1fc9f179ac59a3d"
+        },
+        {
+          "path": "update_check.html",
+          "size": 823,
+          "sha256": "3a18a62b1c4538e71b1a72465e7fd344ad433269f58768c4c23e3a87e9ddefb5"
+        }
+      ],
+      "manifest": "{\n\"update_url\": \"https://clients2.google.com/service/update2/crx\",\n\"manifest_version\":3,\"name\":\"Kami for Google Chrome™\",\"description\":\"Kami is an interactive learning platform empowering students and enhancing the way teachers teach, feedback, and assess.\",\"version\":\"2.0.26754\",\"short_name\":\"Kami\",\"icons\":{\"16\":\"icon/icon16.png\",\"32\":\"icon/icon32.png\",\"48\":\"icon/icon48.png\",\"96\":\"icon/icon96.png\",\"128\":\"icon/icon128.png\",\"256\":\"icon/icon256.png\"},\"default_locale\":\"en\",\"homepage_url\":\"https://www.kamiapp.com\",\"permissions\":[\"webRequest\",\"tabs\",\"webNavigation\",\"contextMenus\",\"storage\",\"declarativeNetRequest\",\"scripting\",\"offscreen\",\"printerProvider\",\"sidePanel\"],\"action\":{\"default_icon\":{\"19\":\"icon/icon19.png\",\"38\":\"icon/icon38.png\"},\"default_title\":\"Kami - PDF and Document Annotation\"},\"content_security_policy\":{\"extension_pages\":\"script-src 'self'; object-src 'self'; connect-src http: https: data: blob: filesystem: file:;\"},\"declarative_net_request\":{\"rule_resources\":[{\"id\":\"ruleset_global\",\"enabled\":true,\"path\":\"rules_global.json\"}]},\"storage\":{\"managed_schema\":\"schema.json\"},\"web_accessible_resources\":[{\"resources\":[\"images/tick.svg\",\"assets/google_classroom_styles.css\",\"assets/browser_open_with_kami_styles.css\",\"schoology_page_script.js\",\"assets/schoology_page_script.css\",\"fonts/*.woff2\"],\"matches\":[\"<all_urls>\"]},{\"resources\":[\"hello\"],\"matches\":[\"https://*.kamihq.com/*\",\"https://*.kamipdf.com/*\",\"https://*.kami.systems/*\"]},{\"resources\":[\"google_classroom_page_script.js\"],\"matches\":[\"https://classroom.google.com/*\"]},{\"resources\":[\"images/kami-logo-full-white.svg\"],\"matches\":[\"https://www.teacherspayteachers.com/*\"]},{\"resources\":[\"office365_outer_page.js\"],\"matches\":[\"https://*.sharepoint.com/*\",\"https://*.live.com/*\",\"https://onedrive.cloud.microsoft/*\",\"https://word.cloud.microsoft/*\"]},{\"resources\":[\"images/openwith.svg\",\"images/kami_widekerning.svg\",\"images/kami_shorthand.svg\"],\"matches\":[\"https://*.officeapps.live.com/*\"]},{\"resources\":[\"predictive-text/*\",\"images/book-creator-product-icon.svg\",\"images/companion-menu-screenshot.webp\",\"images/kami-confused.png\",\"images/kami-dog-waving.svg\",\"images/kami-onboarding.png\",\"images/predictive-text-read-on-hover.svg\",\"images/predictive-text-show-numbers.svg\",\"images/predictive-text-spelling-assist.svg\"],\"matches\":[\"<all_urls>\"],\"use_dynamic_url\":true}],\"externally_connectable\":{\"matches\":[\"https://*.kamihq.com/*\",\"https://*.kamipdf.com/*\",\"https://*.kami.systems/*\"]},\"commands\":{\"focus-kami-companion\":{\"suggested_key\":{\"windows\":\"Alt+Shift+K\",\"mac\":\"Alt+Shift+K\",\"chromeos\":\"Alt+Shift+K\",\"linux\":\"Alt+Shift+K\"},\"description\":\"__MSG_FocusKamiCompanion__\"}},\"minimum_chrome_version\":\"103\",\"incognito\":\"split\",\"side_panel\":{\"default_path\":\"sidepanel.html\"},\"background\":{\"service_worker\":\"background.js\"},\"content_scripts\":[{\"matches\":[\"<all_urls>\"],\"run_at\":\"document_idle\",\"js\":[\"content-scripts/browser_open_with_kami.js\"]},{\"matches\":[\"https://www.canva.com/design/*\"],\"all_frames\":true,\"css\":[\"content-scripts/canva.css\"],\"js\":[\"content-scripts/canva.js\"]},{\"matches\":[\"https://*.instructure.com/*/assignments/*\"],\"run_at\":\"document_end\",\"css\":[\"content-scripts/canvas.css\"],\"js\":[\"content-scripts/canvas.js\"]},{\"matches\":[\"https://tealearn.instructure.com/courses/*/pages/*\"],\"css\":[\"content-scripts/canvas_bluebonnet.css\"],\"js\":[\"content-scripts/canvas_bluebonnet.js\"]},{\"matches\":[\"https://*.instructure.com/*/assignments/*/edit*\",\"https://*.instructure.com/*/assignments/new*\"],\"js\":[\"content-scripts/canvas_new_assignment.js\"]},{\"matches\":[\"https://*.instructure.com/*/speed_grader*\"],\"js\":[\"content-scripts/canvas_speed_grader.js\"]},{\"matches\":[\"https://my.mheducation.com/*\"],\"all_frames\":true,\"run_at\":\"document_end\",\"js\":[\"content-scripts/companion_mcgraw_hill.js\"],\"match_origin_as_fallback\":true},{\"matches\":[\"<all_urls>\"],\"run_at\":\"document_end\",\"js\":[\"content-scripts/global.js\"]},{\"matches\":[\"<all_urls>\"],\"all_frames\":true,\"exclude_matches\":[\"*://*.ads.adthrive.com/*\",\"*://*.doubleclick.net/*\",\"*://*.googlesyndication.com/*\",\"*://*.imasdk.googleapis.com/*\"],\"run_at\":\"document_end\",\"js\":[\"content-scripts/global_all_frames.js\"],\"match_origin_as_fallback\":false},{\"matches\":[\"https://classroom.google.com/*\"],\"all_frames\":true,\"css\":[\"content-scripts/google_classroom.css\"],\"js\":[\"content-scripts/google_classroom.js\",\"content-scripts/google_classroom_grading.js\"]},{\"matches\":[\"https://drive.google.com/picker*\"],\"all_frames\":true,\"run_at\":\"document_end\",\"js\":[\"content-scripts/google_classroom_picker.js\"]},{\"matches\":[\"https://docs.google.com/document/d/*\",\"https://docs.google.com/presentation/d/*\",\"https://docs.google.com/spreadsheets/d/*\"],\"all_frames\":true,\"js\":[\"content-scripts/google_docs.js\"]},{\"matches\":[\"https://docs.google.com/*\"],\"all_frames\":true,\"css\":[\"content-scripts/google_docs_styles.css\"],\"js\":[\"content-scripts/google_docs_styles.js\"]},{\"matches\":[\"https://drive.google.com/*\"],\"js\":[\"content-scripts/google_drive.js\"]},{\"matches\":[\"https://drive.google.com/*\"],\"all_frames\":true,\"js\":[\"content-scripts/google_drive_iframe.js\"]},{\"matches\":[\"https://*.kami.systems/web/*\",\"https://*.kamihq.com/web/*\",\"https://*.kamipdf.com/web/*\"],\"run_at\":\"document_idle\",\"js\":[\"content-scripts/notablemain_bootstrap.js\"]},{\"matches\":[\"https://*.officeapps.live.com/*\"],\"all_frames\":true,\"run_at\":\"document_idle\",\"css\":[\"content-scripts/office365_inner.css\"],\"js\":[\"content-scripts/office365_inner.js\"]},{\"matches\":[\"https://*.onedrive.live.com/*\",\"https://*.sharepoint.com/*/_layouts/15/Doc.aspx*\",\"https://*.sharepoint.com/*/_layouts/15/doc.aspx*\",\"https://*.sharepoint.com/*p*/r/*\",\"https://*.sharepoint.com/*w*/r/*\",\"https://onedrive.cloud.microsoft/*\",\"https://word.cloud.microsoft/*\"],\"run_at\":\"document_idle\",\"js\":[\"content-scripts/office365_outer.js\"]},{\"matches\":[\"https://app.peardeck.com/*\"],\"run_at\":\"document_end\",\"js\":[\"content-scripts/peardeck.js\"]},{\"matches\":[\"https://www.teacherspayteachers.com/**\"],\"css\":[\"content-scripts/teachers_pay_teachers.css\"],\"js\":[\"content-scripts/teachers_pay_teachers.js\"]}],\"options_page\":\"/options.html\",\"host_permissions\":[\"<all_urls>\"],\"oauth2\":{\"client_id\":\"185741998891-boet3ik0ho58mic9ttbhbtl75bjekic5.apps.googleusercontent.com\",\"scopes\":[\"https://www.googleapis.com/auth/drive\",\"https://www.googleapis.com/auth/drive.install\",\"https://www.googleapis.com/auth/userinfo.email\",\"https://www.googleapis.com/auth/userinfo.profile\",\"https://www.googleapis.com/auth/drive.readonly\",\"https://www.googleapis.com/auth/classroom.courses\",\"https://www.googleapis.com/auth/classroom.coursework.me\",\"https://www.googleapis.com/auth/classroom.coursework.students\"]}}",
+      "review": null,
+      "addresses": [],
+      "coverage": {
+        "scripts": 52,
+        "parsed": 52,
+        "textOnly": [],
+        "addressLists": [],
+        "skipped": [],
+        "libraryDataFrom": "2026-12-22"
+      }
+    }
+  ]
+}
