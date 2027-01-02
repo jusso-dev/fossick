@@ -5,6 +5,7 @@
  */
 import { parse, type Node } from "acorn";
 import { parse as parseLoose } from "acorn-loose";
+import { unzlibSync } from "fflate";
 import { parse as parseHtml, type DefaultTreeAdapterMap } from "parse5";
 import { ANALYTICS_HOSTS, assessHost, isRealHost } from "./endpoints";
 
@@ -72,6 +73,8 @@ export interface FileScan {
   urls: UrlHit[];
   /** Every property name and identifier used, for the "permission never referenced" check. */
   names: Set<string>;
+  /** Local script paths this code asks the browser to load or inject. */
+  scripts: string[];
   /** Function calls seen, which tells code apart from text that happens to parse. */
   calls: number;
 }
@@ -276,7 +279,7 @@ export function scanIfCode(text: string): FileScan | null {
 }
 
 export function scanCode(code: string, trees = readings(code)): FileScan {
-  const scan: FileScan = { parsed: false, hits: [], urls: [], names: new Set(), calls: 0 };
+  const scan: FileScan = { parsed: false, hits: [], urls: [], names: new Set(), scripts: [], calls: 0 };
   textChecks(code, scan);
   scan.parsed = trees.length > 0;
   if (!scan.parsed) {
@@ -296,6 +299,7 @@ export function scanCode(code: string, trees = readings(code)): FileScan {
       const key = `${h.rule} ${h.offset}`;
       return !seen.has(key) && seen.add(key);
     });
+    scan.scripts = [...new Set(scan.scripts)];
   }
   return scan;
 }
@@ -305,6 +309,20 @@ function scanTree(tree: AnyNode, code: string, scan: FileScan) {
   /** Where each name was given a script element. Bundles reuse short names, so only nearby uses count. */
   const scriptElements = new Map<string, number[]>();
   const sources: { target: string; value: unknown; node: AnyNode }[] = [];
+  const localScripts: unknown[] = [];
+  const prop = (object: unknown, key: string): unknown =>
+    isNode(object) && object.type === "ObjectExpression"
+      ? (object.properties as AnyNode[]).find((p) => isNode(p.key) && (p.key.name ?? p.key.value) === key)?.value
+      : undefined;
+  const pushLocalList = (value: unknown) => {
+    if (!isNode(value) || value.type !== "ArrayExpression") return;
+    for (const item of value.elements as unknown[]) {
+      if (isNode(item) && item.type === "ObjectExpression") {
+        const file = prop(item, "file");
+        if (file) localScripts.push(file);
+      } else if (item) localScripts.push(item);
+    }
+  };
   /** Short names given to browser APIs and to fixed strings. A name given two meanings is not trusted for either. */
   const aliases = new Map<string, string[] | null>();
   const constants = new Map<string, string | null>();
@@ -364,6 +382,7 @@ function scanTree(tree: AnyNode, code: string, scan: FileScan) {
       case "ImportExpression": {
         const source = fold(node.source);
         if (source && parseAddress(source)) scan.hits.push({ rule: "remote-script", offset: node.start, length: node.end - node.start, blockedInV3: true });
+        else if (!node.options && (!source || !/\.(json|css)(?:[?#]|$)/i.test(source))) localScripts.push(node.source);
         break;
       }
       case "VariableDeclarator":
@@ -415,8 +434,10 @@ function scanTree(tree: AnyNode, code: string, scan: FileScan) {
             runsText.push(node);
           }
         } else if ((name === "setTimeout" || name === "setInterval") && first) hit("string-timer", node);
-        else if (last === "importScripts" && args.some((a) => parseAddress(fold(a) ?? ""))) scan.hits.push({ rule: "remote-script", offset: node.start, length: node.end - node.start, blockedInV3: true });
-        else if (name === "chrome.tabs.executeScript") {
+        else if (last === "importScripts") {
+          if (args.some((a) => parseAddress(fold(a) ?? ""))) scan.hits.push({ rule: "remote-script", offset: node.start, length: node.end - node.start, blockedInV3: true });
+          for (const a of args) localScripts.push(a);
+        } else if (name === "chrome.tabs.executeScript") {
           const details = args.find((a) => a.type === "ObjectExpression");
           const code = (details?.properties as AnyNode[] | undefined)?.find((p) => isNode(p.key) && (p.key.name === "code" || p.key.value === "code"));
           if (code && !isConstant(code.value)) hit("inject-code-string", node);
@@ -427,6 +448,18 @@ function scanTree(tree: AnyNode, code: string, scan: FileScan) {
         } else if (last === "execCommand" && first === "paste") hit("clipboard-read", node);
         else if (name === "document.write" || last === "insertAdjacentHTML") {
           if (!isConstant(args.at(-1))) hit("html-sink", node);
+        }
+
+        // Dynamic script loading calls: any file they name is code regardless of its extension.
+        if ((name === "Worker" || name === "SharedWorker") && args[0]) localScripts.push(args[0]);
+        else if (last === "executeScript") {
+          const details = args.find((a) => a.type === "ObjectExpression");
+          const file = prop(details, "file");
+          if (file) localScripts.push(file);
+          pushLocalList(prop(details, "files"));
+        } else if (last === "registerContentScripts" || last === "updateContentScripts" || /(?:^|\.)(?:contentScripts|userScripts)\.(?:register|update)$/.test(name)) {
+          const specs = args[0]?.type === "ArrayExpression" ? (args[0].elements as unknown[]) : [args[0]];
+          for (const spec of specs) pushLocalList(prop(spec, "js"));
         }
 
         // fetch(...).then(eval), and chrome.userScripts, which runs text that was never in the package.
@@ -485,45 +518,127 @@ function scanTree(tree: AnyNode, code: string, scan: FileScan) {
     if (/\burl\b/i.test(body) && (SENDS.test(body) || helpers.some((f) => SENDS.test(code.slice(f.start, f.end))))) hit("page-tracking", node);
   }
   for (const { target, value, node } of sources) {
+    const nearScript = Boolean(scriptElements.get(target)?.some((at) => Math.abs(at - node.start) < 2500));
     const text = fold(value) ?? (isNode(value) && value.type === "Identifier" ? constants.get(value.name as string) : null);
     const address = parseAddress(text ?? "");
-    if (!address || !/^http/.test(address.url)) continue;
+    if (!address || !/^http/.test(address.url)) {
+      if (nearScript) localScripts.push(value);
+      continue;
+    }
     const { host } = address;
-    const isElement = scriptElements.get(target)?.some((at) => Math.abs(at - node.start) < 2500) && !/\.(jpe?g|png|gif|webp|svg|ico|mp[34]|webm|css|woff2?|html?)([?#]|$)/i.test(address.url);
+    const isElement = nearScript && !/\.(jpe?g|png|gif|webp|svg|ico|mp[34]|webm|css|woff2?|html?)([?#]|$)/i.test(address.url);
     if (isElement || /\.m?js([?#]|$)/i.test(address.url)) hit("remote-script", node, assessHost(host).includes("analytics") || ANALYTICS_HOSTS.has(host) ? `Analytics script from ${host}` : undefined);
+  }
+  for (const raw of localScripts) {
+    let value = raw;
+    if (isNode(value) && value.type === "CallExpression" && /(?:^|\.)(?:runtime|extension)\.getURL$/.test(memberPath(value.callee).join("."))) value = (value.arguments as unknown[])[0];
+    const text = fold(value) ?? (isNode(value) && value.type === "Identifier" ? constants.get(value.name as string) : null);
+    if (text && text.length < 400 && !/^(?:https?|wss?|data|blob|javascript|chrome-extension|moz-extension):/i.test(text) && !text.startsWith("//") && !scan.scripts.includes(text)) scan.scripts.push(text);
   }
 }
 
-/** Code or encoded text tucked inside an image, after the picture ends or in a PNG text chunk. */
+/** Inflates a compressed PNG text payload up to 64 KB so a crafted chunk can't exhaust memory. */
+function inflateChunk(data: Uint8Array): Uint8Array | null {
+  try {
+    return unzlibSync(data, { out: new Uint8Array(64 * 1024) });
+  } catch {
+    return null;
+  }
+}
+
+/** Code or encoded text tucked inside an image, after the picture ends, in a PNG text chunk or a JPEG comment. */
 export function hiddenInImage(b: Uint8Array): { offset: number; text: string; likelyCode: boolean } | null {
   const view = new DataView(b.buffer, b.byteOffset, b.byteLength);
-  const parts: [number, number][] = [];
+  const parts: { offset: number; data: Uint8Array; trailing: boolean }[] = [];
   if (b.length > 24 && view.getUint32(0) === 0x89504e47) {
     let p = 8;
     while (p + 12 <= b.length) {
       const size = view.getUint32(p);
       const type = view.getUint32(p + 4);
       if (p + 12 + size > b.length) break;
+      const chunk = b.subarray(p + 8, p + 8 + size);
       // tEXt, iTXt and zTXt hold comments. A long one that reads as code is not a comment.
-      if (type === 0x74455874 || type === 0x69545874 || type === 0x7a545874) parts.push([p + 8, p + 8 + size]);
+      if (type === 0x74455874) {
+        const nul = chunk.indexOf(0);
+        parts.push({ offset: p + 8 + (nul >= 0 ? nul + 1 : 0), data: nul >= 0 ? chunk.subarray(nul + 1) : chunk, trailing: false });
+      } else if (type === 0x7a545874) {
+        const nul = chunk.indexOf(0);
+        if (nul >= 0 && chunk[nul + 1] === 0) {
+          const decoded = inflateChunk(chunk.subarray(nul + 2));
+          if (decoded) parts.push({ offset: p + 8 + nul + 2, data: decoded, trailing: false });
+        }
+      } else if (type === 0x69545874) {
+        const nul1 = chunk.indexOf(0);
+        const nul2 = nul1 >= 0 ? chunk.indexOf(0, nul1 + 3) : -1;
+        const nul3 = nul2 >= 0 ? chunk.indexOf(0, nul2 + 1) : -1;
+        if (nul3 >= 0) {
+          const body = chunk.subarray(nul3 + 1);
+          const decoded = chunk[nul1 + 1] === 1 && chunk[nul1 + 2] === 0 ? inflateChunk(body) : body;
+          if (decoded) parts.push({ offset: p + 8 + nul3 + 1, data: decoded, trailing: false });
+        }
+      }
       p += 12 + size;
       if (type === 0x49454e44) break;
     }
-    if (p < b.length) parts.push([p, b.length]);
+    if (p < b.length) parts.push({ offset: p, data: b.subarray(p), trailing: true });
   } else if (b.length > 4 && b[0] === 0xff && b[1] === 0xd8) {
-    for (let i = b.length - 2; i > 2; i--) {
-      if (b[i] === 0xff && b[i + 1] === 0xd9) {
-        if (i + 2 < b.length) parts.push([i + 2, b.length]);
+    // Walk JPEG segments forward so a decoy FF D9 at EOF can't hide trailing payloads and EXIF thumbnails are skipped cleanly.
+    let p = 2;
+    let eoi = -1;
+    while (p + 1 < b.length) {
+      if (b[p] !== 0xff) break;
+      while (p < b.length && b[p] === 0xff) p++;
+      if (p >= b.length) break;
+      const marker = b[p++]!;
+      if (marker === 0xd9) {
+        eoi = p;
         break;
       }
+      if (marker === 0x01 || (marker >= 0xd0 && marker <= 0xd8)) continue;
+      if (p + 2 > b.length) break;
+      const size = view.getUint16(p);
+      if (size < 2 || p + size > b.length) break;
+      if (marker === 0xfe) parts.push({ offset: p + 2, data: b.subarray(p + 2, p + size), trailing: false });
+      p += size;
+      if (marker === 0xda) {
+        while (p + 1 < b.length) {
+          if (b[p] !== 0xff) {
+            p++;
+            continue;
+          }
+          let next = p + 1;
+          while (next < b.length && b[next] === 0xff) next++;
+          if (next >= b.length) {
+            p = b.length;
+            break;
+          }
+          const code = b[next]!;
+          if (code === 0x00 || (code >= 0xd0 && code <= 0xd7)) {
+            p = next + 1;
+            continue;
+          }
+          p = next - 1;
+          break;
+        }
+      }
     }
+    if (eoi < 0) {
+      for (let i = 2; i + 1 < b.length; i++) {
+        if (b[i] === 0xff && b[i + 1] === 0xd9) {
+          eoi = i + 2;
+          break;
+        }
+      }
+    }
+    if (eoi > 0 && eoi < b.length) parts.push({ offset: eoi, data: b.subarray(eoi), trailing: true });
   } else return null;
-  for (const [from, to] of parts) {
-    if (to - from < 64) continue;
-    const text = String.fromCharCode(...b.subarray(from, Math.min(to, from + 4000)));
+  for (const { offset, data, trailing } of parts) {
+    if (data.length < 64) continue;
+    const text = String.fromCharCode(...data.subarray(0, 4000)).replace(/\0/g, "");
+    if (text.length < 64) continue;
     const readable = text.replace(/[^\x20-\x7e\s]/g, "").length / text.length;
     const likelyCode = readable > 0.9 && (/\bfunction\b|=>|\beval\b|\batob\b|\bfetch\s*\(|\bchrome\.|\bbrowser\.|\bdocument\./.test(text) || /[A-Za-z0-9+/=]{200,}/.test(text));
-    if (likelyCode || (to === b.length && readable > 0.9)) return { offset: from, text: text.slice(0, 160).replace(/\s+/g, " "), likelyCode };
+    if (likelyCode || (trailing && readable > 0.9)) return { offset, text: text.slice(0, 160).replace(/\s+/g, " "), likelyCode };
   }
   return null;
 }
