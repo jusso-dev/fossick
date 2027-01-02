@@ -53,6 +53,6 @@ export function assessHost(host: string): EndpointFlag[] {
 export function assessUrl(url: string, host: string): EndpointFlag[] {
   const flags = assessHost(host);
   if (/^https?:\/\/((?:(?:ptb|canary)\.)?discord(?:app)?\.com\/api\/(?:v\d+\/)?webhooks|api\.telegram\.org\/bot|hooks\.slack\.com\/(?:services|workflows))/i.test(url)) flags.push("webhook");
-  if (/^(http|ws):/i.test(url) && !flags.includes("reference") && !PRIVATE_IP.test(host) && !host.startsWith("169.254.")) flags.push("insecure");
+  if (/^(http|ws):/i.test(url) && !flags.includes("reference") && !(isIp(host) && (PRIVATE_IP.test(host) || host.startsWith("169.254.")))) flags.push("insecure");
   return flags;
 }

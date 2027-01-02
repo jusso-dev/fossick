@@ -57,7 +57,14 @@ export async function readManifest(files: PackageFiles): Promise<{ manifest: Jso
 
   const messages = new Map<string, string>();
   const locale = str(manifest.default_locale).trim();
-  const localeFiles = new Map(files.entries.filter((e) => /^_locales\/[^/]+\/messages\.json$/i.test(e.path)).map((e) => [e.path.toLowerCase(), e]));
+  const exactLocales = new Map<string, (typeof files.entries)[number]>();
+  const lowerLocales = new Map<string, (typeof files.entries)[number]>();
+  for (const e of files.entries) {
+    if (!/^_locales\/[^/]+\/messages\.json$/i.test(e.path)) continue;
+    exactLocales.set(e.path, e);
+    const low = e.path.toLowerCase();
+    if (!lowerLocales.has(low)) lowerLocales.set(low, e);
+  }
   const candidates = new Set<string>();
   if (/^[A-Za-z0-9_-]{1,32}$/.test(locale)) {
     candidates.add(locale);
@@ -69,7 +76,8 @@ export async function readManifest(files: PackageFiles): Promise<{ manifest: Jso
   candidates.add("en");
   candidates.add("en_US");
   for (const candidate of candidates) {
-    const entry = localeFiles.get(`_locales/${candidate.toLowerCase()}/messages.json`);
+    const exact = `_locales/${candidate}/messages.json`;
+    const entry = exactLocales.get(exact) ?? lowerLocales.get(exact.toLowerCase());
     if (messages.size || !entry || entry.size > 2 * 1024 * 1024) continue;
     try {
       const bytes = await files.read(entry.path);

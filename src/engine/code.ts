@@ -106,6 +106,17 @@ export const SECRET_PATTERNS: [RegExp, string][] = [
   [/\bsk-(?:proj|ant)-[A-Za-z0-9_-]{24,}\b/, "AI provider API key"],
 ];
 
+function flattenAdd(node: AnyNode): unknown[] {
+  const out: unknown[] = [];
+  const stack: unknown[] = [node];
+  while (stack.length) {
+    const cur = stack.pop();
+    if (isNode(cur) && cur.type === "BinaryExpression" && cur.operator === "+") stack.push(cur.right, cur.left);
+    else out.push(cur);
+  }
+  return out;
+}
+
 function foldPart(node: unknown, constants?: ReadonlyMap<string, string>, depth = 0): { value: string; complete: boolean } | null {
   if (!isNode(node) || depth > 40) return null;
   if (node.type === "Literal") return typeof node.value === "string" ? { value: node.value, complete: true } : null;
@@ -127,12 +138,16 @@ function foldPart(node: unknown, constants?: ReadonlyMap<string, string>, depth 
     return { value, complete: true };
   }
   if (node.type === "BinaryExpression" && node.operator === "+") {
-    const left = foldPart(node.left, constants, depth + 1);
-    if (!left) return null;
-    if (!left.complete) return left;
-    const right = foldPart(node.right, constants, depth + 1);
-    if (!right) return { value: left.value, complete: false };
-    return { value: left.value + right.value, complete: right.complete };
+    let value = "";
+    let any = false;
+    for (const term of flattenAdd(node)) {
+      const part = foldPart(term, constants, depth + 1);
+      if (!part) return any ? { value, complete: false } : null;
+      value += part.value;
+      any = true;
+      if (!part.complete) return { value, complete: false };
+    }
+    return any ? { value, complete: true } : null;
   }
   return null;
 }
@@ -142,6 +157,14 @@ function fold(node: unknown, constants?: ReadonlyMap<string, string>, exact = fa
   const res = foldPart(node, constants);
   if (!res || (exact && !res.complete)) return null;
   return res.value;
+}
+
+/** Parses a folded URL, refusing incomplete prefixes whose unknown suffix could still change the hostname. */
+function foldAddress(node: unknown, constants?: ReadonlyMap<string, string>): { url: string; host: string } | null {
+  const res = foldPart(node, constants);
+  if (!res) return null;
+  if (!res.complete && !/^(?:https?|wss?):\/\/[^/?#]+[/?#]/i.test(res.value)) return null;
+  return parseAddress(res.value);
 }
 
 /** True when the value is fixed text with nothing mixed in. fold() alone also accepts a template with ${values}. */
@@ -329,6 +352,7 @@ function scanTree(tree: AnyNode, code: string, scan: FileScan) {
   /** Short names given to browser APIs and to fixed strings. A name given two meanings is not trusted for either. */
   const aliases = new Map<string, string[] | null>();
   const bindings = new Map<string, AnyNode>();
+  const uninitDecls = new Set<string>();
   const poisoned = new Set<string>();
   const poisonPattern = (node: unknown) => {
     const pending: unknown[] = [node];
@@ -383,7 +407,7 @@ function scanTree(tree: AnyNode, code: string, scan: FileScan) {
         break;
       }
       case "BinaryExpression":
-        // Only the outermost "a" + "b" is folded, after single-assignment constants are collected.
+        // Only the outermost "a" + "b" is collected; its flattened operands are folded after constants are resolved.
         if (node.operator === "+") {
           if (isNode(node.left) && (node.left.type === "TemplateLiteral" || (node.left.type === "BinaryExpression" && node.left.operator === "+"))) innerComposed.add(node.left);
           if (isNode(node.right) && (node.right.type === "TemplateLiteral" || (node.right.type === "BinaryExpression" && node.right.operator === "+"))) innerComposed.add(node.right);
@@ -400,6 +424,7 @@ function scanTree(tree: AnyNode, code: string, scan: FileScan) {
       case "FunctionExpression":
         blocks.push(node);
         for (const p of node.params as unknown[]) poisonPattern(p);
+        if (node.type === "FunctionExpression" && isNode(node.id)) poisoned.add(node.id.name as string);
         break;
       case "FunctionDeclaration":
         blocks.push(node);
@@ -410,6 +435,7 @@ function scanTree(tree: AnyNode, code: string, scan: FileScan) {
         }
         break;
       case "ClassDeclaration":
+      case "ClassExpression":
         if (isNode(node.id)) poisoned.add(node.id.name as string);
         break;
       case "CatchClause":
@@ -436,8 +462,7 @@ function scanTree(tree: AnyNode, code: string, scan: FileScan) {
         break;
       }
       case "ImportExpression": {
-        const source = fold(node.source);
-        if (source && parseAddress(source)) scan.hits.push({ rule: "remote-script", offset: node.start, length: node.end - node.start, blockedInV3: true });
+        if (foldAddress(node.source)) scan.hits.push({ rule: "remote-script", offset: node.start, length: node.end - node.start, blockedInV3: true });
         else if (isNode(node.source)) remoteImports.push({ node, value: node.source });
         break;
       }
@@ -447,9 +472,12 @@ function scanTree(tree: AnyNode, code: string, scan: FileScan) {
         const value = node.type === "VariableDeclarator" ? node.init : node.right;
         if (!isNode(target)) break;
         if (!isNode(value)) {
-          if (target.type === "Identifier" && bindings.has(target.name as string)) {
-            bindings.delete(target.name as string);
-            poisoned.add(target.name as string);
+          if (target.type === "Identifier") {
+            const name = target.name as string;
+            if (bindings.has(name) || uninitDecls.has(name)) {
+              bindings.delete(name);
+              poisoned.add(name);
+            } else uninitDecls.add(name);
           }
           break;
         }
@@ -457,13 +485,16 @@ function scanTree(tree: AnyNode, code: string, scan: FileScan) {
         const fromApi = from[0] === "chrome";
         if (target.type === "Identifier") {
           const name = target.name as string;
+          if (/Function/.test(value.type)) define(name, value);
+          if (fromApi || aliases.has(name)) alias(name, from);
           if (node.type === "AssignmentExpression" && node.operator !== "=") {
             bindings.delete(name);
             poisoned.add(name);
           } else {
-            if (/Function/.test(value.type)) define(name, value);
-            if (fromApi || aliases.has(name)) alias(name, from);
-            if (!poisoned.has(name)) {
+            if (node.type === "VariableDeclarator" && uninitDecls.has(name)) {
+              bindings.delete(name);
+              poisoned.add(name);
+            } else if (!poisoned.has(name)) {
               const prev = bindings.get(name);
               if (!prev) bindings.set(name, value);
               else {
@@ -516,7 +547,7 @@ function scanTree(tree: AnyNode, code: string, scan: FileScan) {
           }
         } else if ((name === "setTimeout" || name === "setInterval") && first) hit("string-timer", node);
         else if (last === "importScripts") {
-          if (args.some((a) => parseAddress(fold(a) ?? ""))) scan.hits.push({ rule: "remote-script", offset: node.start, length: node.end - node.start, blockedInV3: true });
+          if (args.some((a) => foldAddress(a))) scan.hits.push({ rule: "remote-script", offset: node.start, length: node.end - node.start, blockedInV3: true });
           else if (args.length) remoteImportScripts.push({ node, values: args });
         } else if (name === "chrome.tabs.executeScript") {
           const details = args.find((a) => a.type === "ObjectExpression");
@@ -538,7 +569,7 @@ function scanTree(tree: AnyNode, code: string, scan: FileScan) {
 
         const networked = NETWORK_CALLS.has(last) || (last === "open" && args.length >= 2 && /^(get|post|put|patch|delete|head)$/i.test(first ?? ""));
         const target = networked ? args[last === "open" ? 1 : 0] : undefined;
-        const address = target && parseAddress(fold(target) ?? "");
+        const address = target && foldAddress(target);
         if (address) {
           scan.urls.push({ ...address, offset: node.start, length: node.end - node.start, called: true, selector: false });
           if (target.type === "Literal") seenStrings.add(target);
@@ -571,21 +602,40 @@ function scanTree(tree: AnyNode, code: string, scan: FileScan) {
     }
     if (!added) break;
   }
+  const collectComposed = (expr: AnyNode) => {
+    const terms = expr.type === "BinaryExpression" ? flattenAdd(expr) : [expr];
+    let value = "";
+    const flush = (complete: boolean) => {
+      if (value.length >= 8 && value.length < 500 && /(?:https?|wss?):\/\//i.test(value)) {
+        const safe = complete ? value : value.replace(/(?:https?|wss?):\/\/[^/?#\s"'`<>\\)\]}|,;]+$/i, "");
+        if (/(?:https?|wss?):\/\//i.test(safe)) collectUrls(safe, expr.start, false, scan.urls, expr.end - expr.start);
+      }
+      value = "";
+    };
+    for (const term of terms) {
+      const part = foldPart(term, constants);
+      if (!part) {
+        flush(false);
+        continue;
+      }
+      value += part.value;
+      if (!part.complete) flush(false);
+    }
+    flush(true);
+  };
   for (const expr of composed) {
     if (networkExprs.has(expr)) continue;
-    const whole = fold(expr, constants);
-    if (whole && whole.length < 500 && /^(https?|wss?):\/\//i.test(whole)) collectUrls(whole, expr.start, false, scan.urls, expr.end - expr.start);
+    collectComposed(expr);
   }
   for (const { node, value } of networkTargets) {
-    const address = parseAddress(fold(value, constants) ?? "");
+    const address = foldAddress(value, constants);
     if (address) scan.urls.push({ ...address, offset: node.start, length: node.end - node.start, called: true, selector: false });
   }
   for (const { node, value } of remoteImports) {
-    const source = fold(value, constants);
-    if (source && parseAddress(source)) scan.hits.push({ rule: "remote-script", offset: node.start, length: node.end - node.start, blockedInV3: true });
+    if (foldAddress(value, constants)) scan.hits.push({ rule: "remote-script", offset: node.start, length: node.end - node.start, blockedInV3: true });
   }
   for (const { node, values } of remoteImportScripts) {
-    if (values.some((a) => parseAddress(fold(a, constants) ?? ""))) scan.hits.push({ rule: "remote-script", offset: node.start, length: node.end - node.start, blockedInV3: true });
+    if (values.some((a) => foldAddress(a, constants))) scan.hits.push({ rule: "remote-script", offset: node.start, length: node.end - node.start, blockedInV3: true });
   }
 
   for (const { path: written, node } of apiCalls) {
@@ -620,8 +670,7 @@ function scanTree(tree: AnyNode, code: string, scan: FileScan) {
     if (/\burl\b/i.test(body) && (SENDS.test(body) || helpers.some((f) => SENDS.test(code.slice(f.start, f.end))))) hit("page-tracking", node);
   }
   for (const { target, value, node } of sources) {
-    const text = fold(value, constants);
-    const address = parseAddress(text ?? "");
+    const address = foldAddress(value, constants);
     if (!address || !/^http/.test(address.url)) continue;
     const { host } = address;
     const isElement = scriptElements.get(target)?.some((at) => Math.abs(at - node.start) < 2500) && !/\.(jpe?g|png|gif|webp|svg|ico|mp[34]|webm|css|woff2?|html?)([?#]|$)/i.test(address.url);
