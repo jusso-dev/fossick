@@ -1,11 +1,20 @@
 /** Pulls a few public facts from store listings. Best effort: a missing field is left out, never guessed. */
 import type { StoreListing } from "../src/engine/types";
 
-const ENTITIES: Record<string, string> = { amp: "&", lt: "<", gt: ">", quot: '"', "#39": "'", nbsp: " " };
+const ENTITIES: Record<string, string> = { amp: "&", lt: "<", gt: ">", quot: '"', apos: "'", nbsp: " ", ndash: "–", mdash: "—" };
+function decodeEntity(whole: string, name: string): string {
+  const low = name.toLowerCase();
+  if (Object.hasOwn(ENTITIES, low)) return ENTITIES[low]!;
+  const m = /^#(?:x([0-9a-f]{1,6})|(\d{1,7}))$/i.exec(name);
+  if (!m) return whole;
+  const code = m[1] ? Number.parseInt(m[1], 16) : Number.parseInt(m[2]!, 10);
+  if (!Number.isFinite(code) || code < 0x20 || code > 0x10ffff || (code >= 0xd800 && code <= 0xdfff)) return whole;
+  return String.fromCodePoint(code);
+}
 const clean = (html: string) =>
   html
     .replace(/<[^>]*>/g, " ")
-    .replace(/&(#?\w+);/g, (whole, name: string) => ENTITIES[name] ?? whole)
+    .replace(/&(#?\w+);/g, decodeEntity)
     .replace(/\s+/g, " ")
     .trim()
     .slice(0, 200);
@@ -41,15 +50,16 @@ export function readEdgeListing(json: unknown, id: string): StoreListing {
   const d = (typeof json === "object" && json !== null ? json : {}) as Record<string, unknown>;
   const text = (v: unknown) => (typeof v === "string" && v ? v.slice(0, 200) : undefined);
   const seconds = typeof d.lastUpdateDate === "number" ? d.lastUpdateDate * 1000 : typeof d.lastUpdateDate === "string" ? Date.parse(d.lastUpdateDate) : Number.NaN;
+  const date = new Date(seconds);
   return {
     store: "edge",
     url: `https://microsoftedge.microsoft.com/addons/detail/${id}`,
     ...defined({
       name: text(d.name),
       publisher: text(d.developer),
-      users: typeof d.activeInstallCount === "number" ? d.activeInstallCount.toLocaleString("en-AU") : undefined,
-      rating: typeof d.averageRating === "number" && d.averageRating > 0 ? d.averageRating.toFixed(1) : undefined,
-      updated: Number.isNaN(seconds) ? undefined : new Date(seconds).toISOString().slice(0, 10),
+      users: typeof d.activeInstallCount === "number" && Number.isFinite(d.activeInstallCount) ? d.activeInstallCount.toLocaleString("en-AU") : undefined,
+      rating: typeof d.averageRating === "number" && Number.isFinite(d.averageRating) && d.averageRating > 0 ? d.averageRating.toFixed(1) : undefined,
+      updated: Number.isNaN(date.getTime()) ? undefined : date.toISOString().slice(0, 10),
     }),
   };
 }

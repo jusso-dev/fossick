@@ -75,8 +75,9 @@ export class Catalogue extends DurableObject<Env> implements Book {
     try {
       if (Date.now() >= p.due) {
         if (p.part === 0) await this.start(p.pass);
+        const parts = await this.sitemapParts();
         // A few parts per step at first. Later there is no rush.
-        for (let i = p.filled ? 1 : 3; i > 0; i--) if (await this.readPart(p)) break;
+        for (let i = p.filled ? 1 : 3; i > 0; i--) if (await this.readPart(p, parts)) break;
         if (p.filled) p.due = Date.now() + REST - HURRY;
       }
       const pages = await readPages(this.names.unread(8));
@@ -95,21 +96,36 @@ export class Catalogue extends DurableObject<Env> implements Book {
   /** The daily check already knows the most used extensions, which gives the page reading somewhere to begin. */
   private async start(pass: number) {
     const response = await fetch(`${this.env.POPULAR_SOURCE}/index.json`, { signal: AbortSignal.timeout(15_000) });
-    if (!response.ok) return;
+    if (!response.ok) {
+      await response.body?.cancel();
+      return;
+    }
     const { items } = (await response.json()) as PopularIndex;
     this.names.learn(items.map((x) => ({ id: x.id, name: x.name, users: x.users, rating: null, ratings: 0, version: "", category: "", theme: false, site: null })), pass);
   }
 
-  /** Reads one part of the sitemap. True once the pass is finished. */
-  private async readPart(p: Progress): Promise<boolean> {
+  private async sitemapParts(): Promise<number> {
     const index = await fetchFrom(SITEMAP, STORES.chrome.hosts);
-    const parts = index.ok ? ((await index.text()).match(/<loc>https:\/\/chromewebstore\.google\.com\/sitemap\?shard=\d+<\/loc>/g)?.length ?? 0) : 0;
+    if (!index.ok) {
+      await index.body?.cancel();
+      throw new Error("The sitemap is empty");
+    }
+    const parts = (await index.text()).match(/<loc>https:\/\/chromewebstore\.google\.com\/sitemap\?shard=\d+<\/loc>/g)?.length ?? 0;
     if (!parts) throw new Error("The sitemap is empty");
+    return parts;
+  }
+
+  /** Reads one part of the sitemap. True once the pass is finished. */
+  private async readPart(p: Progress, parts: number): Promise<boolean> {
     // The number of parts can shrink between steps, and then the pass is simply over.
     if (p.part < parts) {
       try {
         const response = await fetchFrom(`${SITEMAP}?shard=${p.part}`, STORES.chrome.hosts);
-        const entries = response.ok ? readSitemap(await response.text()) : [];
+        if (!response.ok) {
+          await response.body?.cancel();
+          throw new Error(`Part ${p.part} returned HTTP ${response.status}`);
+        }
+        const entries = readSitemap(await response.text());
         if (!entries.length) throw new Error(`Part ${p.part} is empty`);
         this.names.add(entries, p.pass);
       } catch (e) {

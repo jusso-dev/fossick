@@ -17,6 +17,7 @@ const id = (n: number) => n.toString(16).padStart(32, "0").replace(/./g, (c) => 
 let parts: (number[] | number)[];
 let alarm: number | null;
 let pages: string[];
+let indexFetches: number;
 
 function open() {
   const db = new DatabaseSync(":memory:");
@@ -35,7 +36,7 @@ const found = async (c: InstanceType<typeof Catalogue>, name: string) => (await 
 beforeEach(() => {
   vi.useFakeTimers({ toFake: ["Date"], now: Date.UTC(2026, 11, 23) });
   vi.spyOn(console, "error").mockImplementation(() => {});
-  [alarm, pages] = [null, []];
+  [alarm, pages, indexFetches] = [null, [], 0];
   vi.stubGlobal("fetch", vi.fn(async (input: URL | string) => {
     const url = new URL(input);
     if (url.hostname === "data.test") return Response.json({ items: [{ id: id(1), name: "Tool 1", users: 9_000_000 }] });
@@ -44,7 +45,10 @@ beforeEach(() => {
       return new Response("<html></html>");
     }
     const part = url.searchParams.get("shard");
-    if (part === null) return new Response(parts.map((_, n) => `<loc>https://chromewebstore.google.com/sitemap?shard=${n}</loc>`).join(""));
+    if (part === null) {
+      indexFetches++;
+      return new Response(parts.map((_, n) => `<loc>https://chromewebstore.google.com/sitemap?shard=${n}</loc>`).join(""));
+    }
     const list = parts[Number(part)]!;
     return typeof list === "number" ? new Response("", { status: list }) : new Response(list.map((n) => `<loc>https://chromewebstore.google.com/detail/tool-${n}/${id(n)}</loc>`).join(""));
   }));
@@ -61,9 +65,11 @@ test("the list fills, slows down, and then drops what the store removed", async 
   await c.wake();
   expect(alarm).toBe(Date.now());
   await c.alarm();
+  expect(indexFetches).toBe(1);
   expect(await c.status()).toEqual({ names: 9, building: true });
   expect(alarm! - Date.now()).toBeLessThan(HOUR / 60);
   await c.alarm();
+  expect(indexFetches).toBe(2);
   expect(await c.status()).toEqual({ names: 12, building: false });
   // The well-used extension had its page read once, and is not asked for again.
   expect(pages).toEqual([id(1)]);
