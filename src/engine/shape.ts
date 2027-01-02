@@ -10,7 +10,7 @@ export const one = (...values: string[]): Shape => ({ one: values });
 
 /** True when a value has this shape. Fields that may be null may also be missing, as in reports held in memory. */
 export function fits(value: unknown, shape: Shape): boolean {
-  if (typeof shape === "string") return typeof value === shape;
+  if (typeof shape === "string") return shape === "number" ? typeof value === "number" && Number.isFinite(value) : typeof value === shape;
   if ("one" in shape) return typeof value === "string" && shape.one.includes(value);
   if ("maybe" in shape) return value === null || value === undefined || fits(value, shape.maybe);
   if ("list" in shape) return (shape.mayBeMissing && value === undefined) || (Array.isArray(value) && value.every((v) => fits(v, shape.list)));

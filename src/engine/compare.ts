@@ -20,6 +20,22 @@ function diff(before: string[], after: string[]) {
   return { added: [...b].filter((x) => !a.has(x)), removed: [...a].filter((x) => !b.has(x)) };
 }
 
+function diffAccess(before: { name: string; optional: boolean }[], after: { name: string; optional: boolean }[]) {
+  const allBefore = new Set(before.map((x) => x.name));
+  const allAfter = new Set(after.map((x) => x.name));
+  const standingBefore = new Set(before.filter((x) => !x.optional).map((x) => x.name));
+  const standingAfter = new Set(after.filter((x) => !x.optional).map((x) => x.name));
+  const added = [...allAfter].filter((x) => !allBefore.has(x));
+  const removed = [...allBefore].filter((x) => !allAfter.has(x));
+  for (const x of standingAfter) {
+    if (allBefore.has(x) && !standingBefore.has(x)) added.push(`${x} (now required)`);
+  }
+  for (const x of standingBefore) {
+    if (allAfter.has(x) && !standingAfter.has(x)) removed.push(`${x} (now optional)`);
+  }
+  return { added, removed };
+}
+
 export function compare(before: Report, after: Report): Comparison {
   const oldFiles = new Map(before.files.map((f) => [f.path, f.sha256]));
   const files = diff(before.files.map((f) => f.path), after.files.map((f) => f.path));
@@ -32,8 +48,11 @@ export function compare(before: Report, after: Report): Comparison {
     sameExtension: before.identity.id !== null && before.identity.id === after.identity.id,
     access: after.access.score - before.access.score,
     code: after.code.score - before.code.score,
-    permissions: diff(before.permissions.map((p) => p.name), after.permissions.map((p) => p.name)),
-    hosts: diff(before.hosts.map((h) => h.pattern), after.hosts.map((h) => h.pattern)),
+    permissions: diffAccess(before.permissions, after.permissions),
+    hosts: diffAccess(
+      before.hosts.map((h) => ({ name: h.pattern, optional: h.from === "optional host permission" })),
+      after.hosts.map((h) => ({ name: h.pattern, optional: h.from === "optional host permission" })),
+    ),
     endpoints: diff(scored(before), scored(after)),
     findings: { added: after.findings.filter((f) => !oldIds.has(f.id)).sort(bySeverity), removed: before.findings.filter((f) => !newIds.has(f.id)).sort(bySeverity) },
     files: { ...files, changed: after.files.filter((f) => oldFiles.has(f.path) && oldFiles.get(f.path) !== f.sha256).map((f) => f.path) },

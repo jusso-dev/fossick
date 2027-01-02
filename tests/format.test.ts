@@ -65,4 +65,15 @@ describe("the JSON format", () => {
       expect(() => readResults(JSON.stringify({ schema: FORMAT, results: [{ ...report, ...change }] }))).toThrow(/damaged/);
     }
   });
+
+  test("saved icons must be bounded, valid base64 image data URLs", async () => {
+    const report = await small();
+    const withIcon = (icon: string | null) => readResults(JSON.stringify({ schema: FORMAT, results: [{ ...report, identity: { ...report.identity, icon } }] }))[0]!.identity.icon;
+
+    const valid = "data:image/png;base64,iVBORw0KGgo=";
+    expect(withIcon(valid)).toBe(valid);
+    expect(withIcon("data:image/png;base64," + "A".repeat(300_000))).toBeNull();
+    expect(withIcon("data:image/svg+xml;base64,<svg onload=alert(1)>")).toBeNull();
+    expect(withIcon("javascript:alert(1)")).toBeNull();
+  });
 });

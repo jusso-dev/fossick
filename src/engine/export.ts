@@ -10,13 +10,13 @@ export const isIncomplete = (r: Report) => r.coverage.skipped.length > 0 || r.co
 const cell = (v: string | number) => {
   // Some regions split CSV on semicolons, which would let one cell start another.
   let s = String(v).replace(/[\r\n\t]+/g, " ").replace(/;/g, ",");
-  if (/^[=+\-@\t]/.test(s)) s = `'${s}`;
+  if (/^\s*[=+\-@]/.test(s)) s = `'${s}`;
   return /[",]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s;
 };
 
-export function toCsv(reports: Report[], decisions: Record<string, Decision> = {}, keyOf: (r: Report) => string = (r) => r.identity.id ?? ""): string {
+export function toCsv(reports: Report[], decisions: Record<string, Decision> = {}, keyOf: (r: Report, index: number) => string = (r) => r.identity.id ?? ""): string {
   const head = ["Name", "ID", "Version", "Level", "Access score", "Code score", "Signature", "Check complete", "Manifest", "High and critical findings", "Permissions", "Decision", "Scanned", "SHA-256"];
-  const rows = reports.map((r) => [
+  const rows = reports.map((r, index) => [
     r.identity.name,
     r.identity.id ?? "",
     r.identity.version,
@@ -28,7 +28,7 @@ export function toCsv(reports: Report[], decisions: Record<string, Decision> = {
     r.identity.manifestVersion,
     r.findings.filter((f) => f.severity === "critical" || f.severity === "high").map((f) => f.title).join(" | "),
     r.permissions.map((p) => p.name).join(" "),
-    decisions[keyOf(r)] ?? "",
+    decisions[keyOf(r, index)] ?? "",
     r.analysedAt,
     r.source.sha256 ?? "",
   ]);
@@ -37,19 +37,21 @@ export function toCsv(reports: Report[], decisions: Record<string, Decision> = {
 
 const md = (s: string) => s.replace(/([\\`*_{}[\]<>|#])/g, "\\$1").replace(/\s+/g, " ");
 const code = (s: string) => `\`${s.replace(/`/g, "'").replace(/\s+/g, " ")}\``;
+const safeUrl = (s: string) => (/^https?:\/\/[^\s<>]+$/i.test(s) ? s : null);
 
 export function toMarkdown(r: Report): string {
+  const listingUrl = r.listing ? safeUrl(r.listing.url) : null;
   const lines = [
     `# ${md(r.identity.name)} ${md(r.identity.version)}`,
     "",
     `- ID: ${code(r.identity.id ?? "unknown")}`,
     `- Access score: ${r.access.score} of 100 (${r.access.level})`,
     `- Code score: ${r.code.score} of 100 (${r.code.level})`,
-    `- Signature: ${r.signature.summary}`,
+    `- Signature: ${md(r.signature.summary)}`,
     `- Manifest V${r.identity.manifestVersion}`,
     ...(r.source.sha256 ? [`- SHA-256: ${code(r.source.sha256)}`] : []),
-    ...(r.listing ? [`- Store listing: ${r.listing.url}`] : []),
-    `- Analysed: ${r.analysedAt} with ${r.tool}`,
+    ...(listingUrl ? [`- Store listing: ${listingUrl}`] : []),
+    `- Analysed: ${md(r.analysedAt)} with ${md(r.tool)}`,
     "",
     "A high score means the extension needs review. It is not proof of malice, and a low score is not proof of safety.",
     "",
@@ -63,14 +65,14 @@ export function toMarkdown(r: Report): string {
     if (f.evidence.length) lines.push("");
   }
   lines.push("## Permissions", "", "| Permission | Severity | What it allows |", "| --- | --- | --- |");
-  for (const p of r.permissions) lines.push(`| ${code(p.name)}${p.optional ? " (optional)" : ""} | ${p.severity} | ${md(p.summary)} |`);
+  for (const p of r.permissions) lines.push(`| ${code(p.name).replace(/\|/g, "\\|")}${p.optional ? " (optional)" : ""} | ${p.severity} | ${md(p.summary)} |`);
   const outside = r.endpoints.filter((e) => !e.listed && !e.flags.includes("reference"));
   if (outside.length) {
     lines.push("", "## Outside addresses", "");
-    for (const e of outside) lines.push(`- ${code(e.host)}${e.flags.length ? ` (${e.flags.join(", ")})` : ""}`);
+    for (const e of outside) lines.push(`- ${code(e.host)}${e.flags.length ? ` (${e.flags.map(md).join(", ")})` : ""}`);
   }
   const { coverage: c } = r;
-  lines.push("", "## Coverage", "", `Parsed ${c.parsed} of ${c.scripts} scripts. ${c.textOnly.length} read as text only, ${c.skipped.length} files skipped. Library data from ${c.libraryDataFrom}.`, "");
+  lines.push("", "## Coverage", "", `Parsed ${c.parsed} of ${c.scripts} scripts. ${c.textOnly.length} read as text only, ${c.skipped.length} files skipped. Library data from ${md(c.libraryDataFrom)}.`, "");
   return lines.join("\n");
 }
 
