@@ -1,5 +1,7 @@
 import { describe, expect, test } from "vitest";
 import { analyse } from "../src/engine/analyse";
+import { parseCsp, scriptPolicy } from "../src/engine/csp";
+import { isRealHost } from "../src/engine/endpoints";
 import { classifyHost } from "../src/engine/hosts";
 import { atOrAbove } from "../src/engine/libraries";
 import type { Report } from "../src/engine/types";
@@ -20,10 +22,13 @@ test.each([
   ["*://*/*", "all"],
   ["https://*/*", "all"],
   ["*://*.com/*", "wide"],
+  ["*://*.com./*", "wide"],
   ["https://*.com.au/*", "wide"],
+  ["https://*.com.au./*", "wide"],
   ["*://www.google.*/*", "wide"],
   ["https://*.example.org/*", "site"],
   ["http://localhost:3000/*", "local"],
+  ["http://localhost.:3000/*", "local"],
   ["http://192.168.1.1/*", "local"],
   ["file:///*", "file"],
   ["nonsense", "invalid"],
@@ -31,7 +36,10 @@ test.each([
 
 test("a wildcard over a parent domain counts as access to the sensitive site below it", () => {
   expect(classifyHost("https://*.google.com/*").sensitive).toBeDefined();
+  expect(classifyHost("https://mail.google.com./*").sensitive).toBe("Gmail");
+  expect(classifyHost("https://*.google.com.:443/*").sensitive).toBe("Google sign-in");
   expect(classifyHost("https://notgithub.com/*").sensitive).toBeUndefined();
+  expect(classifyHost("*://./*").scope).not.toBe("all");
 });
 
 describe("access", () => {
@@ -71,6 +79,7 @@ describe("access", () => {
 
   test("updates from outside the store are flagged, store updates are not", async () => {
     expect(ids(await run({ update_url: "https://updates.example.net/x.xml" }))).toContain("update-url");
+    expect(ids(await run({ update_url: "https://clients2.google.com/service/update2/crx/other" }))).toContain("update-url");
     expect(ids(await run({ update_url: "https://clients2.google.com/service/update2/crx" }))).not.toContain("update-url");
   });
 
@@ -78,6 +87,63 @@ describe("access", () => {
     const r = await run({ manifest_version: 2, content_security_policy: "script-src 'self' 'unsafe-eval' https://cdn.example.net; object-src 'self'" });
     expect(ids(r)).toEqual(expect.arrayContaining(["csp-eval", "csp-remote", "mv2"]));
     expect(ids(await run({}))).not.toContain("csp-eval");
+
+    const elem = await run({ manifest_version: 2, content_security_policy: "script-src 'self'; script-src-elem 'self' HTTPS:; object-src 'self'" });
+    expect(find(elem, "csp-remote")?.severity).toBe("critical");
+
+    const worker = await run({ manifest_version: 2, content_security_policy: "script-src 'self'; worker-src https://worker.example.net; object-src 'self'" });
+    expect(find(worker, "csp-remote")?.severity).toBe("high");
+
+    const elemEval = scriptPolicy({ scope: "extension pages", raw: "", declared: true, directives: parseCsp("script-src 'self'; script-src-elem 'self' 'unsafe-eval' CHROME-EXTENSION: FILESYSTEM:; connect-src HTTPS:") });
+    expect(elemEval).toMatchObject({ unsafeEval: false, remote: [], restrictsConnections: false });
+
+    const tightConnect = scriptPolicy({ scope: "extension pages", raw: "", declared: true, directives: parseCsp("script-src 'self'; connect-src 'self' https://api.example.net") });
+    expect(tightConnect.restrictsConnections).toBe(true);
+  });
+
+  test("site evidence matches the finding and broad surface patterns use host classification", async () => {
+    const sites = await run({
+      host_permissions: ["https://github.com/*", "https://example.org/*"],
+      optional_host_permissions: ["https://mail.google.com/*"],
+    });
+    expect(find(sites, "sites-sensitive")?.evidence.map((e) => e.excerpt).join(" ")).toContain("github.com");
+    expect(find(sites, "sites-sensitive")?.evidence.map((e) => e.excerpt).join(" ")).not.toContain("mail.google.com");
+    expect(find(sites, "sites-named")?.evidence.map((e) => e.excerpt).join(" ")).toContain("example.org");
+    expect(find(sites, "sites-named")?.evidence.map((e) => e.excerpt).join(" ")).not.toContain("github.com");
+
+    const broadSurface = await run({
+      externally_connectable: { matches: ["*://*.com.au/*"] },
+      web_accessible_resources: [{ resources: ["frame.html"], matches: ["https://*.com./*"] }],
+      chrome_settings_overrides: { startup_pages: [] },
+    });
+    expect(find(broadSurface, "external-connect")?.severity).toBe("high");
+    expect(ids(broadSurface)).toContain("exposed-files");
+    expect(ids(broadSurface)).not.toContain("settings-override");
+  });
+
+  test("locale translation handles hyphen/underscore fallback and skips oversized locale files and icons", async () => {
+    const hyphen = await run(
+      { name: "__MSG_appName__", default_locale: "en-US" },
+      { "_locales/en_US/messages.json": { appName: { message: "Translated Name" } } },
+    );
+    expect(hyphen.identity.name).toBe("Translated Name");
+
+    const baseLang = await run(
+      { name: "__MSG_appName__", default_locale: "en_GB" },
+      { "_locales/en/messages.json": { appName: { message: "Base English" } } },
+    );
+    expect(baseLang.identity.name).toBe("Base English");
+
+    const hugeLocale = await run(
+      { name: "__MSG_appName__", default_locale: "en", icons: { "128": "big.png", "48": "small.png" } },
+      {
+        "_locales/en/messages.json": " ".repeat(2 * 1024 * 1024 + 16),
+        "big.png": new Uint8Array(210_000),
+        "small.png": new Uint8Array([0x89, 0x50, 0x4e, 0x47, 1, 2, 3, 4]),
+      },
+    );
+    expect(hugeLocale.identity.name).toBe("__MSG_appName__");
+    expect(hugeLocale.identity.icon).toMatch(/^data:image\/png;base64,/);
   });
 });
 
@@ -85,6 +151,10 @@ describe("code", () => {
   test.each([
     ["remote-script", "importScripts('https://cdn.example.net/x.js')"],
     ["remote-script", "const s = document.createElement('script'); s.src = 'https://' + 'cdn.example.net/x'; document.head.append(s)"],
+    ["remote-script", "const base = 'https://cdn.example.net'; const s = document.createElement('script'); s.src = base + '/x.js'"],
+    ["remote-script", "const proto = 'https://'; const host = proto + 'cdn.example.net'; const s = document.createElement('script'); s.src = `${host}/x.js`"],
+    ["remote-script", "const host = 'https://cdn.example.net'; import(`${host}/x.js`)"],
+    ["remote-script", "const host = 'https://cdn.example.net'; importScripts(host + '/x.js')"],
     ["remote-script", "import('https://cdn.example.net/x.js')"],
     ["eval", "eval(code)"],
     ["eval", "(0, eval)(code)"],
@@ -98,6 +168,7 @@ describe("code", () => {
     ["message-no-origin", "window.addEventListener('message', (e) => run(e.data))"],
     ["html-sink", "el.innerHTML = `<b>${name}</b>`"],
     ["packer", "eval(function(p,a,c,k,e,d){return p}('0',1,1,'x'.split('|'),0,{}))"],
+    ["strip-headers", "const h = 'Cross-Origin-Opener-Policy';"],
   ])("%s fires on: %s", async (rule, code) => expect(ids(await run({}, { "a.js": code }))).toContain(rule));
 
   test.each([
@@ -107,7 +178,16 @@ describe("code", () => {
     ["message-no-origin", "window.addEventListener('message', (e) => { if (e.origin !== location.origin) return; run(e.data) })"],
     ["obfuscator", "function a(b,c){return b+c}var d=a(1,2);"],
     ["string-timer", "setTimeout(go, 1)"],
+    ["remote-script", "const u = 'https://cdn.example.net/x.js'; function load(u) { const s = document.createElement('script'); s.src = u; }"],
+    ["remote-script", "let u = 'https://cdn.example.net'; u += '/a'; const s = document.createElement('script'); s.src = u + '.js';"],
   ])("%s stays quiet on: %s", async (rule, code) => expect(ids(await run({}, { "a.js": code }))).not.toContain(rule));
+
+  test("constant folding recovers split webhooks and ignores partial host inventions", async () => {
+    const r = await run({}, { "a.js": "const base = 'https://discord.com'; const p = '/api/webhooks/1/tok'; fetch(`${base}${p}`); fetch(('https://evil' + id) + '.com/x');" });
+    expect(ids(r)).toContain("network-webhook");
+    expect(r.endpoints.find((e) => e.host === "discord.com")?.called).toBe(true);
+    expect(r.endpoints.map((e) => e.host)).not.toContain("evil.com");
+  });
 
   test("a critical code finding sets the overall level even when the score is lower", async () => {
     const r = await run({}, { "a.js": "const s = document.createElement('script'); s.src = 'https://cdn.example.net/x.js'" });
@@ -165,6 +245,18 @@ describe("network", () => {
   test("webhooks and bare IP addresses are findings", async () => {
     const r = await run({}, { "a.js": "fetch('https://discord.com/api/webhooks/1/x'); fetch('http://203.0.113.9/a')" });
     expect(ids(r)).toEqual(expect.arrayContaining(["network-webhook", "network-raw-ip", "network-insecure"]));
+  });
+
+  test("public 172.* addresses and versioned Discord webhooks are flagged accurately", async () => {
+    const pub = await run({}, { "a.js": "fetch('http://172.217.167.78/a'); fetch('https://canary.discord.com/api/v10/webhooks/1/tok')" });
+    expect(ids(pub)).toEqual(expect.arrayContaining(["network-raw-ip", "network-insecure", "network-webhook"]));
+
+    const priv = await run({}, { "a.js": "fetch('http://172.16.0.5/a')" });
+    expect(ids(priv)).not.toContain("network-raw-ip");
+    expect(ids(priv)).not.toContain("network-insecure");
+
+    expect(isRealHost("999.999.999.999")).toBe(false);
+    expect(isRealHost("[::]")).toBe(false);
   });
 
   test("filter lists and CSS selectors are shown but not scored", async () => {

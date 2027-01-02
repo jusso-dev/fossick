@@ -56,12 +56,25 @@ export async function readManifest(files: PackageFiles): Promise<{ manifest: Jso
   if (!isObject(manifest)) throw new PackageError("manifest.json does not hold an object.");
 
   const messages = new Map<string, string>();
-  const locale = str(manifest.default_locale);
-  for (const candidate of [locale, "en", "en_US"]) {
-    const path = `_locales/${candidate}/messages.json`;
-    if (!candidate || messages.size || !files.has(path)) continue;
+  const locale = str(manifest.default_locale).trim();
+  const localeFiles = new Map(files.entries.filter((e) => /^_locales\/[^/]+\/messages\.json$/i.test(e.path)).map((e) => [e.path.toLowerCase(), e]));
+  const candidates = new Set<string>();
+  if (/^[A-Za-z0-9_-]{1,32}$/.test(locale)) {
+    candidates.add(locale);
+    candidates.add(locale.replace(/-/g, "_"));
+    candidates.add(locale.replace(/_/g, "-"));
+    const base = locale.split(/[-_]/)[0];
+    if (base) candidates.add(base);
+  }
+  candidates.add("en");
+  candidates.add("en_US");
+  for (const candidate of candidates) {
+    const entry = localeFiles.get(`_locales/${candidate.toLowerCase()}/messages.json`);
+    if (messages.size || !entry || entry.size > 2 * 1024 * 1024) continue;
     try {
-      for (const [key, value] of Object.entries(obj(parseLooseJson(decode(await files.read(path)))))) {
+      const bytes = await files.read(entry.path);
+      if (bytes.length > 2 * 1024 * 1024) continue;
+      for (const [key, value] of Object.entries(obj(parseLooseJson(decode(bytes))))) {
         const message = str(obj(value).message);
         if (message) messages.set(key.toLowerCase(), message);
       }
@@ -76,9 +89,10 @@ export async function readManifest(files: PackageFiles): Promise<{ manifest: Jso
 const ICON_TYPES: Record<string, string> = { png: "image/png", jpg: "image/jpeg", jpeg: "image/jpeg", webp: "image/webp", gif: "image/gif", svg: "image/svg+xml" };
 
 export async function readIcon(files: PackageFiles, manifest: JsonObject): Promise<string | null> {
+  const sizes = new Map(files.entries.map((e) => [e.path, e.size]));
   const icons = Object.entries(obj(manifest.icons))
     .map(([size, path]) => ({ size: Number.parseInt(size, 10) || 0, path: normalisePath(str(path)) }))
-    .filter((i) => files.has(i.path))
+    .filter((i) => files.has(i.path) && (sizes.get(i.path) ?? 0) <= 200_000)
     .sort((a, b) => Math.abs(a.size - 128) - Math.abs(b.size - 128));
   for (const { path } of icons) {
     const type = ICON_TYPES[path.split(".").pop()?.toLowerCase() ?? ""];

@@ -1,7 +1,7 @@
 /** Turns facts about a package into findings. Each rule says what it saw, why it matters and where. */
 import type { FileScan, RuleId } from "./code";
 import { scriptPolicy } from "./csp";
-import { isBroad, widest } from "./hosts";
+import { classifyHost, isBroad, widest } from "./hosts";
 import { obj, str, strings, type JsonObject } from "./manifest";
 import { POINTS, rank } from "./score";
 import type { Axis, Browser, Category, ContentScriptRow, CspRow, EndpointFlag, Evidence, Finding, HostRow, LibraryRow, PermissionRow, Severity, Signature, StoreListing } from "./types";
@@ -52,7 +52,7 @@ export interface ManifestFacts {
   at: (needle: string) => Evidence[];
 }
 
-const STORE_UPDATE = /^https:\/\/(clients2\.google\.com\/service\/update2\/crx|edge\.microsoft\.com\/extensionwebstorebase\/v1\/crx)/;
+const STORE_UPDATE = /^https:\/\/(clients2\.google\.com\/service\/update2\/crx|edge\.microsoft\.com\/extensionwebstorebase\/v1\/crx)\/?(?:$|[?#])/i;
 
 const SENSITIVE_SCOPES: [RegExp, string][] = [
   [/^https:\/\/mail\.google\.com|\/auth\/gmail/, "Gmail"],
@@ -83,19 +83,22 @@ export function accessFindings(f: ManifestFacts): Finding[] {
       { evidence: optional.filter((h) => isBroad(h.scope)).slice(0, 2).flatMap((h) => at(h.pattern)) });
   }
   const named = direct.filter((h) => h.scope === "site");
-  const sensitive = [...new Set(f.hosts.filter((h) => h.sensitive && h.from !== "optional host permission").map((h) => h.sensitive!))];
+  const sensitiveHosts = f.hosts.filter((h) => h.sensitive && h.from !== "optional host permission");
+  const sensitive = [...new Set(sensitiveHosts.map((h) => h.sensitive!))];
   if (!broad && sensitive.length) {
     add("sites-sensitive", "access", "sites", "high", `Has access to ${list(sensitive)}`,
       "These sites hold mail, files, money, code or sign-in details. Confirm the extension needs them for what it says it does.",
-      { evidence: f.hosts.filter((h) => h.sensitive).slice(0, 8).flatMap((h) => at(h.pattern)) });
+      { evidence: sensitiveHosts.slice(0, 8).flatMap((h) => at(h.pattern)) });
   }
-  if (!broad && named.some((h) => !h.sensitive)) {
-    const hosts = [...new Set(named.filter((h) => !h.sensitive).map((h) => h.host.replace(/^\*\./, "")))];
+  const ordinary = named.filter((h) => !h.sensitive);
+  if (!broad && ordinary.length) {
+    const hosts = [...new Set(ordinary.map((h) => h.host.replace(/^\*\./, "")))];
     add("sites-named", "access", "sites", hosts.length > 20 ? "medium" : "low", `Has access to ${plural(hosts.length, "named site")}`, `Access is limited to ${list(hosts, 8)}.`,
-      { evidence: named.slice(0, 8).flatMap((h) => at(h.pattern)) });
+      { evidence: ordinary.slice(0, 8).flatMap((h) => at(h.pattern)) });
   }
-  if (f.hosts.some((h) => h.scope === "file")) {
-    add("sites-file", "access", "sites", "medium", "Asks for access to local files", "File access also needs a switch on the extension's settings page, which is off unless the user turns it on.", { evidence: at("file://") });
+  const fileHosts = f.hosts.filter((h) => h.scope === "file");
+  if (fileHosts.length) {
+    add("sites-file", "access", "sites", "medium", "Asks for access to local files", "File access also needs a switch on the extension's settings page, which is off unless the user turns it on.", { evidence: fileHosts.slice(0, 4).flatMap((h) => at(h.pattern)) });
   }
 
   // Permissions
@@ -143,7 +146,10 @@ export function accessFindings(f: ManifestFacts): Finding[] {
   const cspAt = at('"content_security_policy"');
   if (pages.unsafeEval) add("csp-eval", "access", "policy", "high", "Allows text to be run as code", "The content security policy includes 'unsafe-eval', so a string from anywhere, including a server, can become running code with the extension's full access.", { evidence: cspAt });
   if (pages.remote.length) {
-    const open = pages.remote.some((r) => ["*", "http:", "https:", "data:", "blob:"].includes(r) || r.startsWith("http://"));
+    const open = pages.remote.some((r) => {
+      const low = r.toLowerCase();
+      return ["*", "http:", "https:", "data:", "blob:"].includes(low) || low.startsWith("http://");
+    });
     add("csp-remote", "access", "policy", open ? "critical" : "high", "Allows scripts from outside the package", `The content security policy lets extension pages load scripts from ${list(pages.remote)}. That code can change at any time without a store update.`, { evidence: cspAt });
   }
 
@@ -157,20 +163,25 @@ export function accessFindings(f: ManifestFacts): Finding[] {
 
   const connect = strings(obj(manifest.externally_connectable).matches);
   if (connect.length) {
-    const wide = connect.some((m) => /^(\*|https?):\/\/\*\/|<all_urls>|:\/\/\*\.[a-z]+\//.test(m));
+    const wide = connect.some((m) => isBroad(classifyHost(m).scope));
     add("external-connect", "access", "surface", wide ? "high" : "low", wide ? "Any website can send it messages" : `${plural(connect.length, "website pattern")} can send it messages`,
       `Pages on ${list(connect)} can message the extension directly. A flaw on one of those sites could reach the extension's permissions.`, { evidence: at('"externally_connectable"') });
   }
   const exposed: { path: string; everywhere: boolean }[] = [];
   for (const item of Array.isArray(manifest.web_accessible_resources) ? manifest.web_accessible_resources : []) {
     if (typeof item === "string") exposed.push({ path: item, everywhere: true });
-    else for (const path of strings(obj(item).resources)) exposed.push({ path, everywhere: strings(obj(item).matches).some((m) => /<all_urls>|:\/\/\*\//.test(m)) && obj(item).use_dynamic_url !== true });
+    else for (const path of strings(obj(item).resources)) exposed.push({ path, everywhere: strings(obj(item).matches).some((m) => isBroad(classifyHost(m).scope)) && obj(item).use_dynamic_url !== true });
   }
   const risky = exposed.filter((e) => e.everywhere && /\.html?$|\*$|\.m?js$/.test(e.path));
   if (risky.length) add("exposed-files", "access", "surface", "low", "Any website can load some of its files", `Pages can open ${list(risky.map((r) => r.path))}. That reveals the extension is installed, and framing an exposed page can trick users into clicking in it.`, { evidence: at('"web_accessible_resources"') });
 
   const settings = obj(manifest.chrome_settings_overrides);
-  const taken = [["search_provider", "search engine"], ["homepage", "home page"], ["startup_pages", "startup pages"]].filter(([k]) => settings[k!]).map(([, label]) => label!);
+  const taken = [["search_provider", "search engine"], ["homepage", "home page"], ["startup_pages", "startup pages"]]
+    .filter(([k]) => {
+      const v = settings[k!];
+      return Array.isArray(v) ? v.length > 0 : Boolean(v);
+    })
+    .map(([, label]) => label!);
   if (taken.length) add("settings-override", "access", "surface", "high", `Replaces the ${list(taken)}`, "Search and home page changes are a common way for unwanted extensions to make money, and they expose every search typed in the address bar.", { evidence: at('"chrome_settings_overrides"') });
   if (obj(manifest.chrome_url_overrides).newtab) add("newtab", "access", "surface", "low", "Replaces the new tab page", "The extension controls what appears on each new tab.", { evidence: at('"chrome_url_overrides"') });
   if (manifest.devtools_page) add("devtools", "access", "surface", "low", "Adds a developer tools panel", "While developer tools are open, it can inspect the page being debugged.", { evidence: at('"devtools_page"') });
