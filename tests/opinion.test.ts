@@ -158,11 +158,38 @@ describe("checking the answer", () => {
 });
 
 describe("addresses", () => {
-  test.each([["8.8.8.8", true], ["example.com", true], ["10.0.0.1", false], ["192.168.1.1", false], ["127.0.0.1", false], ["169.254.169.254", false], ["100.200.300.400", false], ["printer.local", false], ["localhost", false], ["a.internal", false], ["bad host", false], ["https://x.com", false]])("%s may be looked up: %s", (h, ok) => expect(isPublicHost(h)).toBe(ok));
+  test.each([
+    ["8.8.8.8", true],
+    ["100.63.255.254", true],
+    ["100.128.0.1", true],
+    ["example.com", true],
+    ["10.0.0.1", false],
+    ["010.0.0.1", false],
+    ["00.0.0.1", false],
+    ["01.2.3.4", false],
+    ["100.64.0.1", false],
+    ["100.127.255.254", false],
+    ["192.0.0.1", false],
+    ["192.168.1.1", false],
+    ["198.18.0.1", false],
+    ["127.0.0.1", false],
+    ["169.254.169.254", false],
+    ["100.200.300.400", false],
+    ["printer.local", false],
+    ["box.localdomain", false],
+    ["localhost", false],
+    ["a.internal", false],
+    ["bad host", false],
+    ["https://x.com", false],
+  ])("%s may be looked up: %s", (h, ok) => expect(isPublicHost(h)).toBe(ok));
   test("ranges", () => {
     expect(inRange("203.0.113.9", "203.0.112.0/22")).toBe(true);
     expect(inRange("203.0.120.9", "203.0.112.0/22")).toBe(false);
     expect(inRange("255.1.2.3", "254.0.0.0/7")).toBe(true);
+    expect(inRange("8.8.8.8", "8.8.8.8")).toBe(true);
+    for (const bad of ["1.2.3.4/", "1.2.3.4/0", "1.2.3.4/-5", "1.2.3.4/33", "1.2.3.4/24/8", "1.2.3.4/abc"]) expect(inRange("8.8.8.8", bad)).toBe(false);
+    expect(inRange("not-an-ip", "8.8.8.0/24")).toBe(false);
+    expect(inRange("010.0.0.1", "10.0.0.0/8")).toBe(false);
   });
 
   const world = (replies: Record<string, unknown>) =>
@@ -195,10 +222,17 @@ describe("addresses", () => {
     expect(r.filter((x) => x.verdict === "malicious").map((x) => x.host).sort()).toEqual(["h10.test-site.com", "h11.test-site.com", "h7.test-site.com", "h8.test-site.com", "h9.test-site.com"]);
     expect((await checkAddresses(hosts, { VIRUSTOTAL_API_KEY: "k" }, async () => false)).every((x) => x.verdict === "clean")).toBe(true);
   });
+
+  test("Shodan ports only keep valid integer TCP/UDP port numbers", async () => {
+    world({ shodan: { ports: [80, 80, true, "443", 0, -1, 70000, 443.5, 443] } });
+    const [r] = await checkAddresses([{ host: "203.0.113.50", interest: 9 }], { SHODAN_API_KEY: "k" }, yes);
+    expect(r!.notes).toContain("Open ports seen by Shodan: 80, 443");
+  });
 });
 
 describe("routes", () => {
   const allow = { limit: async () => ({ success: true }) };
+  const deny = { limit: async () => ({ success: false }) };
   const env: Env = { PASSES: allow, LOOKUPS: allow, AREA: allow, EVERYONE: allow, POPULAR_SOURCE: "", TURNSTILE_SITEKEY: "site", TURNSTILE_SECRET: "s", ANTHROPIC_API_KEY: "k" };
   const done = { status: "done" as const, review: { version: "1.0" } as AiReview };
   let begun: string[];
@@ -213,8 +247,8 @@ describe("routes", () => {
     state = { status: "none" };
     allowance = true;
   });
-  const call = async (path: string, init: RequestInit = {}, pass = true, h: Helpers | null = helpers()) =>
-    handle(new Request(`https://f.test${path}`, { ...init, headers: { ...(pass ? { "X-Fossick-Pass": await issuePass({ secret: "s", hostname: "f.test", net: "unknown" }) } : {}), ...init.headers } }), env, h);
+  const call = async (path: string, init: RequestInit = {}, pass = true, h: Helpers | null = helpers(), over: Partial<Env> = {}) =>
+    handle(new Request(`https://f.test${path}`, { ...init, headers: { ...(pass ? { "X-Fossick-Pass": await issuePass({ secret: "s", hostname: "f.test", net: "unknown" }) } : {}), ...init.headers } }), { ...env, ...over }, h);
 
   /** What the store answers when a scan asks for a package. */
   const store = (version = "1_1_0_0") =>
@@ -270,11 +304,21 @@ describe("routes", () => {
     expect(await (await scan("chrome", true, broken)).text()).toBe("package");
   });
 
-  test("private and made-up addresses are never sent on", async () => {
+  test("private and made-up addresses are never sent on, and area/global limits and body bounds apply", async () => {
     const upstream = vi.fn();
     vi.stubGlobal("fetch", upstream);
-    const body = JSON.stringify({ hosts: [{ host: "192.168.0.1" }, { host: "router.local" }, { host: 5 }, null] });
+    const body = JSON.stringify({ hosts: [{ host: "192.168.0.1" }, { host: "010.0.0.1" }, { host: "100.64.0.1" }, { host: "router.local" }, { host: 5 }, null] });
     expect((await call("/api/addresses", { method: "POST", body, headers: { "Content-Length": String(body.length) } })).status).toBe(400);
+    expect((await call("/api/addresses", { method: "POST", body, headers: { "Content-Length": String(body.length) } }, true, helpers(), { AREA: deny })).status).toBe(429);
+    expect((await call("/api/addresses", { method: "POST", body, headers: { "Content-Length": String(body.length) } }, true, helpers(), { EVERYONE: deny })).status).toBe(429);
+    expect((await call("/api/addresses", { method: "POST", body, headers: { "Content-Length": "NaN" } })).status).toBe(413);
+    const huge = new ReadableStream({
+      start(c) {
+        c.enqueue(new TextEncoder().encode(JSON.stringify({ hosts: [{ host: "a".repeat(25_000) }] })));
+        c.close();
+      },
+    });
+    expect((await call("/api/addresses", { method: "POST", body: huge, duplex: "half", headers: { "Content-Length": "10" } } as RequestInit)).status).toBe(413);
     expect(upstream).not.toHaveBeenCalled();
   });
 });

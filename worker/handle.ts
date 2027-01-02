@@ -72,13 +72,55 @@ const problem = (status: number, message: string, headers: Record<string, string
   Response.json({ error: message, ...more }, { status, headers: { ...HEADERS, "Cache-Control": "no-store", ...headers } });
 const slowDown = () => problem(429, "Too many lookups in a short time. Wait a minute and try again.", { "Retry-After": "30" });
 
+const MAX_PASS_BODY = 4096;
+const MAX_ADDRESS_BODY = 20_000;
+
+/** Reads a JSON request body bounded both by its stated Content-Length and by the bytes actually streamed. */
+async function readJson(request: Request, limit: number): Promise<{ tooLarge: true } | { tooLarge: false; data: unknown }> {
+  const raw = request.headers.get("Content-Length")?.trim() ?? "";
+  if (!/^\d+$/.test(raw)) return { tooLarge: true };
+  const declared = Number(raw);
+  if (!Number.isSafeInteger(declared) || declared > limit) return { tooLarge: true };
+  const body = request.body;
+  if (!body) return { tooLarge: false, data: null };
+  const reader = body.getReader();
+  const chunks: Uint8Array[] = [];
+  let total = 0;
+  try {
+    for (;;) {
+      const { done, value } = await reader.read();
+      if (done) break;
+      total += value.byteLength;
+      if (total > limit) {
+        await reader.cancel();
+        return { tooLarge: true };
+      }
+      chunks.push(value);
+    }
+  } catch {
+    return { tooLarge: false, data: null };
+  }
+  const merged = new Uint8Array(total);
+  let at = 0;
+  for (const chunk of chunks) {
+    merged.set(chunk, at);
+    at += chunk.byteLength;
+  }
+  try {
+    return { tooLarge: false, data: JSON.parse(new TextDecoder().decode(merged)) as unknown };
+  } catch {
+    return { tooLarge: false, data: null };
+  }
+}
+
 async function newPass(request: Request, env: Env, hostname: string): Promise<Response> {
   if (request.method !== "POST") return problem(405, "Only POST is supported.", { Allow: "POST" });
   const ip = request.headers.get("CF-Connecting-IP");
   const net = network(ip);
   if (!(await env.PASSES.limit({ key: net })).success) return slowDown();
-  if (Number(request.headers.get("Content-Length") ?? Number.POSITIVE_INFINITY) > 4096) return problem(413, "That request is too large.");
-  const body = (await request.json().catch(() => null)) as { token?: unknown } | null;
+  const parsed = await readJson(request, MAX_PASS_BODY);
+  if (parsed.tooLarge) return problem(413, "That request is too large.");
+  const body = parsed.data as { token?: unknown } | null;
   if (!(await solvedChallenge(body?.token, { secret: env.TURNSTILE_SECRET, hostname, ip }))) return problem(403, "The bot check did not pass. Try again.");
   return Response.json({ pass: await issuePass({ secret: env.TURNSTILE_SECRET, hostname, net }), seconds: PASS_SECONDS }, { headers: { ...HEADERS, "Cache-Control": "no-store" } });
 }
@@ -89,7 +131,7 @@ export async function fetchFrom(url: string, hosts: RegExp, headers: Record<stri
   for (let hop = 0; hop < 6; hop++) {
     // Microsoft's download servers only offer plain HTTP. That is safe here because the page only accepts a file signed by the store.
     const secure = next.protocol === "https:" || (next.protocol === "http:" && next.hostname.endsWith(".dl.delivery.mp.microsoft.com"));
-    if (!secure || next.port || !hosts.test(next.hostname)) throw new Error("Unexpected redirect");
+    if (!secure || next.port || next.username || next.password || !hosts.test(next.hostname)) throw new Error("Unexpected redirect");
     // The timeout covers waiting for the store to answer, not the download itself, which can be large.
     const waiting = new AbortController();
     const timer = setTimeout(() => waiting.abort(), patience);
@@ -105,7 +147,10 @@ export async function fetchFrom(url: string, hosts: RegExp, headers: Record<stri
 async function popular(what: string | undefined, env: Env): Promise<Response> {
   try {
     const response = await fetch(`${env.POPULAR_SOURCE}/${!what ? "index" : what === "results" ? what : `reports/${what}`}.json`, { cf: { cacheTtl: 900, cacheEverything: true }, signal: AbortSignal.timeout(15_000) } as RequestInit);
-    if (!response.ok || !response.body) return problem(404, "There are no results for this yet.");
+    if (!response.ok || !response.body) {
+      await response.body?.cancel();
+      return problem(404, "There are no results for this yet.");
+    }
     return new Response(response.body, { headers: { ...HEADERS, "Content-Type": "application/json", "Cache-Control": "public, max-age=900" } });
   } catch {
     return problem(502, "The daily results could not be loaded. Try again shortly.");
@@ -128,11 +173,14 @@ async function reviewScanned(id: string, version: string | undefined, env: Env, 
   if (await helpers.ledger.take(`review ${await visitorCode(net, env.TURNSTILE_SECRET)}`, REVIEWS_EACH)) await review.begin({ id, limit: DAILY_BUDGET }, version);
 }
 
-async function addresses(request: Request, env: Env, helpers: Helpers | null, who: { hostname: string; net: string }): Promise<Response> {
+async function addresses(request: Request, env: Env, helpers: Helpers | null, who: { hostname: string; net: string; ip: string | null }): Promise<Response> {
   if (!helpers) return problem(404, "Address checks are not available on this copy of Fossick.");
-  if (!(await checkPass(request.headers.get("X-Fossick-Pass"), { secret: env.TURNSTILE_SECRET, ...who }))) return problem(401, "A quick bot check is needed first.", {}, { sitekey: env.TURNSTILE_SITEKEY });
-  if (Number(request.headers.get("Content-Length") ?? Number.POSITIVE_INFINITY) > 20_000) return problem(413, "That request is too large.");
-  const body = (await request.json().catch(() => null)) as { hosts?: unknown } | null;
+  if (!(await checkPass(request.headers.get("X-Fossick-Pass"), { secret: env.TURNSTILE_SECRET, hostname: who.hostname, net: who.net }))) return problem(401, "A quick bot check is needed first.", {}, { sitekey: env.TURNSTILE_SITEKEY });
+  if (!(await env.AREA.limit({ key: area(who.ip) })).success) return slowDown();
+  if (!(await env.EVERYONE.limit({ key: "all" })).success) return slowDown();
+  const parsed = await readJson(request, MAX_ADDRESS_BODY);
+  if (parsed.tooLarge) return problem(413, "That request is too large.");
+  const body = parsed.data as { hosts?: unknown } | null;
   const wanted = new Map<string, Wanted>();
   for (const h of Array.isArray(body?.hosts) ? body.hosts.slice(0, 200) : []) {
     const host = typeof (h as Wanted | null)?.host === "string" ? (h as Wanted).host.toLowerCase() : "";
@@ -175,10 +223,13 @@ async function refuse(request: Request, env: Env, kind: string, hostname: string
 }
 
 export async function handle(request: Request, env: Env, helpers: Helpers | null = null, book: Book | null = null): Promise<Response> {
-  const { pathname, hostname, searchParams } = new URL(request.url);
+  const url = new URL(request.url);
+  const { pathname, hostname, searchParams } = url;
   // Other websites have no business using this as their download proxy.
   const site = request.headers.get("Sec-Fetch-Site");
   if (site && site !== "same-origin") return problem(403, "This address only serves the Fossick app.");
+  const origin = request.headers.get("Origin");
+  if (origin && origin !== url.origin) return problem(403, "This address only serves the Fossick app.");
   if (pathname === "/api/pass") return newPass(request, env, hostname);
 
   const daily = /^\/api\/popular(?:\/([a-p]{32}|results))?$/.exec(pathname);
@@ -190,12 +241,13 @@ export async function handle(request: Request, env: Env, helpers: Helpers | null
 
   const opinion = /^\/api\/(?:review\/chrome\/([a-p]{32})|addresses)$/.exec(pathname);
   if (opinion) {
-    const net = network(request.headers.get("CF-Connecting-IP"));
+    const ip = request.headers.get("CF-Connecting-IP");
+    const net = network(ip);
     const id = opinion[1];
     const method = id ? "GET" : "POST";
     if (request.method !== method) return problem(405, `Only ${method} is supported.`, { Allow: method });
     if (!(await env.LOOKUPS.limit({ key: `${id ? "review" : "addresses"} ${net}` })).success) return slowDown();
-    if (!id) return addresses(request, env, helpers, { hostname, net });
+    if (!id) return addresses(request, env, helpers, { hostname, net, ip });
     return Response.json(helpers ? await helpers.review(`chrome:${id}`).state() : { status: "unavailable" }, { headers: { ...HEADERS, "Cache-Control": "no-store" } });
   }
 
@@ -217,17 +269,27 @@ export async function handle(request: Request, env: Env, helpers: Helpers | null
   try {
     if (kind === "listing") {
       const response = await fetchFrom(store.listing(id), store.hosts);
-      if (!response.ok) return problem(404, "The store has no public listing for this ID.");
+      if (!response.ok) {
+        await response.body?.cancel();
+        return problem(404, "The store has no public listing for this ID.");
+      }
       const listing = storeName === "chrome" ? readChromeListing(await response.text(), id) : readEdgeListing(await response.json(), id);
       return Response.json(listing, { headers: { ...HEADERS, "Cache-Control": "private, max-age=300" } });
     }
 
     const response = await fetchFrom(store.package(id), store.hosts);
-    if (response.status === 204 || response.status === 404) return problem(404, "The store has no public package for this ID. It may be removed, private or in another store.");
-    if (!response.ok || !response.body) return problem(502, `The store answered with HTTP ${response.status}.`);
+    if (response.status === 204 || response.status === 404) {
+      await response.body?.cancel();
+      return problem(404, "The store has no public package for this ID. It may be removed, private or in another store.");
+    }
+    if (!response.ok || !response.body) {
+      await response.body?.cancel();
+      return problem(502, `The store answered with HTTP ${response.status}.`);
+    }
     // Both stores always send a length. Without one there is no way to hold a download to the limit.
-    const length = Number(response.headers.get("Content-Length") ?? 0);
-    if (!length) {
+    const rawLength = response.headers.get("Content-Length")?.trim() ?? "";
+    const length = /^\d+$/.test(rawLength) ? Number(rawLength) : 0;
+    if (!Number.isSafeInteger(length) || length <= 0) {
       await response.body.cancel();
       return problem(502, "The store did not say how large the package is.");
     }

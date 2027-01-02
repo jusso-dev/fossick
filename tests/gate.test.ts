@@ -127,8 +127,23 @@ describe("routes", () => {
     expect((await post({ token: "token" })).status).toBe(403);
     expect((await post({ token: "x".repeat(5000) })).status).toBe(413);
     expect((await call("/api/pass", { method: "POST", body: "{}" })).status).toBe(413);
+    for (const badLength of ["NaN", "-1", "1e2", "10, 10"]) {
+      expect((await call("/api/pass", { method: "POST", body: "{}", headers: { "Content-Length": badLength } })).status).toBe(413);
+    }
+    const lying = new ReadableStream({
+      start(c) {
+        c.enqueue(new TextEncoder().encode(JSON.stringify({ token: "x".repeat(5000) })));
+        c.close();
+      },
+    });
+    expect((await call("/api/pass", { method: "POST", body: lying, duplex: "half", headers: { "Content-Length": "10" } } as RequestInit)).status).toBe(413);
     expect((await call("/api/pass")).status).toBe(405);
     expect((await call("/api/pass", { method: "POST", body: "{}", headers: { "Sec-Fetch-Site": "cross-site" } })).status).toBe(403);
+    expect((await call("/api/pass", { method: "POST", body: "{}", headers: { Origin: "https://evil.test" } })).status).toBe(403);
+    expect((await call("/api/pass", { method: "POST", body: "{}", headers: { Origin: "null" } })).status).toBe(403);
+    vi.stubGlobal("fetch", verdict({ success: true, action: "lookup", hostname: HOST }));
+    const okBody = JSON.stringify({ token: "token" });
+    expect((await call("/api/pass", { method: "POST", body: okBody, headers: { Origin: `https://${HOST}`, "Content-Length": String(okBody.length) } })).status).toBe(200);
   });
 
   test("each limiter stops its own kind of request", async () => {
@@ -152,9 +167,13 @@ describe("routes", () => {
     expect((await call("/api/popular", {}, env({ LOOKUPS: deny }))).status).toBe(429);
   });
 
-  test("a store download with no stated size is refused", async () => {
-    vi.stubGlobal("fetch", vi.fn(async () => new Response(new ReadableStream({ start: (c) => c.close() }))));
+  test("a store download with a missing, invalid or credentialed redirect is refused", async () => {
     const headers = { "X-Fossick-Pass": await issuePass({ secret, hostname: HOST, net: "unknown" }) };
+    for (const bad of [null, "0", "-5", "abc", "12.5"]) {
+      vi.stubGlobal("fetch", vi.fn(async () => new Response(new ReadableStream({ start: (c) => c.close() }), { headers: bad === null ? {} : { "Content-Length": bad } })));
+      expect((await call(`/api/package/chrome/${ID}`, { headers })).status).toBe(502);
+    }
+    vi.stubGlobal("fetch", vi.fn(async () => new Response(null, { status: 302, headers: { Location: "https://user:pass@clients2.googleusercontent.com/x.crx" } })));
     expect((await call(`/api/package/chrome/${ID}`, { headers })).status).toBe(502);
   });
 });

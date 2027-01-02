@@ -17,14 +17,22 @@ export interface Wanted {
 /** Takes one from today's allowance for a service, or says no. */
 export type Take = (service: "virustotal" | "abuseipdb" | "shodan") => Promise<boolean>;
 
-const isIp4 = (h: string) => /^(?:(?:25[0-5]|2[0-4]\d|1?\d?\d)(?:\.(?!$)|$)){4}$/.test(h);
+const isIp4 = (h: string) => /^(?:(?:25[0-5]|2[0-4]\d|1\d\d|[1-9]?\d)(?:\.(?!$)|$)){4}$/.test(h);
 export const isPublicHost = (h: string) =>
-  isIp4(h) ? !/^(0|10|127|169\.254|192\.168|172\.(1[6-9]|2\d|3[01])|22[4-9]|2[3-5]\d)\./.test(h) : h.length <= 253 && /^(?:[a-z0-9_](?:[a-z0-9_-]{0,61}[a-z0-9_])?\.)+[a-z][a-z0-9-]{0,61}[a-z0-9]$/.test(h) && !/\.(local|localhost|internal|lan|home|test|invalid|example|onion|arpa)$/.test(h);
+  isIp4(h)
+    ? !/^(0|10|100\.(6[4-9]|[7-9]\d|1[01]\d|12[0-7])|127|169\.254|172\.(1[6-9]|2\d|3[01])|192\.0\.0|192\.168|198\.1[89]|22[4-9]|2[3-5]\d)\./.test(h)
+    : h.length <= 253 &&
+      /^(?:[a-z0-9_](?:[a-z0-9_-]{0,61}[a-z0-9_])?\.)+[a-z][a-z0-9-]{0,61}[a-z0-9]$/.test(h) &&
+      !/\.(local|localhost|localdomain|internal|lan|home|test|invalid|example|onion|arpa)$/.test(h);
 
 async function json(url: string, headers: Record<string, string> = {}): Promise<Record<string, unknown> | null> {
   try {
     const response = await fetch(url, { headers: { Accept: "application/json", ...headers }, signal: AbortSignal.timeout(8000) });
-    return response.ok ? ((await response.json()) as Record<string, unknown>) : null;
+    if (!response.ok) {
+      await response.body?.cancel();
+      return null;
+    }
+    return (await response.json()) as Record<string, unknown>;
   } catch {
     return null;
   }
@@ -32,19 +40,28 @@ async function json(url: string, headers: Record<string, string> = {}): Promise<
 async function text(url: string): Promise<string> {
   try {
     const response = await fetch(url, { cf: { cacheTtl: 21_600, cacheEverything: true }, signal: AbortSignal.timeout(10_000) } as RequestInit);
-    return response.ok ? await response.text() : "";
+    if (!response.ok) {
+      await response.body?.cancel();
+      return "";
+    }
+    return await response.text();
   } catch {
     return "";
   }
 }
 const at = (value: unknown, ...path: string[]): unknown => path.reduce<unknown>((v, k) => (typeof v === "object" && v !== null ? (v as Record<string, unknown>)[k] : undefined), value);
-const number = (v: unknown) => (typeof v === "number" ? v : 0);
+const number = (v: unknown) => (typeof v === "number" && Number.isFinite(v) && v >= 0 ? v : 0);
 
 export const toNumber = (ip: string) => ip.split(".").reduce((n, part) => n * 256 + Number(part), 0);
 export function inRange(ip: string, cidr: string): boolean {
-  const [base = "", bits = "32"] = cidr.split("/");
-  const size = 2 ** (32 - Number(bits));
-  return isIp4(base) && Math.floor(toNumber(ip) / size) === Math.floor(toNumber(base) / size);
+  const parts = cidr.split("/");
+  if (parts.length > 2) return false;
+  const [base = "", rawBits = "32"] = parts;
+  if (!isIp4(ip) || !isIp4(base) || !/^\d{1,2}$/.test(rawBits)) return false;
+  const bits = Number(rawBits);
+  if (bits < 1 || bits > 32) return false;
+  const size = 2 ** (32 - bits);
+  return Math.floor(toNumber(ip) / size) === Math.floor(toNumber(base) / size);
 }
 
 interface Lists {
@@ -131,7 +148,8 @@ async function checkOne({ host }: Wanted, lists: Lists, keys: IntelKeys, take: T
     if (literal && keys.SHODAN_API_KEY && (await take("shodan"))) {
       const data = await json(`https://api.shodan.io/shodan/host/${host}?minify=true&key=${encodeURIComponent(keys.SHODAN_API_KEY)}`);
       const ports = at(data, "ports");
-      if (Array.isArray(ports) && ports.length) result.notes.push(`Open ports seen by Shodan: ${ports.slice(0, 12).map(Number).join(", ")}`);
+      const validPorts = Array.isArray(ports) ? [...new Set(ports.filter((p): p is number => typeof p === "number" && Number.isInteger(p) && p >= 1 && p <= 65_535))].slice(0, 12) : [];
+      if (validPorts.length) result.notes.push(`Open ports seen by Shodan: ${validPorts.join(", ")}`);
     }
   }
   result.verdict = bad ? "malicious" : odd ? "suspicious" : result.ip ? "clean" : "unknown";
