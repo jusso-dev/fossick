@@ -18,11 +18,10 @@ const month = (date: string) => new Date(`${date}-01T00:00:00Z`).toLocaleDateStr
 const defang = (host: string) => host.replace(/\./g, "[.]");
 const versions = (v: Attack["extensions"][number]["versions"]) => (v === "all" ? "All versions" : v === "unknown" ? "Not stated" : v.join(", "));
 
-export function AttacksPage({ onExample }: { onExample: (slug: string) => void }) {
+export function AttacksPage({ slug, onExample }: { slug?: string | undefined; onExample: (slug: string) => void }) {
   useEffect(() => {
-    const slug = /^#\/attacks\/([\w-]+)$/.exec(location.hash)?.[1];
     if (slug) document.getElementById(`attack-${slug}`)?.scrollIntoView();
-  }, []);
+  }, [slug]);
   return (
     <div className="attacks">
       <section className="intro">

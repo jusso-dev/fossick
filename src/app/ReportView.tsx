@@ -30,6 +30,7 @@ export function ReportView({ item, others, dispatch, onAnalyse }: { item: DoneIt
   // An older copy of the same extension is the comparison people want, so it is offered first.
   const related = others.filter((o): o is DoneItem => o.report !== undefined && o.report.identity.name === r.identity.name && o.report.identity.version !== r.identity.version);
   const [tab, setTab] = useState<TabId>("findings");
+  const activeTab: TabId = tab === "compare" && !others.length ? "findings" : tab;
   const [viewing, setViewing] = useState<{ at: Evidence; why?: string } | null>(null);
   const open = item.source ? (at: Evidence, why?: string) => setViewing({ at, ...(why ? { why } : {}) }) : undefined;
   const contacted = r.endpoints.filter((e) => !e.listed && !e.flags.includes("reference")).length;
@@ -60,7 +61,7 @@ export function ReportView({ item, others, dispatch, onAnalyse }: { item: DoneIt
   const evidence = r.findings.filter((f) => f.axis === "code" && (f.severity === "critical" || f.severity === "high" || f.severity === "medium")).slice(0, 3);
   const onKey = (e: KeyboardEvent) => {
     const step = { ArrowRight: 1, ArrowLeft: -1 }[e.key];
-    const at = tabs.findIndex(([id]) => id === tab);
+    const at = tabs.findIndex(([id]) => id === activeTab);
     const next = e.key === "Home" ? 0 : e.key === "End" ? tabs.length - 1 : step ? (at + step + tabs.length) % tabs.length : -1;
     if (next < 0) return;
     e.preventDefault();
@@ -238,20 +239,20 @@ export function ReportView({ item, others, dispatch, onAnalyse }: { item: DoneIt
 
       <div className="tabs" id={`${base}-tabs`} role="tablist" aria-label="Report sections" onKeyDown={onKey}>
         {tabs.map(([id, label, count]) => (
-          <button key={id} type="button" role="tab" id={`${base}-${id}`} aria-selected={tab === id} aria-controls={`${base}-panel`} tabIndex={tab === id ? 0 : -1} onClick={() => setTab(id)}>
+          <button key={id} type="button" role="tab" id={`${base}-${id}`} aria-selected={activeTab === id} aria-controls={`${base}-panel`} tabIndex={activeTab === id ? 0 : -1} onClick={() => setTab(id)}>
             {label}
             {count !== null && <span className="count">{count.toLocaleString("en-AU")}</span>}
           </button>
         ))}
       </div>
-      <div id={`${base}-panel`} role="tabpanel" aria-labelledby={`${base}-${tab}`} tabIndex={0} className="panel">
-        {tab === "findings" && <Findings findings={r.findings} onOpen={open} />}
-        {tab === "permissions" && <PermissionsTab report={r} />}
-        {tab === "network" && <NetworkTab report={r} onOpen={open} />}
-        {tab === "libraries" && <LibrariesTab report={r} onOpen={open} />}
-        {tab === "files" && <FilesTab report={r} onOpen={open} />}
-        {tab === "manifest" && <ManifestTab report={r} />}
-        {tab === "compare" && <CompareTab report={r} others={others.filter((o): o is DoneItem => o.report !== undefined)} preferred={related[0]?.key} onOpen={open} />}
+      <div id={`${base}-panel`} role="tabpanel" aria-labelledby={`${base}-${activeTab}`} tabIndex={0} className="panel">
+        {activeTab === "findings" && <Findings findings={r.findings} onOpen={open} />}
+        {activeTab === "permissions" && <PermissionsTab report={r} />}
+        {activeTab === "network" && <NetworkTab report={r} onOpen={open} />}
+        {activeTab === "libraries" && <LibrariesTab report={r} onOpen={open} />}
+        {activeTab === "files" && <FilesTab report={r} onOpen={open} />}
+        {activeTab === "manifest" && <ManifestTab report={r} />}
+        {activeTab === "compare" && <CompareTab report={r} others={others.filter((o): o is DoneItem => o.report !== undefined)} preferred={related[0]?.key} onOpen={open} />}
       </div>
       {viewing && item.source && <SourceViewer itemKey={item.key} source={item.source} at={viewing.at} why={viewing.why} onClose={() => setViewing(null)} />}
     </article>

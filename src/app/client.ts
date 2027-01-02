@@ -29,8 +29,10 @@ const unreadable = (message: string): FileText => ({ text: null, message, firstL
 function send(message: ToWorker) {
   if (!worker) {
     worker = new Worker(new URL("./analysis.worker.ts", import.meta.url), { type: "module" });
+    const fail = () => replaceWorker("The analysis stopped unexpectedly. Reload the page and try again.");
     worker.onmessage = receive;
-    worker.onerror = () => replaceWorker("The analysis stopped unexpectedly. Reload the page and try again.");
+    worker.onerror = fail;
+    worker.onmessageerror = fail;
   }
   worker.postMessage(message);
 }
@@ -98,8 +100,10 @@ export function readFile(key: string, source: Source, path: string, offset: numb
     const request = nextRequest++;
     // An analysis in progress has its own time limit, so this only starts to matter once the worker is free.
     const timer = setTimeout(() => {
-      if (current) resolve(unreadable("Another extension is still being analysed. Try again when it finishes."));
-      else replaceWorker("This file took too long to open.");
+      if (current) {
+        reads.delete(request);
+        resolve(unreadable("Another extension is still being analysed. Try again when it finishes."));
+      } else replaceWorker("This file took too long to open.");
     }, STALL_MS / 2);
     reads.set(request, { done: resolve, timer });
     send({ type: "read", request, key, source, path, offset });

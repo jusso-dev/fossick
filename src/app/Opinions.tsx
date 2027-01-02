@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useState } from "react";
+import { obj, str } from "../engine/manifest";
 import { fits, list } from "../engine/shape";
 import { ADDRESS_CHECK, AI_REVIEW, type AddressCheck, type AiReview, type Verdict } from "../engine/opinion";
 import type { EndpointFlag, Evidence, Report } from "../engine/types";
@@ -40,12 +41,19 @@ export function AiOpinion({ target, version, saved, onReview, onOpen }: { target
   useEffect(() => {
     if (!waiting) return;
     let live = true;
-    const look = () =>
-      fetch(path, { credentials: "omit" })
-        .then((r) => r.json())
+    let inFlight = false;
+    const look = () => {
+      if (inFlight) return;
+      inFlight = true;
+      void fetch(path, { credentials: "omit" })
+        .then((r) => (r.ok ? r.json() : Promise.reject(new Error())))
         .then((v) => live && show(readState(v)))
-        .catch(() => live && setState((s) => (s.status === "loading" ? { status: "unavailable" } : s)));
-    if (state.status === "loading") void look();
+        .catch(() => live && setState((s) => (s.status === "loading" ? { status: "unavailable" } : s)))
+        .finally(() => {
+          inFlight = false;
+        });
+    };
+    if (state.status === "loading") look();
     const timer = setInterval(look, 4000);
     return () => {
       live = false;
@@ -75,8 +83,8 @@ export function AiOpinion({ target, version, saved, onReview, onOpen }: { target
           )}
           {review.concerns.length > 0 && (
             <ul className="concerns">
-              {review.concerns.map((c) => (
-                <li key={c.path + c.quote}>
+              {review.concerns.map((c, i) => (
+                <li key={`${c.path}\0${c.quote}\0${i}`}>
                   <SeverityMark severity={c.severity} />
                   <div>
                     <strong>{c.title}</strong>
@@ -114,23 +122,28 @@ const RESULT = { malicious: "Reported as malicious", suspicious: "Some reports",
 
 export function AddressOpinion({ report, onAddresses }: { report: Report; onAddresses: (checks: AddressCheck[]) => void }) {
   const [note, setNote] = useState("");
+  const [busy, setBusy] = useState(false);
   const hosts = report.endpoints.filter((e) => !e.listed && !e.flags.includes("reference"));
   // Exports always carry the list, so an empty one means nobody has asked yet, not that nothing was found.
   const checks = report.addresses?.length ? report.addresses : undefined;
   if (!hosts.length) return null;
 
   const check = async () => {
+    if (busy) return;
+    setBusy(true);
     setNote("Looking them up");
     try {
       const alike = new Set(report.findings.find((f) => f.id === "look-alike")?.evidence.map((e) => e.excerpt.replace(/^\w+:\/\//, "").split(/[/:]/)[0]));
       const wanted = hosts.map((e) => ({ host: e.host, interest: e.flags.reduce((n, f) => n + (INTEREST[f] ?? 0), 0) + (e.called ? 2 : 0) + (alike.has(e.host) ? 3 : 0) }));
       const response = await storeFetch("/api/addresses", setNote, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ hosts: wanted.sort((a, b) => b.interest - a.interest).slice(0, 40) }) });
-      const body = (await response.json()) as { results?: unknown; error?: unknown };
-      if (!response.ok || !fits(body.results, list(ADDRESS_CHECK))) throw new Error(String(body.error ?? "The lookup didn't work. Try again shortly."));
-      onAddresses((body.results as AddressCheck[]).sort((a, b) => RANK[a.verdict] - RANK[b.verdict] || a.host.localeCompare(b.host)));
+      const body = obj(await response.json().catch(() => null));
+      if (!response.ok || !fits(body.results, list(ADDRESS_CHECK))) throw new Error(str(body.error) || "The lookup didn't work. Try again shortly.");
+      onAddresses((body.results as unknown as AddressCheck[]).sort((a, b) => RANK[a.verdict] - RANK[b.verdict] || a.host.localeCompare(b.host)));
       setNote("");
     } catch (e) {
-      setNote((e as Error).message);
+      setNote(e instanceof Error && e.message ? e.message : "The lookup didn't work. Try again shortly.");
+    } finally {
+      setBusy(false);
     }
   };
 
@@ -193,7 +206,7 @@ export function AddressOpinion({ report, onAddresses }: { report: Report; onAddr
         <>
           <p>Look up the {plural(hosts.length, "outside address", "outside addresses")} in this code for reports of malware, phishing and abuse. This sends the addresses to Fossick's server and those services, never the package.</p>
           <div className="row">
-            <button type="button" className="button" onClick={check} disabled={note !== "" && !/\.$/.test(note)}>
+            <button type="button" className="button" onClick={check} disabled={busy}>
               Check {plural(Math.min(40, hosts.length), "address", "addresses")}
             </button>
             <span className="help" role="status">

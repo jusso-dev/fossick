@@ -17,7 +17,9 @@ export interface Search {
 async function searchFirefox(name: string): Promise<SearchResults> {
   const response = await fetch(`https://addons.mozilla.org/api/v5/addons/search/?type=extension&app=firefox&page_size=12&lang=en-US&q=${encodeURIComponent(name)}`, { credentials: "omit" });
   if (!response.ok) throw new Error(`Firefox Add-ons answered with HTTP ${response.status}.`);
-  const { results } = obj(await response.json());
+  const body = await response.json().catch(() => null);
+  if (!body || typeof body !== "object") throw new Error("Firefox Add-ons sent an unreadable response. Try again shortly.");
+  const { results } = obj(body);
   return {
     results: (Array.isArray(results) ? results : []).map(obj).flatMap((x): Found[] => {
       // Names come as text, or as one per language.
