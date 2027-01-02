@@ -209,18 +209,44 @@ export async function analyse(source: Source, options: { opened?: Opened; onProg
 
   // Pages go first: they name the scripts they load, and those are code whatever their file names say.
   const scriptPaths = new Set<string>();
+  const scanned = new Set<string>();
+  const loadedScripts: string[] = [];
   const missing: Evidence[] = [];
   const unread: Evidence[] = [];
   const xmlScripts: Evidence[] = [];
   const asked = new Set([...strings(manifest.permissions), ...strings(manifest.optional_permissions)]);
   const asksFor = (permission: string) => asked.has(permission) || (permission === "runtime" && asked.has("nativeMessaging")) || ["tabs", "runtime"].includes(permission);
   const lowerCase = new Map(files.entries.map((e) => [e.path.toLowerCase(), e.path]));
+  const resolveFile = (ref: string, from?: string): string | undefined => {
+    const clean = ref.replace(/[?#].*$/, "");
+    if (!clean) return undefined;
+    const relative =
+      from && !clean.startsWith("/")
+        ? (() => {
+            try {
+              const resolved = new URL(clean, new URL(encodeURI(from), "http://package/"));
+              return resolved.hostname === "package" ? decodeURIComponent(resolved.pathname.slice(1)) : undefined;
+            } catch {
+              return undefined;
+            }
+          })()
+        : undefined;
+    const root = [clean.replace(/^(?:\.?\/)+/, ""), normalisePath(clean)];
+    const candidates = clean.startsWith(".") && relative ? [relative, ...root] : [...root, ...(relative ? [relative] : [])];
+    return candidates.map((p) => (files.has(p) ? p : lowerCase.get(p.toLowerCase()))).find(Boolean);
+  };
   const addScript = (path: string, from = "manifest.json") => {
-    const plainPath = path.replace(/^(?:\.?\/)+/, "");
+    const plainPath = path.replace(/[?#].*$/, "").replace(/^(?:\.?\/)+/, "");
     // Some disks ignore case, so a name that differs only in case still loads there.
-    const found = [plainPath, normalisePath(path)].map((p) => (files.has(p) ? p : lowerCase.get(p.toLowerCase()))).find(Boolean);
+    const found = resolveFile(path);
     if (found) scriptPaths.add(found);
     else if (missing.length < 50 && !/^_generated_/.test(plainPath)) missing.push({ path: from, excerpt: `Asks for ${plainPath.slice(0, 200)}` });
+  };
+  const queueLoaded = (refs: string[], from: string) => {
+    for (const ref of refs) {
+      const found = resolveFile(ref, from);
+      if (found && !scanned.has(found)) loadedScripts.push(found);
+    }
   };
   for (const c of readContentScripts(manifest)) for (const path of c.js) addScript(path);
   const background = obj(manifest.background);
@@ -228,6 +254,8 @@ export async function analyse(source: Source, options: { opened?: Opened; onProg
   const disguised: string[] = [];
 
   const scanScript = async (path: string, bytes: Uint8Array<ArrayBuffer>, scan?: FileScan) => {
+    if (scanned.has(path)) return;
+    scanned.add(path);
     coverage.scripts++;
     if (bytes.length > MAX_SCRIPT) {
       coverage.skipped.push({ path, reason: "Script is over 24 MB" });
@@ -242,6 +270,7 @@ export async function analyse(source: Source, options: { opened?: Opened; onProg
     const evidence = evidenceFrom(path, code);
     mergeScan(hits, path, scan, asksFor, evidence);
     for (const n of scan.names) names.add(n);
+    queueLoaded(scan.scripts, path);
     const listed = new Set(scan.urls.map((u) => u.host)).size >= LIST_SIZE && !NETWORK_NAMES.some((n) => scan.names.has(n));
     if (listed) coverage.addressLists.push(path);
     noteUrls(path, scan.urls, evidence, listed);
@@ -260,6 +289,7 @@ export async function analyse(source: Source, options: { opened?: Opened; onProg
       for (const h of scan.hits) h.offset += offset;
       mergeScan(hits, path, scan, asksFor, evidence);
       for (const n of scan.names) names.add(n);
+      queueLoaded(scan.scripts, path);
       found.push(...scan.urls.map((u) => ({ ...u, offset: u.offset + offset })));
     }
     noteUrls(path, found, evidence, false);
@@ -267,6 +297,7 @@ export async function analyse(source: Source, options: { opened?: Opened; onProg
 
   let done = 0;
   const maybeCode: string[] = [];
+  const maybeDataCode: string[] = [];
   for (const { path, size } of [...files.entries].sort((a, b) => Number(PAGE.test(b.path)) - Number(PAGE.test(a.path)))) {
     let bytes: Uint8Array<ArrayBuffer>;
     try {
@@ -281,22 +312,52 @@ export async function analyse(source: Source, options: { opened?: Opened; onProg
       if (size < 4 * 1024 * 1024) scanPage(path, bytes);
       else coverage.skipped.push({ path, reason: "Page is over 4 MB" });
     } else if (ruleFiles.has(path) && size < 64 * 1024 * 1024) readNetworkRules(decoder.decode(bytes), path, facts);
-    else if (IMAGE.test(path)) {
-      const found = hiddenInImage(bytes);
-      if (found) images.push({ path, excerpt: found.text, likelyCode: found.likelyCode });
-    } else if (!DATA.test(path) && size < MAX_SCRIPT && !bytes.subarray(0, 4096).includes(0)) maybeCode.push(path);
+    else {
+      if (IMAGE.test(path)) {
+        const found = hiddenInImage(bytes);
+        if (found) images.push({ path, excerpt: found.text, likelyCode: found.likelyCode });
+      }
+      if (path !== "manifest.json" && size < MAX_SCRIPT && !bytes.subarray(0, 4096).includes(0)) {
+        if (!DATA.test(path)) maybeCode.push(path);
+        else maybeDataCode.push(path);
+      }
+    }
     options.onProgress?.(++done, files.entries.length);
   }
+  const drainLoaded = async () => {
+    while (loadedScripts.length) {
+      const path = loadedScripts.shift()!;
+      if (scanned.has(path)) continue;
+      let bytes: Uint8Array<ArrayBuffer>;
+      try {
+        bytes = await files.read(path);
+      } catch {
+        continue;
+      }
+      await scanScript(path, bytes);
+    }
+  };
+  await drainLoaded();
   // Text files that turn out to be JavaScript. Being mentioned by name, as in executeScript({ files: ["x.dat"] }), marks
-  // them as disguised. The rest are still checked.
+  // them as disguised. Data-named files (such as .md, .css or .json) are checked too when a script mentions them.
+  const isMentioned = (path: string) => names.has(path) || names.has(`./${path}`) || names.has(`/${path}`) || names.has(path.split("/").pop()!);
   for (const path of maybeCode) {
-    const mentioned = names.has(path) || names.has(`/${path}`) || names.has(path.split("/").pop()!);
+    if (scanned.has(path)) continue;
+    const mentioned = isMentioned(path);
     const bytes = await files.read(path);
     const scan = scanIfCode(decoder.decode(bytes));
     if (!scan) continue;
     await scanScript(path, bytes, scan);
     if (!mentioned && disguised.at(-1) === path) disguised.pop();
   }
+  for (const path of maybeDataCode) {
+    if (scanned.has(path) || !isMentioned(path)) continue;
+    const bytes = await files.read(path);
+    const scan = scanIfCode(decoder.decode(bytes));
+    if (!scan) continue;
+    await scanScript(path, bytes, scan);
+  }
+  await drainLoaded();
 
   // Manifest facts
   const manifestEvidence = evidenceFrom("manifest.json", manifestText);
