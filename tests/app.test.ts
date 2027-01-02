@@ -95,7 +95,13 @@ describe("worker client", () => {
     const analysis = analyseInWorker("item-1", dummySource, () => {});
     const read = readFile("item-1", dummySource, "a.js", 0);
 
-    await vi.advanceTimersByTimeAsync(30_000);
+    const remove = vi.spyOn(Map.prototype, "delete");
+    try {
+      await vi.advanceTimersByTimeAsync(30_000);
+      expect(remove).toHaveBeenCalledWith(0);
+    } finally {
+      remove.mockRestore();
+    }
     const result = await read;
     expect(result.text).toBeNull();
     expect(result.message).toContain("Another extension is still being analysed");
