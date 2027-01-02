@@ -8,6 +8,8 @@ import { review, ReviewError, worstCost } from "./review";
 import { MAX_CHARS, selectCode } from "./select";
 
 const today = () => new Date().toISOString().slice(0, 10);
+/** Chrome pads download versions with trailing zeros (1.2 vs 1.2.0.0); treat them as the same release. */
+export const plainVersion = (version: string) => version.replace(/(\.0+)+$/, "");
 
 export class Ledger extends DurableObject<Env> {
   constructor(...args: ConstructorParameters<typeof DurableObject<Env>>) {
@@ -17,14 +19,16 @@ export class Ledger extends DurableObject<Env> {
     this.ctx.storage.sql.exec("CREATE TABLE IF NOT EXISTS address (host TEXT PRIMARY KEY, body TEXT NOT NULL, at INTEGER NOT NULL)");
   }
 
-  spent(): number {
-    return Number(this.ctx.storage.sql.exec("SELECT usd FROM spend WHERE day = ?", today()).toArray()[0]?.usd ?? 0);
+  spent(day = today()): number {
+    return Number(this.ctx.storage.sql.exec("SELECT usd FROM spend WHERE day = ?", day).toArray()[0]?.usd ?? 0);
   }
 
   /** Sets aside the most a job could cost, or refuses. Unused money is given back by settle(). */
-  reserve(usd: number, limit: number): boolean {
-    if (this.spent() + usd > limit) return false;
-    this.ctx.storage.sql.exec("INSERT INTO spend VALUES (?, ?) ON CONFLICT (day) DO UPDATE SET usd = usd + excluded.usd", today(), usd);
+  reserve(usd: number, limit: number, day = today()): boolean {
+    if (this.spent(day) + usd > limit) return false;
+    this.ctx.storage.sql.exec("INSERT INTO spend VALUES (?, ?) ON CONFLICT (day) DO UPDATE SET usd = usd + excluded.usd", day, usd);
+    const keepFrom = new Date(Date.now() - 2 * 864e5).toISOString().slice(0, 10);
+    this.ctx.storage.sql.exec("DELETE FROM spend WHERE day < ?", keepFrom);
     return true;
   }
   settle(day: string, reserved: number, actual: number) {
@@ -33,10 +37,11 @@ export class Ledger extends DurableObject<Env> {
 
   /** Counts one use against a daily allowance, or refuses. */
   take(name: string, limit: number): boolean {
-    const used = Number(this.ctx.storage.sql.exec("SELECT n FROM taken WHERE day = ? AND name = ?", today(), name).toArray()[0]?.n ?? 0);
+    const day = today();
+    const used = Number(this.ctx.storage.sql.exec("SELECT n FROM taken WHERE day = ? AND name = ?", day, name).toArray()[0]?.n ?? 0);
     if (used >= limit) return false;
-    this.ctx.storage.sql.exec("INSERT INTO taken VALUES (?, ?, 1) ON CONFLICT (day, name) DO UPDATE SET n = n + 1", today(), name);
-    this.ctx.storage.sql.exec("DELETE FROM taken WHERE day < ?", today());
+    this.ctx.storage.sql.exec("INSERT INTO taken VALUES (?, ?, 1) ON CONFLICT (day, name) DO UPDATE SET n = n + 1", day, name);
+    this.ctx.storage.sql.exec("DELETE FROM taken WHERE day < ?", day);
     return true;
   }
 
@@ -76,7 +81,7 @@ export class Review extends DurableObject<Env> {
   async begin(job: Job, version?: string): Promise<ReviewState> {
     const state = await this.state();
     if (state.status === "running") return state;
-    if (state.status === "done" && (!version || state.review.version === version)) return state;
+    if (state.status === "done" && (!version || plainVersion(state.review.version) === plainVersion(version))) return state;
     const running = { status: "running" as const, since: Date.now() };
     await this.ctx.storage.put("state", running);
     await this.ctx.storage.put("job", job);
@@ -90,18 +95,19 @@ export class Review extends DurableObject<Env> {
     const state = await this.state();
     if (!job || state.status !== "running") return;
     const fail = (message: string) => this.ctx.storage.put("state", { status: "failed", message, at: Date.now() } satisfies ReviewState);
-    const day = today();
+    let day = "";
     let reserved = 0;
     let cost = 0;
     try {
       const selection = await selectCode(await openRemote(job.id));
       const previous = await this.ctx.storage.get<{ review: AiReview; edition: number }>("last");
-      if (previous && previous.edition === EDITION && previous.review.version === selection.version) {
+      if (previous && previous.edition === EDITION && plainVersion(previous.review.version) === plainVersion(selection.version)) {
         await this.ctx.storage.put("state", { status: "done", review: previous.review, edition: EDITION });
         return;
       }
       const most = worstCost(Math.min(MAX_CHARS + 20_000, selection.charsRead));
-      if (!(await this.ledger().reserve(most, job.limit))) return void (await fail("Today's budget for AI reviews is used up. Try again tomorrow."));
+      day = today();
+      if (!(await this.ledger().reserve(most, job.limit, day))) return void (await fail("Today's budget for AI reviews is used up. Try again tomorrow."));
       reserved = most;
       const result = await review(selection, new Anthropic({ apiKey: this.env.ANTHROPIC_API_KEY!, maxRetries: 1 }));
       cost = result.cost;

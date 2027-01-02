@@ -24,8 +24,12 @@ const PATIENCE = 6_000;
 /** One listing page: who publishes the extension, how many use it, and the same counts for related ones. */
 export async function readPage(id: string): Promise<Page> {
   const response = await fetchFrom(STORES.chrome.listing(id), STORES.chrome.hosts, {}, PATIENCE);
-  if (!response.ok && response.status !== 404) throw new Error(`HTTP ${response.status}`);
-  const html = response.ok ? await response.text() : "";
+  if (!response.ok) {
+    await response.body?.cancel();
+    if (response.status !== 404) throw new Error(`HTTP ${response.status}`);
+    return { listed: [], subject: { id, publisher: null } };
+  }
+  const html = await response.text();
   return { listed: readListings(html), subject: { id, publisher: readChromeListing(html, id).publisher ?? null } };
 }
 export async function readPages(ids: string[]): Promise<Page[]> {
@@ -48,7 +52,10 @@ export async function searchEdge(query: string): Promise<SearchResults> {
   const url = `https://microsoftedge.microsoft.com/addons/v4/getfilteredorderedsearch?hl=en-US&gl=US&filteredCategories=Edge-Extensions&filteredAddon=1&filterFeaturedAddons=false&filteredRating=0&sortBy=Relevance&pgNo=1&Query=${encodeURIComponent(query)}`;
   // There is nothing to show without this answer, and it is sometimes slow, so it gets the usual longer wait.
   const response = await fetchFrom(url, STORES.edge.hosts);
-  if (!response.ok) throw new Error(`HTTP ${response.status}`);
+  if (!response.ok) {
+    await response.body?.cancel();
+    throw new Error(`HTTP ${response.status}`);
+  }
   const { extensionList } = (await response.json()) as { extensionList?: unknown };
   const listed = (Array.isArray(extensionList) ? (extensionList as Record<string, unknown>[]) : []).filter((x) => typeof x?.crxId === "string" && /^[a-p]{32}$/.test(x.crxId) && typeof x.name === "string").slice(0, SHOWN);
   const results = await Promise.all(
@@ -59,7 +66,11 @@ export async function searchEdge(query: string): Promise<SearchResults> {
       // The search always says zero users. The extension's own details have the real number.
       try {
         const details = await fetchFrom(STORES.edge.listing(id), STORES.edge.hosts, {}, PATIENCE);
-        const body: unknown = details.ok ? await details.json() : null;
+        if (!details.ok) {
+          await details.body?.cancel();
+          return found;
+        }
+        const body: unknown = await details.json();
         const users = (body as { activeInstallCount?: unknown } | null)?.activeInstallCount;
         return { ...found, users: typeof users === "number" ? users : null, publisher: found.publisher ?? readEdgeListing(body, id).publisher ?? null };
       } catch {

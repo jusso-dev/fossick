@@ -64,10 +64,19 @@ const squash = (s: string) => s.replace(/\s+/g, "");
  * Keeps only concerns whose quote really is in the code that was sent. A verdict that accuses without any surviving
  * evidence is lowered, because an accusation nobody can check is worse than none.
  */
+const normPath = (p: string) => p.replace(/^(?:\.?\/)+/, "");
+
 export function checkAnswer(answer: Answer, s: Selection): Answer {
   const texts = new Map<string, string>();
-  for (const e of s.excerpts) texts.set(e.path, `${texts.get(e.path) ?? ""}\n${squash(e.text)}`);
-  const concerns = answer.concerns.filter((c) => squash(c.quote).length >= 6 && texts.get(c.path)?.includes(squash(c.quote))).slice(0, 12).map((c) => ({ ...c, quote: c.quote.slice(0, 300) }));
+  for (const e of s.excerpts) {
+    const path = normPath(e.path);
+    texts.set(path, `${texts.get(path) ?? ""}\n${squash(e.text)}`);
+  }
+  const concerns = answer.concerns
+    .map((c) => ({ ...c, path: normPath(c.path) }))
+    .filter((c) => squash(c.quote).length >= 6 && texts.get(c.path)?.includes(squash(c.quote)))
+    .slice(0, 12)
+    .map((c) => ({ ...c, quote: c.quote.slice(0, 300) }));
   const accuses = answer.verdict === "malicious" || answer.verdict === "suspicious";
   return accuses && !concerns.length ? { ...answer, verdict: "needs review", confidence: "low", concerns, summary: "The AI raised concerns but could not point to the code behind them, so they have been left out. Review this one by hand." } : { ...answer, concerns };
 }

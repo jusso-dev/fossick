@@ -60,36 +60,86 @@ export async function selectCode(pack: RemotePackage): Promise<Selection> {
   const manifest = parseLooseJson(manifestText);
   if (!isObject(manifest)) throw new Error("The package has no usable manifest.");
   let name = str(manifest.name);
-  const message = /^__MSG_(\w+)__$/.exec(name)?.[1];
-  const locale = `_locales/${str(manifest.default_locale)}/messages.json`;
-  if (message && sizes.has(locale)) {
-    const entries = Object.entries(obj(parseLooseJson(await readText(locale))));
-    name = str(obj(entries.find(([k]) => k.toLowerCase() === message.toLowerCase())?.[1]).message) || name;
+  const message = /^__MSG_([A-Za-z0-9_@]+)__$/.exec(name)?.[1];
+  if (message) {
+    const locale = str(manifest.default_locale).trim();
+    const candidates = new Set<string>();
+    if (/^[A-Za-z0-9_-]{1,32}$/.test(locale)) {
+      candidates.add(locale);
+      candidates.add(locale.replace(/-/g, "_"));
+      candidates.add(locale.replace(/_/g, "-"));
+      const base = locale.split(/[-_]/)[0];
+      if (base) candidates.add(base);
+    }
+    candidates.add("en");
+    candidates.add("en_US");
+    const lowerPaths = new Map<string, string>();
+    for (const f of pack.files) {
+      if (!/^_locales\/[^/]+\/messages\.json$/i.test(f.path)) continue;
+      const low = f.path.toLowerCase();
+      if (!lowerPaths.has(low)) lowerPaths.set(low, f.path);
+    }
+    for (const candidate of candidates) {
+      const exact = `_locales/${candidate}/messages.json`;
+      const path = sizes.has(exact) ? exact : lowerPaths.get(exact.toLowerCase());
+      if (!path || (sizes.get(path) ?? 0) > 2 * 1024 * 1024) continue;
+      try {
+        const entries = Object.entries(obj(parseLooseJson(await readText(path))));
+        const translated = str(obj(entries.find(([k]) => k.toLowerCase() === message.toLowerCase())?.[1]).message);
+        if (translated) {
+          name = translated;
+          break;
+        }
+      } catch {
+        // A broken locale file only costs us the display name.
+      }
+    }
   }
 
   // Code that runs by itself comes first, then pages, then everything else.
   const order: string[] = [];
+  const cleanPath = (path: string) => path.replace(/^(?:\.?\/)+/, "").replace(/[?#].*$/, "");
   const add = (path: string) => {
-    const clean = path.replace(/^(?:\.?\/)+/, "").replace(/[?#].*$/, "");
+    const clean = cleanPath(path);
     if (sizes.has(clean) && !order.includes(clean)) order.push(clean);
   };
   const background = obj(manifest.background);
   add(str(background.service_worker));
   strings(background.scripts).forEach((p) => add(p));
+  add(str(obj(manifest.user_scripts).api_script));
   for (const c of Array.isArray(manifest.content_scripts) ? manifest.content_scripts : []) strings(obj(c).js).forEach((p) => add(p));
-  const pages = [str(background.page), str(obj(manifest.action ?? manifest.browser_action).default_popup), str(obj(manifest.options_ui).page), str(manifest.options_page), ...strings(obj(manifest.sandbox).pages)].map((p) => p.replace(/^\/+/, "").replace(/[?#].*$/, ""));
+  const pages = [
+    str(background.page),
+    str(obj(manifest.action ?? manifest.browser_action).default_popup),
+    str(obj(manifest.page_action).default_popup),
+    str(obj(manifest.side_panel).default_path),
+    str(obj(manifest.sidebar_action).default_panel),
+    str(manifest.devtools_page),
+    str(obj(manifest.options_ui).page),
+    str(manifest.options_page),
+    ...Object.values(obj(manifest.chrome_url_overrides)).map(str),
+    ...strings(obj(manifest.sandbox).pages),
+  ].map(cleanPath);
   const excerpts: Selection["excerpts"] = [{ path: "manifest.json", from: 0, text: manifestText.replace(/"key"\s*:\s*"[^"]*",?/, "").slice(0, 12_000) }];
   for (const page of new Set(pages)) {
-    if (!sizes.has(page) || sizes.get(page)! > 300_000) continue;
-    const html = scanHtml(await readText(page), page);
-    html.localScripts.forEach(add);
-    for (const s of html.inline.slice(0, 5)) excerpts.push({ path: page, from: s.offset, text: s.code.slice(0, 4000) });
+    if (!page || !sizes.has(page) || sizes.get(page)! > 300_000) continue;
+    try {
+      const html = scanHtml(await readText(page), page);
+      html.localScripts.forEach(add);
+      for (const s of html.inline.slice(0, 5)) excerpts.push({ path: page, from: s.offset, text: s.code.slice(0, 4000) });
+    } catch {
+      // One unreadable page must not stop the rest of the review.
+    }
   }
   // Pictures the manifest uses as icons can carry code after the image ends.
-  for (const icon of new Set(Object.values(obj(manifest.icons)).map((v) => str(v).replace(/^\/+/, "")))) {
-    if (!sizes.has(icon) || sizes.get(icon)! > 2_000_000) continue;
-    const hidden = hiddenInImage(await pack.read(icon));
-    if (hidden) excerpts.push({ path: icon, from: hidden.offset, text: `(text found after the image ends) ${hidden.text}` });
+  for (const icon of new Set(Object.values(obj(manifest.icons)).map((v) => cleanPath(str(v))))) {
+    if (!icon || !sizes.has(icon) || sizes.get(icon)! > 2_000_000) continue;
+    try {
+      const hidden = hiddenInImage(await pack.read(icon));
+      if (hidden) excerpts.push({ path: icon, from: hidden.offset, text: `(text found after the image ends) ${hidden.text}` });
+    } catch {
+      // Ignore corrupt icons and keep reviewing the code.
+    }
   }
   const scripts = pack.files.filter((f) => /\.m?js$/i.test(f.path));
   const referenced = new Set(order);
@@ -104,7 +154,13 @@ export async function selectCode(pack: RemotePackage): Promise<Selection> {
     if (left < 2000 || filesRead >= 40 || downloaded > 40_000_000) break;
     if (size > 12_000_000) continue;
     downloaded += size;
-    const pieces = excerptsOf(await readText(path), Math.min(left, referenced.has(path) ? PER_FILE : PER_FILE / 3));
+    let source: string;
+    try {
+      source = await readText(path);
+    } catch {
+      continue;
+    }
+    const pieces = excerptsOf(source, Math.min(left, referenced.has(path) ? PER_FILE : PER_FILE / 3));
     for (const piece of pieces) excerpts.push({ path, ...piece });
     used += pieces.reduce((n, p) => n + p.text.length, 0);
     filesRead++;

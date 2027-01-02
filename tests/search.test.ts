@@ -4,7 +4,7 @@ import { nameIn } from "../src/engine/lookup";
 import { readResults } from "../src/engine/search";
 import { issuePass } from "../worker/gate";
 import { handle, type Env } from "../worker/handle";
-import { readListings, type Listed } from "../worker/listing";
+import { readChromeListing, readEdgeListing, readListings, type Listed } from "../worker/listing";
 import { Names, readSitemap, words } from "../worker/names";
 import { readPages, type Book } from "../worker/search";
 
@@ -74,10 +74,18 @@ describe("the list of names", () => {
     expect(found(names, "pages")).toEqual(["Notion Web Clipper and Save to Pages"]);
   });
 
-  test("search operators and quotes are only ever words", () => {
-    const names = open();
+  test("search operators, quotes and long punctuation prefixes never break FTS5, and duplicate queries are skipped", () => {
+    const db = new DatabaseSync(":memory:");
+    const exec = vi.fn((query: string, ...values: (string | number | null)[]) => ({ toArray: ((rows) => () => rows)(db.prepare(query).all(...values) as Record<string, unknown>[]) }));
+    const names = new Names({ exec });
     names.add([{ id: id(1), slug: "near-or-not" }], 1);
-    for (const q of ['"', 'near" OR "', "a* OR b", "text:x", "NEAR(a b)", "'; DROP TABLE name; --", "^x", "(", "-near"]) expect(() => names.search(q)).not.toThrow();
+    for (const q of ['"', 'near" OR "', "a* OR b", "text:x", "NEAR(a b)", "'; DROP TABLE name; --", "^x", "(", "-near", `${"!".repeat(30)}nomatch`, `${"!".repeat(30)}near`]) {
+      expect(() => names.search(q)).not.toThrow();
+    }
+    expect(found(names, `${"!".repeat(30)}near`)).toEqual(["near or not"]);
+    exec.mockClear();
+    expect(names.search("nonexistent")).toEqual([]);
+    expect(exec).toHaveBeenCalledTimes(1);
     expect(names.count()).toBe(1);
   });
 
@@ -103,10 +111,22 @@ describe("the list of names", () => {
     expect(words("Café – Ad-Block™ 2")).toEqual(["cafe", "ad", "blocktm", "2"]);
   });
 
-  test("listing pages say which entries are themes", () => {
+  test("listing pages say which entries are themes and decode HTML entities safely", () => {
     const entry = (n: number, kind: number) => Object.assign(Array<unknown>(20).fill(null), { 0: id(n), 2: `Entry ${n}`, 3: 4, 4: 9, 7: n === 1 ? "https://www.eff.org/x" : "not a link", 12: kind, 14: 100 * n });
     const html = `<script>AF_initDataCallback({key: 'ds:0', hash: '1', data:${JSON.stringify([[entry(1, 1)], [entry(2, 2)]])}, sideChannel: {}});</script>`;
     expect(readListings(html).map((x) => [x.name, x.users, x.theme, x.site]).sort()).toEqual([["Entry 1", 100, false, "eff.org"], ["Entry 2", 200, true, null]]);
+
+    const chrome = readChromeListing(
+      `<h1>O&#x27;Reilly&apos;s Tool &#8212; Fast &AMP; Safe</h1><div>Offered by</div><div>&toString; &amp; Co &#0; &#xd800; &#99999999;</div>`,
+      id(1),
+    );
+    expect(chrome.name).toBe("O'Reilly's Tool — Fast & Safe");
+    expect(chrome.publisher).toBe("&toString; & Co &#0; &#xd800; &#99999999;");
+
+    const edge = readEdgeListing({ name: "Edge Tool", lastUpdateDate: 1e20, activeInstallCount: Number.POSITIVE_INFINITY }, id(2));
+    expect(edge).toMatchObject({ store: "edge", name: "Edge Tool" });
+    expect(edge.updated).toBeUndefined();
+    expect(edge.users).toBeUndefined();
   });
 });
 

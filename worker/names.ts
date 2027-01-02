@@ -35,7 +35,7 @@ export const words = (text: string): string[] =>
 /** A single letter has to be a whole word, because as a beginning it would match a tenth of the store. */
 const start = (word: string) => (/^[a-z0-9]$/.test(word) ? `"${word}"` : `"${word}"*`);
 /** Every word has to start a word in the name. "ad block" also finds "adblock", and the other way round. */
-const all = (w: string[]) => `(${w.map(start).join(" AND ")}) OR ${start(w.join(""))}`;
+const all = (w: string[]) => (w.length === 1 ? start(w[0]!) : `(${w.map(start).join(" AND ")}) OR ${start(w.join(""))}`);
 const any = (w: string[]) => w.map(start).join(" OR ");
 
 export class Names {
@@ -79,7 +79,7 @@ export class Names {
     for (const x of listed) {
       const row = this.sql.exec("SELECT n, title FROM name WHERE id = ?", x.id).toArray()[0];
       const n = row ? Number(row.n) : Number(this.sql.exec("INSERT INTO name (id, slug, plain, seen) VALUES (?, '', '', ?) RETURNING n", x.id, pass).toArray()[0]!.n);
-      this.sql.exec("UPDATE name SET title = ?, users = ?, fame = ?, rating = ?, kind = ? WHERE n = ?", x.name, x.users, Math.log10(x.users + 10), x.rating, x.theme ? THEME : 1, n);
+      this.sql.exec("UPDATE name SET title = ?, users = ?, fame = ?, rating = ?, kind = ? WHERE n = ?", x.name, x.users, Math.log10(Math.max(0, x.users) + 10), x.rating, x.theme ? THEME : 1, n);
       // The extension's own page names its publisher. Elsewhere there is at most a website, which is better than nothing.
       if (x.id === subject?.id) this.sql.exec("UPDATE name SET publisher = ? WHERE n = ?", subject.publisher ?? x.site, n);
       else if (x.site) this.sql.exec("UPDATE name SET publisher = COALESCE(publisher, ?) WHERE n = ?", x.site, n);
@@ -93,11 +93,14 @@ export class Names {
     const asked = words(query).slice(0, 8);
     if (!asked.length) return [];
     const plain = asked.join(" ");
-    const cut = words(query.slice(0, CUT)).slice(0, 8);
+    const cut = words(query.trim().slice(0, CUT)).slice(0, 8);
     const byUse = "(CASE WHEN plain = ? THEN 3 WHEN plain LIKE ? THEN 1.5 ELSE 0 END) + fame DESC, length(plain), name.n";
     // With only some words matching, the rarest word says more than popularity does.
     const byWords = "bm25(words) - (plain = ?) - (plain LIKE ?), COALESCE(users, 0) DESC";
-    for (const [match, order] of [[all(asked), byUse], [all(cut), byUse], [any(asked), byWords]] as const) {
+    const queries: [string, string][] = [[all(asked), byUse]];
+    if (cut.length && cut.join(" ") !== plain) queries.push([all(cut), byUse]);
+    if (asked.length > 1) queries.push([any(asked), byWords]);
+    for (const [match, order] of queries) {
       // Copies of a well-known name are common, so user counts decide between names that match about as well.
       const rows = this.sql
         .exec(

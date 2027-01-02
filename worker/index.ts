@@ -3,7 +3,7 @@ import type { PopularIndex } from "../src/engine/popular";
 import { JOB_BUDGET } from "./budget";
 import { handle, type Env, type Helpers } from "./handle";
 import type { Catalogue } from "./catalogue";
-import type { Ledger, Review } from "./objects";
+import { plainVersion, type Ledger, type Review } from "./objects";
 
 export { Catalogue } from "./catalogue";
 export { Ledger, Review } from "./objects";
@@ -23,8 +23,11 @@ export default {
     await catalogue(env, ctx)?.wake();
     const h = helpers(env, ctx);
     if (!h) return;
-    const response = await fetch(`${env.POPULAR_SOURCE}/index.json`);
-    if (!response.ok) return;
+    const response = await fetch(`${env.POPULAR_SOURCE}/index.json`, { signal: AbortSignal.timeout(15_000) });
+    if (!response.ok) {
+      await response.body?.cancel();
+      return;
+    }
     const { items } = (await response.json()) as PopularIndex;
     let started = 0;
     for (const { id, version } of items) {
@@ -32,7 +35,7 @@ export default {
       if (!/^[a-p]{32}$/.test(id)) continue;
       const review = h.review(`chrome:${id}`);
       const state = await review.state();
-      if (state.status === "running" || (state.status === "done" && state.review.version === version) || (state.status === "failed" && Date.now() - state.at < 3 * 864e5)) continue;
+      if (state.status === "running" || (state.status === "done" && plainVersion(state.review.version) === plainVersion(version)) || (state.status === "failed" && Date.now() - state.at < 3 * 864e5)) continue;
       await review.begin({ id, limit: JOB_BUDGET }, version);
       started++;
     }
