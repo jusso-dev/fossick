@@ -4,11 +4,18 @@ import { idFromBytes, sha256 } from "../src/engine/crx";
 
 type Bytes = Uint8Array<ArrayBuffer>;
 
-export const zip = (files: Record<string, string | object>): Bytes =>
-  zipSync(Object.fromEntries(Object.entries(files).map(([path, value]) => [path, strToU8(typeof value === "string" ? value : JSON.stringify(value, null, 2))]))) as Bytes;
+export const zip = (files: Record<string, string | Uint8Array | object>): Bytes =>
+  zipSync(
+    Object.fromEntries(
+      Object.entries(files).map(([path, value]) => [
+        path,
+        value instanceof Uint8Array ? value : strToU8(typeof value === "string" ? value : JSON.stringify(value, null, 2)),
+      ]),
+    ),
+  ) as Bytes;
 
 export const blob = (b: Bytes) => new Blob([b]);
-export const source = (files: Record<string, string | object>, name = "test.zip") => ({ kind: "file" as const, name, blob: blob(zip(files)) });
+export const source = (files: Record<string, string | Uint8Array | object>, name = "test.zip") => ({ kind: "file" as const, name, blob: blob(zip(files)) });
 
 const concat = (...parts: Uint8Array[]): Bytes => {
   const out = new Uint8Array(parts.reduce((n, p) => n + p.length, 0));

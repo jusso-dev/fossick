@@ -53,7 +53,7 @@ export function classifyHost(pattern: string): HostMatch {
   const scheme = m[1]!.toLowerCase();
   if (scheme === "file") return { scope: "file", host: "local files" };
   if (scheme === "chrome-extension" || scheme === "moz-extension") return { scope: "local", host: m[2]! };
-  const host = m[2]!.toLowerCase().replace(/:(\d+|\*)$/, "");
+  const host = m[2]!.toLowerCase().replace(/:(\d+|\*)$/, "").replace(/([^.*])\.$/, "$1");
   if (host === "*" || host === "") return { scope: "all", host: "every site" };
   const bare = host.replace(/^\*\./, "");
   if (bare !== host && (!bare.includes(".") || TWO_PART.test(bare)) && !isLocal(bare)) return { scope: "wide", host: `every .${bare} site` };

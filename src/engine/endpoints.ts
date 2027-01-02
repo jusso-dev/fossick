@@ -28,17 +28,18 @@ const within = (host: string, set: Set<string>) => {
   }
 };
 
-const isIp = (h: string) => /^\d{1,3}(\.\d{1,3}){3}$/.test(h) || h.startsWith("[");
+const isIp = (h: string) => (/^\d{1,3}(\.\d{1,3}){3}$/.test(h) && h.split(".").every((o) => Number(o) <= 255)) || h.startsWith("[");
+const PRIVATE_IP = /^(10\.|192\.168\.|172\.(1[6-9]|2\d|3[01])\.)/;
 
 export const isRealHost = (h: string) =>
-  isIp(h) ? !/^(127\.|0\.0\.0\.0|\[::1\])/.test(h) : h.length <= 253 && /^(?:[a-z0-9_](?:[a-z0-9_-]*[a-z0-9_])?\.)+[a-z][a-z0-9-]*[a-z0-9]$/.test(h) && !/\.(local|localhost|test|invalid|example|js|json|html|css|png|svg)$/.test(h);
+  isIp(h) ? !/^(127\.|0\.|\[::1?\])/.test(h) : h.length <= 253 && /^(?:[a-z0-9_](?:[a-z0-9_-]*[a-z0-9_])?\.)+[a-z][a-z0-9-]*[a-z0-9]$/.test(h) && !/\.(local|localhost|test|invalid|example|js|json|html|css|png|svg)$/.test(h);
 
 /** Well-known public DNS services, often used to test whether the network is up. */
 const PUBLIC_DNS = new Set(["1.1.1.1", "1.0.0.1", "8.8.8.8", "8.8.4.4", "9.9.9.9"]);
 
 export function assessHost(host: string): EndpointFlag[] {
   const flags: EndpointFlag[] = [];
-  if (isIp(host) && !PUBLIC_DNS.has(host) && !/^(10\.|192\.168\.|172\.(1[6-9]|2\d|3[01])\.|169\.254\.)/.test(host)) flags.push("raw-ip");
+  if (isIp(host) && !PUBLIC_DNS.has(host) && !PRIVATE_IP.test(host) && !host.startsWith("169.254.")) flags.push("raw-ip");
   if (host.startsWith("xn--") || host.includes(".xn--")) flags.push("punycode");
   if (within(host, ANALYTICS_HOSTS)) flags.push("analytics");
   if (within(host, RECORDING_HOSTS)) flags.push("session-recording");
@@ -51,7 +52,7 @@ export function assessHost(host: string): EndpointFlag[] {
 
 export function assessUrl(url: string, host: string): EndpointFlag[] {
   const flags = assessHost(host);
-  if (/^https?:\/\/(discord(app)?\.com\/api\/webhooks|api\.telegram\.org\/bot|hooks\.slack\.com\/(services|workflows))/i.test(url)) flags.push("webhook");
-  if (/^(http|ws):/i.test(url) && !flags.includes("reference") && !/^(10\.|192\.168\.|172\.)/.test(host)) flags.push("insecure");
+  if (/^https?:\/\/((?:(?:ptb|canary)\.)?discord(?:app)?\.com\/api\/(?:v\d+\/)?webhooks|api\.telegram\.org\/bot|hooks\.slack\.com\/(?:services|workflows))/i.test(url)) flags.push("webhook");
+  if (/^(http|ws):/i.test(url) && !flags.includes("reference") && !(isIp(host) && (PRIVATE_IP.test(host) || host.startsWith("169.254.")))) flags.push("insecure");
   return flags;
 }

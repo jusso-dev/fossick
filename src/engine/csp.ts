@@ -39,12 +39,17 @@ export interface ScriptPolicy {
 
 export function scriptPolicy(row: CspRow): ScriptPolicy {
   const get = (name: string) => row.directives.find((d) => d.name === name)?.values;
-  const scripts = (get("script-src") ?? get("default-src") ?? ["*"]).map((v) => (v.startsWith("'") ? v.toLowerCase() : v));
-  const local = /^(https?:\/\/)?(localhost|127\.0\.0\.1)(:|\/|$)/i;
+  const norm = (values: string[]) => values.map((v) => (v.startsWith("'") ? v.toLowerCase() : v));
+  const base = norm(get("script-src") ?? get("default-src") ?? ["*"]);
+  const elem = get("script-src-elem") ? norm(get("script-src-elem")!) : base;
+  const worker = get("worker-src") ? norm(get("worker-src")!) : [];
+  const scripts = [...new Set([...base, ...elem])];
+  const local = /^(https?:\/\/)?(localhost|127\.0\.0\.1|\[::1\])(:|\/|$)/i;
+  const connect = get("connect-src") ?? get("default-src");
   return {
-    unsafeEval: scripts.includes("'unsafe-eval'"),
+    unsafeEval: base.includes("'unsafe-eval'"),
     unsafeInline: scripts.includes("'unsafe-inline'"),
-    remote: scripts.filter((v) => !v.startsWith("'") && !local.test(v) && !/^(chrome|moz)-extension:|^filesystem:$/.test(v)),
-    restrictsConnections: (get("connect-src") ?? get("default-src")) !== undefined && !(get("connect-src") ?? get("default-src"))!.some((v) => v === "*" || v === "https:" || v === "http:"),
+    remote: [...new Set([...scripts, ...worker])].filter((v) => !v.startsWith("'") && !local.test(v) && !/^(chrome|moz)-extension:|^filesystem:$/i.test(v)),
+    restrictsConnections: connect !== undefined && !connect.some((v) => /^(\*|https?:|wss?:)$/i.test(v)),
   };
 }
