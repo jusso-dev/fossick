@@ -1,6 +1,7 @@
 import { describe, expect, test } from "vitest";
 import { analyse, openPackage } from "../src/engine/analyse";
 import { openZip } from "../src/engine/archive";
+import { parseCrx, verifyCrx } from "../src/engine/crx";
 import { parseLooseJson } from "../src/engine/manifest";
 import { blob, crx, source, zip } from "./build";
 
@@ -20,6 +21,18 @@ describe("CRX signatures", () => {
     bytes[bytes.length - 30] = bytes[bytes.length - 30]! ^ 1;
     const opened = await openPackage({ kind: "file", name: "a.crx", blob: blob(bytes) });
     expect(opened.signature.status).toBe("invalid");
+  });
+
+  test("excessive proofs and malformed ECDSA framing are rejected", async () => {
+    const { bytes } = await crx(zip({ "manifest.json": manifest }));
+    const parsed = parseCrx(bytes);
+    const flooded = { ...parsed, proofs: Array.from({ length: 40 }, () => parsed.proofs[0]!) };
+    expect((await verifyCrx(flooded)).signature).toMatchObject({ status: "invalid", summary: expect.stringContaining("too many signatures") });
+
+    const ec = parsed.proofs.find((p) => p.algorithm === "ecdsa")!;
+    const withTrailing = new Uint8Array([...ec.signature, 0x00]);
+    const badDer = { ...parsed, proofs: parsed.proofs.map((p) => (p === ec ? { ...p, signature: withTrailing } : p)) };
+    expect((await verifyCrx(badDer)).signature.status).toBe("invalid");
   });
 
   test("a plain ZIP is reported as unsigned", async () => {

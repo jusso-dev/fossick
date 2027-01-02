@@ -33,14 +33,19 @@ test("inline scripts are analysed, with the right line", async () => {
   expect(r.findings.find((f) => f.id === "eval")).toMatchObject({ count: 1, evidence: [{ path: "p.html", line: 4 }] });
 });
 
-test("a file that hides its real length is flagged", async () => {
+test("a file that hides its real length is flagged, even with a forged checksum", async () => {
   const bytes = zip({ "manifest.json": base, "a.js": `/* harmless */${" ".repeat(500)}${evil}` });
   const view = new DataView(bytes.buffer);
   const text = new TextDecoder("latin1").decode(bytes);
   // Shorten the size recorded for a.js in the central directory, so only the harmless start is read.
-  view.setUint32(text.lastIndexOf("a.js") - 46 + 24, 14, true);
+  const cd = text.lastIndexOf("a.js") - 46;
+  view.setUint32(cd + 24, 14, true);
   const r = await analyse({ kind: "file", name: "x.zip", blob: blob(bytes) });
   expect(r.findings.find((f) => f.id === "zip-odd")?.evidence).toEqual([expect.objectContaining({ path: "a.js", excerpt: expect.stringContaining("checksum") })]);
+  // Forge the checksum to match those 14 bytes as well; the longer deflate stream still exposes the lie.
+  view.setUint32(cd + 16, crc32(new TextEncoder().encode("/* harmless */")), true);
+  const forged = await analyse({ kind: "file", name: "x.zip", blob: blob(bytes) });
+  expect(forged.findings.find((f) => f.id === "zip-odd")?.evidence).toEqual([expect.objectContaining({ path: "a.js", excerpt: expect.stringContaining("checksum") })]);
 });
 
 test("a file stored under a different name from its listing is flagged", async () => {
@@ -87,16 +92,21 @@ test("an ID is worked out from the manifest key rather than trusted from a folde
 
 const only = async (code: string, manifest: object = {}) => run(manifest, { "a.js": code });
 
-test("a ZIP field that renames files on install is refused", async () => {
-  const bytes = zip({ "manifest.json": base, LICENSE: { ...base, permissions: ["debugger"] } });
-  // Add an Info-ZIP Unicode Path field to the LICENSE record, calling it manifest.json.
-  const name = new TextEncoder().encode("manifest.json");
+function unicodePathField(rawName: Uint8Array, unicodeName: string, badCrc = false): Uint8Array {
+  const name = new TextEncoder().encode(unicodeName);
   const field = new Uint8Array(9 + name.length);
   new DataView(field.buffer).setUint16(0, 0x7075, true);
   new DataView(field.buffer).setUint16(2, 5 + name.length, true);
   field[4] = 1;
-  new DataView(field.buffer).setUint32(5, crc32(new TextEncoder().encode("LICENSE")), true);
+  new DataView(field.buffer).setUint32(5, badCrc ? (crc32(rawName) ^ 1) >>> 0 : crc32(rawName), true);
   field.set(name, 9);
+  return field;
+}
+
+test("a ZIP field that renames files on install is refused", async () => {
+  const bytes = zip({ "manifest.json": base, LICENSE: { ...base, permissions: ["debugger"] } });
+  // Add an Info-ZIP Unicode Path field to the LICENSE record, calling it manifest.json.
+  const field = unicodePathField(new TextEncoder().encode("LICENSE"), "manifest.json");
   const text = new TextDecoder("latin1").decode(bytes);
   const at = text.lastIndexOf("LICENSE") + 7;
   const out = new Uint8Array(bytes.length + field.length);
@@ -108,6 +118,75 @@ test("a ZIP field that renames files on install is refused", async () => {
   const end = out.length - 22;
   view.setUint32(end + 12, view.getUint32(end + 12, true) + field.length, true);
   await expect(analyse({ kind: "file", name: "x.zip", blob: blob(out) })).rejects.toThrow(/two names/);
+});
+
+test("a bogus Unicode Path field can't hide a non-ASCII script as an image", async () => {
+  const fileName = "bg\u00e9.js";
+  const rawName = new TextEncoder().encode(fileName);
+  const bytes = zip({ "manifest.json": { ...base, background: { service_worker: fileName } }, [fileName]: evil });
+  // Wrong CRC32: Chrome ignores 0x7075 and runs bgé.js, so Fossick must not read it as icon.png.
+  const field = unicodePathField(rawName, "icon.png", true);
+  const latin1 = new TextDecoder("latin1").decode(bytes);
+  const needle = new TextDecoder("latin1").decode(rawName);
+  const at = latin1.lastIndexOf(needle) + rawName.length;
+  const out = new Uint8Array(bytes.length + field.length);
+  out.set(bytes.subarray(0, at));
+  out.set(field, at);
+  out.set(bytes.subarray(at), at + field.length);
+  const view = new DataView(out.buffer);
+  view.setUint16(at - rawName.length - 46 + 30, field.length, true);
+  const end = out.length - 22;
+  view.setUint32(end + 12, view.getUint32(end + 12, true) + field.length, true);
+  const r = await analyse({ kind: "file", name: "x.zip", blob: blob(out) });
+  expect(ids(r)).toEqual(expect.arrayContaining(["remote-script", "zip-odd"]));
+});
+
+test("a local header carrying a different Unicode Path field is flagged", async () => {
+  const bytes = zip({ "manifest.json": base, "a.js": "1" });
+  const field = unicodePathField(new TextEncoder().encode("a.js"), "other.js");
+  const latin1 = new TextDecoder("latin1").decode(bytes);
+  const at = latin1.indexOf("a.js") + 4;
+  const out = new Uint8Array(bytes.length + field.length);
+  out.set(bytes.subarray(0, at));
+  out.set(field, at);
+  out.set(bytes.subarray(at), at + field.length);
+  const view = new DataView(out.buffer);
+  view.setUint16(at - 4 - 30 + 28, field.length, true);
+  const end = out.length - 22;
+  view.setUint32(end + 16, view.getUint32(end + 16, true) + field.length, true);
+  const r = await analyse({ kind: "file", name: "x.zip", blob: blob(out) });
+  expect(ids(r)).toContain("zip-odd");
+});
+
+test("nested file lists and trailing-byte polyglots match Chrome and are flagged, while stored ZIPs stay quiet", async () => {
+  const harmless = zip({ "manifest.json": base, "a.js": "1" });
+  const hostile = zip({ "manifest.json": base, "a.js": evil });
+
+  // A stored data file containing EOCD bytes (such as a nested ZIP) is harmless and shouldn't trigger zip-odd.
+  const nested = zip({ "manifest.json": base, "a.js": "1", "data.bin": new TextDecoder("latin1").decode(harmless) });
+  expect(ids(await analyse({ kind: "file", name: "x.zip", blob: blob(nested) }))).not.toContain("zip-odd");
+
+  // A complete hostile ZIP tucked inside a harmless archive's comment (matching Chrome's last-signature scan).
+  const polyglot = new Uint8Array(harmless.length + hostile.length);
+  polyglot.set(harmless);
+  polyglot.set(hostile, harmless.length);
+  new DataView(polyglot.buffer).setUint16(harmless.length - 2, hostile.length, true);
+  const stacked = await analyse({ kind: "file", name: "x.zip", blob: blob(polyglot) });
+  expect(ids(stacked)).toEqual(expect.arrayContaining(["remote-script", "zip-odd"]));
+
+  // Adding a trailing byte after the inner ZIP must still scan the inner ZIP (as minizip does) and flag zip-odd.
+  const trailing = new Uint8Array(harmless.length + hostile.length + 1);
+  trailing.set(harmless);
+  trailing.set(hostile, harmless.length);
+  new DataView(trailing.buffer).setUint16(harmless.length - 2, hostile.length + 1, true);
+  const withByte = await analyse({ kind: "file", name: "x.zip", blob: blob(trailing) });
+  expect(ids(withByte)).toEqual(expect.arrayContaining(["remote-script", "zip-odd"]));
+
+  // Disagreeing EOCD entry counts are also flagged.
+  const badCounts = harmless.slice();
+  new DataView(badCounts.buffer).setUint16(badCounts.length - 22 + 8, 99, true);
+  const mismatched = await analyse({ kind: "file", name: "x.zip", blob: blob(badCounts) });
+  expect(ids(mismatched)).toContain("zip-odd");
 });
 
 test.each([
